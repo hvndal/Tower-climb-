@@ -142,6 +142,9 @@ struct GoFinishView: View {
     private var actions: some View {
         HStack(spacing: 10) {
             Button(L10n.string("go.summary.done")) {
+                if ReviewPolicy.isWinningRun(metres: record.metres, featCount: record.hits.count) {
+                    model.recordWin("run:\(record.id)")
+                }
                 model.run.dismissSummary()
             }
             .buttonStyle(.factumGlassSecondary)

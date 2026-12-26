@@ -253,6 +253,17 @@ The app reloads widget timelines whenever the stored `TodaySummary` changes.
 The simulated run is 5.36 km at 6:00 per km and passes `ExampleData.chainFeats` up to the 5.3 km
 one.
 
+Any `-factum.` argument also switches rating requests off (`ReviewPolicy.isSuppressed`).
+
+## Links, ratings and promoted purchases
+
+- `factum://today`, `go`, `recap` (`recap/week`, `recap/month`), `collection`, `pro`: parsed by
+  `DeepLink` (FactumCore), routed by the root view once loaded and past onboarding.
+- Views report a finished run, recap or share with `model.recordWin(_:)`; `ReviewPolicy` (FactumRun)
+  decides, and only the root view calls `requestReview`. `AppStoreListing.appStoreID` is empty
+  until App Store Connect assigns one; "Rate Factum" is hidden until then.
+- `PurchaseIntent` is read by the app model; the root view buys through `model.purchase`.
+
 UI tests rely on these identifiers: `today.distance`, `today.exampleLabel`, `today.empty`,
 `go.start`, `collection.empty`. Keep them or update `UITests/` with them.
 

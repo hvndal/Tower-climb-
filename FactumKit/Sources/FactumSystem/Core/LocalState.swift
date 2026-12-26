@@ -1,4 +1,5 @@
 import FactumCore
+import FactumRun
 import Foundation
 
 /// The time zone the app saw on one day.
@@ -26,10 +27,13 @@ public struct LocalState: Hashable, Sendable, Codable {
     /// Oldest first. Only changes are kept.
     public var timeZones: [TimeZoneObservation]
     public var activeRun: RunState?
+    /// Wins and rating requests. Optional so that state saved before it existed still loads.
+    public var review: ReviewHistory?
 
     public init(
         notificationDay: DayStamp? = nil, openedRecapDay: DayStamp? = nil, revealedKey: String? = nil,
-        confirmedRecapIDs: Set<String> = [], timeZones: [TimeZoneObservation] = [], activeRun: RunState? = nil
+        confirmedRecapIDs: Set<String> = [], timeZones: [TimeZoneObservation] = [], activeRun: RunState? = nil,
+        review: ReviewHistory? = nil
     ) {
         self.notificationDay = notificationDay
         self.openedRecapDay = openedRecapDay
@@ -37,6 +41,7 @@ public struct LocalState: Hashable, Sendable, Codable {
         self.confirmedRecapIDs = confirmedRecapIDs
         self.timeZones = timeZones
         self.activeRun = activeRun
+        self.review = review
     }
 
     /// Remembers the time zone in use today. Keeps about a year.

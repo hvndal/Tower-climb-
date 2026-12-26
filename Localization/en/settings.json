@@ -230,5 +230,9 @@
   "settings.privacy.delete": {
     "en": "You can delete everything Factum keeps in Settings, under Delete all my data.",
     "comment": "Privacy page (opened from Settings and from the subscription screen), a short list of plain statements. Last statement; 'Delete all my data' is the button's label on the Settings screen, keep it matching. Max about 110 characters."
+  },
+  "settings.rate": {
+    "en": "Rate Factum",
+    "comment": "Settings screen (a standard iOS grouped form, opened from the Collection screen). Row in the About section that opens the App Store page where the person can write a review. A verb phrase. 'Factum' is the app name, do not translate. Max about 30 characters."
   }
 }

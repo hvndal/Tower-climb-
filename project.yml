@@ -63,6 +63,12 @@ targets:
         NSSupportsLiveActivities: true
         NSUserActivityTypes:
           - app.factum.recap
+        # factum:// links from In-App Events and Custom Product Pages (FactumCore's DeepLink).
+        CFBundleURLTypes:
+          - CFBundleURLName: app.factum
+            CFBundleTypeRole: Viewer
+            CFBundleURLSchemes:
+              - factum
         NSHealthShareUsageDescription: "Factum reads your steps, distance and flights climbed to show what your day adds up to. Your Health data stays on your device."
         NSHealthUpdateUsageDescription: "Factum saves your runs and walks, with their route, to Health."
         NSLocationWhenInUseUsageDescription: "Factum uses your location only during a run or walk you start, to measure distance and draw your route."

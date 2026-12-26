@@ -30,6 +30,8 @@ struct RecapPlayerView: View {
     @State private var firstDays: Int?
     @State private var hasUpdate = false
     @State private var isSharing = false
+    /// The last card was reached: a finished recap.
+    @State private var reachedEnd = false
     @State private var pressStart: Date?
     @GestureState private var isPressing = false
     @GestureState private var pull: CGFloat = 0
@@ -86,6 +88,10 @@ struct RecapPlayerView: View {
         }
         .preferredColorScheme(.dark)
         .task { await open() }
+        .onDisappear {
+            if reachedEnd { model.recordWin("recap:\(recap.id)") }
+            model.reviewMomentPassed()
+        }
         .task(id: "\(stage)|\(page?.id ?? "")") { await arrived() }
         .task(id: TimerKey(page: page?.id ?? "", runs: runsByItself)) { await runTimer() }
         .onChange(of: isPressing) { _, pressing in
@@ -334,6 +340,7 @@ struct RecapPlayerView: View {
     private func arrived() async {
         guard stage == .story, !isConfirming, let page else { return }
         let shown = recap
+        if index >= pages.count - 1 { reachedEnd = true }
         if voiceOver {
             // After the new card is in place.
             try? await Task.sleep(for: .milliseconds(150))

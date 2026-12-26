@@ -3,9 +3,14 @@
 import Photos
 import UIKit
 
+extension Notification.Name {
+    /// Posted on the main thread when the share sheet reports that a card was shared or saved there.
+    static let factumCardShared = Notification.Name("app.factum.cardShared")
+}
+
 /// Presents `UIActivityViewController` with JPEG files only: no caption, link or message, because
 /// added text is reported to make Instagram and TikTok disappear from the sheet. Which app was
-/// chosen is ignored.
+/// chosen is ignored; only whether something was done with them is passed on.
 @MainActor
 enum ShareSheetPresenter {
     /// Removes files a previous run left behind. Call once at launch.
@@ -27,7 +32,10 @@ enum ShareSheetPresenter {
         let sheet = UIActivityViewController(activityItems: batch.files, applicationActivities: nil)
         let cleanup = ShareSheetCleanup(sheet: sheet, batch: batch, files: files, onDismiss: onDismiss)
         // This can fire while the sheet is still open, so it only asks whether the sheet has gone.
-        sheet.completionWithItemsHandler = { _, _, _, _ in cleanup.checkSoon() }
+        sheet.completionWithItemsHandler = { _, completed, _, _ in
+            if completed { NotificationCenter.default.post(name: .factumCardShared, object: nil) }
+            cleanup.checkSoon()
+        }
         // And this catches a sheet that was swiped away.
         let sentinel = DismissSentinel()
         sentinel.onLeaveWindow = { cleanup.checkSoon() }

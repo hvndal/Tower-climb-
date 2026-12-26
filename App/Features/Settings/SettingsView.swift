@@ -1,6 +1,7 @@
 import FactumContent
 import FactumCore
 import FactumDesign
+import FactumRun
 import FactumSystem
 import StoreKit
 import SwiftUI
@@ -199,6 +200,11 @@ struct SettingsView: View {
             NavigationLink(L10n.string("settings.sources")) { SettingsSourcesView() }
             NavigationLink(L10n.string("settings.privacy")) { PrivacyView() }
             Link(destination: ProLegalLinks.terms) { Text(L10n.string("paywall.terms.link")) }
+            // Hidden until there is an App Store ID.
+            if let url = AppStoreListing.writeReviewURL() {
+                Link(destination: url) { Text(L10n.string("settings.rate")) }
+                    .accessibilityIdentifier("settings.rate")
+            }
         } header: {
             Text(L10n.string("settings.section.about"))
         }

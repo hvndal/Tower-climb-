@@ -82,6 +82,9 @@ struct PaywallView: View {
                     }
             }
         }
+        // No rating is asked for on the paywall or just after it.
+        .onAppear { model.paywallAppeared() }
+        .onDisappear { model.paywallDisappeared() }
         .task { await load() }
         .task(id: photo?.id) {
             guard let photo else { return }

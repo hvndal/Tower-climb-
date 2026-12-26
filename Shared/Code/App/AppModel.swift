@@ -95,6 +95,10 @@ final class AppModel {
     var offers: [ProOffer] = []
     /// A tap on a notification asked for this. Read it with `consumePendingAction`.
     var pendingAction: SharedStore.PendingAction?
+    /// Goes up when this may be a good moment to ask for a rating. See `takeReviewRequest`.
+    var reviewTick = 0
+    /// A product the person chose on the App Store. Read it with `takePromotedPurchase`.
+    var promotedPlan: ProPlan?
 
     private(set) var health: any HealthDataSource
     var location: any LocationSource { services.location }
@@ -111,6 +115,14 @@ final class AppModel {
     @ObservationIgnored private var sceneActive = false
     @ObservationIgnored private var lastActivityUpdate = Date.distantPast
     @ObservationIgnored private var lastActivityDisplay: RunDisplay?
+    @ObservationIgnored private let launchedAt: Date
+    @ObservationIgnored private var lastWinAt: Date?
+    @ObservationIgnored private var lastPaywallAt: Date?
+    @ObservationIgnored private var paywallsOnScreen = 0
+    #if os(iOS)
+    @ObservationIgnored private var promotedOffer: Product.SubscriptionOffer?
+    @ObservationIgnored private var purchaseIntentTask: Task<Void, Never>?
+    #endif
     #if os(iOS) || os(watchOS)
     @ObservationIgnored private let products = StoreKitProducts()
     @ObservationIgnored private let speech = SpokenCountdown()
@@ -127,6 +139,7 @@ final class AppModel {
         self.catalog = services.catalog
         self.photos = services.photos
         self.shared = services.shared
+        self.launchedAt = services.now()
         self.isExample = options.isDemo
         self.health = services.health
         self.today = options.today ?? (options.isDemo ? ExampleData.today : calendar.day(of: services.now()))
@@ -138,6 +151,10 @@ final class AppModel {
         connectRun()
         #if os(iOS) || os(watchOS)
         if !options.isDemo, injected == nil { connectWatch() }
+        #endif
+        #if os(iOS)
+        // From launch, so a purchase that started on the App Store is not missed.
+        if !options.isDemo, injected == nil { listenForPurchaseIntents() }
         #endif
         // At launch, also in the background, so Health deliveries have somewhere to go.
         Task { [weak self] in await self?.start() }
@@ -561,7 +578,8 @@ final class AppModel {
         await RunLiveActivityController.endAll()
         #endif
         try? await services.store.deleteAll()
-        services.localState.save(LocalState())
+        // What was already asked stays, so that nobody is asked again for starting over.
+        services.localState.save(LocalState(review: services.localState.load().review))
         shared.setTodaySummary(nil)
         reloadWidgets()
         await services.notifications.cancel([NoticeID.recap, NoticeID.trial])
@@ -708,12 +726,15 @@ final class AppModel {
 
     #if os(iOS)
     /// `action` is the view's `@Environment(\.purchase)`.
-    func purchase(_ plan: ProPlan, using action: PurchaseAction) async -> PurchaseOutcome {
+    func purchase(
+        _ plan: ProPlan, using action: PurchaseAction, winBackOffer: Product.SubscriptionOffer? = nil
+    ) async -> PurchaseOutcome {
         await start()
         if options.isDemo { return await demoPurchase(plan) }
         guard let product = await products.product(plan) else { return .failed }
         do {
-            let outcome = await products.complete(try await action(product))
+            let options: Set<Product.PurchaseOption> = winBackOffer.map { [.winBackOffer($0)] } ?? []
+            let outcome = await products.complete(try await action(product, options: options))
             await apply(await services.entitlements.current())
             return outcome
         } catch {
@@ -748,6 +769,84 @@ final class AppModel {
         #endif
         await apply(await services.entitlements.current())
         return reached
+    }
+
+    // MARK: Promoted purchases
+
+    #if os(iOS)
+    private func listenForPurchaseIntents() {
+        purchaseIntentTask = Task { [weak self] in
+            for await intent in PurchaseIntent.intents {
+                guard let self else { return }
+                guard let plan = ProPlan(productID: intent.product.id) else { continue }
+                self.promotedOffer = intent.offer
+                self.promotedPlan = plan
+            }
+        }
+    }
+
+    /// The promoted product and its offer, once. The caller buys it with `purchase`.
+    func takePromotedPurchase() -> (plan: ProPlan, offer: Product.SubscriptionOffer?)? {
+        guard let plan = promotedPlan else { return nil }
+        let offer = promotedOffer
+        promotedPlan = nil
+        promotedOffer = nil
+        return (plan, offer)
+    }
+    #endif
+
+    // MARK: Ratings
+
+    /// The person finished something worth finishing. `id` keeps one thing from counting twice.
+    func recordWin(_ id: String) {
+        guard settings.onboardingDone, !isExample, !ReviewPolicy.isSuppressed(arguments: ProcessInfo.processInfo.arguments)
+        else { return }
+        var local = services.localState.load()
+        var history = local.review ?? ReviewHistory()
+        guard history.recordWin(id) else { return }
+        local.review = history
+        services.localState.save(local)
+        lastWinAt = services.now()
+        reviewTick += 1
+    }
+
+    /// A screen that was in the way of a recent win has closed.
+    func reviewMomentPassed() {
+        if lastWinAt != nil { reviewTick += 1 }
+    }
+
+    /// The paywall or a purchase sheet came up. No rating is asked for on it or just after it.
+    func paywallAppeared() {
+        paywallsOnScreen += 1
+        lastWinAt = nil
+    }
+
+    func paywallDisappeared() {
+        paywallsOnScreen = max(0, paywallsOnScreen - 1)
+        lastPaywallAt = services.now()
+        lastWinAt = nil
+    }
+
+    /// True when StoreKit's review request should be made now. It is then counted as made.
+    func takeReviewRequest() -> Bool {
+        let now = services.now()
+        var local = services.localState.load()
+        var history = local.review ?? ReviewHistory()
+        let version = Bundle.main.object(forInfoDictionaryKey: "CFBundleShortVersionString") as? String ?? ""
+        let day = calendar.day(of: now)
+        let context = ReviewContext(
+            isSuppressed: ReviewPolicy.isSuppressed(arguments: ProcessInfo.processInfo.arguments),
+            onboardingDone: settings.onboardingDone, isExample: isExample,
+            isRunning: run.isActive || run.finished != nil,
+            secondsSinceLaunch: now.timeIntervalSince(launchedAt),
+            secondsSinceWin: lastWinAt.map { now.timeIntervalSince($0) },
+            secondsSincePaywall: paywallsOnScreen > 0 ? 0 : lastPaywallAt.map { now.timeIntervalSince($0) })
+        guard ReviewPolicy().shouldAsk(history, version: version, day: day, context: context) else { return false }
+        history.recordPrompt(version: version, day: day)
+        local.review = history
+        services.localState.save(local)
+        lastWinAt = nil
+        return true
     }
 
     // MARK: Run
