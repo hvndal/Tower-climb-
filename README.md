@@ -1,11 +1,67 @@
-<div align="center">
+# Factum
 
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
+An iPhone and Apple Watch app that tells you which real-world feat your walk, run or climb matched.
 
-  <h1>Built with AI Studio</h2>
+## Run it
 
-  <p>The fastest path from prompt to production with Gemini.</p>
+Needs Xcode 27.
 
-  <a href="https://aistudio.google.com/apps">Start building</a>
+```
+brew install xcodegen
+python3 scripts/build_strings.py && xcodegen generate
+open Factum.xcodeproj
+```
 
-</div>
+Choose the **Factum** scheme and press Run. In the simulator, add the launch argument `-factum.demo` to get sample Health data. If the build reports a missing Metal toolchain: `xcodebuild -downloadComponent MetalToolchain`.
+
+## Your to-do list
+
+Things only you can do. Tick them as you go.
+
+### Try it
+- [ ] Run it in the simulator, then on a real iPhone and Apple Watch.
+- [ ] On a device, pick your team under Signing & Capabilities for every app and widget target.
+- [ ] Walk or run outside with GPS on, screen locked, and compare the distance with another tracker.
+- [ ] Buy each plan with the local StoreKit file (`Config/Factum.storekit`), then in sandbox.
+
+### Accounts and names
+- [ ] Join the Apple Developer Program and sign the Paid Apps Agreement, with bank and tax details.
+- [ ] Apply to the App Store Small Business Program.
+- [ ] Check the name "Factum" for trademark clashes.
+- [ ] Choose your bundle ID if `app.factum` is taken. It is also used in the App Group (`group.app.factum.shared`) and product IDs.
+
+### App Store Connect
+- [ ] Create the app, then put its App ID in the code so the Rate button shows.
+- [ ] Create the subscriptions: `app.factum.pro.monthly`, `app.factum.pro.sixmonths`, `app.factum.pro.yearly` (7-day trial on yearly).
+- [ ] Set country prices from `PRICING.csv`.
+- [ ] Publish a privacy policy and a support page, and add both links. In code, set `ProLegalLinks.privacyPolicy`.
+- [ ] Fill in the App Privacy answers and the age rating. The ASO playbook gives 12 January 2027 as the age-rating deadline.
+- [ ] Declare your EU trader status.
+- [ ] Leave China mainland unticked for now (it needs an ICP filing).
+
+### Legal and photos
+- [ ] Check the licence or permission for every photo (`Content/PHOTO-LIST.md`).
+- [ ] The elephant cutout is an Adobe Stock asset whose licence bans standalone distribution, and this repository is public. Remove or replace it, or make the repository private.
+- [ ] Get `Content/needs-legal-review.json` reviewed.
+- [ ] Check `Content/CONTENT-GAPS.md` for facts still to confirm.
+- [ ] Finish the retouch of the teal runner photo.
+- [ ] Check TikTok and Meta rules before posting share images with the watermark as ads.
+
+### Languages
+- [ ] The app is English only for now. Translations are still to be written.
+- [ ] Have a native speaker check each language before it ships.
+
+### Growth
+- [ ] Check keywords in an ASO tool (Astro, AppTweak, AppFollow or Appfigures).
+- [ ] Record screenshots from the finished app.
+- [ ] Set up In-App Events, Custom Product Pages and promoted purchases.
+- [ ] Set up subscription retention messages.
+- [ ] Prepare iPhone Duo screenshots (the ASO playbook gives April 2027).
+- [ ] Before spending on Apple Ads, set up install tracking (AdServices).
+- [ ] Review keyword ranks every 3 to 4 weeks.
+
+## More
+
+- `PLAN.md`: what is being built and what is left.
+- `ARCHITECTURE.md`: how the code is organised.
+- `brief/`: the original prompts, data and designs.
