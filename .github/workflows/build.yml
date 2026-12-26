@@ -23,16 +23,6 @@ jobs:
           xcodebuild -version
           swift --version
 
-      # A simulator booting for the first time on a runner stays busy for minutes, and a UI test that
-      # launches the app meanwhile runs into XCTest's 60 second launch timeout. Start it now so it
-      # settles while the builds run.
-      - name: Boot the simulator
-        id: simulator
-        run: |
-          UDID=$(python3 scripts/ci.py simulator "iPhone 17")
-          echo "udid=$UDID" >> "$GITHUB_OUTPUT"
-          xcrun simctl boot "$UDID"
-
       - name: Install XcodeGen
         run: brew install xcodegen
 
@@ -86,6 +76,19 @@ jobs:
           tail -n 40 build/logs/package-tests.log
           exit $status
 
+      # A simulator booting for the first time on a runner stays busy for minutes, and a UI test that
+      # launches the app meanwhile runs into XCTest's 60 second launch timeout. So boot it and wait
+      # until the boot is over, then let it settle while the tests build. Not earlier: booting beside
+      # the app builds made them four times slower.
+      - name: Boot the simulator
+        id: simulator
+        if: ${{ !cancelled() && steps.generate.outcome == 'success' }}
+        run: |
+          UDID=$(python3 scripts/ci.py simulator "iPhone 17")
+          echo "udid=$UDID" >> "$GITHUB_OUTPUT"
+          xcrun simctl bootstatus "$UDID" -b > build/logs/simulator.log 2>&1
+          tail -n 5 build/logs/simulator.log
+
       - name: Build app and UI tests
         id: build_tests
         if: ${{ !cancelled() && steps.generate.outcome == 'success' }}
@@ -102,7 +105,6 @@ jobs:
         if: ${{ !cancelled() && steps.build_tests.outcome == 'success' }}
         run: |
           status=0
-          xcrun simctl bootstatus "${{ steps.simulator.outputs.udid }}" -b > build/logs/simulator.log 2>&1
           xcodebuild test-without-building -project Factum.xcodeproj -scheme Factum \
             -destination "platform=iOS Simulator,id=${{ steps.simulator.outputs.udid }}" \
             -parallel-testing-enabled NO \
