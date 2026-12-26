@@ -47,8 +47,8 @@ Things only you can do. Tick them as you go.
 - [ ] Check TikTok and Meta rules before posting share images with the watermark as ads.
 
 ### Languages
-- [ ] The app is English only for now. Translations are still to be written.
-- [ ] Have a native speaker check each language before it ships.
+- [ ] Translations are in for every language. None has had a native speaker yet; start with `Localization/NATIVE-REVIEW-NOTES.md`.
+- [ ] Decide on units: most translated fact sentences still use miles and feet.
 
 ### Growth
 - [ ] Check keywords in an ASO tool (Astro, AppTweak, AppFollow or Appfigures).
