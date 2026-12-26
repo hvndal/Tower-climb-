@@ -1,0 +1,9 @@
+{
+ "onboarding.welcome.headline": "Сегодня вы сделали кое-что крутое.\nУзнайте что.",
+ "onboarding.welcome.highlight": "Узнайте что.",
+ "onboarding.welcome.connect": "Подключить «Здоровье»",
+ "onboarding.welcome.notnow": "Не сейчас",
+ "onboarding.connect.failed": "«Здоровье» не открылось. Попробуйте ещё раз.",
+ "onboarding.notifications.body": "Не больше одного уведомления в день, вечером и только если вы двигались. Без цифр на экране блокировки.",
+ "onboarding.continue": "Продолжить"
+}

@@ -1,0 +1,74 @@
+{
+ "paywall.headline": "Repere mai mari cu Factum Pro.",
+ "paywall.feature.history": "Toată Colecția, nu doar 30 de zile",
+ "paywall.feature.feats": "Rezumatul lunii tale",
+ "paywall.feature.target": "Alegi reperul spre care alergi",
+ "paywall.feature.spoken": "Anunțuri vocale în timp ce alergi",
+ "paywall.feature.watch": "Aplicația completă Apple Watch și complicații",
+ "paywall.feature.widgets": "Toate widgeturile",
+ "paywall.feature.share": "Mai multe stiluri pentru imagini",
+ "paywall.free": "Azi, Săptămâna ta, alergările live și ultimele 30 de zile rămân gratuite.",
+ "paywall.plan.monthly": "Lunar",
+ "paywall.plan.sixmonths": "6 luni",
+ "paywall.plan.yearly": "Anual",
+ "paywall.bestvalue": "Cel mai bun preț",
+ "paywall.price.monthly": "%@ pe lună",
+ "paywall.price.sixmonths": "%@ la 6 luni",
+ "paywall.price.yearly": "%@ pe an",
+ "paywall.permonth": "%@ pe lună",
+ "paywall.saving": "Cu %@ sub planul lunar",
+ "paywall.trial.days": {
+  "plural": {
+   "one": "%lld zi gratuită",
+   "few": "%lld zile gratuite",
+   "other": "%lld de zile gratuite"
+  }
+ },
+ "paywall.cta.trial": "Începe proba gratuită",
+ "paywall.cta.subscribe": "Abonează-te",
+ "paywall.terms.monthly": "%@ pe lună. Se reînnoiește lunar până anulezi.",
+ "paywall.terms.sixmonths": "%@ la 6 luni. Se reînnoiește până anulezi.",
+ "paywall.terms.yearly": "%@ pe an. Se reînnoiește anual până anulezi.",
+ "paywall.terms.monthly.trial": {
+  "plural": {
+   "one": "%1$lld zi gratuită, apoi %2$@ pe lună. Se reînnoiește lunar până anulezi.",
+   "few": "%1$lld zile gratuite, apoi %2$@ pe lună. Se reînnoiește lunar până anulezi.",
+   "other": "%1$lld de zile gratuite, apoi %2$@ pe lună. Se reînnoiește lunar până anulezi."
+  }
+ },
+ "paywall.terms.sixmonths.trial": {
+  "plural": {
+   "one": "%1$lld zi gratuită, apoi %2$@ la 6 luni. Se reînnoiește până anulezi.",
+   "few": "%1$lld zile gratuite, apoi %2$@ la 6 luni. Se reînnoiește până anulezi.",
+   "other": "%1$lld de zile gratuite, apoi %2$@ la 6 luni. Se reînnoiește până anulezi."
+  }
+ },
+ "paywall.terms.yearly.trial": {
+  "plural": {
+   "one": "%1$lld zi gratuită, apoi %2$@ pe an. Se reînnoiește anual până anulezi.",
+   "few": "%1$lld zile gratuite, apoi %2$@ pe an. Se reînnoiește anual până anulezi.",
+   "other": "%1$lld de zile gratuite, apoi %2$@ pe an. Se reînnoiește anual până anulezi."
+  }
+ },
+ "paywall.reminder": {
+  "plural": {
+   "one": "Îți reamintim cu %lld zi înainte să se termine proba.",
+   "few": "Îți reamintim cu %lld zile înainte să se termine proba.",
+   "other": "Îți reamintim cu %lld de zile înainte să se termine proba."
+  }
+ },
+ "paywall.payment": "Plata prin Contul Apple. Anulează din Configurări cu cel puțin o zi înainte de reînnoire.",
+ "paywall.keep": "Dacă Pro se încheie, nimic nu se șterge.",
+ "paywall.restore": "Restaurează achizițiile",
+ "paywall.terms.link": "Termeni de utilizare",
+ "paywall.privacy.link": "Intimitate",
+ "paywall.manage": "Gestionează abonamentul",
+ "paywall.active": "Ai Factum Pro.",
+ "paywall.unavailable": "App Store nu răspunde, deci nu avem prețuri de arătat. Încearcă din nou când ești online.",
+ "paywall.retry": "Încearcă din nou",
+ "paywall.pending": "Se așteaptă aprobarea. Pro pornește singur după ce e aprobat.",
+ "paywall.failed": "Achiziția nu a reușit. Încearcă din nou.",
+ "paywall.restore.done": "Factum Pro s-a întors.",
+ "paywall.restore.none": "Niciun abonament de restaurat în acest Cont Apple.",
+ "paywall.restore.failed": "App Store nu a putut fi contactat. Încearcă mai târziu."
+}

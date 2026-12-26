@@ -1,0 +1,118 @@
+{
+ "share.action.share": "பகிர்",
+ "share.action.shareAll": "எல்லாம் பகிர்",
+ "share.action.photo": "என் படம்",
+ "share.action.save": "சேமி",
+ "share.action.edit": "திருத்து",
+ "share.button.card": "இந்த அட்டையைப் பகிர்",
+ "share.all.save": "அனைத்தையும் Photos-இல் சேமி",
+ "share.cancel": "ரத்து",
+ "share.ok": "சரி",
+ "share.save.done": {
+  "plural": {
+   "one": "Photos-இல் சேமிக்கப்பட்டது",
+   "other": "%lld படங்கள் Photos-இல் சேமிக்கப்பட்டன"
+  }
+ },
+ "share.save.denied.title": "Factum-ஆல் Photos-இல் சேர்க்க முடியவில்லை",
+ "share.save.denied.message": "படங்களைச் சேமிக்க, அமைப்புகளில் Factum படங்களைச் சேர்க்க அனுமதியுங்கள்.",
+ "share.save.openSettings": "அமைப்புகளைத் திற",
+ "share.save.failed": "படத்தைச் சேமிக்க முடியவில்லை.",
+ "share.error.render": "படத்தை உருவாக்க முடியவில்லை.",
+ "share.edit.title": "உங்கள் அட்டை",
+ "share.edit.format": "வடிவம்",
+ "share.format.story": "ஸ்டோரி",
+ "share.format.post": "பதிவு",
+ "share.format.sticker": "என் படம்",
+ "share.edit.name": "என் பெயரைக் காட்டு",
+ "share.edit.flights": "தளங்களைக் காட்டு",
+ "share.edit.date": "தேதியைக் காட்டு",
+ "share.edit.mark": "Factum முத்திரை",
+ "share.edit.done": "முடிந்தது",
+ "share.mark.hide": "Factum முத்திரை, தெரிகிறது. மறைக்க இருமுறை தட்டவும்.",
+ "share.mark.show": "Factum முத்திரை, மறைந்துள்ளது. காட்ட இருமுறை தட்டவும்.",
+ "share.photo.title": "என் படம்",
+ "share.photo.change": "படத்தை மாற்று",
+ "share.photo.hint": "ஸ்டிக்கரை இழுக்கலாம், அளவு மாற்றலாம், திருப்பலாம்.",
+ "share.photo.failed": "அந்தப் படத்தைத் திறக்க முடியவில்லை.",
+ "share.photo.sticker": "ஸ்டிக்கர்",
+ "share.photo.move.up": "மேலே நகர்த்து",
+ "share.photo.move.down": "கீழே நகர்த்து",
+ "share.photo.move.left": "இடப்புறம் நகர்த்து",
+ "share.photo.move.right": "வலப்புறம் நகர்த்து",
+ "share.photo.turn.left": "இடப்புறம் திருப்பு",
+ "share.photo.turn.right": "வலப்புறம் திருப்பு",
+ "share.image.example": "எடுத்துக்காட்டு நாள்",
+ "share.image.number.today": "இன்று நான் %@ நகர்ந்தேன்.",
+ "share.image.number.week": "இந்த வாரம் நான் %@ நகர்ந்தேன்.",
+ "share.image.number.month": "இந்த மாதம் நான் %@ நகர்ந்தேன்.",
+ "share.image.number.past": "நான் %@ நகர்ந்தேன்.",
+ "share.image.number.detail.foot": "கால்நடையாக",
+ "share.image.number.detail.wheelchair": "என் சக்கர நாற்காலியில்",
+ "share.image.foot.today": "இன்று கால்நடையாக %@",
+ "share.image.pushed.today": "இன்று சக்கர நாற்காலியில் %@",
+ "share.image.foot.soFar": "இன்று இதுவரை கால்நடையாக %@",
+ "share.image.pushed.soFar": "இன்று இதுவரை சக்கர நாற்காலியில் %@",
+ "share.image.foot.week": "இந்த வாரம் கால்நடையாக %@",
+ "share.image.pushed.week": "இந்த வாரம் சக்கர நாற்காலியில் %@",
+ "share.image.foot.month": "இந்த மாதம் கால்நடையாக %@",
+ "share.image.pushed.month": "இந்த மாதம் சக்கர நாற்காலியில் %@",
+ "share.image.foot.past": "கால்நடையாக %@",
+ "share.image.pushed.past": "சக்கர நாற்காலியில் %@",
+ "share.image.flights.today": {
+  "plural": {
+   "one": "இன்று %lld மாடிப்படித் தளம்",
+   "other": "இன்று %lld மாடிப்படித் தளங்கள்"
+  }
+ },
+ "share.image.flights.week": {
+  "plural": {
+   "one": "இந்த வாரம் %lld மாடிப்படித் தளம்",
+   "other": "இந்த வாரம் %lld மாடிப்படித் தளங்கள்"
+  }
+ },
+ "share.image.flights.month": {
+  "plural": {
+   "one": "இந்த மாதம் %lld மாடிப்படித் தளம்",
+   "other": "இந்த மாதம் %lld மாடிப்படித் தளங்கள்"
+  }
+ },
+ "share.image.flights.past": {
+  "plural": {
+   "one": "%lld மாடிப்படித் தளம்",
+   "other": "%lld மாடிப்படித் தளங்கள்"
+  }
+ },
+ "share.image.bestDay.one": "%@ தான் பெரும் பங்கு வகித்தது.",
+ "share.image.bestDay.two": "%1$@, %2$@ ஆகியவையே பெரும் பங்கு வகித்தன.",
+ "share.image.bestDay.detail.foot": "என் சிறந்த நாளில் கால்நடையாக %@",
+ "share.image.bestDay.detail.wheelchair": "என் சிறந்த நாளில் சக்கர நாற்காலியில் %@",
+ "share.image.about": "சுமார் %@",
+ "share.image.start": "தொடக்கம்",
+ "share.image.stat.onFoot": "கால்நடையாக",
+ "share.image.stat.pushed": "நாற்காலியில்",
+ "share.image.stat.bestDay": "சிறந்த நாள்",
+ "share.image.stat.flights": {
+  "plural": {
+   "one": "தளம்",
+   "other": "தளங்கள்"
+  }
+ },
+ "share.image.stat.steps": {
+  "plural": {
+   "one": "அடி",
+   "other": "அடிகள்"
+  }
+ },
+ "share.image.stat.pushes": {
+  "plural": {
+   "one": "தள்ளு",
+   "other": "தள்ளுகள்"
+  }
+ },
+ "share.edit.style": "பாணி",
+ "share.style.classic": "கிளாசிக்",
+ "share.style.plain": "எளிய",
+ "share.style.lime": "எலுமிச்சை",
+ "share.style.pro": "எளிய, எலுமிச்சை பாணிகள் Factum Pro-வில் உள்ளன."
+}

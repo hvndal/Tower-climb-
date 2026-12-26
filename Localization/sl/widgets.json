@@ -1,0 +1,25 @@
+{
+ "widget.today.name": "Danes",
+ "widget.today.description": "Kaj se nabere v tvojem dnevu.",
+ "widget.today.empty": "Odpri Factum in poglej svoj dan.",
+ "widget.today.empty.short": "Odpri Factum",
+ "widget.today.distance": "%@ danes",
+ "widget.today.under": "danes",
+ "widget.today.ready": "Tvoj dan je pripravljen.",
+ "widget.example": "Vzorčni dan",
+ "widget.locked": "Ta pripomoček je del Factum Pro.",
+ "widget.locked.short": "Factum Pro",
+ "widget.live.run": "Tek",
+ "widget.live.walk": "Hoja",
+ "widget.live.paused": "Na premoru",
+ "widget.live.togo": "%1$@ do cilja: %2$@",
+ "widget.live.next": "Sledi: %1$@, %2$@",
+ "widget.live.passed": {
+  "plural": {
+   "one": "%lld dosežek mimo",
+   "two": "%lld dosežka mimo",
+   "few": "%lld dosežki mimo",
+   "other": "%lld dosežkov mimo"
+  }
+ }
+}

@@ -1,0 +1,757 @@
+{
+ "sloth_day": {
+  "multiple": {
+   "you": {
+    "plural": {
+     "one": "Tvůj den vydal za {n} den lenochoda.",
+     "few": "Tvůj den vydal za {n} dny lenochoda.",
+     "other": "Tvůj den vydal za {n} dní lenochoda."
+    }
+   },
+   "me": {
+    "plural": {
+     "one": "Můj den vydal za {n} den lenochoda.",
+     "few": "Můj den vydal za {n} dny lenochoda.",
+     "other": "Můj den vydal za {n} dní lenochoda."
+    }
+   }
+  },
+  "detail": "Lenochod hřivnatý v Brazílii, za 24 hodin. Vůbec nespěchá."
+ },
+ "red_kangaroo_leap": {
+  "multiple": {
+   "you": "To je {n}krát skok klokana rudého.",
+   "me": "To je {n}krát skok klokana rudého."
+  },
+  "detail": "Velký klokan rudý přeskočí 26 stop najednou."
+ },
+ "blue_whale_swim": {
+  "multiple": {
+   "you": "Máš za sebou vplav {n}krát délku nejdelší kdy změřené velryby obrovské.",
+   "me": "Mám za sebou vplav {n}krát délku nejdelší kdy změřené velryby obrovské."
+  },
+  "detail": "Nejdelší, jakého vědci změřili. Většina je kratší."
+ },
+ "little_mermaid_stack": {
+  "multiple": {
+   "you": {
+    "plural": {
+     "one": "Máš za sebou výšku {n} Malé mořské víly.",
+     "few": "Máš za sebou výšku {n} Malých mořských víl postavených na sobě.",
+     "many": "Máš za sebou výšku {n} Malých mořských víl postavených na sobě.",
+     "other": "Máš za sebou výšku {n} Malých mořských víl postavených na sobě."
+    }
+   },
+   "me": {
+    "plural": {
+     "one": "Mám za sebou výšku {n} Malé mořské víly.",
+     "few": "Mám za sebou výšku {n} Malých mořských víl postavených na sobě.",
+     "many": "Mám za sebou výšku {n} Malých mořských víl postavených na sobě.",
+     "other": "Mám za sebou výšku {n} Malých mořských víl postavených na sobě."
+    }
+   }
+  },
+  "detail": "Lidé kvůli ní cestují přes oceány a pak hledají, kde je zbytek."
+ },
+ "venetian_gondola_length": {
+  "multiple": {
+   "you": {
+    "plural": {
+     "one": "To je délka {n} benátské gondoly.",
+     "few": "To je délka {n} benátských gondol zaparkovaných jedna za druhou.",
+     "many": "To je délka {n} benátských gondol zaparkovaných jedna za druhou.",
+     "other": "To je délka {n} benátských gondol zaparkovaných jedna za druhou."
+    }
+   },
+   "me": {
+    "plural": {
+     "one": "To je délka {n} benátské gondoly.",
+     "few": "To je délka {n} benátských gondol zaparkovaných jedna za druhou.",
+     "many": "To je délka {n} benátských gondol zaparkovaných jedna za druhou.",
+     "other": "To je délka {n} benátských gondol zaparkovaných jedna za druhou."
+    }
+   }
+  },
+  "detail": "Každá je z asi 280 kusů dřeva. Ta tvoje byla bez zpěvu."
+ },
+ "snail_race_course": {
+  "multiple": {
+   "you": {
+    "plural": {
+     "one": "To je asi {n} trať mistrovství světa v závodech hlemýžďů.",
+     "few": "To jsou asi {n} tratě mistrovství světa v závodech hlemýžďů.",
+     "other": "To je asi {n} tratí mistrovství světa v závodech hlemýžďů."
+    }
+   },
+   "me": {
+    "plural": {
+     "one": "To je asi {n} trať mistrovství světa v závodech hlemýžďů.",
+     "few": "To jsou asi {n} tratě mistrovství světa v závodech hlemýžďů.",
+     "other": "To je asi {n} tratí mistrovství světa v závodech hlemýžďů."
+    }
+   }
+  },
+  "detail": "Měří 13 palců. Rekord jsou dvě minuty. Ani salát nebyl potřeba."
+ },
+ "garden_snail_day": {
+  "multiple": {
+   "you": {
+    "plural": {
+     "one": "To je {n} velký výlet hlemýždě.",
+     "few": "To jsou {n} velké výlety hlemýždě.",
+     "other": "To je {n} velkých výletů hlemýždě."
+    }
+   },
+   "me": {
+    "plural": {
+     "one": "To je {n} velký výlet hlemýždě.",
+     "few": "To jsou {n} velké výlety hlemýždě.",
+     "other": "To je {n} velkých výletů hlemýždě."
+    }
+   }
+  },
+  "detail": "Hlemýždi cestují v konvoji a dělí se o sliz. Věříme, že ty ne."
+ },
+ "poronkusema": {
+  "exact": {
+   "you": "Máš za sebou jedno poronkusema: vzdálenost, kterou sob ujde mezi dvěma čůracími pauzami.",
+   "me": "Mám za sebou jedno poronkusema: vzdálenost, kterou sob ujde mezi dvěma čůracími pauzami."
+  },
+  "almost": {
+   "you": "Skoro máš za sebou jedno poronkusema: vzdálenost mezi dvěma čůracími pauzami soba.",
+   "me": "Skoro mám za sebou jedno poronkusema: vzdálenost mezi dvěma čůracími pauzami soba."
+  },
+  "multiple": {
+   "you": "Máš za sebou {n}krát poronkusema. Jedno je vzdálenost mezi dvěma čůracími pauzami soba.",
+   "me": "Mám za sebou {n}krát poronkusema. Jedno je vzdálenost mezi dvěma čůracími pauzami soba."
+  },
+  "almost_multiple": {
+   "you": "Máš za sebou skoro {n}krát poronkusema, sobí vzdálenost mezi čůracími pauzami.",
+   "me": "Mám za sebou skoro {n}krát poronkusema, sobí vzdálenost mezi čůracími pauzami."
+  },
+  "more": {
+   "you": "Máš za sebou jedno poronkusema, sobí vzdálenost mezi pauzami, a ještě kousek.",
+   "me": "Mám za sebou jedno poronkusema, sobí vzdálenost mezi pauzami, a ještě kousek."
+  },
+  "more_multiple": {
+   "you": "Máš za sebou víc než {n}krát poronkusema, sobí vzdálenost mezi pauzami.",
+   "me": "Mám za sebou víc než {n}krát poronkusema, sobí vzdálenost mezi pauzami."
+  },
+  "detail": "Skutečná stará finská míra: nanejvýš asi 4,7 míle, v hlubokém sněhu méně. Žádný sob nebyl kvůli aplikaci dotazován."
+ },
+ "avesta_dala_horse": {
+  "exact": {
+   "you": "Máš za sebou výšku největšího dalarnského koníka na světě.",
+   "me": "Mám za sebou výšku největšího dalarnského koníka na světě."
+  },
+  "almost": {
+   "you": "Skoro máš za sebou výšku největšího dalarnského koníka na světě.",
+   "me": "Skoro mám za sebou výšku největšího dalarnského koníka na světě."
+  },
+  "multiple": {
+   "you": {
+    "plural": {
+     "one": "Máš za sebou výšku {n} obřího dalarnského koníka.",
+     "few": "Máš za sebou výšku {n} obřích dalarnských koníků postavených na sobě.",
+     "many": "Máš za sebou výšku {n} obřích dalarnských koníků postavených na sobě.",
+     "other": "Máš za sebou výšku {n} obřích dalarnských koníků postavených na sobě."
+    }
+   },
+   "me": {
+    "plural": {
+     "one": "Mám za sebou výšku {n} obřího dalarnského koníka.",
+     "few": "Mám za sebou výšku {n} obřích dalarnských koníků postavených na sobě.",
+     "many": "Mám za sebou výšku {n} obřích dalarnských koníků postavených na sobě.",
+     "other": "Mám za sebou výšku {n} obřích dalarnských koníků postavených na sobě."
+    }
+   }
+  },
+  "almost_multiple": {
+   "you": {
+    "plural": {
+     "one": "Máš za sebou skoro výšku {n} obřího dalarnského koníka.",
+     "few": "Máš za sebou skoro výšku {n} obřích dalarnských koníků postavených na sobě.",
+     "many": "Máš za sebou skoro výšku {n} obřích dalarnských koníků postavených na sobě.",
+     "other": "Máš za sebou skoro výšku {n} obřích dalarnských koníků postavených na sobě."
+    }
+   },
+   "me": {
+    "plural": {
+     "one": "Mám za sebou skoro výšku {n} obřího dalarnského koníka.",
+     "few": "Mám za sebou skoro výšku {n} obřích dalarnských koníků postavených na sobě.",
+     "many": "Mám za sebou skoro výšku {n} obřích dalarnských koníků postavených na sobě.",
+     "other": "Mám za sebou skoro výšku {n} obřích dalarnských koníků postavených na sobě."
+    }
+   }
+  },
+  "more": {
+   "you": "Máš za sebou výšku největšího dalarnského koníka na světě a ještě kousek.",
+   "me": "Mám za sebou výšku největšího dalarnského koníka na světě a ještě kousek."
+  },
+  "more_multiple": {
+   "you": {
+    "plural": {
+     "one": "Máš za sebou víc než výšku {n} obřího dalarnského koníka.",
+     "few": "Máš za sebou víc než výšku {n} obřích dalarnských koníků postavených na sobě.",
+     "many": "Máš za sebou víc než výšku {n} obřích dalarnských koníků postavených na sobě.",
+     "other": "Máš za sebou víc než výšku {n} obřích dalarnských koníků postavených na sobě."
+    }
+   },
+   "me": {
+    "plural": {
+     "one": "Mám za sebou víc než výšku {n} obřího dalarnského koníka.",
+     "few": "Mám za sebou víc než výšku {n} obřích dalarnských koníků postavených na sobě.",
+     "many": "Mám za sebou víc než výšku {n} obřích dalarnských koníků postavených na sobě.",
+     "other": "Mám za sebou víc než výšku {n} obřích dalarnských koníků postavených na sobě."
+    }
+   }
+  },
+  "about": {
+   "you": "Máš za sebou zhruba výšku největšího dalarnského koníka na světě.",
+   "me": "Mám za sebou zhruba výšku největšího dalarnského koníka na světě."
+  },
+  "detail": "Vysoký 43 stop a váží asi 74 tun, hlavně z betonu. Ne ten, co prodávají na letišti."
+ },
+ "neapolitan_pizzas": {
+  "multiple": {
+   "you": {
+    "plural": {
+     "one": "To je asi {n} neapolská pizza vedle sebe.",
+     "few": "To jsou asi {n} neapolské pizzy vedle sebe.",
+     "other": "To je asi {n} neapolských pizz vedle sebe."
+    }
+   },
+   "me": {
+    "plural": {
+     "one": "To je asi {n} neapolská pizza vedle sebe.",
+     "few": "To jsou asi {n} neapolské pizzy vedle sebe.",
+     "other": "To je asi {n} neapolských pizz vedle sebe."
+    }
+   }
+  },
+  "detail": "Každá má asi 14 palců, to je největší rozměr povolený pravidly. Extra velkou pravidla neznají."
+ },
+ "shortest_legal_bananas": {
+  "multiple": {
+   "you": {
+    "plural": {
+     "one": "To je asi {n} nejkratší banán podle evropských pravidel za sebou.",
+     "few": "To jsou asi {n} nejkratší banány podle evropských pravidel za sebou.",
+     "other": "To je asi {n} nejkratších banánů podle evropských pravidel za sebou."
+    }
+   },
+   "me": {
+    "plural": {
+     "one": "To je asi {n} nejkratší banán podle evropských pravidel za sebou.",
+     "few": "To jsou asi {n} nejkratší banány podle evropských pravidel za sebou.",
+     "other": "To je asi {n} nejkratších banánů podle evropských pravidel za sebou."
+    }
+   }
+  },
+  "detail": "Každý měří 5,5 palce. Ano, pro banány existují pravidla."
+ },
+ "spaghetti_end_to_end": {
+  "multiple": {
+   "you": {
+    "plural": {
+     "one": "To je asi {n} suchá špageta za sebou.",
+     "few": "To jsou asi {n} suché špagety za sebou.",
+     "other": "To je asi {n} suchých špaget za sebou."
+    }
+   },
+   "me": {
+    "plural": {
+     "one": "To je asi {n} suchá špageta za sebou.",
+     "few": "To jsou asi {n} suché špagety za sebou.",
+     "other": "To je asi {n} suchých špaget za sebou."
+    }
+   }
+  },
+  "detail": "Každá má 10 palců a žádná se nezlomila napůl. Nejsme barbaři."
+ },
+ "dna_in_one_cell": {
+  "multiple": {
+   "you": {
+    "plural": {
+     "one": "To je délka rozvinuté DNA z {n} buňky.",
+     "few": "To je délka rozvinuté DNA z {n} buněk.",
+     "other": "To je délka rozvinuté DNA z {n} buněk."
+    }
+   },
+   "me": {
+    "plural": {
+     "one": "To je délka rozvinuté DNA z {n} buňky.",
+     "few": "To je délka rozvinuté DNA z {n} buněk.",
+     "other": "To je délka rozvinuté DNA z {n} buněk."
+    }
+   }
+  },
+  "detail": "Asi 6,5 stopy na buňku, a buněk máš biliony. Žádný spěch."
+ },
+ "light_microsecond": {
+  "multiple": {
+   "you": {
+    "plural": {
+     "one": "Světlo by na to potřebovalo asi {n} miliontinu sekundy.",
+     "few": "Světlo by na to potřebovalo asi {n} miliontiny sekundy.",
+     "other": "Světlo by na to potřebovalo asi {n} miliontin sekundy."
+    }
+   },
+   "me": {
+    "plural": {
+     "one": "Světlo by na to potřebovalo asi {n} miliontinu sekundy.",
+     "few": "Světlo by na to potřebovalo asi {n} miliontiny sekundy.",
+     "other": "Světlo by na to potřebovalo asi {n} miliontin sekundy."
+    }
+   }
+  },
+  "detail": "Je fér dodat, že světlo se nikdy nezastaví, aby si pohladilo psa."
+ },
+ "sound_one_second": {
+  "multiple": {
+   "you": {
+    "plural": {
+     "one": "Zvuk by na to potřeboval asi {n} sekundu.",
+     "few": "Zvuk by na to potřeboval asi {n} sekundy.",
+     "other": "Zvuk by na to potřeboval asi {n} sekund."
+    }
+   },
+   "me": {
+    "plural": {
+     "one": "Zvuk by na to potřeboval asi {n} sekundu.",
+     "few": "Zvuk by na to potřeboval asi {n} sekundy.",
+     "other": "Zvuk by na to potřeboval asi {n} sekund."
+    }
+   }
+  },
+  "detail": "Zvuk je rychlejší. S tebou je ale lepší společnost."
+ },
+ "earth_spin_one_second": {
+  "multiple": {
+   "you": {
+    "plural": {
+     "one": "Na rovníku se Země o tolik otočí asi za {n} sekundu.",
+     "few": "Na rovníku se Země o tolik otočí asi za {n} sekundy.",
+     "other": "Na rovníku se Země o tolik otočí asi za {n} sekund."
+    }
+   },
+   "me": {
+    "plural": {
+     "one": "Na rovníku se Země o tolik otočí asi za {n} sekundu.",
+     "few": "Na rovníku se Země o tolik otočí asi za {n} sekundy.",
+     "other": "Na rovníku se Země o tolik otočí asi za {n} sekund."
+    }
+   }
+  },
+  "detail": "Trénuje to už 4,5 miliardy let."
+ },
+ "iss_one_second": {
+  "exact": {
+   "you": "Máš za sebou tolik, kolik vesmírná stanice uletí za jednu sekundu.",
+   "me": "Mám za sebou tolik, kolik vesmírná stanice uletí za jednu sekundu."
+  },
+  "almost": {
+   "you": "Skoro máš za sebou tolik, kolik vesmírná stanice uletí za jednu sekundu.",
+   "me": "Skoro mám za sebou tolik, kolik vesmírná stanice uletí za jednu sekundu."
+  },
+  "more": {
+   "you": "Máš za sebou tolik, kolik vesmírná stanice uletí za sekundu, a ještě kousek.",
+   "me": "Mám za sebou tolik, kolik vesmírná stanice uletí za sekundu, a ještě kousek."
+  },
+  "multiple": {
+   "you": {
+    "plural": {
+     "one": "To je asi {n} sekunda na palubě vesmírné stanice.",
+     "few": "To jsou asi {n} sekundy na palubě vesmírné stanice.",
+     "other": "To je asi {n} sekund na palubě vesmírné stanice."
+    }
+   },
+   "me": {
+    "plural": {
+     "one": "To je asi {n} sekunda na palubě vesmírné stanice.",
+     "few": "To jsou asi {n} sekundy na palubě vesmírné stanice.",
+     "other": "To je asi {n} sekund na palubě vesmírné stanice."
+    }
+   }
+  },
+  "detail": "Rychlost stanice se s výškou trochu mění."
+ },
+ "space_karman_line": {
+  "exact": {
+   "you": "Kolmo vzhůru by to bylo až do vesmíru.",
+   "me": "Kolmo vzhůru by to bylo až do vesmíru."
+  },
+  "almost": {
+   "you": "Kolmo vzhůru by to bylo skoro až do vesmíru.",
+   "me": "Kolmo vzhůru by to bylo skoro až do vesmíru."
+  },
+  "detail": "Podle běžné definice začíná vesmír 62 mil nad zemí. Pro spoustu lidí je dál k moři."
+ },
+ "jet_cruise_altitude": {
+  "exact": {
+   "you": "Kolmo vzhůru by to bylo až tam, kde létají dopravní letadla.",
+   "me": "Kolmo vzhůru by to bylo až tam, kde létají dopravní letadla."
+  },
+  "almost": {
+   "you": "Kolmo vzhůru by to bylo skoro až tam, kde létají dopravní letadla.",
+   "me": "Kolmo vzhůru by to bylo skoro až tam, kde létají dopravní letadla."
+  },
+  "detail": "Zhruba tam, kde se rozváží občerstvení."
+ },
+ "weather_balloon_peak": {
+  "exact": {
+   "you": "Kolmo vzhůru by to bylo až tam, kde obvykle praskají meteorologické balony.",
+   "me": "Kolmo vzhůru by to bylo až tam, kde obvykle praskají meteorologické balony."
+  },
+  "almost": {
+   "you": "Kolmo vzhůru by to bylo skoro až tam, kde obvykle praskají meteorologické balony.",
+   "me": "Kolmo vzhůru by to bylo skoro až tam, kde obvykle praskají meteorologické balony."
+  },
+  "detail": "Balon je tou dobou tak široký, jak je dlouhý malý autobus. Tvoje trasa vedla do strany, což bylo rozumné."
+ },
+ "cirrus_clouds": {
+  "exact": {
+   "you": "Kolmo vzhůru by to bylo ve výšce vysokých řasovitých mraků.",
+   "me": "Kolmo vzhůru by to bylo ve výšce vysokých řasovitých mraků."
+  },
+  "almost": {
+   "you": "Kolmo vzhůru by to bylo skoro ve výšce vysokých řasovitých mraků.",
+   "me": "Kolmo vzhůru by to bylo skoro ve výšce vysokých řasovitých mraků."
+  },
+  "detail": "Cirrus je celý z ledových krystalků. Moc hezké, vezmi si svetr."
+ },
+ "noctilucent_clouds": {
+  "exact": {
+   "you": "Kolmo vzhůru by to bylo ve výšce nejvyšších mraků na Zemi.",
+   "me": "Kolmo vzhůru by to bylo ve výšce nejvyšších mraků na Zemi."
+  },
+  "almost": {
+   "you": "Kolmo vzhůru by to bylo skoro ve výšce nejvyšších mraků na Zemi.",
+   "me": "Kolmo vzhůru by to bylo skoro ve výšce nejvyšších mraků na Zemi."
+  },
+  "detail": "Ukazují se po západu slunce a hlavně v létě, jako někteří příbuzní."
+ },
+ "tropopause_equator": {
+  "exact": {
+   "you": "Kolmo vzhůru od rovníku by pod tebou zůstalo téměř všechno počasí.",
+   "me": "Kolmo vzhůru od rovníku by pode mnou zůstalo téměř všechno počasí."
+  },
+  "almost": {
+   "you": "Kolmo vzhůru od rovníku by pod tebou málem zůstalo téměř všechno počasí.",
+   "me": "Kolmo vzhůru od rovníku by pode mnou málem zůstalo téměř všechno počasí."
+  },
+  "detail": "Skoro všechno počasí se odehrává pod touhle hranicí. Deštník není povinný."
+ },
+ "iss_altitude": {
+  "exact": {
+   "you": "Kolmo vzhůru by to bylo ve výšce Mezinárodní vesmírné stanice.",
+   "me": "Kolmo vzhůru by to bylo ve výšce Mezinárodní vesmírné stanice."
+  },
+  "almost": {
+   "you": "Kolmo vzhůru by to bylo skoro ve výšce Mezinárodní vesmírné stanice.",
+   "me": "Kolmo vzhůru by to bylo skoro ve výšce Mezinárodní vesmírné stanice."
+  },
+  "detail": "V roce 2013 si tam nahoře povídal malý robot. Mezitím se odstěhoval."
+ },
+ "space_fifth": {
+  "exact": {
+   "you": "Kolmo vzhůru by to bylo v pětině cesty do vesmíru.",
+   "me": "Kolmo vzhůru by to bylo v pětině cesty do vesmíru."
+  },
+  "almost": {
+   "you": "Kolmo vzhůru by to bylo skoro v pětině cesty do vesmíru.",
+   "me": "Kolmo vzhůru by to bylo skoro v pětině cesty do vesmíru."
+  },
+  "detail": "Vesmír začíná asi 62 mil nad zemí. Blíž než většina víkendových výletů."
+ },
+ "space_three_quarters": {
+  "exact": {
+   "you": "Kolmo vzhůru by to bylo ve třech čtvrtinách cesty do vesmíru.",
+   "me": "Kolmo vzhůru by to bylo ve třech čtvrtinách cesty do vesmíru."
+  },
+  "almost": {
+   "you": "Kolmo vzhůru by to bylo skoro ve třech čtvrtinách cesty do vesmíru.",
+   "me": "Kolmo vzhůru by to bylo skoro ve třech čtvrtinách cesty do vesmíru."
+  },
+  "detail": "Vesmír začíná asi 62 mil nad zemí. Odtud je obloha skoro černá."
+ },
+ "space_tenth": {
+  "exact": {
+   "you": "Kolmo vzhůru by to bylo v desetině cesty do vesmíru.",
+   "me": "Kolmo vzhůru by to bylo v desetině cesty do vesmíru."
+  },
+  "almost": {
+   "you": "Kolmo vzhůru by to bylo skoro v desetině cesty do vesmíru.",
+   "me": "Kolmo vzhůru by to bylo skoro v desetině cesty do vesmíru."
+  },
+  "detail": "Vesmír začíná asi 62 mil nad zemí. To je blíž, než by člověk řekl."
+ },
+ "space_quarter": {
+  "exact": {
+   "you": "Kolmo vzhůru by to bylo ve čtvrtině cesty do vesmíru.",
+   "me": "Kolmo vzhůru by to bylo ve čtvrtině cesty do vesmíru."
+  },
+  "almost": {
+   "you": "Kolmo vzhůru by to bylo skoro ve čtvrtině cesty do vesmíru.",
+   "me": "Kolmo vzhůru by to bylo skoro ve čtvrtině cesty do vesmíru."
+  },
+  "detail": "Vesmír začíná asi 62 mil nad zemí. Zatím žádná zácpa."
+ },
+ "space_third": {
+  "exact": {
+   "you": "Kolmo vzhůru by to bylo ve třetině cesty do vesmíru.",
+   "me": "Kolmo vzhůru by to bylo ve třetině cesty do vesmíru."
+  },
+  "almost": {
+   "you": "Kolmo vzhůru by to bylo skoro ve třetině cesty do vesmíru.",
+   "me": "Kolmo vzhůru by to bylo skoro ve třetině cesty do vesmíru."
+  },
+  "detail": "Vesmír začíná asi 62 mil nad zemí. Ještě se dá otočit."
+ },
+ "space_half": {
+  "exact": {
+   "you": "Kolmo vzhůru by to bylo v polovině cesty do vesmíru.",
+   "me": "Kolmo vzhůru by to bylo v polovině cesty do vesmíru."
+  },
+  "almost": {
+   "you": "Kolmo vzhůru by to bylo skoro v polovině cesty do vesmíru.",
+   "me": "Kolmo vzhůru by to bylo skoro v polovině cesty do vesmíru."
+  },
+  "detail": "Vesmír začíná asi 62 mil nad zemí. Počasí i ptáci zůstali dole."
+ },
+ "highest_parachute_jump": {
+  "exact": {
+   "you": "Kolmo vzhůru by to bylo tam, odkud začal nejvyšší seskok padákem.",
+   "me": "Kolmo vzhůru by to bylo tam, odkud začal nejvyšší seskok padákem."
+  },
+  "almost": {
+   "you": "Kolmo vzhůru by to bylo skoro tam, odkud začal nejvyšší seskok padákem.",
+   "me": "Kolmo vzhůru by to bylo skoro tam, odkud začal nejvyšší seskok padákem."
+  },
+  "multiple": {
+   "you": "Kolmo vzhůru je to {n}krát výška nejvyššího seskoku padákem.",
+   "me": "Kolmo vzhůru je to {n}krát výška nejvyššího seskoku padákem."
+  },
+  "almost_multiple": {
+   "you": "Kolmo vzhůru je to skoro {n}krát výška nejvyššího seskoku padákem.",
+   "me": "Kolmo vzhůru je to skoro {n}krát výška nejvyššího seskoku padákem."
+  },
+  "more_multiple": {
+   "you": "Kolmo vzhůru je to víc než {n}krát výška nejvyššího seskoku padákem.",
+   "me": "Kolmo vzhůru je to víc než {n}krát výška nejvyššího seskoku padákem."
+  },
+  "more": {
+   "you": "Kolmo vzhůru by to bylo nad místem nejvyššího seskoku padákem.",
+   "me": "Kolmo vzhůru by to bylo nad místem nejvyššího seskoku padákem."
+  },
+  "detail": "Balonu trvalo dvě a půl hodiny, než tam vystoupal."
+ },
+ "highest_bird_flight": {
+  "exact": {
+   "you": "Kolmo vzhůru by to bylo ve výšce nejvýš zaznamenaného ptáka.",
+   "me": "Kolmo vzhůru by to bylo ve výšce nejvýš zaznamenaného ptáka."
+  },
+  "almost": {
+   "you": "Kolmo vzhůru by to bylo skoro ve výšce nejvýš zaznamenaného ptáka.",
+   "me": "Kolmo vzhůru by to bylo skoro ve výšce nejvýš zaznamenaného ptáka."
+  },
+  "multiple": {
+   "you": "Kolmo vzhůru je to {n}krát nejvyšší zaznamenaný let ptáka.",
+   "me": "Kolmo vzhůru je to {n}krát nejvyšší zaznamenaný let ptáka."
+  },
+  "almost_multiple": {
+   "you": "Kolmo vzhůru je to skoro {n}krát nejvyšší zaznamenaný let ptáka.",
+   "me": "Kolmo vzhůru je to skoro {n}krát nejvyšší zaznamenaný let ptáka."
+  },
+  "more_multiple": {
+   "you": "Kolmo vzhůru je to víc než {n}krát nejvyšší zaznamenaný let ptáka.",
+   "me": "Kolmo vzhůru je to víc než {n}krát nejvyšší zaznamenaný let ptáka."
+  },
+  "more": {
+   "you": "Kolmo vzhůru by to bylo ve výšce nejvýš zaznamenaného ptáka a ještě kousek.",
+   "me": "Kolmo vzhůru by to bylo ve výšce nejvýš zaznamenaného ptáka a ještě kousek."
+  },
+  "detail": "Sup krahujový ve výšce 37 100 stop, s velmi malou konkurencí."
+ },
+ "everest_height_as_distance": {
+  "exact": {
+   "you": "Postavená na výšku je tvoje vzdálenost stejně vysoká jako Mount Everest.",
+   "me": "Postavená na výšku je moje vzdálenost stejně vysoká jako Mount Everest."
+  },
+  "almost": {
+   "you": "Postavená na výšku je tvoje vzdálenost skoro stejně vysoká jako Mount Everest.",
+   "me": "Postavená na výšku je moje vzdálenost skoro stejně vysoká jako Mount Everest."
+  },
+  "multiple": {
+   "you": "Postavená na výšku měří tvoje vzdálenost {n}krát tolik co Mount Everest.",
+   "me": "Postavená na výšku měří moje vzdálenost {n}krát tolik co Mount Everest."
+  },
+  "almost_multiple": {
+   "you": "Postavená na výšku měří tvoje vzdálenost skoro {n}krát tolik co Mount Everest.",
+   "me": "Postavená na výšku měří moje vzdálenost skoro {n}krát tolik co Mount Everest."
+  },
+  "more_multiple": {
+   "you": "Postavená na výšku měří tvoje vzdálenost víc než {n}krát tolik co Mount Everest.",
+   "me": "Postavená na výšku měří moje vzdálenost víc než {n}krát tolik co Mount Everest."
+  },
+  "more": {
+   "you": "Postavená na výšku je tvoje vzdálenost vyšší než Mount Everest.",
+   "me": "Postavená na výšku je moje vzdálenost vyšší než Mount Everest."
+  },
+  "detail": "29 032 stop nad mořem, jak se v roce 2020 shodly Nepál a Čína."
+ },
+ "olympus_mons_height": {
+  "exact": {
+   "you": "Kolmo vzhůru na Marsu by to bylo na vrcholu jeho nejvyšší sopky.",
+   "me": "Kolmo vzhůru na Marsu by to bylo na vrcholu jeho nejvyšší sopky."
+  },
+  "almost": {
+   "you": "Kolmo vzhůru na Marsu by to bylo skoro na vrcholu jeho nejvyšší sopky.",
+   "me": "Kolmo vzhůru na Marsu by to bylo skoro na vrcholu jeho nejvyšší sopky."
+  },
+  "multiple": {
+   "you": "Kolmo vzhůru na Marsu je to {n}krát výška jeho nejvyšší sopky.",
+   "me": "Kolmo vzhůru na Marsu je to {n}krát výška jeho nejvyšší sopky."
+  },
+  "almost_multiple": {
+   "you": "Kolmo vzhůru na Marsu je to skoro {n}krát výška jeho nejvyšší sopky.",
+   "me": "Kolmo vzhůru na Marsu je to skoro {n}krát výška jeho nejvyšší sopky."
+  },
+  "more_multiple": {
+   "you": "Kolmo vzhůru na Marsu je to víc než {n}krát výška jeho nejvyšší sopky.",
+   "me": "Kolmo vzhůru na Marsu je to víc než {n}krát výška jeho nejvyšší sopky."
+  },
+  "detail": "Olympus Mons je vysoký asi jako dva a půl Everestu. Mars to s nenápadností nepřehání."
+ },
+ "sunlight_zone_depth": {
+  "exact": {
+   "you": "Kolmo dolů by to bylo na dně prosluněné vrstvy moře.",
+   "me": "Kolmo dolů by to bylo na dně prosluněné vrstvy moře."
+  },
+  "almost": {
+   "you": "Kolmo dolů by to bylo skoro na dně prosluněné vrstvy moře.",
+   "me": "Kolmo dolů by to bylo skoro na dně prosluněné vrstvy moře."
+  },
+  "multiple": {
+   "you": "Kolmo dolů je to {n}krát celá prosluněná vrstva moře.",
+   "me": "Kolmo dolů je to {n}krát celá prosluněná vrstva moře."
+  },
+  "almost_multiple": {
+   "you": "Kolmo dolů je to skoro {n}krát celá prosluněná vrstva moře.",
+   "me": "Kolmo dolů je to skoro {n}krát celá prosluněná vrstva moře."
+  },
+  "more_multiple": {
+   "you": "Kolmo dolů je to víc než {n}krát celá prosluněná vrstva moře.",
+   "me": "Kolmo dolů je to víc než {n}krát celá prosluněná vrstva moře."
+  },
+  "more": {
+   "you": "Kolmo dolů by to bylo na dně prosluněné vrstvy moře a ještě kousek.",
+   "me": "Kolmo dolů by to bylo na dně prosluněné vrstvy moře a ještě kousek."
+  },
+  "detail": "Pod 660 stopami je pro rostliny moc tma. Vezmi si knížku a baterku."
+ },
+ "deepest_whale_dive": {
+  "exact": {
+   "you": "Kolmo dolů by to bylo tak hluboko jako velrybí rekord.",
+   "me": "Kolmo dolů by to bylo tak hluboko jako velrybí rekord."
+  },
+  "almost": {
+   "you": "Kolmo dolů by to bylo skoro tak hluboko jako velrybí rekord.",
+   "me": "Kolmo dolů by to bylo skoro tak hluboko jako velrybí rekord."
+  },
+  "multiple": {
+   "you": "Kolmo dolů je to {n}krát nejhlubší zaznamenaný ponor velryby.",
+   "me": "Kolmo dolů je to {n}krát nejhlubší zaznamenaný ponor velryby."
+  },
+  "almost_multiple": {
+   "you": "Kolmo dolů je to skoro {n}krát nejhlubší zaznamenaný ponor velryby.",
+   "me": "Kolmo dolů je to skoro {n}krát nejhlubší zaznamenaný ponor velryby."
+  },
+  "more_multiple": {
+   "you": "Kolmo dolů je to víc než {n}krát nejhlubší zaznamenaný ponor velryby.",
+   "me": "Kolmo dolů je to víc než {n}krát nejhlubší zaznamenaný ponor velryby."
+  },
+  "more": {
+   "you": "Kolmo dolů by to bylo hlouběji, než se kdy potopila velryba.",
+   "me": "Kolmo dolů by to bylo hlouběji, než se kdy potopila velryba."
+  },
+  "detail": "Jeden vorvaňovec zobatý, jeden nádech, 9 816 stop. Pak se musel zase vynořit."
+ },
+ "average_ocean_depth": {
+  "exact": {
+   "you": "Kolmo dolů by to bylo na dně průměrného oceánu.",
+   "me": "Kolmo dolů by to bylo na dně průměrného oceánu."
+  },
+  "almost": {
+   "you": "Kolmo dolů by to bylo skoro na dně průměrného oceánu.",
+   "me": "Kolmo dolů by to bylo skoro na dně průměrného oceánu."
+  },
+  "multiple": {
+   "you": "Kolmo dolů je to {n}krát hloubka průměrného oceánu.",
+   "me": "Kolmo dolů je to {n}krát hloubka průměrného oceánu."
+  },
+  "almost_multiple": {
+   "you": "Kolmo dolů je to skoro {n}krát hloubka průměrného oceánu.",
+   "me": "Kolmo dolů je to skoro {n}krát hloubka průměrného oceánu."
+  },
+  "more_multiple": {
+   "you": "Kolmo dolů je to víc než {n}krát hloubka průměrného oceánu.",
+   "me": "Kolmo dolů je to víc než {n}krát hloubka průměrného oceánu."
+  },
+  "detail": "Žádný oceán samozřejmě není průměrný. Ale kdyby byl, měl by 12 080 stop."
+ },
+ "challenger_deep": {
+  "exact": {
+   "you": "Kolmo dolů by to bylo v nejhlubším místě oceánu.",
+   "me": "Kolmo dolů by to bylo v nejhlubším místě oceánu."
+  },
+  "almost": {
+   "you": "Kolmo dolů by to bylo skoro v nejhlubším místě oceánu.",
+   "me": "Kolmo dolů by to bylo skoro v nejhlubším místě oceánu."
+  },
+  "multiple": {
+   "you": "Kolmo dolů je to {n}krát nejhlubší místo oceánu.",
+   "me": "Kolmo dolů je to {n}krát nejhlubší místo oceánu."
+  },
+  "almost_multiple": {
+   "you": "Kolmo dolů je to skoro {n}krát nejhlubší místo oceánu.",
+   "me": "Kolmo dolů je to skoro {n}krát nejhlubší místo oceánu."
+  },
+  "more_multiple": {
+   "you": "Kolmo dolů je to víc než {n}krát nejhlubší místo oceánu.",
+   "me": "Kolmo dolů je to víc než {n}krát nejhlubší místo oceánu."
+  },
+  "more": {
+   "you": "Kolmo dolů by to bylo v nejhlubším místě oceánu a ještě kousek.",
+   "me": "Kolmo dolů by to bylo v nejhlubším místě oceánu a ještě kousek."
+  },
+  "detail": "Říká se mu Challengerova hlubina. Prostorná, tmavá, bez signálu."
+ },
+ "deepest_borehole": {
+  "exact": {
+   "you": "Kolmo dolů by to bylo na dně nejhlubšího vyvrtaného otvoru.",
+   "me": "Kolmo dolů by to bylo na dně nejhlubšího vyvrtaného otvoru."
+  },
+  "almost": {
+   "you": "Kolmo dolů by to bylo skoro na dně nejhlubšího vyvrtaného otvoru.",
+   "me": "Kolmo dolů by to bylo skoro na dně nejhlubšího vyvrtaného otvoru."
+  },
+  "multiple": {
+   "you": "Kolmo dolů je to {n}krát nejhlubší vyvrtaný otvor.",
+   "me": "Kolmo dolů je to {n}krát nejhlubší vyvrtaný otvor."
+  },
+  "almost_multiple": {
+   "you": "Kolmo dolů je to skoro {n}krát nejhlubší vyvrtaný otvor.",
+   "me": "Kolmo dolů je to skoro {n}krát nejhlubší vyvrtaný otvor."
+  },
+  "more_multiple": {
+   "you": "Kolmo dolů je to víc než {n}krát nejhlubší vyvrtaný otvor.",
+   "me": "Kolmo dolů je to víc než {n}krát nejhlubší vyvrtaný otvor."
+  },
+  "more": {
+   "you": "Kolmo dolů by to bylo na dně nejhlubšího vyvrtaného otvoru a ještě kousek.",
+   "me": "Kolmo dolů by to bylo na dně nejhlubšího vyvrtaného otvoru a ještě kousek."
+  },
+  "detail": "Vrtat se začalo v roce 1970 a tam se došlo v roce 1989. Od tebe to bylo rychlejší."
+ }
+}

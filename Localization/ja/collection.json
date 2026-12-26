@@ -1,0 +1,20 @@
+{
+ "collection.empty": "ここにあなたの記録が集まります。",
+ "collection.filter": "絞り込み",
+ "collection.filter.all": "すべて",
+ "collection.settings": "設定",
+ "collection.kind.transport": "乗り物",
+ "collection.kind.food": "食べ物",
+ "collection.kind.science": "科学",
+ "collection.kind.deep": "深海",
+ "collection.kind.odd": "珍記録",
+ "collection.date.week": "%@の週",
+ "collection.date.run": "%@のワークアウト",
+ "collection.older.note": "古い記録はiPhoneに保存されます。Factum Proですべて表示できます。",
+ "collection.older.button": "Factum Proを見る",
+ "collection.truth.recorded": "記録に残る事実",
+ "collection.truth.disputed": "諸説あり",
+ "collection.truth.legend": "伝説",
+ "collection.detail.source": "出典: %@",
+ "collection.detail.run": "%@のワークアウトで通過しました。"
+}

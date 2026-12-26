@@ -1,0 +1,1291 @@
+{
+ "naples_longest_pizza": {
+  "exact": {
+   "you": "Kamu menempuh pizza sepanjang satu mil di Napoli dari ujung ke ujung.",
+   "me": "Aku menempuh pizza sepanjang satu mil di Napoli dari ujung ke ujung."
+  },
+  "almost": {
+   "you": "Kamu hampir menempuh pizza sepanjang satu mil di Napoli dari ujung ke ujung.",
+   "me": "Aku hampir menempuh pizza sepanjang satu mil di Napoli dari ujung ke ujung."
+  },
+  "multiple": {
+   "you": "Kamu menempuh pizza sepanjang satu mil di Napoli {n} kali.",
+   "me": "Aku menempuh pizza sepanjang satu mil di Napoli {n} kali."
+  },
+  "almost_multiple": {
+   "you": "Kamu hampir menempuh pizza sepanjang satu mil di Napoli {n} kali.",
+   "me": "Aku hampir menempuh pizza sepanjang satu mil di Napoli {n} kali."
+  },
+  "more": {
+   "you": "Kamu menempuh pizza sepanjang satu mil di Napoli dari ujung ke ujung, bahkan lebih.",
+   "me": "Aku menempuh pizza sepanjang satu mil di Napoli dari ujung ke ujung, bahkan lebih."
+  },
+  "more_multiple": {
+   "you": "Kamu menempuh pizza sepanjang satu mil di Napoli lebih dari {n} kali.",
+   "me": "Aku menempuh pizza sepanjang satu mil di Napoli lebih dari {n} kali."
+  },
+  "detail": "250 koki membuatnya di tepi laut pada 2016. Lalu California membuat yang 253 kaki lebih panjang. Napoli belum berkomentar soal pinggirannya."
+ },
+ "venetian_gondola_length": {
+  "multiple": {
+   "you": "Kamu menempuh jarak sepanjang {n} gondola Venesia yang diparkir berderet ujung ke ujung.",
+   "me": "Aku menempuh jarak sepanjang {n} gondola Venesia yang diparkir berderet ujung ke ujung."
+  },
+  "detail": "Tiap gondola dibuat dari sekitar 280 potong kayu. Punyamu tanpa nyanyian."
+ },
+ "stelvio_ride": {
+  "exact": {
+   "you": "Kamu bersepeda sejauh tanjakan Passo dello Stelvio.",
+   "me": "Aku bersepeda sejauh tanjakan Passo dello Stelvio."
+  },
+  "almost": {
+   "you": "Kamu hampir bersepeda sejauh tanjakan Passo dello Stelvio.",
+   "me": "Aku hampir bersepeda sejauh tanjakan Passo dello Stelvio."
+  },
+  "multiple": {
+   "you": "Kamu bersepeda sepanjang tanjakan Stelvio {n} kali.",
+   "me": "Aku bersepeda sepanjang tanjakan Stelvio {n} kali."
+  },
+  "almost_multiple": {
+   "you": "Kamu hampir bersepeda sepanjang tanjakan Stelvio {n} kali.",
+   "me": "Aku hampir bersepeda sepanjang tanjakan Stelvio {n} kali."
+  },
+  "more": {
+   "you": "Kamu bersepeda sejauh tanjakan Passo dello Stelvio, bahkan lebih.",
+   "me": "Aku bersepeda sejauh tanjakan Passo dello Stelvio, bahkan lebih."
+  },
+  "more_multiple": {
+   "you": "Kamu bersepeda sepanjang tanjakan Stelvio lebih dari {n} kali.",
+   "me": "Aku bersepeda sepanjang tanjakan Stelvio lebih dari {n} kali."
+  },
+  "detail": "Yang asli punya 48 tikungan tajam bernomor, kalau-kalau kamu kehilangan hitungan atau harapan."
+ },
+ "santa_clara_island_swim": {
+  "exact": {
+   "you": "Kamu berenang cukup jauh untuk mencapai pulau kecil San Sebastián.",
+   "me": "Aku berenang cukup jauh untuk mencapai pulau kecil San Sebastián."
+  },
+  "almost": {
+   "you": "Kamu hampir berenang cukup jauh untuk mencapai pulau kecil San Sebastián.",
+   "me": "Aku hampir berenang cukup jauh untuk mencapai pulau kecil San Sebastián."
+  },
+  "multiple": {
+   "you": "Kamu berenang sejauh jarak ke pulau kecil San Sebastián {n} kali.",
+   "me": "Aku berenang sejauh jarak ke pulau kecil San Sebastián {n} kali."
+  },
+  "almost_multiple": {
+   "you": "Kamu hampir berenang sejauh jarak ke pulau kecil San Sebastián {n} kali.",
+   "me": "Aku hampir berenang sejauh jarak ke pulau kecil San Sebastián {n} kali."
+  },
+  "more": {
+   "you": "Kamu berenang cukup jauh untuk mencapai pulau kecil San Sebastián, bahkan lebih.",
+   "me": "Aku berenang cukup jauh untuk mencapai pulau kecil San Sebastián, bahkan lebih."
+  },
+  "more_multiple": {
+   "you": "Kamu berenang sejauh jarak ke pulau kecil San Sebastián lebih dari {n} kali.",
+   "me": "Aku berenang sejauh jarak ke pulau kecil San Sebastián lebih dari {n} kali."
+  },
+  "detail": "Pantai pulaunya kurang dari 100 kaki, jadi sisakan tempat untuk orang lain."
+ },
+ "vizcaya_bridge_length": {
+  "exact": {
+   "you": "Kamu menempuh seluruh bentang jembatan feri gantung dekat Bilbao.",
+   "me": "Aku menempuh seluruh bentang jembatan feri gantung dekat Bilbao."
+  },
+  "almost": {
+   "you": "Kamu hampir menempuh seluruh bentang jembatan feri gantung dekat Bilbao.",
+   "me": "Aku hampir menempuh seluruh bentang jembatan feri gantung dekat Bilbao."
+  },
+  "multiple": {
+   "you": "Kamu menempuh bentang jembatan feri gantung dekat Bilbao {n} kali.",
+   "me": "Aku menempuh bentang jembatan feri gantung dekat Bilbao {n} kali."
+  },
+  "almost_multiple": {
+   "you": "Kamu hampir menempuh bentang jembatan feri gantung dekat Bilbao {n} kali.",
+   "me": "Aku hampir menempuh bentang jembatan feri gantung dekat Bilbao {n} kali."
+  },
+  "more": {
+   "you": "Kamu menempuh seluruh bentang jembatan feri gantung dekat Bilbao, bahkan lebih.",
+   "me": "Aku menempuh seluruh bentang jembatan feri gantung dekat Bilbao, bahkan lebih."
+  },
+  "more_multiple": {
+   "you": "Kamu menempuh bentang jembatan feri gantung dekat Bilbao lebih dari {n} kali.",
+   "me": "Aku menempuh bentang jembatan feri gantung dekat Bilbao lebih dari {n} kali."
+  },
+  "detail": "Sejak 1893 ia membawa orang menyeberang dalam kabin yang digantung kabel. Jembatan yang juga merasa dirinya kapal."
+ },
+ "segovia_aqueduct_height": {
+  "exact": {
+   "you": "Kamu naik setinggi akuaduk Romawi di Segovia.",
+   "me": "Aku naik setinggi akuaduk Romawi di Segovia."
+  },
+  "almost": {
+   "you": "Kamu hampir naik setinggi akuaduk Romawi di Segovia.",
+   "me": "Aku hampir naik setinggi akuaduk Romawi di Segovia."
+  },
+  "multiple": {
+   "you": "Kamu naik setinggi akuaduk Romawi di Segovia {n} kali.",
+   "me": "Aku naik setinggi akuaduk Romawi di Segovia {n} kali."
+  },
+  "almost_multiple": {
+   "you": "Kamu hampir naik setinggi akuaduk Romawi di Segovia {n} kali.",
+   "me": "Aku hampir naik setinggi akuaduk Romawi di Segovia {n} kali."
+  },
+  "more": {
+   "you": "Kamu naik setinggi akuaduk Romawi di Segovia, bahkan lebih.",
+   "me": "Aku naik setinggi akuaduk Romawi di Segovia, bahkan lebih."
+  },
+  "more_multiple": {
+   "you": "Kamu naik setinggi akuaduk Romawi di Segovia lebih dari {n} kali.",
+   "me": "Aku naik setinggi akuaduk Romawi di Segovia lebih dari {n} kali."
+  },
+  "about": {
+   "you": "Kamu naik kira-kira setinggi akuaduk Romawi di Segovia.",
+   "me": "Aku naik kira-kira setinggi akuaduk Romawi di Segovia."
+  },
+  "detail": "Lengkungannya berdiri tanpa adukan semen sama sekali. Perabot rakitan, catat ini."
+ },
+ "iberian_lynx_day": {
+  "exact": {
+   "you": "Kamu menempuh jarak sejauh lynx Iberia dalam sehari rata-rata.",
+   "me": "Aku menempuh jarak sejauh lynx Iberia dalam sehari rata-rata."
+  },
+  "almost": {
+   "you": "Kamu hampir menempuh jarak sejauh lynx Iberia dalam sehari rata-rata.",
+   "me": "Aku hampir menempuh jarak sejauh lynx Iberia dalam sehari rata-rata."
+  },
+  "multiple": {
+   "you": "Kamu menempuh jarak sejauh lynx Iberia dalam {n} hari.",
+   "me": "Aku menempuh jarak sejauh lynx Iberia dalam {n} hari."
+  },
+  "almost_multiple": {
+   "you": "Kamu hampir menempuh jarak sejauh lynx Iberia dalam {n} hari.",
+   "me": "Aku hampir menempuh jarak sejauh lynx Iberia dalam {n} hari."
+  },
+  "more": {
+   "you": "Kamu menempuh jarak sejauh lynx Iberia dalam sehari rata-rata, bahkan lebih.",
+   "me": "Aku menempuh jarak sejauh lynx Iberia dalam sehari rata-rata, bahkan lebih."
+  },
+  "more_multiple": {
+   "you": "Kamu menempuh jarak sejauh lynx Iberia dalam lebih dari {n} hari.",
+   "me": "Aku menempuh jarak sejauh lynx Iberia dalam lebih dari {n} hari."
+  },
+  "detail": "Lynx melakukannya demi mencari kelinci. Kamu mungkin punya alasan lain."
+ },
+ "mexico_giant_torta": {
+  "exact": {
+   "you": "Kamu menempuh jarak sepanjang roti lapis raksasa Mexico City.",
+   "me": "Aku menempuh jarak sepanjang roti lapis raksasa Mexico City."
+  },
+  "almost": {
+   "you": "Kamu hampir menempuh jarak sepanjang roti lapis raksasa Mexico City.",
+   "me": "Aku hampir menempuh jarak sepanjang roti lapis raksasa Mexico City."
+  },
+  "multiple": {
+   "you": "Kamu menempuh jarak sepanjang roti lapis raksasa Mexico City {n} kali.",
+   "me": "Aku menempuh jarak sepanjang roti lapis raksasa Mexico City {n} kali."
+  },
+  "almost_multiple": {
+   "you": "Kamu hampir menempuh jarak sepanjang roti lapis raksasa Mexico City {n} kali.",
+   "me": "Aku hampir menempuh jarak sepanjang roti lapis raksasa Mexico City {n} kali."
+  },
+  "more": {
+   "you": "Kamu menempuh jarak sepanjang roti lapis raksasa Mexico City, bahkan lebih.",
+   "me": "Aku menempuh jarak sepanjang roti lapis raksasa Mexico City, bahkan lebih."
+  },
+  "more_multiple": {
+   "you": "Kamu menempuh jarak sepanjang roti lapis raksasa Mexico City lebih dari {n} kali.",
+   "me": "Aku menempuh jarak sepanjang roti lapis raksasa Mexico City lebih dari {n} kali."
+  },
+  "detail": "328 kaki dan sekitar 1,7 ton, dibuat pada 2026. Serbetnya mudah-mudahan ada."
+ },
+ "cablebus_line2_length": {
+  "exact": {
+   "you": "Kamu menempuh seluruh jalur kereta gantung yang melintasi Mexico City.",
+   "me": "Aku menempuh seluruh jalur kereta gantung yang melintasi Mexico City."
+  },
+  "almost": {
+   "you": "Kamu hampir menempuh seluruh jalur kereta gantung yang melintasi Mexico City.",
+   "me": "Aku hampir menempuh seluruh jalur kereta gantung yang melintasi Mexico City."
+  },
+  "multiple": {
+   "you": "Kamu menempuh jalur kereta gantung terpanjang di Mexico City {n} kali.",
+   "me": "Aku menempuh jalur kereta gantung terpanjang di Mexico City {n} kali."
+  },
+  "almost_multiple": {
+   "you": "Kamu hampir menempuh jalur kereta gantung terpanjang di Mexico City {n} kali.",
+   "me": "Aku hampir menempuh jalur kereta gantung terpanjang di Mexico City {n} kali."
+  },
+  "more": {
+   "you": "Kamu menempuh seluruh jalur kereta gantung yang melintasi Mexico City, bahkan lebih.",
+   "me": "Aku menempuh seluruh jalur kereta gantung yang melintasi Mexico City, bahkan lebih."
+  },
+  "more_multiple": {
+   "you": "Kamu menempuh jalur kereta gantung terpanjang di Mexico City lebih dari {n} kali.",
+   "me": "Aku menempuh jalur kereta gantung terpanjang di Mexico City lebih dari {n} kali."
+  },
+  "detail": "Tujuh stasiun dan 305 kabin, semuanya di atas kemacetan. Kamu tidak."
+ },
+ "monarch_butterfly_day": {
+  "exact": {
+   "you": "Kamu menempuh jarak sejauh kupu-kupu raja yang bermigrasi dalam sehari.",
+   "me": "Aku menempuh jarak sejauh kupu-kupu raja yang bermigrasi dalam sehari."
+  },
+  "almost": {
+   "you": "Kamu hampir menempuh jarak sejauh kupu-kupu raja yang bermigrasi dalam sehari.",
+   "me": "Aku hampir menempuh jarak sejauh kupu-kupu raja yang bermigrasi dalam sehari."
+  },
+  "multiple": {
+   "you": "Kamu menempuh jarak sejauh kupu-kupu raja yang bermigrasi dalam {n} hari.",
+   "me": "Aku menempuh jarak sejauh kupu-kupu raja yang bermigrasi dalam {n} hari."
+  },
+  "almost_multiple": {
+   "you": "Kamu hampir menempuh jarak sejauh kupu-kupu raja yang bermigrasi dalam {n} hari.",
+   "me": "Aku hampir menempuh jarak sejauh kupu-kupu raja yang bermigrasi dalam {n} hari."
+  },
+  "more": {
+   "you": "Kamu menempuh jarak sejauh kupu-kupu raja yang bermigrasi dalam sehari, bahkan lebih.",
+   "me": "Aku menempuh jarak sejauh kupu-kupu raja yang bermigrasi dalam sehari, bahkan lebih."
+  },
+  "more_multiple": {
+   "you": "Kamu menempuh jarak sejauh kupu-kupu raja yang bermigrasi dalam lebih dari {n} hari.",
+   "me": "Aku menempuh jarak sejauh kupu-kupu raja yang bermigrasi dalam lebih dari {n} hari."
+  },
+  "detail": "Ia bisa menempuh 50 sampai 100 mil sehari, bermodal nektar, tanpa bagasi."
+ },
+ "angel_independencia_height": {
+  "exact": {
+   "you": "Kamu naik setinggi Malaikat Kemerdekaan di Mexico City.",
+   "me": "Aku naik setinggi Malaikat Kemerdekaan di Mexico City."
+  },
+  "almost": {
+   "you": "Kamu hampir naik setinggi Malaikat Kemerdekaan di Mexico City.",
+   "me": "Aku hampir naik setinggi Malaikat Kemerdekaan di Mexico City."
+  },
+  "multiple": {
+   "you": "Kamu naik setinggi Malaikat Kemerdekaan di Mexico City {n} kali.",
+   "me": "Aku naik setinggi Malaikat Kemerdekaan di Mexico City {n} kali."
+  },
+  "almost_multiple": {
+   "you": "Kamu hampir naik setinggi Malaikat Kemerdekaan di Mexico City {n} kali.",
+   "me": "Aku hampir naik setinggi Malaikat Kemerdekaan di Mexico City {n} kali."
+  },
+  "more": {
+   "you": "Kamu naik setinggi Malaikat Kemerdekaan di Mexico City, bahkan lebih.",
+   "me": "Aku naik setinggi Malaikat Kemerdekaan di Mexico City, bahkan lebih."
+  },
+  "more_multiple": {
+   "you": "Kamu naik setinggi Malaikat Kemerdekaan di Mexico City lebih dari {n} kali.",
+   "me": "Aku naik setinggi Malaikat Kemerdekaan di Mexico City lebih dari {n} kali."
+  },
+  "about": {
+   "you": "Kamu naik kira-kira setinggi Malaikat Kemerdekaan di Mexico City.",
+   "me": "Aku naik kira-kira setinggi Malaikat Kemerdekaan di Mexico City."
+  },
+  "detail": "Sebenarnya Malaikat itu Dewi Kemenangan bersayap. Tidak ada yang tega memberi tahu kotanya."
+ },
+ "sapucai_parade_length": {
+  "exact": {
+   "you": "Kamu menempuh seluruh panjang jalan parade samba di Rio.",
+   "me": "Aku menempuh seluruh panjang jalan parade samba di Rio."
+  },
+  "almost": {
+   "you": "Kamu hampir menempuh seluruh panjang jalan parade samba di Rio.",
+   "me": "Aku hampir menempuh seluruh panjang jalan parade samba di Rio."
+  },
+  "multiple": {
+   "you": "Kamu menempuh seluruh panjang jalan parade samba di Rio {n} kali.",
+   "me": "Aku menempuh seluruh panjang jalan parade samba di Rio {n} kali."
+  },
+  "almost_multiple": {
+   "you": "Kamu hampir menempuh seluruh panjang jalan parade samba di Rio {n} kali.",
+   "me": "Aku hampir menempuh seluruh panjang jalan parade samba di Rio {n} kali."
+  },
+  "more": {
+   "you": "Kamu menempuh seluruh panjang jalan parade samba di Rio, bahkan lebih.",
+   "me": "Aku menempuh seluruh panjang jalan parade samba di Rio, bahkan lebih."
+  },
+  "more_multiple": {
+   "you": "Kamu menempuh seluruh panjang jalan parade samba di Rio lebih dari {n} kali.",
+   "me": "Aku menempuh seluruh panjang jalan parade samba di Rio lebih dari {n} kali."
+  },
+  "detail": "Sekitar 2.300 kaki jalan raya. Bulu hiasnya opsional."
+ },
+ "elevador_lacerda_height": {
+  "exact": {
+   "you": "Kamu naik setinggi lift umum besar di Salvador.",
+   "me": "Aku naik setinggi lift umum besar di Salvador."
+  },
+  "almost": {
+   "you": "Kamu hampir naik setinggi lift umum besar di Salvador.",
+   "me": "Aku hampir naik setinggi lift umum besar di Salvador."
+  },
+  "multiple": {
+   "you": "Kamu naik setinggi lift umum besar di Salvador {n} kali.",
+   "me": "Aku naik setinggi lift umum besar di Salvador {n} kali."
+  },
+  "almost_multiple": {
+   "you": "Kamu hampir naik setinggi lift umum besar di Salvador {n} kali.",
+   "me": "Aku hampir naik setinggi lift umum besar di Salvador {n} kali."
+  },
+  "more": {
+   "you": "Kamu naik setinggi lift umum besar di Salvador, bahkan lebih.",
+   "me": "Aku naik setinggi lift umum besar di Salvador, bahkan lebih."
+  },
+  "more_multiple": {
+   "you": "Kamu naik setinggi lift umum besar di Salvador lebih dari {n} kali.",
+   "me": "Aku naik setinggi lift umum besar di Salvador lebih dari {n} kali."
+  },
+  "about": {
+   "you": "Kamu naik kira-kira setinggi lift umum besar di Salvador.",
+   "me": "Aku naik kira-kira setinggi lift umum besar di Salvador."
+  },
+  "detail": "Naiknya sekitar 30 detik, belum termasuk antre."
+ },
+ "avenida_paulista_length": {
+  "exact": {
+   "you": "Kamu menempuh jarak sepanjang Avenida Paulista di São Paulo.",
+   "me": "Aku menempuh jarak sepanjang Avenida Paulista di São Paulo."
+  },
+  "almost": {
+   "you": "Kamu hampir menempuh jarak sepanjang Avenida Paulista di São Paulo.",
+   "me": "Aku hampir menempuh jarak sepanjang Avenida Paulista di São Paulo."
+  },
+  "multiple": {
+   "you": "Kamu menempuh jarak sepanjang Avenida Paulista di São Paulo {n} kali.",
+   "me": "Aku menempuh jarak sepanjang Avenida Paulista di São Paulo {n} kali."
+  },
+  "almost_multiple": {
+   "you": "Kamu hampir menempuh jarak sepanjang Avenida Paulista di São Paulo {n} kali.",
+   "me": "Aku hampir menempuh jarak sepanjang Avenida Paulista di São Paulo {n} kali."
+  },
+  "more": {
+   "you": "Kamu menempuh jarak sepanjang Avenida Paulista di São Paulo, bahkan lebih.",
+   "me": "Aku menempuh jarak sepanjang Avenida Paulista di São Paulo, bahkan lebih."
+  },
+  "more_multiple": {
+   "you": "Kamu menempuh jarak sepanjang Avenida Paulista di São Paulo lebih dari {n} kali.",
+   "me": "Aku menempuh jarak sepanjang Avenida Paulista di São Paulo lebih dari {n} kali."
+  },
+  "detail": "Dibuka pada 1891. Hari Minggu ditutup untuk mobil, dan semua orang jadi lebih ceria."
+ },
+ "sao_silvestre_race": {
+  "exact": {
+   "you": "Kamu menempuh jarak lomba malam Tahun Baru di São Paulo.",
+   "me": "Aku menempuh jarak lomba malam Tahun Baru di São Paulo."
+  },
+  "almost": {
+   "you": "Kamu hampir menempuh jarak lomba malam Tahun Baru di São Paulo.",
+   "me": "Aku hampir menempuh jarak lomba malam Tahun Baru di São Paulo."
+  },
+  "multiple": {
+   "you": "Kamu menempuh jarak lomba malam Tahun Baru di São Paulo {n} kali.",
+   "me": "Aku menempuh jarak lomba malam Tahun Baru di São Paulo {n} kali."
+  },
+  "almost_multiple": {
+   "you": "Kamu hampir menempuh jarak lomba malam Tahun Baru di São Paulo {n} kali.",
+   "me": "Aku hampir menempuh jarak lomba malam Tahun Baru di São Paulo {n} kali."
+  },
+  "more": {
+   "you": "Kamu menempuh jarak lomba malam Tahun Baru di São Paulo, bahkan lebih.",
+   "me": "Aku menempuh jarak lomba malam Tahun Baru di São Paulo, bahkan lebih."
+  },
+  "more_multiple": {
+   "you": "Kamu menempuh jarak lomba malam Tahun Baru di São Paulo lebih dari {n} kali.",
+   "me": "Aku menempuh jarak lomba malam Tahun Baru di São Paulo lebih dari {n} kali."
+  },
+  "detail": "Menjelang akhir rutenya menanjak di Brigadeiro, karena ada yang merasa Desember terlalu mudah."
+ },
+ "nazare_record_wave": {
+  "exact": {
+   "you": "Kamu naik setinggi ombak rekor yang ditunggangi peselancar di Nazaré.",
+   "me": "Aku naik setinggi ombak rekor yang ditunggangi peselancar di Nazaré."
+  },
+  "almost": {
+   "you": "Kamu hampir naik setinggi ombak rekor yang ditunggangi peselancar di Nazaré.",
+   "me": "Aku hampir naik setinggi ombak rekor yang ditunggangi peselancar di Nazaré."
+  },
+  "multiple": {
+   "you": "Kamu naik setinggi ombak rekor yang ditunggangi peselancar di Nazaré {n} kali.",
+   "me": "Aku naik setinggi ombak rekor yang ditunggangi peselancar di Nazaré {n} kali."
+  },
+  "almost_multiple": {
+   "you": "Kamu hampir naik setinggi ombak rekor yang ditunggangi peselancar di Nazaré {n} kali.",
+   "me": "Aku hampir naik setinggi ombak rekor yang ditunggangi peselancar di Nazaré {n} kali."
+  },
+  "more": {
+   "you": "Kamu naik setinggi ombak rekor yang ditunggangi peselancar di Nazaré, bahkan lebih.",
+   "me": "Aku naik setinggi ombak rekor yang ditunggangi peselancar di Nazaré, bahkan lebih."
+  },
+  "more_multiple": {
+   "you": "Kamu naik setinggi ombak rekor yang ditunggangi peselancar di Nazaré lebih dari {n} kali.",
+   "me": "Aku naik setinggi ombak rekor yang ditunggangi peselancar di Nazaré lebih dari {n} kali."
+  },
+  "about": {
+   "you": "Kamu naik kira-kira setinggi ombak rekor yang ditunggangi peselancar di Nazaré.",
+   "me": "Aku naik kira-kira setinggi ombak rekor yang ditunggangi peselancar di Nazaré."
+  },
+  "detail": "Rekor resminya 86 kaki, dicetak pada 2020. Tangga diam di tempat, itu membantu."
+ },
+ "arouca_516_bridge": {
+  "exact": {
+   "you": "Kamu menempuh jarak sepanjang jembatan gantung raksasa Portugal di Arouca.",
+   "me": "Aku menempuh jarak sepanjang jembatan gantung raksasa Portugal di Arouca."
+  },
+  "almost": {
+   "you": "Kamu hampir menempuh jarak sepanjang jembatan gantung raksasa Portugal di Arouca.",
+   "me": "Aku hampir menempuh jarak sepanjang jembatan gantung raksasa Portugal di Arouca."
+  },
+  "multiple": {
+   "you": "Kamu menempuh jarak sepanjang jembatan gantung raksasa Portugal di Arouca {n} kali.",
+   "me": "Aku menempuh jarak sepanjang jembatan gantung raksasa Portugal di Arouca {n} kali."
+  },
+  "almost_multiple": {
+   "you": "Kamu hampir menempuh jarak sepanjang jembatan gantung raksasa Portugal di Arouca {n} kali.",
+   "me": "Aku hampir menempuh jarak sepanjang jembatan gantung raksasa Portugal di Arouca {n} kali."
+  },
+  "more": {
+   "you": "Kamu menempuh jarak sepanjang jembatan gantung raksasa Portugal di Arouca, bahkan lebih.",
+   "me": "Aku menempuh jarak sepanjang jembatan gantung raksasa Portugal di Arouca, bahkan lebih."
+  },
+  "more_multiple": {
+   "you": "Kamu menempuh jarak sepanjang jembatan gantung raksasa Portugal di Arouca lebih dari {n} kali.",
+   "me": "Aku menempuh jarak sepanjang jembatan gantung raksasa Portugal di Arouca lebih dari {n} kali."
+  },
+  "detail": "Menggantung 574 kaki di atas sungai. Disebut 516 karena panjangnya 516 meter. Orang yang efisien."
+ },
+ "transpraia_beach_train": {
+  "exact": {
+   "you": "Kamu menempuh seluruh jalur kereta pantai kecil dekat Lisbon.",
+   "me": "Aku menempuh seluruh jalur kereta pantai kecil dekat Lisbon."
+  },
+  "almost": {
+   "you": "Kamu hampir menempuh seluruh jalur kereta pantai kecil dekat Lisbon.",
+   "me": "Aku hampir menempuh seluruh jalur kereta pantai kecil dekat Lisbon."
+  },
+  "multiple": {
+   "you": "Kamu menempuh jalur kereta pantai kecil dekat Lisbon {n} kali.",
+   "me": "Aku menempuh jalur kereta pantai kecil dekat Lisbon {n} kali."
+  },
+  "almost_multiple": {
+   "you": "Kamu hampir menempuh jalur kereta pantai kecil dekat Lisbon {n} kali.",
+   "me": "Aku hampir menempuh jalur kereta pantai kecil dekat Lisbon {n} kali."
+  },
+  "more": {
+   "you": "Kamu menempuh seluruh jalur kereta pantai kecil dekat Lisbon, bahkan lebih.",
+   "me": "Aku menempuh seluruh jalur kereta pantai kecil dekat Lisbon, bahkan lebih."
+  },
+  "more_multiple": {
+   "you": "Kamu menempuh jalur kereta pantai kecil dekat Lisbon lebih dari {n} kali.",
+   "me": "Aku menempuh jalur kereta pantai kecil dekat Lisbon lebih dari {n} kali."
+  },
+  "detail": "Selama sekitar 60 tahun mengangkut pengunjung pantai, lalu berhenti pada 2020. Kamu tetap sesuai jadwal."
+ },
+ "ecopista_do_dao_ride": {
+  "exact": {
+   "you": "Kamu bersepeda sepanjang jalur rel Dão di Portugal.",
+   "me": "Aku bersepeda sepanjang jalur rel Dão di Portugal."
+  },
+  "almost": {
+   "you": "Kamu hampir bersepeda sepanjang jalur rel Dão di Portugal.",
+   "me": "Aku hampir bersepeda sepanjang jalur rel Dão di Portugal."
+  },
+  "multiple": {
+   "you": "Kamu bersepeda sepanjang jalur rel Dão di Portugal {n} kali.",
+   "me": "Aku bersepeda sepanjang jalur rel Dão di Portugal {n} kali."
+  },
+  "almost_multiple": {
+   "you": "Kamu hampir bersepeda sepanjang jalur rel Dão di Portugal {n} kali.",
+   "me": "Aku hampir bersepeda sepanjang jalur rel Dão di Portugal {n} kali."
+  },
+  "more": {
+   "you": "Kamu bersepeda sepanjang jalur rel Dão di Portugal, bahkan lebih.",
+   "me": "Aku bersepeda sepanjang jalur rel Dão di Portugal, bahkan lebih."
+  },
+  "more_multiple": {
+   "you": "Kamu bersepeda sepanjang jalur rel Dão di Portugal lebih dari {n} kali.",
+   "me": "Aku bersepeda sepanjang jalur rel Dão di Portugal lebih dari {n} kali."
+  },
+  "detail": "Dulunya jalur kereta. Keretanya berhenti; pemandangannya tidak."
+ },
+ "snail_race_course": {
+  "multiple": {
+   "you": "Kamu menempuh panjang lintasan World Snail Racing sekitar {n} kali.",
+   "me": "Aku menempuh panjang lintasan World Snail Racing sekitar {n} kali."
+  },
+  "detail": "Panjangnya 13 inci. Rekornya dua menit. Kamu bahkan tidak perlu selada."
+ },
+ "papa_westray_flight": {
+  "exact": {
+   "you": "Kamu menempuh jarak penerbangan berjadwal terpendek di dunia.",
+   "me": "Aku menempuh jarak penerbangan berjadwal terpendek di dunia."
+  },
+  "almost": {
+   "you": "Kamu hampir menempuh jarak penerbangan berjadwal terpendek di dunia.",
+   "me": "Aku hampir menempuh jarak penerbangan berjadwal terpendek di dunia."
+  },
+  "multiple": {
+   "you": "Kamu menempuh jarak penerbangan berjadwal terpendek di dunia {n} kali.",
+   "me": "Aku menempuh jarak penerbangan berjadwal terpendek di dunia {n} kali."
+  },
+  "almost_multiple": {
+   "you": "Kamu hampir menempuh jarak penerbangan berjadwal terpendek di dunia {n} kali.",
+   "me": "Aku hampir menempuh jarak penerbangan berjadwal terpendek di dunia {n} kali."
+  },
+  "more": {
+   "you": "Kamu menempuh jarak penerbangan berjadwal terpendek di dunia, bahkan lebih.",
+   "me": "Aku menempuh jarak penerbangan berjadwal terpendek di dunia, bahkan lebih."
+  },
+  "more_multiple": {
+   "you": "Kamu menempuh jarak penerbangan berjadwal terpendek di dunia lebih dari {n} kali.",
+   "me": "Aku menempuh jarak penerbangan berjadwal terpendek di dunia lebih dari {n} kali."
+  },
+  "detail": "Ia melompat di antara dua pulau Orkney, kira-kira sepanjang landasan Bandara Edinburgh. Pemandangan daratmu lebih bagus."
+ },
+ "falkirk_wheel_lift": {
+  "exact": {
+   "you": "Kamu naik setinggi perahu kanal di Falkirk Wheel.",
+   "me": "Aku naik setinggi perahu kanal di Falkirk Wheel."
+  },
+  "almost": {
+   "you": "Kamu hampir naik setinggi perahu kanal di Falkirk Wheel.",
+   "me": "Aku hampir naik setinggi perahu kanal di Falkirk Wheel."
+  },
+  "multiple": {
+   "you": "Kamu melakukan pendakian perahu kanal di Falkirk Wheel {n} kali.",
+   "me": "Aku melakukan pendakian perahu kanal di Falkirk Wheel {n} kali."
+  },
+  "almost_multiple": {
+   "you": "Kamu hampir melakukan pendakian perahu kanal di Falkirk Wheel {n} kali.",
+   "me": "Aku hampir melakukan pendakian perahu kanal di Falkirk Wheel {n} kali."
+  },
+  "more": {
+   "you": "Kamu naik setinggi perahu kanal di Falkirk Wheel, bahkan lebih.",
+   "me": "Aku naik setinggi perahu kanal di Falkirk Wheel, bahkan lebih."
+  },
+  "more_multiple": {
+   "you": "Kamu melakukan pendakian perahu kanal di Falkirk Wheel lebih dari {n} kali.",
+   "me": "Aku melakukan pendakian perahu kanal di Falkirk Wheel lebih dari {n} kali."
+  },
+  "detail": "Skotlandia membuat lift putar untuk perahu. Dulu perlu 11 pintu air dan setermos teh."
+ },
+ "wombat_night": {
+  "exact": {
+   "you": "Kamu menempuh jarak sejauh wombat saat keluar semalaman.",
+   "me": "Aku menempuh jarak sejauh wombat saat keluar semalaman."
+  },
+  "almost": {
+   "you": "Kamu hampir menempuh jarak sejauh wombat saat keluar semalaman.",
+   "me": "Aku hampir menempuh jarak sejauh wombat saat keluar semalaman."
+  },
+  "multiple": {
+   "you": "Kamu menempuh jarak sejauh wombat dalam {n} malam keluyuran.",
+   "me": "Aku menempuh jarak sejauh wombat dalam {n} malam keluyuran."
+  },
+  "almost_multiple": {
+   "you": "Kamu hampir menempuh jarak sejauh wombat dalam {n} malam keluyuran.",
+   "me": "Aku hampir menempuh jarak sejauh wombat dalam {n} malam keluyuran."
+  },
+  "more": {
+   "you": "Kamu menempuh jarak sejauh wombat saat keluar semalaman, bahkan lebih.",
+   "me": "Aku menempuh jarak sejauh wombat saat keluar semalaman, bahkan lebih."
+  },
+  "more_multiple": {
+   "you": "Kamu menempuh jarak sejauh wombat dalam lebih dari {n} malam keluyuran.",
+   "me": "Aku menempuh jarak sejauh wombat dalam lebih dari {n} malam keluyuran."
+  },
+  "detail": "Sampai 2 mil, kebanyakan sambil makan rumput dalam gelap. Tanpa menghakimi."
+ },
+ "busselton_jetty_length": {
+  "exact": {
+   "you": "Kamu menempuh jarak sepanjang Dermaga Busselton.",
+   "me": "Aku menempuh jarak sepanjang Dermaga Busselton."
+  },
+  "almost": {
+   "you": "Kamu hampir menempuh jarak sepanjang Dermaga Busselton.",
+   "me": "Aku hampir menempuh jarak sepanjang Dermaga Busselton."
+  },
+  "multiple": {
+   "you": "Kamu menempuh jarak sepanjang Dermaga Busselton {n} kali.",
+   "me": "Aku menempuh jarak sepanjang Dermaga Busselton {n} kali."
+  },
+  "almost_multiple": {
+   "you": "Kamu hampir menempuh jarak sepanjang Dermaga Busselton {n} kali.",
+   "me": "Aku hampir menempuh jarak sepanjang Dermaga Busselton {n} kali."
+  },
+  "more": {
+   "you": "Kamu menempuh jarak sepanjang Dermaga Busselton, bahkan lebih.",
+   "me": "Aku menempuh jarak sepanjang Dermaga Busselton, bahkan lebih."
+  },
+  "more_multiple": {
+   "you": "Kamu menempuh jarak sepanjang Dermaga Busselton lebih dari {n} kali.",
+   "me": "Aku menempuh jarak sepanjang Dermaga Busselton lebih dari {n} kali."
+  },
+  "detail": "Teluknya terlalu dangkal untuk kapal, jadi dermaganya terus ditambah selama sekitar seabad."
+ },
+ "big_merino_height": {
+  "exact": {
+   "you": "Kamu naik setinggi domba beton raksasa Australia.",
+   "me": "Aku naik setinggi domba beton raksasa Australia."
+  },
+  "almost": {
+   "you": "Kamu hampir naik setinggi domba beton raksasa Australia.",
+   "me": "Aku hampir naik setinggi domba beton raksasa Australia."
+  },
+  "multiple": {
+   "you": "Kamu naik setinggi tumpukan {n} domba beton raksasa.",
+   "me": "Aku naik setinggi tumpukan {n} domba beton raksasa."
+  },
+  "almost_multiple": {
+   "you": "Kamu hampir naik setinggi tumpukan {n} domba beton raksasa.",
+   "me": "Aku hampir naik setinggi tumpukan {n} domba beton raksasa."
+  },
+  "more": {
+   "you": "Kamu naik setinggi domba beton raksasa Australia, bahkan lebih.",
+   "me": "Aku naik setinggi domba beton raksasa Australia, bahkan lebih."
+  },
+  "more_multiple": {
+   "you": "Kamu naik setinggi tumpukan lebih dari {n} domba beton raksasa.",
+   "me": "Aku naik setinggi tumpukan lebih dari {n} domba beton raksasa."
+  },
+  "about": {
+   "you": "Kamu naik kira-kira setinggi domba beton raksasa Australia.",
+   "me": "Aku naik kira-kira setinggi domba beton raksasa Australia."
+  },
+  "detail": "The Big Merino di Goulburn beratnya 107 ton. Jangan coba dicukur."
+ },
+ "pier_to_pub_swim": {
+  "exact": {
+   "you": "Kamu berenang sejauh lomba Pier to Pub di Australia.",
+   "me": "Aku berenang sejauh lomba Pier to Pub di Australia."
+  },
+  "almost": {
+   "you": "Kamu hampir berenang sejauh lomba Pier to Pub di Australia.",
+   "me": "Aku hampir berenang sejauh lomba Pier to Pub di Australia."
+  },
+  "multiple": {
+   "you": "Kamu berenang sejauh lomba Pier to Pub di Australia {n} kali.",
+   "me": "Aku berenang sejauh lomba Pier to Pub di Australia {n} kali."
+  },
+  "almost_multiple": {
+   "you": "Kamu hampir berenang sejauh lomba Pier to Pub di Australia {n} kali.",
+   "me": "Aku hampir berenang sejauh lomba Pier to Pub di Australia {n} kali."
+  },
+  "more": {
+   "you": "Kamu berenang sejauh lomba Pier to Pub di Australia, bahkan lebih.",
+   "me": "Aku berenang sejauh lomba Pier to Pub di Australia, bahkan lebih."
+  },
+  "more_multiple": {
+   "you": "Kamu berenang sejauh lomba Pier to Pub di Australia lebih dari {n} kali.",
+   "me": "Aku berenang sejauh lomba Pier to Pub di Australia lebih dari {n} kali."
+  },
+  "detail": "Tiga perempat mil di laut Lorne. Mungkin garis finis paling jelas dalam olahraga."
+ },
+ "duquesne_incline_climb": {
+  "exact": {
+   "you": "Kamu naik setinggi Duquesne Incline di Pittsburgh.",
+   "me": "Aku naik setinggi Duquesne Incline di Pittsburgh."
+  },
+  "almost": {
+   "you": "Kamu hampir naik setinggi Duquesne Incline di Pittsburgh.",
+   "me": "Aku hampir naik setinggi Duquesne Incline di Pittsburgh."
+  },
+  "multiple": {
+   "you": "Kamu menyamai tanjakan Duquesne Incline di Pittsburgh {n} kali.",
+   "me": "Aku menyamai tanjakan Duquesne Incline di Pittsburgh {n} kali."
+  },
+  "almost_multiple": {
+   "you": "Kamu hampir menyamai tanjakan Duquesne Incline di Pittsburgh {n} kali.",
+   "me": "Aku hampir menyamai tanjakan Duquesne Incline di Pittsburgh {n} kali."
+  },
+  "more": {
+   "you": "Kamu naik setinggi Duquesne Incline di Pittsburgh, bahkan lebih.",
+   "me": "Aku naik setinggi Duquesne Incline di Pittsburgh, bahkan lebih."
+  },
+  "more_multiple": {
+   "you": "Kamu menyamai tanjakan Duquesne Incline di Pittsburgh lebih dari {n} kali.",
+   "me": "Aku menyamai tanjakan Duquesne Incline di Pittsburgh lebih dari {n} kali."
+  },
+  "detail": "Dibuka pada 1877 dan masih naik turun 400 kaki yang sama. Sepertinya betah dengan pemandangannya."
+ },
+ "ice_resurfacer_trip": {
+  "exact": {
+   "you": "Kamu menempuh jarak sejauh mesin perata es dalam sekali keluar.",
+   "me": "Aku menempuh jarak sejauh mesin perata es dalam sekali keluar."
+  },
+  "almost": {
+   "you": "Kamu hampir menempuh jarak sejauh mesin perata es dalam sekali keluar.",
+   "me": "Aku hampir menempuh jarak sejauh mesin perata es dalam sekali keluar."
+  },
+  "multiple": {
+   "you": "Kamu menempuh jarak sejauh mesin perata es dalam {n} kali keluar.",
+   "me": "Aku menempuh jarak sejauh mesin perata es dalam {n} kali keluar."
+  },
+  "almost_multiple": {
+   "you": "Kamu hampir menempuh jarak sejauh mesin perata es dalam {n} kali keluar.",
+   "me": "Aku hampir menempuh jarak sejauh mesin perata es dalam {n} kali keluar."
+  },
+  "more": {
+   "you": "Kamu menempuh jarak sejauh mesin perata es dalam sekali keluar, bahkan lebih.",
+   "me": "Aku menempuh jarak sejauh mesin perata es dalam sekali keluar, bahkan lebih."
+  },
+  "more_multiple": {
+   "you": "Kamu menempuh jarak sejauh mesin perata es dalam lebih dari {n} kali keluar.",
+   "me": "Aku menempuh jarak sejauh mesin perata es dalam lebih dari {n} kali keluar."
+  },
+  "detail": "Sekali keluar sekitar tiga perempat mil, dan entah kenapa semua orang menonton."
+ },
+ "space_karman_line": {
+  "exact": {
+   "you": "Lurus ke atas, kamu sudah di luar angkasa.",
+   "me": "Lurus ke atas, aku sudah di luar angkasa."
+  },
+  "almost": {
+   "you": "Lurus ke atas, kamu hampir di luar angkasa.",
+   "me": "Lurus ke atas, aku hampir di luar angkasa."
+  },
+  "detail": "Menurut definisi yang lazim, luar angkasa mulai 62 mil di atas. Bagi banyak orang, laut lebih jauh."
+ },
+ "jet_cruise_altitude": {
+  "exact": {
+   "you": "Lurus ke atas, kamu sudah sejajar dengan pesawat penumpang.",
+   "me": "Lurus ke atas, aku sudah sejajar dengan pesawat penumpang."
+  },
+  "almost": {
+   "you": "Lurus ke atas, kamu hampir sejajar dengan pesawat penumpang.",
+   "me": "Lurus ke atas, aku hampir sejajar dengan pesawat penumpang."
+  },
+  "detail": "Kira-kira di tempat troli camilan lewat."
+ },
+ "highest_parachute_jump": {
+  "exact": {
+   "you": "Lurus ke atas, kamu sudah berada di titik awal lompatan parasut tertinggi.",
+   "me": "Lurus ke atas, aku sudah berada di titik awal lompatan parasut tertinggi."
+  },
+  "almost": {
+   "you": "Lurus ke atas, kamu hampir berada di titik awal lompatan parasut tertinggi.",
+   "me": "Lurus ke atas, aku hampir berada di titik awal lompatan parasut tertinggi."
+  },
+  "multiple": {
+   "you": "Lurus ke atas, itu lompatan parasut tertinggi sebanyak {n} kali.",
+   "me": "Lurus ke atas, itu lompatan parasut tertinggi sebanyak {n} kali."
+  },
+  "almost_multiple": {
+   "you": "Lurus ke atas, itu hampir lompatan parasut tertinggi sebanyak {n} kali.",
+   "me": "Lurus ke atas, itu hampir lompatan parasut tertinggi sebanyak {n} kali."
+  },
+  "more": {
+   "you": "Lurus ke atas, kamu sudah melewati titik awal lompatan parasut tertinggi.",
+   "me": "Lurus ke atas, aku sudah melewati titik awal lompatan parasut tertinggi."
+  },
+  "more_multiple": {
+   "you": "Lurus ke atas, itu lompatan parasut tertinggi sebanyak lebih dari {n} kali.",
+   "me": "Lurus ke atas, itu lompatan parasut tertinggi sebanyak lebih dari {n} kali."
+  },
+  "detail": "Balon butuh dua setengah jam untuk sampai ke sana."
+ },
+ "weather_balloon_peak": {
+  "exact": {
+   "you": "Lurus ke atas, kamu sudah berada di tempat balon cuaca biasanya pecah.",
+   "me": "Lurus ke atas, aku sudah berada di tempat balon cuaca biasanya pecah."
+  },
+  "almost": {
+   "you": "Lurus ke atas, kamu hampir berada di tempat balon cuaca biasanya pecah.",
+   "me": "Lurus ke atas, aku hampir berada di tempat balon cuaca biasanya pecah."
+  },
+  "detail": "Di titik itu balonnya selebar panjang bus kecil. Kamu pergi ke samping, itu keputusan bijak."
+ },
+ "highest_bird_flight": {
+  "exact": {
+   "you": "Lurus ke atas, kamu sudah sejajar dengan burung tertinggi yang pernah tercatat.",
+   "me": "Lurus ke atas, aku sudah sejajar dengan burung tertinggi yang pernah tercatat."
+  },
+  "almost": {
+   "you": "Lurus ke atas, kamu hampir sejajar dengan burung tertinggi yang pernah tercatat.",
+   "me": "Lurus ke atas, aku hampir sejajar dengan burung tertinggi yang pernah tercatat."
+  },
+  "multiple": {
+   "you": "Lurus ke atas, itu penerbangan burung tertinggi yang pernah tercatat sebanyak {n} kali.",
+   "me": "Lurus ke atas, itu penerbangan burung tertinggi yang pernah tercatat sebanyak {n} kali."
+  },
+  "almost_multiple": {
+   "you": "Lurus ke atas, itu hampir penerbangan burung tertinggi yang pernah tercatat sebanyak {n} kali.",
+   "me": "Lurus ke atas, itu hampir penerbangan burung tertinggi yang pernah tercatat sebanyak {n} kali."
+  },
+  "more": {
+   "you": "Lurus ke atas, kamu sudah lebih tinggi daripada burung tertinggi yang pernah tercatat.",
+   "me": "Lurus ke atas, aku sudah lebih tinggi daripada burung tertinggi yang pernah tercatat."
+  },
+  "more_multiple": {
+   "you": "Lurus ke atas, itu penerbangan burung tertinggi yang pernah tercatat sebanyak lebih dari {n} kali.",
+   "me": "Lurus ke atas, itu penerbangan burung tertinggi yang pernah tercatat sebanyak lebih dari {n} kali."
+  },
+  "detail": "Seekor burung nasar Rüppell, 37.100 kaki di atas, nyaris tanpa saingan."
+ },
+ "everest_height_as_distance": {
+  "exact": {
+   "you": "Kalau ditegakkan, jarakmu setinggi Gunung Everest.",
+   "me": "Kalau ditegakkan, jarakku setinggi Gunung Everest."
+  },
+  "almost": {
+   "you": "Kalau ditegakkan, jarakmu hampir setinggi Gunung Everest.",
+   "me": "Kalau ditegakkan, jarakku hampir setinggi Gunung Everest."
+  },
+  "multiple": {
+   "you": "Kalau ditegakkan, jarakmu setinggi {n} Gunung Everest.",
+   "me": "Kalau ditegakkan, jarakku setinggi {n} Gunung Everest."
+  },
+  "almost_multiple": {
+   "you": "Kalau ditegakkan, jarakmu hampir setinggi {n} Gunung Everest.",
+   "me": "Kalau ditegakkan, jarakku hampir setinggi {n} Gunung Everest."
+  },
+  "more": {
+   "you": "Kalau ditegakkan, jarakmu lebih tinggi dari Gunung Everest.",
+   "me": "Kalau ditegakkan, jarakku lebih tinggi dari Gunung Everest."
+  },
+  "more_multiple": {
+   "you": "Kalau ditegakkan, jarakmu lebih tinggi dari {n} Gunung Everest yang ditumpuk.",
+   "me": "Kalau ditegakkan, jarakku lebih tinggi dari {n} Gunung Everest yang ditumpuk."
+  },
+  "detail": "29.032 kaki di atas permukaan laut, sesuai kesepakatan Nepal dan Tiongkok pada 2020."
+ },
+ "cirrus_clouds": {
+  "exact": {
+   "you": "Lurus ke atas, kamu sudah sejajar dengan awan tipis nan tinggi.",
+   "me": "Lurus ke atas, aku sudah sejajar dengan awan tipis nan tinggi."
+  },
+  "almost": {
+   "you": "Lurus ke atas, kamu hampir sejajar dengan awan tipis nan tinggi.",
+   "me": "Lurus ke atas, aku hampir sejajar dengan awan tipis nan tinggi."
+  },
+  "detail": "Awan sirus seluruhnya terbuat dari kristal es. Cantik sekali, bawa sweter."
+ },
+ "noctilucent_clouds": {
+  "exact": {
+   "you": "Lurus ke atas, kamu sudah setinggi awan tertinggi di Bumi.",
+   "me": "Lurus ke atas, aku sudah setinggi awan tertinggi di Bumi."
+  },
+  "almost": {
+   "you": "Lurus ke atas, kamu hampir setinggi awan tertinggi di Bumi.",
+   "me": "Lurus ke atas, aku hampir setinggi awan tertinggi di Bumi."
+  },
+  "detail": "Muncul setelah matahari terbenam dan biasanya di musim panas, seperti sebagian kerabat."
+ },
+ "tropopause_equator": {
+  "exact": {
+   "you": "Lurus ke atas dari khatulistiwa, kamu sudah meninggalkan hampir semua cuaca.",
+   "me": "Lurus ke atas dari khatulistiwa, aku sudah meninggalkan hampir semua cuaca."
+  },
+  "almost": {
+   "you": "Lurus ke atas dari khatulistiwa, kamu hampir meninggalkan hampir semua cuaca.",
+   "me": "Lurus ke atas dari khatulistiwa, aku hampir meninggalkan hampir semua cuaca."
+  },
+  "detail": "Hampir semua cuaca terjadi di bawah garis ini. Payung opsional."
+ },
+ "iss_altitude": {
+  "exact": {
+   "you": "Lurus ke atas, kamu sudah sejajar dengan Stasiun Luar Angkasa Internasional.",
+   "me": "Lurus ke atas, aku sudah sejajar dengan Stasiun Luar Angkasa Internasional."
+  },
+  "almost": {
+   "you": "Lurus ke atas, kamu hampir sejajar dengan Stasiun Luar Angkasa Internasional.",
+   "me": "Lurus ke atas, aku hampir sejajar dengan Stasiun Luar Angkasa Internasional."
+  },
+  "detail": "Pada 2013 sebuah robot kecil mengobrol di atas sana. Sekarang ia sudah pindah."
+ },
+ "olympus_mons_height": {
+  "exact": {
+   "you": "Lurus ke atas di Mars, kamu sudah sejajar dengan puncak gunung api tertingginya.",
+   "me": "Lurus ke atas di Mars, aku sudah sejajar dengan puncak gunung api tertingginya."
+  },
+  "almost": {
+   "you": "Lurus ke atas di Mars, kamu hampir sejajar dengan puncak gunung api tertingginya.",
+   "me": "Lurus ke atas di Mars, aku hampir sejajar dengan puncak gunung api tertingginya."
+  },
+  "multiple": {
+   "you": "Lurus ke atas di Mars, itu setinggi gunung api tertingginya, {n} kali lipat.",
+   "me": "Lurus ke atas di Mars, itu setinggi gunung api tertingginya, {n} kali lipat."
+  },
+  "almost_multiple": {
+   "you": "Lurus ke atas di Mars, itu hampir setinggi gunung api tertingginya, {n} kali lipat.",
+   "me": "Lurus ke atas di Mars, itu hampir setinggi gunung api tertingginya, {n} kali lipat."
+  },
+  "more_multiple": {
+   "you": "Lurus ke atas di Mars, itu setinggi gunung api tertingginya, lebih dari {n} kali lipat.",
+   "me": "Lurus ke atas di Mars, itu setinggi gunung api tertingginya, lebih dari {n} kali lipat."
+  },
+  "detail": "Olympus Mons kira-kira setinggi dua setengah Everest. Mars tidak suka yang biasa-biasa."
+ },
+ "sunlight_zone_depth": {
+  "exact": {
+   "you": "Lurus ke bawah, kamu sudah di dasar zona laut yang tersinari matahari.",
+   "me": "Lurus ke bawah, aku sudah di dasar zona laut yang tersinari matahari."
+  },
+  "almost": {
+   "you": "Lurus ke bawah, kamu hampir di dasar zona laut yang tersinari matahari.",
+   "me": "Lurus ke bawah, aku hampir di dasar zona laut yang tersinari matahari."
+  },
+  "multiple": {
+   "you": "Lurus ke bawah, itu seluruh zona tersinari laut, sebanyak {n} kali.",
+   "me": "Lurus ke bawah, itu seluruh zona tersinari laut, sebanyak {n} kali."
+  },
+  "almost_multiple": {
+   "you": "Lurus ke bawah, itu hampir seluruh zona tersinari laut, sebanyak {n} kali.",
+   "me": "Lurus ke bawah, itu hampir seluruh zona tersinari laut, sebanyak {n} kali."
+  },
+  "more": {
+   "you": "Lurus ke bawah, kamu sudah melewati dasar zona laut yang tersinari matahari.",
+   "me": "Lurus ke bawah, aku sudah melewati dasar zona laut yang tersinari matahari."
+  },
+  "more_multiple": {
+   "you": "Lurus ke bawah, itu seluruh zona tersinari laut, sebanyak lebih dari {n} kali.",
+   "me": "Lurus ke bawah, itu seluruh zona tersinari laut, sebanyak lebih dari {n} kali."
+  },
+  "detail": "Di bawah 660 kaki terlalu redup untuk tumbuhan. Bawa buku dan senter."
+ },
+ "deepest_whale_dive": {
+  "exact": {
+   "you": "Lurus ke bawah, kamu sudah sedalam selaman paus terdalam yang pernah tercatat.",
+   "me": "Lurus ke bawah, aku sudah sedalam selaman paus terdalam yang pernah tercatat."
+  },
+  "almost": {
+   "you": "Lurus ke bawah, kamu hampir sedalam selaman paus terdalam yang pernah tercatat.",
+   "me": "Lurus ke bawah, aku hampir sedalam selaman paus terdalam yang pernah tercatat."
+  },
+  "multiple": {
+   "you": "Lurus ke bawah, itu selaman paus terdalam yang tercatat sebanyak {n} kali.",
+   "me": "Lurus ke bawah, itu selaman paus terdalam yang tercatat sebanyak {n} kali."
+  },
+  "almost_multiple": {
+   "you": "Lurus ke bawah, itu hampir selaman paus terdalam yang tercatat sebanyak {n} kali.",
+   "me": "Lurus ke bawah, itu hampir selaman paus terdalam yang tercatat sebanyak {n} kali."
+  },
+  "more": {
+   "you": "Lurus ke bawah, kamu sudah lebih dalam daripada selaman paus terdalam yang pernah tercatat.",
+   "me": "Lurus ke bawah, aku sudah lebih dalam daripada selaman paus terdalam yang pernah tercatat."
+  },
+  "more_multiple": {
+   "you": "Lurus ke bawah, itu selaman paus terdalam yang tercatat sebanyak lebih dari {n} kali.",
+   "me": "Lurus ke bawah, itu selaman paus terdalam yang tercatat sebanyak lebih dari {n} kali."
+  },
+  "detail": "Seekor paus berparuh Cuvier, satu tarikan napas, 9.816 kaki. Lalu harus naik lagi."
+ },
+ "average_ocean_depth": {
+  "exact": {
+   "you": "Lurus ke bawah, kamu sudah di dasar samudra rata-rata.",
+   "me": "Lurus ke bawah, aku sudah di dasar samudra rata-rata."
+  },
+  "almost": {
+   "you": "Lurus ke bawah, kamu hampir di dasar samudra rata-rata.",
+   "me": "Lurus ke bawah, aku hampir di dasar samudra rata-rata."
+  },
+  "multiple": {
+   "you": "Lurus ke bawah, itu kedalaman samudra rata-rata sebanyak {n} kali.",
+   "me": "Lurus ke bawah, itu kedalaman samudra rata-rata sebanyak {n} kali."
+  },
+  "almost_multiple": {
+   "you": "Lurus ke bawah, itu hampir kedalaman samudra rata-rata sebanyak {n} kali.",
+   "me": "Lurus ke bawah, itu hampir kedalaman samudra rata-rata sebanyak {n} kali."
+  },
+  "more_multiple": {
+   "you": "Lurus ke bawah, itu kedalaman samudra rata-rata sebanyak lebih dari {n} kali.",
+   "me": "Lurus ke bawah, itu kedalaman samudra rata-rata sebanyak lebih dari {n} kali."
+  },
+  "detail": "Tentu tidak ada samudra yang biasa saja. Tapi kalau ada, kedalamannya 12.080 kaki."
+ },
+ "challenger_deep": {
+  "exact": {
+   "you": "Lurus ke bawah, kamu sudah di titik terdalam lautan.",
+   "me": "Lurus ke bawah, aku sudah di titik terdalam lautan."
+  },
+  "almost": {
+   "you": "Lurus ke bawah, kamu hampir di titik terdalam lautan.",
+   "me": "Lurus ke bawah, aku hampir di titik terdalam lautan."
+  },
+  "multiple": {
+   "you": "Lurus ke bawah, itu titik terdalam lautan sebanyak {n} kali.",
+   "me": "Lurus ke bawah, itu titik terdalam lautan sebanyak {n} kali."
+  },
+  "almost_multiple": {
+   "you": "Lurus ke bawah, itu hampir titik terdalam lautan sebanyak {n} kali.",
+   "me": "Lurus ke bawah, itu hampir titik terdalam lautan sebanyak {n} kali."
+  },
+  "more": {
+   "you": "Lurus ke bawah, kamu sudah melewati titik terdalam lautan.",
+   "me": "Lurus ke bawah, aku sudah melewati titik terdalam lautan."
+  },
+  "more_multiple": {
+   "you": "Lurus ke bawah, itu titik terdalam lautan sebanyak lebih dari {n} kali.",
+   "me": "Lurus ke bawah, itu titik terdalam lautan sebanyak lebih dari {n} kali."
+  },
+  "detail": "Namanya Challenger Deep. Lega, gelap, tanpa sinyal ponsel."
+ },
+ "deepest_borehole": {
+  "exact": {
+   "you": "Lurus ke bawah, kamu sudah di dasar lubang terdalam yang pernah dibor.",
+   "me": "Lurus ke bawah, aku sudah di dasar lubang terdalam yang pernah dibor."
+  },
+  "almost": {
+   "you": "Lurus ke bawah, kamu hampir di dasar lubang terdalam yang pernah dibor.",
+   "me": "Lurus ke bawah, aku hampir di dasar lubang terdalam yang pernah dibor."
+  },
+  "multiple": {
+   "you": "Lurus ke bawah, itu lubang terdalam yang pernah dibor sebanyak {n} kali.",
+   "me": "Lurus ke bawah, itu lubang terdalam yang pernah dibor sebanyak {n} kali."
+  },
+  "almost_multiple": {
+   "you": "Lurus ke bawah, itu hampir lubang terdalam yang pernah dibor sebanyak {n} kali.",
+   "me": "Lurus ke bawah, itu hampir lubang terdalam yang pernah dibor sebanyak {n} kali."
+  },
+  "more": {
+   "you": "Lurus ke bawah, kamu sudah melewati dasar lubang terdalam yang pernah dibor.",
+   "me": "Lurus ke bawah, aku sudah melewati dasar lubang terdalam yang pernah dibor."
+  },
+  "more_multiple": {
+   "you": "Lurus ke bawah, itu lubang terdalam yang pernah dibor sebanyak lebih dari {n} kali.",
+   "me": "Lurus ke bawah, itu lubang terdalam yang pernah dibor sebanyak lebih dari {n} kali."
+  },
+  "detail": "Pengeboran dimulai pada 1970 dan sampai di sana pada 1989. Kamu lebih cepat."
+ },
+ "neapolitan_pizzas": {
+  "multiple": {
+   "you": "Itu sekitar {n} pizza Napoli yang dijejerkan tepi ke tepi.",
+   "me": "Itu sekitar {n} pizza Napoli yang dijejerkan tepi ke tepi."
+  },
+  "detail": "Masing-masing sekitar 14 inci, ukuran terbesar yang diizinkan aturan resmi. Aturannya tidak mengenal ukuran jumbo."
+ },
+ "shortest_legal_bananas": {
+  "multiple": {
+   "you": "Itu sekitar {n} pisang terpendek yang lazimnya diizinkan aturan Eropa, dijejerkan ujung ke ujung.",
+   "me": "Itu sekitar {n} pisang terpendek yang lazimnya diizinkan aturan Eropa, dijejerkan ujung ke ujung."
+  },
+  "detail": "Masing-masing 5,5 inci. Ya, ada aturan untuk pisang."
+ },
+ "spaghetti_end_to_end": {
+  "multiple": {
+   "you": "Itu sekitar {n} batang spageti kering, dijejerkan ujung ke ujung.",
+   "me": "Itu sekitar {n} batang spageti kering, dijejerkan ujung ke ujung."
+  },
+  "detail": "Masing-masing 10 inci, dan tidak satu pun dipatahkan jadi dua. Kami bukan monster."
+ },
+ "dna_in_one_cell": {
+  "multiple": {
+   "you": "Kamu menempuh panjang seluruh DNA dalam {n} selmu yang dibentangkan.",
+   "me": "Aku menempuh panjang seluruh DNA dalam {n} selmu yang dibentangkan."
+  },
+  "detail": "Sekitar 6,5 kaki per sel, dan selmu ada triliunan. Santai saja."
+ },
+ "light_microsecond": {
+  "multiple": {
+   "you": "Cahaya butuh sekitar {n} sepersejuta detik untuk menempuhnya.",
+   "me": "Cahaya butuh sekitar {n} sepersejuta detik untuk menempuhnya."
+  },
+  "detail": "Adilnya, cahaya tidak pernah berhenti untuk melihat anjing."
+ },
+ "sound_one_second": {
+  "multiple": {
+   "you": "Suara butuh sekitar {n} detik untuk menempuhnya.",
+   "me": "Suara butuh sekitar {n} detik untuk menempuhnya."
+  },
+  "detail": "Suara lebih cepat. Kamu teman yang lebih asyik."
+ },
+ "earth_spin_one_second": {
+  "multiple": {
+   "you": "Di khatulistiwa, Bumi berputar sejauh itu dalam sekitar {n} detik.",
+   "me": "Di khatulistiwa, Bumi berputar sejauh itu dalam sekitar {n} detik."
+  },
+  "detail": "Ia sudah berlatih selama 4,5 miliar tahun."
+ },
+ "earth_orbit_one_second": {
+  "exact": {
+   "you": "Kamu menempuh jarak yang ditempuh Bumi mengitari Matahari dalam satu detik.",
+   "me": "Aku menempuh jarak yang ditempuh Bumi mengitari Matahari dalam satu detik."
+  },
+  "almost": {
+   "you": "Kamu hampir menempuh jarak yang ditempuh Bumi mengitari Matahari dalam satu detik.",
+   "me": "Aku hampir menempuh jarak yang ditempuh Bumi mengitari Matahari dalam satu detik."
+  },
+  "multiple": {
+   "you": "Kamu menempuh jarak yang ditempuh Bumi mengitari Matahari dalam {n} detik.",
+   "me": "Aku menempuh jarak yang ditempuh Bumi mengitari Matahari dalam {n} detik."
+  },
+  "almost_multiple": {
+   "you": "Kamu hampir menempuh jarak yang ditempuh Bumi mengitari Matahari dalam {n} detik.",
+   "me": "Aku hampir menempuh jarak yang ditempuh Bumi mengitari Matahari dalam {n} detik."
+  },
+  "more": {
+   "you": "Kamu menempuh jarak yang ditempuh Bumi mengitari Matahari dalam satu detik, bahkan lebih.",
+   "me": "Aku menempuh jarak yang ditempuh Bumi mengitari Matahari dalam satu detik, bahkan lebih."
+  },
+  "more_multiple": {
+   "you": "Kamu menempuh jarak yang ditempuh Bumi mengitari Matahari dalam lebih dari {n} detik.",
+   "me": "Aku menempuh jarak yang ditempuh Bumi mengitari Matahari dalam lebih dari {n} detik."
+  },
+  "detail": "Kamu sedang menumpang saat itu, jadi secara teknis kamu melakukan keduanya."
+ },
+ "garden_snail_day": {
+  "multiple": {
+   "you": "Kamu menempuh {n} hari jalan-jalan panjang seekor siput kebun.",
+   "me": "Aku menempuh {n} hari jalan-jalan panjang seekor siput kebun."
+  },
+  "detail": "Siput berjalan beriringan dan berbagi lendir. Kami percaya kamu tidak."
+ },
+ "honeybee_heather_trip": {
+  "exact": {
+   "you": "Kamu pergi sejauh lebah madu demi bunga heather yang bagus.",
+   "me": "Aku pergi sejauh lebah madu demi bunga heather yang bagus."
+  },
+  "almost": {
+   "you": "Kamu hampir pergi sejauh lebah madu demi bunga heather yang bagus.",
+   "me": "Aku hampir pergi sejauh lebah madu demi bunga heather yang bagus."
+  },
+  "multiple": {
+   "you": "Kamu pergi sejauh lebah madu demi bunga heather yang bagus sebanyak {n} kali.",
+   "me": "Aku pergi sejauh lebah madu demi bunga heather yang bagus sebanyak {n} kali."
+  },
+  "almost_multiple": {
+   "you": "Kamu hampir pergi sejauh lebah madu demi bunga heather yang bagus sebanyak {n} kali.",
+   "me": "Aku hampir pergi sejauh lebah madu demi bunga heather yang bagus sebanyak {n} kali."
+  },
+  "more": {
+   "you": "Kamu pergi sejauh lebah madu demi bunga heather yang bagus, bahkan lebih.",
+   "me": "Aku pergi sejauh lebah madu demi bunga heather yang bagus, bahkan lebih."
+  },
+  "more_multiple": {
+   "you": "Kamu pergi sejauh lebah madu demi bunga heather yang bagus sebanyak lebih dari {n} kali.",
+   "me": "Aku pergi sejauh lebah madu demi bunga heather yang bagus sebanyak lebih dari {n} kali."
+  },
+  "detail": "Itu satu arah. Ia masih harus membawa pulang belanjaannya."
+ },
+ "phobos_length": {
+  "exact": {
+   "you": "Kamu menempuh seluruh panjang salah satu bulan Mars.",
+   "me": "Aku menempuh seluruh panjang salah satu bulan Mars."
+  },
+  "almost": {
+   "you": "Kamu hampir menempuh seluruh panjang salah satu bulan Mars.",
+   "me": "Aku hampir menempuh seluruh panjang salah satu bulan Mars."
+  },
+  "multiple": {
+   "you": "Kamu menempuh seluruh panjang salah satu bulan Mars {n} kali.",
+   "me": "Aku menempuh seluruh panjang salah satu bulan Mars {n} kali."
+  },
+  "almost_multiple": {
+   "you": "Kamu hampir menempuh seluruh panjang salah satu bulan Mars {n} kali.",
+   "me": "Aku hampir menempuh seluruh panjang salah satu bulan Mars {n} kali."
+  },
+  "more": {
+   "you": "Kamu menempuh seluruh panjang salah satu bulan Mars, bahkan lebih.",
+   "me": "Aku menempuh seluruh panjang salah satu bulan Mars, bahkan lebih."
+  },
+  "more_multiple": {
+   "you": "Kamu menempuh seluruh panjang salah satu bulan Mars lebih dari {n} kali.",
+   "me": "Aku menempuh seluruh panjang salah satu bulan Mars lebih dari {n} kali."
+  },
+  "detail": "Phobos panjangnya 17 mil dan bentuknya seperti kentang. Itu kata NASA, bukan kami."
+ },
+ "neutron_star_width": {
+  "exact": {
+   "you": "Kamu menempuh lebar satu bintang neutron utuh.",
+   "me": "Aku menempuh lebar satu bintang neutron utuh."
+  },
+  "almost": {
+   "you": "Kamu hampir menempuh lebar satu bintang neutron utuh.",
+   "me": "Aku hampir menempuh lebar satu bintang neutron utuh."
+  },
+  "detail": "Massa sebuah matahari dalam ruang seukuran kota. Parkirnya mimpi buruk."
+ },
+ "cd_spiral_track": {
+  "exact": {
+   "you": "Kamu menempuh seluruh alur spiral sebuah CD yang dibentangkan.",
+   "me": "Aku menempuh seluruh alur spiral sebuah CD yang dibentangkan."
+  },
+  "almost": {
+   "you": "Kamu hampir menempuh seluruh alur spiral sebuah CD yang dibentangkan.",
+   "me": "Aku hampir menempuh seluruh alur spiral sebuah CD yang dibentangkan."
+  },
+  "multiple": {
+   "you": "Kamu menempuh seluruh alur spiral {n} CD yang dibentangkan.",
+   "me": "Aku menempuh seluruh alur spiral {n} CD yang dibentangkan."
+  },
+  "almost_multiple": {
+   "you": "Kamu hampir menempuh seluruh alur spiral {n} CD yang dibentangkan.",
+   "me": "Aku hampir menempuh seluruh alur spiral {n} CD yang dibentangkan."
+  },
+  "more": {
+   "you": "Kamu menempuh seluruh alur spiral sebuah CD yang dibentangkan, bahkan lebih.",
+   "me": "Aku menempuh seluruh alur spiral sebuah CD yang dibentangkan, bahkan lebih."
+  },
+  "more_multiple": {
+   "you": "Kamu menempuh seluruh alur spiral lebih dari {n} CD yang dibentangkan.",
+   "me": "Aku menempuh seluruh alur spiral lebih dari {n} CD yang dibentangkan."
+  },
+  "detail": "Satu spiral, 74 menit, termasuk lagu yang selalu dilewati semua orang."
+ },
+ "space_fifth": {
+  "exact": {
+   "you": "Lurus ke atas, kamu sudah seperlima jalan menuju luar angkasa.",
+   "me": "Lurus ke atas, aku sudah seperlima jalan menuju luar angkasa."
+  },
+  "almost": {
+   "you": "Lurus ke atas, kamu hampir seperlima jalan menuju luar angkasa.",
+   "me": "Lurus ke atas, aku hampir seperlima jalan menuju luar angkasa."
+  },
+  "detail": "Luar angkasa mulai sekitar 62 mil di atas. Lebih dekat daripada kebanyakan perjalanan akhir pekan."
+ },
+ "space_three_quarters": {
+  "exact": {
+   "you": "Lurus ke atas, kamu sudah tiga perempat jalan menuju luar angkasa.",
+   "me": "Lurus ke atas, aku sudah tiga perempat jalan menuju luar angkasa."
+  },
+  "almost": {
+   "you": "Lurus ke atas, kamu hampir tiga perempat jalan menuju luar angkasa.",
+   "me": "Lurus ke atas, aku hampir tiga perempat jalan menuju luar angkasa."
+  },
+  "detail": "Luar angkasa mulai sekitar 62 mil di atas. Dari sini langit nyaris hitam."
+ },
+ "space_tenth": {
+  "exact": {
+   "you": "Lurus ke atas, kamu sudah sepersepuluh jalan menuju luar angkasa.",
+   "me": "Lurus ke atas, aku sudah sepersepuluh jalan menuju luar angkasa."
+  },
+  "almost": {
+   "you": "Lurus ke atas, kamu hampir sepersepuluh jalan menuju luar angkasa.",
+   "me": "Lurus ke atas, aku hampir sepersepuluh jalan menuju luar angkasa."
+  },
+  "detail": "Luar angkasa mulai sekitar 62 mil di atas. Lebih dekat daripada dugaanmu."
+ },
+ "space_quarter": {
+  "exact": {
+   "you": "Lurus ke atas, kamu sudah seperempat jalan menuju luar angkasa.",
+   "me": "Lurus ke atas, aku sudah seperempat jalan menuju luar angkasa."
+  },
+  "almost": {
+   "you": "Lurus ke atas, kamu hampir seperempat jalan menuju luar angkasa.",
+   "me": "Lurus ke atas, aku hampir seperempat jalan menuju luar angkasa."
+  },
+  "detail": "Luar angkasa mulai sekitar 62 mil di atas. Sejauh ini tidak ada macet."
+ },
+ "space_third": {
+  "exact": {
+   "you": "Lurus ke atas, kamu sudah sepertiga jalan menuju luar angkasa.",
+   "me": "Lurus ke atas, aku sudah sepertiga jalan menuju luar angkasa."
+  },
+  "almost": {
+   "you": "Lurus ke atas, kamu hampir sepertiga jalan menuju luar angkasa.",
+   "me": "Lurus ke atas, aku hampir sepertiga jalan menuju luar angkasa."
+  },
+  "detail": "Luar angkasa mulai sekitar 62 mil di atas. Masih sempat putar balik."
+ },
+ "space_half": {
+  "exact": {
+   "you": "Lurus ke atas, kamu sudah setengah jalan menuju luar angkasa.",
+   "me": "Lurus ke atas, aku sudah setengah jalan menuju luar angkasa."
+  },
+  "almost": {
+   "you": "Lurus ke atas, kamu hampir setengah jalan menuju luar angkasa.",
+   "me": "Lurus ke atas, aku hampir setengah jalan menuju luar angkasa."
+  },
+  "detail": "Luar angkasa mulai sekitar 62 mil di atas. Cuaca dan burung sudah kamu tinggalkan."
+ }
+}

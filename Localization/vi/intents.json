@@ -1,0 +1,14 @@
+{
+ "intent.today.title": "Hôm nay mình đã làm gì?",
+ "intent.today.description": "Cho bạn biết hôm nay đã di chuyển bao xa và chừng đó tương đương với gì.",
+ "intent.startRun.title": "Bắt đầu chạy",
+ "intent.startRun.description": "Mở Factum ở màn hình chạy.",
+ "intent.showDay.title": "Xem ngày của mình",
+ "intent.showDay.description": "Mở Factum ở Ngày của bạn.",
+ "intent.showWeek.title": "Xem tuần của mình",
+ "intent.showWeek.description": "Mở Factum ở Tuần của bạn.",
+ "intent.today.nothing": "Hôm nay chưa có gì được ghi lại.",
+ "intent.today.example": "Factum vẫn đang hiển thị ngày mẫu. Hãy kết nối Sức khỏe trong ứng dụng để xem ngày của bạn.",
+ "intent.today.distance": "Hôm nay bạn đã di chuyển %@.",
+ "intent.today.sentence": "Hôm nay bạn đã di chuyển %1$@. %2$@"
+}

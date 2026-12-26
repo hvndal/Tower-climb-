@@ -1,0 +1,118 @@
+{
+ "share.action.share": "Partager",
+ "share.action.shareAll": "Tout",
+ "share.action.photo": "Ma photo",
+ "share.action.save": "Garder",
+ "share.action.edit": "Modifier",
+ "share.button.card": "Partager cette carte",
+ "share.all.save": "Tout enregistrer dans Photos",
+ "share.cancel": "Annuler",
+ "share.ok": "OK",
+ "share.save.denied.title": "Factum ne peut pas ajouter à Photos",
+ "share.save.denied.message": "Pour enregistrer des images, autorise Factum à ajouter des photos dans Réglages.",
+ "share.save.openSettings": "Ouvrir Réglages",
+ "share.save.failed": "L’image n’a pas pu être enregistrée.",
+ "share.error.render": "L’image n’a pas pu être créée.",
+ "share.edit.title": "Ta carte",
+ "share.edit.format": "Format",
+ "share.format.story": "Story",
+ "share.format.post": "Publication",
+ "share.format.sticker": "Ma photo",
+ "share.edit.name": "Afficher mon prénom",
+ "share.edit.flights": "Afficher les étages",
+ "share.edit.date": "Afficher la date",
+ "share.edit.mark": "Logo Factum",
+ "share.edit.done": "OK",
+ "share.mark.hide": "Logo Factum affiché. Touche deux fois pour le masquer.",
+ "share.mark.show": "Logo Factum masqué. Touche deux fois pour l’afficher.",
+ "share.photo.title": "Ma photo",
+ "share.photo.change": "Changer de photo",
+ "share.photo.hint": "Fais glisser, pincer et pivoter l’autocollant.",
+ "share.photo.failed": "Impossible d’ouvrir cette photo.",
+ "share.photo.sticker": "Autocollant",
+ "share.photo.move.up": "Monter",
+ "share.photo.move.down": "Descendre",
+ "share.photo.move.left": "Vers la gauche",
+ "share.photo.move.right": "Vers la droite",
+ "share.photo.turn.left": "Pivoter à gauche",
+ "share.photo.turn.right": "Pivoter à droite",
+ "share.image.example": "Journée d’exemple",
+ "share.image.number.today": "J’ai fait %@ aujourd’hui.",
+ "share.image.number.week": "J’ai fait %@ cette semaine.",
+ "share.image.number.month": "J’ai fait %@ ce mois-ci.",
+ "share.image.number.past": "J’ai fait %@.",
+ "share.image.number.detail.foot": "À pied",
+ "share.image.number.detail.wheelchair": "En fauteuil roulant",
+ "share.image.foot.today": "%@ à pied aujourd’hui",
+ "share.image.pushed.today": "%@ en fauteuil aujourd’hui",
+ "share.image.foot.soFar": "%@ à pied pour l’instant",
+ "share.image.pushed.soFar": "%@ en fauteuil pour l’instant",
+ "share.image.foot.week": "%@ à pied cette semaine",
+ "share.image.pushed.week": "%@ en fauteuil cette semaine",
+ "share.image.foot.month": "%@ à pied ce mois-ci",
+ "share.image.pushed.month": "%@ en fauteuil ce mois-ci",
+ "share.image.foot.past": "%@ à pied",
+ "share.image.pushed.past": "%@ en fauteuil",
+ "share.image.bestDay.one": "Le gros du travail : %@.",
+ "share.image.bestDay.two": "Le gros du travail : %1$@ et %2$@.",
+ "share.image.bestDay.detail.foot": "%@ à pied, mon meilleur jour",
+ "share.image.bestDay.detail.wheelchair": "%@ en fauteuil, mon meilleur jour",
+ "share.image.about": "env. %@",
+ "share.image.start": "départ",
+ "share.image.stat.onFoot": "à pied",
+ "share.image.stat.pushed": "en fauteuil",
+ "share.image.stat.bestDay": "jour record",
+ "share.edit.style": "Style",
+ "share.style.classic": "Classique",
+ "share.style.plain": "Épuré",
+ "share.style.lime": "Lime",
+ "share.style.pro": "Épuré et Lime sont inclus dans Factum Pro.",
+ "share.save.done": {
+  "plural": {
+   "one": "Enregistré dans Photos",
+   "other": "%lld images dans Photos"
+  }
+ },
+ "share.image.flights.today": {
+  "plural": {
+   "one": "%lld étage monté aujourd’hui",
+   "other": "%lld étages montés aujourd’hui"
+  }
+ },
+ "share.image.flights.week": {
+  "plural": {
+   "one": "%lld étage monté cette semaine",
+   "other": "%lld étages montés cette semaine"
+  }
+ },
+ "share.image.flights.month": {
+  "plural": {
+   "one": "%lld étage monté ce mois-ci",
+   "other": "%lld étages montés ce mois-ci"
+  }
+ },
+ "share.image.flights.past": {
+  "plural": {
+   "one": "%lld étage monté",
+   "other": "%lld étages montés"
+  }
+ },
+ "share.image.stat.flights": {
+  "plural": {
+   "one": "étage",
+   "other": "étages"
+  }
+ },
+ "share.image.stat.steps": {
+  "plural": {
+   "one": "pas",
+   "other": "pas"
+  }
+ },
+ "share.image.stat.pushes": {
+  "plural": {
+   "one": "poussée",
+   "other": "poussées"
+  }
+ }
+}

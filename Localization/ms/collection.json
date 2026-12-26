@@ -1,0 +1,20 @@
+{
+  "collection.empty": "Pencapaian anda akan terkumpul di sini.",
+  "collection.filter": "Tapis",
+  "collection.filter.all": "Semua",
+  "collection.settings": "Seting",
+  "collection.kind.transport": "Pengangkutan",
+  "collection.kind.food": "Makanan",
+  "collection.kind.science": "Sains",
+  "collection.kind.deep": "Laut dalam",
+  "collection.kind.odd": "Pelik-pelik",
+  "collection.date.week": "Minggu %@",
+  "collection.date.run": "Semasa larian, %@",
+  "collection.older.note": "Yang lama disimpan di iPhone anda. Factum Pro memaparkan kesemuanya.",
+  "collection.older.button": "Lihat Factum Pro",
+  "collection.truth.recorded": "Fakta direkodkan",
+  "collection.truth.disputed": "Dipertikai: sumber berbeza",
+  "collection.truth.legend": "Lagenda",
+  "collection.detail.source": "Sumber: %@",
+  "collection.detail.run": "Dilalui dalam larian %@."
+}

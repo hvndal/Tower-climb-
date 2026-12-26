@@ -1,0 +1,9 @@
+{
+ "onboarding.welcome.headline": "Danes ti je uspelo nekaj velikega.\nPoglej kaj.",
+ "onboarding.welcome.highlight": "Poglej kaj.",
+ "onboarding.welcome.connect": "Poveži Apple Health",
+ "onboarding.welcome.notnow": "Ne zdaj",
+ "onboarding.connect.failed": "Apple Health se ni odprl. Poskusi znova.",
+ "onboarding.notifications.body": "Največ eno obvestilo na dan, zvečer in le, če je bilo kaj gibanja. Brez številk na zaklenjenem zaslonu.",
+ "onboarding.continue": "Nadaljuj"
+}

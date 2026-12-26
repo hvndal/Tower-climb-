@@ -1,0 +1,251 @@
+{
+ "recap.a11y.close": "Kapat",
+ "recap.a11y.next": "Sonraki kart",
+ "recap.a11y.previous": "Önceki kart",
+ "recap.a11y.position": "Kart %1$lld / %2$lld",
+ "recap.bridge.1": "Kıyaslayalım",
+ "recap.bridge.2": "Gözünde canlandır",
+ "recap.bridge.3": "Başka bir deyişle",
+ "recap.bridge.4": "Ölçek olsun diye",
+ "recap.bridge.5": "Ya da şöyle diyelim",
+ "recap.bridge.6": "Yan yana",
+ "recap.header.hours": "Günün, bir Kolezyum",
+ "recap.header.twist": "Üstüne bir de",
+ "recap.header.best": "Gün gün",
+ "recap.header.climb": "Dosdoğru yukarı",
+ "recap.header.type": "Senin tipin",
+ "recap.header.odd": "Kimse sormadı ama",
+ "recap.header.ride": "Bisiklette",
+ "recap.header.swim": "Suda",
+ "recap.opener.day.today.named.1": "%1$@,\nbugün %2$@ yol aldın.",
+ "recap.opener.day.today.named.2": "%1$@,\ngününün toplamı %2$@.",
+ "recap.opener.day.today.named.3": "%1$@,\nbugün topladığın yol %2$@.",
+ "recap.opener.day.today.named.4": "Bugünün toplamı, %1$@:\n%2$@.",
+ "recap.opener.day.today.named.5": "Bugün %2$@.\nHepsi senin, %1$@.",
+ "recap.opener.day.today.named.6": "%1$@,\nbugün %2$@ katettin.",
+ "recap.opener.day.today.named.7": "%1$@,\nbugün %2$@ geride bıraktın.",
+ "recap.opener.day.today.named.8": "%2$@.\nİşte günün, %1$@.",
+ "recap.opener.day.today.anon.1": "Bugün\n%@ yol aldın.",
+ "recap.opener.day.today.anon.2": "Günün toplamı\n%@.",
+ "recap.opener.day.today.anon.3": "Bugün topladığın yol\n%@.",
+ "recap.opener.day.today.anon.4": "Bugünün toplamı:\n%@.",
+ "recap.opener.day.today.anon.5": "Bugün %@.\nHepsi senin.",
+ "recap.opener.day.today.anon.6": "Bugün\n%@ katettin.",
+ "recap.opener.day.today.anon.7": "Bugün\n%@ geride bıraktın.",
+ "recap.opener.day.today.anon.8": "%@.\nİşte günün.",
+ "recap.opener.day.sofar.named.1": "%1$@,\nbugün şu ana dek %2$@ yol aldın.",
+ "recap.opener.day.sofar.anon.1": "Bugün şu ana dek\n%@ yol aldın.",
+ "recap.opener.day.sofar.named.2": "%1$@,\nbugün şimdilik: %2$@.",
+ "recap.opener.day.sofar.anon.2": "Bugün şimdilik:\n%@.",
+ "recap.opener.day.yesterday.named.1": "%1$@,\ndün %2$@ yol aldın.",
+ "recap.opener.day.yesterday.anon.1": "Dün\n%@ yol aldın.",
+ "recap.opener.day.yesterday.named.2": "%1$@,\ndünün toplamı %2$@.",
+ "recap.opener.day.yesterday.anon.2": "Dünün toplamı\n%@.",
+ "recap.opener.day.earlier.named.1": "%1$@,\n%3$@ günü %2$@ yol aldın.",
+ "recap.opener.day.earlier.anon.1": "%2$@ günü\n%1$@ yol aldın.",
+ "recap.opener.week.done.named.1": "%1$@, haftanın toplamı %2$@",
+ "recap.opener.week.done.anon.1": "Haftanın toplamı %@",
+ "recap.opener.week.done.named.2": "%1$@,\no haftanın toplamı %2$@.",
+ "recap.opener.week.done.anon.2": "O haftanın toplamı\n%@.",
+ "recap.opener.week.sofar.named.1": "%1$@, haftan şimdilik: %2$@",
+ "recap.opener.week.sofar.anon.1": "Haftan şimdilik:\n%@",
+ "recap.opener.month.done.named.1": "%1$@, ayının toplamı %2$@",
+ "recap.opener.month.done.anon.1": "Ayının toplamı\n%@",
+ "recap.opener.month.sofar.named.1": "%1$@, ayın şimdilik: %2$@",
+ "recap.opener.month.sofar.anon.1": "Ayın şimdilik:\n%@",
+ "recap.opener.week.first": {
+  "plural": {
+   "one": "İlk %2$@ günün:\nyaya %3$@.",
+   "other": "İlk %2$@ günün:\nyaya %3$@."
+  }
+ },
+ "recap.opener.week.first.wheels": {
+  "plural": {
+   "one": "İlk %2$@ günün:\n%3$@.",
+   "other": "İlk %2$@ günün:\n%3$@."
+  }
+ },
+ "recap.number.both": {
+  "plural": {
+   "one": "Yaya. %2$@ adım ve %3$@ kat merdiven.",
+   "other": "Yaya. %2$@ adım ve %3$@ kat merdiven."
+  }
+ },
+ "recap.number.steps": {
+  "plural": {
+   "one": "Yaya. %2$@ adım.",
+   "other": "Yaya. %2$@ adım."
+  }
+ },
+ "recap.number.flights": {
+  "plural": {
+   "one": "Yaya. %2$@ kat merdiven.",
+   "other": "Yaya. %2$@ kat merdiven."
+  }
+ },
+ "recap.number.foot": "Yaya.",
+ "recap.number.pushes": {
+  "plural": {
+   "one": "%2$@ itiş.",
+   "other": "%2$@ itiş."
+  }
+ },
+ "recap.number.wheels": "Tekerlekli sandalye mesafesi.",
+ "recap.number.week.both": {
+  "plural": {
+   "one": "Yedi günde, yaya. %2$@ adım ve %3$@ kat.",
+   "other": "Yedi günde, yaya. %2$@ adım ve %3$@ kat."
+  }
+ },
+ "recap.number.week.steps": {
+  "plural": {
+   "one": "Yedi günde, yaya. %2$@ adım.",
+   "other": "Yedi günde, yaya. %2$@ adım."
+  }
+ },
+ "recap.number.week.pushes": {
+  "plural": {
+   "one": "Yedi günde %2$@ itiş.",
+   "other": "Yedi günde %2$@ itiş."
+  }
+ },
+ "recap.laps.almost": {
+  "plural": {
+   "one": "%2$@ tam tur, bir sonrakinin de çoğu.",
+   "other": "%2$@ tam tur, bir sonrakinin de çoğu."
+  }
+ },
+ "recap.towards.percent": "Yolun %@ kadarı tamam.",
+ "recap.towards.start": "başlangıç",
+ "recap.as_of": "Veriler: %@ itibarıyla.",
+ "recap.mark.jets": "yolcu uçakları",
+ "recap.mark.balloons": "hava balonları",
+ "recap.mark.space": "uzay",
+ "recap.mark.whale": "en derin balina dalışı",
+ "recap.mark.ocean": "ortalama okyanus derinliği",
+ "recap.climb.about_height": "yaklaşık %@",
+ "recap.hour.headline": "En canlı saatin: %@.",
+ "recap.hour.lime": "saatin: %@",
+ "recap.hour.detail": "Bir saatte %@.",
+ "recap.hour.almost": {
+  "plural": {
+   "one": "Bir saatte %2$@. Tek başına neredeyse %3$@ tur.",
+   "other": "Bir saatte %2$@. Tek başına neredeyse %3$@ tur."
+  }
+ },
+ "recap.hour.times": {
+  "plural": {
+   "one": "Bir saatte %2$@. Tek başına %3$@ tur.",
+   "other": "Bir saatte %2$@. Tek başına %3$@ tur."
+  }
+ },
+ "recap.hour.more": {
+  "plural": {
+   "one": "Bir saatte %2$@. Tek başına %3$@ turdan fazla.",
+   "other": "Bir saatte %2$@. Tek başına %3$@ turdan fazla."
+  }
+ },
+ "recap.climb.detail": {
+  "plural": {
+   "one": "%2$@ kat merdiven, yaklaşık %3$@.",
+   "other": "%2$@ kat merdiven, yaklaşık %3$@."
+  }
+ },
+ "recap.climb.topped.golden_gate_tower_height": "Golden Gate’i aştın.",
+ "recap.climb.topped.golden_gate_tower_height.lime": "Golden Gate’i aştın.",
+ "recap.climb.topped.golden_gate_tower_height.detail": {
+  "plural": {
+   "one": "%2$@ kat, yaklaşık %3$@. Kuleleri %4$@ yüksekliğinde.",
+   "other": "%2$@ kat, yaklaşık %3$@. Kuleleri %4$@ yüksekliğinde."
+  }
+ },
+ "recap.climb.topped.tokyo_tower_height": "Tokyo Kulesi’ni aştın.",
+ "recap.climb.topped.tokyo_tower_height.lime": "Tokyo Kulesi’ni aştın.",
+ "recap.climb.topped.tokyo_tower_height.detail": {
+  "plural": {
+   "one": "%2$@ kat, yaklaşık %3$@. Kulenin yüksekliği %4$@.",
+   "other": "%2$@ kat, yaklaşık %3$@. Kulenin yüksekliği %4$@."
+  }
+ },
+ "recap.twist.colosseum.about": "Yaklaşık onun boyu kadar da tırmandın.",
+ "recap.twist.colosseum.about.lime": "Yaklaşık onun boyu kadar",
+ "recap.twist.colosseum.full": "Onun boyu kadar da tırmandın.",
+ "recap.twist.colosseum.full.lime": "Onun boyu kadar",
+ "recap.best.one": "Asıl yükü %@ taşıdı.",
+ "recap.best.two": "Asıl yükü %1$@ ve %2$@ taşıdı.",
+ "recap.best.detail": "%1$@. Haftanın %2$@ kadarı tek günde.",
+ "recap.best.detail.two": "Her biri yaklaşık %@.",
+ "recap.type.lastLight.headline": "Sen bir gün batımı insanısın.",
+ "recap.type.lastLight.lime": "gün batımı insanısın.",
+ "recap.type.lastLight.detail": "Mesafenin %@ kadarı 17.00’den sonraydı. Gün sakinleşiyordu. Sen değil.",
+ "recap.type.firstLight.headline": "Sen bir gün doğumu insanısın.",
+ "recap.type.firstLight.lime": "gün doğumu insanısın.",
+ "recap.type.firstLight.detail": "Mesafenin %@ kadarı 10.00’dan önceydi. Gün yeni açılıyordu. Sen ayaktaydın.",
+ "recap.type.lunchBreak.headline": "Sen bir öğle arası insanısın.",
+ "recap.type.lunchBreak.lime": "öğle arası insanısın.",
+ "recap.type.lunchBreak.detail": "Mesafenin %@ kadarı 11.00 ile 14.00 arasında.",
+ "recap.type.weekend.headline": "Sen bir hafta sonu insanısın.",
+ "recap.type.weekend.lime": "hafta sonu insanısın.",
+ "recap.type.weekend.detail": "Mesafenin %@ kadarı hafta sonundan.",
+ "recap.odd.elephant": "Bir filden fazla yürüdün.",
+ "recap.odd.elephant.lime": "filden fazla yürüdün.",
+ "recap.odd.elephant.wheels": "Bir filden çok yol aldın.",
+ "recap.odd.elephant.wheels.lime": "filden çok yol aldın.",
+ "recap.odd.elephant.day": "Fark %1$@. Hayvanat bahçesi fili günde ortalama %2$@ gider.",
+ "recap.odd.elephant.week": "Fark %1$@. Hayvanat bahçesi fili haftada ortalama %2$@ gider.",
+ "recap.activity.ride": "Bisikletle %@ gittin.",
+ "recap.activity.swim": "%@ yüzdün.",
+ "recap.share.moved": "%@ yol aldım.",
+ "recap.share.foot.today": "Bugün yaya %@",
+ "recap.share.foot.yesterday": "Dün yaya %@",
+ "recap.share.foot.day": "%2$@ günü yaya %1$@",
+ "recap.share.foot.month": "Bu ay yaya %@",
+ "recap.share.foot.past": "Yaya %@",
+ "recap.share.wheels.today": "Bugün %@",
+ "recap.share.wheels.yesterday": "Dün %@",
+ "recap.share.wheels.day": "%2$@ günü %1$@",
+ "recap.share.wheels.month": "Bu ay %@",
+ "recap.share.wheels.past": "Sandalyeyle %@",
+ "recap.share.total.foot": "yaya",
+ "recap.share.total.distance": "mesafe",
+ "recap.share.total.flights": {
+  "plural": {
+   "one": "kat",
+   "other": "kat"
+  }
+ },
+ "recap.share.total.pushes": {
+  "plural": {
+   "one": "itiş",
+   "other": "itiş"
+  }
+ },
+ "recap.share.total.bestday": "en iyi gün",
+ "recap.share.mark.hide": "Factum damgasını gizle",
+ "recap.share.mark.show": "Factum damgasını göster",
+ "recap.name.title": "Sana nasıl seslenelim?",
+ "recap.name.field": "Ad",
+ "recap.name.detail": "Yalnızca adın. Kendi aygıtlarında kalır.",
+ "recap.name.continue": "Devam",
+ "recap.name.skip": "Atla",
+ "recap.confirm.title": "Bu epey büyük. %@ doğru mu?",
+ "recap.confirm.yes": "Evet, doğru",
+ "recap.confirm.no": "Doğru değil",
+ "recap.updated": "Güncellendi",
+ "recap.lime.colosseum_lap": "Kolezyum",
+ "recap.lime.colosseum_height": "Kolezyum",
+ "recap.lime.golden_gate_length": "Golden Gate Köprüsü",
+ "recap.lime.golden_gate_tower_height": "Golden Gate Köprüsü",
+ "recap.lime.tokyo_tower_height": "Tokyo Kulesi",
+ "recap.lime.marathon": "maraton",
+ "recap.lime.zoo_elephant_day": "hayvanat bahçesi fili",
+ "recap.lime.zoo_elephant_week": "hayvanat bahçesi fili",
+ "recap.lime.jp_yamanote_loop": "Yamanote Hattı",
+ "recap.lime.han_river_swim": "Han Nehri",
+ "recap.lime.garden_snail_day": "büyük gezisi",
+ "recap.lime.space_karman_line": "uzayda",
+ "recap.lime.jet_cruise_altitude": "yolcu uçakları",
+ "recap.lime.deepest_whale_dive": "balina",
+ "recap.lime.average_ocean_depth": "ortalama derinliği",
+ "recap.lime.challenger_deep": "en derin noktası"
+}

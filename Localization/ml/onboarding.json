@@ -1,0 +1,9 @@
+{
+ "onboarding.welcome.headline": "ഇന്ന് നിങ്ങൾ വലിയൊരു കാര്യം ചെയ്തു.\nഅതെന്തെന്ന് കാണൂ.",
+ "onboarding.welcome.highlight": "അതെന്തെന്ന് കാണൂ.",
+ "onboarding.welcome.connect": "Apple Health ബന്ധിപ്പിക്കൂ",
+ "onboarding.welcome.notnow": "ഇപ്പോൾ വേണ്ട",
+ "onboarding.connect.failed": "Apple Health തുറന്നില്ല. വീണ്ടും ശ്രമിക്കൂ.",
+ "onboarding.notifications.body": "ദിവസം ഒന്നിലധികം അറിയിപ്പില്ല; വൈകുന്നേരം, നിങ്ങൾ നീങ്ങിയെങ്കിൽ മാത്രം. ലോക്ക് സ്ക്രീനിൽ അക്കങ്ങളില്ല.",
+ "onboarding.continue": "തുടരൂ"
+}

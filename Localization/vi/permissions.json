@@ -1,0 +1,8 @@
+{
+ "CFBundleDisplayName": "Factum",
+ "NSHealthShareUsageDescription": "Factum đọc số bước, quãng đường và số tầng bạn đã leo để cho thấy cả ngày của bạn cộng lại thành gì. Dữ liệu Sức khỏe của bạn ở lại trên thiết bị.",
+ "NSHealthUpdateUsageDescription": "Factum lưu các buổi chạy và đi bộ, kèm lộ trình, vào Sức khỏe.",
+ "NSLocationWhenInUseUsageDescription": "Factum chỉ dùng vị trí của bạn trong buổi chạy hoặc đi bộ do bạn bắt đầu, để đo quãng đường và vẽ lộ trình.",
+ "NSMotionUsageDescription": "Factum đếm bước chân để ước tính quãng đường khi không có GPS.",
+ "NSPhotoLibraryAddUsageDescription": "Factum lưu ảnh vào thư viện ảnh khi bạn chạm Lưu."
+}

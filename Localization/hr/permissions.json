@@ -1,0 +1,8 @@
+{
+ "CFBundleDisplayName": "Factum",
+ "NSHealthShareUsageDescription": "Factum čita tvoje korake, udaljenost i prijeđene katove da pokaže čemu odgovara tvoj dan. Podaci iz Zdravlja ostaju na tvom uređaju.",
+ "NSHealthUpdateUsageDescription": "Factum sprema tvoja trčanja i šetnje, s rutom, u Zdravlje.",
+ "NSLocationWhenInUseUsageDescription": "Factum koristi tvoju lokaciju samo tijekom trčanja ili šetnje koju pokreneš, za mjerenje udaljenosti i crtanje rute.",
+ "NSMotionUsageDescription": "Factum broji korake za procjenu udaljenosti kad GPS nije dostupan.",
+ "NSPhotoLibraryAddUsageDescription": "Factum sprema sliku u tvoju fototeku kad dodirneš Spremi."
+}

@@ -1,0 +1,90 @@
+{
+ "watch.today.sofar": "Bugün şu ana dek",
+ "watch.today.example": "Örnek gün",
+ "watch.today.onFoot": "Yaya",
+ "watch.today.steps": {
+  "plural": {
+   "one": "%lld adım",
+   "other": "%lld adım"
+  }
+ },
+ "watch.today.pushes": {
+  "plural": {
+   "one": "%lld itiş",
+   "other": "%lld itiş"
+  }
+ },
+ "watch.today.flights": {
+  "plural": {
+   "one": "%lld kat merdiven",
+   "other": "%lld kat merdiven"
+  }
+ },
+ "watch.today.a11y": "Bugün %@ yol aldın.",
+ "watch.today.noData.title": "Bugün hareket verisi yok.",
+ "watch.today.noData.detail": "Sağlık erişimi kapalı ya da saatin yanında olmayabilir.",
+ "watch.today.tooLittle": "Bugün yalnızca az bir hareket kaydedildi.",
+ "watch.today.paused": "Özetler duraklatıldı.",
+ "watch.today.confirm": "Bu epey büyük. %@ doğru mu?",
+ "watch.today.confirmYes": "Evet, doğru",
+ "watch.share.button": "iPhone’undan paylaş",
+ "watch.handoff.title": "iPhone’da Factum’u aç",
+ "watch.handoff.share": "Gününü oradan paylaş.",
+ "watch.connect.headline": "Bugün harika bir şey yaptın. Gör bakalım.",
+ "watch.connect.highlight": "Gör bakalım.",
+ "watch.connect.button": "Apple Sağlık’ı bağla",
+ "watch.connect.notNow": "Şimdi değil",
+ "watch.connect.failed": "Sağlık’a ulaşılamadı. Tekrar dene.",
+ "watch.go.title": "Sıradaki başarıya koş.",
+ "watch.go.run": "Koşu başlat",
+ "watch.go.walk": "Yürüyüş başlat",
+ "watch.go.spoken": "Sesli geri sayım",
+ "watch.go.proCaption": "Factum Pro’ya dahil",
+ "watch.pro.title": "Factum Pro",
+ "watch.pro.body": "Bilekten koşu Factum Pro ile gelir. iPhone’unda Factum’dan abone ol.",
+ "watch.pro.open": "iPhone’da aç",
+ "watch.pro.restore": "Alımları Geri Yükle",
+ "watch.pro.none": "Abonelik bulunamadı.",
+ "watch.pro.unreachable": "App Store’a ulaşılamadı.",
+ "watch.run.next": "Sırada: %1$@, %2$@",
+ "watch.run.to": "kaldı: %@",
+ "watch.run.countdownA11y": "%2$@ için %1$@",
+ "watch.run.hit.run": "Koşarak tamamladın: %@.",
+ "watch.run.hit.walk": "Yürüyerek tamamladın: %@.",
+ "watch.run.hit.wheelchair": "Tamamladın: %@.",
+ "watch.run.paused": "Duraklatıldı",
+ "watch.run.pause": "Duraklat",
+ "watch.run.resume": "Sürdür",
+ "watch.run.holdToEnd": "Basılı tut: bitir",
+ "watch.run.end": "Koşuyu veya yürüyüşü bitir",
+ "watch.run.saving": "Kaydediliyor",
+ "watch.run.paceKm": "%@ /km",
+ "watch.run.paceMi": "%@ /mil",
+ "watch.run.noGPS": "GPS yok. Adım sayılıyor.",
+ "watch.run.precise": "Kesin Konum kapalı.",
+ "watch.run.notRecording": "Sağlık’a kaydedilmiyor.",
+ "watch.summary.none.run": "Bir koşu.",
+ "watch.summary.none.walk": "Bir yürüyüş.",
+ "watch.summary.one.run": "Bir koşu. Bir başarı.",
+ "watch.summary.feats.run": {
+  "plural": {
+   "one": "Bir koşu. %2$@ başarı.",
+   "other": "Bir koşu. %2$@ başarı."
+  }
+ },
+ "watch.summary.one.walk": "Bir yürüyüş. Bir başarı.",
+ "watch.summary.feats.walk": {
+  "plural": {
+   "one": "Bir yürüyüş. %2$@ başarı.",
+   "other": "Bir yürüyüş. %2$@ başarı."
+  }
+ },
+ "watch.summary.stats": "%1$@, %2$@",
+ "watch.summary.done": "Bitti",
+ "watch.complication.name": "Günün",
+ "watch.complication.description": "Bugünkü mesafe ve neye denk geldiği.",
+ "watch.complication.today": "Bugün %@",
+ "watch.complication.noComparison": "Bugünün karşılaştırması için Factum’u aç.",
+ "watch.complication.open": "Gününü görmek için Factum’u aç.",
+ "watch.complication.pro": "Factum Pro gününü burada gösterir."
+}

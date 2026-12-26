@@ -1,0 +1,15 @@
+{
+ "shortcut.today": [
+  "ಇಂದು ${applicationName} ನಲ್ಲಿ ನಾನು ಏನು ಮಾಡಿದೆ",
+  "${applicationName} ಪ್ರಕಾರ ಇಂದು ನಾನು ಎಷ್ಟು ದೂರ ಸಾಗಿದೆ"
+ ],
+ "shortcut.startRun": [
+  "${applicationName} ನಲ್ಲಿ ಓಟ ಶುರುಮಾಡು"
+ ],
+ "shortcut.showDay": [
+  "${applicationName} ನಲ್ಲಿ ನನ್ನ ದಿನ ತೋರಿಸು"
+ ],
+ "shortcut.showWeek": [
+  "${applicationName} ನಲ್ಲಿ ನನ್ನ ವಾರ ತೋರಿಸು"
+ ]
+}

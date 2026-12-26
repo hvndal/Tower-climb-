@@ -1,0 +1,23 @@
+{
+  "widget.today.name": "Ma",
+  "widget.today.description": "Mivel ér fel a napod.",
+  "widget.today.empty": "Nyisd meg a Factumot a napodért.",
+  "widget.today.empty.short": "Factum megnyitása",
+  "widget.today.distance": "Ma %@",
+  "widget.today.under": "ma",
+  "widget.today.ready": "Kész a napod.",
+  "widget.example": "Mintanap",
+  "widget.locked": "Ez a widget a Factum Pro része.",
+  "widget.locked.short": "Factum Pro",
+  "widget.live.run": "Futás",
+  "widget.live.walk": "Séta",
+  "widget.live.paused": "Szünetel",
+  "widget.live.togo": "%1$@ múlva: %2$@",
+  "widget.live.next": "Következő: %1$@, %2$@",
+  "widget.live.passed": {
+    "plural": {
+      "one": "%lld bravúr megvan",
+      "other": "%lld bravúr megvan"
+    }
+  }
+}

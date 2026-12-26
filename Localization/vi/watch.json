@@ -1,0 +1,85 @@
+{
+ "watch.today.sofar": "Từ sáng đến giờ",
+ "watch.today.example": "Ngày mẫu",
+ "watch.today.onFoot": "Đi bằng chân",
+ "watch.today.steps": {
+  "plural": {
+   "other": "%lld bước"
+  }
+ },
+ "watch.today.pushes": {
+  "plural": {
+   "other": "%lld lượt đẩy"
+  }
+ },
+ "watch.today.flights": {
+  "plural": {
+   "other": "%lld tầng cầu thang"
+  }
+ },
+ "watch.today.a11y": "Hôm nay bạn đã di chuyển %@.",
+ "watch.today.noData.title": "Hôm nay chưa có dữ liệu.",
+ "watch.today.noData.detail": "Có thể quyền Sức khỏe đang tắt, hoặc bạn không đeo đồng hồ.",
+ "watch.today.tooLittle": "Hôm nay mới ghi được một chút vận động.",
+ "watch.today.paused": "Tổng kết đang tạm dừng.",
+ "watch.today.confirm": "Con số lớn đấy. %@ có đúng không?",
+ "watch.today.confirmYes": "Đúng rồi",
+ "watch.share.button": "Chia sẻ từ iPhone",
+ "watch.handoff.title": "Mở Factum trên iPhone",
+ "watch.handoff.share": "Chia sẻ ngày của bạn từ đó.",
+ "watch.connect.headline": "Hôm nay bạn đã làm điều tuyệt vời. Xem đó là gì.",
+ "watch.connect.highlight": "Xem đó là gì.",
+ "watch.connect.button": "Kết nối Sức khỏe",
+ "watch.connect.notNow": "Để sau",
+ "watch.connect.failed": "Không kết nối được Sức khỏe. Thử lại.",
+ "watch.go.title": "Chạy tới cột mốc tiếp theo.",
+ "watch.go.run": "Bắt đầu chạy",
+ "watch.go.walk": "Bắt đầu đi bộ",
+ "watch.go.spoken": "Đếm ngược giọng nói",
+ "watch.go.proCaption": "Có trong Factum Pro",
+ "watch.pro.title": "Factum Pro",
+ "watch.pro.body": "Chạy từ cổ tay là tính năng của Factum Pro. Đăng ký trong Factum trên iPhone.",
+ "watch.pro.open": "Mở trên iPhone",
+ "watch.pro.restore": "Khôi phục mục đã mua",
+ "watch.pro.none": "Không tìm thấy gói đăng ký.",
+ "watch.pro.unreachable": "Không kết nối được App Store.",
+ "watch.run.next": "Tiếp: %1$@, %2$@",
+ "watch.run.to": "nữa tới %@",
+ "watch.run.countdownA11y": "Còn %1$@ tới %2$@",
+ "watch.run.hit.run": "Bạn vừa chạy xong %@.",
+ "watch.run.hit.walk": "Bạn vừa đi bộ xong %@.",
+ "watch.run.hit.wheelchair": "Bạn vừa đi hết %@.",
+ "watch.run.paused": "Đã tạm dừng",
+ "watch.run.pause": "Tạm dừng",
+ "watch.run.resume": "Tiếp tục",
+ "watch.run.holdToEnd": "Giữ để kết thúc",
+ "watch.run.end": "Kết thúc buổi tập",
+ "watch.run.saving": "Đang lưu",
+ "watch.run.paceKm": "%@ /km",
+ "watch.run.paceMi": "%@ /mi",
+ "watch.run.noGPS": "Không có GPS. Đang đếm bước.",
+ "watch.run.precise": "Vị trí chính xác đang tắt.",
+ "watch.run.notRecording": "Không lưu vào Sức khỏe.",
+ "watch.summary.none.run": "Một buổi chạy.",
+ "watch.summary.none.walk": "Một buổi đi bộ.",
+ "watch.summary.one.run": "Một buổi chạy. Một cột mốc.",
+ "watch.summary.feats.run": {
+  "plural": {
+   "other": "Một buổi chạy. %2$@ cột mốc."
+  }
+ },
+ "watch.summary.one.walk": "Một buổi đi bộ. Một cột mốc.",
+ "watch.summary.feats.walk": {
+  "plural": {
+   "other": "Một buổi đi bộ. %2$@ cột mốc."
+  }
+ },
+ "watch.summary.stats": "%1$@, %2$@",
+ "watch.summary.done": "Xong",
+ "watch.complication.name": "Ngày của bạn",
+ "watch.complication.description": "Quãng đường hôm nay và nó tương đương với gì.",
+ "watch.complication.today": "%@ hôm nay",
+ "watch.complication.noComparison": "Mở Factum để xem so sánh hôm nay.",
+ "watch.complication.open": "Mở Factum để xem ngày của bạn.",
+ "watch.complication.pro": "Factum Pro hiện ngày của bạn ở đây."
+}

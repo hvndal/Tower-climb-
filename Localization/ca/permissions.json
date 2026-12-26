@@ -1,0 +1,8 @@
+{
+ "CFBundleDisplayName": "Factum",
+ "NSHealthShareUsageDescription": "Factum llegeix els teus passos, la distància i els pisos pujats per mostrar-te a què equival el teu dia. Les dades de Salut no surten del dispositiu.",
+ "NSHealthUpdateUsageDescription": "Factum desa a Salut les teves curses i caminades, amb la ruta.",
+ "NSLocationWhenInUseUsageDescription": "Factum fa servir la localització només durant una cursa o caminada que comencis, per mesurar la distància i dibuixar la ruta.",
+ "NSMotionUsageDescription": "Factum compta els teus passos per estimar la distància quan no hi ha GPS.",
+ "NSPhotoLibraryAddUsageDescription": "Factum desa una imatge a la teva fototeca quan toques Desar."
+}

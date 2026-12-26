@@ -1,0 +1,118 @@
+{
+  "share.action.share": "शेअर",
+  "share.action.shareAll": "सर्व शेअर",
+  "share.action.photo": "माझा फोटो",
+  "share.action.save": "जतन",
+  "share.action.edit": "बदला",
+  "share.button.card": "हे कार्ड शेअर करा",
+  "share.all.save": "सर्व Photos मध्ये जतन करा",
+  "share.cancel": "रद्द करा",
+  "share.ok": "ठीक",
+  "share.save.done": {
+    "plural": {
+      "one": "Photos मध्ये जतन झाले",
+      "other": "%lld चित्रं Photos मध्ये जतन झाली"
+    }
+  },
+  "share.save.denied.title": "Factum ला Photos मध्ये जोडता येत नाही",
+  "share.save.denied.message": "चित्रं जतन करण्यासाठी सेटिंग्जमध्ये Factum ला फोटो जोडण्याची परवानगी द्या.",
+  "share.save.openSettings": "सेटिंग्ज उघडा",
+  "share.save.failed": "चित्र जतन करता आले नाही.",
+  "share.error.render": "चित्र तयार करता आले नाही.",
+  "share.edit.title": "तुमचे कार्ड",
+  "share.edit.format": "स्वरूप",
+  "share.format.story": "स्टोरी",
+  "share.format.post": "पोस्ट",
+  "share.format.sticker": "माझा फोटो",
+  "share.edit.name": "माझे नाव दाखवा",
+  "share.edit.flights": "मजले दाखवा",
+  "share.edit.date": "तारीख दाखवा",
+  "share.edit.mark": "Factum चिन्ह",
+  "share.edit.done": "पूर्ण",
+  "share.mark.hide": "Factum चिन्ह दिसत आहे. लपवण्यासाठी दोनदा टॅप करा.",
+  "share.mark.show": "Factum चिन्ह लपवले आहे. दाखवण्यासाठी दोनदा टॅप करा.",
+  "share.photo.title": "माझा फोटो",
+  "share.photo.change": "फोटो बदला",
+  "share.photo.hint": "स्टिकर ओढा, चिमटीने लहान-मोठा करा आणि फिरवा.",
+  "share.photo.failed": "तो फोटो उघडता आला नाही.",
+  "share.photo.sticker": "स्टिकर",
+  "share.photo.move.up": "वर हलवा",
+  "share.photo.move.down": "खाली हलवा",
+  "share.photo.move.left": "डावीकडे हलवा",
+  "share.photo.move.right": "उजवीकडे हलवा",
+  "share.photo.turn.left": "डावीकडे फिरवा",
+  "share.photo.turn.right": "उजवीकडे फिरवा",
+  "share.image.example": "उदाहरणाचा दिवस",
+  "share.image.number.today": "आज मी %@ अंतर पार केलं.",
+  "share.image.number.week": "या आठवड्यात मी %@ पार केले.",
+  "share.image.number.month": "या महिन्यात मी %@ पार केले.",
+  "share.image.number.past": "मी %@ अंतर पार केलं.",
+  "share.image.number.detail.foot": "पायी",
+  "share.image.number.detail.wheelchair": "माझ्या व्हीलचेअरमध्ये",
+  "share.image.foot.today": "आज पायी %@",
+  "share.image.pushed.today": "आज व्हीलचेअरने %@",
+  "share.image.foot.soFar": "आज आतापर्यंत पायी %@",
+  "share.image.pushed.soFar": "आतापर्यंत व्हीलचेअरने %@",
+  "share.image.foot.week": "या आठवड्यात पायी %@",
+  "share.image.pushed.week": "या आठवड्यात व्हीलचेअरने %@",
+  "share.image.foot.month": "या महिन्यात पायी %@",
+  "share.image.pushed.month": "या महिन्यात व्हीलचेअरने %@",
+  "share.image.foot.past": "पायी %@",
+  "share.image.pushed.past": "व्हीलचेअरने %@",
+  "share.image.flights.today": {
+    "plural": {
+      "one": "आज जिन्याचा %lld मजला",
+      "other": "आज जिन्याचे %lld मजले"
+    }
+  },
+  "share.image.flights.week": {
+    "plural": {
+      "one": "या आठवड्यात जिन्याचा %lld मजला",
+      "other": "या आठवड्यात जिन्याचे %lld मजले"
+    }
+  },
+  "share.image.flights.month": {
+    "plural": {
+      "one": "या महिन्यात जिन्याचा %lld मजला",
+      "other": "या महिन्यात जिन्याचे %lld मजले"
+    }
+  },
+  "share.image.flights.past": {
+    "plural": {
+      "one": "जिन्याचा %lld मजला",
+      "other": "जिन्याचे %lld मजले"
+    }
+  },
+  "share.image.bestDay.one": "%@ ने मोठा भार उचलला.",
+  "share.image.bestDay.two": "%1$@ आणि %2$@ यांनी मोठा भार उचलला.",
+  "share.image.bestDay.detail.foot": "माझ्या उत्तम दिवशी पायी %@",
+  "share.image.bestDay.detail.wheelchair": "माझ्या उत्तम दिवशी रेटून %@",
+  "share.image.about": "सुमारे %@",
+  "share.image.start": "सुरुवात",
+  "share.image.stat.onFoot": "पायी",
+  "share.image.stat.pushed": "व्हीलचेअरने",
+  "share.image.stat.bestDay": "उत्तम दिवस",
+  "share.image.stat.flights": {
+    "plural": {
+      "one": "मजला",
+      "other": "मजले"
+    }
+  },
+  "share.image.stat.steps": {
+    "plural": {
+      "one": "पाऊल",
+      "other": "पावलं"
+    }
+  },
+  "share.image.stat.pushes": {
+    "plural": {
+      "one": "रेटा",
+      "other": "रेटे"
+    }
+  },
+  "share.edit.style": "शैली",
+  "share.style.classic": "क्लासिक",
+  "share.style.plain": "साधी",
+  "share.style.lime": "लाइम",
+  "share.style.pro": "साधी आणि लाइम शैली Factum Pro सोबत मिळतात."
+}

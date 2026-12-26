@@ -1,0 +1,20 @@
+{
+ "collection.empty": "هنا ستتجمع إنجازاتك.",
+ "collection.filter": "تصفية",
+ "collection.filter.all": "الكل",
+ "collection.settings": "الإعدادات",
+ "collection.kind.transport": "وسائل النقل",
+ "collection.kind.food": "طعام",
+ "collection.kind.science": "علوم",
+ "collection.kind.deep": "أعماق البحر",
+ "collection.kind.odd": "طرائف",
+ "collection.date.week": "أسبوع %@",
+ "collection.date.run": "خلال جولة، %@",
+ "collection.older.note": "الإنجازات الأقدم محفوظة على iPhone. يعرضها Factum Pro كلها.",
+ "collection.older.button": "عرض Factum Pro",
+ "collection.truth.recorded": "حقيقة موثقة",
+ "collection.truth.disputed": "مختلف عليه: المصادر تتباين",
+ "collection.truth.legend": "أسطورة",
+ "collection.detail.source": "المصدر: %@",
+ "collection.detail.run": "مررت به في جولة طولها %@."
+}

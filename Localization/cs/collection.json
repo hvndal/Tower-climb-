@@ -1,0 +1,20 @@
+{
+ "collection.empty": "Tady se budou sbírat tvoje mety.",
+ "collection.filter": "Filtr",
+ "collection.filter.all": "Vše",
+ "collection.settings": "Nastavení",
+ "collection.kind.transport": "Doprava",
+ "collection.kind.food": "Jídlo",
+ "collection.kind.science": "Věda",
+ "collection.kind.deep": "Hlubiny",
+ "collection.kind.odd": "Kuriozity",
+ "collection.date.week": "Týden od %@",
+ "collection.date.run": "Cestou, %@",
+ "collection.older.note": "Starší mety zůstávají v iPhonu. Factum Pro je ukáže všechny.",
+ "collection.older.button": "Zobrazit Factum Pro",
+ "collection.truth.recorded": "Doložený údaj",
+ "collection.truth.disputed": "Sporné: zdroje se liší",
+ "collection.truth.legend": "Legenda",
+ "collection.detail.source": "Zdroj: %@",
+ "collection.detail.run": "Míjeno na trase dlouhé %@."
+}

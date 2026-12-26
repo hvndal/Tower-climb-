@@ -1,0 +1,251 @@
+{
+ "recap.a11y.close": "ਬੰਦ ਕਰੋ",
+ "recap.a11y.next": "ਅਗਲਾ ਕਾਰਡ",
+ "recap.a11y.previous": "ਪਿਛਲਾ ਕਾਰਡ",
+ "recap.a11y.position": "ਕਾਰਡ %1$lld, ਕੁੱਲ %2$lld",
+ "recap.bridge.1": "ਤੁਲਨਾ ਲਈ",
+ "recap.bridge.2": "ਅੰਦਾਜ਼ਾ ਲਾਉਣ ਲਈ",
+ "recap.bridge.3": "ਦੂਜੇ ਸ਼ਬਦਾਂ ਵਿੱਚ",
+ "recap.bridge.4": "ਪੈਮਾਨੇ ਵਜੋਂ",
+ "recap.bridge.5": "ਜਾਂ ਇੰਝ ਕਹੀਏ",
+ "recap.bridge.6": "ਨਾਲ-ਨਾਲ ਰੱਖ ਕੇ",
+ "recap.header.hours": "ਤੁਹਾਡਾ ਦਿਨ, ਕੋਲੋਸੀਅਮ ਵਾਂਗ",
+ "recap.header.twist": "ਅਤੇ ਨਾਲੇ",
+ "recap.header.best": "ਦਿਨ-ਬ-ਦਿਨ",
+ "recap.header.climb": "ਸਿੱਧਾ ਉੱਪਰ",
+ "recap.header.type": "ਤੁਹਾਡਾ ਅੰਦਾਜ਼",
+ "recap.header.odd": "ਕਿਸੇ ਨੇ ਪੁੱਛਿਆ ਨਹੀਂ, ਪਰ",
+ "recap.header.ride": "ਸਾਈਕਲ 'ਤੇ",
+ "recap.header.swim": "ਪਾਣੀ ਵਿੱਚ",
+ "recap.opener.day.today.named.1": "%1$@,\nਤੁਸੀਂ ਅੱਜ %2$@ ਦਾ ਸਫ਼ਰ ਕੀਤਾ।",
+ "recap.opener.day.today.named.2": "%1$@,\nਤੁਹਾਡਾ ਦਿਨ %2$@ ਦਾ ਰਿਹਾ।",
+ "recap.opener.day.today.named.3": "%1$@,\nਅੱਜ ਦਾ ਜੋੜ %2$@ ਬਣਿਆ।",
+ "recap.opener.day.today.named.4": "ਅੱਜ ਦਾ ਕੁੱਲ, %1$@:\n%2$@।",
+ "recap.opener.day.today.named.5": "ਅੱਜ %2$@।\nਸਭ ਤੁਹਾਡਾ, %1$@।",
+ "recap.opener.day.today.named.6": "%1$@,\nਤੁਸੀਂ ਅੱਜ %2$@ ਤੈਅ ਕੀਤੇ।",
+ "recap.opener.day.today.named.7": "%1$@,\nਤੁਸੀਂ ਅੱਜ %2$@ ਪਿੱਛੇ ਛੱਡ ਦਿੱਤੇ।",
+ "recap.opener.day.today.named.8": "%2$@।\nਇਹ ਰਿਹਾ ਤੁਹਾਡਾ ਦਿਨ, %1$@।",
+ "recap.opener.day.today.anon.1": "ਤੁਸੀਂ ਅੱਜ\n%@ ਦਾ ਸਫ਼ਰ ਕੀਤਾ।",
+ "recap.opener.day.today.anon.2": "ਤੁਹਾਡਾ ਦਿਨ ਰਿਹਾ\n%@ ਦਾ।",
+ "recap.opener.day.today.anon.3": "ਅੱਜ ਦਾ ਜੋੜ ਬਣਿਆ\n%@।",
+ "recap.opener.day.today.anon.4": "ਅੱਜ ਦਾ ਕੁੱਲ:\n%@।",
+ "recap.opener.day.today.anon.5": "ਅੱਜ %@।\nਸਭ ਤੁਹਾਡਾ।",
+ "recap.opener.day.today.anon.6": "ਤੁਸੀਂ ਅੱਜ\n%@ ਤੈਅ ਕੀਤੇ।",
+ "recap.opener.day.today.anon.7": "ਤੁਸੀਂ ਅੱਜ\n%@ ਪਿੱਛੇ ਛੱਡ ਦਿੱਤੇ।",
+ "recap.opener.day.today.anon.8": "%@।\nਇਹ ਰਿਹਾ ਤੁਹਾਡਾ ਦਿਨ।",
+ "recap.opener.day.sofar.named.1": "%1$@,\nਤੁਸੀਂ ਅੱਜ ਹੁਣ ਤੱਕ %2$@ ਦਾ ਸਫ਼ਰ ਕੀਤਾ ਹੈ।",
+ "recap.opener.day.sofar.anon.1": "ਤੁਸੀਂ ਅੱਜ ਹੁਣ ਤੱਕ\n%@ ਦਾ ਸਫ਼ਰ ਕੀਤਾ ਹੈ।",
+ "recap.opener.day.sofar.named.2": "%1$@,\nਅੱਜ ਹੁਣ ਤੱਕ: %2$@।",
+ "recap.opener.day.sofar.anon.2": "ਅੱਜ ਹੁਣ ਤੱਕ:\n%@।",
+ "recap.opener.day.yesterday.named.1": "%1$@,\nਤੁਸੀਂ ਕੱਲ੍ਹ %2$@ ਦਾ ਸਫ਼ਰ ਕੀਤਾ।",
+ "recap.opener.day.yesterday.anon.1": "ਤੁਸੀਂ ਕੱਲ੍ਹ\n%@ ਦਾ ਸਫ਼ਰ ਕੀਤਾ।",
+ "recap.opener.day.yesterday.named.2": "%1$@,\nਕੱਲ੍ਹ ਦਾ ਜੋੜ %2$@ ਬਣਿਆ।",
+ "recap.opener.day.yesterday.anon.2": "ਕੱਲ੍ਹ ਦਾ ਜੋੜ ਬਣਿਆ\n%@।",
+ "recap.opener.day.earlier.named.1": "%1$@,\nਤੁਸੀਂ %3$@ ਨੂੰ %2$@ ਦਾ ਸਫ਼ਰ ਕੀਤਾ।",
+ "recap.opener.day.earlier.anon.1": "ਤੁਸੀਂ %2$@ ਨੂੰ\n%1$@ ਦਾ ਸਫ਼ਰ ਕੀਤਾ।",
+ "recap.opener.week.done.named.1": "%1$@, ਤੁਹਾਡਾ ਹਫ਼ਤਾ %2$@ ਦਾ ਰਿਹਾ",
+ "recap.opener.week.done.anon.1": "ਤੁਹਾਡਾ ਹਫ਼ਤਾ %@ ਦਾ ਰਿਹਾ",
+ "recap.opener.week.done.named.2": "%1$@,\nਉਸ ਹਫ਼ਤੇ ਦਾ ਜੋੜ %2$@ ਬਣਿਆ।",
+ "recap.opener.week.done.anon.2": "ਉਸ ਹਫ਼ਤੇ ਦਾ ਜੋੜ ਬਣਿਆ\n%@।",
+ "recap.opener.week.sofar.named.1": "%1$@, ਇਸ ਹਫ਼ਤੇ ਹੁਣ ਤੱਕ: %2$@",
+ "recap.opener.week.sofar.anon.1": "ਇਸ ਹਫ਼ਤੇ ਹੁਣ ਤੱਕ:\n%@",
+ "recap.opener.month.done.named.1": "%1$@, ਤੁਹਾਡਾ ਮਹੀਨਾ %2$@ ਦਾ ਰਿਹਾ",
+ "recap.opener.month.done.anon.1": "ਤੁਹਾਡਾ ਮਹੀਨਾ ਰਿਹਾ\n%@ ਦਾ",
+ "recap.opener.month.sofar.named.1": "%1$@, ਇਸ ਮਹੀਨੇ ਹੁਣ ਤੱਕ: %2$@",
+ "recap.opener.month.sofar.anon.1": "ਇਸ ਮਹੀਨੇ ਹੁਣ ਤੱਕ:\n%@",
+ "recap.opener.week.first": {
+  "plural": {
+   "one": "ਤੁਹਾਡਾ ਪਹਿਲਾ %2$@ ਦਿਨ:\n%3$@ ਪੈਦਲ।",
+   "other": "ਤੁਹਾਡੇ ਪਹਿਲੇ %2$@ ਦਿਨ:\n%3$@ ਪੈਦਲ।"
+  }
+ },
+ "recap.opener.week.first.wheels": {
+  "plural": {
+   "one": "ਤੁਹਾਡਾ ਪਹਿਲਾ %2$@ ਦਿਨ:\n%3$@।",
+   "other": "ਤੁਹਾਡੇ ਪਹਿਲੇ %2$@ ਦਿਨ:\n%3$@।"
+  }
+ },
+ "recap.number.both": {
+  "plural": {
+   "one": "ਪੈਦਲ। ਕਦਮ: %2$@, ਪੌੜੀਆਂ ਦੀਆਂ ਮੰਜ਼ਿਲਾਂ: %3$@।",
+   "other": "ਪੈਦਲ। ਕਦਮ: %2$@, ਪੌੜੀਆਂ ਦੀਆਂ ਮੰਜ਼ਿਲਾਂ: %3$@।"
+  }
+ },
+ "recap.number.steps": {
+  "plural": {
+   "one": "ਪੈਦਲ। ਕਦਮ: %2$@।",
+   "other": "ਪੈਦਲ। ਕਦਮ: %2$@।"
+  }
+ },
+ "recap.number.flights": {
+  "plural": {
+   "one": "ਪੈਦਲ। ਪੌੜੀਆਂ ਦੀ %2$@ ਮੰਜ਼ਿਲ।",
+   "other": "ਪੈਦਲ। ਪੌੜੀਆਂ ਦੀਆਂ %2$@ ਮੰਜ਼ਿਲਾਂ।"
+  }
+ },
+ "recap.number.foot": "ਪੈਦਲ।",
+ "recap.number.pushes": {
+  "plural": {
+   "one": "%2$@ ਪੁਸ਼।",
+   "other": "%2$@ ਪੁਸ਼।"
+  }
+ },
+ "recap.number.wheels": "ਵ੍ਹੀਲਚੇਅਰ 'ਤੇ ਤੈਅ ਦੂਰੀ।",
+ "recap.number.week.both": {
+  "plural": {
+   "one": "ਪੈਦਲ। ਸੱਤ ਦਿਨਾਂ ਵਿੱਚ ਕਦਮ: %2$@, ਮੰਜ਼ਿਲਾਂ: %3$@।",
+   "other": "ਪੈਦਲ। ਸੱਤ ਦਿਨਾਂ ਵਿੱਚ ਕਦਮ: %2$@, ਮੰਜ਼ਿਲਾਂ: %3$@।"
+  }
+ },
+ "recap.number.week.steps": {
+  "plural": {
+   "one": "ਪੈਦਲ। ਸੱਤ ਦਿਨਾਂ ਵਿੱਚ ਕਦਮ: %2$@।",
+   "other": "ਪੈਦਲ। ਸੱਤ ਦਿਨਾਂ ਵਿੱਚ ਕਦਮ: %2$@।"
+  }
+ },
+ "recap.number.week.pushes": {
+  "plural": {
+   "one": "ਸੱਤ ਦਿਨਾਂ ਵਿੱਚ %2$@ ਪੁਸ਼।",
+   "other": "ਸੱਤ ਦਿਨਾਂ ਵਿੱਚ %2$@ ਪੁਸ਼।"
+  }
+ },
+ "recap.laps.almost": {
+  "plural": {
+   "one": "%2$@ ਪੂਰਾ ਚੱਕਰ, ਅਤੇ ਅਗਲੇ ਵਿੱਚ ਵੀ ਕਾਫ਼ੀ ਅੱਗੇ।",
+   "other": "%2$@ ਪੂਰੇ ਚੱਕਰ, ਅਤੇ ਅਗਲੇ ਵਿੱਚ ਵੀ ਕਾਫ਼ੀ ਅੱਗੇ।"
+  }
+ },
+ "recap.towards.percent": "ਰਾਹ ਦਾ %@ ਪੂਰਾ।",
+ "recap.towards.start": "ਸ਼ੁਰੂ",
+ "recap.as_of": "%@ ਤੱਕ ਦੇ ਅੰਕੜੇ।",
+ "recap.mark.jets": "ਯਾਤਰੀ ਜਹਾਜ਼",
+ "recap.mark.balloons": "ਮੌਸਮੀ ਗੁਬਾਰੇ",
+ "recap.mark.space": "ਪੁਲਾੜ",
+ "recap.mark.whale": "ਵ੍ਹੇਲ ਦੀ ਸਭ ਤੋਂ ਡੂੰਘੀ ਚੁੱਭੀ",
+ "recap.mark.ocean": "ਸਮੁੰਦਰ ਦੀ ਔਸਤ ਡੂੰਘਾਈ",
+ "recap.climb.about_height": "ਲਗਭਗ %@",
+ "recap.hour.headline": "%@ 'ਤੇ ਤੁਹਾਡਾ ਜੋਸ਼ ਜਾਗਿਆ।",
+ "recap.hour.lime": "%@ 'ਤੇ",
+ "recap.hour.detail": "ਇੱਕ ਘੰਟੇ ਵਿੱਚ %@।",
+ "recap.hour.almost": {
+  "plural": {
+   "one": "ਇੱਕ ਘੰਟੇ ਵਿੱਚ %2$@। ਇਸੇ ਨਾਲ ਲਗਭਗ %3$@ ਚੱਕਰ।",
+   "other": "ਇੱਕ ਘੰਟੇ ਵਿੱਚ %2$@। ਇਸੇ ਨਾਲ ਲਗਭਗ %3$@ ਚੱਕਰ।"
+  }
+ },
+ "recap.hour.times": {
+  "plural": {
+   "one": "ਇੱਕ ਘੰਟੇ ਵਿੱਚ %2$@। ਇਸੇ ਨਾਲ %3$@ ਚੱਕਰ।",
+   "other": "ਇੱਕ ਘੰਟੇ ਵਿੱਚ %2$@। ਇਸੇ ਨਾਲ %3$@ ਚੱਕਰ।"
+  }
+ },
+ "recap.hour.more": {
+  "plural": {
+   "one": "ਇੱਕ ਘੰਟੇ ਵਿੱਚ %2$@। ਇਸੇ ਨਾਲ %3$@ ਤੋਂ ਵੱਧ ਚੱਕਰ।",
+   "other": "ਇੱਕ ਘੰਟੇ ਵਿੱਚ %2$@। ਇਸੇ ਨਾਲ %3$@ ਤੋਂ ਵੱਧ ਚੱਕਰ।"
+  }
+ },
+ "recap.climb.detail": {
+  "plural": {
+   "one": "ਪੌੜੀਆਂ ਦੀ %2$@ ਮੰਜ਼ਿਲ, ਲਗਭਗ %3$@।",
+   "other": "ਪੌੜੀਆਂ ਦੀਆਂ %2$@ ਮੰਜ਼ਿਲਾਂ, ਲਗਭਗ %3$@।"
+  }
+ },
+ "recap.climb.topped.golden_gate_tower_height": "ਤੁਸੀਂ ਗੋਲਡਨ ਗੇਟ ਨੂੰ ਪਿੱਛੇ ਛੱਡ ਦਿੱਤਾ।",
+ "recap.climb.topped.golden_gate_tower_height.lime": "ਗੋਲਡਨ ਗੇਟ ਨੂੰ ਪਿੱਛੇ ਛੱਡ ਦਿੱਤਾ।",
+ "recap.climb.topped.golden_gate_tower_height.detail": {
+  "plural": {
+   "one": "%2$@ ਮੰਜ਼ਿਲ, ਲਗਭਗ %3$@। ਇਸ ਦੇ ਟਾਵਰ %4$@ ਉੱਚੇ ਹਨ।",
+   "other": "%2$@ ਮੰਜ਼ਿਲਾਂ, ਲਗਭਗ %3$@। ਇਸ ਦੇ ਟਾਵਰ %4$@ ਉੱਚੇ ਹਨ।"
+  }
+ },
+ "recap.climb.topped.tokyo_tower_height": "ਤੁਸੀਂ ਟੋਕੀਓ ਟਾਵਰ ਨੂੰ ਪਿੱਛੇ ਛੱਡ ਦਿੱਤਾ।",
+ "recap.climb.topped.tokyo_tower_height.lime": "ਟੋਕੀਓ ਟਾਵਰ ਨੂੰ ਪਿੱਛੇ ਛੱਡ ਦਿੱਤਾ।",
+ "recap.climb.topped.tokyo_tower_height.detail": {
+  "plural": {
+   "one": "%2$@ ਮੰਜ਼ਿਲ, ਲਗਭਗ %3$@। ਟਾਵਰ %4$@ ਉੱਚਾ ਹੈ।",
+   "other": "%2$@ ਮੰਜ਼ਿਲਾਂ, ਲਗਭਗ %3$@। ਟਾਵਰ %4$@ ਉੱਚਾ ਹੈ।"
+  }
+ },
+ "recap.twist.colosseum.about": "ਤੁਸੀਂ ਇਸ ਦੀ ਲਗਭਗ ਪੂਰੀ ਉਚਾਈ ਵੀ ਚੜ੍ਹ ਲਈ।",
+ "recap.twist.colosseum.about.lime": "ਲਗਭਗ ਪੂਰੀ ਉਚਾਈ ਵੀ ਚੜ੍ਹ ਲਈ।",
+ "recap.twist.colosseum.full": "ਤੁਸੀਂ ਇਸ ਦੀ ਪੂਰੀ ਉਚਾਈ ਵੀ ਚੜ੍ਹ ਲਈ।",
+ "recap.twist.colosseum.full.lime": "ਪੂਰੀ ਉਚਾਈ ਵੀ ਚੜ੍ਹ ਲਈ।",
+ "recap.best.one": "%@ ਨੇ ਸਭ ਤੋਂ ਵੱਧ ਜ਼ੋਰ ਲਾਇਆ।",
+ "recap.best.two": "%1$@ ਅਤੇ %2$@ ਨੇ ਸਭ ਤੋਂ ਵੱਧ ਜ਼ੋਰ ਲਾਇਆ।",
+ "recap.best.detail": "%1$@। ਹਫ਼ਤੇ ਦਾ %2$@ ਇੱਕੋ ਦਿਨ ਵਿੱਚ।",
+ "recap.best.detail.two": "ਹਰ ਇੱਕ ਲਗਭਗ %@।",
+ "recap.type.lastLight.headline": "ਤੁਸੀਂ ਸ਼ਾਮ ਦੇ ਰਾਹੀ ਹੋ।",
+ "recap.type.lastLight.lime": "ਸ਼ਾਮ ਦੇ ਰਾਹੀ ਹੋ।",
+ "recap.type.lastLight.detail": "ਤੁਹਾਡੀ %@ ਦੂਰੀ ਸ਼ਾਮ 5 ਵਜੇ ਤੋਂ ਬਾਅਦ ਆਈ। ਦਿਨ ਢਲ ਰਿਹਾ ਸੀ। ਤੁਸੀਂ ਨਹੀਂ।",
+ "recap.type.firstLight.headline": "ਤੁਸੀਂ ਸਵੇਰ ਦੇ ਰਾਹੀ ਹੋ।",
+ "recap.type.firstLight.lime": "ਸਵੇਰ ਦੇ ਰਾਹੀ ਹੋ।",
+ "recap.type.firstLight.detail": "ਤੁਹਾਡੀ %@ ਦੂਰੀ ਸਵੇਰੇ 10 ਵਜੇ ਤੋਂ ਪਹਿਲਾਂ ਆਈ। ਦਿਨ ਹਾਲੇ ਜਾਗਿਆ ਹੀ ਸੀ। ਤੁਸੀਂ ਜਾਗ ਚੁੱਕੇ ਸੀ।",
+ "recap.type.lunchBreak.headline": "ਤੁਸੀਂ ਦੁਪਹਿਰ ਦੇ ਰਾਹੀ ਹੋ।",
+ "recap.type.lunchBreak.lime": "ਦੁਪਹਿਰ ਦੇ ਰਾਹੀ ਹੋ।",
+ "recap.type.lunchBreak.detail": "ਤੁਹਾਡੀ %@ ਦੂਰੀ ਸਵੇਰੇ 11 ਤੋਂ ਦੁਪਹਿਰ 2 ਵਜੇ ਵਿਚਕਾਰ ਆਈ।",
+ "recap.type.weekend.headline": "ਤੁਸੀਂ ਵੀਕਐਂਡ ਦੇ ਰਾਹੀ ਹੋ।",
+ "recap.type.weekend.lime": "ਵੀਕਐਂਡ ਦੇ ਰਾਹੀ ਹੋ।",
+ "recap.type.weekend.detail": "ਤੁਹਾਡੀ %@ ਦੂਰੀ ਵੀਕਐਂਡ 'ਤੇ ਆਈ।",
+ "recap.odd.elephant": "ਤੁਸੀਂ ਹਾਥੀ ਨਾਲੋਂ ਵੱਧ ਤੁਰੇ।",
+ "recap.odd.elephant.lime": "ਹਾਥੀ ਨਾਲੋਂ ਵੱਧ ਤੁਰੇ।",
+ "recap.odd.elephant.wheels": "ਤੁਸੀਂ ਹਾਥੀ ਨਾਲੋਂ ਵੱਧ ਸਫ਼ਰ ਕੀਤਾ।",
+ "recap.odd.elephant.wheels.lime": "ਹਾਥੀ ਨਾਲੋਂ ਵੱਧ ਸਫ਼ਰ ਕੀਤਾ।",
+ "recap.odd.elephant.day": "%1$@ ਦੇ ਫ਼ਰਕ ਨਾਲ। ਚਿੜੀਆਘਰ ਦਾ ਹਾਥੀ ਔਸਤਨ ਇੱਕ ਦਿਨ ਵਿੱਚ %2$@ ਤੁਰਦਾ ਹੈ।",
+ "recap.odd.elephant.week": "%1$@ ਦੇ ਫ਼ਰਕ ਨਾਲ। ਚਿੜੀਆਘਰ ਦਾ ਹਾਥੀ ਔਸਤਨ ਇੱਕ ਹਫ਼ਤੇ ਵਿੱਚ %2$@ ਤੁਰਦਾ ਹੈ।",
+ "recap.activity.ride": "ਤੁਸੀਂ ਸਾਈਕਲ 'ਤੇ %@ ਤੈਅ ਕੀਤੇ।",
+ "recap.activity.swim": "ਤੁਸੀਂ %@ ਤੈਰਾਕੀ ਕੀਤੀ।",
+ "recap.share.moved": "ਮੈਂ %@ ਦਾ ਸਫ਼ਰ ਕੀਤਾ।",
+ "recap.share.foot.today": "ਅੱਜ %@ ਪੈਦਲ",
+ "recap.share.foot.yesterday": "ਕੱਲ੍ਹ %@ ਪੈਦਲ",
+ "recap.share.foot.day": "%2$@ ਨੂੰ %1$@ ਪੈਦਲ",
+ "recap.share.foot.month": "ਇਸ ਮਹੀਨੇ %@ ਪੈਦਲ",
+ "recap.share.foot.past": "%@ ਪੈਦਲ",
+ "recap.share.wheels.today": "ਅੱਜ %@",
+ "recap.share.wheels.yesterday": "ਕੱਲ੍ਹ %@",
+ "recap.share.wheels.day": "%2$@ ਨੂੰ %1$@",
+ "recap.share.wheels.month": "ਇਸ ਮਹੀਨੇ %@",
+ "recap.share.wheels.past": "ਵ੍ਹੀਲਚੇਅਰ 'ਤੇ %@",
+ "recap.share.total.foot": "ਪੈਦਲ",
+ "recap.share.total.distance": "ਦੂਰੀ",
+ "recap.share.total.flights": {
+  "plural": {
+   "one": "ਮੰਜ਼ਿਲ",
+   "other": "ਮੰਜ਼ਿਲਾਂ"
+  }
+ },
+ "recap.share.total.pushes": {
+  "plural": {
+   "one": "ਪੁਸ਼",
+   "other": "ਪੁਸ਼"
+  }
+ },
+ "recap.share.total.bestday": "ਵਧੀਆ ਦਿਨ",
+ "recap.share.mark.hide": "Factum ਨਿਸ਼ਾਨ ਲੁਕਾਓ",
+ "recap.share.mark.show": "Factum ਨਿਸ਼ਾਨ ਦਿਖਾਓ",
+ "recap.name.title": "ਤੁਹਾਨੂੰ ਕੀ ਕਹਿ ਕੇ ਬੁਲਾਈਏ?",
+ "recap.name.field": "ਪਹਿਲਾ ਨਾਮ",
+ "recap.name.detail": "ਸਿਰਫ਼ ਪਹਿਲਾ ਨਾਮ। ਇਹ ਤੁਹਾਡੀਆਂ ਡਿਵਾਈਸਾਂ 'ਤੇ ਹੀ ਰਹਿੰਦਾ ਹੈ।",
+ "recap.name.continue": "ਜਾਰੀ ਰੱਖੋ",
+ "recap.name.skip": "ਛੱਡੋ",
+ "recap.confirm.title": "ਬਹੁਤ ਵੱਡਾ ਅੰਕੜਾ ਹੈ। %@ ਠੀਕ ਹੈ?",
+ "recap.confirm.yes": "ਹਾਂ, ਠੀਕ ਹੈ",
+ "recap.confirm.no": "ਠੀਕ ਨਹੀਂ",
+ "recap.updated": "ਅੱਪਡੇਟ ਹੋਇਆ",
+ "recap.lime.colosseum_lap": "ਕੋਲੋਸੀਅਮ",
+ "recap.lime.colosseum_height": "ਕੋਲੋਸੀਅਮ",
+ "recap.lime.golden_gate_length": "ਗੋਲਡਨ ਗੇਟ ਪੁਲ",
+ "recap.lime.golden_gate_tower_height": "ਗੋਲਡਨ ਗੇਟ ਪੁਲ",
+ "recap.lime.tokyo_tower_height": "ਟੋਕੀਓ ਟਾਵਰ",
+ "recap.lime.marathon": "ਮੈਰਾਥਨ",
+ "recap.lime.zoo_elephant_day": "ਹਾਥੀ",
+ "recap.lime.zoo_elephant_week": "ਹਾਥੀ",
+ "recap.lime.jp_yamanote_loop": "ਯਾਮਾਨੋਤੇ ਲਾਈਨ",
+ "recap.lime.han_river_swim": "ਹਾਨ ਨਦੀ",
+ "recap.lime.garden_snail_day": "ਵੱਡੇ ਸੈਰ-ਸਪਾਟੇ",
+ "recap.lime.space_karman_line": "ਪੁਲਾੜ ਵਿੱਚ",
+ "recap.lime.jet_cruise_altitude": "ਯਾਤਰੀ ਜਹਾਜ਼",
+ "recap.lime.deepest_whale_dive": "ਕਿਸੇ ਵੀ ਵ੍ਹੇਲ ਜਿੰਨਾ ਡੂੰਘਾ",
+ "recap.lime.average_ocean_depth": "ਔਸਤ ਡੂੰਘਾਈ",
+ "recap.lime.challenger_deep": "ਸਭ ਤੋਂ ਡੂੰਘੀ ਥਾਂ"
+}

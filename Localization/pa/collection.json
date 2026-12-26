@@ -1,0 +1,20 @@
+{
+ "collection.empty": "ਤੁਹਾਡੇ ਕਾਰਨਾਮੇ ਇੱਥੇ ਇਕੱਠੇ ਹੋਣਗੇ।",
+ "collection.filter": "ਫਿਲਟਰ",
+ "collection.filter.all": "ਸਾਰੇ",
+ "collection.settings": "ਸੈਟਿੰਗਾਂ",
+ "collection.kind.transport": "ਆਵਾਜਾਈ",
+ "collection.kind.food": "ਖਾਣਾ",
+ "collection.kind.science": "ਵਿਗਿਆਨ",
+ "collection.kind.deep": "ਡੂੰਘਾ ਸਮੁੰਦਰ",
+ "collection.kind.odd": "ਅਨੋਖੀਆਂ ਗੱਲਾਂ",
+ "collection.date.week": "%@ ਵਾਲਾ ਹਫ਼ਤਾ",
+ "collection.date.run": "ਦੌੜ 'ਤੇ, %@",
+ "collection.older.note": "ਪੁਰਾਣੇ ਤੁਹਾਡੇ iPhone 'ਤੇ ਸਾਂਭੇ ਹਨ। Factum Pro ਸਾਰੇ ਦਿਖਾਉਂਦਾ ਹੈ।",
+ "collection.older.button": "Factum Pro ਦੇਖੋ",
+ "collection.truth.recorded": "ਦਰਜ ਤੱਥ",
+ "collection.truth.disputed": "ਵਿਵਾਦਿਤ: ਸਰੋਤ ਵੱਖਰੇ ਹਨ",
+ "collection.truth.legend": "ਦੰਤ-ਕਥਾ",
+ "collection.detail.source": "ਸਰੋਤ: %@",
+ "collection.detail.run": "%@ ਦੀ ਦੌੜ ਵਿੱਚ ਪਾਰ ਕੀਤਾ।"
+}

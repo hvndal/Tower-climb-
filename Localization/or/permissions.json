@@ -1,0 +1,8 @@
+{
+ "CFBundleDisplayName": "Factum",
+ "NSHealthShareUsageDescription": "ଆପଣଙ୍କ ଦିନର ହିସାବ ଦେଖାଇବାକୁ Factum ଆପଣଙ୍କ ପାଦ, ଦୂରତା ଓ ଚଢ଼ିଥିବା ମହଲା ପଢ଼େ। ଆପଣଙ୍କ Health ତଥ୍ୟ ଆପଣଙ୍କ ଡିଭାଇସ୍‌ରେ ରହେ।",
+ "NSHealthUpdateUsageDescription": "Factum ଆପଣଙ୍କ ଦୌଡ଼ ଓ ପଦଚାରଣାକୁ ତାହାର ରାସ୍ତା ସହ Health ରେ ସେଭ୍ କରେ।",
+ "NSLocationWhenInUseUsageDescription": "ଦୂରତା ମାପିବା ଓ ରାସ୍ତା ଆଙ୍କିବା ପାଇଁ Factum କେବଳ ଆପଣ ଆରମ୍ଭ କରିଥିବା ଦୌଡ଼ କିମ୍ବା ପଦଚାରଣା ସମୟରେ ଆପଣଙ୍କ ଲୋକେସନ୍ ବ୍ୟବହାର କରେ।",
+ "NSMotionUsageDescription": "GPS ଉପଲବ୍ଧ ନଥିଲେ ଦୂରତା ଆକଳନ ପାଇଁ Factum ଆପଣଙ୍କ ପାଦ ଗଣେ।",
+ "NSPhotoLibraryAddUsageDescription": "ଆପଣ 'ସେଭ୍' ଟାପ୍ କଲେ Factum ଆପଣଙ୍କ ଫଟୋ ଲାଇବ୍ରେରୀରେ ଛବି ସେଭ୍ କରେ।"
+}

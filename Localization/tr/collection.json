@@ -1,0 +1,20 @@
+{
+ "collection.empty": "Başarıların burada birikecek.",
+ "collection.filter": "Filtrele",
+ "collection.filter.all": "Tümü",
+ "collection.settings": "Ayarlar",
+ "collection.kind.transport": "Ulaşım",
+ "collection.kind.food": "Yiyecek",
+ "collection.kind.science": "Bilim",
+ "collection.kind.deep": "Derin deniz",
+ "collection.kind.odd": "Tuhaflıklar",
+ "collection.date.week": "%@ haftası",
+ "collection.date.run": "Antrenmanda, %@",
+ "collection.older.note": "Eskiler iPhone’unda saklanıyor. Factum Pro hepsini gösterir.",
+ "collection.older.button": "Factum Pro’yu gör",
+ "collection.truth.recorded": "Kayıtlı bilgi",
+ "collection.truth.disputed": "Tartışmalı: kaynaklar farklı",
+ "collection.truth.legend": "Efsane",
+ "collection.detail.source": "Kaynak: %@",
+ "collection.detail.run": "%@ yol alırken geçildi."
+}

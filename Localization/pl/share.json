@@ -1,0 +1,134 @@
+{
+ "share.action.share": "Udostępnij",
+ "share.action.shareAll": "Wszystkie",
+ "share.action.photo": "Moje foto",
+ "share.action.save": "Zachowaj",
+ "share.action.edit": "Edytuj",
+ "share.button.card": "Udostępnij tę kartę",
+ "share.all.save": "Zachowaj wszystkie w Zdjęciach",
+ "share.cancel": "Anuluj",
+ "share.ok": "OK",
+ "share.save.done": {
+  "plural": {
+   "one": "Zachowano w Zdjęciach",
+   "few": "Zachowano %lld obrazki w Zdjęciach",
+   "many": "Zachowano %lld obrazków w Zdjęciach",
+   "other": "Zachowano %lld obrazka w Zdjęciach"
+  }
+ },
+ "share.save.denied.title": "Factum nie może dodawać do Zdjęć",
+ "share.save.denied.message": "Aby zachowywać obrazki, pozwól Factum dodawać zdjęcia w Ustawieniach.",
+ "share.save.openSettings": "Otwórz Ustawienia",
+ "share.save.failed": "Nie udało się zachować obrazka.",
+ "share.error.render": "Nie udało się utworzyć obrazka.",
+ "share.edit.title": "Twoja karta",
+ "share.edit.format": "Format",
+ "share.format.story": "Relacja",
+ "share.format.post": "Post",
+ "share.format.sticker": "Moje foto",
+ "share.edit.name": "Pokaż moje imię",
+ "share.edit.flights": "Pokaż piętra",
+ "share.edit.date": "Pokaż datę",
+ "share.edit.mark": "Znak Factum",
+ "share.edit.done": "Gotowe",
+ "share.mark.hide": "Znak Factum widoczny. Stuknij dwukrotnie, by ukryć.",
+ "share.mark.show": "Znak Factum ukryty. Stuknij dwukrotnie, by pokazać.",
+ "share.photo.title": "Moje zdjęcie",
+ "share.photo.change": "Zmień zdjęcie",
+ "share.photo.hint": "Przeciągaj, szczypaj i obracaj naklejkę.",
+ "share.photo.failed": "Nie udało się otworzyć tego zdjęcia.",
+ "share.photo.sticker": "Naklejka",
+ "share.photo.move.up": "W górę",
+ "share.photo.move.down": "W dół",
+ "share.photo.move.left": "W lewo",
+ "share.photo.move.right": "W prawo",
+ "share.photo.turn.left": "Obróć w lewo",
+ "share.photo.turn.right": "Obróć w prawo",
+ "share.image.example": "Przykładowy dzień",
+ "share.image.number.today": "Mam dziś za sobą %@.",
+ "share.image.number.week": "Mam w tym tygodniu %@.",
+ "share.image.number.month": "Mam w tym miesiącu %@.",
+ "share.image.number.past": "Mam za sobą %@.",
+ "share.image.number.detail.foot": "Pieszo",
+ "share.image.number.detail.wheelchair": "Na moim wózku",
+ "share.image.foot.today": "%@ pieszo dzisiaj",
+ "share.image.pushed.today": "%@ na wózku dzisiaj",
+ "share.image.foot.soFar": "%@ pieszo dziś do tej pory",
+ "share.image.pushed.soFar": "%@ na wózku dziś do tej pory",
+ "share.image.foot.week": "%@ pieszo w tym tygodniu",
+ "share.image.pushed.week": "%@ na wózku w tym tygodniu",
+ "share.image.foot.month": "%@ pieszo w tym miesiącu",
+ "share.image.pushed.month": "%@ na wózku w tym miesiącu",
+ "share.image.foot.past": "%@ pieszo",
+ "share.image.pushed.past": "%@ na wózku",
+ "share.image.flights.today": {
+  "plural": {
+   "one": "%lld piętro po schodach dzisiaj",
+   "few": "%lld piętra po schodach dzisiaj",
+   "many": "%lld pięter po schodach dzisiaj",
+   "other": "%lld piętra po schodach dzisiaj"
+  }
+ },
+ "share.image.flights.week": {
+  "plural": {
+   "one": "%lld piętro w tym tygodniu",
+   "few": "%lld piętra w tym tygodniu",
+   "many": "%lld pięter w tym tygodniu",
+   "other": "%lld piętra w tym tygodniu"
+  }
+ },
+ "share.image.flights.month": {
+  "plural": {
+   "one": "%lld piętro w tym miesiącu",
+   "few": "%lld piętra w tym miesiącu",
+   "many": "%lld pięter w tym miesiącu",
+   "other": "%lld piętra w tym miesiącu"
+  }
+ },
+ "share.image.flights.past": {
+  "plural": {
+   "one": "%lld piętro po schodach",
+   "few": "%lld piętra po schodach",
+   "many": "%lld pięter po schodach",
+   "other": "%lld piętra po schodach"
+  }
+ },
+ "share.image.bestDay.one": "Najmocniejszy dzień tygodnia: %@.",
+ "share.image.bestDay.two": "%1$@ i %2$@ ciągnęły najmocniej.",
+ "share.image.bestDay.detail.foot": "%@ pieszo w mój najlepszy dzień",
+ "share.image.bestDay.detail.wheelchair": "%@ na wózku w mój najlepszy dzień",
+ "share.image.about": "ok. %@",
+ "share.image.start": "start",
+ "share.image.stat.onFoot": "pieszo",
+ "share.image.stat.pushed": "na wózku",
+ "share.image.stat.bestDay": "top dzień",
+ "share.image.stat.flights": {
+  "plural": {
+   "one": "piętro",
+   "few": "piętra",
+   "many": "pięter",
+   "other": "piętra"
+  }
+ },
+ "share.image.stat.steps": {
+  "plural": {
+   "one": "krok",
+   "few": "kroki",
+   "many": "kroków",
+   "other": "kroku"
+  }
+ },
+ "share.image.stat.pushes": {
+  "plural": {
+   "one": "pchnięcie",
+   "few": "pchnięcia",
+   "many": "pchnięć",
+   "other": "pchnięcia"
+  }
+ },
+ "share.edit.style": "Styl",
+ "share.style.classic": "Klasyczny",
+ "share.style.plain": "Prosty",
+ "share.style.lime": "Limonka",
+ "share.style.pro": "Style Prosty i Limonka są w Factum Pro."
+}

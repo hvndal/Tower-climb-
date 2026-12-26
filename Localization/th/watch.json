@@ -1,0 +1,85 @@
+{
+ "watch.today.sofar": "วันนี้จนถึงตอนนี้",
+ "watch.today.example": "วันตัวอย่าง",
+ "watch.today.onFoot": "เดินเท้า",
+ "watch.today.steps": {
+  "plural": {
+   "other": "%lld ก้าว"
+  }
+ },
+ "watch.today.pushes": {
+  "plural": {
+   "other": "เข็น %lld ครั้ง"
+  }
+ },
+ "watch.today.flights": {
+  "plural": {
+   "other": "ขึ้นบันได %lld ชั้น"
+  }
+ },
+ "watch.today.a11y": "วันนี้คุณไปได้ %@",
+ "watch.today.noData.title": "วันนี้ไม่มีข้อมูลการเคลื่อนไหว",
+ "watch.today.noData.detail": "อาจปิดการเข้าถึงแอปสุขภาพ หรือไม่ได้สวมนาฬิกา",
+ "watch.today.tooLittle": "วันนี้บันทึกการเคลื่อนไหวได้เพียงเล็กน้อย",
+ "watch.today.paused": "พักการสรุปอยู่",
+ "watch.today.confirm": "เยอะมากเลย %@ ถูกต้องไหม",
+ "watch.today.confirmYes": "ใช่ ถูกแล้ว",
+ "watch.share.button": "แชร์จาก iPhone ของคุณ",
+ "watch.handoff.title": "เปิด Factum บน iPhone",
+ "watch.handoff.share": "แชร์วันของคุณจากที่นั่น",
+ "watch.connect.headline": "วันนี้คุณทำเรื่องเยี่ยมไว้ มาดูกันว่าอะไร",
+ "watch.connect.highlight": "มาดูกันว่าอะไร",
+ "watch.connect.button": "เชื่อมต่อ Apple Health",
+ "watch.connect.notNow": "ไว้ทีหลัง",
+ "watch.connect.failed": "ติดต่อแอปสุขภาพไม่ได้ ลองอีกครั้ง",
+ "watch.go.title": "วิ่งไปหาหมุดหมายถัดไป",
+ "watch.go.run": "เริ่มวิ่ง",
+ "watch.go.walk": "เริ่มเดิน",
+ "watch.go.spoken": "เสียงนับถอยหลัง",
+ "watch.go.proCaption": "รวมอยู่ใน Factum Pro",
+ "watch.pro.title": "Factum Pro",
+ "watch.pro.body": "การวิ่งจากข้อมือมาพร้อม Factum Pro สมัครได้ใน Factum บน iPhone ของคุณ",
+ "watch.pro.open": "เปิดบน iPhone",
+ "watch.pro.restore": "กู้คืนการซื้อ",
+ "watch.pro.none": "ไม่พบการสมัครสมาชิก",
+ "watch.pro.unreachable": "ติดต่อ App Store ไม่ได้",
+ "watch.run.next": "ถัดไป: %1$@, %2$@",
+ "watch.run.to": "ถึง %@",
+ "watch.run.countdownA11y": "อีก %1$@ ถึง %2$@",
+ "watch.run.hit.run": "คุณเพิ่งวิ่งครบ %@",
+ "watch.run.hit.walk": "คุณเพิ่งเดินครบ %@",
+ "watch.run.hit.wheelchair": "คุณเพิ่งไปครบ %@",
+ "watch.run.paused": "หยุดพักอยู่",
+ "watch.run.pause": "พัก",
+ "watch.run.resume": "ไปต่อ",
+ "watch.run.holdToEnd": "กดค้างเพื่อจบ",
+ "watch.run.end": "จบการวิ่งหรือเดิน",
+ "watch.run.saving": "กำลังบันทึก",
+ "watch.run.paceKm": "%@ /กม.",
+ "watch.run.paceMi": "%@ /ไมล์",
+ "watch.run.noGPS": "ไม่มี GPS กำลังนับก้าว",
+ "watch.run.precise": "ปิดตำแหน่งที่แน่นอนอยู่",
+ "watch.run.notRecording": "ไม่ได้บันทึกลงแอปสุขภาพ",
+ "watch.summary.none.run": "วิ่งหนึ่งครั้ง",
+ "watch.summary.none.walk": "เดินหนึ่งครั้ง",
+ "watch.summary.one.run": "วิ่งหนึ่งครั้ง หนึ่งหมุดหมาย",
+ "watch.summary.feats.run": {
+  "plural": {
+   "other": "วิ่งหนึ่งครั้ง %2$@ หมุดหมาย"
+  }
+ },
+ "watch.summary.one.walk": "เดินหนึ่งครั้ง หนึ่งหมุดหมาย",
+ "watch.summary.feats.walk": {
+  "plural": {
+   "other": "เดินหนึ่งครั้ง %2$@ หมุดหมาย"
+  }
+ },
+ "watch.summary.stats": "%1$@, %2$@",
+ "watch.summary.done": "เสร็จ",
+ "watch.complication.name": "วันของคุณ",
+ "watch.complication.description": "ระยะทางวันนี้และสิ่งที่เทียบได้",
+ "watch.complication.today": "วันนี้ %@",
+ "watch.complication.noComparison": "เปิด Factum ดูการเปรียบเทียบของวันนี้",
+ "watch.complication.open": "เปิด Factum เพื่อดูวันของคุณ",
+ "watch.complication.pro": "Factum Pro แสดงวันของคุณที่นี่"
+}

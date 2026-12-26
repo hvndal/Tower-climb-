@@ -1,0 +1,8 @@
+{
+ "CFBundleDisplayName": "Factum",
+ "NSHealthShareUsageDescription": "Factumは、歩数・距離・上った階数を読み取り、あなたの1日がどれくらいになるかをお見せします。ヘルスケアのデータはデバイス内に保存されます。",
+ "NSHealthUpdateUsageDescription": "Factumは、ランとウォークをルートと一緒にヘルスケアに保存します。",
+ "NSLocationWhenInUseUsageDescription": "Factumは、あなたが開始したランやウォークの間だけ位置情報を使い、距離の計測とルートの描画を行います。",
+ "NSMotionUsageDescription": "Factumは、GPSが使えないときに距離を推定するため、歩数をカウントします。",
+ "NSPhotoLibraryAddUsageDescription": "Factumは、「保存」をタップしたときに写真ライブラリに画像を保存します。"
+}

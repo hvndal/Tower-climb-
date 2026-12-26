@@ -1,0 +1,118 @@
+{
+ "share.action.share": "শেয়ার",
+ "share.action.shareAll": "সব শেয়ার",
+ "share.action.photo": "আমার ছবি",
+ "share.action.save": "সেভ",
+ "share.action.edit": "বদলান",
+ "share.button.card": "এই কার্ড শেয়ার করুন",
+ "share.all.save": "সব ‘ফটোস’-এ সেভ করুন",
+ "share.cancel": "বাতিল",
+ "share.ok": "ঠিক আছে",
+ "share.save.done": {
+  "plural": {
+   "one": "ফটোস-এ সেভ হয়েছে",
+   "other": "ফটোস-এ সেভ হয়েছে"
+  }
+ },
+ "share.save.denied.title": "Factum ফটোস-এ যোগ করতে পারছে না",
+ "share.save.denied.message": "ছবি সেভ করতে সেটিংসে Factum-কে ছবি যোগ করার অনুমতি দিন।",
+ "share.save.openSettings": "সেটিংস খুলুন",
+ "share.save.failed": "ছবিটি সেভ করা যায়নি।",
+ "share.error.render": "ছবিটি বানানো যায়নি।",
+ "share.edit.title": "আপনার কার্ড",
+ "share.edit.format": "ফরম্যাট",
+ "share.format.story": "স্টোরি",
+ "share.format.post": "পোস্ট",
+ "share.format.sticker": "আমার ছবি",
+ "share.edit.name": "আমার নাম দেখান",
+ "share.edit.flights": "সিঁড়ির তলা দেখান",
+ "share.edit.date": "তারিখ দেখান",
+ "share.edit.mark": "Factum চিহ্ন",
+ "share.edit.done": "সম্পন্ন",
+ "share.mark.hide": "Factum চিহ্ন, দেখা যাচ্ছে। লুকাতে দুবার ট্যাপ করুন।",
+ "share.mark.show": "Factum চিহ্ন, লুকানো। দেখাতে দুবার ট্যাপ করুন।",
+ "share.photo.title": "আমার ছবি",
+ "share.photo.change": "ছবি বদলান",
+ "share.photo.hint": "স্টিকারটি টেনে সরান, চিমটি দিন, ঘোরান।",
+ "share.photo.failed": "ছবিটি খোলা যায়নি।",
+ "share.photo.sticker": "স্টিকার",
+ "share.photo.move.up": "ওপরে সরান",
+ "share.photo.move.down": "নিচে সরান",
+ "share.photo.move.left": "বাঁয়ে সরান",
+ "share.photo.move.right": "ডানে সরান",
+ "share.photo.turn.left": "বাঁয়ে ঘোরান",
+ "share.photo.turn.right": "ডানে ঘোরান",
+ "share.image.example": "উদাহরণের দিন",
+ "share.image.number.today": "আজ আমি %@ চলেছি।",
+ "share.image.number.week": "এ সপ্তাহে আমি %@ চলেছি।",
+ "share.image.number.month": "এ মাসে আমি %@ চলেছি।",
+ "share.image.number.past": "আমি %@ চলেছি।",
+ "share.image.number.detail.foot": "পায়ে হেঁটে",
+ "share.image.number.detail.wheelchair": "আমার হুইলচেয়ারে",
+ "share.image.foot.today": "আজ পায়ে হেঁটে %@",
+ "share.image.pushed.today": "আজ হুইলচেয়ারে %@",
+ "share.image.foot.soFar": "আজ এ পর্যন্ত পায়ে হেঁটে %@",
+ "share.image.pushed.soFar": "আজ এ পর্যন্ত হুইলচেয়ারে %@",
+ "share.image.foot.week": "এ সপ্তাহে পায়ে হেঁটে %@",
+ "share.image.pushed.week": "এ সপ্তাহে হুইলচেয়ারে %@",
+ "share.image.foot.month": "এ মাসে পায়ে হেঁটে %@",
+ "share.image.pushed.month": "এ মাসে হুইলচেয়ারে %@",
+ "share.image.foot.past": "পায়ে হেঁটে %@",
+ "share.image.pushed.past": "হুইলচেয়ারে %@",
+ "share.image.flights.today": {
+  "plural": {
+   "one": "আজ সিঁড়ি %lld তলা",
+   "other": "আজ সিঁড়ি %lld তলা"
+  }
+ },
+ "share.image.flights.week": {
+  "plural": {
+   "one": "এ সপ্তাহে সিঁড়ি %lld তলা",
+   "other": "এ সপ্তাহে সিঁড়ি %lld তলা"
+  }
+ },
+ "share.image.flights.month": {
+  "plural": {
+   "one": "এ মাসে সিঁড়ি %lld তলা",
+   "other": "এ মাসে সিঁড়ি %lld তলা"
+  }
+ },
+ "share.image.flights.past": {
+  "plural": {
+   "one": "সিঁড়ি %lld তলা",
+   "other": "সিঁড়ি %lld তলা"
+  }
+ },
+ "share.image.bestDay.one": "%@ সবচেয়ে বেশি খেটেছে।",
+ "share.image.bestDay.two": "%1$@ আর %2$@ সবচেয়ে বেশি খেটেছে।",
+ "share.image.bestDay.detail.foot": "সেরা দিনে পায়ে হেঁটে %@",
+ "share.image.bestDay.detail.wheelchair": "সেরা দিনে হুইলচেয়ারে %@",
+ "share.image.about": "প্রায় %@",
+ "share.image.start": "শুরু",
+ "share.image.stat.onFoot": "পায়ে হেঁটে",
+ "share.image.stat.pushed": "হুইলচেয়ারে",
+ "share.image.stat.bestDay": "সেরা দিন",
+ "share.image.stat.flights": {
+  "plural": {
+   "one": "তলা",
+   "other": "তলা"
+  }
+ },
+ "share.image.stat.steps": {
+  "plural": {
+   "one": "পদক্ষেপ",
+   "other": "পদক্ষেপ"
+  }
+ },
+ "share.image.stat.pushes": {
+  "plural": {
+   "one": "পুশ",
+   "other": "পুশ"
+  }
+ },
+ "share.edit.style": "স্টাইল",
+ "share.style.classic": "ক্লাসিক",
+ "share.style.plain": "সাদামাটা",
+ "share.style.lime": "লাইম",
+ "share.style.pro": "‘সাদামাটা’ আর ‘লাইম’ Factum Pro-তে আছে।"
+}

@@ -1,0 +1,20 @@
+{
+ "notify.day.0": "Ngày của bạn đã có kết quả. Đố bạn đoán ra.",
+ "notify.day.1": "Hôm nay cộng lại thành một thứ. Vào xem là gì nhé.",
+ "notify.day.2": "Ngày của bạn có một phép so sánh. Chắc không như bạn nghĩ.",
+ "notify.day.3": "Đã đem ngày của bạn so với thế giới. Xem thử nhé.",
+ "notify.day.4": "Ngày của bạn đã sẵn sàng, đáp án khá lạ.",
+ "notify.day.5": "Hôm nay có một thước đo mới. Xem là gì nhé.",
+ "notify.day.6": "Có điều khó ngờ đang chờ trong Ngày của bạn.",
+ "notify.day.7": "Ngày của bạn đã được đo. Đơn vị có thể làm bạn bất ngờ.",
+ "notify.week.0": "Tuần của bạn đã có kết quả. Đố bạn đoán ra.",
+ "notify.week.1": "Các ngày đang cộng dồn. Vào xem thành gì nhé.",
+ "notify.week.2": "Tuần của bạn vừa được so với một thứ không ngờ.",
+ "notify.week.3": "Tuần của bạn đã sẵn sàng, với một kích cỡ lạ lùng.",
+ "notify.week.4": "Cả một tuần, một thước đo khó ngờ. Xem thử nhé.",
+ "notify.week.5": "Đã cộng cả tuần của bạn. Kết quả đáng xem đấy.",
+ "notify.week.6": "Tuần của bạn có phép so sánh riêng. Một cái hơi lạ.",
+ "notify.week.7": "Có điều khó ngờ đang chờ trong Tuần của bạn.",
+ "notify.trial.body": "Bản dùng thử Factum Pro còn hai ngày. Gói sẽ tự gia hạn trừ khi bạn hủy.",
+ "system.spoken.countdown": "Còn %1$@ tới %2$@."
+}

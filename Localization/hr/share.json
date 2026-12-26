@@ -1,0 +1,126 @@
+{
+ "share.action.share": "Podijeli",
+ "share.action.shareAll": "Podijeli sve",
+ "share.action.photo": "Moja slika",
+ "share.action.save": "Spremi",
+ "share.action.edit": "Uredi",
+ "share.button.card": "Podijeli ovu karticu",
+ "share.all.save": "Spremi sve u Fotografije",
+ "share.cancel": "Odustani",
+ "share.ok": "U redu",
+ "share.save.done": {
+  "plural": {
+   "one": "Spremljeno u Fotografije",
+   "few": "Spremljene %lld slike u Fotografije",
+   "other": "Spremljeno %lld slika u Fotografije"
+  }
+ },
+ "share.save.denied.title": "Factum ne može dodavati u Fotografije",
+ "share.save.denied.message": "Za spremanje slika dopusti Factumu dodavanje fotografija u Postavkama.",
+ "share.save.openSettings": "Otvori Postavke",
+ "share.save.failed": "Slika se nije mogla spremiti.",
+ "share.error.render": "Slika se nije mogla izraditi.",
+ "share.edit.title": "Tvoja kartica",
+ "share.edit.format": "Format",
+ "share.format.story": "Priča",
+ "share.format.post": "Objava",
+ "share.format.sticker": "Moja slika",
+ "share.edit.name": "Prikaži moje ime",
+ "share.edit.flights": "Prikaži katove",
+ "share.edit.date": "Prikaži datum",
+ "share.edit.mark": "Factumov znak",
+ "share.edit.done": "Gotovo",
+ "share.mark.hide": "Factumov znak, prikazan. Dvaput dodirni da ga sakriješ.",
+ "share.mark.show": "Factumov znak, skriven. Dvaput dodirni da ga prikažeš.",
+ "share.photo.title": "Moja slika",
+ "share.photo.change": "Promijeni sliku",
+ "share.photo.hint": "Povuci, uštipni i okreni naljepnicu.",
+ "share.photo.failed": "Tu fotografiju nije bilo moguće otvoriti.",
+ "share.photo.sticker": "Naljepnica",
+ "share.photo.move.up": "Pomakni gore",
+ "share.photo.move.down": "Pomakni dolje",
+ "share.photo.move.left": "Pomakni lijevo",
+ "share.photo.move.right": "Pomakni desno",
+ "share.photo.turn.left": "Okreni lijevo",
+ "share.photo.turn.right": "Okreni desno",
+ "share.image.example": "Primjer dana",
+ "share.image.number.today": "Danas je iza mene %@.",
+ "share.image.number.week": "Ovaj tjedan iza mene je %@.",
+ "share.image.number.month": "Ovaj mjesec iza mene je %@.",
+ "share.image.number.past": "Iza mene je %@.",
+ "share.image.number.detail.foot": "Pješice",
+ "share.image.number.detail.wheelchair": "U kolicima",
+ "share.image.foot.today": "%@ pješice danas",
+ "share.image.pushed.today": "%@ u kolicima danas",
+ "share.image.foot.soFar": "%@ pješice dosad danas",
+ "share.image.pushed.soFar": "%@ u kolicima dosad danas",
+ "share.image.foot.week": "%@ pješice ovaj tjedan",
+ "share.image.pushed.week": "%@ u kolicima ovaj tjedan",
+ "share.image.foot.month": "%@ pješice ovaj mjesec",
+ "share.image.pushed.month": "%@ u kolicima ovaj mjesec",
+ "share.image.foot.past": "%@ pješice",
+ "share.image.pushed.past": "%@ u kolicima",
+ "share.image.flights.today": {
+  "plural": {
+   "one": "%lld kat stuba danas",
+   "few": "%lld kata stuba danas",
+   "other": "%lld katova stuba danas"
+  }
+ },
+ "share.image.flights.week": {
+  "plural": {
+   "one": "%lld kat stuba ovaj tjedan",
+   "few": "%lld kata stuba ovaj tjedan",
+   "other": "%lld katova stuba ovaj tjedan"
+  }
+ },
+ "share.image.flights.month": {
+  "plural": {
+   "one": "%lld kat stuba ovaj mjesec",
+   "few": "%lld kata stuba ovaj mjesec",
+   "other": "%lld katova stuba ovaj mjesec"
+  }
+ },
+ "share.image.flights.past": {
+  "plural": {
+   "one": "%lld kat stuba",
+   "few": "%lld kata stuba",
+   "other": "%lld katova stuba"
+  }
+ },
+ "share.image.bestDay.one": "Najveći dio posla: %@.",
+ "share.image.bestDay.two": "Najveći dio posla: %1$@ i %2$@.",
+ "share.image.bestDay.detail.foot": "%@ pješice mog najboljeg dana",
+ "share.image.bestDay.detail.wheelchair": "%@ u kolicima mog najboljeg dana",
+ "share.image.about": "oko %@",
+ "share.image.start": "start",
+ "share.image.stat.onFoot": "pješice",
+ "share.image.stat.pushed": "u kolicima",
+ "share.image.stat.bestDay": "najbolji dan",
+ "share.image.stat.flights": {
+  "plural": {
+   "one": "kat",
+   "few": "kata",
+   "other": "katova"
+  }
+ },
+ "share.image.stat.steps": {
+  "plural": {
+   "one": "korak",
+   "few": "koraka",
+   "other": "koraka"
+  }
+ },
+ "share.image.stat.pushes": {
+  "plural": {
+   "one": "guranje",
+   "few": "guranja",
+   "other": "guranja"
+  }
+ },
+ "share.edit.style": "Stil",
+ "share.style.classic": "Klasični",
+ "share.style.plain": "Čisti",
+ "share.style.lime": "Limeta",
+ "share.style.pro": "Čisti i Limeta dolaze uz Factum Pro."
+}

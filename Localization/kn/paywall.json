@@ -1,0 +1,69 @@
+{
+ "paywall.headline": "Factum Pro ಜೊತೆ ದೊಡ್ಡ ಸಾಧನೆಗಳು.",
+ "paywall.feature.history": "ಕೇವಲ 30 ದಿನವಲ್ಲ, ನಿಮ್ಮ ಇಡೀ ಸಂಗ್ರಹ",
+ "paywall.feature.feats": "ನಿಮ್ಮ ತಿಂಗಳ ಸಾರಾಂಶ",
+ "paywall.feature.target": "ಯಾವ ಸಾಧನೆಯತ್ತ ಓಡಬೇಕೆಂದು ಆರಿಸಿ",
+ "paywall.feature.spoken": "ಓಡುವಾಗ ಧ್ವನಿ ಕೌಂಟ್‌ಡೌನ್‌ಗಳು",
+ "paywall.feature.watch": "ಪೂರ್ಣ Apple Watch ಆ್ಯಪ್ ಮತ್ತು ಕಾಂಪ್ಲಿಕೇಶನ್‌ಗಳು",
+ "paywall.feature.widgets": "ಎಲ್ಲಾ ವಿಜೆಟ್‌ಗಳು",
+ "paywall.feature.share": "ಹಂಚಿಕೆ ಚಿತ್ರಗಳಿಗೆ ಹೆಚ್ಚು ಶೈಲಿಗಳು",
+ "paywall.free": "ಇಂದು, ನಿಮ್ಮ ವಾರ, ಲೈವ್ ಓಟಗಳು ಮತ್ತು ಕಳೆದ 30 ದಿನ ಉಚಿತವಾಗಿಯೇ ಇರುತ್ತವೆ.",
+ "paywall.plan.monthly": "ಮಾಸಿಕ",
+ "paywall.plan.sixmonths": "6 ತಿಂಗಳು",
+ "paywall.plan.yearly": "ವಾರ್ಷಿಕ",
+ "paywall.bestvalue": "ಉತ್ತಮ ಮೌಲ್ಯ",
+ "paywall.price.monthly": "ತಿಂಗಳಿಗೆ %@",
+ "paywall.price.sixmonths": "6 ತಿಂಗಳಿಗೆ %@",
+ "paywall.price.yearly": "ವರ್ಷಕ್ಕೆ %@",
+ "paywall.permonth": "ತಿಂಗಳಿಗೆ %@",
+ "paywall.saving": "ಮಾಸಿಕಕ್ಕಿಂತ %@ ಕಡಿಮೆ",
+ "paywall.trial.days": {
+  "plural": {
+   "one": "%lld ದಿನ ಉಚಿತ",
+   "other": "%lld ದಿನ ಉಚಿತ"
+  }
+ },
+ "paywall.cta.trial": "ಉಚಿತ ಪ್ರಯೋಗ ಶುರುಮಾಡಿ",
+ "paywall.cta.subscribe": "ಚಂದಾದಾರರಾಗಿ",
+ "paywall.terms.monthly": "ತಿಂಗಳಿಗೆ %@. ರದ್ದುಮಾಡುವವರೆಗೆ ಪ್ರತಿ ತಿಂಗಳು ನವೀಕರಣ.",
+ "paywall.terms.sixmonths": "6 ತಿಂಗಳಿಗೆ %@. ರದ್ದುಮಾಡುವವರೆಗೆ ನವೀಕರಣ.",
+ "paywall.terms.yearly": "ವರ್ಷಕ್ಕೆ %@. ರದ್ದುಮಾಡುವವರೆಗೆ ಪ್ರತಿ ವರ್ಷ ನವೀಕರಣ.",
+ "paywall.terms.monthly.trial": {
+  "plural": {
+   "one": "%1$lld ದಿನ ಉಚಿತ, ನಂತರ ತಿಂಗಳಿಗೆ %2$@. ರದ್ದುಮಾಡುವವರೆಗೆ ಪ್ರತಿ ತಿಂಗಳು ನವೀಕರಣ.",
+   "other": "%1$lld ದಿನ ಉಚಿತ, ನಂತರ ತಿಂಗಳಿಗೆ %2$@. ರದ್ದುಮಾಡುವವರೆಗೆ ಪ್ರತಿ ತಿಂಗಳು ನವೀಕರಣ."
+  }
+ },
+ "paywall.terms.sixmonths.trial": {
+  "plural": {
+   "one": "%1$lld ದಿನ ಉಚಿತ, ನಂತರ 6 ತಿಂಗಳಿಗೆ %2$@. ರದ್ದುಮಾಡುವವರೆಗೆ ನವೀಕರಣ.",
+   "other": "%1$lld ದಿನ ಉಚಿತ, ನಂತರ 6 ತಿಂಗಳಿಗೆ %2$@. ರದ್ದುಮಾಡುವವರೆಗೆ ನವೀಕರಣ."
+  }
+ },
+ "paywall.terms.yearly.trial": {
+  "plural": {
+   "one": "%1$lld ದಿನ ಉಚಿತ, ನಂತರ ವರ್ಷಕ್ಕೆ %2$@. ರದ್ದುಮಾಡುವವರೆಗೆ ಪ್ರತಿ ವರ್ಷ ನವೀಕರಣ.",
+   "other": "%1$lld ದಿನ ಉಚಿತ, ನಂತರ ವರ್ಷಕ್ಕೆ %2$@. ರದ್ದುಮಾಡುವವರೆಗೆ ಪ್ರತಿ ವರ್ಷ ನವೀಕರಣ."
+  }
+ },
+ "paywall.reminder": {
+  "plural": {
+   "one": "ಪ್ರಯೋಗ ಮುಗಿಯುವ %lld ದಿನ ಮೊದಲು ನಿಮಗೆ ನೆನಪಿಸುತ್ತೇವೆ.",
+   "other": "ಪ್ರಯೋಗ ಮುಗಿಯುವ %lld ದಿನಗಳ ಮೊದಲು ನಿಮಗೆ ನೆನಪಿಸುತ್ತೇವೆ."
+  }
+ },
+ "paywall.payment": "ನಿಮ್ಮ Apple ಖಾತೆ ಮೂಲಕ ಪಾವತಿ. ನವೀಕರಣಕ್ಕೆ ಕನಿಷ್ಠ ಒಂದು ದಿನ ಮೊದಲು ಸೆಟ್ಟಿಂಗ್‌ಗಳಲ್ಲಿ ರದ್ದುಮಾಡಿ.",
+ "paywall.keep": "Pro ಮುಗಿದರೂ ಏನೂ ಅಳಿಸುವುದಿಲ್ಲ.",
+ "paywall.restore": "ಖರೀದಿಗಳನ್ನು ಮರುಸ್ಥಾಪಿಸಿ",
+ "paywall.terms.link": "ಬಳಕೆಯ ನಿಯಮಗಳು",
+ "paywall.privacy.link": "ಗೌಪ್ಯತೆ",
+ "paywall.manage": "ಚಂದಾದಾರಿಕೆ ನಿರ್ವಹಿಸಿ",
+ "paywall.active": "ನಿಮ್ಮಲ್ಲಿ Factum Pro ಇದೆ.",
+ "paywall.unavailable": "App Store ಸ್ಪಂದಿಸುತ್ತಿಲ್ಲ, ಆದ್ದರಿಂದ ಬೆಲೆಗಳಿಲ್ಲ. ಆನ್‌ಲೈನ್ ಇದ್ದಾಗ ಮತ್ತೆ ಪ್ರಯತ್ನಿಸಿ.",
+ "paywall.retry": "ಮತ್ತೆ ಪ್ರಯತ್ನಿಸಿ",
+ "paywall.pending": "ಅನುಮೋದನೆಗಾಗಿ ಕಾಯಲಾಗುತ್ತಿದೆ. ಅನುಮೋದನೆಯಾದಾಗ Pro ತಾನಾಗಿ ಆನ್ ಆಗುತ್ತದೆ.",
+ "paywall.failed": "ಖರೀದಿ ಪೂರ್ಣಗೊಳ್ಳಲಿಲ್ಲ. ದಯವಿಟ್ಟು ಮತ್ತೆ ಪ್ರಯತ್ನಿಸಿ.",
+ "paywall.restore.done": "Factum Pro ಮರಳಿದೆ.",
+ "paywall.restore.none": "ಈ Apple ಖಾತೆಯಲ್ಲಿ ಮರುಸ್ಥಾಪಿಸಲು ಚಂದಾದಾರಿಕೆಯಿಲ್ಲ.",
+ "paywall.restore.failed": "App Store ತಲುಪಲಾಗಲಿಲ್ಲ. ನಂತರ ಮತ್ತೆ ಪ್ರಯತ್ನಿಸಿ."
+}

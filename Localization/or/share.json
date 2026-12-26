@@ -1,0 +1,118 @@
+{
+ "share.action.share": "ସେୟାର୍",
+ "share.action.shareAll": "ସବୁ ସେୟାର୍",
+ "share.action.photo": "ମୋ ଫଟୋ",
+ "share.action.save": "ସେଭ୍",
+ "share.action.edit": "ସମ୍ପାଦନ",
+ "share.button.card": "ଏହି କାର୍ଡ ସେୟାର୍ କରନ୍ତୁ",
+ "share.all.save": "ସବୁ Photos ରେ ସେଭ୍ କରନ୍ତୁ",
+ "share.cancel": "ବାତିଲ",
+ "share.ok": "ଠିକ୍",
+ "share.save.done": {
+  "plural": {
+   "one": "%lldଟି ଛବି Photos ରେ ସେଭ୍ ହେଲା",
+   "other": "%lldଟି ଛବି Photos ରେ ସେଭ୍ ହେଲା"
+  }
+ },
+ "share.save.denied.title": "Factum Photos ରେ ଯୋଡ଼ିପାରୁନାହିଁ",
+ "share.save.denied.message": "ଛବି ସେଭ୍ କରିବାକୁ, ସେଟିଂସ୍‌ରେ Factum କୁ ଫଟୋ ଯୋଡ଼ିବା ଅନୁମତି ଦିଅନ୍ତୁ।",
+ "share.save.openSettings": "ସେଟିଂସ୍ ଖୋଲନ୍ତୁ",
+ "share.save.failed": "ଛବିଟି ସେଭ୍ ହୋଇପାରିଲା ନାହିଁ।",
+ "share.error.render": "ଛବିଟି ତିଆରି ହୋଇପାରିଲା ନାହିଁ।",
+ "share.edit.title": "ଆପଣଙ୍କ କାର୍ଡ",
+ "share.edit.format": "ଫର୍ମାଟ୍",
+ "share.format.story": "ଷ୍ଟୋରି",
+ "share.format.post": "ପୋଷ୍ଟ",
+ "share.format.sticker": "ମୋ ଫଟୋ",
+ "share.edit.name": "ମୋ ନାମ ଦେଖାନ୍ତୁ",
+ "share.edit.flights": "ମହଲା ଦେଖାନ୍ତୁ",
+ "share.edit.date": "ତାରିଖ ଦେଖାନ୍ତୁ",
+ "share.edit.mark": "Factum ଚିହ୍ନ",
+ "share.edit.done": "ହୋଇଗଲା",
+ "share.mark.hide": "Factum ଚିହ୍ନ, ଦେଖାଯାଉଛି। ଲୁଚାଇବାକୁ ଦୁଇଥର ଟାପ୍ କରନ୍ତୁ।",
+ "share.mark.show": "Factum ଚିହ୍ନ, ଲୁଚିଛି। ଦେଖାଇବାକୁ ଦୁଇଥର ଟାପ୍ କରନ୍ତୁ।",
+ "share.photo.title": "ମୋ ଫଟୋ",
+ "share.photo.change": "ଫଟୋ ବଦଳାନ୍ତୁ",
+ "share.photo.hint": "ଷ୍ଟିକର୍‌କୁ ଟାଣନ୍ତୁ, ଚିପି ଆକାର ବଦଳାନ୍ତୁ ଓ ଘୂରାନ୍ତୁ।",
+ "share.photo.failed": "ସେହି ଫଟୋ ଖୋଲିପାରିଲା ନାହିଁ।",
+ "share.photo.sticker": "ଷ୍ଟିକର୍",
+ "share.photo.move.up": "ଉପରକୁ ନିଅନ୍ତୁ",
+ "share.photo.move.down": "ତଳକୁ ନିଅନ୍ତୁ",
+ "share.photo.move.left": "ବାମକୁ ନିଅନ୍ତୁ",
+ "share.photo.move.right": "ଡାହାଣକୁ ନିଅନ୍ତୁ",
+ "share.photo.turn.left": "ବାମକୁ ଘୂରାନ୍ତୁ",
+ "share.photo.turn.right": "ଡାହାଣକୁ ଘୂରାନ୍ତୁ",
+ "share.image.example": "ଉଦାହରଣ ଦିନ",
+ "share.image.number.today": "ଆଜି ମୁଁ %@ ବାଟ ଗଲି।",
+ "share.image.number.week": "ଏହି ସପ୍ତାହରେ ମୁଁ %@ ବାଟ ଗଲି।",
+ "share.image.number.month": "ଏହି ମାସରେ ମୁଁ %@ ବାଟ ଗଲି।",
+ "share.image.number.past": "ମୁଁ %@ ବାଟ ଗଲି।",
+ "share.image.number.detail.foot": "ପାଦରେ",
+ "share.image.number.detail.wheelchair": "ମୋ ହ୍ୱିଲ୍‌ଚେୟାର୍‌ରେ",
+ "share.image.foot.today": "ଆଜି ପାଦରେ %@",
+ "share.image.pushed.today": "ଆଜି ଠେଲି %@",
+ "share.image.foot.soFar": "ଆଜି ଏପର୍ଯ୍ୟନ୍ତ ପାଦରେ %@",
+ "share.image.pushed.soFar": "ଆଜି ଏପର୍ଯ୍ୟନ୍ତ ଠେଲି %@",
+ "share.image.foot.week": "ଏହି ସପ୍ତାହରେ ପାଦରେ %@",
+ "share.image.pushed.week": "ଏହି ସପ୍ତାହରେ ଠେଲି %@",
+ "share.image.foot.month": "ଏହି ମାସରେ ପାଦରେ %@",
+ "share.image.pushed.month": "ଏହି ମାସରେ ଠେଲି %@",
+ "share.image.foot.past": "ପାଦରେ %@",
+ "share.image.pushed.past": "ଠେଲି %@",
+ "share.image.flights.today": {
+  "plural": {
+   "one": "ଆଜି %lld ମହଲା ପାହାଚ",
+   "other": "ଆଜି %lld ମହଲା ପାହାଚ"
+  }
+ },
+ "share.image.flights.week": {
+  "plural": {
+   "one": "ଏହି ସପ୍ତାହରେ %lld ମହଲା ପାହାଚ",
+   "other": "ଏହି ସପ୍ତାହରେ %lld ମହଲା ପାହାଚ"
+  }
+ },
+ "share.image.flights.month": {
+  "plural": {
+   "one": "ଏହି ମାସରେ %lld ମହଲା ପାହାଚ",
+   "other": "ଏହି ମାସରେ %lld ମହଲା ପାହାଚ"
+  }
+ },
+ "share.image.flights.past": {
+  "plural": {
+   "one": "%lld ମହଲା ପାହାଚ",
+   "other": "%lld ମହଲା ପାହାଚ"
+  }
+ },
+ "share.image.bestDay.one": "%@ ଦିନ ସବୁଠାରୁ ବେଶି ଭାର ବୋହିଲା।",
+ "share.image.bestDay.two": "%1$@ ଓ %2$@ ସବୁଠାରୁ ବେଶି ଭାର ବୋହିଲେ।",
+ "share.image.bestDay.detail.foot": "ମୋ ସେରା ଦିନରେ ପାଦରେ %@",
+ "share.image.bestDay.detail.wheelchair": "ମୋ ସେରା ଦିନରେ ଠେଲି %@",
+ "share.image.about": "ପ୍ରାୟ %@",
+ "share.image.start": "ଆରମ୍ଭ",
+ "share.image.stat.onFoot": "ପାଦରେ",
+ "share.image.stat.pushed": "ଠେଲି",
+ "share.image.stat.bestDay": "ସେରା ଦିନ",
+ "share.image.stat.flights": {
+  "plural": {
+   "one": "ମହଲା",
+   "other": "ମହଲା"
+  }
+ },
+ "share.image.stat.steps": {
+  "plural": {
+   "one": "ପାଦ",
+   "other": "ପାଦ"
+  }
+ },
+ "share.image.stat.pushes": {
+  "plural": {
+   "one": "ଠେଲା",
+   "other": "ଠେଲା"
+  }
+ },
+ "share.edit.style": "ଶୈଳୀ",
+ "share.style.classic": "କ୍ଲାସିକ୍",
+ "share.style.plain": "ସରଳ",
+ "share.style.lime": "ଲାଇମ୍",
+ "share.style.pro": "ସରଳ ଓ ଲାଇମ୍ Factum Pro ସହ ମିଳେ।"
+}

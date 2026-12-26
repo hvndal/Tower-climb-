@@ -1,0 +1,23 @@
+{
+  "widget.today.name": "ఈ రోజు",
+  "widget.today.description": "మీ రోజు దేనికి సమానమో.",
+  "widget.today.empty": "మీ రోజు చూడటానికి Factum తెరవండి.",
+  "widget.today.empty.short": "Factum తెరవండి",
+  "widget.today.distance": "ఈ రోజు %@",
+  "widget.today.under": "ఈ రోజు",
+  "widget.today.ready": "మీ రోజు సిద్ధంగా ఉంది.",
+  "widget.example": "ఉదాహరణ రోజు",
+  "widget.locked": "ఈ విడ్జెట్ Factum Proతో వస్తుంది.",
+  "widget.locked.short": "Factum Pro",
+  "widget.live.run": "పరుగు",
+  "widget.live.walk": "నడక",
+  "widget.live.paused": "పాజ్‌లో",
+  "widget.live.togo": "%2$@ కి ఇంకా %1$@",
+  "widget.live.next": "తర్వాత: %1$@, %2$@",
+  "widget.live.passed": {
+    "plural": {
+      "one": "%lld ఘనత దాటారు",
+      "other": "%lld ఘనతలు దాటారు"
+    }
+  }
+}

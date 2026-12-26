@@ -1,0 +1,134 @@
+{
+ "share.action.share": "Поделиться",
+ "share.action.shareAll": "Все сразу",
+ "share.action.photo": "Моё фото",
+ "share.action.save": "Сохранить",
+ "share.action.edit": "Изменить",
+ "share.button.card": "Поделиться этой карточкой",
+ "share.all.save": "Сохранить всё в «Фото»",
+ "share.cancel": "Отменить",
+ "share.ok": "OK",
+ "share.save.done": {
+  "plural": {
+   "one": "Сохранено %lld фото",
+   "few": "Сохранено %lld фото",
+   "many": "Сохранено %lld фото",
+   "other": "Сохранено %lld фото"
+  }
+ },
+ "share.save.denied.title": "Factum не может добавлять в «Фото»",
+ "share.save.denied.message": "Чтобы сохранять картинки, разрешите Factum добавлять фото в Настройках.",
+ "share.save.openSettings": "Открыть Настройки",
+ "share.save.failed": "Не удалось сохранить картинку.",
+ "share.error.render": "Не удалось создать картинку.",
+ "share.edit.title": "Ваша карточка",
+ "share.edit.format": "Формат",
+ "share.format.story": "История",
+ "share.format.post": "Пост",
+ "share.format.sticker": "Моё фото",
+ "share.edit.name": "Показывать моё имя",
+ "share.edit.flights": "Показывать этажи",
+ "share.edit.date": "Показывать дату",
+ "share.edit.mark": "Знак Factum",
+ "share.edit.done": "Готово",
+ "share.mark.hide": "Знак Factum показан. Коснитесь дважды, чтобы скрыть.",
+ "share.mark.show": "Знак Factum скрыт. Коснитесь дважды, чтобы показать.",
+ "share.photo.title": "Моё фото",
+ "share.photo.change": "Сменить фото",
+ "share.photo.hint": "Двигайте, сжимайте и поворачивайте стикер.",
+ "share.photo.failed": "Не удалось открыть это фото.",
+ "share.photo.sticker": "Стикер",
+ "share.photo.move.up": "Сдвинуть вверх",
+ "share.photo.move.down": "Сдвинуть вниз",
+ "share.photo.move.left": "Сдвинуть влево",
+ "share.photo.move.right": "Сдвинуть вправо",
+ "share.photo.turn.left": "Повернуть влево",
+ "share.photo.turn.right": "Повернуть вправо",
+ "share.image.example": "Пример дня",
+ "share.image.number.today": "Мой путь за сегодня: %@.",
+ "share.image.number.week": "Мой путь за эту неделю: %@.",
+ "share.image.number.month": "Мой путь за этот месяц: %@.",
+ "share.image.number.past": "Мой путь: %@.",
+ "share.image.number.detail.foot": "Пешком",
+ "share.image.number.detail.wheelchair": "На коляске",
+ "share.image.foot.today": "%@ пешком сегодня",
+ "share.image.pushed.today": "%@ на коляске сегодня",
+ "share.image.foot.soFar": "%@ пешком пока сегодня",
+ "share.image.pushed.soFar": "%@ на коляске пока сегодня",
+ "share.image.foot.week": "%@ пешком за неделю",
+ "share.image.pushed.week": "%@ на коляске за неделю",
+ "share.image.foot.month": "%@ пешком в этом месяце",
+ "share.image.pushed.month": "%@ на коляске в этом месяце",
+ "share.image.foot.past": "%@ пешком",
+ "share.image.pushed.past": "%@ на коляске",
+ "share.image.flights.today": {
+  "plural": {
+   "one": "%lld этаж по лестницам сегодня",
+   "few": "%lld этажа по лестницам сегодня",
+   "many": "%lld этажей по лестницам сегодня",
+   "other": "%lld этажа по лестницам сегодня"
+  }
+ },
+ "share.image.flights.week": {
+  "plural": {
+   "one": "%lld этаж по лестницам за неделю",
+   "few": "%lld этажа по лестницам за неделю",
+   "many": "%lld этажей по лестницам за неделю",
+   "other": "%lld этажа по лестницам за неделю"
+  }
+ },
+ "share.image.flights.month": {
+  "plural": {
+   "one": "%lld этаж по лестницам за месяц",
+   "few": "%lld этажа по лестницам за месяц",
+   "many": "%lld этажей по лестницам за месяц",
+   "other": "%lld этажа по лестницам за месяц"
+  }
+ },
+ "share.image.flights.past": {
+  "plural": {
+   "one": "%lld этаж по лестницам",
+   "few": "%lld этажа по лестницам",
+   "many": "%lld этажей по лестницам",
+   "other": "%lld этажа по лестницам"
+  }
+ },
+ "share.image.bestDay.one": "Главный вклад — %@.",
+ "share.image.bestDay.two": "Главный вклад — %1$@ и %2$@.",
+ "share.image.bestDay.detail.foot": "%@ пешком в лучший день",
+ "share.image.bestDay.detail.wheelchair": "%@ на коляске в лучший день",
+ "share.image.about": "около %@",
+ "share.image.start": "старт",
+ "share.image.stat.onFoot": "пешком",
+ "share.image.stat.pushed": "на коляске",
+ "share.image.stat.bestDay": "лучший день",
+ "share.image.stat.flights": {
+  "plural": {
+   "one": "этаж",
+   "few": "этажа",
+   "many": "этажей",
+   "other": "этажа"
+  }
+ },
+ "share.image.stat.steps": {
+  "plural": {
+   "one": "шаг",
+   "few": "шага",
+   "many": "шагов",
+   "other": "шага"
+  }
+ },
+ "share.image.stat.pushes": {
+  "plural": {
+   "one": "толчок",
+   "few": "толчка",
+   "many": "толчков",
+   "other": "толчка"
+  }
+ },
+ "share.edit.style": "Стиль",
+ "share.style.classic": "Классика",
+ "share.style.plain": "Простой",
+ "share.style.lime": "Лайм",
+ "share.style.pro": "Стили «Простой» и «Лайм» — в Factum Pro."
+}

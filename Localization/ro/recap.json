@@ -1,0 +1,269 @@
+{
+ "recap.a11y.close": "Închide",
+ "recap.a11y.next": "Cardul următor",
+ "recap.a11y.previous": "Cardul anterior",
+ "recap.a11y.position": "Cardul %1$lld din %2$lld",
+ "recap.bridge.1": "Spre comparație",
+ "recap.bridge.2": "Ca să-ți faci o idee",
+ "recap.bridge.3": "Cu alte cuvinte",
+ "recap.bridge.4": "Pentru proporție",
+ "recap.bridge.5": "Sau, altfel spus",
+ "recap.bridge.6": "Față în față",
+ "recap.header.hours": "Ziua ta, ca un Colosseum",
+ "recap.header.twist": "Și apoi",
+ "recap.header.best": "Zi cu zi",
+ "recap.header.climb": "Drept în sus",
+ "recap.header.type": "Tipul tău",
+ "recap.header.odd": "N-a întrebat nimeni, dar",
+ "recap.header.ride": "Pe bicicletă",
+ "recap.header.swim": "În apă",
+ "recap.opener.day.today.named.1": "%1$@,\nazi ai parcurs %2$@.",
+ "recap.opener.day.today.named.2": "%1$@,\nziua ta a ajuns la %2$@.",
+ "recap.opener.day.today.named.3": "%1$@,\nazi s-au adunat %2$@.",
+ "recap.opener.day.today.named.4": "Totalul de azi, %1$@:\n%2$@.",
+ "recap.opener.day.today.named.5": "%2$@ azi.\nNumai meritul tău, %1$@.",
+ "recap.opener.day.today.named.6": "%1$@,\nazi ai străbătut %2$@.",
+ "recap.opener.day.today.named.7": "%1$@,\nazi ai lăsat în urmă %2$@.",
+ "recap.opener.day.today.named.8": "%2$@.\nAsta e ziua ta, %1$@.",
+ "recap.opener.day.today.anon.1": "Azi ai parcurs\n%@.",
+ "recap.opener.day.today.anon.2": "Ziua ta a ajuns la\n%@.",
+ "recap.opener.day.today.anon.3": "Azi s-au adunat\n%@.",
+ "recap.opener.day.today.anon.4": "Totalul de azi:\n%@.",
+ "recap.opener.day.today.anon.5": "%@ azi.\nNumai meritul tău.",
+ "recap.opener.day.today.anon.6": "Ai străbătut\n%@ azi.",
+ "recap.opener.day.today.anon.7": "Azi ai lăsat\n%@ în urmă.",
+ "recap.opener.day.today.anon.8": "%@.\nAsta e ziua ta.",
+ "recap.opener.day.sofar.named.1": "%1$@,\nai parcurs %2$@ azi până acum.",
+ "recap.opener.day.sofar.anon.1": "Ai parcurs\n%@ azi până acum.",
+ "recap.opener.day.sofar.named.2": "%1$@,\nazi, până acum: %2$@.",
+ "recap.opener.day.sofar.anon.2": "Azi, până acum:\n%@.",
+ "recap.opener.day.yesterday.named.1": "%1$@,\nieri ai parcurs %2$@.",
+ "recap.opener.day.yesterday.anon.1": "Ieri ai parcurs\n%@.",
+ "recap.opener.day.yesterday.named.2": "%1$@,\nziua de ieri a ajuns la %2$@.",
+ "recap.opener.day.yesterday.anon.2": "Ieri s-au adunat\n%@.",
+ "recap.opener.day.earlier.named.1": "%1$@,\n%3$@ ai parcurs %2$@.",
+ "recap.opener.day.earlier.anon.1": "Ai parcurs %1$@\n%2$@.",
+ "recap.opener.week.done.named.1": "%1$@, săptămâna ta: %2$@",
+ "recap.opener.week.done.anon.1": "Săptămâna ta: %@",
+ "recap.opener.week.done.named.2": "%1$@,\nsăptămâna aceea a ajuns la %2$@.",
+ "recap.opener.week.done.anon.2": "Săptămâna aceea a ajuns la\n%@.",
+ "recap.opener.week.sofar.named.1": "%1$@, săptămâna ta până acum: %2$@",
+ "recap.opener.week.sofar.anon.1": "Săptămâna ta până acum:\n%@",
+ "recap.opener.month.done.named.1": "%1$@, luna ta: %2$@",
+ "recap.opener.month.done.anon.1": "Luna ta:\n%@",
+ "recap.opener.month.sofar.named.1": "%1$@, luna ta până acum: %2$@",
+ "recap.opener.month.sofar.anon.1": "Luna ta până acum:\n%@",
+ "recap.opener.week.first": {
+  "plural": {
+   "one": "Prima ta %2$@ zi:\n%3$@ pe jos.",
+   "few": "Primele tale %2$@ zile:\n%3$@ pe jos.",
+   "other": "Primele tale %2$@ de zile:\n%3$@ pe jos."
+  }
+ },
+ "recap.opener.week.first.wheels": {
+  "plural": {
+   "one": "Prima ta %2$@ zi:\n%3$@.",
+   "few": "Primele tale %2$@ zile:\n%3$@.",
+   "other": "Primele tale %2$@ de zile:\n%3$@."
+  }
+ },
+ "recap.number.both": {
+  "plural": {
+   "one": "Pe jos. Pași: %2$@. Etaje urcate: %3$@.",
+   "few": "Pe jos. Pași: %2$@. Etaje urcate: %3$@.",
+   "other": "Pe jos. Pași: %2$@. Etaje urcate: %3$@."
+  }
+ },
+ "recap.number.steps": {
+  "plural": {
+   "one": "Pe jos. %2$@ pas.",
+   "few": "Pe jos. %2$@ pași.",
+   "other": "Pe jos. %2$@ de pași."
+  }
+ },
+ "recap.number.flights": {
+  "plural": {
+   "one": "Pe jos. %2$@ etaj.",
+   "few": "Pe jos. %2$@ etaje.",
+   "other": "Pe jos. %2$@ de etaje."
+  }
+ },
+ "recap.number.foot": "Pe jos.",
+ "recap.number.pushes": {
+  "plural": {
+   "one": "%2$@ împingere.",
+   "few": "%2$@ împingeri.",
+   "other": "%2$@ de împingeri."
+  }
+ },
+ "recap.number.wheels": "Distanță în scaun rulant.",
+ "recap.number.week.both": {
+  "plural": {
+   "one": "Pe jos, în șapte zile. Pași: %2$@. Etaje: %3$@.",
+   "few": "Pe jos, în șapte zile. Pași: %2$@. Etaje: %3$@.",
+   "other": "Pe jos, în șapte zile. Pași: %2$@. Etaje: %3$@."
+  }
+ },
+ "recap.number.week.steps": {
+  "plural": {
+   "one": "Pe jos. %2$@ pas, în șapte zile.",
+   "few": "Pe jos. %2$@ pași, în șapte zile.",
+   "other": "Pe jos. %2$@ de pași, în șapte zile."
+  }
+ },
+ "recap.number.week.pushes": {
+  "plural": {
+   "one": "%2$@ împingere, în șapte zile.",
+   "few": "%2$@ împingeri, în șapte zile.",
+   "other": "%2$@ de împingeri, în șapte zile."
+  }
+ },
+ "recap.laps.almost": {
+  "plural": {
+   "one": "%2$@ tur complet și mult din următorul.",
+   "few": "%2$@ tururi complete și mult din următorul.",
+   "other": "%2$@ de tururi complete și mult din următorul."
+  }
+ },
+ "recap.towards.percent": "%@ din drum.",
+ "recap.towards.start": "start",
+ "recap.as_of": "Cifre valabile la %@.",
+ "recap.mark.jets": "avioane de linie",
+ "recap.mark.balloons": "baloane meteo",
+ "recap.mark.space": "spațiu",
+ "recap.mark.whale": "recordul balenelor",
+ "recap.mark.ocean": "adâncimea medie",
+ "recap.climb.about_height": "circa %@",
+ "recap.hour.headline": "Ai prins viață la %@.",
+ "recap.hour.lime": "la %@",
+ "recap.hour.detail": "%@ într-o singură oră.",
+ "recap.hour.almost": {
+  "plural": {
+   "one": "%2$@ într-o oră. Doar în ora aceea, aproape %3$@ tur.",
+   "few": "%2$@ într-o oră. Doar în ora aceea, aproape %3$@ tururi.",
+   "other": "%2$@ într-o oră. Doar în ora aceea, aproape %3$@ de tururi."
+  }
+ },
+ "recap.hour.times": {
+  "plural": {
+   "one": "%2$@ într-o oră. Doar în ora aceea, %3$@ tur.",
+   "few": "%2$@ într-o oră. Doar în ora aceea, %3$@ tururi.",
+   "other": "%2$@ într-o oră. Doar în ora aceea, %3$@ de tururi."
+  }
+ },
+ "recap.hour.more": {
+  "plural": {
+   "one": "%2$@ într-o oră. Doar în ora aceea, peste %3$@ tur.",
+   "few": "%2$@ într-o oră. Doar în ora aceea, peste %3$@ tururi.",
+   "other": "%2$@ într-o oră. Doar în ora aceea, peste %3$@ de tururi."
+  }
+ },
+ "recap.climb.detail": {
+  "plural": {
+   "one": "%2$@ etaj urcat, circa %3$@.",
+   "few": "%2$@ etaje urcate, circa %3$@.",
+   "other": "%2$@ de etaje urcate, circa %3$@."
+  }
+ },
+ "recap.climb.topped.golden_gate_tower_height": "Ai depășit Golden Gate.",
+ "recap.climb.topped.golden_gate_tower_height.lime": "depășit Golden Gate.",
+ "recap.climb.topped.golden_gate_tower_height.detail": {
+  "plural": {
+   "one": "%2$@ etaj, circa %3$@. Turnurile lui au %4$@.",
+   "few": "%2$@ etaje, circa %3$@. Turnurile lui au %4$@.",
+   "other": "%2$@ de etaje, circa %3$@. Turnurile lui au %4$@."
+  }
+ },
+ "recap.climb.topped.tokyo_tower_height": "Ai depășit Turnul Tokyo.",
+ "recap.climb.topped.tokyo_tower_height.lime": "depășit Turnul Tokyo.",
+ "recap.climb.topped.tokyo_tower_height.detail": {
+  "plural": {
+   "one": "%2$@ etaj, circa %3$@. Turnul are %4$@.",
+   "few": "%2$@ etaje, circa %3$@. Turnul are %4$@.",
+   "other": "%2$@ de etaje, circa %3$@. Turnul are %4$@."
+  }
+ },
+ "recap.twist.colosseum.about": "Ai urcat și cam cât e de înalt.",
+ "recap.twist.colosseum.about.lime": "cam cât e de înalt.",
+ "recap.twist.colosseum.full": "I-ai urcat și toată înălțimea.",
+ "recap.twist.colosseum.full.lime": "toată înălțimea.",
+ "recap.best.one": "Grosul a venit %@.",
+ "recap.best.two": "Grosul a venit %1$@ și %2$@.",
+ "recap.best.detail": "%1$@. %2$@ din săptămână într-o singură zi.",
+ "recap.best.detail.two": "Cam %@ fiecare.",
+ "recap.type.lastLight.headline": "Te miști la apus.",
+ "recap.type.lastLight.lime": "la apus.",
+ "recap.type.lastLight.detail": "%@ din distanță a venit după ora 17. Ziua se stingea. Tu nu.",
+ "recap.type.firstLight.headline": "Te miști la răsărit.",
+ "recap.type.firstLight.lime": "la răsărit.",
+ "recap.type.firstLight.detail": "%@ din distanță a venit înainte de ora 10. Ziua abia mijea. Tu erai deja în picioare.",
+ "recap.type.lunchBreak.headline": "Te miști în pauza de prânz.",
+ "recap.type.lunchBreak.lime": "în pauza de prânz.",
+ "recap.type.lunchBreak.detail": "%@ din distanță a venit între orele 11 și 14.",
+ "recap.type.weekend.headline": "Te miști în weekend.",
+ "recap.type.weekend.lime": "în weekend.",
+ "recap.type.weekend.detail": "%@ din distanță a venit în weekend.",
+ "recap.odd.elephant": "Ai mers mai mult decât un elefant.",
+ "recap.odd.elephant.lime": "mers mai mult decât un elefant.",
+ "recap.odd.elephant.wheels": "Ai ajuns mai departe decât un elefant.",
+ "recap.odd.elephant.wheels.lime": "mai departe decât un elefant.",
+ "recap.odd.elephant.day": "Cu %1$@ în plus. Un elefant de la zoo face în medie %2$@ pe zi.",
+ "recap.odd.elephant.week": "Cu %1$@ în plus. Un elefant de la zoo face în medie %2$@ pe săptămână.",
+ "recap.activity.ride": "Ai pedalat %@.",
+ "recap.activity.swim": "Ai înotat %@.",
+ "recap.share.moved": "Am parcurs %@.",
+ "recap.share.foot.today": "%@ pe jos azi",
+ "recap.share.foot.yesterday": "%@ pe jos ieri",
+ "recap.share.foot.day": "%1$@ pe jos %2$@",
+ "recap.share.foot.month": "%@ pe jos luna aceasta",
+ "recap.share.foot.past": "%@ pe jos",
+ "recap.share.wheels.today": "%@ azi",
+ "recap.share.wheels.yesterday": "%@ ieri",
+ "recap.share.wheels.day": "%1$@ %2$@",
+ "recap.share.wheels.month": "%@ luna aceasta",
+ "recap.share.wheels.past": "%@ în scaun rulant",
+ "recap.share.total.foot": "pe jos",
+ "recap.share.total.distance": "distanță",
+ "recap.share.total.flights": {
+  "plural": {
+   "one": "etaj",
+   "few": "etaje",
+   "other": "etaje"
+  }
+ },
+ "recap.share.total.pushes": {
+  "plural": {
+   "one": "împingere",
+   "few": "împingeri",
+   "other": "împingeri"
+  }
+ },
+ "recap.share.total.bestday": "cea mai bună",
+ "recap.share.mark.hide": "Ascunde sigla Factum",
+ "recap.share.mark.show": "Arată sigla Factum",
+ "recap.name.title": "Cum să-ți spunem?",
+ "recap.name.field": "Prenume",
+ "recap.name.detail": "Doar prenumele. Rămâne pe dispozitivele tale.",
+ "recap.name.continue": "Continuă",
+ "recap.name.skip": "Omite",
+ "recap.confirm.title": "Asta e mult. %@ e corect?",
+ "recap.confirm.yes": "Da, e corect",
+ "recap.confirm.no": "Nu e corect",
+ "recap.updated": "Actualizat",
+ "recap.lime.colosseum_lap": "Colosseum",
+ "recap.lime.colosseum_height": "Colosseum",
+ "recap.lime.golden_gate_length": "Podul Golden Gate",
+ "recap.lime.golden_gate_tower_height": "Podului Golden Gate",
+ "recap.lime.tokyo_tower_height": "Turnului Tokyo",
+ "recap.lime.marathon": "maraton",
+ "recap.lime.zoo_elephant_day": "elefant de la zoo",
+ "recap.lime.zoo_elephant_week": "elefant de la zoo",
+ "recap.lime.jp_yamanote_loop": "linia Yamanote",
+ "recap.lime.han_river_swim": "râul Han",
+ "recap.lime.garden_snail_day": "zile mari",
+ "recap.lime.space_karman_line": "în spațiu",
+ "recap.lime.jet_cruise_altitude": "avioanele de linie",
+ "recap.lime.deepest_whale_dive": "cât orice balenă",
+ "recap.lime.average_ocean_depth": "adâncimea medie",
+ "recap.lime.challenger_deep": "cel mai adânc punct"
+}

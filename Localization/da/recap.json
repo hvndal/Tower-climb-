@@ -1,0 +1,251 @@
+{
+ "recap.a11y.close": "Luk",
+ "recap.a11y.next": "Næste kort",
+ "recap.a11y.previous": "Forrige kort",
+ "recap.a11y.position": "Kort %1$lld af %2$lld",
+ "recap.bridge.1": "Til sammenligning",
+ "recap.bridge.2": "Sat i perspektiv",
+ "recap.bridge.3": "Med andre ord",
+ "recap.bridge.4": "Som målestok",
+ "recap.bridge.5": "Eller sagt anderledes",
+ "recap.bridge.6": "Side om side",
+ "recap.header.hours": "Din dag som Colosseum",
+ "recap.header.twist": "Og så",
+ "recap.header.best": "Dag for dag",
+ "recap.header.climb": "Lige op",
+ "recap.header.type": "Din type",
+ "recap.header.odd": "Ingen har spurgt, men",
+ "recap.header.ride": "På cyklen",
+ "recap.header.swim": "I vandet",
+ "recap.opener.day.today.named.1": "%1$@,\ndu har bevæget dig %2$@ i dag.",
+ "recap.opener.day.today.named.2": "%1$@,\ndin dag blev til %2$@.",
+ "recap.opener.day.today.named.3": "%1$@,\ni dag løb det op i %2$@.",
+ "recap.opener.day.today.named.4": "Dagens total, %1$@:\n%2$@.",
+ "recap.opener.day.today.named.5": "%2$@ i dag.\nHelt dine egne, %1$@.",
+ "recap.opener.day.today.named.6": "%1$@,\ndu har tilbagelagt %2$@ i dag.",
+ "recap.opener.day.today.named.7": "%1$@,\ndu har lagt %2$@ bag dig i dag.",
+ "recap.opener.day.today.named.8": "%2$@.\nDet var din dag, %1$@.",
+ "recap.opener.day.today.anon.1": "Du har bevæget dig\n%@ i dag.",
+ "recap.opener.day.today.anon.2": "Din dag blev til\n%@.",
+ "recap.opener.day.today.anon.3": "I dag løb det op i\n%@.",
+ "recap.opener.day.today.anon.4": "Dagens total:\n%@.",
+ "recap.opener.day.today.anon.5": "%@ i dag.\nHelt dine egne.",
+ "recap.opener.day.today.anon.6": "Du har tilbagelagt\n%@ i dag.",
+ "recap.opener.day.today.anon.7": "Du har lagt\n%@ bag dig i dag.",
+ "recap.opener.day.today.anon.8": "%@.\nDet var din dag.",
+ "recap.opener.day.sofar.named.1": "%1$@,\ndu har bevæget dig %2$@ indtil nu i dag.",
+ "recap.opener.day.sofar.anon.1": "Du har bevæget dig\n%@ indtil nu i dag.",
+ "recap.opener.day.sofar.named.2": "%1$@,\nindtil nu i dag: %2$@.",
+ "recap.opener.day.sofar.anon.2": "Indtil nu i dag:\n%@.",
+ "recap.opener.day.yesterday.named.1": "%1$@,\ndu bevægede dig %2$@ i går.",
+ "recap.opener.day.yesterday.anon.1": "Du bevægede dig\n%@ i går.",
+ "recap.opener.day.yesterday.named.2": "%1$@,\ni går blev til %2$@.",
+ "recap.opener.day.yesterday.anon.2": "I går blev til\n%@.",
+ "recap.opener.day.earlier.named.1": "%1$@,\ndu bevægede dig %2$@ %3$@.",
+ "recap.opener.day.earlier.anon.1": "Du bevægede dig %1$@\n%2$@.",
+ "recap.opener.week.done.named.1": "%1$@, din uge blev til %2$@",
+ "recap.opener.week.done.anon.1": "Din uge blev til %@",
+ "recap.opener.week.done.named.2": "%1$@,\nden uge løb op i %2$@.",
+ "recap.opener.week.done.anon.2": "Den uge løb op i\n%@.",
+ "recap.opener.week.sofar.named.1": "%1$@, din uge indtil nu: %2$@",
+ "recap.opener.week.sofar.anon.1": "Din uge indtil nu:\n%@",
+ "recap.opener.month.done.named.1": "%1$@, din måned blev til %2$@",
+ "recap.opener.month.done.anon.1": "Din måned blev til\n%@",
+ "recap.opener.month.sofar.named.1": "%1$@, din måned indtil nu: %2$@",
+ "recap.opener.month.sofar.anon.1": "Din måned indtil nu:\n%@",
+ "recap.opener.week.first": {
+  "plural": {
+   "one": "Din første %2$@ dag:\n%3$@ til fods.",
+   "other": "Dine første %2$@ dage:\n%3$@ til fods."
+  }
+ },
+ "recap.opener.week.first.wheels": {
+  "plural": {
+   "one": "Din første %2$@ dag:\n%3$@.",
+   "other": "Dine første %2$@ dage:\n%3$@."
+  }
+ },
+ "recap.number.both": {
+  "plural": {
+   "one": "Til fods. %2$@ skridt og %3$@ etage.",
+   "other": "Til fods. %2$@ skridt og %3$@ etager."
+  }
+ },
+ "recap.number.steps": {
+  "plural": {
+   "one": "Til fods. %2$@ skridt.",
+   "other": "Til fods. %2$@ skridt."
+  }
+ },
+ "recap.number.flights": {
+  "plural": {
+   "one": "Til fods. %2$@ etage op ad trapper.",
+   "other": "Til fods. %2$@ etager op ad trapper."
+  }
+ },
+ "recap.number.foot": "Til fods.",
+ "recap.number.pushes": {
+  "plural": {
+   "one": "%2$@ skub.",
+   "other": "%2$@ skub."
+  }
+ },
+ "recap.number.wheels": "Afstand i kørestol.",
+ "recap.number.week.both": {
+  "plural": {
+   "one": "Til fods. %2$@ skridt og %3$@ etage på syv dage.",
+   "other": "Til fods. %2$@ skridt og %3$@ etager på syv dage."
+  }
+ },
+ "recap.number.week.steps": {
+  "plural": {
+   "one": "Til fods. %2$@ skridt på syv dage.",
+   "other": "Til fods. %2$@ skridt på syv dage."
+  }
+ },
+ "recap.number.week.pushes": {
+  "plural": {
+   "one": "%2$@ skub på syv dage.",
+   "other": "%2$@ skub på syv dage."
+  }
+ },
+ "recap.laps.almost": {
+  "plural": {
+   "one": "%2$@ hel omgang og godt i gang med den næste.",
+   "other": "%2$@ hele omgange og godt i gang med den næste."
+  }
+ },
+ "recap.towards.percent": "%@ af vejen.",
+ "recap.towards.start": "start",
+ "recap.as_of": "Tal opgjort %@.",
+ "recap.mark.jets": "passagerfly",
+ "recap.mark.balloons": "vejrballoner",
+ "recap.mark.space": "rummet",
+ "recap.mark.whale": "dybeste hvaldyk",
+ "recap.mark.ocean": "havets middeldybde",
+ "recap.climb.about_height": "ca. %@",
+ "recap.hour.headline": "Du kom til live kl. %@.",
+ "recap.hour.lime": "kl. %@",
+ "recap.hour.detail": "%@ på én time.",
+ "recap.hour.almost": {
+  "plural": {
+   "one": "%2$@ på én time. Alene det var næsten %3$@ omgang.",
+   "other": "%2$@ på én time. Alene det var næsten %3$@ omgange."
+  }
+ },
+ "recap.hour.times": {
+  "plural": {
+   "one": "%2$@ på én time. Alene det var %3$@ omgang.",
+   "other": "%2$@ på én time. Alene det var %3$@ omgange."
+  }
+ },
+ "recap.hour.more": {
+  "plural": {
+   "one": "%2$@ på én time. Alene det var over %3$@ omgang.",
+   "other": "%2$@ på én time. Alene det var over %3$@ omgange."
+  }
+ },
+ "recap.climb.detail": {
+  "plural": {
+   "one": "%2$@ etage op ad trapper, ca. %3$@.",
+   "other": "%2$@ etager op ad trapper, ca. %3$@."
+  }
+ },
+ "recap.climb.topped.golden_gate_tower_height": "Du kom højere end Golden Gate.",
+ "recap.climb.topped.golden_gate_tower_height.lime": "højere end Golden Gate.",
+ "recap.climb.topped.golden_gate_tower_height.detail": {
+  "plural": {
+   "one": "%2$@ etage, ca. %3$@. Broens tårne måler %4$@.",
+   "other": "%2$@ etager, ca. %3$@. Broens tårne måler %4$@."
+  }
+ },
+ "recap.climb.topped.tokyo_tower_height": "Du kom højere end Tokyo Tower.",
+ "recap.climb.topped.tokyo_tower_height.lime": "højere end Tokyo Tower.",
+ "recap.climb.topped.tokyo_tower_height.detail": {
+  "plural": {
+   "one": "%2$@ etage, ca. %3$@. Tårnet måler %4$@.",
+   "other": "%2$@ etager, ca. %3$@. Tårnet måler %4$@."
+  }
+ },
+ "recap.twist.colosseum.about": "Du klatrede også cirka hele dets højde.",
+ "recap.twist.colosseum.about.lime": "cirka hele dets højde.",
+ "recap.twist.colosseum.full": "Du klatrede også hele dets højde.",
+ "recap.twist.colosseum.full.lime": "hele dets højde.",
+ "recap.best.one": "%@ trak det tunge læs.",
+ "recap.best.two": "%1$@ og %2$@ trak det tunge læs.",
+ "recap.best.detail": "%1$@. %2$@ af din uge på én dag.",
+ "recap.best.detail.two": "Cirka %@ hver.",
+ "recap.type.lastLight.headline": "Du er en aftenmotionist.",
+ "recap.type.lastLight.lime": "aftenmotionist.",
+ "recap.type.lastLight.detail": "%@ af din afstand kom efter kl. 17. Dagen gik på hæld. Det gjorde du ikke.",
+ "recap.type.firstLight.headline": "Du er en morgenmotionist.",
+ "recap.type.firstLight.lime": "morgenmotionist.",
+ "recap.type.firstLight.detail": "%@ af din afstand kom før kl. 10. Dagen var knap oppe. Det var du.",
+ "recap.type.lunchBreak.headline": "Du er en frokostmotionist.",
+ "recap.type.lunchBreak.lime": "frokostmotionist.",
+ "recap.type.lunchBreak.detail": "%@ af din afstand kom mellem kl. 11 og 14.",
+ "recap.type.weekend.headline": "Du er en weekendmotionist.",
+ "recap.type.weekend.lime": "weekendmotionist.",
+ "recap.type.weekend.detail": "%@ af din afstand kom i weekenden.",
+ "recap.odd.elephant": "Du gik længere end en elefant.",
+ "recap.odd.elephant.lime": "længere end en elefant.",
+ "recap.odd.elephant.wheels": "Du kom længere end en elefant.",
+ "recap.odd.elephant.wheels.lime": "længere end en elefant.",
+ "recap.odd.elephant.day": "%1$@ mere. En elefant i zoo tager i snit %2$@ om dagen.",
+ "recap.odd.elephant.week": "%1$@ mere. En elefant i zoo tager i snit %2$@ om ugen.",
+ "recap.activity.ride": "Du cyklede %@.",
+ "recap.activity.swim": "Du svømmede %@.",
+ "recap.share.moved": "Jeg har bevæget mig %@.",
+ "recap.share.foot.today": "%@ til fods i dag",
+ "recap.share.foot.yesterday": "%@ til fods i går",
+ "recap.share.foot.day": "%1$@ til fods %2$@",
+ "recap.share.foot.month": "%@ til fods i denne måned",
+ "recap.share.foot.past": "%@ til fods",
+ "recap.share.wheels.today": "%@ i dag",
+ "recap.share.wheels.yesterday": "%@ i går",
+ "recap.share.wheels.day": "%1$@ %2$@",
+ "recap.share.wheels.month": "%@ i denne måned",
+ "recap.share.wheels.past": "%@ i kørestol",
+ "recap.share.total.foot": "til fods",
+ "recap.share.total.distance": "afstand",
+ "recap.share.total.flights": {
+  "plural": {
+   "one": "etage",
+   "other": "etager"
+  }
+ },
+ "recap.share.total.pushes": {
+  "plural": {
+   "one": "skub",
+   "other": "skub"
+  }
+ },
+ "recap.share.total.bestday": "bedste dag",
+ "recap.share.mark.hide": "Skjul Factum-mærket",
+ "recap.share.mark.show": "Vis Factum-mærket",
+ "recap.name.title": "Hvad skal vi kalde dig?",
+ "recap.name.field": "Fornavn",
+ "recap.name.detail": "Kun fornavn. Det bliver på dine egne enheder.",
+ "recap.name.continue": "Fortsæt",
+ "recap.name.skip": "Spring over",
+ "recap.confirm.title": "Det er en stor en. Passer %@?",
+ "recap.confirm.yes": "Ja, det passer",
+ "recap.confirm.no": "Det passer ikke",
+ "recap.updated": "Opdateret",
+ "recap.lime.colosseum_lap": "Colosseum",
+ "recap.lime.colosseum_height": "Colosseum",
+ "recap.lime.golden_gate_length": "Golden Gate",
+ "recap.lime.golden_gate_tower_height": "Golden Gate",
+ "recap.lime.tokyo_tower_height": "Tokyo Tower",
+ "recap.lime.marathon": "maraton",
+ "recap.lime.zoo_elephant_day": "elefant i zoo",
+ "recap.lime.zoo_elephant_week": "elefant i zoo",
+ "recap.lime.jp_yamanote_loop": "Yamanote-linjen",
+ "recap.lime.han_river_swim": "Han-floden",
+ "recap.lime.garden_snail_day": "store udflugter",
+ "recap.lime.space_karman_line": "i rummet",
+ "recap.lime.jet_cruise_altitude": "passagerfly",
+ "recap.lime.deepest_whale_dive": "så dybt som nogen hval",
+ "recap.lime.average_ocean_depth": "middeldybde",
+ "recap.lime.challenger_deep": "dybeste punkt"
+}

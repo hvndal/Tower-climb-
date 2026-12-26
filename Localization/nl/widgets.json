@@ -1,0 +1,23 @@
+{
+ "widget.today.name": "Vandaag",
+ "widget.today.description": "Waar je dag op uitkomt.",
+ "widget.today.empty": "Open Factum om je dag te zien.",
+ "widget.today.empty.short": "Open Factum",
+ "widget.today.distance": "%@ vandaag",
+ "widget.today.under": "vandaag",
+ "widget.today.ready": "Je dag staat klaar.",
+ "widget.example": "Voorbeelddag",
+ "widget.locked": "Deze widget hoort bij Factum Pro.",
+ "widget.locked.short": "Factum Pro",
+ "widget.live.run": "Run",
+ "widget.live.walk": "Wandeling",
+ "widget.live.paused": "Gepauzeerd",
+ "widget.live.togo": "%1$@ tot %2$@",
+ "widget.live.next": "Volgende: %1$@, %2$@",
+ "widget.live.passed": {
+  "plural": {
+   "one": "%lld mijlpaal gehaald",
+   "other": "%lld mijlpalen gehaald"
+  }
+ }
+}

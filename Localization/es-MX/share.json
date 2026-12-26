@@ -1,0 +1,118 @@
+{
+  "share.action.share": "Compartir",
+  "share.action.shareAll": "Enviar todo",
+  "share.action.photo": "Mi foto",
+  "share.action.save": "Guardar",
+  "share.action.edit": "Editar",
+  "share.button.card": "Compartir esta tarjeta",
+  "share.all.save": "Guardar todas en Fotos",
+  "share.cancel": "Cancelar",
+  "share.ok": "OK",
+  "share.save.done": {
+    "plural": {
+      "one": "Guardado en Fotos",
+      "other": "%lld imágenes guardadas en Fotos"
+    }
+  },
+  "share.save.denied.title": "Factum no puede añadir a Fotos",
+  "share.save.denied.message": "Para guardar imágenes, permite en Configuración que Factum añada fotos.",
+  "share.save.openSettings": "Abrir Configuración",
+  "share.save.failed": "No se pudo guardar la imagen.",
+  "share.error.render": "No se pudo crear la imagen.",
+  "share.edit.title": "Tu tarjeta",
+  "share.edit.format": "Formato",
+  "share.format.story": "Historia",
+  "share.format.post": "Publicación",
+  "share.format.sticker": "Mi foto",
+  "share.edit.name": "Mostrar mi nombre",
+  "share.edit.flights": "Mostrar pisos",
+  "share.edit.date": "Mostrar la fecha",
+  "share.edit.mark": "Logo de Factum",
+  "share.edit.done": "Listo",
+  "share.mark.hide": "Logo de Factum visible. Toca dos veces para ocultarlo.",
+  "share.mark.show": "Logo de Factum oculto. Toca dos veces para mostrarlo.",
+  "share.photo.title": "Mi foto",
+  "share.photo.change": "Cambiar foto",
+  "share.photo.hint": "Arrastra, pellizca y gira el sticker.",
+  "share.photo.failed": "No se pudo abrir esa foto.",
+  "share.photo.sticker": "Sticker",
+  "share.photo.move.up": "Subir",
+  "share.photo.move.down": "Bajar",
+  "share.photo.move.left": "A la izquierda",
+  "share.photo.move.right": "A la derecha",
+  "share.photo.turn.left": "Girar a la izquierda",
+  "share.photo.turn.right": "Girar a la derecha",
+  "share.image.example": "Día de ejemplo",
+  "share.image.number.today": "Hoy me moví %@.",
+  "share.image.number.week": "Esta semana me moví %@.",
+  "share.image.number.month": "Este mes me moví %@.",
+  "share.image.number.past": "Me moví %@.",
+  "share.image.number.detail.foot": "A pie",
+  "share.image.number.detail.wheelchair": "En mi silla de ruedas",
+  "share.image.foot.today": "%@ a pie hoy",
+  "share.image.pushed.today": "%@ en silla hoy",
+  "share.image.foot.soFar": "%@ a pie en lo que va del día",
+  "share.image.pushed.soFar": "%@ en silla en lo que va del día",
+  "share.image.foot.week": "%@ a pie esta semana",
+  "share.image.pushed.week": "%@ en silla esta semana",
+  "share.image.foot.month": "%@ a pie este mes",
+  "share.image.pushed.month": "%@ en silla este mes",
+  "share.image.foot.past": "%@ a pie",
+  "share.image.pushed.past": "%@ en silla",
+  "share.image.flights.today": {
+    "plural": {
+      "one": "%lld piso de escaleras hoy",
+      "other": "%lld pisos de escaleras hoy"
+    }
+  },
+  "share.image.flights.week": {
+    "plural": {
+      "one": "%lld piso de escaleras esta semana",
+      "other": "%lld pisos de escaleras esta semana"
+    }
+  },
+  "share.image.flights.month": {
+    "plural": {
+      "one": "%lld piso de escaleras este mes",
+      "other": "%lld pisos de escaleras este mes"
+    }
+  },
+  "share.image.flights.past": {
+    "plural": {
+      "one": "%lld piso de escaleras",
+      "other": "%lld pisos de escaleras"
+    }
+  },
+  "share.image.bestDay.one": "El %@ hizo el trabajo pesado.",
+  "share.image.bestDay.two": "El %1$@ y el %2$@ cargaron con todo.",
+  "share.image.bestDay.detail.foot": "%@ a pie en mi mejor día",
+  "share.image.bestDay.detail.wheelchair": "%@ en silla en mi mejor día",
+  "share.image.about": "unos %@",
+  "share.image.start": "salida",
+  "share.image.stat.onFoot": "a pie",
+  "share.image.stat.pushed": "en silla",
+  "share.image.stat.bestDay": "mejor día",
+  "share.image.stat.flights": {
+    "plural": {
+      "one": "piso",
+      "other": "pisos"
+    }
+  },
+  "share.image.stat.steps": {
+    "plural": {
+      "one": "paso",
+      "other": "pasos"
+    }
+  },
+  "share.image.stat.pushes": {
+    "plural": {
+      "one": "impulso",
+      "other": "impulsos"
+    }
+  },
+  "share.edit.style": "Estilo",
+  "share.style.classic": "Clásico",
+  "share.style.plain": "Liso",
+  "share.style.lime": "Lima",
+  "share.style.pro": "Liso y Lima vienen con Factum Pro."
+}

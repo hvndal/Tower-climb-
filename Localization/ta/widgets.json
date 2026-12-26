@@ -1,0 +1,23 @@
+{
+ "widget.today.name": "இன்று",
+ "widget.today.description": "உங்கள் நாள் எதற்குச் சமம்.",
+ "widget.today.empty": "உங்கள் நாளைக் காண Factum-ஐத் திற.",
+ "widget.today.empty.short": "Factum-ஐத் திற",
+ "widget.today.distance": "இன்று %@",
+ "widget.today.under": "இன்று",
+ "widget.today.ready": "உங்கள் நாள் தயார்.",
+ "widget.example": "எடுத்துக்காட்டு நாள்",
+ "widget.locked": "இந்த விட்ஜெட் Factum Pro-வில் உள்ளது.",
+ "widget.locked.short": "Factum Pro",
+ "widget.live.run": "ஓட்டம்",
+ "widget.live.walk": "நடை",
+ "widget.live.paused": "இடைநிறுத்தம்",
+ "widget.live.togo": "%2$@ வரை %1$@",
+ "widget.live.next": "அடுத்து: %1$@, %2$@",
+ "widget.live.passed": {
+  "plural": {
+   "one": "%lld சாதனை கடந்தது",
+   "other": "%lld சாதனைகள் கடந்தன"
+  }
+ }
+}

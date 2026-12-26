@@ -1,0 +1,233 @@
+{
+ "recap.a11y.close": "닫기",
+ "recap.a11y.next": "다음 카드",
+ "recap.a11y.previous": "이전 카드",
+ "recap.a11y.position": "카드 %1$lld/%2$lld",
+ "recap.bridge.1": "비교하자면",
+ "recap.bridge.2": "그려 보면",
+ "recap.bridge.3": "다시 말하면",
+ "recap.bridge.4": "크기로 치면",
+ "recap.bridge.5": "달리 말하면",
+ "recap.bridge.6": "나란히 놓으면",
+ "recap.header.hours": "콜로세움으로 본 하루",
+ "recap.header.twist": "그리고 또",
+ "recap.header.best": "요일별",
+ "recap.header.climb": "위로 곧장",
+ "recap.header.type": "나의 유형",
+ "recap.header.odd": "안 물어봤지만",
+ "recap.header.ride": "자전거로",
+ "recap.header.swim": "물속에서",
+ "recap.opener.day.today.named.1": "%1$@님,\n오늘 %2$@ 이동했어요.",
+ "recap.opener.day.today.named.2": "%1$@님,\n오늘 하루는 %2$@.",
+ "recap.opener.day.today.named.3": "%1$@님,\n오늘 쌓인 거리 %2$@.",
+ "recap.opener.day.today.named.4": "%1$@님의 오늘 합계:\n%2$@.",
+ "recap.opener.day.today.named.5": "오늘 %2$@.\n%1$@님의 몫이에요.",
+ "recap.opener.day.today.named.6": "%1$@님,\n오늘 %2$@ 지나왔어요.",
+ "recap.opener.day.today.named.7": "%1$@님,\n오늘 %2$@ 뒤로했어요.",
+ "recap.opener.day.today.named.8": "%2$@.\n%1$@님의 하루예요.",
+ "recap.opener.day.today.anon.1": "오늘\n%@ 이동했어요.",
+ "recap.opener.day.today.anon.2": "오늘 하루는\n%@.",
+ "recap.opener.day.today.anon.3": "오늘 쌓인 거리\n%@.",
+ "recap.opener.day.today.anon.4": "오늘 합계:\n%@.",
+ "recap.opener.day.today.anon.5": "오늘 %@.\n모두 직접 해낸 거예요.",
+ "recap.opener.day.today.anon.6": "오늘\n%@ 지나왔어요.",
+ "recap.opener.day.today.anon.7": "오늘\n%@ 뒤로했어요.",
+ "recap.opener.day.today.anon.8": "%@.\n이게 오늘 하루예요.",
+ "recap.opener.day.sofar.named.1": "%1$@님,\n지금까지 %2$@ 이동했어요.",
+ "recap.opener.day.sofar.anon.1": "지금까지\n%@ 이동했어요.",
+ "recap.opener.day.sofar.named.2": "%1$@님,\n오늘 여기까지 %2$@.",
+ "recap.opener.day.sofar.anon.2": "오늘 여기까지:\n%@.",
+ "recap.opener.day.yesterday.named.1": "%1$@님,\n어제 %2$@ 이동했어요.",
+ "recap.opener.day.yesterday.anon.1": "어제\n%@ 이동했어요.",
+ "recap.opener.day.yesterday.named.2": "%1$@님,\n어제 하루는 %2$@.",
+ "recap.opener.day.yesterday.anon.2": "어제 하루는\n%@.",
+ "recap.opener.day.earlier.named.1": "%1$@님,\n%3$@에 %2$@ 이동했어요.",
+ "recap.opener.day.earlier.anon.1": "%2$@에\n%1$@ 이동했어요.",
+ "recap.opener.week.done.named.1": "%1$@님의 한 주는 %2$@",
+ "recap.opener.week.done.anon.1": "지난 한 주는 %@",
+ "recap.opener.week.done.named.2": "%1$@님,\n그 주는 %2$@.",
+ "recap.opener.week.done.anon.2": "그 주는\n%@.",
+ "recap.opener.week.sofar.named.1": "%1$@님의 이번 주 지금까지: %2$@",
+ "recap.opener.week.sofar.anon.1": "이번 주 지금까지:\n%@",
+ "recap.opener.month.done.named.1": "%1$@님의 한 달은 %2$@",
+ "recap.opener.month.done.anon.1": "지난 한 달은\n%@",
+ "recap.opener.month.sofar.named.1": "%1$@님의 이번 달 지금까지: %2$@",
+ "recap.opener.month.sofar.anon.1": "이번 달 지금까지:\n%@",
+ "recap.opener.week.first": {
+  "plural": {
+   "other": "처음 %2$@날 동안\n두 발로 %3$@."
+  }
+ },
+ "recap.opener.week.first.wheels": {
+  "plural": {
+   "other": "처음 %2$@날 동안\n%3$@."
+  }
+ },
+ "recap.number.both": {
+  "plural": {
+   "other": "두 발로. %2$@걸음, 계단 %3$@개 층."
+  }
+ },
+ "recap.number.steps": {
+  "plural": {
+   "other": "두 발로. %2$@걸음."
+  }
+ },
+ "recap.number.flights": {
+  "plural": {
+   "other": "두 발로. 계단 %2$@개 층."
+  }
+ },
+ "recap.number.foot": "두 발로.",
+ "recap.number.pushes": {
+  "plural": {
+   "other": "밀기 %2$@번."
+  }
+ },
+ "recap.number.wheels": "휠체어 이동 거리.",
+ "recap.number.week.both": {
+  "plural": {
+   "other": "두 발로. 7일간 %2$@걸음, 계단 %3$@개 층."
+  }
+ },
+ "recap.number.week.steps": {
+  "plural": {
+   "other": "두 발로. 7일간 %2$@걸음."
+  }
+ },
+ "recap.number.week.pushes": {
+  "plural": {
+   "other": "7일간 밀기 %2$@번."
+  }
+ },
+ "recap.laps.almost": {
+  "plural": {
+   "other": "%2$@바퀴를 다 돌고, 다음 바퀴도 한참 갔어요."
+  }
+ },
+ "recap.towards.percent": "%@까지 왔어요.",
+ "recap.towards.start": "출발",
+ "recap.as_of": "%@ 기준 수치예요.",
+ "recap.mark.jets": "여객기",
+ "recap.mark.balloons": "기상 관측 풍선",
+ "recap.mark.space": "우주",
+ "recap.mark.whale": "가장 깊은 고래 잠수",
+ "recap.mark.ocean": "평균 해양 수심",
+ "recap.climb.about_height": "약 %@",
+ "recap.hour.headline": "%@에 힘이 넘쳤어요.",
+ "recap.hour.lime": "%@에",
+ "recap.hour.detail": "한 시간에 %@.",
+ "recap.hour.almost": {
+  "plural": {
+   "other": "한 시간에 %2$@. 그것만으로 거의 %3$@바퀴."
+  }
+ },
+ "recap.hour.times": {
+  "plural": {
+   "other": "한 시간에 %2$@. 그것만으로 %3$@바퀴."
+  }
+ },
+ "recap.hour.more": {
+  "plural": {
+   "other": "한 시간에 %2$@. 그것만으로 %3$@바퀴 넘게."
+  }
+ },
+ "recap.climb.detail": {
+  "plural": {
+   "other": "계단 %2$@개 층, 약 %3$@."
+  }
+ },
+ "recap.climb.topped.golden_gate_tower_height": "금문교를 넘어섰어요.",
+ "recap.climb.topped.golden_gate_tower_height.lime": "넘어섰어요.",
+ "recap.climb.topped.golden_gate_tower_height.detail": {
+  "plural": {
+   "other": "%2$@개 층, 약 %3$@. 탑 높이는 %4$@."
+  }
+ },
+ "recap.climb.topped.tokyo_tower_height": "도쿄 타워를 넘어섰어요.",
+ "recap.climb.topped.tokyo_tower_height.lime": "넘어섰어요.",
+ "recap.climb.topped.tokyo_tower_height.detail": {
+  "plural": {
+   "other": "%2$@개 층, 약 %3$@. 타워 높이는 %4$@."
+  }
+ },
+ "recap.twist.colosseum.about": "높이도 거의 끝까지 올랐어요.",
+ "recap.twist.colosseum.about.lime": "거의 끝까지 올랐어요.",
+ "recap.twist.colosseum.full": "높이도 끝까지 올랐어요.",
+ "recap.twist.colosseum.full.lime": "끝까지 올랐어요.",
+ "recap.best.one": "%@이 큰 몫을 했어요.",
+ "recap.best.two": "%1$@과 %2$@이 큰 몫을 했어요.",
+ "recap.best.detail": "%1$@. 하루에 한 주의 %2$@.",
+ "recap.best.detail.two": "각각 약 %@.",
+ "recap.type.lastLight.headline": "저녁형이시네요.",
+ "recap.type.lastLight.lime": "저녁형이시네요.",
+ "recap.type.lastLight.detail": "거리의 %@가 오후 5시 이후였어요. 하루는 저물어 갔지만 멈추지 않으셨죠.",
+ "recap.type.firstLight.headline": "이른 아침형이시네요.",
+ "recap.type.firstLight.lime": "이른 아침형이시네요.",
+ "recap.type.firstLight.detail": "거리의 %@가 오전 10시 전이었어요. 하루가 막 시작될 때 이미 움직이셨죠.",
+ "recap.type.lunchBreak.headline": "점심시간형이시네요.",
+ "recap.type.lunchBreak.lime": "점심시간형이시네요.",
+ "recap.type.lunchBreak.detail": "거리의 %@가 오전 11시에서 오후 2시 사이였어요.",
+ "recap.type.weekend.headline": "주말형이시네요.",
+ "recap.type.weekend.lime": "주말형이시네요.",
+ "recap.type.weekend.detail": "거리의 %@가 주말이었어요.",
+ "recap.odd.elephant": "코끼리보다 더 멀리 걸었어요.",
+ "recap.odd.elephant.lime": "더 멀리 걸었어요.",
+ "recap.odd.elephant.wheels": "코끼리보다 멀리 갔어요.",
+ "recap.odd.elephant.wheels.lime": "멀리 갔어요.",
+ "recap.odd.elephant.day": "%1$@ 더 갔어요. 동물원 코끼리는 하루 평균 %2$@.",
+ "recap.odd.elephant.week": "%1$@ 더 갔어요. 동물원 코끼리는 일주일 평균 %2$@.",
+ "recap.activity.ride": "자전거 %@.",
+ "recap.activity.swim": "수영 %@.",
+ "recap.share.moved": "%@ 이동했어요.",
+ "recap.share.foot.today": "오늘 두 발로 %@",
+ "recap.share.foot.yesterday": "어제 두 발로 %@",
+ "recap.share.foot.day": "%2$@ 두 발로 %1$@",
+ "recap.share.foot.month": "이번 달 두 발로 %@",
+ "recap.share.foot.past": "두 발로 %@",
+ "recap.share.wheels.today": "오늘 %@",
+ "recap.share.wheels.yesterday": "어제 %@",
+ "recap.share.wheels.day": "%2$@ %1$@",
+ "recap.share.wheels.month": "이번 달 %@",
+ "recap.share.wheels.past": "휠체어로 %@",
+ "recap.share.total.foot": "두 발로",
+ "recap.share.total.distance": "거리",
+ "recap.share.total.flights": {
+  "plural": {
+   "other": "층"
+  }
+ },
+ "recap.share.total.pushes": {
+  "plural": {
+   "other": "밀기"
+  }
+ },
+ "recap.share.total.bestday": "최고의 날",
+ "recap.share.mark.hide": "Factum 마크 숨기기",
+ "recap.share.mark.show": "Factum 마크 표시",
+ "recap.name.title": "어떻게 불러드릴까요?",
+ "recap.name.field": "이름",
+ "recap.name.detail": "이름만 있으면 돼요. 내 기기에만 저장돼요.",
+ "recap.name.continue": "계속",
+ "recap.name.skip": "건너뛰기",
+ "recap.confirm.title": "엄청난 거리네요. %@ 맞나요?",
+ "recap.confirm.yes": "네, 맞아요",
+ "recap.confirm.no": "아니에요",
+ "recap.updated": "업데이트됨",
+ "recap.lime.colosseum_lap": "콜로세움",
+ "recap.lime.colosseum_height": "콜로세움",
+ "recap.lime.golden_gate_length": "금문교",
+ "recap.lime.golden_gate_tower_height": "금문교",
+ "recap.lime.tokyo_tower_height": "도쿄 타워",
+ "recap.lime.marathon": "마라톤",
+ "recap.lime.zoo_elephant_day": "동물원 코끼리",
+ "recap.lime.zoo_elephant_week": "동물원 코끼리",
+ "recap.lime.jp_yamanote_loop": "야마노테선",
+ "recap.lime.han_river_swim": "한강",
+ "recap.lime.garden_snail_day": "큰 나들이",
+ "recap.lime.space_karman_line": "우주",
+ "recap.lime.jet_cruise_altitude": "여객기",
+ "recap.lime.deepest_whale_dive": "어떤 고래",
+ "recap.lime.average_ocean_depth": "평균 수심",
+ "recap.lime.challenger_deep": "가장 깊은 곳"
+}

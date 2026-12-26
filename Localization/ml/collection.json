@@ -1,0 +1,20 @@
+{
+ "collection.empty": "നിങ്ങളുടെ നേട്ടങ്ങൾ ഇവിടെ ശേഖരിക്കും.",
+ "collection.filter": "ഫിൽട്ടർ",
+ "collection.filter.all": "എല്ലാം",
+ "collection.settings": "ക്രമീകരണം",
+ "collection.kind.transport": "യാത്രാമാർഗങ്ങൾ",
+ "collection.kind.food": "ഭക്ഷണം",
+ "collection.kind.science": "ശാസ്ത്രം",
+ "collection.kind.deep": "ആഴക്കടൽ",
+ "collection.kind.odd": "കൗതുകങ്ങൾ",
+ "collection.date.week": "%@ മുതലുള്ള ആഴ്ച",
+ "collection.date.run": "ഒരു ഓട്ടത്തിൽ, %@",
+ "collection.older.note": "പഴയവ നിങ്ങളുടെ iPhone-ൽ ഉണ്ട്. Factum Pro എല്ലാം കാണിക്കും.",
+ "collection.older.button": "Factum Pro കാണൂ",
+ "collection.truth.recorded": "രേഖപ്പെടുത്തിയ വസ്തുത",
+ "collection.truth.disputed": "തർക്കമുണ്ട്: പല കണക്കുകൾ",
+ "collection.truth.legend": "ഐതിഹ്യം",
+ "collection.detail.source": "ഉറവിടം: %@",
+ "collection.detail.run": "%@ ദൂരമുള്ള ഒരു ഓട്ടത്തിൽ പിന്നിട്ടത്."
+}

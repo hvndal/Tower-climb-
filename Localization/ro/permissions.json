@@ -1,0 +1,8 @@
+{
+ "CFBundleDisplayName": "Factum",
+ "NSHealthShareUsageDescription": "Factum citește pașii, distanța și etajele urcate ca să arate la cât se adună ziua ta. Datele din Sănătate rămân pe dispozitiv.",
+ "NSHealthUpdateUsageDescription": "Factum salvează alergările și plimbările tale, cu traseul lor, în Sănătate.",
+ "NSLocationWhenInUseUsageDescription": "Factum folosește localizarea doar într-o alergare sau plimbare pornită de tine, pentru distanță și traseu.",
+ "NSMotionUsageDescription": "Factum îți numără pașii ca să estimeze distanța când GPS nu e disponibil.",
+ "NSPhotoLibraryAddUsageDescription": "Factum salvează o imagine în biblioteca foto când apeși Salvează."
+}

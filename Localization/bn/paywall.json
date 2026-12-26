@@ -1,0 +1,69 @@
+{
+ "paywall.headline": "Factum Pro-তে বড় সব কীর্তি।",
+ "paywall.feature.history": "শুধু ৩০ দিন নয়, পুরো সংগ্রহ",
+ "paywall.feature.feats": "আপনার মাসের ফিরে দেখা",
+ "paywall.feature.target": "কোন কীর্তির দিকে দৌড়াবেন, বেছে নিন",
+ "paywall.feature.spoken": "দৌড়ের সময় কণ্ঠে কাউন্টডাউন",
+ "paywall.feature.watch": "পুরো Apple Watch অ্যাপ ও কমপ্লিকেশন",
+ "paywall.feature.widgets": "সব উইজেট",
+ "paywall.feature.share": "শেয়ার-ছবির আরও স্টাইল",
+ "paywall.free": "‘আজ’, আপনার সপ্তাহ, লাইভ দৌড় ও শেষ ৩০ দিন ফ্রি থাকছে।",
+ "paywall.plan.monthly": "মাসিক",
+ "paywall.plan.sixmonths": "৬ মাস",
+ "paywall.plan.yearly": "বার্ষিক",
+ "paywall.bestvalue": "সেরা সাশ্রয়",
+ "paywall.price.monthly": "মাসে %@",
+ "paywall.price.sixmonths": "প্রতি ৬ মাসে %@",
+ "paywall.price.yearly": "বছরে %@",
+ "paywall.permonth": "মাসে %@",
+ "paywall.saving": "মাসিকের চেয়ে %@ কম",
+ "paywall.trial.days": {
+  "plural": {
+   "one": "%lld দিন ফ্রি",
+   "other": "%lld দিন ফ্রি"
+  }
+ },
+ "paywall.cta.trial": "ফ্রি ট্রায়াল শুরু করুন",
+ "paywall.cta.subscribe": "সাবস্ক্রাইব করুন",
+ "paywall.terms.monthly": "মাসে %@। বাতিল না করা পর্যন্ত প্রতি মাসে নবায়ন হয়।",
+ "paywall.terms.sixmonths": "প্রতি ৬ মাসে %@। বাতিল না করা পর্যন্ত নবায়ন হয়।",
+ "paywall.terms.yearly": "বছরে %@। বাতিল না করা পর্যন্ত প্রতি বছর নবায়ন হয়।",
+ "paywall.terms.monthly.trial": {
+  "plural": {
+   "one": "%1$lld দিন ফ্রি, তারপর মাসে %2$@। বাতিল না করা পর্যন্ত প্রতি মাসে নবায়ন হয়।",
+   "other": "%1$lld দিন ফ্রি, তারপর মাসে %2$@। বাতিল না করা পর্যন্ত প্রতি মাসে নবায়ন হয়।"
+  }
+ },
+ "paywall.terms.sixmonths.trial": {
+  "plural": {
+   "one": "%1$lld দিন ফ্রি, তারপর প্রতি ৬ মাসে %2$@। বাতিল না করা পর্যন্ত নবায়ন হয়।",
+   "other": "%1$lld দিন ফ্রি, তারপর প্রতি ৬ মাসে %2$@। বাতিল না করা পর্যন্ত নবায়ন হয়।"
+  }
+ },
+ "paywall.terms.yearly.trial": {
+  "plural": {
+   "one": "%1$lld দিন ফ্রি, তারপর বছরে %2$@। বাতিল না করা পর্যন্ত প্রতি বছর নবায়ন হয়।",
+   "other": "%1$lld দিন ফ্রি, তারপর বছরে %2$@। বাতিল না করা পর্যন্ত প্রতি বছর নবায়ন হয়।"
+  }
+ },
+ "paywall.reminder": {
+  "plural": {
+   "one": "ট্রায়াল শেষের %lld দিন আগে আমরা মনে করিয়ে দেব।",
+   "other": "ট্রায়াল শেষের %lld দিন আগে আমরা মনে করিয়ে দেব।"
+  }
+ },
+ "paywall.payment": "পেমেন্ট আপনার Apple অ্যাকাউন্টে। নবায়নের অন্তত এক দিন আগে সেটিংস থেকে বাতিল করুন।",
+ "paywall.keep": "Pro শেষ হলেও কিছুই মোছা হয় না।",
+ "paywall.restore": "কেনাকাটা পুনরুদ্ধার করুন",
+ "paywall.terms.link": "ব্যবহারের শর্ত",
+ "paywall.privacy.link": "গোপনীয়তা",
+ "paywall.manage": "সাবস্ক্রিপশন পরিচালনা",
+ "paywall.active": "আপনার Factum Pro আছে।",
+ "paywall.unavailable": "App Store সাড়া দিচ্ছে না, তাই দাম দেখানো যাচ্ছে না। অনলাইনে থাকলে আবার চেষ্টা করুন।",
+ "paywall.retry": "আবার চেষ্টা করুন",
+ "paywall.pending": "অনুমোদনের অপেক্ষা চলছে। অনুমোদন হলে Pro নিজেই চালু হবে।",
+ "paywall.failed": "কেনাটি সম্পন্ন হয়নি। আবার চেষ্টা করুন।",
+ "paywall.restore.done": "Factum Pro ফিরে এসেছে।",
+ "paywall.restore.none": "এই Apple অ্যাকাউন্টে পুনরুদ্ধারের কোনো সাবস্ক্রিপশন নেই।",
+ "paywall.restore.failed": "App Store-এ পৌঁছানো যায়নি। পরে আবার চেষ্টা করুন।"
+}

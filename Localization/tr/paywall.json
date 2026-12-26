@@ -1,0 +1,69 @@
+{
+ "paywall.headline": "Factum Pro ile daha büyük başarılar.",
+ "paywall.feature.history": "Yalnızca 30 gün değil, tüm Koleksiyonun",
+ "paywall.feature.feats": "Ayının özeti",
+ "paywall.feature.target": "Koşarken hedefleyeceğin başarıyı seç",
+ "paywall.feature.spoken": "Koşarken sesli geri sayım",
+ "paywall.feature.watch": "Tam Apple Watch uygulaması ve komplikasyonlar",
+ "paywall.feature.widgets": "Tüm widget’lar",
+ "paywall.feature.share": "Paylaşım görselleri için daha çok stil",
+ "paywall.free": "Bugün, Haftan, canlı koşular ve son 30 gün ücretsiz kalır.",
+ "paywall.plan.monthly": "Aylık",
+ "paywall.plan.sixmonths": "6 aylık",
+ "paywall.plan.yearly": "Yıllık",
+ "paywall.bestvalue": "En avantajlı",
+ "paywall.price.monthly": "Aylık %@",
+ "paywall.price.sixmonths": "6 ayda bir %@",
+ "paywall.price.yearly": "Yıllık %@",
+ "paywall.permonth": "Ayda %@",
+ "paywall.saving": "Aylıktan %@ daha ucuz",
+ "paywall.trial.days": {
+  "plural": {
+   "one": "%lld gün ücretsiz",
+   "other": "%lld gün ücretsiz"
+  }
+ },
+ "paywall.cta.trial": "Ücretsiz dene",
+ "paywall.cta.subscribe": "Abone ol",
+ "paywall.terms.monthly": "Aylık %@. İptal edene kadar her ay yenilenir.",
+ "paywall.terms.sixmonths": "6 ayda bir %@. İptal edene kadar yenilenir.",
+ "paywall.terms.yearly": "Yıllık %@. İptal edene kadar her yıl yenilenir.",
+ "paywall.terms.monthly.trial": {
+  "plural": {
+   "one": "%1$lld gün ücretsiz, sonra aylık %2$@. İptal edene kadar her ay yenilenir.",
+   "other": "%1$lld gün ücretsiz, sonra aylık %2$@. İptal edene kadar her ay yenilenir."
+  }
+ },
+ "paywall.terms.sixmonths.trial": {
+  "plural": {
+   "one": "%1$lld gün ücretsiz, sonra 6 ayda bir %2$@. İptal edene kadar yenilenir.",
+   "other": "%1$lld gün ücretsiz, sonra 6 ayda bir %2$@. İptal edene kadar yenilenir."
+  }
+ },
+ "paywall.terms.yearly.trial": {
+  "plural": {
+   "one": "%1$lld gün ücretsiz, sonra yıllık %2$@. İptal edene kadar her yıl yenilenir.",
+   "other": "%1$lld gün ücretsiz, sonra yıllık %2$@. İptal edene kadar her yıl yenilenir."
+  }
+ },
+ "paywall.reminder": {
+  "plural": {
+   "one": "Deneme bitmeden %lld gün önce hatırlatırız.",
+   "other": "Deneme bitmeden %lld gün önce hatırlatırız."
+  }
+ },
+ "paywall.payment": "Ödeme Apple Hesabı’ndan alınır. Yenilenmeden en az bir gün önce Ayarlar’dan iptal edebilirsin.",
+ "paywall.keep": "Pro biterse hiçbir şey silinmez.",
+ "paywall.restore": "Satın alımları geri yükle",
+ "paywall.terms.link": "Kullanım koşulları",
+ "paywall.privacy.link": "Gizlilik",
+ "paywall.manage": "Aboneliği yönet",
+ "paywall.active": "Factum Pro aboneliğin var.",
+ "paywall.unavailable": "App Store yanıt vermiyor, bu yüzden gösterilecek fiyat yok. Çevrimiçi olunca tekrar dene.",
+ "paywall.retry": "Tekrar dene",
+ "paywall.pending": "Onay bekleniyor. Onaylanınca Pro kendiliğinden açılır.",
+ "paywall.failed": "Satın alma tamamlanamadı. Lütfen tekrar dene.",
+ "paywall.restore.done": "Factum Pro geri geldi.",
+ "paywall.restore.none": "Bu Apple Hesabı’nda geri yüklenecek abonelik yok.",
+ "paywall.restore.failed": "App Store’a ulaşılamadı. Daha sonra tekrar dene."
+}

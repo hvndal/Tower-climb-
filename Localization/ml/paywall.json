@@ -1,0 +1,69 @@
+{
+ "paywall.headline": "Factum Pro ഉള്ളപ്പോൾ വലിയ നേട്ടങ്ങൾ.",
+ "paywall.feature.history": "30 ദിവസം മാത്രമല്ല, മുഴുവൻ ശേഖരവും",
+ "paywall.feature.feats": "നിങ്ങളുടെ മാസം, ഒറ്റനോട്ടത്തിൽ",
+ "paywall.feature.target": "ലക്ഷ്യമിടേണ്ട നേട്ടം തിരഞ്ഞെടുക്കൂ",
+ "paywall.feature.spoken": "ഓടുമ്പോൾ ശബ്ദ കൗണ്ട്ഡൗൺ",
+ "paywall.feature.watch": "പൂർണ്ണ Apple Watch ആപ്പും കോംപ്ലിക്കേഷനുകളും",
+ "paywall.feature.widgets": "എല്ലാ വിജറ്റുകളും",
+ "paywall.feature.share": "പങ്കിടാനുള്ള ചിത്രങ്ങൾക്ക് കൂടുതൽ ശൈലികൾ",
+ "paywall.free": "ഇന്ന്, നിങ്ങളുടെ ആഴ്ച, തത്സമയ ഓട്ടം, അവസാന 30 ദിവസം എന്നിവ സൗജന്യമായി തുടരും.",
+ "paywall.plan.monthly": "പ്രതിമാസം",
+ "paywall.plan.sixmonths": "6 മാസം",
+ "paywall.plan.yearly": "വാർഷികം",
+ "paywall.bestvalue": "മികച്ച ലാഭം",
+ "paywall.price.monthly": "മാസം %@",
+ "paywall.price.sixmonths": "ഓരോ 6 മാസവും %@",
+ "paywall.price.yearly": "വർഷം %@",
+ "paywall.permonth": "മാസം %@",
+ "paywall.saving": "പ്രതിമാസത്തേക്കാൾ %@ കുറവ്",
+ "paywall.trial.days": {
+  "plural": {
+   "one": "%lld ദിവസം സൗജന്യം",
+   "other": "%lld ദിവസം സൗജന്യം"
+  }
+ },
+ "paywall.cta.trial": "സൗജന്യ ട്രയൽ തുടങ്ങൂ",
+ "paywall.cta.subscribe": "സബ്സ്ക്രൈബ് ചെയ്യൂ",
+ "paywall.terms.monthly": "മാസം %@. റദ്ദാക്കുന്നതുവരെ ഓരോ മാസവും പുതുക്കും.",
+ "paywall.terms.sixmonths": "ഓരോ 6 മാസവും %@. റദ്ദാക്കുന്നതുവരെ പുതുക്കും.",
+ "paywall.terms.yearly": "വർഷം %@. റദ്ദാക്കുന്നതുവരെ ഓരോ വർഷവും പുതുക്കും.",
+ "paywall.terms.monthly.trial": {
+  "plural": {
+   "one": "%1$lld ദിവസം സൗജന്യം, പിന്നെ മാസം %2$@. റദ്ദാക്കുന്നതുവരെ ഓരോ മാസവും പുതുക്കും.",
+   "other": "%1$lld ദിവസം സൗജന്യം, പിന്നെ മാസം %2$@. റദ്ദാക്കുന്നതുവരെ ഓരോ മാസവും പുതുക്കും."
+  }
+ },
+ "paywall.terms.sixmonths.trial": {
+  "plural": {
+   "one": "%1$lld ദിവസം സൗജന്യം, പിന്നെ ഓരോ 6 മാസവും %2$@. റദ്ദാക്കുന്നതുവരെ പുതുക്കും.",
+   "other": "%1$lld ദിവസം സൗജന്യം, പിന്നെ ഓരോ 6 മാസവും %2$@. റദ്ദാക്കുന്നതുവരെ പുതുക്കും."
+  }
+ },
+ "paywall.terms.yearly.trial": {
+  "plural": {
+   "one": "%1$lld ദിവസം സൗജന്യം, പിന്നെ വർഷം %2$@. റദ്ദാക്കുന്നതുവരെ ഓരോ വർഷവും പുതുക്കും.",
+   "other": "%1$lld ദിവസം സൗജന്യം, പിന്നെ വർഷം %2$@. റദ്ദാക്കുന്നതുവരെ ഓരോ വർഷവും പുതുക്കും."
+  }
+ },
+ "paywall.reminder": {
+  "plural": {
+   "one": "ട്രയൽ തീരുന്നതിന് %lld ദിവസം മുമ്പ് ഓർമ്മിപ്പിക്കാം.",
+   "other": "ട്രയൽ തീരുന്നതിന് %lld ദിവസം മുമ്പ് ഓർമ്മിപ്പിക്കാം."
+  }
+ },
+ "paywall.payment": "നിങ്ങളുടെ Apple അക്കൗണ്ട് വഴി പണമടയ്ക്കുന്നു. പുതുക്കുന്നതിന് ഒരു ദിവസമെങ്കിലും മുമ്പ് ക്രമീകരണത്തിൽ റദ്ദാക്കാം.",
+ "paywall.keep": "Pro അവസാനിച്ചാലും ഒന്നും ഇല്ലാതാകില്ല.",
+ "paywall.restore": "വാങ്ങലുകൾ പുനഃസ്ഥാപിക്കൂ",
+ "paywall.terms.link": "ഉപയോഗ നിബന്ധനകൾ",
+ "paywall.privacy.link": "സ്വകാര്യത",
+ "paywall.manage": "സബ്സ്ക്രിപ്ഷൻ കൈകാര്യം ചെയ്യൂ",
+ "paywall.active": "നിങ്ങൾക്ക് Factum Pro ഉണ്ട്.",
+ "paywall.unavailable": "App Store പ്രതികരിക്കുന്നില്ല, അതിനാൽ വില കാണിക്കാനാകില്ല. ഓൺലൈനാകുമ്പോൾ വീണ്ടും ശ്രമിക്കൂ.",
+ "paywall.retry": "വീണ്ടും ശ്രമിക്കൂ",
+ "paywall.pending": "അനുമതിക്കായി കാത്തിരിക്കുന്നു. അനുമതി ലഭിച്ചാൽ Pro തനിയേ ഓണാകും.",
+ "paywall.failed": "വാങ്ങൽ നടന്നില്ല. വീണ്ടും ശ്രമിക്കൂ.",
+ "paywall.restore.done": "Factum Pro തിരിച്ചെത്തി.",
+ "paywall.restore.none": "ഈ Apple അക്കൗണ്ടിൽ പുനഃസ്ഥാപിക്കാൻ സബ്സ്ക്രിപ്ഷൻ ഇല്ല.",
+ "paywall.restore.failed": "App Store-ൽ എത്താനായില്ല. പിന്നീട് ശ്രമിക്കൂ."
+}

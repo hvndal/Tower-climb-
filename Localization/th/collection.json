@@ -1,0 +1,20 @@
+{
+  "collection.empty": "หมุดหมายของคุณจะสะสมไว้ที่นี่",
+  "collection.filter": "ตัวกรอง",
+  "collection.filter.all": "ทั้งหมด",
+  "collection.settings": "การตั้งค่า",
+  "collection.kind.transport": "การเดินทาง",
+  "collection.kind.food": "อาหาร",
+  "collection.kind.science": "วิทยาศาสตร์",
+  "collection.kind.deep": "ทะเลลึก",
+  "collection.kind.odd": "เรื่องแปลก",
+  "collection.date.week": "สัปดาห์ของ %@",
+  "collection.date.run": "จากการวิ่ง %@",
+  "collection.older.note": "รายการเก่ายังเก็บอยู่ใน iPhone ของคุณ Factum Pro จะแสดงทั้งหมด",
+  "collection.older.button": "ดู Factum Pro",
+  "collection.truth.recorded": "ข้อเท็จจริงมีบันทึก",
+  "collection.truth.disputed": "แหล่งข้อมูลเห็นต่างกัน",
+  "collection.truth.legend": "ตำนาน",
+  "collection.detail.source": "ที่มา: %@",
+  "collection.detail.run": "ผ่านในการออกกำลังกายระยะ %@"
+}

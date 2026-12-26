@@ -1,0 +1,69 @@
+{
+  "paywall.headline": "Isompia saavutuksia: Factum Pro.",
+  "paywall.feature.history": "Koko Kokoelmasi, ei vain 30 päivää",
+  "paywall.feature.feats": "Kuukautesi koosteena",
+  "paywall.feature.target": "Valitse saavutus, jota kohti juokset",
+  "paywall.feature.spoken": "Puheilmoitukset matkasta juostessa",
+  "paywall.feature.watch": "Koko Apple Watch -appi ja komplikaatiot",
+  "paywall.feature.widgets": "Kaikki widgetit",
+  "paywall.feature.share": "Lisää tyylejä jaettaviin kuviin",
+  "paywall.free": "Tänään, Viikkosi, live-lenkit ja viimeiset 30 päivää pysyvät maksuttomina.",
+  "paywall.plan.monthly": "Kuukausi",
+  "paywall.plan.sixmonths": "6 kuukautta",
+  "paywall.plan.yearly": "Vuosi",
+  "paywall.bestvalue": "Paras hinta",
+  "paywall.price.monthly": "%@/kk",
+  "paywall.price.sixmonths": "%@ / 6 kk",
+  "paywall.price.yearly": "%@ vuodessa",
+  "paywall.permonth": "%@/kk",
+  "paywall.saving": "%@ halvempi kuin kuukausihinta",
+  "paywall.trial.days": {
+    "plural": {
+      "one": "%lld päivä maksutta",
+      "other": "%lld päivää maksutta"
+    }
+  },
+  "paywall.cta.trial": "Aloita maksuton kokeilu",
+  "paywall.cta.subscribe": "Tilaa",
+  "paywall.terms.monthly": "%@ kuukaudessa. Uusiutuu kuukausittain, kunnes peruutat.",
+  "paywall.terms.sixmonths": "%@ joka 6. kuukausi. Uusiutuu, kunnes peruutat.",
+  "paywall.terms.yearly": "%@ vuodessa. Uusiutuu vuosittain, kunnes peruutat.",
+  "paywall.terms.monthly.trial": {
+    "plural": {
+      "one": "%1$lld päivä maksutta, sitten %2$@ kuukaudessa. Uusiutuu kuukausittain, kunnes peruutat.",
+      "other": "%1$lld päivää maksutta, sitten %2$@ kuukaudessa. Uusiutuu kuukausittain, kunnes peruutat."
+    }
+  },
+  "paywall.terms.sixmonths.trial": {
+    "plural": {
+      "one": "%1$lld päivä maksutta, sitten %2$@ joka 6. kuukausi. Uusiutuu, kunnes peruutat.",
+      "other": "%1$lld päivää maksutta, sitten %2$@ joka 6. kuukausi. Uusiutuu, kunnes peruutat."
+    }
+  },
+  "paywall.terms.yearly.trial": {
+    "plural": {
+      "one": "%1$lld päivä maksutta, sitten %2$@ vuodessa. Uusiutuu vuosittain, kunnes peruutat.",
+      "other": "%1$lld päivää maksutta, sitten %2$@ vuodessa. Uusiutuu vuosittain, kunnes peruutat."
+    }
+  },
+  "paywall.reminder": {
+    "plural": {
+      "one": "Muistutamme %lld päivä ennen kokeilun päättymistä.",
+      "other": "Muistutamme %lld päivää ennen kokeilun päättymistä."
+    }
+  },
+  "paywall.payment": "Maksu Apple-tililläsi. Peru Asetuksissa vähintään päivää ennen uusiutumista.",
+  "paywall.keep": "Jos Pro päättyy, mitään ei poisteta.",
+  "paywall.restore": "Palauta ostot",
+  "paywall.terms.link": "Käyttöehdot",
+  "paywall.privacy.link": "Tietosuoja",
+  "paywall.manage": "Hallinnoi tilausta",
+  "paywall.active": "Sinulla on Factum Pro.",
+  "paywall.unavailable": "App Store ei vastaa, joten hintoja ei voi näyttää. Yritä uudelleen, kun olet verkossa.",
+  "paywall.retry": "Yritä uudelleen",
+  "paywall.pending": "Odottaa hyväksyntää. Pro käynnistyy itsestään, kun se on hyväksytty.",
+  "paywall.failed": "Osto ei mennyt läpi. Yritä uudelleen.",
+  "paywall.restore.done": "Factum Pro on taas käytössä.",
+  "paywall.restore.none": "Tällä Apple-tilillä ei ole palautettavaa tilausta.",
+  "paywall.restore.failed": "App Storeen ei saatu yhteyttä. Yritä myöhemmin uudelleen."
+}

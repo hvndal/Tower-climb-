@@ -1,0 +1,134 @@
+{
+ "share.action.share": "Deli",
+ "share.action.shareAll": "Deli vse",
+ "share.action.photo": "Moja slika",
+ "share.action.save": "Shrani",
+ "share.action.edit": "Uredi",
+ "share.button.card": "Deli to kartico",
+ "share.all.save": "Shrani vse v Fotografije",
+ "share.cancel": "Prekliči",
+ "share.ok": "V redu",
+ "share.save.done": {
+  "plural": {
+   "one": "Shranjena %lld slika v Fotografije",
+   "two": "Shranjeni %lld sliki v Fotografije",
+   "few": "Shranjene %lld slike v Fotografije",
+   "other": "Shranjenih %lld slik v Fotografije"
+  }
+ },
+ "share.save.denied.title": "Factum ne more dodajati v Fotografije",
+ "share.save.denied.message": "Za shranjevanje slik v Nastavitvah dovoli aplikaciji Factum dodajanje fotografij.",
+ "share.save.openSettings": "Odpri Nastavitve",
+ "share.save.failed": "Slike ni bilo mogoče shraniti.",
+ "share.error.render": "Slike ni bilo mogoče ustvariti.",
+ "share.edit.title": "Tvoja kartica",
+ "share.edit.format": "Format",
+ "share.format.story": "Zgodba",
+ "share.format.post": "Objava",
+ "share.format.sticker": "Moja slika",
+ "share.edit.name": "Pokaži moje ime",
+ "share.edit.flights": "Pokaži nadstropja",
+ "share.edit.date": "Pokaži datum",
+ "share.edit.mark": "Znak Factum",
+ "share.edit.done": "Končano",
+ "share.mark.hide": "Znak Factum, prikazan. Dvakrat tapni, da ga skriješ.",
+ "share.mark.show": "Znak Factum, skrit. Dvakrat tapni, da ga pokažeš.",
+ "share.photo.title": "Moja slika",
+ "share.photo.change": "Zamenjaj fotografijo",
+ "share.photo.hint": "Nalepko povleci, uščipni in zavrti.",
+ "share.photo.failed": "Te fotografije ni bilo mogoče odpreti.",
+ "share.photo.sticker": "Nalepka",
+ "share.photo.move.up": "Premakni gor",
+ "share.photo.move.down": "Premakni dol",
+ "share.photo.move.left": "Premakni levo",
+ "share.photo.move.right": "Premakni desno",
+ "share.photo.turn.left": "Zavrti v levo",
+ "share.photo.turn.right": "Zavrti v desno",
+ "share.image.example": "Vzorčni dan",
+ "share.image.number.today": "Moja razdalja danes: %@.",
+ "share.image.number.week": "Moja razdalja ta teden: %@.",
+ "share.image.number.month": "Moja razdalja ta mesec: %@.",
+ "share.image.number.past": "Moja razdalja: %@.",
+ "share.image.number.detail.foot": "Peš",
+ "share.image.number.detail.wheelchair": "Na mojem vozičku",
+ "share.image.foot.today": "%@ peš danes",
+ "share.image.pushed.today": "%@ na vozičku danes",
+ "share.image.foot.soFar": "%@ peš doslej danes",
+ "share.image.pushed.soFar": "%@ na vozičku doslej danes",
+ "share.image.foot.week": "%@ peš ta teden",
+ "share.image.pushed.week": "%@ na vozičku ta teden",
+ "share.image.foot.month": "%@ peš ta mesec",
+ "share.image.pushed.month": "%@ na vozičku ta mesec",
+ "share.image.foot.past": "%@ peš",
+ "share.image.pushed.past": "%@ na vozičku",
+ "share.image.flights.today": {
+  "plural": {
+   "one": "%lld nadstropje danes",
+   "two": "%lld nadstropji danes",
+   "few": "%lld nadstropja danes",
+   "other": "%lld nadstropij danes"
+  }
+ },
+ "share.image.flights.week": {
+  "plural": {
+   "one": "%lld nadstropje ta teden",
+   "two": "%lld nadstropji ta teden",
+   "few": "%lld nadstropja ta teden",
+   "other": "%lld nadstropij ta teden"
+  }
+ },
+ "share.image.flights.month": {
+  "plural": {
+   "one": "%lld nadstropje ta mesec",
+   "two": "%lld nadstropji ta mesec",
+   "few": "%lld nadstropja ta mesec",
+   "other": "%lld nadstropij ta mesec"
+  }
+ },
+ "share.image.flights.past": {
+  "plural": {
+   "one": "%lld nadstropje",
+   "two": "%lld nadstropji",
+   "few": "%lld nadstropja",
+   "other": "%lld nadstropij"
+  }
+ },
+ "share.image.bestDay.one": "Največ dela: %@.",
+ "share.image.bestDay.two": "Največ dela: %1$@ in %2$@.",
+ "share.image.bestDay.detail.foot": "%@ peš na najboljši dan",
+ "share.image.bestDay.detail.wheelchair": "%@ na vozičku na najboljši dan",
+ "share.image.about": "okoli %@",
+ "share.image.start": "start",
+ "share.image.stat.onFoot": "peš",
+ "share.image.stat.pushed": "na vozičku",
+ "share.image.stat.bestDay": "najboljši dan",
+ "share.image.stat.flights": {
+  "plural": {
+   "one": "nadstropje",
+   "two": "nadstropji",
+   "few": "nadstropja",
+   "other": "nadstropij"
+  }
+ },
+ "share.image.stat.steps": {
+  "plural": {
+   "one": "korak",
+   "two": "koraka",
+   "few": "koraki",
+   "other": "korakov"
+  }
+ },
+ "share.image.stat.pushes": {
+  "plural": {
+   "one": "potisk",
+   "two": "potiska",
+   "few": "potiski",
+   "other": "potiskov"
+  }
+ },
+ "share.edit.style": "Slog",
+ "share.style.classic": "Klasičen",
+ "share.style.plain": "Preprost",
+ "share.style.lime": "Limeta",
+ "share.style.pro": "Preprost in Limeta sta del Factum Pro."
+}

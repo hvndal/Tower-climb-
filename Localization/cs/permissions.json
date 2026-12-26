@@ -1,0 +1,8 @@
+{
+ "CFBundleDisplayName": "Factum",
+ "NSHealthShareUsageDescription": "Factum čte kroky, vzdálenost a vystoupaná patra, aby ukázal, čemu tvůj den odpovídá. Data ze Zdraví zůstávají v tvém zařízení.",
+ "NSHealthUpdateUsageDescription": "Factum ukládá tvé běhy a chůze i s trasou do aplikace Zdraví.",
+ "NSLocationWhenInUseUsageDescription": "Factum používá polohu jen během běhu nebo chůze, které spustíš, k měření vzdálenosti a zakreslení trasy.",
+ "NSMotionUsageDescription": "Factum počítá kroky, aby odhadl vzdálenost, když není dostupné GPS.",
+ "NSPhotoLibraryAddUsageDescription": "Factum uloží obrázek do knihovny fotek, když klepneš na Uložit."
+}

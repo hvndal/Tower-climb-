@@ -1,0 +1,74 @@
+{
+ "paywall.headline": "Väčšie míľniky s Factum Pro.",
+ "paywall.feature.history": "Celá zbierka, nie len 30 dní",
+ "paywall.feature.feats": "Rekapitulácia vášho mesiaca",
+ "paywall.feature.target": "Vyberte si míľnik, ku ktorému bežíte",
+ "paywall.feature.spoken": "Hlasové odpočítavanie počas behu",
+ "paywall.feature.watch": "Celá apka pre Apple Watch a komplikácie",
+ "paywall.feature.widgets": "Všetky widgety",
+ "paywall.feature.share": "Viac štýlov obrázkov na zdieľanie",
+ "paywall.free": "Dnes, Váš týždeň, behy naživo a posledných 30 dní zostávajú zadarmo.",
+ "paywall.plan.monthly": "Mesačne",
+ "paywall.plan.sixmonths": "6 mesiacov",
+ "paywall.plan.yearly": "Ročne",
+ "paywall.bestvalue": "Najvýhodnejšie",
+ "paywall.price.monthly": "%@ za mesiac",
+ "paywall.price.sixmonths": "%@ za 6 mesiacov",
+ "paywall.price.yearly": "%@ za rok",
+ "paywall.permonth": "%@ mesačne",
+ "paywall.saving": "O %@ menej než mesačne",
+ "paywall.trial.days": {
+  "plural": {
+   "one": "%lld deň zadarmo",
+   "few": "%lld dni zadarmo",
+   "other": "%lld dní zadarmo"
+  }
+ },
+ "paywall.cta.trial": "Vyskúšať zadarmo",
+ "paywall.cta.subscribe": "Predplatiť",
+ "paywall.terms.monthly": "%@ za mesiac. Obnovuje sa každý mesiac, kým ho nezrušíte.",
+ "paywall.terms.sixmonths": "%@ každých 6 mesiacov. Obnovuje sa, kým ho nezrušíte.",
+ "paywall.terms.yearly": "%@ za rok. Obnovuje sa každý rok, kým ho nezrušíte.",
+ "paywall.terms.monthly.trial": {
+  "plural": {
+   "one": "%1$lld deň zadarmo, potom %2$@ mesačne. Obnovuje sa do zrušenia.",
+   "few": "%1$lld dni zadarmo, potom %2$@ mesačne. Obnovuje sa do zrušenia.",
+   "other": "%1$lld dní zadarmo, potom %2$@ mesačne. Obnovuje sa do zrušenia."
+  }
+ },
+ "paywall.terms.sixmonths.trial": {
+  "plural": {
+   "one": "%1$lld deň zadarmo, potom %2$@ každých 6 mesiacov. Obnovuje sa do zrušenia.",
+   "few": "%1$lld dni zadarmo, potom %2$@ každých 6 mesiacov. Obnovuje sa do zrušenia.",
+   "other": "%1$lld dní zadarmo, potom %2$@ každých 6 mesiacov. Obnovuje sa do zrušenia."
+  }
+ },
+ "paywall.terms.yearly.trial": {
+  "plural": {
+   "one": "%1$lld deň zadarmo, potom %2$@ ročne. Obnovuje sa do zrušenia.",
+   "few": "%1$lld dni zadarmo, potom %2$@ ročne. Obnovuje sa do zrušenia.",
+   "other": "%1$lld dní zadarmo, potom %2$@ ročne. Obnovuje sa do zrušenia."
+  }
+ },
+ "paywall.reminder": {
+  "plural": {
+   "one": "Pripomenieme vám to %lld deň pred koncom skúšobnej doby.",
+   "few": "Pripomenieme vám to %lld dni pred koncom skúšobnej doby.",
+   "other": "Pripomenieme vám to %lld dní pred koncom skúšobnej doby."
+  }
+ },
+ "paywall.payment": "Platba cez váš účet Apple. Zrušíte ho v Nastaveniach aspoň deň pred obnovením.",
+ "paywall.keep": "Keď Pro skončí, nič sa nevymaže.",
+ "paywall.restore": "Obnoviť nákupy",
+ "paywall.terms.link": "Podmienky použitia",
+ "paywall.privacy.link": "Súkromie",
+ "paywall.manage": "Spravovať predplatné",
+ "paywall.active": "Máte Factum Pro.",
+ "paywall.unavailable": "App Store neodpovedá, ceny preto nevidno. Skúste to znova, keď budete online.",
+ "paywall.retry": "Skúsiť znova",
+ "paywall.pending": "Čaká sa na schválenie. Po schválení sa Pro zapne samo.",
+ "paywall.failed": "Nákup neprebehol. Skúste to znova.",
+ "paywall.restore.done": "Factum Pro je späť.",
+ "paywall.restore.none": "Na tomto účte Apple nie je predplatné na obnovenie.",
+ "paywall.restore.failed": "App Store je nedostupný. Skúste to neskôr."
+}

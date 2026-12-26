@@ -1,0 +1,14 @@
+{
+ "intent.today.title": "Что у меня сегодня?",
+ "intent.today.description": "Расскажет, сколько вы преодолели сегодня и что это значит.",
+ "intent.startRun.title": "Начать пробежку",
+ "intent.startRun.description": "Открывает Factum на экране тренировки.",
+ "intent.showDay.title": "Показать мой день",
+ "intent.showDay.description": "Открывает Factum на экране «Ваш день».",
+ "intent.showWeek.title": "Показать мою неделю",
+ "intent.showWeek.description": "Открывает Factum на экране «Ваша неделя».",
+ "intent.today.nothing": "На сегодня пока ничего не записано.",
+ "intent.today.example": "Factum пока показывает пример дня. Подключите «Здоровье» в приложении, чтобы увидеть свой.",
+ "intent.today.distance": "Сегодня вы преодолели %@.",
+ "intent.today.sentence": "Сегодня вы преодолели %1$@. %2$@"
+}

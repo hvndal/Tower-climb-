@@ -1,0 +1,118 @@
+{
+  "share.action.share": "Megosztás",
+  "share.action.shareAll": "Összes",
+  "share.action.photo": "Saját fotó",
+  "share.action.save": "Mentés",
+  "share.action.edit": "Módosítás",
+  "share.button.card": "Kártya megosztása",
+  "share.all.save": "Mind mentése a Fotókba",
+  "share.cancel": "Mégsem",
+  "share.ok": "OK",
+  "share.save.done": {
+    "plural": {
+      "one": "Mentve a Fotókba",
+      "other": "%lld kép mentve a Fotókba"
+    }
+  },
+  "share.save.denied.title": "A Factum nem tud a Fotókba menteni",
+  "share.save.denied.message": "Képek mentéséhez engedélyezd a Factumnak a fotók hozzáadását a Beállításokban.",
+  "share.save.openSettings": "Beállítások",
+  "share.save.failed": "A képet nem sikerült menteni.",
+  "share.error.render": "A képet nem sikerült elkészíteni.",
+  "share.edit.title": "A kártyád",
+  "share.edit.format": "Formátum",
+  "share.format.story": "Történet",
+  "share.format.post": "Bejegyzés",
+  "share.format.sticker": "Saját fotó",
+  "share.edit.name": "Nevem mutatása",
+  "share.edit.flights": "Emeletek mutatása",
+  "share.edit.date": "Dátum mutatása",
+  "share.edit.mark": "Factum-logó",
+  "share.edit.done": "Kész",
+  "share.mark.hide": "Factum-logó látszik. Dupla koppintás: elrejtés.",
+  "share.mark.show": "Factum-logó rejtve. Dupla koppintás: mutatás.",
+  "share.photo.title": "Saját fotó",
+  "share.photo.change": "Másik fotó",
+  "share.photo.hint": "Húzd, nagyítsd és forgasd a matricát.",
+  "share.photo.failed": "Ezt a fotót nem sikerült megnyitni.",
+  "share.photo.sticker": "Matrica",
+  "share.photo.move.up": "Mozgatás fel",
+  "share.photo.move.down": "Mozgatás le",
+  "share.photo.move.left": "Mozgatás balra",
+  "share.photo.move.right": "Mozgatás jobbra",
+  "share.photo.turn.left": "Forgatás balra",
+  "share.photo.turn.right": "Forgatás jobbra",
+  "share.image.example": "Mintanap",
+  "share.image.number.today": "Ma %@ utat tettem meg.",
+  "share.image.number.week": "A héten %@ utat tettem meg.",
+  "share.image.number.month": "A hónapban %@ utat tettem meg.",
+  "share.image.number.past": "%@ utat tettem meg.",
+  "share.image.number.detail.foot": "Gyalog",
+  "share.image.number.detail.wheelchair": "Kerekesszékkel",
+  "share.image.foot.today": "Ma %@ gyalog",
+  "share.image.pushed.today": "Ma %@ kerekesszékkel",
+  "share.image.foot.soFar": "Ma eddig %@ gyalog",
+  "share.image.pushed.soFar": "Ma eddig %@ kerekesszékkel",
+  "share.image.foot.week": "A héten %@ gyalog",
+  "share.image.pushed.week": "A héten %@ kerekesszékkel",
+  "share.image.foot.month": "A hónapban %@ gyalog",
+  "share.image.pushed.month": "A hónapban %@ kerekesszékkel",
+  "share.image.foot.past": "%@ gyalog",
+  "share.image.pushed.past": "%@ kerekesszékkel",
+  "share.image.flights.today": {
+    "plural": {
+      "one": "Ma %lld emelet lépcső",
+      "other": "Ma %lld emelet lépcső"
+    }
+  },
+  "share.image.flights.week": {
+    "plural": {
+      "one": "A héten %lld emelet lépcső",
+      "other": "A héten %lld emelet lépcső"
+    }
+  },
+  "share.image.flights.month": {
+    "plural": {
+      "one": "A hónapban %lld emelet lépcső",
+      "other": "A hónapban %lld emelet lépcső"
+    }
+  },
+  "share.image.flights.past": {
+    "plural": {
+      "one": "%lld emelet lépcső",
+      "other": "%lld emelet lépcső"
+    }
+  },
+  "share.image.bestDay.one": "A hét húzónapja: %@.",
+  "share.image.bestDay.two": "A hét két húzónapja: %1$@ és %2$@.",
+  "share.image.bestDay.detail.foot": "%@ gyalog a legjobb napomon",
+  "share.image.bestDay.detail.wheelchair": "%@ kerekesszékkel a legjobb napomon",
+  "share.image.about": "kb. %@",
+  "share.image.start": "rajt",
+  "share.image.stat.onFoot": "gyalog",
+  "share.image.stat.pushed": "hajtva",
+  "share.image.stat.bestDay": "legjobb nap",
+  "share.image.stat.flights": {
+    "plural": {
+      "one": "emelet",
+      "other": "emelet"
+    }
+  },
+  "share.image.stat.steps": {
+    "plural": {
+      "one": "lépés",
+      "other": "lépés"
+    }
+  },
+  "share.image.stat.pushes": {
+    "plural": {
+      "one": "hajtás",
+      "other": "hajtás"
+    }
+  },
+  "share.edit.style": "Stílus",
+  "share.style.classic": "Klasszikus",
+  "share.style.plain": "Egyszerű",
+  "share.style.lime": "Lime",
+  "share.style.pro": "Az Egyszerű és a Lime a Factum Pro része."
+}

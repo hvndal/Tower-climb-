@@ -1,0 +1,1765 @@
+{
+ "tower_bridge_length": {
+  "exact": {
+   "you": "Tower Bridge’i geçtin.",
+   "me": "Tower Bridge’i geçtim."
+  },
+  "almost": {
+   "you": "Neredeyse Tower Bridge’i geçtin.",
+   "me": "Neredeyse Tower Bridge’i geçtim."
+  },
+  "multiple": {
+   "you": "Tower Bridge’i {n} kez geçtin.",
+   "me": "Tower Bridge’i {n} kez geçtim."
+  },
+  "almost_multiple": {
+   "you": "Neredeyse Tower Bridge’i {n} kez geçtin.",
+   "me": "Neredeyse Tower Bridge’i {n} kez geçtim."
+  },
+  "more": {
+   "you": "Tower Bridge’i geçtin, hem de fazlasıyla.",
+   "me": "Tower Bridge’i geçtim, hem de fazlasıyla."
+  },
+  "more_multiple": {
+   "you": "Tower Bridge’i {n} kezden fazla geçtin.",
+   "me": "Tower Bridge’i {n} kezden fazla geçtim."
+  },
+  "detail": "Yaklaşık 942 fit; köprüye çıkan yollar hariç."
+ },
+ "football_pitch_lap": {
+  "exact": {
+   "you": "Bir futbol sahasının çevresinde tur attın.",
+   "me": "Bir futbol sahasının çevresinde tur attım."
+  },
+  "almost": {
+   "you": "Neredeyse bir futbol sahasının çevresinde tur attın.",
+   "me": "Neredeyse bir futbol sahasının çevresinde tur attım."
+  },
+  "multiple": {
+   "you": "Bir futbol sahasının çevresinde {n} kez tur attın.",
+   "me": "Bir futbol sahasının çevresinde {n} kez tur attım."
+  },
+  "almost_multiple": {
+   "you": "Neredeyse bir futbol sahasının çevresinde {n} kez tur attın.",
+   "me": "Neredeyse bir futbol sahasının çevresinde {n} kez tur attım."
+  },
+  "more": {
+   "you": "Bir futbol sahasının çevresinde tur attın, hem de fazlasıyla.",
+   "me": "Bir futbol sahasının çevresinde tur attım, hem de fazlasıyla."
+  },
+  "more_multiple": {
+   "you": "Bir futbol sahasının çevresinde {n} kezden fazla tur attın.",
+   "me": "Bir futbol sahasının çevresinde {n} kezden fazla tur attım."
+  },
+  "detail": "Saha ölçüleri kurallar içinde değişir; seninki biraz daha geniş olabilir."
+ },
+ "dom_luis_bridge_length": {
+  "exact": {
+   "you": "Porto’nun Dom Luís I Köprüsü’nü geçtin.",
+   "me": "Porto’nun Dom Luís I Köprüsü’nü geçtim."
+  },
+  "almost": {
+   "you": "Neredeyse Porto’nun Dom Luís I Köprüsü’nü geçtin.",
+   "me": "Neredeyse Porto’nun Dom Luís I Köprüsü’nü geçtim."
+  },
+  "multiple": {
+   "you": "Porto’nun Dom Luís I Köprüsü’nü {n} kez geçtin.",
+   "me": "Porto’nun Dom Luís I Köprüsü’nü {n} kez geçtim."
+  },
+  "almost_multiple": {
+   "you": "Neredeyse Porto’nun Dom Luís I Köprüsü’nü {n} kez geçtin.",
+   "me": "Neredeyse Porto’nun Dom Luís I Köprüsü’nü {n} kez geçtim."
+  },
+  "more": {
+   "you": "Porto’nun Dom Luís I Köprüsü’nü geçtin, hem de fazlasıyla.",
+   "me": "Porto’nun Dom Luís I Köprüsü’nü geçtim, hem de fazlasıyla."
+  },
+  "more_multiple": {
+   "you": "Porto’nun Dom Luís I Köprüsü’nü {n} kezden fazla geçtin.",
+   "me": "Porto’nun Dom Luís I Köprüsü’nü {n} kezden fazla geçtim."
+  },
+  "detail": "Bu üst kat. Alt kat yalnızca 564 fit."
+ },
+ "running_track_lap": {
+  "exact": {
+   "you": "Bir koşu pistinde tur attın.",
+   "me": "Bir koşu pistinde tur attım."
+  },
+  "almost": {
+   "you": "Neredeyse bir koşu pistinde tur attın.",
+   "me": "Neredeyse bir koşu pistinde tur attım."
+  },
+  "multiple": {
+   "you": "Bir koşu pistinde {n} kez tur attın.",
+   "me": "Bir koşu pistinde {n} kez tur attım."
+  },
+  "almost_multiple": {
+   "you": "Neredeyse bir koşu pistinde {n} kez tur attın.",
+   "me": "Neredeyse bir koşu pistinde {n} kez tur attım."
+  },
+  "more": {
+   "you": "Bir koşu pistinde tur attın, hem de fazlasıyla.",
+   "me": "Bir koşu pistinde tur attım, hem de fazlasıyla."
+  },
+  "more_multiple": {
+   "you": "Bir koşu pistinde {n} kezden fazla tur attın.",
+   "me": "Bir koşu pistinde {n} kezden fazla tur attım."
+  },
+  "detail": "Standart bir açık hava pistinin birinci kulvarı. Dış kulvarlar daha uzun."
+ },
+ "eiffel_base_lap": {
+  "exact": {
+   "you": "Eyfel Kulesi’nin tabanının çevresini dolaştın.",
+   "me": "Eyfel Kulesi’nin tabanının çevresini dolaştım."
+  },
+  "almost": {
+   "you": "Neredeyse Eyfel Kulesi’nin tabanının çevresini dolaştın.",
+   "me": "Neredeyse Eyfel Kulesi’nin tabanının çevresini dolaştım."
+  },
+  "multiple": {
+   "you": "Eyfel Kulesi’nin tabanının çevresini {n} kez dolaştın.",
+   "me": "Eyfel Kulesi’nin tabanının çevresini {n} kez dolaştım."
+  },
+  "almost_multiple": {
+   "you": "Neredeyse Eyfel Kulesi’nin tabanının çevresini {n} kez dolaştın.",
+   "me": "Neredeyse Eyfel Kulesi’nin tabanının çevresini {n} kez dolaştım."
+  },
+  "more": {
+   "you": "Eyfel Kulesi’nin tabanının çevresini dolaştın, hem de fazlasıyla.",
+   "me": "Eyfel Kulesi’nin tabanının çevresini dolaştım, hem de fazlasıyla."
+  },
+  "more_multiple": {
+   "you": "Eyfel Kulesi’nin tabanının çevresini {n} kezden fazla dolaştın.",
+   "me": "Eyfel Kulesi’nin tabanının çevresini {n} kezden fazla dolaştım."
+  },
+  "detail": "Güvenlik çitinin etrafındaki uzun yürüyüş değil, dört ayağın oluşturduğu kare."
+ },
+ "charles_bridge_length": {
+  "exact": {
+   "you": "Prag’ın Karl Köprüsü’nü geçtin.",
+   "me": "Prag’ın Karl Köprüsü’nü geçtim."
+  },
+  "almost": {
+   "you": "Neredeyse Prag’ın Karl Köprüsü’nü geçtin.",
+   "me": "Neredeyse Prag’ın Karl Köprüsü’nü geçtim."
+  },
+  "multiple": {
+   "you": "Prag’ın Karl Köprüsü’nü {n} kez geçtin.",
+   "me": "Prag’ın Karl Köprüsü’nü {n} kez geçtim."
+  },
+  "almost_multiple": {
+   "you": "Neredeyse Prag’ın Karl Köprüsü’nü {n} kez geçtin.",
+   "me": "Neredeyse Prag’ın Karl Köprüsü’nü {n} kez geçtim."
+  },
+  "more": {
+   "you": "Prag’ın Karl Köprüsü’nü geçtin, hem de fazlasıyla.",
+   "me": "Prag’ın Karl Köprüsü’nü geçtim, hem de fazlasıyla."
+  },
+  "more_multiple": {
+   "you": "Prag’ın Karl Köprüsü’nü {n} kezden fazla geçtin.",
+   "me": "Prag’ın Karl Köprüsü’nü {n} kezden fazla geçtim."
+  },
+  "detail": "Prag’da Vltava’nın üzerinden yaklaşık 1.693 fit."
+ },
+ "colosseum_lap": {
+  "exact": {
+   "you": "Kolezyum’un çevresini dolaştın.",
+   "me": "Kolezyum’un çevresini dolaştım."
+  },
+  "almost": {
+   "you": "Neredeyse Kolezyum’un çevresini dolaştın.",
+   "me": "Neredeyse Kolezyum’un çevresini dolaştım."
+  },
+  "multiple": {
+   "you": "Kolezyum’un çevresini {n} kez dolaştın.",
+   "me": "Kolezyum’un çevresini {n} kez dolaştım."
+  },
+  "almost_multiple": {
+   "you": "Neredeyse Kolezyum’un çevresini {n} kez dolaştın.",
+   "me": "Neredeyse Kolezyum’un çevresini {n} kez dolaştım."
+  },
+  "more": {
+   "you": "Kolezyum’un çevresini dolaştın, hem de fazlasıyla.",
+   "me": "Kolezyum’un çevresini dolaştım, hem de fazlasıyla."
+  },
+  "more_multiple": {
+   "you": "Kolezyum’un çevresini {n} kezden fazla dolaştın.",
+   "me": "Kolezyum’un çevresini {n} kezden fazla dolaştım."
+  },
+  "detail": "Çevresi için yayımlanan rakamlar 1.719 ile 1.788 fit arasında."
+ },
+ "erasmus_bridge_length": {
+  "exact": {
+   "you": "Rotterdam’ın Erasmus Köprüsü’nü geçtin.",
+   "me": "Rotterdam’ın Erasmus Köprüsü’nü geçtim."
+  },
+  "almost": {
+   "you": "Neredeyse Rotterdam’ın Erasmus Köprüsü’nü geçtin.",
+   "me": "Neredeyse Rotterdam’ın Erasmus Köprüsü’nü geçtim."
+  },
+  "multiple": {
+   "you": "Rotterdam’ın Erasmus Köprüsü’nü {n} kez geçtin.",
+   "me": "Rotterdam’ın Erasmus Köprüsü’nü {n} kez geçtim."
+  },
+  "almost_multiple": {
+   "you": "Neredeyse Rotterdam’ın Erasmus Köprüsü’nü {n} kez geçtin.",
+   "me": "Neredeyse Rotterdam’ın Erasmus Köprüsü’nü {n} kez geçtim."
+  },
+  "more": {
+   "you": "Rotterdam’ın Erasmus Köprüsü’nü geçtin, hem de fazlasıyla.",
+   "me": "Rotterdam’ın Erasmus Köprüsü’nü geçtim, hem de fazlasıyla."
+  },
+  "more_multiple": {
+   "you": "Rotterdam’ın Erasmus Köprüsü’nü {n} kezden fazla geçtin.",
+   "me": "Rotterdam’ın Erasmus Köprüsü’nü {n} kezden fazla geçtim."
+  },
+  "detail": "Köprünün tamamı. Yalnızca ana açıklık 935 fit."
+ },
+ "great_pyramid_lap": {
+  "exact": {
+   "you": "Büyük Piramit’in çevresini dolaştın.",
+   "me": "Büyük Piramit’in çevresini dolaştım."
+  },
+  "almost": {
+   "you": "Neredeyse Büyük Piramit’in çevresini dolaştın.",
+   "me": "Neredeyse Büyük Piramit’in çevresini dolaştım."
+  },
+  "multiple": {
+   "you": "Büyük Piramit’in çevresini {n} kez dolaştın.",
+   "me": "Büyük Piramit’in çevresini {n} kez dolaştım."
+  },
+  "almost_multiple": {
+   "you": "Neredeyse Büyük Piramit’in çevresini {n} kez dolaştın.",
+   "me": "Neredeyse Büyük Piramit’in çevresini {n} kez dolaştım."
+  },
+  "more": {
+   "you": "Büyük Piramit’in çevresini dolaştın, hem de fazlasıyla.",
+   "me": "Büyük Piramit’in çevresini dolaştım, hem de fazlasıyla."
+  },
+  "more_multiple": {
+   "you": "Büyük Piramit’in çevresini {n} kezden fazla dolaştın.",
+   "me": "Büyük Piramit’in çevresini {n} kezden fazla dolaştım."
+  },
+  "detail": "Orijinal tabanın çevresinde, yerden bir tur."
+ },
+ "stroget_length": {
+  "exact": {
+   "you": "Kopenhag’ın Strøget caddesini katettin.",
+   "me": "Kopenhag’ın Strøget caddesini katettim."
+  },
+  "almost": {
+   "you": "Neredeyse Kopenhag’ın Strøget caddesini katettin.",
+   "me": "Neredeyse Kopenhag’ın Strøget caddesini katettim."
+  },
+  "multiple": {
+   "you": "Kopenhag’ın Strøget caddesini {n} kez katettin.",
+   "me": "Kopenhag’ın Strøget caddesini {n} kez katettim."
+  },
+  "almost_multiple": {
+   "you": "Neredeyse Kopenhag’ın Strøget caddesini {n} kez katettin.",
+   "me": "Neredeyse Kopenhag’ın Strøget caddesini {n} kez katettim."
+  },
+  "more": {
+   "you": "Kopenhag’ın Strøget caddesini katettin, hem de fazlasıyla.",
+   "me": "Kopenhag’ın Strøget caddesini katettim, hem de fazlasıyla."
+  },
+  "more_multiple": {
+   "you": "Kopenhag’ın Strøget caddesini {n} kezden fazla katettin.",
+   "me": "Kopenhag’ın Strøget caddesini {n} kezden fazla katettim."
+  },
+  "detail": "Yaklaşık 0,7 millik Kopenhag alışveriş caddesi."
+ },
+ "sydney_harbour_bridge_length": {
+  "exact": {
+   "you": "Sidney Liman Köprüsü’nü geçtin.",
+   "me": "Sidney Liman Köprüsü’nü geçtim."
+  },
+  "almost": {
+   "you": "Neredeyse Sidney Liman Köprüsü’nü geçtin.",
+   "me": "Neredeyse Sidney Liman Köprüsü’nü geçtim."
+  },
+  "multiple": {
+   "you": "Sidney Liman Köprüsü’nü {n} kez geçtin.",
+   "me": "Sidney Liman Köprüsü’nü {n} kez geçtim."
+  },
+  "almost_multiple": {
+   "you": "Neredeyse Sidney Liman Köprüsü’nü {n} kez geçtin.",
+   "me": "Neredeyse Sidney Liman Köprüsü’nü {n} kez geçtim."
+  },
+  "more": {
+   "you": "Sidney Liman Köprüsü’nü geçtin, hem de fazlasıyla.",
+   "me": "Sidney Liman Köprüsü’nü geçtim, hem de fazlasıyla."
+  },
+  "more_multiple": {
+   "you": "Sidney Liman Köprüsü’nü {n} kezden fazla geçtin.",
+   "me": "Sidney Liman Köprüsü’nü {n} kezden fazla geçtim."
+  },
+  "detail": "Köprünün tamamı. Yalnızca kemerin açıklığı 1.654 fit."
+ },
+ "la_rambla_length": {
+  "exact": {
+   "you": "Barselona’daki La Rambla’yı katettin.",
+   "me": "Barselona’daki La Rambla’yı katettim."
+  },
+  "almost": {
+   "you": "Neredeyse Barselona’daki La Rambla’yı katettin.",
+   "me": "Neredeyse Barselona’daki La Rambla’yı katettim."
+  },
+  "multiple": {
+   "you": "Barselona’daki La Rambla’yı {n} kez katettin.",
+   "me": "Barselona’daki La Rambla’yı {n} kez katettim."
+  },
+  "almost_multiple": {
+   "you": "Neredeyse Barselona’daki La Rambla’yı {n} kez katettin.",
+   "me": "Neredeyse Barselona’daki La Rambla’yı {n} kez katettim."
+  },
+  "more": {
+   "you": "Barselona’daki La Rambla’yı katettin, hem de fazlasıyla.",
+   "me": "Barselona’daki La Rambla’yı katettim, hem de fazlasıyla."
+  },
+  "more_multiple": {
+   "you": "Barselona’daki La Rambla’yı {n} kezden fazla katettin.",
+   "me": "Barselona’daki La Rambla’yı {n} kezden fazla katettim."
+  },
+  "detail": "Plaça de Catalunya’dan Kolomb Anıtı’na."
+ },
+ "unter_den_linden_length": {
+  "exact": {
+   "you": "Berlin’in Unter den Linden bulvarını katettin.",
+   "me": "Berlin’in Unter den Linden bulvarını katettim."
+  },
+  "almost": {
+   "you": "Neredeyse Berlin’in Unter den Linden bulvarını katettin.",
+   "me": "Neredeyse Berlin’in Unter den Linden bulvarını katettim."
+  },
+  "multiple": {
+   "you": "Berlin’in Unter den Linden bulvarını {n} kez katettin.",
+   "me": "Berlin’in Unter den Linden bulvarını {n} kez katettim."
+  },
+  "almost_multiple": {
+   "you": "Neredeyse Berlin’in Unter den Linden bulvarını {n} kez katettin.",
+   "me": "Neredeyse Berlin’in Unter den Linden bulvarını {n} kez katettim."
+  },
+  "more": {
+   "you": "Berlin’in Unter den Linden bulvarını katettin, hem de fazlasıyla.",
+   "me": "Berlin’in Unter den Linden bulvarını katettim, hem de fazlasıyla."
+  },
+  "more_multiple": {
+   "you": "Berlin’in Unter den Linden bulvarını {n} kezden fazla katettin.",
+   "me": "Berlin’in Unter den Linden bulvarını {n} kezden fazla katettim."
+  },
+  "detail": "Yalnızca bulvar; batıya devam eden daha uzun aks hariç."
+ },
+ "brooklyn_bridge_length": {
+  "exact": {
+   "you": "Brooklyn Köprüsü’nü geçtin.",
+   "me": "Brooklyn Köprüsü’nü geçtim."
+  },
+  "almost": {
+   "you": "Neredeyse Brooklyn Köprüsü’nü geçtin.",
+   "me": "Neredeyse Brooklyn Köprüsü’nü geçtim."
+  },
+  "multiple": {
+   "you": "Brooklyn Köprüsü’nü {n} kez geçtin.",
+   "me": "Brooklyn Köprüsü’nü {n} kez geçtim."
+  },
+  "almost_multiple": {
+   "you": "Neredeyse Brooklyn Köprüsü’nü {n} kez geçtin.",
+   "me": "Neredeyse Brooklyn Köprüsü’nü {n} kez geçtim."
+  },
+  "more": {
+   "you": "Brooklyn Köprüsü’nü geçtin, hem de fazlasıyla.",
+   "me": "Brooklyn Köprüsü’nü geçtim, hem de fazlasıyla."
+  },
+  "more_multiple": {
+   "you": "Brooklyn Köprüsü’nü {n} kezden fazla geçtin.",
+   "me": "Brooklyn Köprüsü’nü {n} kezden fazla geçtim."
+  },
+  "detail": "Yaklaşık 6.020 fit; Centre Street’ten bazı ölçümler biraz daha kısa."
+ },
+ "golden_gate_length": {
+  "exact": {
+   "you": "Golden Gate Köprüsü’nü geçtin.",
+   "me": "Golden Gate Köprüsü’nü geçtim."
+  },
+  "almost": {
+   "you": "Neredeyse Golden Gate Köprüsü’nü geçtin.",
+   "me": "Neredeyse Golden Gate Köprüsü’nü geçtim."
+  },
+  "multiple": {
+   "you": "Golden Gate Köprüsü’nü {n} kez geçtin.",
+   "me": "Golden Gate Köprüsü’nü {n} kez geçtim."
+  },
+  "almost_multiple": {
+   "you": "Neredeyse Golden Gate Köprüsü’nü {n} kez geçtin.",
+   "me": "Neredeyse Golden Gate Köprüsü’nü {n} kez geçtim."
+  },
+  "more": {
+   "you": "Golden Gate Köprüsü’nü geçtin, hem de fazlasıyla.",
+   "me": "Golden Gate Köprüsü’nü geçtim, hem de fazlasıyla."
+  },
+  "more_multiple": {
+   "you": "Golden Gate Köprüsü’nü {n} kezden fazla geçtin.",
+   "me": "Golden Gate Köprüsü’nü {n} kezden fazla geçtim."
+  },
+  "detail": "Köprü işletmecisinin kendi rakamı; yaklaşım yolları dahil."
+ },
+ "copacabana_length": {
+  "exact": {
+   "you": "Copacabana Plajı’nı katettin.",
+   "me": "Copacabana Plajı’nı katettim."
+  },
+  "almost": {
+   "you": "Neredeyse Copacabana Plajı’nı katettin.",
+   "me": "Neredeyse Copacabana Plajı’nı katettim."
+  },
+  "multiple": {
+   "you": "Copacabana Plajı’nı {n} kez katettin.",
+   "me": "Copacabana Plajı’nı {n} kez katettim."
+  },
+  "almost_multiple": {
+   "you": "Neredeyse Copacabana Plajı’nı {n} kez katettin.",
+   "me": "Neredeyse Copacabana Plajı’nı {n} kez katettim."
+  },
+  "more": {
+   "you": "Copacabana Plajı’nı katettin, hem de fazlasıyla.",
+   "me": "Copacabana Plajı’nı katettim, hem de fazlasıyla."
+  },
+  "more_multiple": {
+   "you": "Copacabana Plajı’nı {n} kezden fazla katettin.",
+   "me": "Copacabana Plajı’nı {n} kezden fazla katettim."
+  },
+  "detail": "Yanındaki Leme plajı dahil. Yalnızca Copacabana yaklaşık 1,9 mil."
+ },
+ "oresund_bridge_length": {
+  "exact": {
+   "you": "Øresund Köprüsü’nü geçtin.",
+   "me": "Øresund Köprüsü’nü geçtim."
+  },
+  "almost": {
+   "you": "Neredeyse Øresund Köprüsü’nü geçtin.",
+   "me": "Neredeyse Øresund Köprüsü’nü geçtim."
+  },
+  "multiple": {
+   "you": "Øresund Köprüsü’nü {n} kez geçtin.",
+   "me": "Øresund Köprüsü’nü {n} kez geçtim."
+  },
+  "almost_multiple": {
+   "you": "Neredeyse Øresund Köprüsü’nü {n} kez geçtin.",
+   "me": "Neredeyse Øresund Köprüsü’nü {n} kez geçtim."
+  },
+  "more": {
+   "you": "Øresund Köprüsü’nü geçtin, hem de fazlasıyla.",
+   "me": "Øresund Köprüsü’nü geçtim, hem de fazlasıyla."
+  },
+  "more_multiple": {
+   "you": "Øresund Köprüsü’nü {n} kezden fazla geçtin.",
+   "me": "Øresund Köprüsü’nü {n} kezden fazla geçtim."
+  },
+  "detail": "İsveç’ten Peberholm adasına uzanır. Bir katta karayolu, diğerinde demiryolu."
+ },
+ "central_park_loop": {
+  "exact": {
+   "you": "Central Park’ta tur attın.",
+   "me": "Central Park’ta tur attım."
+  },
+  "almost": {
+   "you": "Neredeyse Central Park’ta tur attın.",
+   "me": "Neredeyse Central Park’ta tur attım."
+  },
+  "multiple": {
+   "you": "Central Park’ta {n} kez tur attın.",
+   "me": "Central Park’ta {n} kez tur attım."
+  },
+  "almost_multiple": {
+   "you": "Neredeyse Central Park’ta {n} kez tur attın.",
+   "me": "Neredeyse Central Park’ta {n} kez tur attım."
+  },
+  "more": {
+   "you": "Central Park’ta tur attın, hem de fazlasıyla.",
+   "me": "Central Park’ta tur attım, hem de fazlasıyla."
+  },
+  "more_multiple": {
+   "you": "Central Park’ta {n} kezden fazla tur attın.",
+   "me": "Central Park’ta {n} kezden fazla tur attım."
+  },
+  "detail": "Park yollarındaki en uzun tur, parkın dış sınırı değil."
+ },
+ "reforma_length": {
+  "exact": {
+   "you": "Mexico City’nin Paseo de la Reforma bulvarını katettin.",
+   "me": "Mexico City’nin Paseo de la Reforma bulvarını katettim."
+  },
+  "almost": {
+   "you": "Neredeyse Mexico City’nin Paseo de la Reforma bulvarını katettin.",
+   "me": "Neredeyse Mexico City’nin Paseo de la Reforma bulvarını katettim."
+  },
+  "multiple": {
+   "you": "Mexico City’nin Paseo de la Reforma bulvarını {n} kez katettin.",
+   "me": "Mexico City’nin Paseo de la Reforma bulvarını {n} kez katettim."
+  },
+  "almost_multiple": {
+   "you": "Neredeyse Mexico City’nin Paseo de la Reforma bulvarını {n} kez katettin.",
+   "me": "Neredeyse Mexico City’nin Paseo de la Reforma bulvarını {n} kez katettim."
+  },
+  "more": {
+   "you": "Mexico City’nin Paseo de la Reforma bulvarını katettin, hem de fazlasıyla.",
+   "me": "Mexico City’nin Paseo de la Reforma bulvarını katettim, hem de fazlasıyla."
+  },
+  "more_multiple": {
+   "you": "Mexico City’nin Paseo de la Reforma bulvarını {n} kezden fazla katettin.",
+   "me": "Mexico City’nin Paseo de la Reforma bulvarını {n} kezden fazla katettim."
+  },
+  "detail": "Bulvarın tamamı. İlk proje yalnızca 2 mildi."
+ },
+ "seoul_city_wall_lap": {
+  "exact": {
+   "you": "Seul’ün eski şehir surunu dolaştın.",
+   "me": "Seul’ün eski şehir surunu dolaştım."
+  },
+  "almost": {
+   "you": "Neredeyse Seul’ün eski şehir surunu dolaştın.",
+   "me": "Neredeyse Seul’ün eski şehir surunu dolaştım."
+  },
+  "multiple": {
+   "you": "Seul’ün eski şehir surunu {n} kez dolaştın.",
+   "me": "Seul’ün eski şehir surunu {n} kez dolaştım."
+  },
+  "almost_multiple": {
+   "you": "Neredeyse Seul’ün eski şehir surunu {n} kez dolaştın.",
+   "me": "Neredeyse Seul’ün eski şehir surunu {n} kez dolaştım."
+  },
+  "more": {
+   "you": "Seul’ün eski şehir surunu dolaştın, hem de fazlasıyla.",
+   "me": "Seul’ün eski şehir surunu dolaştım, hem de fazlasıyla."
+  },
+  "more_multiple": {
+   "you": "Seul’ün eski şehir surunu {n} kezden fazla dolaştın.",
+   "me": "Seul’ün eski şehir surunu {n} kezden fazla dolaştım."
+  },
+  "detail": "Orijinal sur. Yaklaşık 9 mili korunmuş ya da onarılmış."
+ },
+ "afsluitdijk_length": {
+  "exact": {
+   "you": "Hollanda’nın büyük deniz seti Afsluitdijk’i geçtin.",
+   "me": "Hollanda’nın büyük deniz seti Afsluitdijk’i geçtim."
+  },
+  "almost": {
+   "you": "Neredeyse Hollanda’nın büyük deniz seti Afsluitdijk’i geçtin.",
+   "me": "Neredeyse Hollanda’nın büyük deniz seti Afsluitdijk’i geçtim."
+  },
+  "multiple": {
+   "you": "Afsluitdijk’i {n} kez geçtin.",
+   "me": "Afsluitdijk’i {n} kez geçtim."
+  },
+  "almost_multiple": {
+   "you": "Neredeyse Afsluitdijk’i {n} kez geçtin.",
+   "me": "Neredeyse Afsluitdijk’i {n} kez geçtim."
+  },
+  "more": {
+   "you": "Hollanda’nın büyük deniz seti Afsluitdijk’i geçtin, hem de fazlasıyla.",
+   "me": "Hollanda’nın büyük deniz seti Afsluitdijk’i geçtim, hem de fazlasıyla."
+  },
+  "more_multiple": {
+   "you": "Afsluitdijk’i {n} kezden fazla geçtin.",
+   "me": "Afsluitdijk’i {n} kezden fazla geçtim."
+  },
+  "detail": "İki yanı su olan yaklaşık 19,9 millik set ve yol."
+ },
+ "manhattan_lap": {
+  "exact": {
+   "you": "Manhattan’ın çevresini dolaştın.",
+   "me": "Manhattan’ın çevresini dolaştım."
+  },
+  "almost": {
+   "you": "Neredeyse Manhattan’ın çevresini dolaştın.",
+   "me": "Neredeyse Manhattan’ın çevresini dolaştım."
+  },
+  "multiple": {
+   "you": "Manhattan’ın çevresini {n} kez dolaştın.",
+   "me": "Manhattan’ın çevresini {n} kez dolaştım."
+  },
+  "almost_multiple": {
+   "you": "Neredeyse Manhattan’ın çevresini {n} kez dolaştın.",
+   "me": "Neredeyse Manhattan’ın çevresini {n} kez dolaştım."
+  },
+  "more": {
+   "you": "Manhattan’ın çevresini dolaştın, hem de fazlasıyla.",
+   "me": "Manhattan’ın çevresini dolaştım, hem de fazlasıyla."
+  },
+  "more_multiple": {
+   "you": "Manhattan’ın çevresini {n} kezden fazla dolaştın.",
+   "me": "Manhattan’ın çevresini {n} kezden fazla dolaştım."
+  },
+  "detail": "Kıyıyı elinden geldiğince yakından izleyen yıllık Great Saunter yürüyüşü."
+ },
+ "brandenburg_gate_height": {
+  "exact": {
+   "you": "Brandenburg Kapısı’nın yüksekliğine tırmandın.",
+   "me": "Brandenburg Kapısı’nın yüksekliğine tırmandım."
+  },
+  "almost": {
+   "you": "Neredeyse Brandenburg Kapısı’nın yüksekliğine tırmandın.",
+   "me": "Neredeyse Brandenburg Kapısı’nın yüksekliğine tırmandım."
+  },
+  "multiple": {
+   "you": "Brandenburg Kapısı’nın yüksekliğine {n} kez tırmandın.",
+   "me": "Brandenburg Kapısı’nın yüksekliğine {n} kez tırmandım."
+  },
+  "almost_multiple": {
+   "you": "Neredeyse Brandenburg Kapısı’nın yüksekliğine {n} kez tırmandın.",
+   "me": "Neredeyse Brandenburg Kapısı’nın yüksekliğine {n} kez tırmandım."
+  },
+  "more": {
+   "you": "Brandenburg Kapısı’nın yüksekliğine tırmandın, hem de fazlasıyla.",
+   "me": "Brandenburg Kapısı’nın yüksekliğine tırmandım, hem de fazlasıyla."
+  },
+  "more_multiple": {
+   "you": "Brandenburg Kapısı’nın yüksekliğine {n} kezden fazla tırmandın.",
+   "me": "Brandenburg Kapısı’nın yüksekliğine {n} kezden fazla tırmandım."
+  },
+  "about": {
+   "you": "Yaklaşık Brandenburg Kapısı’nın yüksekliğine tırmandın.",
+   "me": "Yaklaşık Brandenburg Kapısı’nın yüksekliğine tırmandım."
+  },
+  "detail": "Tepeye yaklaşık 85 fit. Yalnızca yükseklik."
+ },
+ "santa_justa_height": {
+  "exact": {
+   "you": "Lizbon’un Santa Justa Asansörü’nün yüksekliğine tırmandın.",
+   "me": "Lizbon’un Santa Justa Asansörü’nün yüksekliğine tırmandım."
+  },
+  "almost": {
+   "you": "Neredeyse Lizbon’un Santa Justa Asansörü’nün yüksekliğine tırmandın.",
+   "me": "Neredeyse Lizbon’un Santa Justa Asansörü’nün yüksekliğine tırmandım."
+  },
+  "multiple": {
+   "you": "Lizbon’un Santa Justa Asansörü’nün yüksekliğine {n} kez tırmandın.",
+   "me": "Lizbon’un Santa Justa Asansörü’nün yüksekliğine {n} kez tırmandım."
+  },
+  "almost_multiple": {
+   "you": "Neredeyse Lizbon’un Santa Justa Asansörü’nün yüksekliğine {n} kez tırmandın.",
+   "me": "Neredeyse Lizbon’un Santa Justa Asansörü’nün yüksekliğine {n} kez tırmandım."
+  },
+  "more": {
+   "you": "Lizbon’un Santa Justa Asansörü’nün yüksekliğine tırmandın, hem de fazlasıyla.",
+   "me": "Lizbon’un Santa Justa Asansörü’nün yüksekliğine tırmandım, hem de fazlasıyla."
+  },
+  "more_multiple": {
+   "you": "Lizbon’un Santa Justa Asansörü’nün yüksekliğine {n} kezden fazla tırmandın.",
+   "me": "Lizbon’un Santa Justa Asansörü’nün yüksekliğine {n} kezden fazla tırmandım."
+  },
+  "about": {
+   "you": "Yaklaşık Lizbon’un Santa Justa Asansörü’nün yüksekliğine tırmandın.",
+   "me": "Yaklaşık Lizbon’un Santa Justa Asansörü’nün yüksekliğine tırmandım."
+  },
+  "detail": "148 fit, yapının toplam yüksekliği."
+ },
+ "pisa_height": {
+  "exact": {
+   "you": "Pisa Kulesi’nin yüksekliğine tırmandın.",
+   "me": "Pisa Kulesi’nin yüksekliğine tırmandım."
+  },
+  "almost": {
+   "you": "Neredeyse Pisa Kulesi’nin yüksekliğine tırmandın.",
+   "me": "Neredeyse Pisa Kulesi’nin yüksekliğine tırmandım."
+  },
+  "multiple": {
+   "you": "Pisa Kulesi’nin yüksekliğine {n} kez tırmandın.",
+   "me": "Pisa Kulesi’nin yüksekliğine {n} kez tırmandım."
+  },
+  "almost_multiple": {
+   "you": "Neredeyse Pisa Kulesi’nin yüksekliğine {n} kez tırmandın.",
+   "me": "Neredeyse Pisa Kulesi’nin yüksekliğine {n} kez tırmandım."
+  },
+  "more": {
+   "you": "Pisa Kulesi’nin yüksekliğine tırmandın, hem de fazlasıyla.",
+   "me": "Pisa Kulesi’nin yüksekliğine tırmandım, hem de fazlasıyla."
+  },
+  "more_multiple": {
+   "you": "Pisa Kulesi’nin yüksekliğine {n} kezden fazla tırmandın.",
+   "me": "Pisa Kulesi’nin yüksekliğine {n} kezden fazla tırmandım."
+  },
+  "about": {
+   "you": "Yaklaşık Pisa Kulesi’nin yüksekliğine tırmandın.",
+   "me": "Yaklaşık Pisa Kulesi’nin yüksekliğine tırmandım."
+  },
+  "detail": "Sayana göre içinde 294 ya da 296 basamak var."
+ },
+ "torre_latino_height": {
+  "exact": {
+   "you": "Mexico City’deki Torre Latinoamericana’nın yüksekliğine tırmandın.",
+   "me": "Mexico City’deki Torre Latinoamericana’nın yüksekliğine tırmandım."
+  },
+  "almost": {
+   "you": "Neredeyse Mexico City’deki Torre Latinoamericana’nın yüksekliğine tırmandın.",
+   "me": "Neredeyse Mexico City’deki Torre Latinoamericana’nın yüksekliğine tırmandım."
+  },
+  "multiple": {
+   "you": "Mexico City’deki Torre Latinoamericana’nın yüksekliğine {n} kez tırmandın.",
+   "me": "Mexico City’deki Torre Latinoamericana’nın yüksekliğine {n} kez tırmandım."
+  },
+  "almost_multiple": {
+   "you": "Neredeyse Mexico City’deki Torre Latinoamericana’nın yüksekliğine {n} kez tırmandın.",
+   "me": "Neredeyse Mexico City’deki Torre Latinoamericana’nın yüksekliğine {n} kez tırmandım."
+  },
+  "more": {
+   "you": "Mexico City’deki Torre Latinoamericana’nın yüksekliğine tırmandın, hem de fazlasıyla.",
+   "me": "Mexico City’deki Torre Latinoamericana’nın yüksekliğine tırmandım, hem de fazlasıyla."
+  },
+  "more_multiple": {
+   "you": "Mexico City’deki Torre Latinoamericana’nın yüksekliğine {n} kezden fazla tırmandın.",
+   "me": "Mexico City’deki Torre Latinoamericana’nın yüksekliğine {n} kezden fazla tırmandım."
+  },
+  "about": {
+   "you": "Yaklaşık Mexico City’deki Torre Latinoamericana’nın yüksekliğine tırmandın.",
+   "me": "Yaklaşık Mexico City’deki Torre Latinoamericana’nın yüksekliğine tırmandım."
+  },
+  "detail": "Anten dahil edilirse 597 fit."
+ },
+ "golden_gate_tower_height": {
+  "exact": {
+   "you": "Bir Golden Gate Köprüsü kulesinin yüksekliğine tırmandın.",
+   "me": "Bir Golden Gate Köprüsü kulesinin yüksekliğine tırmandım."
+  },
+  "almost": {
+   "you": "Neredeyse bir Golden Gate Köprüsü kulesinin yüksekliğine tırmandın.",
+   "me": "Neredeyse bir Golden Gate Köprüsü kulesinin yüksekliğine tırmandım."
+  },
+  "multiple": {
+   "you": "Bir Golden Gate Köprüsü kulesinin yüksekliğine {n} kez tırmandın.",
+   "me": "Bir Golden Gate Köprüsü kulesinin yüksekliğine {n} kez tırmandım."
+  },
+  "almost_multiple": {
+   "you": "Neredeyse bir Golden Gate Köprüsü kulesinin yüksekliğine {n} kez tırmandın.",
+   "me": "Neredeyse bir Golden Gate Köprüsü kulesinin yüksekliğine {n} kez tırmandım."
+  },
+  "more": {
+   "you": "Bir Golden Gate Köprüsü kulesinin yüksekliğine tırmandın, hem de fazlasıyla.",
+   "me": "Bir Golden Gate Köprüsü kulesinin yüksekliğine tırmandım, hem de fazlasıyla."
+  },
+  "more_multiple": {
+   "you": "Bir Golden Gate Köprüsü kulesinin yüksekliğine {n} kezden fazla tırmandın.",
+   "me": "Bir Golden Gate Köprüsü kulesinin yüksekliğine {n} kezden fazla tırmandım."
+  },
+  "about": {
+   "you": "Yaklaşık bir Golden Gate Köprüsü kulesinin yüksekliğine tırmandın.",
+   "me": "Yaklaşık bir Golden Gate Köprüsü kulesinin yüksekliğine tırmandım."
+  },
+  "detail": "Sudan ölçülmüş. Yoldan 499 fit."
+ },
+ "n_seoul_tower_height": {
+  "exact": {
+   "you": "N Seul Kulesi’nin yüksekliğine tırmandın.",
+   "me": "N Seul Kulesi’nin yüksekliğine tırmandım."
+  },
+  "almost": {
+   "you": "Neredeyse N Seul Kulesi’nin yüksekliğine tırmandın.",
+   "me": "Neredeyse N Seul Kulesi’nin yüksekliğine tırmandım."
+  },
+  "multiple": {
+   "you": "N Seul Kulesi’nin yüksekliğine {n} kez tırmandın.",
+   "me": "N Seul Kulesi’nin yüksekliğine {n} kez tırmandım."
+  },
+  "almost_multiple": {
+   "you": "Neredeyse N Seul Kulesi’nin yüksekliğine {n} kez tırmandın.",
+   "me": "Neredeyse N Seul Kulesi’nin yüksekliğine {n} kez tırmandım."
+  },
+  "more": {
+   "you": "N Seul Kulesi’nin yüksekliğine tırmandın, hem de fazlasıyla.",
+   "me": "N Seul Kulesi’nin yüksekliğine tırmandım, hem de fazlasıyla."
+  },
+  "more_multiple": {
+   "you": "N Seul Kulesi’nin yüksekliğine {n} kezden fazla tırmandın.",
+   "me": "N Seul Kulesi’nin yüksekliğine {n} kezden fazla tırmandım."
+  },
+  "about": {
+   "you": "Yaklaşık N Seul Kulesi’nin yüksekliğine tırmandın.",
+   "me": "Yaklaşık N Seul Kulesi’nin yüksekliğine tırmandım."
+  },
+  "detail": "Yalnızca kule; altındaki Namsan tepesi sayılmıyor."
+ },
+ "tokyo_tower_height": {
+  "exact": {
+   "you": "Tokyo Kulesi’nin yüksekliğine tırmandın.",
+   "me": "Tokyo Kulesi’nin yüksekliğine tırmandım."
+  },
+  "almost": {
+   "you": "Neredeyse Tokyo Kulesi’nin yüksekliğine tırmandın.",
+   "me": "Neredeyse Tokyo Kulesi’nin yüksekliğine tırmandım."
+  },
+  "multiple": {
+   "you": "Tokyo Kulesi’nin yüksekliğine {n} kez tırmandın.",
+   "me": "Tokyo Kulesi’nin yüksekliğine {n} kez tırmandım."
+  },
+  "almost_multiple": {
+   "you": "Neredeyse Tokyo Kulesi’nin yüksekliğine {n} kez tırmandın.",
+   "me": "Neredeyse Tokyo Kulesi’nin yüksekliğine {n} kez tırmandım."
+  },
+  "more": {
+   "you": "Tokyo Kulesi’nin yüksekliğine tırmandın, hem de fazlasıyla.",
+   "me": "Tokyo Kulesi’nin yüksekliğine tırmandım, hem de fazlasıyla."
+  },
+  "more_multiple": {
+   "you": "Tokyo Kulesi’nin yüksekliğine {n} kezden fazla tırmandın.",
+   "me": "Tokyo Kulesi’nin yüksekliğine {n} kezden fazla tırmandım."
+  },
+  "about": {
+   "you": "Yaklaşık Tokyo Kulesi’nin yüksekliğine tırmandın.",
+   "me": "Yaklaşık Tokyo Kulesi’nin yüksekliğine tırmandım."
+  },
+  "detail": "Antenin en ucuna kadar."
+ },
+ "berlin_tv_tower_height": {
+  "exact": {
+   "you": "Berlin’in TV Kulesi’nin yüksekliğine tırmandın.",
+   "me": "Berlin’in TV Kulesi’nin yüksekliğine tırmandım."
+  },
+  "almost": {
+   "you": "Neredeyse Berlin’in TV Kulesi’nin yüksekliğine tırmandın.",
+   "me": "Neredeyse Berlin’in TV Kulesi’nin yüksekliğine tırmandım."
+  },
+  "multiple": {
+   "you": "Berlin’in TV Kulesi’nin yüksekliğine {n} kez tırmandın.",
+   "me": "Berlin’in TV Kulesi’nin yüksekliğine {n} kez tırmandım."
+  },
+  "almost_multiple": {
+   "you": "Neredeyse Berlin’in TV Kulesi’nin yüksekliğine {n} kez tırmandın.",
+   "me": "Neredeyse Berlin’in TV Kulesi’nin yüksekliğine {n} kez tırmandım."
+  },
+  "more": {
+   "you": "Berlin’in TV Kulesi’nin yüksekliğine tırmandın, hem de fazlasıyla.",
+   "me": "Berlin’in TV Kulesi’nin yüksekliğine tırmandım, hem de fazlasıyla."
+  },
+  "more_multiple": {
+   "you": "Berlin’in TV Kulesi’nin yüksekliğine {n} kezden fazla tırmandın.",
+   "me": "Berlin’in TV Kulesi’nin yüksekliğine {n} kezden fazla tırmandım."
+  },
+  "about": {
+   "you": "Yaklaşık Berlin’in TV Kulesi’nin yüksekliğine tırmandın.",
+   "me": "Yaklaşık Berlin’in TV Kulesi’nin yüksekliğine tırmandım."
+  },
+  "detail": "Anten dahil. Seyir katı 666 fitte."
+ },
+ "sugarloaf_height": {
+  "exact": {
+   "you": "Rio’nun Sugarloaf Dağı’nın yüksekliğine tırmandın.",
+   "me": "Rio’nun Sugarloaf Dağı’nın yüksekliğine tırmandım."
+  },
+  "almost": {
+   "you": "Neredeyse Rio’nun Sugarloaf Dağı’nın yüksekliğine tırmandın.",
+   "me": "Neredeyse Rio’nun Sugarloaf Dağı’nın yüksekliğine tırmandım."
+  },
+  "multiple": {
+   "you": "Rio’nun Sugarloaf Dağı’nın yüksekliğine {n} kez tırmandın.",
+   "me": "Rio’nun Sugarloaf Dağı’nın yüksekliğine {n} kez tırmandım."
+  },
+  "almost_multiple": {
+   "you": "Neredeyse Rio’nun Sugarloaf Dağı’nın yüksekliğine {n} kez tırmandın.",
+   "me": "Neredeyse Rio’nun Sugarloaf Dağı’nın yüksekliğine {n} kez tırmandım."
+  },
+  "more": {
+   "you": "Rio’nun Sugarloaf Dağı’nın yüksekliğine tırmandın, hem de fazlasıyla.",
+   "me": "Rio’nun Sugarloaf Dağı’nın yüksekliğine tırmandım, hem de fazlasıyla."
+  },
+  "more_multiple": {
+   "you": "Rio’nun Sugarloaf Dağı’nın yüksekliğine {n} kezden fazla tırmandın.",
+   "me": "Rio’nun Sugarloaf Dağı’nın yüksekliğine {n} kezden fazla tırmandım."
+  },
+  "about": {
+   "you": "Yaklaşık Rio’nun Sugarloaf Dağı’nın yüksekliğine tırmandın.",
+   "me": "Yaklaşık Rio’nun Sugarloaf Dağı’nın yüksekliğine tırmandım."
+  },
+  "detail": "Limandan ölçülmüş."
+ },
+ "taipei_101_height": {
+  "exact": {
+   "you": "Taipei 101’in yüksekliğine tırmandın.",
+   "me": "Taipei 101’in yüksekliğine tırmandım."
+  },
+  "almost": {
+   "you": "Neredeyse Taipei 101’in yüksekliğine tırmandın.",
+   "me": "Neredeyse Taipei 101’in yüksekliğine tırmandım."
+  },
+  "multiple": {
+   "you": "Taipei 101’in yüksekliğine {n} kez tırmandın.",
+   "me": "Taipei 101’in yüksekliğine {n} kez tırmandım."
+  },
+  "almost_multiple": {
+   "you": "Neredeyse Taipei 101’in yüksekliğine {n} kez tırmandın.",
+   "me": "Neredeyse Taipei 101’in yüksekliğine {n} kez tırmandım."
+  },
+  "more": {
+   "you": "Taipei 101’in yüksekliğine tırmandın, hem de fazlasıyla.",
+   "me": "Taipei 101’in yüksekliğine tırmandım, hem de fazlasıyla."
+  },
+  "more_multiple": {
+   "you": "Taipei 101’in yüksekliğine {n} kezden fazla tırmandın.",
+   "me": "Taipei 101’in yüksekliğine {n} kezden fazla tırmandım."
+  },
+  "about": {
+   "you": "Yaklaşık Taipei 101’in yüksekliğine tırmandın.",
+   "me": "Yaklaşık Taipei 101’in yüksekliğine tırmandım."
+  },
+  "detail": "Sivri tepe dahil. Çatı 1.474 fitte."
+ },
+ "preikestolen_height": {
+  "exact": {
+   "you": "Norveç’in Preikestolen kayalığının yüksekliğine tırmandın.",
+   "me": "Norveç’in Preikestolen kayalığının yüksekliğine tırmandım."
+  },
+  "almost": {
+   "you": "Neredeyse Norveç’in Preikestolen kayalığının yüksekliğine tırmandın.",
+   "me": "Neredeyse Norveç’in Preikestolen kayalığının yüksekliğine tırmandım."
+  },
+  "multiple": {
+   "you": "Norveç’in Preikestolen kayalığının yüksekliğine {n} kez tırmandın.",
+   "me": "Norveç’in Preikestolen kayalığının yüksekliğine {n} kez tırmandım."
+  },
+  "almost_multiple": {
+   "you": "Neredeyse Norveç’in Preikestolen kayalığının yüksekliğine {n} kez tırmandın.",
+   "me": "Neredeyse Norveç’in Preikestolen kayalığının yüksekliğine {n} kez tırmandım."
+  },
+  "more": {
+   "you": "Norveç’in Preikestolen kayalığının yüksekliğine tırmandın, hem de fazlasıyla.",
+   "me": "Norveç’in Preikestolen kayalığının yüksekliğine tırmandım, hem de fazlasıyla."
+  },
+  "more_multiple": {
+   "you": "Norveç’in Preikestolen kayalığının yüksekliğine {n} kezden fazla tırmandın.",
+   "me": "Norveç’in Preikestolen kayalığının yüksekliğine {n} kezden fazla tırmandım."
+  },
+  "about": {
+   "you": "Yaklaşık Norveç’in Preikestolen kayalığının yüksekliğine tırmandın.",
+   "me": "Yaklaşık Norveç’in Preikestolen kayalığının yüksekliğine tırmandım."
+  },
+  "detail": "Fiyortun üstündeki uçurum. Yürüyüş yolu daha yukarıdan başlar."
+ },
+ "burj_khalifa_height": {
+  "exact": {
+   "you": "Burç Halife’nin yüksekliğine tırmandın.",
+   "me": "Burç Halife’nin yüksekliğine tırmandım."
+  },
+  "almost": {
+   "you": "Neredeyse Burç Halife’nin yüksekliğine tırmandın.",
+   "me": "Neredeyse Burç Halife’nin yüksekliğine tırmandım."
+  },
+  "multiple": {
+   "you": "Burç Halife’nin yüksekliğine {n} kez tırmandın.",
+   "me": "Burç Halife’nin yüksekliğine {n} kez tırmandım."
+  },
+  "almost_multiple": {
+   "you": "Neredeyse Burç Halife’nin yüksekliğine {n} kez tırmandın.",
+   "me": "Neredeyse Burç Halife’nin yüksekliğine {n} kez tırmandım."
+  },
+  "more": {
+   "you": "Burç Halife’nin yüksekliğine tırmandın, hem de fazlasıyla.",
+   "me": "Burç Halife’nin yüksekliğine tırmandım, hem de fazlasıyla."
+  },
+  "more_multiple": {
+   "you": "Burç Halife’nin yüksekliğine {n} kezden fazla tırmandın.",
+   "me": "Burç Halife’nin yüksekliğine {n} kezden fazla tırmandım."
+  },
+  "about": {
+   "you": "Yaklaşık Burç Halife’nin yüksekliğine tırmandın.",
+   "me": "Yaklaşık Burç Halife’nin yüksekliğine tırmandım."
+  },
+  "detail": "En ucuna kadar yaklaşık 2.720 fit."
+ },
+ "sloth_day": {
+  "multiple": {
+   "you": "Tek bir günde {n} tembel hayvan günü kadar yol aldın.",
+   "me": "Tek bir günde {n} tembel hayvan günü kadar yol aldım."
+  },
+  "detail": "Brezilya’da yeleli bir tembel hayvan, 24 saat boyunca. Hiç acelesi yok."
+ },
+ "cat_day": {
+  "exact": {
+   "you": "Bir ev kedisinin bir günde gezdiği kadar gezdin.",
+   "me": "Bir ev kedisinin bir günde gezdiği kadar gezdim."
+  },
+  "almost": {
+   "you": "Neredeyse bir ev kedisinden fazla gezdin.",
+   "me": "Neredeyse bir ev kedisinden fazla gezdim."
+  },
+  "multiple": {
+   "you": "{n} günlük ev kedisi gezintisi kadar gezdin.",
+   "me": "{n} günlük ev kedisi gezintisi kadar gezdim."
+  },
+  "almost_multiple": {
+   "you": "Neredeyse {n} günlük ev kedisi gezintisi kadar gezdin.",
+   "me": "Neredeyse {n} günlük ev kedisi gezintisi kadar gezdim."
+  },
+  "more": {
+   "you": "Bir ev kedisinin bir günde gezdiği kadar gezdin, hem de fazlasıyla.",
+   "me": "Bir ev kedisinin bir günde gezdiği kadar gezdim, hem de fazlasıyla."
+  },
+  "more_multiple": {
+   "you": "Bir ev kedisinin {n} günlük gezintisinden fazlasını gezdin.",
+   "me": "Bir ev kedisinin {n} günlük gezintisinden fazlasını gezdim."
+  },
+  "detail": "Danimarka’da takip edilen dışarı çıkan kedilerin ortanca değeri."
+ },
+ "zoo_elephant_day": {
+  "exact": {
+   "you": "Bir hayvanat bahçesi filinin bir günde yürüdüğü kadar yürüdün.",
+   "me": "Bir hayvanat bahçesi filinin bir günde yürüdüğü kadar yürüdüm."
+  },
+  "almost": {
+   "you": "Neredeyse bir hayvanat bahçesi filinin bir günde yürüdüğü kadar yürüdün.",
+   "me": "Neredeyse bir hayvanat bahçesi filinin bir günde yürüdüğü kadar yürüdüm."
+  },
+  "multiple": {
+   "you": "{n} hayvanat bahçesi fili günü kadar yürüdün.",
+   "me": "{n} hayvanat bahçesi fili günü kadar yürüdüm."
+  },
+  "almost_multiple": {
+   "you": "Neredeyse {n} hayvanat bahçesi fili günü kadar yürüdün.",
+   "me": "Neredeyse {n} hayvanat bahçesi fili günü kadar yürüdüm."
+  },
+  "more": {
+   "you": "Bir hayvanat bahçesi filinin bir günde yürüdüğü kadar yürüdün, hem de fazlasıyla.",
+   "me": "Bir hayvanat bahçesi filinin bir günde yürüdüğü kadar yürüdüm, hem de fazlasıyla."
+  },
+  "more_multiple": {
+   "you": "{n} hayvanat bahçesi fili gününden fazla yürüdün.",
+   "me": "{n} hayvanat bahçesi fili gününden fazla yürüdüm."
+  },
+  "detail": "Bu bir hayvanat bahçesi fili. Yabaniler çok değişir."
+ },
+ "cheetah_day": {
+  "exact": {
+   "you": "Bir çitanın bir günde gittiği kadar yol aldın.",
+   "me": "Bir çitanın bir günde gittiği kadar yol aldım."
+  },
+  "almost": {
+   "you": "Neredeyse bir çitaya ayak uydurdun. Depar değil, günlük mesafe.",
+   "me": "Neredeyse bir çitaya ayak uydurdum. Depar değil, günlük mesafe."
+  },
+  "multiple": {
+   "you": "{n} çita günü kadar yol aldın.",
+   "me": "{n} çita günü kadar yol aldım."
+  },
+  "almost_multiple": {
+   "you": "Neredeyse {n} çita günü kadar yol aldın.",
+   "me": "Neredeyse {n} çita günü kadar yol aldım."
+  },
+  "more": {
+   "you": "Bir çitanın bir günde gittiği kadar yol aldın, hem de fazlasıyla.",
+   "me": "Bir çitanın bir günde gittiği kadar yol aldım, hem de fazlasıyla."
+  },
+  "more_multiple": {
+   "you": "{n} çita gününden fazla yol aldın.",
+   "me": "{n} çita gününden fazla yol aldım."
+  },
+  "detail": "Bir Kalahari araştırmasında baştan sona 6,8 milin hemen altı. Gerçek yol daha uzundu."
+ },
+ "polar_bear_day": {
+  "exact": {
+   "you": "Bir kutup ayısının bir günde gittiği kadar yol aldın.",
+   "me": "Bir kutup ayısının bir günde gittiği kadar yol aldım."
+  },
+  "almost": {
+   "you": "Neredeyse bir kutup ayısının bir günde gittiği kadar yol aldın.",
+   "me": "Neredeyse bir kutup ayısının bir günde gittiği kadar yol aldım."
+  },
+  "multiple": {
+   "you": "{n} kutup ayısı günü kadar yol aldın.",
+   "me": "{n} kutup ayısı günü kadar yol aldım."
+  },
+  "almost_multiple": {
+   "you": "Neredeyse {n} kutup ayısı günü kadar yol aldın.",
+   "me": "Neredeyse {n} kutup ayısı günü kadar yol aldım."
+  },
+  "more": {
+   "you": "Bir kutup ayısının bir günde gittiği kadar yol aldın, hem de fazlasıyla.",
+   "me": "Bir kutup ayısının bir günde gittiği kadar yol aldım, hem de fazlasıyla."
+  },
+  "more_multiple": {
+   "you": "{n} kutup ayısı gününden fazla yol aldın.",
+   "me": "{n} kutup ayısı gününden fazla yol aldım."
+  },
+  "detail": "Büyük ölçüde deniz buzunun durumuna bağlı."
+ },
+ "emperor_penguin_trek": {
+  "exact": {
+   "you": "Bir imparator penguenin kolonisine yürüyüşünün kısa halini yürüdün.",
+   "me": "Bir imparator penguenin kolonisine yürüyüşünün kısa halini yürüdüm."
+  },
+  "almost": {
+   "you": "Neredeyse bir imparator penguenin kolonisine yürüyüşünün kısa halini yürüdün.",
+   "me": "Neredeyse bir imparator penguenin kolonisine yürüyüşünün kısa halini yürüdüm."
+  },
+  "multiple": {
+   "you": "{n} kısa imparator pengueni yolculuğu kadar yürüdün.",
+   "me": "{n} kısa imparator pengueni yolculuğu kadar yürüdüm."
+  },
+  "almost_multiple": {
+   "you": "Neredeyse {n} kısa imparator pengueni yolculuğu kadar yürüdün.",
+   "me": "Neredeyse {n} kısa imparator pengueni yolculuğu kadar yürüdüm."
+  },
+  "more": {
+   "you": "Bir imparator penguenin kolonisine yürüyüşünün kısa halini yürüdün, hem de fazlasıyla.",
+   "me": "Bir imparator penguenin kolonisine yürüyüşünün kısa halini yürüdüm, hem de fazlasıyla."
+  },
+  "more_multiple": {
+   "you": "{n} kısa imparator pengueni yolculuğundan fazla yürüdün.",
+   "me": "{n} kısa imparator pengueni yolculuğundan fazla yürüdüm."
+  },
+  "detail": "Tek yön; üstelik 75 mili bulan yolculukların kısa ucu."
+ },
+ "red_kangaroo_leap": {
+  "multiple": {
+   "you": "Bu, {n} kızıl kanguru sıçraması eder.",
+   "me": "Bu, {n} kızıl kanguru sıçraması eder."
+  },
+  "detail": "İri bir kızıl kanguru tek seferde 26 fit atlayabilir."
+ },
+ "giraffe_height": {
+  "exact": {
+   "you": "Uzun bir zürafanın boyuna tırmandın.",
+   "me": "Uzun bir zürafanın boyuna tırmandım."
+  },
+  "almost": {
+   "you": "Neredeyse uzun bir zürafanın boyuna tırmandın.",
+   "me": "Neredeyse uzun bir zürafanın boyuna tırmandım."
+  },
+  "multiple": {
+   "you": "Üst üste {n} uzun zürafa kadar tırmandın.",
+   "me": "Üst üste {n} uzun zürafa kadar tırmandım."
+  },
+  "almost_multiple": {
+   "you": "Neredeyse üst üste {n} uzun zürafa kadar tırmandın.",
+   "me": "Neredeyse üst üste {n} uzun zürafa kadar tırmandım."
+  },
+  "more": {
+   "you": "Uzun bir zürafanın boyuna tırmandın, hem de fazlasıyla.",
+   "me": "Uzun bir zürafanın boyuna tırmandım, hem de fazlasıyla."
+  },
+  "more_multiple": {
+   "you": "Üst üste {n} uzun zürafadan fazla tırmandın.",
+   "me": "Üst üste {n} uzun zürafadan fazla tırmandım."
+  },
+  "about": {
+   "you": "Yaklaşık uzun bir zürafanın boyuna tırmandın.",
+   "me": "Yaklaşık uzun bir zürafanın boyuna tırmandım."
+  },
+  "detail": "Büyük bir erkek, aralığın en üstü."
+ },
+ "penguin_dive_climb": {
+  "exact": {
+   "you": "Kayıtlardaki en derin penguen dalışını tersinden tırmandın.",
+   "me": "Kayıtlardaki en derin penguen dalışını tersinden tırmandım."
+  },
+  "almost": {
+   "you": "Neredeyse kayıtlardaki en derin penguen dalışını tersinden tırmandın.",
+   "me": "Neredeyse kayıtlardaki en derin penguen dalışını tersinden tırmandım."
+  },
+  "multiple": {
+   "you": "Kayıtlardaki en derin penguen dalışını tersinden {n} kez tırmandın.",
+   "me": "Kayıtlardaki en derin penguen dalışını tersinden {n} kez tırmandım."
+  },
+  "almost_multiple": {
+   "you": "Neredeyse kayıtlardaki en derin penguen dalışını tersinden {n} kez tırmandın.",
+   "me": "Neredeyse kayıtlardaki en derin penguen dalışını tersinden {n} kez tırmandım."
+  },
+  "more": {
+   "you": "Kayıtlardaki en derin penguen dalışını tersinden tırmandın, hem de fazlasıyla.",
+   "me": "Kayıtlardaki en derin penguen dalışını tersinden tırmandım, hem de fazlasıyla."
+  },
+  "more_multiple": {
+   "you": "Kayıtlardaki en derin penguen dalışını tersinden {n} kezden fazla tırmandın.",
+   "me": "Kayıtlardaki en derin penguen dalışını tersinden {n} kezden fazla tırmandım."
+  },
+  "detail": "Bir imparator penguen bu kadar derine inip geri çıkar."
+ },
+ "moonwalk_apollo11": {
+  "exact": {
+   "you": "İlk Ay inişinde iniş aracından en uzağa gidilen mesafe kadar yürüdün.",
+   "me": "İlk Ay inişinde iniş aracından en uzağa gidilen mesafe kadar yürüdüm."
+  },
+  "almost": {
+   "you": "Neredeyse ilk Ay inişinde iniş aracından en uzağa gidilen mesafe kadar yürüdün.",
+   "me": "Neredeyse ilk Ay inişinde iniş aracından en uzağa gidilen mesafe kadar yürüdüm."
+  },
+  "multiple": {
+   "you": "İlk Ay inişinin en uzak gezisini {n} kez yürüdün.",
+   "me": "İlk Ay inişinin en uzak gezisini {n} kez yürüdüm."
+  },
+  "almost_multiple": {
+   "you": "Neredeyse ilk Ay inişinin en uzak gezisini {n} kez yürüdün.",
+   "me": "Neredeyse ilk Ay inişinin en uzak gezisini {n} kez yürüdüm."
+  },
+  "more": {
+   "you": "İlk Ay inişinde iniş aracından en uzağa gidilen mesafe kadar yürüdün, hem de fazlasıyla.",
+   "me": "İlk Ay inişinde iniş aracından en uzağa gidilen mesafe kadar yürüdüm, hem de fazlasıyla."
+  },
+  "more_multiple": {
+   "you": "İlk Ay inişinin en uzak gezisini {n} kezden fazla yürüdün.",
+   "me": "İlk Ay inişinin en uzak gezisini {n} kezden fazla yürüdüm."
+  },
+  "detail": "Astronotlardan birinin iniş aracından en uzağa gittiği mesafe, tek yön."
+ },
+ "moon_golf_shot": {
+  "exact": {
+   "you": "Ay’daki en uzun golf vuruşunun mesafesini katettin.",
+   "me": "Ay’daki en uzun golf vuruşunun mesafesini katettim."
+  },
+  "almost": {
+   "you": "Neredeyse Ay’daki en uzun golf vuruşunun mesafesini katettin.",
+   "me": "Neredeyse Ay’daki en uzun golf vuruşunun mesafesini katettim."
+  },
+  "multiple": {
+   "you": "Ay’ın en uzun golf vuruşunu {n} kez katettin.",
+   "me": "Ay’ın en uzun golf vuruşunu {n} kez katettim."
+  },
+  "almost_multiple": {
+   "you": "Neredeyse Ay’ın en uzun golf vuruşunu {n} kez katettin.",
+   "me": "Neredeyse Ay’ın en uzun golf vuruşunu {n} kez katettim."
+  },
+  "more": {
+   "you": "Ay’daki en uzun golf vuruşunun mesafesini katettin, hem de fazlasıyla.",
+   "me": "Ay’daki en uzun golf vuruşunun mesafesini katettim, hem de fazlasıyla."
+  },
+  "more_multiple": {
+   "you": "Ay’ın en uzun golf vuruşunu {n} kezden fazla katettin.",
+   "me": "Ay’ın en uzun golf vuruşunu {n} kezden fazla katettim."
+  },
+  "detail": "1971’de Apollo 14’ten; mesafe sonradan fotoğraflardan tahmin edildi."
+ },
+ "iss_one_second": {
+  "exact": {
+   "you": "Uzay istasyonunun bir saniyede uçtuğu kadar gittin.",
+   "me": "Uzay istasyonunun bir saniyede uçtuğu kadar gittim."
+  },
+  "almost": {
+   "you": "Neredeyse uzay istasyonunun bir saniyede uçtuğu kadar gittin.",
+   "me": "Neredeyse uzay istasyonunun bir saniyede uçtuğu kadar gittim."
+  },
+  "multiple": {
+   "you": "Bu, uzay istasyonunda yaklaşık {n} saniye eder.",
+   "me": "Bu, uzay istasyonunda yaklaşık {n} saniye eder."
+  },
+  "more": {
+   "you": "Uzay istasyonunun bir saniyede uçtuğu kadar gittin, hem de fazlasıyla.",
+   "me": "Uzay istasyonunun bir saniyede uçtuğu kadar gittim, hem de fazlasıyla."
+  },
+  "detail": "İstasyonun hızı yüksekliğe göre biraz değişir."
+ },
+ "spirit_rover_total": {
+  "exact": {
+   "you": "Spirit aracının Mars’ta gittiği yolun tamamı kadar yol aldın.",
+   "me": "Spirit aracının Mars’ta gittiği yolun tamamı kadar yol aldım."
+  },
+  "almost": {
+   "you": "Neredeyse Spirit aracının Mars’ta gittiği yolun tamamı kadar yol aldın.",
+   "me": "Neredeyse Spirit aracının Mars’ta gittiği yolun tamamı kadar yol aldım."
+  },
+  "multiple": {
+   "you": "Spirit aracının Mars’taki tüm ömründe gittiği yolu {n} kez katettin.",
+   "me": "Spirit aracının Mars’taki tüm ömründe gittiği yolu {n} kez katettim."
+  },
+  "almost_multiple": {
+   "you": "Neredeyse Spirit aracının Mars’taki tüm ömründe gittiği yolu {n} kez katettin.",
+   "me": "Neredeyse Spirit aracının Mars’taki tüm ömründe gittiği yolu {n} kez katettim."
+  },
+  "more": {
+   "you": "Spirit aracının Mars’ta gittiği yolun tamamı kadar yol aldın, hem de fazlasıyla.",
+   "me": "Spirit aracının Mars’ta gittiği yolun tamamı kadar yol aldım, hem de fazlasıyla."
+  },
+  "more_multiple": {
+   "you": "Spirit aracının Mars’taki tüm ömründe gittiği yolu {n} kezden fazla katettin.",
+   "me": "Spirit aracının Mars’taki tüm ömründe gittiği yolu {n} kezden fazla katettim."
+  },
+  "detail": "Son toplamı. Spirit’in yaklaşık altı yılını aldı."
+ },
+ "ingenuity_total": {
+  "exact": {
+   "you": "Mars helikopterinin yaptığı tüm uçuşların mesafesini katettin.",
+   "me": "Mars helikopterinin yaptığı tüm uçuşların mesafesini katettim."
+  },
+  "almost": {
+   "you": "Neredeyse Mars helikopterinin yaptığı tüm uçuşların mesafesini katettin.",
+   "me": "Neredeyse Mars helikopterinin yaptığı tüm uçuşların mesafesini katettim."
+  },
+  "multiple": {
+   "you": "Mars helikopterinin tüm kariyerini {n} kez katettin.",
+   "me": "Mars helikopterinin tüm kariyerini {n} kez katettim."
+  },
+  "almost_multiple": {
+   "you": "Neredeyse Mars helikopterinin tüm kariyerini {n} kez katettin.",
+   "me": "Neredeyse Mars helikopterinin tüm kariyerini {n} kez katettim."
+  },
+  "more": {
+   "you": "Mars helikopterinin yaptığı tüm uçuşların mesafesini katettin, hem de fazlasıyla.",
+   "me": "Mars helikopterinin yaptığı tüm uçuşların mesafesini katettim, hem de fazlasıyla."
+  },
+  "more_multiple": {
+   "you": "Mars helikopterinin tüm kariyerini {n} kezden fazla katettin.",
+   "me": "Mars helikopterinin tüm kariyerini {n} kezden fazla katettim."
+  },
+  "detail": "Mars’ta 72 uçuşun son toplamı."
+ },
+ "apollo17_rover": {
+  "exact": {
+   "you": "Apollo 17’nin Ay’da sürdüğü her mili katettin.",
+   "me": "Apollo 17’nin Ay’da sürdüğü her mili katettim."
+  },
+  "almost": {
+   "you": "Neredeyse Apollo 17’nin Ay’da sürdüğü her mili katettin.",
+   "me": "Neredeyse Apollo 17’nin Ay’da sürdüğü her mili katettim."
+  },
+  "multiple": {
+   "you": "Apollo 17’nin Ay sürüşünün tamamını {n} kez katettin.",
+   "me": "Apollo 17’nin Ay sürüşünün tamamını {n} kez katettim."
+  },
+  "almost_multiple": {
+   "you": "Neredeyse Apollo 17’nin Ay sürüşünün tamamını {n} kez katettin.",
+   "me": "Neredeyse Apollo 17’nin Ay sürüşünün tamamını {n} kez katettim."
+  },
+  "more": {
+   "you": "Apollo 17’nin Ay’da sürdüğü her mili katettin, hem de fazlasıyla.",
+   "me": "Apollo 17’nin Ay’da sürdüğü her mili katettim, hem de fazlasıyla."
+  },
+  "more_multiple": {
+   "you": "Apollo 17’nin Ay sürüşünün tamamını {n} kezden fazla katettin.",
+   "me": "Apollo 17’nin Ay sürüşünün tamamını {n} kezden fazla katettim."
+  },
+  "detail": "Üç günlük sürüş, toplanmış hali."
+ },
+ "curiosity_total": {
+  "exact": {
+   "you": "Curiosity aracının Mars’ta 14 yılda gittiği kadar yol aldın.",
+   "me": "Curiosity aracının Mars’ta 14 yılda gittiği kadar yol aldım."
+  },
+  "almost": {
+   "you": "Neredeyse Curiosity aracının Mars’ta 14 yılda gittiği kadar yol aldın.",
+   "me": "Neredeyse Curiosity aracının Mars’ta 14 yılda gittiği kadar yol aldım."
+  },
+  "multiple": {
+   "you": "Curiosity’nin Mars’ta 14 yılda gittiği yolu {n} kez katettin.",
+   "me": "Curiosity’nin Mars’ta 14 yılda gittiği yolu {n} kez katettim."
+  },
+  "almost_multiple": {
+   "you": "Neredeyse Curiosity’nin Mars’ta 14 yılda gittiği yolu {n} kez katettin.",
+   "me": "Neredeyse Curiosity’nin Mars’ta 14 yılda gittiği yolu {n} kez katettim."
+  },
+  "more": {
+   "you": "Curiosity aracının Mars’ta 14 yılda gittiği kadar yol aldın, hem de fazlasıyla.",
+   "me": "Curiosity aracının Mars’ta 14 yılda gittiği kadar yol aldım, hem de fazlasıyla."
+  },
+  "more_multiple": {
+   "you": "Curiosity’nin Mars’ta 14 yılda gittiği yolu {n} kezden fazla katettin.",
+   "me": "Curiosity’nin Mars’ta 14 yılda gittiği yolu {n} kezden fazla katettim."
+  },
+  "detail": "Hâlâ gidiyor. Aralık 2026 itibarıyla toplam."
+ },
+ "perseverance_total": {
+  "exact": {
+   "you": "Aralık 2026 itibarıyla başka bir dünyada gidilen en uzun yolu katettin.",
+   "me": "Aralık 2026 itibarıyla başka bir dünyada gidilen en uzun yolu katettim."
+  },
+  "almost": {
+   "you": "Neredeyse Aralık 2026 itibarıyla başka bir dünyada gidilen en uzun yolu katettin.",
+   "me": "Neredeyse Aralık 2026 itibarıyla başka bir dünyada gidilen en uzun yolu katettim."
+  },
+  "multiple": {
+   "you": "Perseverance’ın rekor Mars sürüşünü {n} kez katettin.",
+   "me": "Perseverance’ın rekor Mars sürüşünü {n} kez katettim."
+  },
+  "almost_multiple": {
+   "you": "Neredeyse Perseverance’ın rekor Mars sürüşünü {n} kez katettin.",
+   "me": "Neredeyse Perseverance’ın rekor Mars sürüşünü {n} kez katettim."
+  },
+  "more": {
+   "you": "Aralık 2026 itibarıyla başka bir dünyada gidilen en uzun yolu katettin, hem de fazlasıyla.",
+   "me": "Aralık 2026 itibarıyla başka bir dünyada gidilen en uzun yolu katettim, hem de fazlasıyla."
+  },
+  "more_multiple": {
+   "you": "Perseverance’ın rekor Mars sürüşünü {n} kezden fazla katettin.",
+   "me": "Perseverance’ın rekor Mars sürüşünü {n} kezden fazla katettim."
+  },
+  "detail": "Hâlâ gidiyor. Aralık 2026 itibarıyla toplam."
+ },
+ "opportunity_total": {
+  "exact": {
+   "you": "Opportunity aracının Mars’ta gittiği yolun tamamı kadar yol aldın.",
+   "me": "Opportunity aracının Mars’ta gittiği yolun tamamı kadar yol aldım."
+  },
+  "almost": {
+   "you": "Neredeyse Opportunity aracının Mars’ta gittiği yolun tamamı kadar yol aldın.",
+   "me": "Neredeyse Opportunity aracının Mars’ta gittiği yolun tamamı kadar yol aldım."
+  },
+  "multiple": {
+   "you": "Opportunity aracının ömrü boyunca gittiği yolu {n} kez katettin.",
+   "me": "Opportunity aracının ömrü boyunca gittiği yolu {n} kez katettim."
+  },
+  "almost_multiple": {
+   "you": "Neredeyse Opportunity aracının ömrü boyunca gittiği yolu {n} kez katettin.",
+   "me": "Neredeyse Opportunity aracının ömrü boyunca gittiği yolu {n} kez katettim."
+  },
+  "more": {
+   "you": "Opportunity aracının Mars’ta gittiği yolun tamamı kadar yol aldın, hem de fazlasıyla.",
+   "me": "Opportunity aracının Mars’ta gittiği yolun tamamı kadar yol aldım, hem de fazlasıyla."
+  },
+  "more_multiple": {
+   "you": "Opportunity aracının ömrü boyunca gittiği yolu {n} kezden fazla katettin.",
+   "me": "Opportunity aracının ömrü boyunca gittiği yolu {n} kezden fazla katettim."
+  },
+  "detail": "Son toplamı. Aracın neredeyse 15 yılını aldı."
+ },
+ "curiosity_climb": {
+  "exact": {
+   "you": "Curiosity aracının Mars’ta 14 yılda tırmandığı kadar tırmandın.",
+   "me": "Curiosity aracının Mars’ta 14 yılda tırmandığı kadar tırmandım."
+  },
+  "almost": {
+   "you": "Neredeyse Curiosity aracının Mars’ta 14 yılda tırmandığı kadar tırmandın.",
+   "me": "Neredeyse Curiosity aracının Mars’ta 14 yılda tırmandığı kadar tırmandım."
+  },
+  "multiple": {
+   "you": "Curiosity’nin Mars’ta tırmandığının {n} katı kadar tırmandın.",
+   "me": "Curiosity’nin Mars’ta tırmandığının {n} katı kadar tırmandım."
+  },
+  "almost_multiple": {
+   "you": "Neredeyse Curiosity’nin Mars’ta tırmandığının {n} katı kadar tırmandın.",
+   "me": "Neredeyse Curiosity’nin Mars’ta tırmandığının {n} katı kadar tırmandım."
+  },
+  "more": {
+   "you": "Curiosity aracının Mars’ta 14 yılda tırmandığı kadar tırmandın, hem de fazlasıyla.",
+   "me": "Curiosity aracının Mars’ta 14 yılda tırmandığı kadar tırmandım, hem de fazlasıyla."
+  },
+  "more_multiple": {
+   "you": "Curiosity’nin Mars’ta tırmandığının {n} katından fazla tırmandın.",
+   "me": "Curiosity’nin Mars’ta tırmandığının {n} katından fazla tırmandım."
+  },
+  "detail": "Ağustos 2026 itibarıyla kazanılan yükseklik. O günden beri daha da çıkmış olabilir."
+ },
+ "half_marathon": {
+  "exact": {
+   "you": "Bir yarı maraton kadar yol aldın.",
+   "me": "Bir yarı maraton kadar yol aldım."
+  },
+  "almost": {
+   "you": "Neredeyse bir yarı maraton kadar yol aldın.",
+   "me": "Neredeyse bir yarı maraton kadar yol aldım."
+  },
+  "multiple": {
+   "you": "{n} yarı maraton kadar yol aldın.",
+   "me": "{n} yarı maraton kadar yol aldım."
+  },
+  "almost_multiple": {
+   "you": "Neredeyse {n} yarı maraton kadar yol aldın.",
+   "me": "Neredeyse {n} yarı maraton kadar yol aldım."
+  },
+  "more": {
+   "you": "Bir yarı maraton kadar yol aldın, hem de fazlasıyla.",
+   "me": "Bir yarı maraton kadar yol aldım, hem de fazlasıyla."
+  },
+  "more_multiple": {
+   "you": "{n} yarı maratondan fazla yol aldın.",
+   "me": "{n} yarı maratondan fazla yol aldım."
+  },
+  "detail": "Nasıl bölersen böl, mesafe bu."
+ },
+ "marathon": {
+  "exact": {
+   "you": "Bir maraton kadar yol aldın.",
+   "me": "Bir maraton kadar yol aldım."
+  },
+  "almost": {
+   "you": "Neredeyse bir maraton kadar yol aldın.",
+   "me": "Neredeyse bir maraton kadar yol aldım."
+  },
+  "multiple": {
+   "you": "{n} maraton kadar yol aldın.",
+   "me": "{n} maraton kadar yol aldım."
+  },
+  "almost_multiple": {
+   "you": "Neredeyse {n} maraton kadar yol aldın.",
+   "me": "Neredeyse {n} maraton kadar yol aldım."
+  },
+  "more": {
+   "you": "Bir maraton kadar yol aldın, hem de fazlasıyla.",
+   "me": "Bir maraton kadar yol aldım, hem de fazlasıyla."
+  },
+  "more_multiple": {
+   "you": "{n} maratondan fazla yol aldın.",
+   "me": "{n} maratondan fazla yol aldım."
+  },
+  "detail": "Nasıl bölersen böl, tam mesafe."
+ },
+ "comrades_up": {
+  "exact": {
+   "you": "Comrades ultramaratonunun mesafesini katettin.",
+   "me": "Comrades ultramaratonunun mesafesini katettim."
+  },
+  "almost": {
+   "you": "Neredeyse Comrades ultramaratonunun mesafesini katettin.",
+   "me": "Neredeyse Comrades ultramaratonunun mesafesini katettim."
+  },
+  "multiple": {
+   "you": "Comrades ultramaratonunun mesafesini {n} kez katettin.",
+   "me": "Comrades ultramaratonunun mesafesini {n} kez katettim."
+  },
+  "almost_multiple": {
+   "you": "Neredeyse Comrades ultramaratonunun mesafesini {n} kez katettin.",
+   "me": "Neredeyse Comrades ultramaratonunun mesafesini {n} kez katettim."
+  },
+  "more": {
+   "you": "Comrades ultramaratonunun mesafesini katettin, hem de fazlasıyla.",
+   "me": "Comrades ultramaratonunun mesafesini katettim, hem de fazlasıyla."
+  },
+  "more_multiple": {
+   "you": "Comrades ultramaratonunun mesafesini {n} kezden fazla katettin.",
+   "me": "Comrades ultramaratonunun mesafesini {n} kezden fazla katettim."
+  },
+  "detail": "2026 yokuş yukarı parkuru, Durban’dan Pietermaritzburg’a. Parkur her yıl değişir."
+ },
+ "mail_round": {
+  "exact": {
+   "you": "Bir postacının bir günü kadar yürüdün.",
+   "me": "Bir postacının bir günü kadar yürüdüm."
+  },
+  "almost": {
+   "you": "Neredeyse bir postacının bir günü kadar yürüdün.",
+   "me": "Neredeyse bir postacının bir günü kadar yürüdüm."
+  },
+  "multiple": {
+   "you": "{n} postacı turu kadar yürüdün.",
+   "me": "{n} postacı turu kadar yürüdüm."
+  },
+  "almost_multiple": {
+   "you": "Neredeyse {n} postacı turu kadar yürüdün.",
+   "me": "Neredeyse {n} postacı turu kadar yürüdüm."
+  },
+  "more": {
+   "you": "Bir postacının bir günü kadar yürüdün, hem de fazlasıyla.",
+   "me": "Bir postacının bir günü kadar yürüdüm, hem de fazlasıyla."
+  },
+  "more_multiple": {
+   "you": "{n} postacı turundan fazla yürüdün.",
+   "me": "{n} postacı turundan fazla yürüdüm."
+  },
+  "detail": "ABD’de 2007’deki küçük bir adımsayar çalışmasından, adımlardan tahmin."
+ },
+ "midfielder_match": {
+  "exact": {
+   "you": "Bir orta saha oyuncusunun tam maçı kadar yol aldın.",
+   "me": "Bir orta saha oyuncusunun tam maçı kadar yol aldım."
+  },
+  "almost": {
+   "you": "Neredeyse bir orta saha oyuncusunun tam maçı kadar yol aldın.",
+   "me": "Neredeyse bir orta saha oyuncusunun tam maçı kadar yol aldım."
+  },
+  "multiple": {
+   "you": "Orta sahada {n} maç kadar yol aldın.",
+   "me": "Orta sahada {n} maç kadar yol aldım."
+  },
+  "almost_multiple": {
+   "you": "Neredeyse orta sahada {n} maç kadar yol aldın.",
+   "me": "Neredeyse orta sahada {n} maç kadar yol aldım."
+  },
+  "more": {
+   "you": "Bir orta saha oyuncusunun tam maçı kadar yol aldın, hem de fazlasıyla.",
+   "me": "Bir orta saha oyuncusunun tam maçı kadar yol aldım, hem de fazlasıyla."
+  },
+  "more_multiple": {
+   "you": "Orta sahada {n} maçtan fazla yol aldın.",
+   "me": "Orta sahada {n} maçtan fazla yol aldım."
+  },
+  "detail": "Bir profesyonel lig ortalaması. Stoperler yaklaşık 5,7 mil koştu."
+ },
+ "tennis_match": {
+  "exact": {
+   "you": "Bir erkek Grand Slam tenis maçında bir oyuncu kadar yol aldın.",
+   "me": "Bir erkek Grand Slam tenis maçında bir oyuncu kadar yol aldım."
+  },
+  "almost": {
+   "you": "Neredeyse bir erkek Grand Slam tenis maçında bir oyuncu kadar yol aldın.",
+   "me": "Neredeyse bir erkek Grand Slam tenis maçında bir oyuncu kadar yol aldım."
+  },
+  "multiple": {
+   "you": "{n} erkek Grand Slam tenis maçında bir oyuncu kadar yol aldın.",
+   "me": "{n} erkek Grand Slam tenis maçında bir oyuncu kadar yol aldım."
+  },
+  "almost_multiple": {
+   "you": "Neredeyse {n} erkek Grand Slam tenis maçında bir oyuncu kadar yol aldın.",
+   "me": "Neredeyse {n} erkek Grand Slam tenis maçında bir oyuncu kadar yol aldım."
+  },
+  "more": {
+   "you": "Bir erkek Grand Slam tenis maçında bir oyuncu kadar yol aldın, hem de fazlasıyla.",
+   "me": "Bir erkek Grand Slam tenis maçında bir oyuncu kadar yol aldım, hem de fazlasıyla."
+  },
+  "more_multiple": {
+   "you": "{n} erkek Grand Slam tenis maçından fazlasında bir oyuncu kadar yol aldın.",
+   "me": "{n} erkek Grand Slam tenis maçından fazlasında bir oyuncu kadar yol aldım."
+  },
+  "detail": "Erkeklerin ilk hafta maçlarında oyuncu başına. Kadın maçları daha kısa."
+ },
+ "loch_ness_length": {
+  "exact": {
+   "you": "Loch Ness’i bir uçtan bir uca katettin.",
+   "me": "Loch Ness’i bir uçtan bir uca katettim."
+  },
+  "almost": {
+   "you": "Neredeyse Loch Ness’i bir uçtan bir uca katettin.",
+   "me": "Neredeyse Loch Ness’i bir uçtan bir uca katettim."
+  },
+  "multiple": {
+   "you": "Loch Ness’i {n} kez bir uçtan bir uca katettin.",
+   "me": "Loch Ness’i {n} kez bir uçtan bir uca katettim."
+  },
+  "almost_multiple": {
+   "you": "Neredeyse Loch Ness’i {n} kez bir uçtan bir uca katettin.",
+   "me": "Neredeyse Loch Ness’i {n} kez bir uçtan bir uca katettim."
+  },
+  "more": {
+   "you": "Loch Ness’i bir uçtan bir uca katettin, hem de fazlasıyla.",
+   "me": "Loch Ness’i bir uçtan bir uca katettim, hem de fazlasıyla."
+  },
+  "more_multiple": {
+   "you": "Loch Ness’i {n} kezden fazla bir uçtan bir uca katettin.",
+   "me": "Loch Ness’i {n} kezden fazla bir uçtan bir uca katettim."
+  },
+  "detail": "Uçtan uca yaklaşık 22,4 mil."
+ },
+ "channel_width": {
+  "exact": {
+   "you": "İngiltere’den Fransa’ya olan mesafeyi katettin.",
+   "me": "İngiltere’den Fransa’ya olan mesafeyi katettim."
+  },
+  "almost": {
+   "you": "Neredeyse İngiltere’den Fransa’ya olan mesafeyi katettin.",
+   "me": "Neredeyse İngiltere’den Fransa’ya olan mesafeyi katettim."
+  },
+  "multiple": {
+   "you": "Manş Denizi’nin genişliğini {n} kez katettin.",
+   "me": "Manş Denizi’nin genişliğini {n} kez katettim."
+  },
+  "almost_multiple": {
+   "you": "Neredeyse Manş Denizi’nin genişliğini {n} kez katettin.",
+   "me": "Neredeyse Manş Denizi’nin genişliğini {n} kez katettim."
+  },
+  "more": {
+   "you": "İngiltere’den Fransa’ya olan mesafeyi katettin, hem de fazlasıyla.",
+   "me": "İngiltere’den Fransa’ya olan mesafeyi katettim, hem de fazlasıyla."
+  },
+  "more_multiple": {
+   "you": "Manş Denizi’nin genişliğini {n} kezden fazla katettin.",
+   "me": "Manş Denizi’nin genişliğini {n} kezden fazla katettim."
+  },
+  "detail": "En dar yerinde."
+ },
+ "a380_height": {
+  "exact": {
+   "you": "En büyük yolcu uçağının tekerlekten kuyruk ucuna yüksekliğine tırmandın.",
+   "me": "En büyük yolcu uçağının tekerlekten kuyruk ucuna yüksekliğine tırmandım."
+  },
+  "almost": {
+   "you": "Neredeyse en büyük yolcu uçağının tekerlekten kuyruk ucuna yüksekliğine tırmandın.",
+   "me": "Neredeyse en büyük yolcu uçağının tekerlekten kuyruk ucuna yüksekliğine tırmandım."
+  },
+  "multiple": {
+   "you": "En büyük yolcu uçağının yüksekliğine {n} kez tırmandın.",
+   "me": "En büyük yolcu uçağının yüksekliğine {n} kez tırmandım."
+  },
+  "almost_multiple": {
+   "you": "Neredeyse en büyük yolcu uçağının yüksekliğine {n} kez tırmandın.",
+   "me": "Neredeyse en büyük yolcu uçağının yüksekliğine {n} kez tırmandım."
+  },
+  "more": {
+   "you": "En büyük yolcu uçağının tekerlekten kuyruk ucuna yüksekliğine tırmandın, hem de fazlasıyla.",
+   "me": "En büyük yolcu uçağının tekerlekten kuyruk ucuna yüksekliğine tırmandım, hem de fazlasıyla."
+  },
+  "more_multiple": {
+   "you": "En büyük yolcu uçağının yüksekliğine {n} kezden fazla tırmandın.",
+   "me": "En büyük yolcu uçağının yüksekliğine {n} kezden fazla tırmandım."
+  },
+  "detail": "Yerden dikey kuyruk yüzgecinin tepesine."
+ },
+ "panama_lift": {
+  "exact": {
+   "you": "Panama Kanalı’nda gemilerin çıktığı yüksekliğe tırmandın.",
+   "me": "Panama Kanalı’nda gemilerin çıktığı yüksekliğe tırmandım."
+  },
+  "almost": {
+   "you": "Neredeyse Panama Kanalı’nda gemilerin çıktığı yüksekliğe tırmandın.",
+   "me": "Neredeyse Panama Kanalı’nda gemilerin çıktığı yüksekliğe tırmandım."
+  },
+  "multiple": {
+   "you": "Panama Kanalı’nın tırmanışını {n} kez yaptın.",
+   "me": "Panama Kanalı’nın tırmanışını {n} kez yaptım."
+  },
+  "almost_multiple": {
+   "you": "Neredeyse Panama Kanalı’nın tırmanışını {n} kez yaptın.",
+   "me": "Neredeyse Panama Kanalı’nın tırmanışını {n} kez yaptım."
+  },
+  "more": {
+   "you": "Panama Kanalı’nda gemilerin çıktığı yüksekliğe tırmandın, hem de fazlasıyla.",
+   "me": "Panama Kanalı’nda gemilerin çıktığı yüksekliğe tırmandım, hem de fazlasıyla."
+  },
+  "more_multiple": {
+   "you": "Panama Kanalı’nın tırmanışını {n} kezden fazla yaptın.",
+   "me": "Panama Kanalı’nın tırmanışını {n} kezden fazla yaptım."
+  },
+  "detail": "Gölün olağan seviyesi. Yağmurla değişir."
+ },
+ "horseshoe_falls": {
+  "exact": {
+   "you": "Niagara’daki At Nalı Şelalesi’nin yüksekliğine tırmandın.",
+   "me": "Niagara’daki At Nalı Şelalesi’nin yüksekliğine tırmandım."
+  },
+  "almost": {
+   "you": "Neredeyse Niagara’daki At Nalı Şelalesi’nin yüksekliğine tırmandın.",
+   "me": "Neredeyse Niagara’daki At Nalı Şelalesi’nin yüksekliğine tırmandım."
+  },
+  "multiple": {
+   "you": "Niagara’daki At Nalı Şelalesi’nin yüksekliğine {n} kez tırmandın.",
+   "me": "Niagara’daki At Nalı Şelalesi’nin yüksekliğine {n} kez tırmandım."
+  },
+  "almost_multiple": {
+   "you": "Neredeyse Niagara’daki At Nalı Şelalesi’nin yüksekliğine {n} kez tırmandın.",
+   "me": "Neredeyse Niagara’daki At Nalı Şelalesi’nin yüksekliğine {n} kez tırmandım."
+  },
+  "more": {
+   "you": "Niagara’daki At Nalı Şelalesi’nin yüksekliğine tırmandın, hem de fazlasıyla.",
+   "me": "Niagara’daki At Nalı Şelalesi’nin yüksekliğine tırmandım, hem de fazlasıyla."
+  },
+  "more_multiple": {
+   "you": "Niagara’daki At Nalı Şelalesi’nin yüksekliğine {n} kezden fazla tırmandın.",
+   "me": "Niagara’daki At Nalı Şelalesi’nin yüksekliğine {n} kezden fazla tırmandım."
+  },
+  "about": {
+   "you": "Yaklaşık Niagara’daki At Nalı Şelalesi’nin yüksekliğine tırmandın.",
+   "me": "Yaklaşık Niagara’daki At Nalı Şelalesi’nin yüksekliğine tırmandım."
+  },
+  "detail": "At Nalı Şelalesi. Niagara’nın diğer şelaleleri daha alçak."
+ },
+ "great_blue_hole": {
+  "exact": {
+   "you": "Büyük Mavi Delik’in derinliğine tırmandın.",
+   "me": "Büyük Mavi Delik’in derinliğine tırmandım."
+  },
+  "almost": {
+   "you": "Neredeyse Büyük Mavi Delik’in derinliğine tırmandın.",
+   "me": "Neredeyse Büyük Mavi Delik’in derinliğine tırmandım."
+  },
+  "multiple": {
+   "you": "Büyük Mavi Delik’in derinliğine {n} kez tırmandın.",
+   "me": "Büyük Mavi Delik’in derinliğine {n} kez tırmandım."
+  },
+  "almost_multiple": {
+   "you": "Neredeyse Büyük Mavi Delik’in derinliğine {n} kez tırmandın.",
+   "me": "Neredeyse Büyük Mavi Delik’in derinliğine {n} kez tırmandım."
+  },
+  "more": {
+   "you": "Büyük Mavi Delik’in derinliğine tırmandın, hem de fazlasıyla.",
+   "me": "Büyük Mavi Delik’in derinliğine tırmandım, hem de fazlasıyla."
+  },
+  "more_multiple": {
+   "you": "Büyük Mavi Delik’in derinliğine {n} kezden fazla tırmandın.",
+   "me": "Büyük Mavi Delik’in derinliğine {n} kezden fazla tırmandım."
+  },
+  "detail": "Derinliği burada yükseklik olarak sayıldı."
+ }
+}

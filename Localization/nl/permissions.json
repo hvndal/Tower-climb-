@@ -1,0 +1,8 @@
+{
+ "CFBundleDisplayName": "Factum",
+ "NSHealthShareUsageDescription": "Factum leest je stappen, afstand en beklommen trappen om te laten zien waar je dag op uitkomt. Je gezondheidsgegevens blijven op je apparaat.",
+ "NSHealthUpdateUsageDescription": "Factum bewaart je runs en wandelingen, met de route, in Gezondheid.",
+ "NSLocationWhenInUseUsageDescription": "Factum gebruikt je locatie alleen tijdens een run of wandeling die je start, om de afstand te meten en je route te tekenen.",
+ "NSMotionUsageDescription": "Factum telt je stappen om de afstand te schatten als er geen gps is.",
+ "NSPhotoLibraryAddUsageDescription": "Factum bewaart een afbeelding in je fotobibliotheek als je op Bewaar tikt."
+}

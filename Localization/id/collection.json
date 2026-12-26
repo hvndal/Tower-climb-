@@ -1,0 +1,20 @@
+{
+ "collection.empty": "Pencapaianmu akan terkumpul di sini.",
+ "collection.filter": "Saring",
+ "collection.filter.all": "Semua",
+ "collection.settings": "Pengaturan",
+ "collection.kind.transport": "Transportasi",
+ "collection.kind.food": "Makanan",
+ "collection.kind.science": "Sains",
+ "collection.kind.deep": "Laut dalam",
+ "collection.kind.odd": "Unik",
+ "collection.date.week": "Minggu %@",
+ "collection.date.run": "Saat lari, %@",
+ "collection.older.note": "Yang lama tersimpan di iPhone-mu. Factum Pro menampilkan semuanya.",
+ "collection.older.button": "Lihat Factum Pro",
+ "collection.truth.recorded": "Fakta tercatat",
+ "collection.truth.disputed": "Diperdebatkan",
+ "collection.truth.legend": "Legenda",
+ "collection.detail.source": "Sumber: %@",
+ "collection.detail.run": "Dilewati saat menempuh %@."
+}

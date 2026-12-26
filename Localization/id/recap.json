@@ -1,0 +1,233 @@
+{
+ "recap.a11y.close": "Tutup",
+ "recap.a11y.next": "Kartu berikutnya",
+ "recap.a11y.previous": "Kartu sebelumnya",
+ "recap.a11y.position": "Kartu %1$lld dari %2$lld",
+ "recap.bridge.1": "Sebagai pembanding",
+ "recap.bridge.2": "Biar lebih terbayang",
+ "recap.bridge.3": "Dengan kata lain",
+ "recap.bridge.4": "Sebagai gambaran",
+ "recap.bridge.5": "Atau, gampangnya",
+ "recap.bridge.6": "Berdampingan",
+ "recap.header.hours": "Harimu ala Koloseum",
+ "recap.header.twist": "Lalu",
+ "recap.header.best": "Hari demi hari",
+ "recap.header.climb": "Lurus ke atas",
+ "recap.header.type": "Tipemu",
+ "recap.header.odd": "Tak ditanya, tapi",
+ "recap.header.ride": "Di atas sepeda",
+ "recap.header.swim": "Di dalam air",
+ "recap.opener.day.today.named.1": "%1$@,\nkamu bergerak %2$@ hari ini.",
+ "recap.opener.day.today.named.2": "%1$@,\nharimu mencapai %2$@.",
+ "recap.opener.day.today.named.3": "%1$@,\nhari ini terkumpul %2$@.",
+ "recap.opener.day.today.named.4": "Total hari ini, %1$@:\n%2$@.",
+ "recap.opener.day.today.named.5": "%2$@ hari ini.\nSemuanya milikmu, %1$@.",
+ "recap.opener.day.today.named.6": "%1$@,\nkamu menempuh %2$@ hari ini.",
+ "recap.opener.day.today.named.7": "%1$@,\nkamu meninggalkan %2$@ di belakang hari ini.",
+ "recap.opener.day.today.named.8": "%2$@.\nItu harimu, %1$@.",
+ "recap.opener.day.today.anon.1": "Kamu bergerak\n%@ hari ini.",
+ "recap.opener.day.today.anon.2": "Harimu mencapai\n%@.",
+ "recap.opener.day.today.anon.3": "Hari ini terkumpul\n%@.",
+ "recap.opener.day.today.anon.4": "Total hari ini:\n%@.",
+ "recap.opener.day.today.anon.5": "%@ hari ini.\nSemuanya milikmu.",
+ "recap.opener.day.today.anon.6": "Kamu menempuh\n%@ hari ini.",
+ "recap.opener.day.today.anon.7": "Kamu meninggalkan\n%@ di belakang hari ini.",
+ "recap.opener.day.today.anon.8": "%@.\nItu harimu.",
+ "recap.opener.day.sofar.named.1": "%1$@,\nsejauh ini hari ini kamu bergerak %2$@.",
+ "recap.opener.day.sofar.anon.1": "Sejauh ini hari ini kamu bergerak\n%@.",
+ "recap.opener.day.sofar.named.2": "%1$@,\nsejauh ini hari ini: %2$@.",
+ "recap.opener.day.sofar.anon.2": "Sejauh ini hari ini:\n%@.",
+ "recap.opener.day.yesterday.named.1": "%1$@,\nkamu bergerak %2$@ kemarin.",
+ "recap.opener.day.yesterday.anon.1": "Kamu bergerak\n%@ kemarin.",
+ "recap.opener.day.yesterday.named.2": "%1$@,\nkemarin mencapai %2$@.",
+ "recap.opener.day.yesterday.anon.2": "Kemarin mencapai\n%@.",
+ "recap.opener.day.earlier.named.1": "%1$@,\nkamu bergerak %2$@ pada %3$@.",
+ "recap.opener.day.earlier.anon.1": "Kamu bergerak %1$@\npada %2$@.",
+ "recap.opener.week.done.named.1": "%1$@, minggumu %2$@",
+ "recap.opener.week.done.anon.1": "Minggumu %@",
+ "recap.opener.week.done.named.2": "%1$@,\nminggu itu mencapai %2$@.",
+ "recap.opener.week.done.anon.2": "Minggu itu mencapai\n%@.",
+ "recap.opener.week.sofar.named.1": "%1$@, minggumu sejauh ini: %2$@",
+ "recap.opener.week.sofar.anon.1": "Minggumu sejauh ini:\n%@",
+ "recap.opener.month.done.named.1": "%1$@, bulanmu %2$@",
+ "recap.opener.month.done.anon.1": "Bulanmu\n%@",
+ "recap.opener.month.sofar.named.1": "%1$@, bulanmu sejauh ini: %2$@",
+ "recap.opener.month.sofar.anon.1": "Bulanmu sejauh ini:\n%@",
+ "recap.opener.week.first": {
+  "plural": {
+   "other": "%2$@ hari pertamamu:\n%3$@ berjalan kaki."
+  }
+ },
+ "recap.opener.week.first.wheels": {
+  "plural": {
+   "other": "%2$@ hari pertamamu:\n%3$@."
+  }
+ },
+ "recap.number.both": {
+  "plural": {
+   "other": "Berjalan kaki. %2$@ langkah dan %3$@ lantai tangga."
+  }
+ },
+ "recap.number.steps": {
+  "plural": {
+   "other": "Berjalan kaki. %2$@ langkah."
+  }
+ },
+ "recap.number.flights": {
+  "plural": {
+   "other": "Berjalan kaki. %2$@ lantai tangga."
+  }
+ },
+ "recap.number.foot": "Berjalan kaki.",
+ "recap.number.pushes": {
+  "plural": {
+   "other": "%2$@ dorongan."
+  }
+ },
+ "recap.number.wheels": "Jarak kursi roda.",
+ "recap.number.week.both": {
+  "plural": {
+   "other": "Berjalan kaki. %2$@ langkah dan %3$@ lantai, dalam tujuh hari."
+  }
+ },
+ "recap.number.week.steps": {
+  "plural": {
+   "other": "Berjalan kaki. %2$@ langkah, dalam tujuh hari."
+  }
+ },
+ "recap.number.week.pushes": {
+  "plural": {
+   "other": "%2$@ dorongan, dalam tujuh hari."
+  }
+ },
+ "recap.laps.almost": {
+  "plural": {
+   "other": "%2$@ putaran penuh, dan sudah jauh ke putaran berikutnya."
+  }
+ },
+ "recap.towards.percent": "%@ perjalanan ke sana.",
+ "recap.towards.start": "mulai",
+ "recap.as_of": "Angka per %@.",
+ "recap.mark.jets": "pesawat penumpang",
+ "recap.mark.balloons": "balon cuaca",
+ "recap.mark.space": "luar angkasa",
+ "recap.mark.whale": "selaman paus terdalam",
+ "recap.mark.ocean": "kedalaman laut rata-rata",
+ "recap.climb.about_height": "sekitar %@",
+ "recap.hour.headline": "Kamu paling semangat pukul %@.",
+ "recap.hour.lime": "pukul %@",
+ "recap.hour.detail": "%@ dalam satu jam.",
+ "recap.hour.almost": {
+  "plural": {
+   "other": "%2$@ dalam satu jam. Itu saja sudah hampir %3$@ putaran."
+  }
+ },
+ "recap.hour.times": {
+  "plural": {
+   "other": "%2$@ dalam satu jam. Itu saja sudah %3$@ putaran."
+  }
+ },
+ "recap.hour.more": {
+  "plural": {
+   "other": "%2$@ dalam satu jam. Itu saja lebih dari %3$@ putaran."
+  }
+ },
+ "recap.climb.detail": {
+  "plural": {
+   "other": "%2$@ lantai tangga, sekitar %3$@."
+  }
+ },
+ "recap.climb.topped.golden_gate_tower_height": "Kamu melampaui Golden Gate.",
+ "recap.climb.topped.golden_gate_tower_height.lime": "melampaui Golden Gate.",
+ "recap.climb.topped.golden_gate_tower_height.detail": {
+  "plural": {
+   "other": "%2$@ lantai, sekitar %3$@. Menaranya setinggi %4$@."
+  }
+ },
+ "recap.climb.topped.tokyo_tower_height": "Kamu melampaui Tokyo Tower.",
+ "recap.climb.topped.tokyo_tower_height.lime": "melampaui Tokyo Tower.",
+ "recap.climb.topped.tokyo_tower_height.detail": {
+  "plural": {
+   "other": "%2$@ lantai, sekitar %3$@. Menaranya setinggi %4$@."
+  }
+ },
+ "recap.twist.colosseum.about": "Kamu juga naik kira-kira setinggi puncaknya.",
+ "recap.twist.colosseum.about.lime": "kira-kira setinggi puncaknya.",
+ "recap.twist.colosseum.full": "Kamu juga naik setinggi puncaknya.",
+ "recap.twist.colosseum.full.lime": "setinggi puncaknya.",
+ "recap.best.one": "%@ jadi andalanmu.",
+ "recap.best.two": "%1$@ dan %2$@ jadi andalanmu.",
+ "recap.best.detail": "%1$@. %2$@ dari minggumu dalam satu hari.",
+ "recap.best.detail.two": "Masing-masing sekitar %@.",
+ "recap.type.lastLight.headline": "Kamu tipe senja.",
+ "recap.type.lastLight.lime": "tipe senja.",
+ "recap.type.lastLight.detail": "%@ jarakmu ditempuh setelah pukul 17.00. Hari mulai redup. Kamu tidak.",
+ "recap.type.firstLight.headline": "Kamu tipe fajar.",
+ "recap.type.firstLight.lime": "tipe fajar.",
+ "recap.type.firstLight.detail": "%@ jarakmu ditempuh sebelum pukul 10.00. Hari baru mulai. Kamu sudah bangun.",
+ "recap.type.lunchBreak.headline": "Kamu tipe jam istirahat.",
+ "recap.type.lunchBreak.lime": "tipe jam istirahat.",
+ "recap.type.lunchBreak.detail": "%@ jarakmu ditempuh antara pukul 11.00 dan 14.00.",
+ "recap.type.weekend.headline": "Kamu tipe akhir pekan.",
+ "recap.type.weekend.lime": "tipe akhir pekan.",
+ "recap.type.weekend.detail": "%@ jarakmu ditempuh pada akhir pekan.",
+ "recap.odd.elephant": "Kamu berjalan lebih jauh dari gajah.",
+ "recap.odd.elephant.lime": "lebih jauh dari gajah.",
+ "recap.odd.elephant.wheels": "Kamu melaju lebih jauh dari gajah.",
+ "recap.odd.elephant.wheels.lime": "lebih jauh dari gajah.",
+ "recap.odd.elephant.day": "Selisih %1$@. Gajah kebun binatang rata-rata %2$@ sehari.",
+ "recap.odd.elephant.week": "Selisih %1$@. Gajah kebun binatang rata-rata %2$@ seminggu.",
+ "recap.activity.ride": "Kamu bersepeda %@.",
+ "recap.activity.swim": "Kamu berenang %@.",
+ "recap.share.moved": "Aku bergerak %@.",
+ "recap.share.foot.today": "%@ jalan kaki hari ini",
+ "recap.share.foot.yesterday": "%@ jalan kaki kemarin",
+ "recap.share.foot.day": "%1$@ jalan kaki pada %2$@",
+ "recap.share.foot.month": "%@ jalan kaki bulan ini",
+ "recap.share.foot.past": "%@ jalan kaki",
+ "recap.share.wheels.today": "%@ hari ini",
+ "recap.share.wheels.yesterday": "%@ kemarin",
+ "recap.share.wheels.day": "%1$@ pada %2$@",
+ "recap.share.wheels.month": "%@ bulan ini",
+ "recap.share.wheels.past": "%@ dengan kursi roda",
+ "recap.share.total.foot": "jalan kaki",
+ "recap.share.total.distance": "jarak",
+ "recap.share.total.flights": {
+  "plural": {
+   "other": "lantai"
+  }
+ },
+ "recap.share.total.pushes": {
+  "plural": {
+   "other": "dorongan"
+  }
+ },
+ "recap.share.total.bestday": "hari terbaik",
+ "recap.share.mark.hide": "Sembunyikan tanda Factum",
+ "recap.share.mark.show": "Tampilkan tanda Factum",
+ "recap.name.title": "Kamu mau dipanggil apa?",
+ "recap.name.field": "Nama depan",
+ "recap.name.detail": "Nama depan saja. Tersimpan di perangkatmu sendiri.",
+ "recap.name.continue": "Lanjutkan",
+ "recap.name.skip": "Lewati",
+ "recap.confirm.title": "Besar sekali. Apakah %@ sudah benar?",
+ "recap.confirm.yes": "Ya, benar",
+ "recap.confirm.no": "Tidak benar",
+ "recap.updated": "Diperbarui",
+ "recap.lime.colosseum_lap": "Koloseum",
+ "recap.lime.colosseum_height": "Koloseum",
+ "recap.lime.golden_gate_length": "Jembatan Golden Gate",
+ "recap.lime.golden_gate_tower_height": "Jembatan Golden Gate",
+ "recap.lime.tokyo_tower_height": "Tokyo Tower",
+ "recap.lime.marathon": "maraton",
+ "recap.lime.zoo_elephant_day": "gajah kebun binatang",
+ "recap.lime.zoo_elephant_week": "gajah kebun binatang",
+ "recap.lime.jp_yamanote_loop": "Jalur Yamanote",
+ "recap.lime.han_river_swim": "Sungai Han",
+ "recap.lime.garden_snail_day": "hari jalan-jalan panjang",
+ "recap.lime.space_karman_line": "di luar angkasa",
+ "recap.lime.jet_cruise_altitude": "pesawat penumpang",
+ "recap.lime.deepest_whale_dive": "selaman paus terdalam",
+ "recap.lime.average_ocean_depth": "samudra rata-rata",
+ "recap.lime.challenger_deep": "titik terdalam"
+}

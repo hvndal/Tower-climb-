@@ -1,0 +1,9 @@
+{
+ "onboarding.welcome.headline": "Hoy has hecho algo grande.\nDescúbrelo.",
+ "onboarding.welcome.highlight": "Descúbrelo.",
+ "onboarding.welcome.connect": "Conectar con Salud",
+ "onboarding.welcome.notnow": "Ahora no",
+ "onboarding.connect.failed": "Salud no se ha abierto. Inténtalo de nuevo.",
+ "onboarding.notifications.body": "Una notificación al día como mucho, por la tarde, y solo si te has movido. Sin cifras en la pantalla bloqueada.",
+ "onboarding.continue": "Continuar"
+}

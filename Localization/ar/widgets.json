@@ -1,0 +1,27 @@
+{
+ "widget.today.name": "اليوم",
+ "widget.today.description": "ما يعادله يومك.",
+ "widget.today.empty": "افتح Factum لرؤية يومك.",
+ "widget.today.empty.short": "افتح Factum",
+ "widget.today.distance": "%@ اليوم",
+ "widget.today.under": "اليوم",
+ "widget.today.ready": "يومك جاهز.",
+ "widget.example": "يوم تجريبي",
+ "widget.locked": "هذه الأداة ضمن Factum Pro.",
+ "widget.locked.short": "Factum Pro",
+ "widget.live.run": "جري",
+ "widget.live.walk": "مشي",
+ "widget.live.paused": "متوقف مؤقتًا",
+ "widget.live.togo": "%1$@ إلى %2$@",
+ "widget.live.next": "التالي: %1$@، %2$@",
+ "widget.live.passed": {
+  "plural": {
+   "zero": "%lld إنجاز",
+   "one": "تجاوزت إنجازًا واحدًا",
+   "two": "تجاوزت إنجازين",
+   "few": "تجاوزت %lld إنجازات",
+   "many": "تجاوزت %lld إنجازًا",
+   "other": "تجاوزت %lld إنجاز"
+  }
+ }
+}

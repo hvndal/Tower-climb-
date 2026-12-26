@@ -1,0 +1,20 @@
+{
+ "collection.empty": "আপনার কীর্তিগুলো এখানে জমা হবে।",
+ "collection.filter": "ফিল্টার",
+ "collection.filter.all": "সব",
+ "collection.settings": "সেটিংস",
+ "collection.kind.transport": "যানবাহন",
+ "collection.kind.food": "খাবার",
+ "collection.kind.science": "বিজ্ঞান",
+ "collection.kind.deep": "গভীর সমুদ্র",
+ "collection.kind.odd": "মজার যত",
+ "collection.date.week": "%@-এর সপ্তাহ",
+ "collection.date.run": "দৌড়ে, %@",
+ "collection.older.note": "পুরোনোগুলো আপনার iPhone-এ রাখা আছে। Factum Pro সবগুলো দেখায়।",
+ "collection.older.button": "Factum Pro দেখুন",
+ "collection.truth.recorded": "নথিভুক্ত তথ্য",
+ "collection.truth.disputed": "বিতর্কিত: সূত্রে অমিল",
+ "collection.truth.legend": "কিংবদন্তি",
+ "collection.detail.source": "সূত্র: %@",
+ "collection.detail.run": "%@ দূরত্বের এক যাত্রায় পার করা।"
+}

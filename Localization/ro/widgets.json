@@ -1,0 +1,24 @@
+{
+ "widget.today.name": "Azi",
+ "widget.today.description": "La cât se adună ziua ta.",
+ "widget.today.empty": "Deschide Factum ca să-ți vezi ziua.",
+ "widget.today.empty.short": "Deschide Factum",
+ "widget.today.distance": "%@ azi",
+ "widget.today.under": "azi",
+ "widget.today.ready": "Ziua ta e gata.",
+ "widget.example": "Zi exemplu",
+ "widget.locked": "Acest widget vine cu Factum Pro.",
+ "widget.locked.short": "Factum Pro",
+ "widget.live.run": "Alergare",
+ "widget.live.walk": "Plimbare",
+ "widget.live.paused": "În pauză",
+ "widget.live.togo": "%1$@ până la %2$@",
+ "widget.live.next": "Urmează: %1$@, %2$@",
+ "widget.live.passed": {
+  "plural": {
+   "one": "%lld reper trecut",
+   "few": "%lld repere trecute",
+   "other": "%lld de repere trecute"
+  }
+ }
+}

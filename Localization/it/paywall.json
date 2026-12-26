@@ -1,0 +1,69 @@
+{
+ "paywall.headline": "Traguardi più grandi con Factum Pro.",
+ "paywall.feature.history": "Tutta la Collezione, non solo 30 giorni",
+ "paywall.feature.feats": "Il riepilogo del tuo mese",
+ "paywall.feature.target": "Scegli il traguardo verso cui correre",
+ "paywall.feature.spoken": "Conto alla rovescia vocale mentre corri",
+ "paywall.feature.watch": "App Apple Watch completa e complicazioni",
+ "paywall.feature.widgets": "Tutti i widget",
+ "paywall.feature.share": "Più stili per le immagini da condividere",
+ "paywall.free": "Oggi, La tua settimana, le corse dal vivo e gli ultimi 30 giorni restano gratis.",
+ "paywall.plan.monthly": "Mensile",
+ "paywall.plan.sixmonths": "6 mesi",
+ "paywall.plan.yearly": "Annuale",
+ "paywall.bestvalue": "Più conveniente",
+ "paywall.price.monthly": "%@ al mese",
+ "paywall.price.sixmonths": "%@ ogni 6 mesi",
+ "paywall.price.yearly": "%@ all’anno",
+ "paywall.permonth": "%@ al mese",
+ "paywall.saving": "%@ in meno del mensile",
+ "paywall.trial.days": {
+  "plural": {
+   "one": "%lld giorno gratis",
+   "other": "%lld giorni gratis"
+  }
+ },
+ "paywall.cta.trial": "Inizia la prova gratuita",
+ "paywall.cta.subscribe": "Abbonati",
+ "paywall.terms.monthly": "%@ al mese. Si rinnova ogni mese finché non annulli.",
+ "paywall.terms.sixmonths": "%@ ogni 6 mesi. Si rinnova finché non annulli.",
+ "paywall.terms.yearly": "%@ all’anno. Si rinnova ogni anno finché non annulli.",
+ "paywall.terms.monthly.trial": {
+  "plural": {
+   "one": "%1$lld giorno gratis, poi %2$@ al mese. Si rinnova ogni mese finché non annulli.",
+   "other": "%1$lld giorni gratis, poi %2$@ al mese. Si rinnova ogni mese finché non annulli."
+  }
+ },
+ "paywall.terms.sixmonths.trial": {
+  "plural": {
+   "one": "%1$lld giorno gratis, poi %2$@ ogni 6 mesi. Si rinnova finché non annulli.",
+   "other": "%1$lld giorni gratis, poi %2$@ ogni 6 mesi. Si rinnova finché non annulli."
+  }
+ },
+ "paywall.terms.yearly.trial": {
+  "plural": {
+   "one": "%1$lld giorno gratis, poi %2$@ all’anno. Si rinnova ogni anno finché non annulli.",
+   "other": "%1$lld giorni gratis, poi %2$@ all’anno. Si rinnova ogni anno finché non annulli."
+  }
+ },
+ "paywall.reminder": {
+  "plural": {
+   "one": "Ti avvisiamo %lld giorno prima della fine della prova.",
+   "other": "Ti avvisiamo %lld giorni prima della fine della prova."
+  }
+ },
+ "paywall.payment": "Pagamento con il tuo Apple Account. Annulla in Impostazioni almeno un giorno prima del rinnovo.",
+ "paywall.keep": "Se Pro termina, non viene cancellato nulla.",
+ "paywall.restore": "Ripristina acquisti",
+ "paywall.terms.link": "Termini di utilizzo",
+ "paywall.privacy.link": "Privacy",
+ "paywall.manage": "Gestisci abbonamento",
+ "paywall.active": "Hai Factum Pro.",
+ "paywall.unavailable": "L’App Store non risponde, quindi non ci sono prezzi da mostrare. Riprova quando sei online.",
+ "paywall.retry": "Riprova",
+ "paywall.pending": "In attesa di approvazione. Pro si attiva da sé appena viene approvato.",
+ "paywall.failed": "L’acquisto non è andato a buon fine. Riprova.",
+ "paywall.restore.done": "Factum Pro è di nuovo attivo.",
+ "paywall.restore.none": "Nessun abbonamento da ripristinare su questo Apple Account.",
+ "paywall.restore.failed": "Impossibile contattare l’App Store. Riprova più tardi."
+}

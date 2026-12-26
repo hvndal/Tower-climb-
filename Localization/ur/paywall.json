@@ -1,0 +1,69 @@
+{
+ "paywall.headline": "Factum Pro کے ساتھ بڑے کارنامے۔",
+ "paywall.feature.history": "پورا مجموعہ، صرف 30 دن نہیں",
+ "paywall.feature.feats": "آپ کے مہینے کا خلاصہ",
+ "paywall.feature.target": "چنیں کہ کس کارنامے کی طرف دوڑنا ہے",
+ "paywall.feature.spoken": "دوڑتے وقت بولتی الٹی گنتی",
+ "paywall.feature.watch": "مکمل Apple Watch ایپ اور کمپلیکیشنز",
+ "paywall.feature.widgets": "ہر ویجٹ",
+ "paywall.feature.share": "شیئر تصویروں کے مزید انداز",
+ "paywall.free": "آج، آپ کا ہفتہ، لائیو دوڑیں اور پچھلے 30 دن مفت رہتے ہیں۔",
+ "paywall.plan.monthly": "ماہانہ",
+ "paywall.plan.sixmonths": "6 ماہ",
+ "paywall.plan.yearly": "سالانہ",
+ "paywall.bestvalue": "بہترین قیمت",
+ "paywall.price.monthly": "%@ ماہانہ",
+ "paywall.price.sixmonths": "%@ ہر 6 ماہ",
+ "paywall.price.yearly": "%@ سالانہ",
+ "paywall.permonth": "%@ ماہانہ",
+ "paywall.saving": "ماہانہ سے %@ کم",
+ "paywall.trial.days": {
+  "plural": {
+   "one": "%lld دن مفت",
+   "other": "%lld دن مفت"
+  }
+ },
+ "paywall.cta.trial": "مفت آزمائش شروع کریں",
+ "paywall.cta.subscribe": "سبسکرائب کریں",
+ "paywall.terms.monthly": "%@ ماہانہ۔ منسوخ کرنے تک ہر ماہ تجدید ہوتی ہے۔",
+ "paywall.terms.sixmonths": "%@ ہر 6 ماہ۔ منسوخ کرنے تک تجدید ہوتی ہے۔",
+ "paywall.terms.yearly": "%@ سالانہ۔ منسوخ کرنے تک ہر سال تجدید ہوتی ہے۔",
+ "paywall.terms.monthly.trial": {
+  "plural": {
+   "one": "%1$lld دن مفت، پھر %2$@ ماہانہ۔ منسوخ کرنے تک ہر ماہ تجدید۔",
+   "other": "%1$lld دن مفت، پھر %2$@ ماہانہ۔ منسوخ کرنے تک ہر ماہ تجدید۔"
+  }
+ },
+ "paywall.terms.sixmonths.trial": {
+  "plural": {
+   "one": "%1$lld دن مفت، پھر %2$@ ہر 6 ماہ۔ منسوخ کرنے تک تجدید۔",
+   "other": "%1$lld دن مفت، پھر %2$@ ہر 6 ماہ۔ منسوخ کرنے تک تجدید۔"
+  }
+ },
+ "paywall.terms.yearly.trial": {
+  "plural": {
+   "one": "%1$lld دن مفت، پھر %2$@ سالانہ۔ منسوخ کرنے تک ہر سال تجدید۔",
+   "other": "%1$lld دن مفت، پھر %2$@ سالانہ۔ منسوخ کرنے تک ہر سال تجدید۔"
+  }
+ },
+ "paywall.reminder": {
+  "plural": {
+   "one": "آزمائش ختم ہونے سے %lld دن پہلے ہم آپ کو یاد دلاتے ہیں۔",
+   "other": "آزمائش ختم ہونے سے %lld دن پہلے ہم آپ کو یاد دلاتے ہیں۔"
+  }
+ },
+ "paywall.payment": "ادائیگی آپ کے Apple اکاؤنٹ سے ہوتی ہے۔ تجدید سے کم از کم ایک دن پہلے سیٹنگز میں منسوخ کریں۔",
+ "paywall.keep": "Pro ختم ہو تو بھی کچھ حذف نہیں ہوتا۔",
+ "paywall.restore": "خریداریاں بحال کریں",
+ "paywall.terms.link": "استعمال کی شرائط",
+ "paywall.privacy.link": "رازداری",
+ "paywall.manage": "سبسکرپشن منظم کریں",
+ "paywall.active": "آپ کے پاس Factum Pro ہے۔",
+ "paywall.unavailable": "App Store جواب نہیں دے رہا، اس لیے قیمتیں دکھانے کو نہیں۔ آن لائن ہو کر دوبارہ کوشش کریں۔",
+ "paywall.retry": "دوبارہ کوشش کریں",
+ "paywall.pending": "منظوری کا انتظار ہے۔ منظور ہوتے ہی Pro خود آن ہو جائے گا۔",
+ "paywall.failed": "خریداری مکمل نہیں ہوئی۔ دوبارہ کوشش کریں۔",
+ "paywall.restore.done": "Factum Pro واپس آ گیا۔",
+ "paywall.restore.none": "اس Apple اکاؤنٹ پر بحال کرنے کو کوئی سبسکرپشن نہیں۔",
+ "paywall.restore.failed": "App Store تک رسائی نہیں ہوئی۔ بعد میں دوبارہ کوشش کریں۔"
+}

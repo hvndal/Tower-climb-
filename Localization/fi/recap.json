@@ -1,0 +1,251 @@
+{
+  "recap.a11y.close": "Sulje",
+  "recap.a11y.next": "Seuraava kortti",
+  "recap.a11y.previous": "Edellinen kortti",
+  "recap.a11y.position": "Kortti %1$lld/%2$lld",
+  "recap.bridge.1": "Vertailun vuoksi",
+  "recap.bridge.2": "Havainnollistettuna",
+  "recap.bridge.3": "Toisin sanoen",
+  "recap.bridge.4": "Mittakaavaksi",
+  "recap.bridge.5": "Tai toisin ilmaistuna",
+  "recap.bridge.6": "Rinnakkain",
+  "recap.header.hours": "Päiväsi Colosseumina",
+  "recap.header.twist": "Ja sitten",
+  "recap.header.best": "Päivä kerrallaan",
+  "recap.header.climb": "Suoraan ylös",
+  "recap.header.type": "Tyyppisi",
+  "recap.header.odd": "Kukaan ei kysynyt, mutta",
+  "recap.header.ride": "Pyörän selässä",
+  "recap.header.swim": "Vedessä",
+  "recap.opener.day.today.named.1": "%1$@,\nliikuit tänään %2$@.",
+  "recap.opener.day.today.named.2": "%1$@,\npäiväsi saldo: %2$@.",
+  "recap.opener.day.today.named.3": "%1$@,\ntältä päivältä kertyi %2$@.",
+  "recap.opener.day.today.named.4": "Päivän summa, %1$@:\n%2$@.",
+  "recap.opener.day.today.named.5": "%2$@ tänään.\nKokonaan omaasi, %1$@.",
+  "recap.opener.day.today.named.6": "%1$@,\ntaitoit tänään %2$@.",
+  "recap.opener.day.today.named.7": "%1$@,\njätit tänään taaksesi %2$@.",
+  "recap.opener.day.today.named.8": "%2$@.\nSiinä päiväsi, %1$@.",
+  "recap.opener.day.today.anon.1": "Liikuit tänään\n%@.",
+  "recap.opener.day.today.anon.2": "Päiväsi saldo:\n%@.",
+  "recap.opener.day.today.anon.3": "Tältä päivältä kertyi\n%@.",
+  "recap.opener.day.today.anon.4": "Päivän summa:\n%@.",
+  "recap.opener.day.today.anon.5": "%@ tänään.\nKokonaan omaasi.",
+  "recap.opener.day.today.anon.6": "Taitoit tänään\n%@.",
+  "recap.opener.day.today.anon.7": "Jätit tänään taaksesi\n%@.",
+  "recap.opener.day.today.anon.8": "%@.\nSiinä päiväsi.",
+  "recap.opener.day.sofar.named.1": "%1$@,\nolet liikkunut tänään jo %2$@.",
+  "recap.opener.day.sofar.anon.1": "Olet liikkunut tänään jo\n%@.",
+  "recap.opener.day.sofar.named.2": "%1$@,\ntähän mennessä tänään: %2$@.",
+  "recap.opener.day.sofar.anon.2": "Tähän mennessä tänään:\n%@.",
+  "recap.opener.day.yesterday.named.1": "%1$@,\nliikuit eilen %2$@.",
+  "recap.opener.day.yesterday.anon.1": "Liikuit eilen\n%@.",
+  "recap.opener.day.yesterday.named.2": "%1$@,\neilisen saldo: %2$@.",
+  "recap.opener.day.yesterday.anon.2": "Eilisen saldo:\n%@.",
+  "recap.opener.day.earlier.named.1": "%1$@,\n%3$@: liikuit %2$@.",
+  "recap.opener.day.earlier.anon.1": "Liikuit %1$@,\npäivä: %2$@.",
+  "recap.opener.week.done.named.1": "%1$@, viikkosi oli %2$@",
+  "recap.opener.week.done.anon.1": "Viikkosi oli %@",
+  "recap.opener.week.done.named.2": "%1$@,\nsen viikon saldo: %2$@.",
+  "recap.opener.week.done.anon.2": "Sen viikon saldo:\n%@.",
+  "recap.opener.week.sofar.named.1": "%1$@, viikkosi tähän asti: %2$@",
+  "recap.opener.week.sofar.anon.1": "Viikkosi tähän asti:\n%@",
+  "recap.opener.month.done.named.1": "%1$@, kuukautesi oli %2$@",
+  "recap.opener.month.done.anon.1": "Kuukautesi oli\n%@",
+  "recap.opener.month.sofar.named.1": "%1$@, kuukautesi tähän asti: %2$@",
+  "recap.opener.month.sofar.anon.1": "Kuukautesi tähän asti:\n%@",
+  "recap.opener.week.first": {
+    "plural": {
+      "one": "Ensimmäinen %2$@ päiväsi:\n%3$@ jalan.",
+      "other": "Ensimmäiset %2$@ päivääsi:\n%3$@ jalan."
+    }
+  },
+  "recap.opener.week.first.wheels": {
+    "plural": {
+      "one": "Ensimmäinen %2$@ päiväsi:\n%3$@.",
+      "other": "Ensimmäiset %2$@ päivääsi:\n%3$@."
+    }
+  },
+  "recap.number.both": {
+    "plural": {
+      "one": "Jalan. Askelia %2$@ ja kerroksia %3$@.",
+      "other": "Jalan. Askelia %2$@ ja kerroksia %3$@."
+    }
+  },
+  "recap.number.steps": {
+    "plural": {
+      "one": "Jalan. %2$@ askel.",
+      "other": "Jalan. %2$@ askelta."
+    }
+  },
+  "recap.number.flights": {
+    "plural": {
+      "one": "Jalan. %2$@ kerros portaita.",
+      "other": "Jalan. %2$@ kerrosta portaita."
+    }
+  },
+  "recap.number.foot": "Jalan.",
+  "recap.number.pushes": {
+    "plural": {
+      "one": "%2$@ työntö.",
+      "other": "%2$@ työntöä."
+    }
+  },
+  "recap.number.wheels": "Pyörätuolilla kuljettu matka.",
+  "recap.number.week.both": {
+    "plural": {
+      "one": "Jalan. Askelia %2$@ ja kerroksia %3$@ seitsemässä päivässä.",
+      "other": "Jalan. Askelia %2$@ ja kerroksia %3$@ seitsemässä päivässä."
+    }
+  },
+  "recap.number.week.steps": {
+    "plural": {
+      "one": "Jalan. %2$@ askel seitsemässä päivässä.",
+      "other": "Jalan. %2$@ askelta seitsemässä päivässä."
+    }
+  },
+  "recap.number.week.pushes": {
+    "plural": {
+      "one": "%2$@ työntö seitsemässä päivässä.",
+      "other": "%2$@ työntöä seitsemässä päivässä."
+    }
+  },
+  "recap.laps.almost": {
+    "plural": {
+      "one": "%2$@ täysi kierros ja hyvän matkaa seuraavaa.",
+      "other": "%2$@ täyttä kierrosta ja hyvän matkaa seuraavaa."
+    }
+  },
+  "recap.towards.percent": "%@ matkasta kasassa.",
+  "recap.towards.start": "lähtö",
+  "recap.as_of": "Luvut: %@.",
+  "recap.mark.jets": "matkustajakoneet",
+  "recap.mark.balloons": "sääpallot",
+  "recap.mark.space": "avaruus",
+  "recap.mark.whale": "syvin valaan sukellus",
+  "recap.mark.ocean": "valtameren keskisyvyys",
+  "recap.climb.about_height": "noin %@",
+  "recap.hour.headline": "Olit elementissäsi klo %@.",
+  "recap.hour.lime": "klo %@",
+  "recap.hour.detail": "%@ yhdessä tunnissa.",
+  "recap.hour.almost": {
+    "plural": {
+      "one": "%2$@ tunnissa. Yksinään melkein %3$@ kierros.",
+      "other": "%2$@ tunnissa. Yksinään melkein %3$@ kierrosta."
+    }
+  },
+  "recap.hour.times": {
+    "plural": {
+      "one": "%2$@ tunnissa. Yksinään %3$@ kierros.",
+      "other": "%2$@ tunnissa. Yksinään %3$@ kierrosta."
+    }
+  },
+  "recap.hour.more": {
+    "plural": {
+      "one": "%2$@ tunnissa. Yksinään yli %3$@ kierros.",
+      "other": "%2$@ tunnissa. Yksinään yli %3$@ kierrosta."
+    }
+  },
+  "recap.climb.detail": {
+    "plural": {
+      "one": "%2$@ kerros portaita, noin %3$@.",
+      "other": "%2$@ kerrosta portaita, noin %3$@."
+    }
+  },
+  "recap.climb.topped.golden_gate_tower_height": "Ylitit Golden Gaten huiput.",
+  "recap.climb.topped.golden_gate_tower_height.lime": "Golden Gaten huiput.",
+  "recap.climb.topped.golden_gate_tower_height.detail": {
+    "plural": {
+      "one": "%2$@ kerros, noin %3$@. Sen tornien korkeus on %4$@.",
+      "other": "%2$@ kerrosta, noin %3$@. Sen tornien korkeus on %4$@."
+    }
+  },
+  "recap.climb.topped.tokyo_tower_height": "Ylitit Tokion tornin huipun.",
+  "recap.climb.topped.tokyo_tower_height.lime": "Tokion tornin huipun.",
+  "recap.climb.topped.tokyo_tower_height.detail": {
+    "plural": {
+      "one": "%2$@ kerros, noin %3$@. Tornin korkeus on %4$@.",
+      "other": "%2$@ kerrosta, noin %3$@. Tornin korkeus on %4$@."
+    }
+  },
+  "recap.twist.colosseum.about": "Kipusit myös suunnilleen sen korkeuden.",
+  "recap.twist.colosseum.about.lime": "suunnilleen sen korkeuden.",
+  "recap.twist.colosseum.full": "Kipusit myös sen koko korkeuden.",
+  "recap.twist.colosseum.full.lime": "sen koko korkeuden.",
+  "recap.best.one": "%@ teki raskaimman työn.",
+  "recap.best.two": "%1$@ ja %2$@ tekivät raskaimman työn.",
+  "recap.best.detail": "%1$@. %2$@ viikostasi yhdessä päivässä.",
+  "recap.best.detail.two": "Noin %@ kumpikin.",
+  "recap.type.lastLight.headline": "Olet iltavalon liikkuja.",
+  "recap.type.lastLight.lime": "iltavalon liikkuja.",
+  "recap.type.lastLight.detail": "%@ matkastasi kertyi klo 17 jälkeen. Päivä hiipui. Sinä et.",
+  "recap.type.firstLight.headline": "Olet aamuvalon liikkuja.",
+  "recap.type.firstLight.lime": "aamuvalon liikkuja.",
+  "recap.type.firstLight.detail": "%@ matkastasi kertyi ennen klo 10:tä. Päivä vasta sarasti. Sinä olit jo jalkeilla.",
+  "recap.type.lunchBreak.headline": "Olet lounastauon liikkuja.",
+  "recap.type.lunchBreak.lime": "lounastauon liikkuja.",
+  "recap.type.lunchBreak.detail": "%@ matkastasi kertyi kello 11:n ja 14:n välillä.",
+  "recap.type.weekend.headline": "Olet viikonlopun liikkuja.",
+  "recap.type.weekend.lime": "viikonlopun liikkuja.",
+  "recap.type.weekend.detail": "%@ matkastasi kertyi viikonloppuna.",
+  "recap.odd.elephant": "Kävelit norsua pidemmälle.",
+  "recap.odd.elephant.lime": "norsua pidemmälle.",
+  "recap.odd.elephant.wheels": "Kuljit norsua pidemmälle.",
+  "recap.odd.elephant.wheels.lime": "norsua pidemmälle.",
+  "recap.odd.elephant.day": "Ero: %1$@. Eläintarhan norsu kulkee keskimäärin %2$@ päivässä.",
+  "recap.odd.elephant.week": "Ero: %1$@. Eläintarhan norsu kulkee keskimäärin %2$@ viikossa.",
+  "recap.activity.ride": "Poljit %@.",
+  "recap.activity.swim": "Uit %@.",
+  "recap.share.moved": "Liikuin %@.",
+  "recap.share.foot.today": "%@ jalan tänään",
+  "recap.share.foot.yesterday": "%@ jalan eilen",
+  "recap.share.foot.day": "%1$@ jalan, %2$@",
+  "recap.share.foot.month": "%@ jalan tässä kuussa",
+  "recap.share.foot.past": "%@ jalan",
+  "recap.share.wheels.today": "%@ tänään",
+  "recap.share.wheels.yesterday": "%@ eilen",
+  "recap.share.wheels.day": "%1$@, %2$@",
+  "recap.share.wheels.month": "%@ tässä kuussa",
+  "recap.share.wheels.past": "%@ pyörätuolilla",
+  "recap.share.total.foot": "jalan",
+  "recap.share.total.distance": "matka",
+  "recap.share.total.flights": {
+    "plural": {
+      "one": "kerros",
+      "other": "kerrosta"
+    }
+  },
+  "recap.share.total.pushes": {
+    "plural": {
+      "one": "työntö",
+      "other": "työntöä"
+    }
+  },
+  "recap.share.total.bestday": "paras päivä",
+  "recap.share.mark.hide": "Piilota Factum-merkki",
+  "recap.share.mark.show": "Näytä Factum-merkki",
+  "recap.name.title": "Millä nimellä kutsumme sinua?",
+  "recap.name.field": "Etunimi",
+  "recap.name.detail": "Vain etunimi. Se pysyy omissa laitteissasi.",
+  "recap.name.continue": "Jatka",
+  "recap.name.skip": "Ohita",
+  "recap.confirm.title": "Iso lukema. Onko %@ oikein?",
+  "recap.confirm.yes": "Kyllä, se on oikein",
+  "recap.confirm.no": "Ei ole oikein",
+  "recap.updated": "Päivitetty",
+  "recap.lime.colosseum_lap": "Colosseum",
+  "recap.lime.colosseum_height": "Colosseum",
+  "recap.lime.golden_gate_length": "Golden Gate -sillan",
+  "recap.lime.golden_gate_tower_height": "Golden Gate -sillan",
+  "recap.lime.tokyo_tower_height": "Tokion tornin",
+  "recap.lime.marathon": "maraton",
+  "recap.lime.zoo_elephant_day": "eläintarhanorsu",
+  "recap.lime.zoo_elephant_week": "eläintarhanorsu",
+  "recap.lime.jp_yamanote_loop": "Yamanote-linjan",
+  "recap.lime.han_river_swim": "Han-joen",
+  "recap.lime.garden_snail_day": "suurta retkipäivää",
+  "recap.lime.space_karman_line": "avaruudessa",
+  "recap.lime.jet_cruise_altitude": "matkustajakoneiden",
+  "recap.lime.deepest_whale_dive": "yhtä syvällä kuin",
+  "recap.lime.average_ocean_depth": "keskimääräisen valtameren",
+  "recap.lime.challenger_deep": "syvimm"
+}

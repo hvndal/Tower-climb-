@@ -1,0 +1,69 @@
+{
+ "paywall.headline": "Factum Pro-வுடன் பெரிய சாதனைகள்.",
+ "paywall.feature.history": "30 நாள் மட்டுமல்ல, முழுத் தொகுப்பும்",
+ "paywall.feature.feats": "உங்கள் மாதத்தின் தொகுப்புரை",
+ "paywall.feature.target": "நீங்கள் ஓடிச் சேர விரும்பும் சாதனையைத் தேருங்கள்",
+ "paywall.feature.spoken": "ஓடும்போது குரல் தூர அறிவிப்புகள்",
+ "paywall.feature.watch": "முழு Apple Watch ஆப்பும் complications-உம்",
+ "paywall.feature.widgets": "அனைத்து விட்ஜெட்டுகளும்",
+ "paywall.feature.share": "பகிரும் படங்களுக்குக் கூடுதல் பாணிகள்",
+ "paywall.free": "இன்று, உங்கள் வாரம், நேரலை ஓட்டம், கடைசி 30 நாட்கள் எப்போதும் இலவசம்.",
+ "paywall.plan.monthly": "மாதம்தோறும்",
+ "paywall.plan.sixmonths": "6 மாதம்",
+ "paywall.plan.yearly": "ஆண்டுதோறும்",
+ "paywall.bestvalue": "சிறந்த மதிப்பு",
+ "paywall.price.monthly": "மாதம் %@",
+ "paywall.price.sixmonths": "6 மாதத்துக்கு %@",
+ "paywall.price.yearly": "ஆண்டுக்கு %@",
+ "paywall.permonth": "மாதம் %@",
+ "paywall.saving": "மாதத் திட்டத்தைவிட %@ குறைவு",
+ "paywall.trial.days": {
+  "plural": {
+   "one": "%lld நாள் இலவசம்",
+   "other": "%lld நாட்கள் இலவசம்"
+  }
+ },
+ "paywall.cta.trial": "இலவசச் சோதனையைத் தொடங்கு",
+ "paywall.cta.subscribe": "சந்தா சேர்",
+ "paywall.terms.monthly": "மாதம் %@. ரத்து செய்யும் வரை மாதம்தோறும் புதுப்பிக்கப்படும்.",
+ "paywall.terms.sixmonths": "6 மாதத்துக்கு %@. ரத்து செய்யும் வரை புதுப்பிக்கப்படும்.",
+ "paywall.terms.yearly": "ஆண்டுக்கு %@. ரத்து செய்யும் வரை ஆண்டுதோறும் புதுப்பிக்கப்படும்.",
+ "paywall.terms.monthly.trial": {
+  "plural": {
+   "one": "%1$lld நாள் இலவசம், பிறகு மாதம் %2$@. ரத்து செய்யும் வரை மாதம்தோறும் புதுப்பிக்கப்படும்.",
+   "other": "%1$lld நாட்கள் இலவசம், பிறகு மாதம் %2$@. ரத்து செய்யும் வரை மாதம்தோறும் புதுப்பிக்கப்படும்."
+  }
+ },
+ "paywall.terms.sixmonths.trial": {
+  "plural": {
+   "one": "%1$lld நாள் இலவசம், பிறகு 6 மாதத்துக்கு %2$@. ரத்து செய்யும் வரை புதுப்பிக்கப்படும்.",
+   "other": "%1$lld நாட்கள் இலவசம், பிறகு 6 மாதத்துக்கு %2$@. ரத்து செய்யும் வரை புதுப்பிக்கப்படும்."
+  }
+ },
+ "paywall.terms.yearly.trial": {
+  "plural": {
+   "one": "%1$lld நாள் இலவசம், பிறகு ஆண்டுக்கு %2$@. ரத்து செய்யும் வரை ஆண்டுதோறும் புதுப்பிக்கப்படும்.",
+   "other": "%1$lld நாட்கள் இலவசம், பிறகு ஆண்டுக்கு %2$@. ரத்து செய்யும் வரை ஆண்டுதோறும் புதுப்பிக்கப்படும்."
+  }
+ },
+ "paywall.reminder": {
+  "plural": {
+   "one": "சோதனை முடிவதற்கு %lld நாள் முன் நினைவூட்டுவோம்.",
+   "other": "சோதனை முடிவதற்கு %lld நாட்கள் முன் நினைவூட்டுவோம்."
+  }
+ },
+ "paywall.payment": "உங்கள் Apple கணக்கு மூலம் கட்டணம். புதுப்பிப்புக்கு ஒரு நாள் முன்பாவது அமைப்புகளில் ரத்து செய்யவும்.",
+ "paywall.keep": "Pro முடிந்தாலும் எதுவும் அழியாது.",
+ "paywall.restore": "வாங்கியதை மீட்டமை",
+ "paywall.terms.link": "பயன்பாட்டு விதிமுறைகள்",
+ "paywall.privacy.link": "தனியுரிமை",
+ "paywall.manage": "சந்தாவை நிர்வகி",
+ "paywall.active": "உங்களிடம் Factum Pro உள்ளது.",
+ "paywall.unavailable": "App Store பதிலளிக்காததால் விலைகளைக் காட்ட முடியவில்லை. இணைய இணைப்பு உள்ளபோது மீண்டும் முயலவும்.",
+ "paywall.retry": "மீண்டும் முயல்",
+ "paywall.pending": "ஒப்புதலுக்காகக் காத்திருக்கிறது. ஒப்புதல் கிடைத்ததும் Pro தானாக இயங்கும்.",
+ "paywall.failed": "வாங்குதல் நிறைவேறவில்லை. மீண்டும் முயலவும்.",
+ "paywall.restore.done": "Factum Pro மீண்டும் வந்துவிட்டது.",
+ "paywall.restore.none": "இந்த Apple கணக்கில் மீட்டமைக்கச் சந்தா எதுவும் இல்லை.",
+ "paywall.restore.failed": "App Store-ஐத் தொடர்புகொள்ள முடியவில்லை. பிறகு முயலவும்."
+}

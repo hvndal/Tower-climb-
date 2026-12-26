@@ -1,0 +1,8 @@
+{
+ "CFBundleDisplayName": "Factum",
+ "NSHealthShareUsageDescription": "Factum læser dine skridt, din afstand og etager op for at vise, hvad din dag svarer til. Dine sundhedsdata bliver på din enhed.",
+ "NSHealthUpdateUsageDescription": "Factum gemmer dine løbe- og gåture med rute i Sundhed.",
+ "NSLocationWhenInUseUsageDescription": "Factum bruger kun din lokalitet under en løbe- eller gåtur, du starter, til at måle afstand og tegne din rute.",
+ "NSMotionUsageDescription": "Factum tæller dine skridt for at anslå afstanden, når GPS ikke er tilgængelig.",
+ "NSPhotoLibraryAddUsageDescription": "Factum gemmer et billede i dit fotobibliotek, når du trykker på Arkiver."
+}

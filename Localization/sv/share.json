@@ -1,0 +1,118 @@
+{
+ "share.action.share": "Dela",
+ "share.action.shareAll": "Dela alla",
+ "share.action.photo": "Mitt foto",
+ "share.action.save": "Spara",
+ "share.action.edit": "Redigera",
+ "share.button.card": "Dela det här kortet",
+ "share.all.save": "Spara alla i Bilder",
+ "share.cancel": "Avbryt",
+ "share.ok": "OK",
+ "share.save.done": {
+  "plural": {
+   "one": "Sparad i Bilder",
+   "other": "%lld bilder sparade i Bilder"
+  }
+ },
+ "share.save.denied.title": "Factum får inte lägga till i Bilder",
+ "share.save.denied.message": "Tillåt Factum att lägga till foton i Inställningar för att spara bilder.",
+ "share.save.openSettings": "Öppna Inställningar",
+ "share.save.failed": "Bilden kunde inte sparas.",
+ "share.error.render": "Bilden kunde inte skapas.",
+ "share.edit.title": "Ditt kort",
+ "share.edit.format": "Format",
+ "share.format.story": "Händelse",
+ "share.format.post": "Inlägg",
+ "share.format.sticker": "Mitt foto",
+ "share.edit.name": "Visa mitt namn",
+ "share.edit.flights": "Visa trappor",
+ "share.edit.date": "Visa datum",
+ "share.edit.mark": "Factum-märke",
+ "share.edit.done": "Klar",
+ "share.mark.hide": "Factum-märket visas. Tryck två gånger för att dölja.",
+ "share.mark.show": "Factum-märket är dolt. Tryck två gånger för att visa.",
+ "share.photo.title": "Mitt foto",
+ "share.photo.change": "Byt foto",
+ "share.photo.hint": "Dra, nyp och vrid klistermärket.",
+ "share.photo.failed": "Det gick inte att öppna fotot.",
+ "share.photo.sticker": "Klistermärke",
+ "share.photo.move.up": "Flytta upp",
+ "share.photo.move.down": "Flytta ner",
+ "share.photo.move.left": "Flytta åt vänster",
+ "share.photo.move.right": "Flytta åt höger",
+ "share.photo.turn.left": "Vrid åt vänster",
+ "share.photo.turn.right": "Vrid åt höger",
+ "share.image.example": "Exempeldag",
+ "share.image.number.today": "Jag rörde mig %@ i dag.",
+ "share.image.number.week": "Jag rörde mig %@ denna vecka.",
+ "share.image.number.month": "Jag rörde mig %@ denna månad.",
+ "share.image.number.past": "Jag rörde mig %@.",
+ "share.image.number.detail.foot": "Till fots",
+ "share.image.number.detail.wheelchair": "I min rullstol",
+ "share.image.foot.today": "%@ till fots i dag",
+ "share.image.pushed.today": "%@ rullade i dag",
+ "share.image.foot.soFar": "%@ till fots hittills i dag",
+ "share.image.pushed.soFar": "%@ rullade hittills i dag",
+ "share.image.foot.week": "%@ till fots denna vecka",
+ "share.image.pushed.week": "%@ rullade denna vecka",
+ "share.image.foot.month": "%@ till fots denna månad",
+ "share.image.pushed.month": "%@ rullade denna månad",
+ "share.image.foot.past": "%@ till fots",
+ "share.image.pushed.past": "%@ rullade",
+ "share.image.flights.today": {
+  "plural": {
+   "one": "%lld trappa i dag",
+   "other": "%lld trappor i dag"
+  }
+ },
+ "share.image.flights.week": {
+  "plural": {
+   "one": "%lld trappa denna vecka",
+   "other": "%lld trappor denna vecka"
+  }
+ },
+ "share.image.flights.month": {
+  "plural": {
+   "one": "%lld trappa denna månad",
+   "other": "%lld trappor denna månad"
+  }
+ },
+ "share.image.flights.past": {
+  "plural": {
+   "one": "%lld trappa",
+   "other": "%lld trappor"
+  }
+ },
+ "share.image.bestDay.one": "Tyngsta lasset drog %@.",
+ "share.image.bestDay.two": "Tyngsta lasset drog %1$@ och %2$@.",
+ "share.image.bestDay.detail.foot": "%@ till fots på min bästa dag",
+ "share.image.bestDay.detail.wheelchair": "%@ rullade på min bästa dag",
+ "share.image.about": "cirka %@",
+ "share.image.start": "start",
+ "share.image.stat.onFoot": "till fots",
+ "share.image.stat.pushed": "rullat",
+ "share.image.stat.bestDay": "bästa dag",
+ "share.image.stat.flights": {
+  "plural": {
+   "one": "trappa",
+   "other": "trappor"
+  }
+ },
+ "share.image.stat.steps": {
+  "plural": {
+   "one": "steg",
+   "other": "steg"
+  }
+ },
+ "share.image.stat.pushes": {
+  "plural": {
+   "one": "armtag",
+   "other": "armtag"
+  }
+ },
+ "share.edit.style": "Stil",
+ "share.style.classic": "Klassisk",
+ "share.style.plain": "Enkel",
+ "share.style.lime": "Lime",
+ "share.style.pro": "Enkel och Lime ingår i Factum Pro."
+}

@@ -1,0 +1,20 @@
+{
+ "notify.day.0": "Ziua ta e gata. Pe asta n-o ghicești.",
+ "notify.day.1": "Azi s-a adunat ceva. Vino să vezi ce.",
+ "notify.day.2": "Ziua ta are o comparație. Probabil nu cea la care te aștepți.",
+ "notify.day.3": "Am pus ziua ta lângă restul lumii. Aruncă un ochi.",
+ "notify.day.4": "Ziua ta e pregătită, iar răspunsul e curios.",
+ "notify.day.5": "Azi are o nouă unitate de măsură. Vezi care.",
+ "notify.day.6": "Ceva puțin probabil te așteaptă în Ziua ta.",
+ "notify.day.7": "Ziua ta a fost măsurată. Unitatea s-ar putea să te mire.",
+ "notify.week.0": "Săptămâna ta e gata. Pe asta n-o ghicești.",
+ "notify.week.1": "Zilele tale se adună. Vino să vezi ce iese din ele.",
+ "notify.week.2": "Săptămâna ta a fost comparată cu ceva neașteptat.",
+ "notify.week.3": "Săptămâna ta e pregătită și are o mărime curioasă.",
+ "notify.week.4": "O săptămână întreagă, o măsură neobișnuită. Uită-te.",
+ "notify.week.5": "Ți-am adunat săptămâna. Rezultatul merită văzut.",
+ "notify.week.6": "Săptămâna ta are propria comparație. Una ciudată.",
+ "notify.week.7": "Ceva puțin probabil te așteaptă în Săptămâna ta.",
+ "notify.trial.body": "Proba gratuită Factum Pro se încheie în două zile. Se reînnoiește dacă nu anulezi.",
+ "system.spoken.countdown": "%1$@ până la %2$@."
+}

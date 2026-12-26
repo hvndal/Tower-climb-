@@ -1,0 +1,20 @@
+{
+ "collection.empty": "Ovdje će se skupljati tvoji pothvati.",
+ "collection.filter": "Filtar",
+ "collection.filter.all": "Sve",
+ "collection.settings": "Postavke",
+ "collection.kind.transport": "Prijevoz",
+ "collection.kind.food": "Hrana",
+ "collection.kind.science": "Znanost",
+ "collection.kind.deep": "Dubine mora",
+ "collection.kind.odd": "Zanimljivosti",
+ "collection.date.week": "Tjedan od %@",
+ "collection.date.run": "Na treningu, %@",
+ "collection.older.note": "Stariji su spremljeni na iPhoneu. Factum Pro prikazuje sve.",
+ "collection.older.button": "Pogledaj Factum Pro",
+ "collection.truth.recorded": "Zabilježena činjenica",
+ "collection.truth.disputed": "Sporno: izvori se razlikuju",
+ "collection.truth.legend": "Legenda",
+ "collection.detail.source": "Izvor: %@",
+ "collection.detail.run": "Prijeđeno na treningu od %@."
+}

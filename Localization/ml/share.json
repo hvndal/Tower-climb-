@@ -1,0 +1,118 @@
+{
+ "share.action.share": "പങ്കിടൂ",
+ "share.action.shareAll": "എല്ലാം",
+ "share.action.photo": "എന്റെ ഫോട്ടോ",
+ "share.action.save": "സേവ്",
+ "share.action.edit": "എഡിറ്റ്",
+ "share.button.card": "ഈ കാർഡ് പങ്കിടൂ",
+ "share.all.save": "എല്ലാം ഫോട്ടോസിൽ സേവ് ചെയ്യൂ",
+ "share.cancel": "റദ്ദാക്കുക",
+ "share.ok": "ശരി",
+ "share.save.done": {
+  "plural": {
+   "one": "ഫോട്ടോസിൽ സേവ് ചെയ്തു",
+   "other": "%lld ചിത്രങ്ങൾ ഫോട്ടോസിൽ സേവ് ചെയ്തു"
+  }
+ },
+ "share.save.denied.title": "Factum-ന് ഫോട്ടോസിൽ ചേർക്കാനാകില്ല",
+ "share.save.denied.message": "ചിത്രങ്ങൾ സേവ് ചെയ്യാൻ, ക്രമീകരണത്തിൽ ഫോട്ടോ ചേർക്കാൻ Factum-നെ അനുവദിക്കൂ.",
+ "share.save.openSettings": "ക്രമീകരണം തുറക്കൂ",
+ "share.save.failed": "ചിത്രം സേവ് ചെയ്യാനായില്ല.",
+ "share.error.render": "ചിത്രം ഉണ്ടാക്കാനായില്ല.",
+ "share.edit.title": "നിങ്ങളുടെ കാർഡ്",
+ "share.edit.format": "ഫോർമാറ്റ്",
+ "share.format.story": "സ്റ്റോറി",
+ "share.format.post": "പോസ്റ്റ്",
+ "share.format.sticker": "എന്റെ ഫോട്ടോ",
+ "share.edit.name": "എന്റെ പേര് കാണിക്കൂ",
+ "share.edit.flights": "നിലകൾ കാണിക്കൂ",
+ "share.edit.date": "തീയതി കാണിക്കൂ",
+ "share.edit.mark": "Factum ചിഹ്നം",
+ "share.edit.done": "പൂർത്തിയായി",
+ "share.mark.hide": "Factum ചിഹ്നം കാണുന്നു. മറയ്ക്കാൻ രണ്ടുതവണ ടാപ്പ്.",
+ "share.mark.show": "Factum ചിഹ്നം മറച്ചു. കാണിക്കാൻ രണ്ടുതവണ ടാപ്പ്.",
+ "share.photo.title": "എന്റെ ഫോട്ടോ",
+ "share.photo.change": "ഫോട്ടോ മാറ്റൂ",
+ "share.photo.hint": "സ്റ്റിക്കർ വലിക്കൂ, വലുതാക്കൂ, തിരിക്കൂ.",
+ "share.photo.failed": "ആ ഫോട്ടോ തുറക്കാനായില്ല.",
+ "share.photo.sticker": "സ്റ്റിക്കർ",
+ "share.photo.move.up": "മുകളിലേക്ക്",
+ "share.photo.move.down": "താഴേക്ക്",
+ "share.photo.move.left": "ഇടത്തേക്ക്",
+ "share.photo.move.right": "വലത്തേക്ക്",
+ "share.photo.turn.left": "ഇടത്തോട്ട് തിരിക്കൂ",
+ "share.photo.turn.right": "വലത്തോട്ട് തിരിക്കൂ",
+ "share.image.example": "ഉദാഹരണ ദിവസം",
+ "share.image.number.today": "ഇന്ന് ഞാൻ %@ നീങ്ങി.",
+ "share.image.number.week": "ഈ ആഴ്ച ഞാൻ %@ നീങ്ങി.",
+ "share.image.number.month": "ഈ മാസം ഞാൻ %@ നീങ്ങി.",
+ "share.image.number.past": "ഞാൻ %@ നീങ്ങി.",
+ "share.image.number.detail.foot": "കാൽനടയായി",
+ "share.image.number.detail.wheelchair": "എന്റെ വീൽചെയറിൽ",
+ "share.image.foot.today": "ഇന്ന് കാൽനടയായി %@",
+ "share.image.pushed.today": "ഇന്ന് തള്ളി നീങ്ങിയത് %@",
+ "share.image.foot.soFar": "ഇന്ന് ഇതുവരെ കാൽനടയായി %@",
+ "share.image.pushed.soFar": "ഇന്ന് ഇതുവരെ തള്ളി നീങ്ങിയത് %@",
+ "share.image.foot.week": "ഈ ആഴ്ച കാൽനടയായി %@",
+ "share.image.pushed.week": "ഈ ആഴ്ച തള്ളി നീങ്ങിയത് %@",
+ "share.image.foot.month": "ഈ മാസം കാൽനടയായി %@",
+ "share.image.pushed.month": "ഈ മാസം തള്ളി നീങ്ങിയത് %@",
+ "share.image.foot.past": "കാൽനടയായി %@",
+ "share.image.pushed.past": "തള്ളി നീങ്ങിയത് %@",
+ "share.image.flights.today": {
+  "plural": {
+   "one": "ഇന്ന് %lld നില പടികൾ",
+   "other": "ഇന്ന് %lld നില പടികൾ"
+  }
+ },
+ "share.image.flights.week": {
+  "plural": {
+   "one": "ഈ ആഴ്ച %lld നില പടികൾ",
+   "other": "ഈ ആഴ്ച %lld നില പടികൾ"
+  }
+ },
+ "share.image.flights.month": {
+  "plural": {
+   "one": "ഈ മാസം %lld നില പടികൾ",
+   "other": "ഈ മാസം %lld നില പടികൾ"
+  }
+ },
+ "share.image.flights.past": {
+  "plural": {
+   "one": "%lld നില പടികൾ",
+   "other": "%lld നില പടികൾ"
+  }
+ },
+ "share.image.bestDay.one": "ഭാരം ചുമന്ന ദിവസം: %@.",
+ "share.image.bestDay.two": "%1$@, %2$@ ദിവസങ്ങളാണ് ഭാരം ചുമന്നത്.",
+ "share.image.bestDay.detail.foot": "എന്റെ മികച്ച ദിവസം കാൽനടയായി %@",
+ "share.image.bestDay.detail.wheelchair": "എന്റെ മികച്ച ദിവസം തള്ളി നീങ്ങിയത് %@",
+ "share.image.about": "ഏകദേശം %@",
+ "share.image.start": "തുടക്കം",
+ "share.image.stat.onFoot": "കാൽനടയായി",
+ "share.image.stat.pushed": "തള്ളി നീങ്ങിയത്",
+ "share.image.stat.bestDay": "മികച്ച ദിവസം",
+ "share.image.stat.flights": {
+  "plural": {
+   "one": "നില",
+   "other": "നിലകൾ"
+  }
+ },
+ "share.image.stat.steps": {
+  "plural": {
+   "one": "ചുവട്",
+   "other": "ചുവടുകൾ"
+  }
+ },
+ "share.image.stat.pushes": {
+  "plural": {
+   "one": "തള്ളൽ",
+   "other": "തള്ളലുകൾ"
+  }
+ },
+ "share.edit.style": "ശൈലി",
+ "share.style.classic": "ക്ലാസിക്",
+ "share.style.plain": "ലളിതം",
+ "share.style.lime": "ലൈം",
+ "share.style.pro": "ലളിതം, ലൈം എന്നിവ Factum Pro-യിൽ."
+}

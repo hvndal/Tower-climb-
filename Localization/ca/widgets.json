@@ -1,0 +1,23 @@
+{
+ "widget.today.name": "Avui",
+ "widget.today.description": "A què equival el teu dia.",
+ "widget.today.empty": "Obre Factum per veure el teu dia.",
+ "widget.today.empty.short": "Obre Factum",
+ "widget.today.distance": "%@ avui",
+ "widget.today.under": "avui",
+ "widget.today.ready": "El teu dia està a punt.",
+ "widget.example": "Dia d'exemple",
+ "widget.locked": "Aquest giny ve amb Factum Pro.",
+ "widget.locked.short": "Factum Pro",
+ "widget.live.run": "Cursa",
+ "widget.live.walk": "Caminada",
+ "widget.live.paused": "En pausa",
+ "widget.live.togo": "%1$@ per arribar: %2$@",
+ "widget.live.next": "A continuació: %1$@, %2$@",
+ "widget.live.passed": {
+  "plural": {
+   "one": "%lld fita superada",
+   "other": "%lld fites superades"
+  }
+ }
+}

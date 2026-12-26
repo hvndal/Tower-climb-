@@ -1,0 +1,8 @@
+{
+ "CFBundleDisplayName": "Factum",
+ "NSHealthShareUsageDescription": "Factum آپ کے قدم، فاصلہ اور چڑھی ہوئی منزلیں پڑھتا ہے تاکہ دکھا سکے کہ آپ کا دن کس کے برابر رہا۔ آپ کا Health ڈیٹا آپ کے آلے پر ہی رہتا ہے۔",
+ "NSHealthUpdateUsageDescription": "Factum آپ کی دوڑیں اور واک، راستے سمیت، Health میں محفوظ کرتا ہے۔",
+ "NSLocationWhenInUseUsageDescription": "Factum آپ کی لوکیشن صرف آپ کی شروع کی ہوئی دوڑ یا واک کے دوران استعمال کرتا ہے، فاصلہ ناپنے اور راستہ بنانے کے لیے۔",
+ "NSMotionUsageDescription": "GPS دستیاب نہ ہو تو Factum فاصلے کا اندازہ لگانے کے لیے آپ کے قدم گنتا ہے۔",
+ "NSPhotoLibraryAddUsageDescription": "جب آپ محفوظ کریں پر تھپتھپاتے ہیں تو Factum تصویر آپ کی فوٹو لائبریری میں محفوظ کرتا ہے۔"
+}

@@ -1,0 +1,1471 @@
+{
+ "montreal_circuit_lap": {
+  "exact": {
+   "you": "Za tabo je kolesarska razdalja celega kroga montrealske proge za veliko nagrado.",
+   "me": "Za mano je kolesarska razdalja celega kroga montrealske proge za veliko nagrado."
+  },
+  "almost": {
+   "you": "Za tabo je skoraj kolesarska razdalja celega kroga montrealske proge za veliko nagrado.",
+   "me": "Za mano je skoraj kolesarska razdalja celega kroga montrealske proge za veliko nagrado."
+  },
+  "multiple": {
+   "you": "Za tabo je {n}-krat kolesarska razdalja celega kroga montrealske proge za veliko nagrado.",
+   "me": "Za mano je {n}-krat kolesarska razdalja celega kroga montrealske proge za veliko nagrado."
+  },
+  "almost_multiple": {
+   "you": "Za tabo je skoraj {n}-krat kolesarska razdalja celega kroga montrealske proge za veliko nagrado.",
+   "me": "Za mano je skoraj {n}-krat kolesarska razdalja celega kroga montrealske proge za veliko nagrado."
+  },
+  "more": {
+   "you": "Za tabo je kolesarska razdalja celega kroga montrealske proge za veliko nagrado in še nekaj več.",
+   "me": "Za mano je kolesarska razdalja celega kroga montrealske proge za veliko nagrado in še nekaj več."
+  },
+  "more_multiple": {
+   "you": "Za tabo je več kot {n}-krat kolesarska razdalja celega kroga montrealske proge za veliko nagrado.",
+   "me": "Za mano je več kot {n}-krat kolesarska razdalja celega kroga montrealske proge za veliko nagrado."
+  },
+  "detail": "Zunaj dirkaške sezone so kolesa tam dobrodošla. Nihče ti ne bo zamenjal gum v dveh sekundah."
+ },
+ "charlevoix_metro_depth": {
+  "exact": {
+   "you": "Za tabo je vzpon iz najgloblje postaje montrealskega metroja.",
+   "me": "Za mano je vzpon iz najgloblje postaje montrealskega metroja."
+  },
+  "almost": {
+   "you": "Za tabo je skoraj vzpon iz najgloblje postaje montrealskega metroja.",
+   "me": "Za mano je skoraj vzpon iz najgloblje postaje montrealskega metroja."
+  },
+  "multiple": {
+   "you": "Za tabo je {n}-krat vzpon iz najgloblje postaje montrealskega metroja.",
+   "me": "Za mano je {n}-krat vzpon iz najgloblje postaje montrealskega metroja."
+  },
+  "almost_multiple": {
+   "you": "Za tabo je skoraj {n}-krat vzpon iz najgloblje postaje montrealskega metroja.",
+   "me": "Za mano je skoraj {n}-krat vzpon iz najgloblje postaje montrealskega metroja."
+  },
+  "more": {
+   "you": "Za tabo je vzpon iz najgloblje postaje montrealskega metroja in še nekaj več.",
+   "me": "Za mano je vzpon iz najgloblje postaje montrealskega metroja in še nekaj več."
+  },
+  "more_multiple": {
+   "you": "Za tabo je več kot {n}-krat vzpon iz najgloblje postaje montrealskega metroja.",
+   "me": "Za mano je več kot {n}-krat vzpon iz najgloblje postaje montrealskega metroja."
+  },
+  "detail": "Peroni so drug nad drugim, zato lahko zamudiš dva vlaka hkrati."
+ },
+ "naples_longest_pizza": {
+  "exact": {
+   "you": "Za tabo je dolžina miljo dolge pice iz Neaplja.",
+   "me": "Za mano je dolžina miljo dolge pice iz Neaplja."
+  },
+  "almost": {
+   "you": "Za tabo je skoraj dolžina miljo dolge pice iz Neaplja.",
+   "me": "Za mano je skoraj dolžina miljo dolge pice iz Neaplja."
+  },
+  "multiple": {
+   "you": "Za tabo je {n}-krat dolžina miljo dolge pice iz Neaplja.",
+   "me": "Za mano je {n}-krat dolžina miljo dolge pice iz Neaplja."
+  },
+  "almost_multiple": {
+   "you": "Za tabo je skoraj {n}-krat dolžina miljo dolge pice iz Neaplja.",
+   "me": "Za mano je skoraj {n}-krat dolžina miljo dolge pice iz Neaplja."
+  },
+  "more": {
+   "you": "Za tabo je dolžina miljo dolge pice iz Neaplja in še nekaj več.",
+   "me": "Za mano je dolžina miljo dolge pice iz Neaplja in še nekaj več."
+  },
+  "more_multiple": {
+   "you": "Za tabo je več kot {n}-krat dolžina miljo dolge pice iz Neaplja.",
+   "me": "Za mano je več kot {n}-krat dolžina miljo dolge pice iz Neaplja."
+  },
+  "detail": "Leta 2016 jo je na obali speklo 250 kuharjev. Kalifornija je pozneje naredila 253 čevljev daljšo. Neapelj skorje ni komentiral."
+ },
+ "venetian_gondola_length": {
+  "multiple": {
+   "you": {
+    "plural": {
+     "one": "Za tabo je dolžina {n} beneške gondole, parkirane ena za drugo.",
+     "two": "Za tabo je dolžina {n} beneških gondol, parkiranih ena za drugo.",
+     "few": "Za tabo je dolžina {n} beneških gondol, parkiranih ena za drugo.",
+     "other": "Za tabo je dolžina {n} beneških gondol, parkiranih ena za drugo."
+    }
+   },
+   "me": {
+    "plural": {
+     "one": "Za mano je dolžina {n} beneške gondole, parkirane ena za drugo.",
+     "two": "Za mano je dolžina {n} beneških gondol, parkiranih ena za drugo.",
+     "few": "Za mano je dolžina {n} beneških gondol, parkiranih ena za drugo.",
+     "other": "Za mano je dolžina {n} beneških gondol, parkiranih ena za drugo."
+    }
+   }
+  },
+  "detail": "Vsaka je narejena iz približno 280 kosov lesa. Tvoja je bila brez petja."
+ },
+ "stelvio_ride": {
+  "exact": {
+   "you": "Za tabo je kolesarska razdalja vzpona na prelaz Stelvio.",
+   "me": "Za mano je kolesarska razdalja vzpona na prelaz Stelvio."
+  },
+  "almost": {
+   "you": "Za tabo je skoraj kolesarska razdalja vzpona na prelaz Stelvio.",
+   "me": "Za mano je skoraj kolesarska razdalja vzpona na prelaz Stelvio."
+  },
+  "multiple": {
+   "you": "Za tabo je {n}-krat kolesarska razdalja vzpona na prelaz Stelvio.",
+   "me": "Za mano je {n}-krat kolesarska razdalja vzpona na prelaz Stelvio."
+  },
+  "almost_multiple": {
+   "you": "Za tabo je skoraj {n}-krat kolesarska razdalja vzpona na prelaz Stelvio.",
+   "me": "Za mano je skoraj {n}-krat kolesarska razdalja vzpona na prelaz Stelvio."
+  },
+  "more": {
+   "you": "Za tabo je kolesarska razdalja vzpona na prelaz Stelvio in še nekaj več.",
+   "me": "Za mano je kolesarska razdalja vzpona na prelaz Stelvio in še nekaj več."
+  },
+  "more_multiple": {
+   "you": "Za tabo je več kot {n}-krat kolesarska razdalja vzpona na prelaz Stelvio.",
+   "me": "Za mano je več kot {n}-krat kolesarska razdalja vzpona na prelaz Stelvio."
+  },
+  "detail": "Pravi ima 48 oštevilčenih serpentin, za primer, da izgubiš štetje ali upanje."
+ },
+ "santa_clara_island_swim": {
+  "exact": {
+   "you": "Za tabo je plavalna razdalja do otočka v San Sebastiánu.",
+   "me": "Za mano je plavalna razdalja do otočka v San Sebastiánu."
+  },
+  "almost": {
+   "you": "Za tabo je skoraj plavalna razdalja do otočka v San Sebastiánu.",
+   "me": "Za mano je skoraj plavalna razdalja do otočka v San Sebastiánu."
+  },
+  "multiple": {
+   "you": "Za tabo je {n}-krat plavalna razdalja do otočka v San Sebastiánu.",
+   "me": "Za mano je {n}-krat plavalna razdalja do otočka v San Sebastiánu."
+  },
+  "almost_multiple": {
+   "you": "Za tabo je skoraj {n}-krat plavalna razdalja do otočka v San Sebastiánu.",
+   "me": "Za mano je skoraj {n}-krat plavalna razdalja do otočka v San Sebastiánu."
+  },
+  "more": {
+   "you": "Za tabo je plavalna razdalja do otočka v San Sebastiánu in še nekaj več.",
+   "me": "Za mano je plavalna razdalja do otočka v San Sebastiánu in še nekaj več."
+  },
+  "more_multiple": {
+   "you": "Za tabo je več kot {n}-krat plavalna razdalja do otočka v San Sebastiánu.",
+   "me": "Za mano je več kot {n}-krat plavalna razdalja do otočka v San Sebastiánu."
+  },
+  "detail": "Plaža na otoku je dolga manj kot 100 čevljev, zato komu prihrani prostor."
+ },
+ "vizcaya_bridge_length": {
+  "exact": {
+   "you": "Za tabo je cel razpon visečega transportnega mostu pri Bilbau.",
+   "me": "Za mano je cel razpon visečega transportnega mostu pri Bilbau."
+  },
+  "almost": {
+   "you": "Za tabo je skoraj cel razpon visečega transportnega mostu pri Bilbau.",
+   "me": "Za mano je skoraj cel razpon visečega transportnega mostu pri Bilbau."
+  },
+  "multiple": {
+   "you": "Za tabo je {n}-krat cel razpon visečega transportnega mostu pri Bilbau.",
+   "me": "Za mano je {n}-krat cel razpon visečega transportnega mostu pri Bilbau."
+  },
+  "almost_multiple": {
+   "you": "Za tabo je skoraj {n}-krat cel razpon visečega transportnega mostu pri Bilbau.",
+   "me": "Za mano je skoraj {n}-krat cel razpon visečega transportnega mostu pri Bilbau."
+  },
+  "more": {
+   "you": "Za tabo je cel razpon visečega transportnega mostu pri Bilbau in še nekaj več.",
+   "me": "Za mano je cel razpon visečega transportnega mostu pri Bilbau in še nekaj več."
+  },
+  "more_multiple": {
+   "you": "Za tabo je več kot {n}-krat cel razpon visečega transportnega mostu pri Bilbau.",
+   "me": "Za mano je več kot {n}-krat cel razpon visečega transportnega mostu pri Bilbau."
+  },
+  "detail": "Od leta 1893 ljudi prevaža v kabini, obešeni na jeklenicah. Most, ki misli, da je tudi ladja."
+ },
+ "segovia_aqueduct_height": {
+  "exact": {
+   "you": "Za tabo je višina rimskega akvedukta v Segovii.",
+   "me": "Za mano je višina rimskega akvedukta v Segovii."
+  },
+  "almost": {
+   "you": "Za tabo je skoraj višina rimskega akvedukta v Segovii.",
+   "me": "Za mano je skoraj višina rimskega akvedukta v Segovii."
+  },
+  "multiple": {
+   "you": "Za tabo je {n}-krat višina rimskega akvedukta v Segovii.",
+   "me": "Za mano je {n}-krat višina rimskega akvedukta v Segovii."
+  },
+  "almost_multiple": {
+   "you": "Za tabo je skoraj {n}-krat višina rimskega akvedukta v Segovii.",
+   "me": "Za mano je skoraj {n}-krat višina rimskega akvedukta v Segovii."
+  },
+  "more": {
+   "you": "Za tabo je višina rimskega akvedukta v Segovii in še nekaj več.",
+   "me": "Za mano je višina rimskega akvedukta v Segovii in še nekaj več."
+  },
+  "more_multiple": {
+   "you": "Za tabo je več kot {n}-krat višina rimskega akvedukta v Segovii.",
+   "me": "Za mano je več kot {n}-krat višina rimskega akvedukta v Segovii."
+  },
+  "about": {
+   "you": "Za tabo je približno višina rimskega akvedukta v Segovii.",
+   "me": "Za mano je približno višina rimskega akvedukta v Segovii."
+  },
+  "detail": "Loki držijo skupaj brez vsake malte. Pohištvo za sestavljanje, vzemi si k srcu."
+ },
+ "iberian_lynx_day": {
+  "exact": {
+   "you": "Za tabo je povprečna dnevna pot iberskega risa.",
+   "me": "Za mano je povprečna dnevna pot iberskega risa."
+  },
+  "almost": {
+   "you": "Za tabo je skoraj povprečna dnevna pot iberskega risa.",
+   "me": "Za mano je skoraj povprečna dnevna pot iberskega risa."
+  },
+  "multiple": {
+   "you": "Za tabo je {n}-krat povprečna dnevna pot iberskega risa.",
+   "me": "Za mano je {n}-krat povprečna dnevna pot iberskega risa."
+  },
+  "almost_multiple": {
+   "you": "Za tabo je skoraj {n}-krat povprečna dnevna pot iberskega risa.",
+   "me": "Za mano je skoraj {n}-krat povprečna dnevna pot iberskega risa."
+  },
+  "more": {
+   "you": "Za tabo je povprečna dnevna pot iberskega risa in še nekaj več.",
+   "me": "Za mano je povprečna dnevna pot iberskega risa in še nekaj več."
+  },
+  "more_multiple": {
+   "you": "Za tabo je več kot {n}-krat povprečna dnevna pot iberskega risa.",
+   "me": "Za mano je več kot {n}-krat povprečna dnevna pot iberskega risa."
+  },
+  "detail": "Ris jo opravi v iskanju zajcev. Tvoji razlogi so bili verjetno drugačni."
+ },
+ "mexico_giant_torta": {
+  "exact": {
+   "you": "Za tabo je dolžina velikanskega sendviča iz Ciudad de Méxica.",
+   "me": "Za mano je dolžina velikanskega sendviča iz Ciudad de Méxica."
+  },
+  "almost": {
+   "you": "Za tabo je skoraj dolžina velikanskega sendviča iz Ciudad de Méxica.",
+   "me": "Za mano je skoraj dolžina velikanskega sendviča iz Ciudad de Méxica."
+  },
+  "multiple": {
+   "you": "Za tabo je {n}-krat dolžina velikanskega sendviča iz Ciudad de Méxica.",
+   "me": "Za mano je {n}-krat dolžina velikanskega sendviča iz Ciudad de Méxica."
+  },
+  "almost_multiple": {
+   "you": "Za tabo je skoraj {n}-krat dolžina velikanskega sendviča iz Ciudad de Méxica.",
+   "me": "Za mano je skoraj {n}-krat dolžina velikanskega sendviča iz Ciudad de Méxica."
+  },
+  "more": {
+   "you": "Za tabo je dolžina velikanskega sendviča iz Ciudad de Méxica in še nekaj več.",
+   "me": "Za mano je dolžina velikanskega sendviča iz Ciudad de Méxica in še nekaj več."
+  },
+  "more_multiple": {
+   "you": "Za tabo je več kot {n}-krat dolžina velikanskega sendviča iz Ciudad de Méxica.",
+   "me": "Za mano je več kot {n}-krat dolžina velikanskega sendviča iz Ciudad de Méxica."
+  },
+  "detail": "328 čevljev in približno 1,7 tone, narejen leta 2026. Prtiček je bil verjetno zraven."
+ },
+ "cablebus_line2_length": {
+  "exact": {
+   "you": "Za tabo je dolžina cele proge žičnice čez Ciudad de México.",
+   "me": "Za mano je dolžina cele proge žičnice čez Ciudad de México."
+  },
+  "almost": {
+   "you": "Za tabo je skoraj dolžina cele proge žičnice čez Ciudad de México.",
+   "me": "Za mano je skoraj dolžina cele proge žičnice čez Ciudad de México."
+  },
+  "multiple": {
+   "you": "Za tabo je {n}-krat dolžina cele proge žičnice čez Ciudad de México.",
+   "me": "Za mano je {n}-krat dolžina cele proge žičnice čez Ciudad de México."
+  },
+  "almost_multiple": {
+   "you": "Za tabo je skoraj {n}-krat dolžina cele proge žičnice čez Ciudad de México.",
+   "me": "Za mano je skoraj {n}-krat dolžina cele proge žičnice čez Ciudad de México."
+  },
+  "more": {
+   "you": "Za tabo je dolžina cele proge žičnice čez Ciudad de México in še nekaj več.",
+   "me": "Za mano je dolžina cele proge žičnice čez Ciudad de México in še nekaj več."
+  },
+  "more_multiple": {
+   "you": "Za tabo je več kot {n}-krat dolžina cele proge žičnice čez Ciudad de México.",
+   "me": "Za mano je več kot {n}-krat dolžina cele proge žičnice čez Ciudad de México."
+  },
+  "detail": "Sedem postaj in 305 kabin, vse nad prometom. Tvoja pot je bila spodaj."
+ },
+ "monarch_butterfly_day": {
+  "exact": {
+   "you": "Za tabo je dnevna pot selečega se metulja monarha.",
+   "me": "Za mano je dnevna pot selečega se metulja monarha."
+  },
+  "almost": {
+   "you": "Za tabo je skoraj dnevna pot selečega se metulja monarha.",
+   "me": "Za mano je skoraj dnevna pot selečega se metulja monarha."
+  },
+  "multiple": {
+   "you": "Za tabo je {n}-krat dnevna pot selečega se metulja monarha.",
+   "me": "Za mano je {n}-krat dnevna pot selečega se metulja monarha."
+  },
+  "almost_multiple": {
+   "you": "Za tabo je skoraj {n}-krat dnevna pot selečega se metulja monarha.",
+   "me": "Za mano je skoraj {n}-krat dnevna pot selečega se metulja monarha."
+  },
+  "more": {
+   "you": "Za tabo je dnevna pot selečega se metulja monarha in še nekaj več.",
+   "me": "Za mano je dnevna pot selečega se metulja monarha in še nekaj več."
+  },
+  "more_multiple": {
+   "you": "Za tabo je več kot {n}-krat dnevna pot selečega se metulja monarha.",
+   "me": "Za mano je več kot {n}-krat dnevna pot selečega se metulja monarha."
+  },
+  "detail": "Zmore od 50 do 100 milj na dan, na nektar in brez prtljage."
+ },
+ "angel_independencia_height": {
+  "exact": {
+   "you": "Za tabo je višina Angela neodvisnosti v Ciudad de Méxicu.",
+   "me": "Za mano je višina Angela neodvisnosti v Ciudad de Méxicu."
+  },
+  "almost": {
+   "you": "Za tabo je skoraj višina Angela neodvisnosti v Ciudad de Méxicu.",
+   "me": "Za mano je skoraj višina Angela neodvisnosti v Ciudad de Méxicu."
+  },
+  "multiple": {
+   "you": "Za tabo je {n}-krat višina Angela neodvisnosti v Ciudad de Méxicu.",
+   "me": "Za mano je {n}-krat višina Angela neodvisnosti v Ciudad de Méxicu."
+  },
+  "almost_multiple": {
+   "you": "Za tabo je skoraj {n}-krat višina Angela neodvisnosti v Ciudad de Méxicu.",
+   "me": "Za mano je skoraj {n}-krat višina Angela neodvisnosti v Ciudad de Méxicu."
+  },
+  "more": {
+   "you": "Za tabo je višina Angela neodvisnosti v Ciudad de Méxicu in še nekaj več.",
+   "me": "Za mano je višina Angela neodvisnosti v Ciudad de Méxicu in še nekaj več."
+  },
+  "more_multiple": {
+   "you": "Za tabo je več kot {n}-krat višina Angela neodvisnosti v Ciudad de Méxicu.",
+   "me": "Za mano je več kot {n}-krat višina Angela neodvisnosti v Ciudad de Méxicu."
+  },
+  "about": {
+   "you": "Za tabo je približno višina Angela neodvisnosti v Ciudad de Méxicu.",
+   "me": "Za mano je približno višina Angela neodvisnosti v Ciudad de Méxicu."
+  },
+  "detail": "Strogo vzeto je angel krilata Viktorija. Nihče si tega mestu ne upa povedati."
+ },
+ "sapucai_parade_length": {
+  "exact": {
+   "you": "Za tabo je cela dolžina parade sambe v Riu.",
+   "me": "Za mano je cela dolžina parade sambe v Riu."
+  },
+  "almost": {
+   "you": "Za tabo je skoraj cela dolžina parade sambe v Riu.",
+   "me": "Za mano je skoraj cela dolžina parade sambe v Riu."
+  },
+  "multiple": {
+   "you": "Za tabo je {n}-krat cela dolžina parade sambe v Riu.",
+   "me": "Za mano je {n}-krat cela dolžina parade sambe v Riu."
+  },
+  "almost_multiple": {
+   "you": "Za tabo je skoraj {n}-krat cela dolžina parade sambe v Riu.",
+   "me": "Za mano je skoraj {n}-krat cela dolžina parade sambe v Riu."
+  },
+  "more": {
+   "you": "Za tabo je cela dolžina parade sambe v Riu in še nekaj več.",
+   "me": "Za mano je cela dolžina parade sambe v Riu in še nekaj več."
+  },
+  "more_multiple": {
+   "you": "Za tabo je več kot {n}-krat cela dolžina parade sambe v Riu.",
+   "me": "Za mano je več kot {n}-krat cela dolžina parade sambe v Riu."
+  },
+  "detail": "Približno 2.300 čevljev avenije. Perje ni obvezno."
+ },
+ "elevador_lacerda_height": {
+  "exact": {
+   "you": "Za tabo je višina velikega javnega dvigala v Salvadorju.",
+   "me": "Za mano je višina velikega javnega dvigala v Salvadorju."
+  },
+  "almost": {
+   "you": "Za tabo je skoraj višina velikega javnega dvigala v Salvadorju.",
+   "me": "Za mano je skoraj višina velikega javnega dvigala v Salvadorju."
+  },
+  "multiple": {
+   "you": "Za tabo je {n}-krat višina velikega javnega dvigala v Salvadorju.",
+   "me": "Za mano je {n}-krat višina velikega javnega dvigala v Salvadorju."
+  },
+  "almost_multiple": {
+   "you": "Za tabo je skoraj {n}-krat višina velikega javnega dvigala v Salvadorju.",
+   "me": "Za mano je skoraj {n}-krat višina velikega javnega dvigala v Salvadorju."
+  },
+  "more": {
+   "you": "Za tabo je višina velikega javnega dvigala v Salvadorju in še nekaj več.",
+   "me": "Za mano je višina velikega javnega dvigala v Salvadorju in še nekaj več."
+  },
+  "more_multiple": {
+   "you": "Za tabo je več kot {n}-krat višina velikega javnega dvigala v Salvadorju.",
+   "me": "Za mano je več kot {n}-krat višina velikega javnega dvigala v Salvadorju."
+  },
+  "about": {
+   "you": "Za tabo je približno višina velikega javnega dvigala v Salvadorju.",
+   "me": "Za mano je približno višina velikega javnega dvigala v Salvadorju."
+  },
+  "detail": "Vožnja traja približno 30 sekund, brez čakanja v vrsti."
+ },
+ "avenida_paulista_length": {
+  "exact": {
+   "you": "Za tabo je dolžina Avenide Paulista v São Paulu.",
+   "me": "Za mano je dolžina Avenide Paulista v São Paulu."
+  },
+  "almost": {
+   "you": "Za tabo je skoraj dolžina Avenide Paulista v São Paulu.",
+   "me": "Za mano je skoraj dolžina Avenide Paulista v São Paulu."
+  },
+  "multiple": {
+   "you": "Za tabo je {n}-krat dolžina Avenide Paulista v São Paulu.",
+   "me": "Za mano je {n}-krat dolžina Avenide Paulista v São Paulu."
+  },
+  "almost_multiple": {
+   "you": "Za tabo je skoraj {n}-krat dolžina Avenide Paulista v São Paulu.",
+   "me": "Za mano je skoraj {n}-krat dolžina Avenide Paulista v São Paulu."
+  },
+  "more": {
+   "you": "Za tabo je dolžina Avenide Paulista v São Paulu in še nekaj več.",
+   "me": "Za mano je dolžina Avenide Paulista v São Paulu in še nekaj več."
+  },
+  "more_multiple": {
+   "you": "Za tabo je več kot {n}-krat dolžina Avenide Paulista v São Paulu.",
+   "me": "Za mano je več kot {n}-krat dolžina Avenide Paulista v São Paulu."
+  },
+  "detail": "Odprta je od leta 1891. Ob nedeljah je zaprta za avtomobile, kar vsem izboljša razpoloženje."
+ },
+ "sao_silvestre_race": {
+  "exact": {
+   "you": "Za tabo je razdalja silvestrskega teka v São Paulu.",
+   "me": "Za mano je razdalja silvestrskega teka v São Paulu."
+  },
+  "almost": {
+   "you": "Za tabo je skoraj razdalja silvestrskega teka v São Paulu.",
+   "me": "Za mano je skoraj razdalja silvestrskega teka v São Paulu."
+  },
+  "multiple": {
+   "you": "Za tabo je {n}-krat razdalja silvestrskega teka v São Paulu.",
+   "me": "Za mano je {n}-krat razdalja silvestrskega teka v São Paulu."
+  },
+  "almost_multiple": {
+   "you": "Za tabo je skoraj {n}-krat razdalja silvestrskega teka v São Paulu.",
+   "me": "Za mano je skoraj {n}-krat razdalja silvestrskega teka v São Paulu."
+  },
+  "more": {
+   "you": "Za tabo je razdalja silvestrskega teka v São Paulu in še nekaj več.",
+   "me": "Za mano je razdalja silvestrskega teka v São Paulu in še nekaj več."
+  },
+  "more_multiple": {
+   "you": "Za tabo je več kot {n}-krat razdalja silvestrskega teka v São Paulu.",
+   "me": "Za mano je več kot {n}-krat razdalja silvestrskega teka v São Paulu."
+  },
+  "detail": "Proti koncu se vzpne po Brigadeiru, ker se je nekomu december zdel prelahek."
+ },
+ "nazare_record_wave": {
+  "exact": {
+   "you": "Za tabo je višina rekordnega vala, presurfanega v Nazaréju.",
+   "me": "Za mano je višina rekordnega vala, presurfanega v Nazaréju."
+  },
+  "almost": {
+   "you": "Za tabo je skoraj višina rekordnega vala, presurfanega v Nazaréju.",
+   "me": "Za mano je skoraj višina rekordnega vala, presurfanega v Nazaréju."
+  },
+  "multiple": {
+   "you": "Za tabo je {n}-krat višina rekordnega vala, presurfanega v Nazaréju.",
+   "me": "Za mano je {n}-krat višina rekordnega vala, presurfanega v Nazaréju."
+  },
+  "almost_multiple": {
+   "you": "Za tabo je skoraj {n}-krat višina rekordnega vala, presurfanega v Nazaréju.",
+   "me": "Za mano je skoraj {n}-krat višina rekordnega vala, presurfanega v Nazaréju."
+  },
+  "more": {
+   "you": "Za tabo je višina rekordnega vala, presurfanega v Nazaréju, in še nekaj več.",
+   "me": "Za mano je višina rekordnega vala, presurfanega v Nazaréju, in še nekaj več."
+  },
+  "more_multiple": {
+   "you": "Za tabo je več kot {n}-krat višina rekordnega vala, presurfanega v Nazaréju.",
+   "me": "Za mano je več kot {n}-krat višina rekordnega vala, presurfanega v Nazaréju."
+  },
+  "about": {
+   "you": "Za tabo je približno višina rekordnega vala, presurfanega v Nazaréju.",
+   "me": "Za mano je približno višina rekordnega vala, presurfanega v Nazaréju."
+  },
+  "detail": "Uradni rekord je 86 čevljev iz leta 2020. Stopnice vsaj mirujejo, kar pomaga."
+ },
+ "arouca_516_bridge": {
+  "exact": {
+   "you": "Za tabo je dolžina velikanskega visečega mostu v Arouci.",
+   "me": "Za mano je dolžina velikanskega visečega mostu v Arouci."
+  },
+  "almost": {
+   "you": "Za tabo je skoraj dolžina velikanskega visečega mostu v Arouci.",
+   "me": "Za mano je skoraj dolžina velikanskega visečega mostu v Arouci."
+  },
+  "multiple": {
+   "you": "Za tabo je {n}-krat dolžina velikanskega visečega mostu v Arouci.",
+   "me": "Za mano je {n}-krat dolžina velikanskega visečega mostu v Arouci."
+  },
+  "almost_multiple": {
+   "you": "Za tabo je skoraj {n}-krat dolžina velikanskega visečega mostu v Arouci.",
+   "me": "Za mano je skoraj {n}-krat dolžina velikanskega visečega mostu v Arouci."
+  },
+  "more": {
+   "you": "Za tabo je dolžina velikanskega visečega mostu v Arouci in še nekaj več.",
+   "me": "Za mano je dolžina velikanskega visečega mostu v Arouci in še nekaj več."
+  },
+  "more_multiple": {
+   "you": "Za tabo je več kot {n}-krat dolžina velikanskega visečega mostu v Arouci.",
+   "me": "Za mano je več kot {n}-krat dolžina velikanskega visečega mostu v Arouci."
+  },
+  "detail": "Visi 574 čevljev nad reko. Imenuje se 516, ker je dolg 516 metrov. Učinkoviti ljudje."
+ },
+ "transpraia_beach_train": {
+  "exact": {
+   "you": "Za tabo je cela proga malega obmorskega vlakca pri Lizboni.",
+   "me": "Za mano je cela proga malega obmorskega vlakca pri Lizboni."
+  },
+  "almost": {
+   "you": "Za tabo je skoraj cela proga malega obmorskega vlakca pri Lizboni.",
+   "me": "Za mano je skoraj cela proga malega obmorskega vlakca pri Lizboni."
+  },
+  "multiple": {
+   "you": "Za tabo je {n}-krat cela proga malega obmorskega vlakca pri Lizboni.",
+   "me": "Za mano je {n}-krat cela proga malega obmorskega vlakca pri Lizboni."
+  },
+  "almost_multiple": {
+   "you": "Za tabo je skoraj {n}-krat cela proga malega obmorskega vlakca pri Lizboni.",
+   "me": "Za mano je skoraj {n}-krat cela proga malega obmorskega vlakca pri Lizboni."
+  },
+  "more": {
+   "you": "Za tabo je cela proga malega obmorskega vlakca pri Lizboni in še nekaj več.",
+   "me": "Za mano je cela proga malega obmorskega vlakca pri Lizboni in še nekaj več."
+  },
+  "more_multiple": {
+   "you": "Za tabo je več kot {n}-krat cela proga malega obmorskega vlakca pri Lizboni.",
+   "me": "Za mano je več kot {n}-krat cela proga malega obmorskega vlakca pri Lizboni."
+  },
+  "detail": "Kopalce je vozil približno 60 let, nato se je leta 2020 ustavil. Tvoj vozni red je še veljal."
+ },
+ "ecopista_do_dao_ride": {
+  "exact": {
+   "you": "Za tabo je kolesarska pot po vsej portugalski železniški poti Dão.",
+   "me": "Za mano je kolesarska pot po vsej portugalski železniški poti Dão."
+  },
+  "almost": {
+   "you": "Za tabo je skoraj kolesarska pot po vsej portugalski železniški poti Dão.",
+   "me": "Za mano je skoraj kolesarska pot po vsej portugalski železniški poti Dão."
+  },
+  "multiple": {
+   "you": "Za tabo je {n}-krat kolesarska pot po vsej portugalski železniški poti Dão.",
+   "me": "Za mano je {n}-krat kolesarska pot po vsej portugalski železniški poti Dão."
+  },
+  "almost_multiple": {
+   "you": "Za tabo je skoraj {n}-krat kolesarska pot po vsej portugalski železniški poti Dão.",
+   "me": "Za mano je skoraj {n}-krat kolesarska pot po vsej portugalski železniški poti Dão."
+  },
+  "more": {
+   "you": "Za tabo je kolesarska pot po vsej portugalski železniški poti Dão in še nekaj več.",
+   "me": "Za mano je kolesarska pot po vsej portugalski železniški poti Dão in še nekaj več."
+  },
+  "more_multiple": {
+   "you": "Za tabo je več kot {n}-krat kolesarska pot po vsej portugalski železniški poti Dão.",
+   "me": "Za mano je več kot {n}-krat kolesarska pot po vsej portugalski železniški poti Dão."
+  },
+  "detail": "Nekoč je bila železnica. Vlaki so odpeljali, razgled je ostal."
+ },
+ "snail_race_course": {
+  "multiple": {
+   "you": {
+    "plural": {
+     "one": "To je približno {n} dolžina proge svetovnega prvenstva v polžjih dirkah.",
+     "two": "To sta približno {n} dolžini proge svetovnega prvenstva v polžjih dirkah.",
+     "few": "To so približno {n} dolžine proge svetovnega prvenstva v polžjih dirkah.",
+     "other": "To je približno {n} dolžin proge svetovnega prvenstva v polžjih dirkah."
+    }
+   },
+   "me": {
+    "plural": {
+     "one": "To je približno {n} dolžina proge svetovnega prvenstva v polžjih dirkah.",
+     "two": "To sta približno {n} dolžini proge svetovnega prvenstva v polžjih dirkah.",
+     "few": "To so približno {n} dolžine proge svetovnega prvenstva v polžjih dirkah.",
+     "other": "To je približno {n} dolžin proge svetovnega prvenstva v polžjih dirkah."
+    }
+   }
+  },
+  "detail": "Dolga je 13 palcev. Rekord je dve minuti. Solate sploh ni bilo treba."
+ },
+ "papa_westray_flight": {
+  "exact": {
+   "you": "Za tabo je razdalja najkrajšega rednega poleta na svetu.",
+   "me": "Za mano je razdalja najkrajšega rednega poleta na svetu."
+  },
+  "almost": {
+   "you": "Za tabo je skoraj razdalja najkrajšega rednega poleta na svetu.",
+   "me": "Za mano je skoraj razdalja najkrajšega rednega poleta na svetu."
+  },
+  "multiple": {
+   "you": "Za tabo je {n}-krat razdalja najkrajšega rednega poleta na svetu.",
+   "me": "Za mano je {n}-krat razdalja najkrajšega rednega poleta na svetu."
+  },
+  "almost_multiple": {
+   "you": "Za tabo je skoraj {n}-krat razdalja najkrajšega rednega poleta na svetu.",
+   "me": "Za mano je skoraj {n}-krat razdalja najkrajšega rednega poleta na svetu."
+  },
+  "more": {
+   "you": "Za tabo je razdalja najkrajšega rednega poleta na svetu in še nekaj več.",
+   "me": "Za mano je razdalja najkrajšega rednega poleta na svetu in še nekaj več."
+  },
+  "more_multiple": {
+   "you": "Za tabo je več kot {n}-krat razdalja najkrajšega rednega poleta na svetu.",
+   "me": "Za mano je več kot {n}-krat razdalja najkrajšega rednega poleta na svetu."
+  },
+  "detail": "Skače med dvema Orkneyjskima otokoma, približno za dolžino steze na edinburškem letališču. Tvoj pogled na tla je bil boljši."
+ },
+ "falkirk_wheel_lift": {
+  "exact": {
+   "you": "Za tabo je višina, na katero se dvigne čoln na Falkirškem kolesu.",
+   "me": "Za mano je višina, na katero se dvigne čoln na Falkirškem kolesu."
+  },
+  "almost": {
+   "you": "Za tabo je skoraj višina, na katero se dvigne čoln na Falkirškem kolesu.",
+   "me": "Za mano je skoraj višina, na katero se dvigne čoln na Falkirškem kolesu."
+  },
+  "multiple": {
+   "you": "Za tabo je {n}-krat višina, na katero se dvigne čoln na Falkirškem kolesu.",
+   "me": "Za mano je {n}-krat višina, na katero se dvigne čoln na Falkirškem kolesu."
+  },
+  "almost_multiple": {
+   "you": "Za tabo je skoraj {n}-krat višina, na katero se dvigne čoln na Falkirškem kolesu.",
+   "me": "Za mano je skoraj {n}-krat višina, na katero se dvigne čoln na Falkirškem kolesu."
+  },
+  "more": {
+   "you": "Za tabo je višina, na katero se dvigne čoln na Falkirškem kolesu, in še nekaj več.",
+   "me": "Za mano je višina, na katero se dvigne čoln na Falkirškem kolesu, in še nekaj več."
+  },
+  "more_multiple": {
+   "you": "Za tabo je več kot {n}-krat višina, na katero se dvigne čoln na Falkirškem kolesu.",
+   "me": "Za mano je več kot {n}-krat višina, na katero se dvigne čoln na Falkirškem kolesu."
+  },
+  "detail": "Škoti so zgradili vrtljivo dvigalo za čolne. Prej je bilo potrebnih 11 zapornic in termovka čaja."
+ },
+ "wombat_night": {
+  "exact": {
+   "you": "Za tabo je pot vombata na veliki nočni rundi.",
+   "me": "Za mano je pot vombata na veliki nočni rundi."
+  },
+  "almost": {
+   "you": "Za tabo je skoraj pot vombata na veliki nočni rundi.",
+   "me": "Za mano je skoraj pot vombata na veliki nočni rundi."
+  },
+  "multiple": {
+   "you": "Za tabo je {n}-krat pot vombata na veliki nočni rundi.",
+   "me": "Za mano je {n}-krat pot vombata na veliki nočni rundi."
+  },
+  "almost_multiple": {
+   "you": "Za tabo je skoraj {n}-krat pot vombata na veliki nočni rundi.",
+   "me": "Za mano je skoraj {n}-krat pot vombata na veliki nočni rundi."
+  },
+  "more": {
+   "you": "Za tabo je pot vombata na veliki nočni rundi in še nekaj več.",
+   "me": "Za mano je pot vombata na veliki nočni rundi in še nekaj več."
+  },
+  "more_multiple": {
+   "you": "Za tabo je več kot {n}-krat pot vombata na veliki nočni rundi.",
+   "me": "Za mano je več kot {n}-krat pot vombata na veliki nočni rundi."
+  },
+  "detail": "Do 2 milji, večinoma s pašo v temi. Brez obsojanja."
+ },
+ "busselton_jetty_length": {
+  "exact": {
+   "you": "Za tabo je dolžina pomola Busselton.",
+   "me": "Za mano je dolžina pomola Busselton."
+  },
+  "almost": {
+   "you": "Za tabo je skoraj dolžina pomola Busselton.",
+   "me": "Za mano je skoraj dolžina pomola Busselton."
+  },
+  "multiple": {
+   "you": "Za tabo je {n}-krat dolžina pomola Busselton.",
+   "me": "Za mano je {n}-krat dolžina pomola Busselton."
+  },
+  "almost_multiple": {
+   "you": "Za tabo je skoraj {n}-krat dolžina pomola Busselton.",
+   "me": "Za mano je skoraj {n}-krat dolžina pomola Busselton."
+  },
+  "more": {
+   "you": "Za tabo je dolžina pomola Busselton in še nekaj več.",
+   "me": "Za mano je dolžina pomola Busselton in še nekaj več."
+  },
+  "more_multiple": {
+   "you": "Za tabo je več kot {n}-krat dolžina pomola Busselton.",
+   "me": "Za mano je več kot {n}-krat dolžina pomola Busselton."
+  },
+  "detail": "Zaliv je bil za ladje preplitev, zato so pomol podaljševali približno stoletje."
+ },
+ "big_merino_height": {
+  "exact": {
+   "you": "Za tabo je višina velikanske betonske ovce v Avstraliji.",
+   "me": "Za mano je višina velikanske betonske ovce v Avstraliji."
+  },
+  "almost": {
+   "you": "Za tabo je skoraj višina velikanske betonske ovce v Avstraliji.",
+   "me": "Za mano je skoraj višina velikanske betonske ovce v Avstraliji."
+  },
+  "multiple": {
+   "you": "Za tabo je {n}-krat višina velikanske betonske ovce v Avstraliji.",
+   "me": "Za mano je {n}-krat višina velikanske betonske ovce v Avstraliji."
+  },
+  "almost_multiple": {
+   "you": "Za tabo je skoraj {n}-krat višina velikanske betonske ovce v Avstraliji.",
+   "me": "Za mano je skoraj {n}-krat višina velikanske betonske ovce v Avstraliji."
+  },
+  "more": {
+   "you": "Za tabo je višina velikanske betonske ovce v Avstraliji in še nekaj več.",
+   "me": "Za mano je višina velikanske betonske ovce v Avstraliji in še nekaj več."
+  },
+  "more_multiple": {
+   "you": "Za tabo je več kot {n}-krat višina velikanske betonske ovce v Avstraliji.",
+   "me": "Za mano je več kot {n}-krat višina velikanske betonske ovce v Avstraliji."
+  },
+  "about": {
+   "you": "Za tabo je približno višina velikanske betonske ovce v Avstraliji.",
+   "me": "Za mano je približno višina velikanske betonske ovce v Avstraliji."
+  },
+  "detail": "Big Merino v Goulburnu tehta 107 ton. Striženja ne poskušaj."
+ },
+ "pier_to_pub_swim": {
+  "exact": {
+   "you": "Za tabo je plavalna razdalja avstralske tekme Pier to Pub.",
+   "me": "Za mano je plavalna razdalja avstralske tekme Pier to Pub."
+  },
+  "almost": {
+   "you": "Za tabo je skoraj plavalna razdalja avstralske tekme Pier to Pub.",
+   "me": "Za mano je skoraj plavalna razdalja avstralske tekme Pier to Pub."
+  },
+  "multiple": {
+   "you": "Za tabo je {n}-krat plavalna razdalja avstralske tekme Pier to Pub.",
+   "me": "Za mano je {n}-krat plavalna razdalja avstralske tekme Pier to Pub."
+  },
+  "almost_multiple": {
+   "you": "Za tabo je skoraj {n}-krat plavalna razdalja avstralske tekme Pier to Pub.",
+   "me": "Za mano je skoraj {n}-krat plavalna razdalja avstralske tekme Pier to Pub."
+  },
+  "more": {
+   "you": "Za tabo je plavalna razdalja avstralske tekme Pier to Pub in še nekaj več.",
+   "me": "Za mano je plavalna razdalja avstralske tekme Pier to Pub in še nekaj več."
+  },
+  "more_multiple": {
+   "you": "Za tabo je več kot {n}-krat plavalna razdalja avstralske tekme Pier to Pub.",
+   "me": "Za mano je več kot {n}-krat plavalna razdalja avstralske tekme Pier to Pub."
+  },
+  "detail": "Tri četrt milje po morju v Lornu. Morda najjasnejša ciljna črta v športu."
+ },
+ "duquesne_incline_climb": {
+  "exact": {
+   "you": "Za tabo je vzpon do vrha vzpenjače Duquesne v Pittsburghu.",
+   "me": "Za mano je vzpon do vrha vzpenjače Duquesne v Pittsburghu."
+  },
+  "almost": {
+   "you": "Za tabo je skoraj vzpon do vrha vzpenjače Duquesne v Pittsburghu.",
+   "me": "Za mano je skoraj vzpon do vrha vzpenjače Duquesne v Pittsburghu."
+  },
+  "multiple": {
+   "you": "Za tabo je {n}-krat vzpon do vrha vzpenjače Duquesne v Pittsburghu.",
+   "me": "Za mano je {n}-krat vzpon do vrha vzpenjače Duquesne v Pittsburghu."
+  },
+  "almost_multiple": {
+   "you": "Za tabo je skoraj {n}-krat vzpon do vrha vzpenjače Duquesne v Pittsburghu.",
+   "me": "Za mano je skoraj {n}-krat vzpon do vrha vzpenjače Duquesne v Pittsburghu."
+  },
+  "more": {
+   "you": "Za tabo je vzpon do vrha vzpenjače Duquesne v Pittsburghu in še nekaj več.",
+   "me": "Za mano je vzpon do vrha vzpenjače Duquesne v Pittsburghu in še nekaj več."
+  },
+  "more_multiple": {
+   "you": "Za tabo je več kot {n}-krat vzpon do vrha vzpenjače Duquesne v Pittsburghu.",
+   "me": "Za mano je več kot {n}-krat vzpon do vrha vzpenjače Duquesne v Pittsburghu."
+  },
+  "detail": "Odprta leta 1877 in še vedno vozi gor in dol po istih 400 čevljih. Z razgledom je videti zadovoljna."
+ },
+ "ice_resurfacer_trip": {
+  "exact": {
+   "you": "Za tabo je pot ledne rolbe v enem obhodu.",
+   "me": "Za mano je pot ledne rolbe v enem obhodu."
+  },
+  "almost": {
+   "you": "Za tabo je skoraj pot ledne rolbe v enem obhodu.",
+   "me": "Za mano je skoraj pot ledne rolbe v enem obhodu."
+  },
+  "multiple": {
+   "you": "Za tabo je {n}-krat pot ledne rolbe v enem obhodu.",
+   "me": "Za mano je {n}-krat pot ledne rolbe v enem obhodu."
+  },
+  "almost_multiple": {
+   "you": "Za tabo je skoraj {n}-krat pot ledne rolbe v enem obhodu.",
+   "me": "Za mano je skoraj {n}-krat pot ledne rolbe v enem obhodu."
+  },
+  "more": {
+   "you": "Za tabo je pot ledne rolbe v enem obhodu in še nekaj več.",
+   "me": "Za mano je pot ledne rolbe v enem obhodu in še nekaj več."
+  },
+  "more_multiple": {
+   "you": "Za tabo je več kot {n}-krat pot ledne rolbe v enem obhodu.",
+   "me": "Za mano je več kot {n}-krat pot ledne rolbe v enem obhodu."
+  },
+  "detail": "Vsakič prevozi približno tri četrt milje in nekako ga gledajo vsi."
+ },
+ "space_karman_line": {
+  "exact": {
+   "you": "Tvoja razdalja naravnost navzgor: vse do vesolja.",
+   "me": "Moja razdalja naravnost navzgor: vse do vesolja."
+  },
+  "almost": {
+   "you": "Tvoja razdalja naravnost navzgor: skoraj vse do vesolja.",
+   "me": "Moja razdalja naravnost navzgor: skoraj vse do vesolja."
+  },
+  "detail": "Po običajni definiciji se vesolje začne 62 milj visoko. Za marsikoga je morje dlje."
+ },
+ "jet_cruise_altitude": {
+  "exact": {
+   "you": "Tvoja razdalja naravnost navzgor: višina potniških letal.",
+   "me": "Moja razdalja naravnost navzgor: višina potniških letal."
+  },
+  "almost": {
+   "you": "Tvoja razdalja naravnost navzgor: skoraj višina potniških letal.",
+   "me": "Moja razdalja naravnost navzgor: skoraj višina potniških letal."
+  },
+  "detail": "Ravno tam, kjer pripelje voziček s prigrizki."
+ },
+ "highest_parachute_jump": {
+  "exact": {
+   "you": "Tvoja razdalja naravnost navzgor: višina, s katere se je začel najvišji skok s padalom.",
+   "me": "Moja razdalja naravnost navzgor: višina, s katere se je začel najvišji skok s padalom."
+  },
+  "almost": {
+   "you": "Tvoja razdalja naravnost navzgor: skoraj višina, s katere se je začel najvišji skok s padalom.",
+   "me": "Moja razdalja naravnost navzgor: skoraj višina, s katere se je začel najvišji skok s padalom."
+  },
+  "multiple": {
+   "you": "Tvoja razdalja naravnost navzgor: {n}-krat višina najvišjega skoka s padalom.",
+   "me": "Moja razdalja naravnost navzgor: {n}-krat višina najvišjega skoka s padalom."
+  },
+  "almost_multiple": {
+   "you": "Tvoja razdalja naravnost navzgor: skoraj {n}-krat višina najvišjega skoka s padalom.",
+   "me": "Moja razdalja naravnost navzgor: skoraj {n}-krat višina najvišjega skoka s padalom."
+  },
+  "more": {
+   "you": "Tvoja razdalja naravnost navzgor: više od začetka najvišjega skoka s padalom.",
+   "me": "Moja razdalja naravnost navzgor: više od začetka najvišjega skoka s padalom."
+  },
+  "more_multiple": {
+   "you": "Tvoja razdalja naravnost navzgor: več kot {n}-krat višina najvišjega skoka s padalom.",
+   "me": "Moja razdalja naravnost navzgor: več kot {n}-krat višina najvišjega skoka s padalom."
+  },
+  "detail": "Balon je za pot tja gor potreboval dve uri in pol."
+ },
+ "weather_balloon_peak": {
+  "exact": {
+   "you": "Tvoja razdalja naravnost navzgor: višina, na kateri vremenski baloni običajno počijo.",
+   "me": "Moja razdalja naravnost navzgor: višina, na kateri vremenski baloni običajno počijo."
+  },
+  "almost": {
+   "you": "Tvoja razdalja naravnost navzgor: skoraj višina, na kateri vremenski baloni običajno počijo.",
+   "me": "Moja razdalja naravnost navzgor: skoraj višina, na kateri vremenski baloni običajno počijo."
+  },
+  "detail": "Takrat je balon širok, kot je dolg majhen avtobus. Tvoja pot je šla vstran, kar je bilo pametno."
+ },
+ "highest_bird_flight": {
+  "exact": {
+   "you": "Tvoja razdalja naravnost navzgor: višina najvišje zabeležene ptice.",
+   "me": "Moja razdalja naravnost navzgor: višina najvišje zabeležene ptice."
+  },
+  "almost": {
+   "you": "Tvoja razdalja naravnost navzgor: skoraj višina najvišje zabeležene ptice.",
+   "me": "Moja razdalja naravnost navzgor: skoraj višina najvišje zabeležene ptice."
+  },
+  "multiple": {
+   "you": "Tvoja razdalja naravnost navzgor: {n}-krat višina najvišjega zabeleženega ptičjega poleta.",
+   "me": "Moja razdalja naravnost navzgor: {n}-krat višina najvišjega zabeleženega ptičjega poleta."
+  },
+  "almost_multiple": {
+   "you": "Tvoja razdalja naravnost navzgor: skoraj {n}-krat višina najvišjega zabeleženega ptičjega poleta.",
+   "me": "Moja razdalja naravnost navzgor: skoraj {n}-krat višina najvišjega zabeleženega ptičjega poleta."
+  },
+  "more": {
+   "you": "Tvoja razdalja naravnost navzgor: više od vseh zabeleženih ptic.",
+   "me": "Moja razdalja naravnost navzgor: više od vseh zabeleženih ptic."
+  },
+  "more_multiple": {
+   "you": "Tvoja razdalja naravnost navzgor: več kot {n}-krat višina najvišjega zabeleženega ptičjega poleta.",
+   "me": "Moja razdalja naravnost navzgor: več kot {n}-krat višina najvišjega zabeleženega ptičjega poleta."
+  },
+  "detail": "Rüppellov jastreb na višini 37.100 čevljev in zelo malo konkurence."
+ },
+ "everest_height_as_distance": {
+  "exact": {
+   "you": "Tvoja razdalja, postavljena pokonci: višina Everesta.",
+   "me": "Moja razdalja, postavljena pokonci: višina Everesta."
+  },
+  "almost": {
+   "you": "Tvoja razdalja, postavljena pokonci: skoraj višina Everesta.",
+   "me": "Moja razdalja, postavljena pokonci: skoraj višina Everesta."
+  },
+  "multiple": {
+   "you": "Tvoja razdalja, postavljena pokonci: {n}-krat višina Everesta.",
+   "me": "Moja razdalja, postavljena pokonci: {n}-krat višina Everesta."
+  },
+  "almost_multiple": {
+   "you": "Tvoja razdalja, postavljena pokonci: skoraj {n}-krat višina Everesta.",
+   "me": "Moja razdalja, postavljena pokonci: skoraj {n}-krat višina Everesta."
+  },
+  "more": {
+   "you": "Tvoja razdalja, postavljena pokonci: več kot višina Everesta.",
+   "me": "Moja razdalja, postavljena pokonci: več kot višina Everesta."
+  },
+  "more_multiple": {
+   "you": "Tvoja razdalja, postavljena pokonci: več kot {n}-krat višina Everesta.",
+   "me": "Moja razdalja, postavljena pokonci: več kot {n}-krat višina Everesta."
+  },
+  "detail": "29.032 čevljev nad morjem, kot sta se leta 2020 dogovorila Nepal in Kitajska."
+ },
+ "cirrus_clouds": {
+  "exact": {
+   "you": "Tvoja razdalja naravnost navzgor: višina visokih, pramenastih oblakov.",
+   "me": "Moja razdalja naravnost navzgor: višina visokih, pramenastih oblakov."
+  },
+  "almost": {
+   "you": "Tvoja razdalja naravnost navzgor: skoraj višina visokih, pramenastih oblakov.",
+   "me": "Moja razdalja naravnost navzgor: skoraj višina visokih, pramenastih oblakov."
+  },
+  "detail": "Cirusi so iz samih ledenih kristalov. Zelo lepi, vzemi pulover."
+ },
+ "noctilucent_clouds": {
+  "exact": {
+   "you": "Tvoja razdalja naravnost navzgor: višina najvišjih oblakov na Zemlji.",
+   "me": "Moja razdalja naravnost navzgor: višina najvišjih oblakov na Zemlji."
+  },
+  "almost": {
+   "you": "Tvoja razdalja naravnost navzgor: skoraj višina najvišjih oblakov na Zemlji.",
+   "me": "Moja razdalja naravnost navzgor: skoraj višina najvišjih oblakov na Zemlji."
+  },
+  "detail": "Pokažejo se po sončnem zahodu, večinoma poleti, kot nekateri sorodniki."
+ },
+ "tropopause_equator": {
+  "exact": {
+   "you": "Tvoja razdalja naravnost navzgor z ekvatorja: skoraj vse vreme je pod tabo.",
+   "me": "Moja razdalja naravnost navzgor z ekvatorja: skoraj vse vreme je pod mano."
+  },
+  "almost": {
+   "you": "Tvoja razdalja naravnost navzgor z ekvatorja: še malo do tja, kjer je skoraj vse vreme pod tabo.",
+   "me": "Moja razdalja naravnost navzgor z ekvatorja: še malo do tja, kjer je skoraj vse vreme pod mano."
+  },
+  "detail": "Skoraj vse vreme se dogaja pod to mejo. Dežnik po želji."
+ },
+ "iss_altitude": {
+  "exact": {
+   "you": "Tvoja razdalja naravnost navzgor: višina Mednarodne vesoljske postaje.",
+   "me": "Moja razdalja naravnost navzgor: višina Mednarodne vesoljske postaje."
+  },
+  "almost": {
+   "you": "Tvoja razdalja naravnost navzgor: skoraj višina Mednarodne vesoljske postaje.",
+   "me": "Moja razdalja naravnost navzgor: skoraj višina Mednarodne vesoljske postaje."
+  },
+  "detail": "Leta 2013 je tam gor klepetal majhen robot. Od takrat se je odselil."
+ },
+ "olympus_mons_height": {
+  "exact": {
+   "you": "Tvoja razdalja naravnost navzgor na Marsu: do vrha njegovega najvišjega vulkana.",
+   "me": "Moja razdalja naravnost navzgor na Marsu: do vrha njegovega najvišjega vulkana."
+  },
+  "almost": {
+   "you": "Tvoja razdalja naravnost navzgor na Marsu: skoraj do vrha njegovega najvišjega vulkana.",
+   "me": "Moja razdalja naravnost navzgor na Marsu: skoraj do vrha njegovega najvišjega vulkana."
+  },
+  "multiple": {
+   "you": "Tvoja razdalja naravnost navzgor na Marsu: {n}-krat višina njegovega najvišjega vulkana.",
+   "me": "Moja razdalja naravnost navzgor na Marsu: {n}-krat višina njegovega najvišjega vulkana."
+  },
+  "almost_multiple": {
+   "you": "Tvoja razdalja naravnost navzgor na Marsu: skoraj {n}-krat višina njegovega najvišjega vulkana.",
+   "me": "Moja razdalja naravnost navzgor na Marsu: skoraj {n}-krat višina njegovega najvišjega vulkana."
+  },
+  "more_multiple": {
+   "you": "Tvoja razdalja naravnost navzgor na Marsu: več kot {n}-krat višina njegovega najvišjega vulkana.",
+   "me": "Moja razdalja naravnost navzgor na Marsu: več kot {n}-krat višina njegovega najvišjega vulkana."
+  },
+  "detail": "Olympus Mons je visok za približno dva Everesta in pol. Mars ne pozna skromnosti."
+ },
+ "sunlight_zone_depth": {
+  "exact": {
+   "you": "Tvoja razdalja naravnost navzdol: do dna osončenega pasu morja.",
+   "me": "Moja razdalja naravnost navzdol: do dna osončenega pasu morja."
+  },
+  "almost": {
+   "you": "Tvoja razdalja naravnost navzdol: skoraj do dna osončenega pasu morja.",
+   "me": "Moja razdalja naravnost navzdol: skoraj do dna osončenega pasu morja."
+  },
+  "multiple": {
+   "you": "Tvoja razdalja naravnost navzdol: {n}-krat ves osončeni pas morja.",
+   "me": "Moja razdalja naravnost navzdol: {n}-krat ves osončeni pas morja."
+  },
+  "almost_multiple": {
+   "you": "Tvoja razdalja naravnost navzdol: skoraj {n}-krat ves osončeni pas morja.",
+   "me": "Moja razdalja naravnost navzdol: skoraj {n}-krat ves osončeni pas morja."
+  },
+  "more": {
+   "you": "Tvoja razdalja naravnost navzdol: globlje od osončenega pasu morja.",
+   "me": "Moja razdalja naravnost navzdol: globlje od osončenega pasu morja."
+  },
+  "more_multiple": {
+   "you": "Tvoja razdalja naravnost navzdol: več kot {n}-krat ves osončeni pas morja.",
+   "me": "Moja razdalja naravnost navzdol: več kot {n}-krat ves osončeni pas morja."
+  },
+  "detail": "Pod 660 čevlji je za rastline premalo svetlobe. Vzemi knjigo in svetilko."
+ },
+ "deepest_whale_dive": {
+  "exact": {
+   "you": "Tvoja razdalja naravnost navzdol: globina najglobljega zabeleženega potopa kita.",
+   "me": "Moja razdalja naravnost navzdol: globina najglobljega zabeleženega potopa kita."
+  },
+  "almost": {
+   "you": "Tvoja razdalja naravnost navzdol: skoraj globina najglobljega zabeleženega potopa kita.",
+   "me": "Moja razdalja naravnost navzdol: skoraj globina najglobljega zabeleženega potopa kita."
+  },
+  "multiple": {
+   "you": "Tvoja razdalja naravnost navzdol: {n}-krat globina najglobljega zabeleženega potopa kita.",
+   "me": "Moja razdalja naravnost navzdol: {n}-krat globina najglobljega zabeleženega potopa kita."
+  },
+  "almost_multiple": {
+   "you": "Tvoja razdalja naravnost navzdol: skoraj {n}-krat globina najglobljega zabeleženega potopa kita.",
+   "me": "Moja razdalja naravnost navzdol: skoraj {n}-krat globina najglobljega zabeleženega potopa kita."
+  },
+  "more": {
+   "you": "Tvoja razdalja naravnost navzdol: globlje od najglobljega zabeleženega potopa kita.",
+   "me": "Moja razdalja naravnost navzdol: globlje od najglobljega zabeleženega potopa kita."
+  },
+  "more_multiple": {
+   "you": "Tvoja razdalja naravnost navzdol: več kot {n}-krat globina najglobljega zabeleženega potopa kita.",
+   "me": "Moja razdalja naravnost navzdol: več kot {n}-krat globina najglobljega zabeleženega potopa kita."
+  },
+  "detail": "Cuvierjev kljunati kit, en vdih, 9.816 čevljev. Potem se je moral še vrniti."
+ },
+ "average_ocean_depth": {
+  "exact": {
+   "you": "Tvoja razdalja naravnost navzdol: povprečna globina oceana, vse do dna.",
+   "me": "Moja razdalja naravnost navzdol: povprečna globina oceana, vse do dna."
+  },
+  "almost": {
+   "you": "Tvoja razdalja naravnost navzdol: skoraj povprečna globina oceana, vse do dna.",
+   "me": "Moja razdalja naravnost navzdol: skoraj povprečna globina oceana, vse do dna."
+  },
+  "multiple": {
+   "you": "Tvoja razdalja naravnost navzdol: {n}-krat povprečna globina oceana.",
+   "me": "Moja razdalja naravnost navzdol: {n}-krat povprečna globina oceana."
+  },
+  "almost_multiple": {
+   "you": "Tvoja razdalja naravnost navzdol: skoraj {n}-krat povprečna globina oceana.",
+   "me": "Moja razdalja naravnost navzdol: skoraj {n}-krat povprečna globina oceana."
+  },
+  "more_multiple": {
+   "you": "Tvoja razdalja naravnost navzdol: več kot {n}-krat povprečna globina oceana.",
+   "me": "Moja razdalja naravnost navzdol: več kot {n}-krat povprečna globina oceana."
+  },
+  "detail": "Noben ocean ni povprečen. A če bi bil, 12.080 čevljev."
+ },
+ "challenger_deep": {
+  "exact": {
+   "you": "Tvoja razdalja naravnost navzdol: najgloblja točka v oceanu.",
+   "me": "Moja razdalja naravnost navzdol: najgloblja točka v oceanu."
+  },
+  "almost": {
+   "you": "Tvoja razdalja naravnost navzdol: skoraj najgloblja točka v oceanu.",
+   "me": "Moja razdalja naravnost navzdol: skoraj najgloblja točka v oceanu."
+  },
+  "multiple": {
+   "you": "Tvoja razdalja naravnost navzdol: {n}-krat globina najgloblje točke v oceanu.",
+   "me": "Moja razdalja naravnost navzdol: {n}-krat globina najgloblje točke v oceanu."
+  },
+  "almost_multiple": {
+   "you": "Tvoja razdalja naravnost navzdol: skoraj {n}-krat globina najgloblje točke v oceanu.",
+   "me": "Moja razdalja naravnost navzdol: skoraj {n}-krat globina najgloblje točke v oceanu."
+  },
+  "more": {
+   "you": "Tvoja razdalja naravnost navzdol: globlje od najgloblje točke v oceanu.",
+   "me": "Moja razdalja naravnost navzdol: globlje od najgloblje točke v oceanu."
+  },
+  "more_multiple": {
+   "you": "Tvoja razdalja naravnost navzdol: več kot {n}-krat globina najgloblje točke v oceanu.",
+   "me": "Moja razdalja naravnost navzdol: več kot {n}-krat globina najgloblje točke v oceanu."
+  },
+  "detail": "Imenuje se Challengerjeva globina. Prostorna, temna, brez signala."
+ },
+ "deepest_borehole": {
+  "exact": {
+   "you": "Tvoja razdalja naravnost navzdol: do dna najgloblje vrtine na svetu.",
+   "me": "Moja razdalja naravnost navzdol: do dna najgloblje vrtine na svetu."
+  },
+  "almost": {
+   "you": "Tvoja razdalja naravnost navzdol: skoraj do dna najgloblje vrtine na svetu.",
+   "me": "Moja razdalja naravnost navzdol: skoraj do dna najgloblje vrtine na svetu."
+  },
+  "multiple": {
+   "you": "Tvoja razdalja naravnost navzdol: {n}-krat globina najgloblje vrtine na svetu.",
+   "me": "Moja razdalja naravnost navzdol: {n}-krat globina najgloblje vrtine na svetu."
+  },
+  "almost_multiple": {
+   "you": "Tvoja razdalja naravnost navzdol: skoraj {n}-krat globina najgloblje vrtine na svetu.",
+   "me": "Moja razdalja naravnost navzdol: skoraj {n}-krat globina najgloblje vrtine na svetu."
+  },
+  "more": {
+   "you": "Tvoja razdalja naravnost navzdol: globlje od najgloblje vrtine na svetu.",
+   "me": "Moja razdalja naravnost navzdol: globlje od najgloblje vrtine na svetu."
+  },
+  "more_multiple": {
+   "you": "Tvoja razdalja naravnost navzdol: več kot {n}-krat globina najgloblje vrtine na svetu.",
+   "me": "Moja razdalja naravnost navzdol: več kot {n}-krat globina najgloblje vrtine na svetu."
+  },
+  "detail": "Vrtati so začeli leta 1970 in tja prišli leta 1989. Tebi je šlo hitreje."
+ },
+ "neapolitan_pizzas": {
+  "multiple": {
+   "you": {
+    "plural": {
+     "one": "To je približno {n} neapeljska pica, položena rob ob rob.",
+     "two": "To sta približno {n} neapeljski pici, položeni rob ob rob.",
+     "few": "To so približno {n} neapeljske pice, položene rob ob rob.",
+     "other": "To je približno {n} neapeljskih pic, položenih rob ob rob."
+    }
+   },
+   "me": {
+    "plural": {
+     "one": "To je približno {n} neapeljska pica, položena rob ob rob.",
+     "two": "To sta približno {n} neapeljski pici, položeni rob ob rob.",
+     "few": "To so približno {n} neapeljske pice, položene rob ob rob.",
+     "other": "To je približno {n} neapeljskih pic, položenih rob ob rob."
+    }
+   }
+  },
+  "detail": "Vsaka meri približno 14 palcev, največ po uradnih pravilih. Pravila ne poznajo družinske."
+ },
+ "shortest_legal_bananas": {
+  "multiple": {
+   "you": {
+    "plural": {
+     "one": "To je približno {n} najkrajša banana, ki jo evropska pravila običajno še dovolijo.",
+     "two": "To sta približno {n} najkrajši banani, ki ju evropska pravila običajno še dovolijo, v vrsti.",
+     "few": "To so približno {n} najkrajše banane, ki jih evropska pravila običajno še dovolijo, v vrsti.",
+     "other": "To je približno {n} najkrajših banan, ki jih evropska pravila običajno še dovolijo, v vrsti."
+    }
+   },
+   "me": {
+    "plural": {
+     "one": "To je približno {n} najkrajša banana, ki jo evropska pravila običajno še dovolijo.",
+     "two": "To sta približno {n} najkrajši banani, ki ju evropska pravila običajno še dovolijo, v vrsti.",
+     "few": "To so približno {n} najkrajše banane, ki jih evropska pravila običajno še dovolijo, v vrsti.",
+     "other": "To je približno {n} najkrajših banan, ki jih evropska pravila običajno še dovolijo, v vrsti."
+    }
+   }
+  },
+  "detail": "Vsaka meri 5,5 palca. Ja, za banane obstajajo pravila."
+ },
+ "spaghetti_end_to_end": {
+  "multiple": {
+   "you": {
+    "plural": {
+     "one": "To je približno {n} suh špaget, položen po dolgem.",
+     "two": "To sta približno {n} suha špageta, položena drug za drugim.",
+     "few": "To so približno {n} suhi špageti, položeni drug za drugim.",
+     "other": "To je približno {n} suhih špagetov, položenih drug za drugim."
+    }
+   },
+   "me": {
+    "plural": {
+     "one": "To je približno {n} suh špaget, položen po dolgem.",
+     "two": "To sta približno {n} suha špageta, položena drug za drugim.",
+     "few": "To so približno {n} suhi špageti, položeni drug za drugim.",
+     "other": "To je približno {n} suhih špagetov, položenih drug za drugim."
+    }
+   }
+  },
+  "detail": "Vsak meri 10 palcev in nobeden ni bil prelomljen na pol. Nismo pošasti."
+ },
+ "dna_in_one_cell": {
+  "multiple": {
+   "you": {
+    "plural": {
+     "one": "Za tabo je dolžina vse razvite DNK v {n} tvoji celici.",
+     "two": "Za tabo je dolžina vse razvite DNK v {n} tvojih celicah.",
+     "few": "Za tabo je dolžina vse razvite DNK v {n} tvojih celicah.",
+     "other": "Za tabo je dolžina vse razvite DNK v {n} tvojih celicah."
+    }
+   },
+   "me": {
+    "plural": {
+     "one": "Za mano je dolžina vse razvite DNK v {n} moji celici.",
+     "two": "Za mano je dolžina vse razvite DNK v {n} mojih celicah.",
+     "few": "Za mano je dolžina vse razvite DNK v {n} mojih celicah.",
+     "other": "Za mano je dolžina vse razvite DNK v {n} mojih celicah."
+    }
+   }
+  },
+  "detail": "Približno 6,5 čevlja na celico, celic pa imaš na bilijone. Brez naglice."
+ },
+ "light_microsecond": {
+  "multiple": {
+   "you": {
+    "plural": {
+     "one": "Svetloba bi za to potrebovala približno {n} milijoninko sekunde.",
+     "two": "Svetloba bi za to potrebovala približno {n} milijoninki sekunde.",
+     "few": "Svetloba bi za to potrebovala približno {n} milijoninke sekunde.",
+     "other": "Svetloba bi za to potrebovala približno {n} milijonink sekunde."
+    }
+   },
+   "me": {
+    "plural": {
+     "one": "Svetloba bi za to potrebovala približno {n} milijoninko sekunde.",
+     "two": "Svetloba bi za to potrebovala približno {n} milijoninki sekunde.",
+     "few": "Svetloba bi za to potrebovala približno {n} milijoninke sekunde.",
+     "other": "Svetloba bi za to potrebovala približno {n} milijonink sekunde."
+    }
+   }
+  },
+  "detail": "Po pravici povedano: svetloba se nikoli ne ustavi, da bi pogledala psa."
+ },
+ "sound_one_second": {
+  "multiple": {
+   "you": {
+    "plural": {
+     "one": "Zvok bi za to potreboval približno {n} sekundo.",
+     "two": "Zvok bi za to potreboval približno {n} sekundi.",
+     "few": "Zvok bi za to potreboval približno {n} sekunde.",
+     "other": "Zvok bi za to potreboval približno {n} sekund."
+    }
+   },
+   "me": {
+    "plural": {
+     "one": "Zvok bi za to potreboval približno {n} sekundo.",
+     "two": "Zvok bi za to potreboval približno {n} sekundi.",
+     "few": "Zvok bi za to potreboval približno {n} sekunde.",
+     "other": "Zvok bi za to potreboval približno {n} sekund."
+    }
+   }
+  },
+  "detail": "Zvok je hitrejši. S tabo je lepše."
+ },
+ "earth_spin_one_second": {
+  "multiple": {
+   "you": {
+    "plural": {
+     "one": "Na ekvatorju se Zemlja toliko zavrti v približno {n} sekundi.",
+     "two": "Na ekvatorju se Zemlja toliko zavrti v približno {n} sekundah.",
+     "few": "Na ekvatorju se Zemlja toliko zavrti v približno {n} sekundah.",
+     "other": "Na ekvatorju se Zemlja toliko zavrti v približno {n} sekundah."
+    }
+   },
+   "me": {
+    "plural": {
+     "one": "Na ekvatorju se Zemlja toliko zavrti v približno {n} sekundi.",
+     "two": "Na ekvatorju se Zemlja toliko zavrti v približno {n} sekundah.",
+     "few": "Na ekvatorju se Zemlja toliko zavrti v približno {n} sekundah.",
+     "other": "Na ekvatorju se Zemlja toliko zavrti v približno {n} sekundah."
+    }
+   }
+  },
+  "detail": "Za vajo je imela 4,5 milijarde let."
+ },
+ "earth_orbit_one_second": {
+  "exact": {
+   "you": "Za tabo je pot Zemlje okoli Sonca v eni sekundi.",
+   "me": "Za mano je pot Zemlje okoli Sonca v eni sekundi."
+  },
+  "almost": {
+   "you": "Za tabo je skoraj pot Zemlje okoli Sonca v eni sekundi.",
+   "me": "Za mano je skoraj pot Zemlje okoli Sonca v eni sekundi."
+  },
+  "multiple": {
+   "you": "Za tabo je {n}-krat pot Zemlje okoli Sonca v eni sekundi.",
+   "me": "Za mano je {n}-krat pot Zemlje okoli Sonca v eni sekundi."
+  },
+  "almost_multiple": {
+   "you": "Za tabo je skoraj {n}-krat pot Zemlje okoli Sonca v eni sekundi.",
+   "me": "Za mano je skoraj {n}-krat pot Zemlje okoli Sonca v eni sekundi."
+  },
+  "more": {
+   "you": "Za tabo je pot Zemlje okoli Sonca v eni sekundi in še nekaj več.",
+   "me": "Za mano je pot Zemlje okoli Sonca v eni sekundi in še nekaj več."
+  },
+  "more_multiple": {
+   "you": "Za tabo je več kot {n}-krat pot Zemlje okoli Sonca v eni sekundi.",
+   "me": "Za mano je več kot {n}-krat pot Zemlje okoli Sonca v eni sekundi."
+  },
+  "detail": "Ves ta čas tudi s tabo na krovu, tako da tehnično velja oboje."
+ },
+ "garden_snail_day": {
+  "multiple": {
+   "you": "Za tabo je {n}-krat največji dnevni izlet vrtnega polža.",
+   "me": "Za mano je {n}-krat največji dnevni izlet vrtnega polža."
+  },
+  "detail": "Polži potujejo v koloni in si delijo sluz. Upamo, da pri tebi ni bilo tako."
+ },
+ "honeybee_heather_trip": {
+  "exact": {
+   "you": "Za tabo je pot čebele do dobre rese.",
+   "me": "Za mano je pot čebele do dobre rese."
+  },
+  "almost": {
+   "you": "Za tabo je skoraj pot čebele do dobre rese.",
+   "me": "Za mano je skoraj pot čebele do dobre rese."
+  },
+  "multiple": {
+   "you": "Za tabo je {n}-krat pot čebele do dobre rese.",
+   "me": "Za mano je {n}-krat pot čebele do dobre rese."
+  },
+  "almost_multiple": {
+   "you": "Za tabo je skoraj {n}-krat pot čebele do dobre rese.",
+   "me": "Za mano je skoraj {n}-krat pot čebele do dobre rese."
+  },
+  "more": {
+   "you": "Za tabo je pot čebele do dobre rese in še nekaj več.",
+   "me": "Za mano je pot čebele do dobre rese in še nekaj več."
+  },
+  "more_multiple": {
+   "you": "Za tabo je več kot {n}-krat pot čebele do dobre rese.",
+   "me": "Za mano je več kot {n}-krat pot čebele do dobre rese."
+  },
+  "detail": "To je v eno smer. Nakup mora še odnesti domov."
+ },
+ "phobos_length": {
+  "exact": {
+   "you": "Za tabo je dolžina ene od Marsovih lun.",
+   "me": "Za mano je dolžina ene od Marsovih lun."
+  },
+  "almost": {
+   "you": "Za tabo je skoraj dolžina ene od Marsovih lun.",
+   "me": "Za mano je skoraj dolžina ene od Marsovih lun."
+  },
+  "multiple": {
+   "you": "Za tabo je {n}-krat dolžina ene od Marsovih lun.",
+   "me": "Za mano je {n}-krat dolžina ene od Marsovih lun."
+  },
+  "almost_multiple": {
+   "you": "Za tabo je skoraj {n}-krat dolžina ene od Marsovih lun.",
+   "me": "Za mano je skoraj {n}-krat dolžina ene od Marsovih lun."
+  },
+  "more": {
+   "you": "Za tabo je dolžina ene od Marsovih lun in še nekaj več.",
+   "me": "Za mano je dolžina ene od Marsovih lun in še nekaj več."
+  },
+  "more_multiple": {
+   "you": "Za tabo je več kot {n}-krat dolžina ene od Marsovih lun.",
+   "me": "Za mano je več kot {n}-krat dolžina ene od Marsovih lun."
+  },
+  "detail": "Fobos je dolg 17 milj in ima obliko krompirja. Tako pravi NASA, ne mi."
+ },
+ "neutron_star_width": {
+  "exact": {
+   "you": "Za tabo je širina cele nevtronske zvezde.",
+   "me": "Za mano je širina cele nevtronske zvezde."
+  },
+  "almost": {
+   "you": "Za tabo je skoraj širina cele nevtronske zvezde.",
+   "me": "Za mano je skoraj širina cele nevtronske zvezde."
+  },
+  "detail": "Masa sonca na površini mesta. Parkiranje je nočna mora."
+ },
+ "cd_spiral_track": {
+  "exact": {
+   "you": "Za tabo je cela spiralna sled na CD-ju, odvita.",
+   "me": "Za mano je cela spiralna sled na CD-ju, odvita."
+  },
+  "almost": {
+   "you": "Za tabo je skoraj cela spiralna sled na CD-ju, odvita.",
+   "me": "Za mano je skoraj cela spiralna sled na CD-ju, odvita."
+  },
+  "multiple": {
+   "you": "Za tabo je {n}-krat cela spiralna sled na CD-ju, odvita.",
+   "me": "Za mano je {n}-krat cela spiralna sled na CD-ju, odvita."
+  },
+  "almost_multiple": {
+   "you": "Za tabo je skoraj {n}-krat cela spiralna sled na CD-ju, odvita.",
+   "me": "Za mano je skoraj {n}-krat cela spiralna sled na CD-ju, odvita."
+  },
+  "more": {
+   "you": "Za tabo je cela spiralna sled na CD-ju, odvita, in še nekaj več.",
+   "me": "Za mano je cela spiralna sled na CD-ju, odvita, in še nekaj več."
+  },
+  "more_multiple": {
+   "you": "Za tabo je več kot {n}-krat cela spiralna sled na CD-ju, odvita.",
+   "me": "Za mano je več kot {n}-krat cela spiralna sled na CD-ju, odvita."
+  },
+  "detail": "Ena spirala, 74 minut, skupaj s pesmijo, ki jo vsi preskočijo."
+ },
+ "space_fifth": {
+  "exact": {
+   "you": "Tvoja razdalja naravnost navzgor: petina poti do vesolja.",
+   "me": "Moja razdalja naravnost navzgor: petina poti do vesolja."
+  },
+  "almost": {
+   "you": "Tvoja razdalja naravnost navzgor: skoraj petina poti do vesolja.",
+   "me": "Moja razdalja naravnost navzgor: skoraj petina poti do vesolja."
+  },
+  "detail": "Vesolje se začne približno 62 milj visoko. Bliže kot večina vikend izletov."
+ },
+ "space_three_quarters": {
+  "exact": {
+   "you": "Tvoja razdalja naravnost navzgor: tri četrtine poti do vesolja.",
+   "me": "Moja razdalja naravnost navzgor: tri četrtine poti do vesolja."
+  },
+  "almost": {
+   "you": "Tvoja razdalja naravnost navzgor: skoraj tri četrtine poti do vesolja.",
+   "me": "Moja razdalja naravnost navzgor: skoraj tri četrtine poti do vesolja."
+  },
+  "detail": "Vesolje se začne približno 62 milj visoko. Od tu je nebo skoraj črno."
+ },
+ "space_tenth": {
+  "exact": {
+   "you": "Tvoja razdalja naravnost navzgor: desetina poti do vesolja.",
+   "me": "Moja razdalja naravnost navzgor: desetina poti do vesolja."
+  },
+  "almost": {
+   "you": "Tvoja razdalja naravnost navzgor: skoraj desetina poti do vesolja.",
+   "me": "Moja razdalja naravnost navzgor: skoraj desetina poti do vesolja."
+  },
+  "detail": "Vesolje se začne približno 62 milj visoko. To je bliže, kot si misliš."
+ },
+ "space_quarter": {
+  "exact": {
+   "you": "Tvoja razdalja naravnost navzgor: četrtina poti do vesolja.",
+   "me": "Moja razdalja naravnost navzgor: četrtina poti do vesolja."
+  },
+  "almost": {
+   "you": "Tvoja razdalja naravnost navzgor: skoraj četrtina poti do vesolja.",
+   "me": "Moja razdalja naravnost navzgor: skoraj četrtina poti do vesolja."
+  },
+  "detail": "Vesolje se začne približno 62 milj visoko. Za zdaj brez gneče."
+ },
+ "space_third": {
+  "exact": {
+   "you": "Tvoja razdalja naravnost navzgor: tretjina poti do vesolja.",
+   "me": "Moja razdalja naravnost navzgor: tretjina poti do vesolja."
+  },
+  "almost": {
+   "you": "Tvoja razdalja naravnost navzgor: skoraj tretjina poti do vesolja.",
+   "me": "Moja razdalja naravnost navzgor: skoraj tretjina poti do vesolja."
+  },
+  "detail": "Vesolje se začne približno 62 milj visoko. Še je čas za obrat."
+ },
+ "space_half": {
+  "exact": {
+   "you": "Tvoja razdalja naravnost navzgor: pol poti do vesolja.",
+   "me": "Moja razdalja naravnost navzgor: pol poti do vesolja."
+  },
+  "almost": {
+   "you": "Tvoja razdalja naravnost navzgor: skoraj pol poti do vesolja.",
+   "me": "Moja razdalja naravnost navzgor: skoraj pol poti do vesolja."
+  },
+  "detail": "Vesolje se začne približno 62 milj visoko. Vreme in ptice so že pod tabo."
+ }
+}

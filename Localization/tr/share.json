@@ -1,0 +1,118 @@
+{
+ "share.action.share": "Paylaş",
+ "share.action.shareAll": "Tümü",
+ "share.action.photo": "Fotoğrafım",
+ "share.action.save": "Kaydet",
+ "share.action.edit": "Düzenle",
+ "share.button.card": "Bu kartı paylaş",
+ "share.all.save": "Tümünü Fotoğraflar’a kaydet",
+ "share.cancel": "Vazgeç",
+ "share.ok": "Tamam",
+ "share.save.done": {
+  "plural": {
+   "one": "Fotoğraflar’a kaydedildi",
+   "other": "%lld görsel Fotoğraflar’a kaydedildi"
+  }
+ },
+ "share.save.denied.title": "Factum Fotoğraflar’a ekleyemiyor",
+ "share.save.denied.message": "Görsel kaydetmek için Ayarlar’da Factum’un fotoğraf eklemesine izin ver.",
+ "share.save.openSettings": "Ayarlar’ı Aç",
+ "share.save.failed": "Görsel kaydedilemedi.",
+ "share.error.render": "Görsel oluşturulamadı.",
+ "share.edit.title": "Kartın",
+ "share.edit.format": "Biçim",
+ "share.format.story": "Hikâye",
+ "share.format.post": "Gönderi",
+ "share.format.sticker": "Fotoğrafım",
+ "share.edit.name": "Adımı göster",
+ "share.edit.flights": "Katları göster",
+ "share.edit.date": "Tarihi göster",
+ "share.edit.mark": "Factum damgası",
+ "share.edit.done": "Bitti",
+ "share.mark.hide": "Factum damgası açık. Gizlemek için iki kez dokun.",
+ "share.mark.show": "Factum damgası gizli. Göstermek için iki kez dokun.",
+ "share.photo.title": "Fotoğrafım",
+ "share.photo.change": "Fotoğrafı değiştir",
+ "share.photo.hint": "Çıkartmayı sürükle, büyüt ve döndür.",
+ "share.photo.failed": "Bu fotoğraf açılamadı.",
+ "share.photo.sticker": "Çıkartma",
+ "share.photo.move.up": "Yukarı taşı",
+ "share.photo.move.down": "Aşağı taşı",
+ "share.photo.move.left": "Sola taşı",
+ "share.photo.move.right": "Sağa taşı",
+ "share.photo.turn.left": "Sola döndür",
+ "share.photo.turn.right": "Sağa döndür",
+ "share.image.example": "Örnek gün",
+ "share.image.number.today": "Bugün %@ yol aldım.",
+ "share.image.number.week": "Bu hafta %@ yol aldım.",
+ "share.image.number.month": "Bu ay %@ yol aldım.",
+ "share.image.number.past": "%@ yol aldım.",
+ "share.image.number.detail.foot": "Yaya",
+ "share.image.number.detail.wheelchair": "Tekerlekli sandalyemle",
+ "share.image.foot.today": "Bugün yaya %@",
+ "share.image.pushed.today": "Bugün sandalyeyle %@",
+ "share.image.foot.soFar": "Bugün şu ana dek yaya %@",
+ "share.image.pushed.soFar": "Şu ana dek sandalyeyle %@",
+ "share.image.foot.week": "Bu hafta yaya %@",
+ "share.image.pushed.week": "Bu hafta sandalyeyle %@",
+ "share.image.foot.month": "Bu ay yaya %@",
+ "share.image.pushed.month": "Bu ay sandalyeyle %@",
+ "share.image.foot.past": "Yaya %@",
+ "share.image.pushed.past": "Sandalyeyle %@",
+ "share.image.flights.today": {
+  "plural": {
+   "one": "Bugün %lld kat merdiven",
+   "other": "Bugün %lld kat merdiven"
+  }
+ },
+ "share.image.flights.week": {
+  "plural": {
+   "one": "Bu hafta %lld kat merdiven",
+   "other": "Bu hafta %lld kat merdiven"
+  }
+ },
+ "share.image.flights.month": {
+  "plural": {
+   "one": "Bu ay %lld kat merdiven",
+   "other": "Bu ay %lld kat merdiven"
+  }
+ },
+ "share.image.flights.past": {
+  "plural": {
+   "one": "%lld kat merdiven",
+   "other": "%lld kat merdiven"
+  }
+ },
+ "share.image.bestDay.one": "Asıl yükü %@ taşıdı.",
+ "share.image.bestDay.two": "%1$@ ve %2$@ asıl yükü taşıdı.",
+ "share.image.bestDay.detail.foot": "En iyi günümde yaya %@",
+ "share.image.bestDay.detail.wheelchair": "En iyi günümde sandalyeyle %@",
+ "share.image.about": "yaklaşık %@",
+ "share.image.start": "başlangıç",
+ "share.image.stat.onFoot": "yaya",
+ "share.image.stat.pushed": "sandalyeyle",
+ "share.image.stat.bestDay": "en iyi gün",
+ "share.image.stat.flights": {
+  "plural": {
+   "one": "kat",
+   "other": "kat"
+  }
+ },
+ "share.image.stat.steps": {
+  "plural": {
+   "one": "adım",
+   "other": "adım"
+  }
+ },
+ "share.image.stat.pushes": {
+  "plural": {
+   "one": "itiş",
+   "other": "itiş"
+  }
+ },
+ "share.edit.style": "Stil",
+ "share.style.classic": "Klasik",
+ "share.style.plain": "Sade",
+ "share.style.lime": "Yeşil",
+ "share.style.pro": "Sade ve Yeşil, Factum Pro’ya dahil."
+}

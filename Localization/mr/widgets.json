@@ -1,0 +1,23 @@
+{
+ "widget.today.name": "आज",
+ "widget.today.description": "तुमचा दिवस कशाएवढा भरला.",
+ "widget.today.empty": "तुमचा दिवस पाहण्यासाठी Factum उघडा.",
+ "widget.today.empty.short": "Factum उघडा",
+ "widget.today.distance": "आज %@",
+ "widget.today.under": "आज",
+ "widget.today.ready": "तुमचा दिवस तयार आहे.",
+ "widget.example": "उदाहरणाचा दिवस",
+ "widget.locked": "हे विजेट Factum Pro सोबत मिळते.",
+ "widget.locked.short": "Factum Pro",
+ "widget.live.run": "धाव",
+ "widget.live.walk": "फेरी",
+ "widget.live.paused": "थांबवलेलं",
+ "widget.live.togo": "पुढे: %2$@, %1$@",
+ "widget.live.next": "पुढे: %1$@, %2$@",
+ "widget.live.passed": {
+  "plural": {
+   "one": "%lld पराक्रम पार",
+   "other": "%lld पराक्रम पार"
+  }
+ }
+}

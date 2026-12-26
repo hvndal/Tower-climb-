@@ -1,0 +1,14 @@
+{
+  "intent.today.title": "Що в мене сьогодні?",
+  "intent.today.description": "Каже, скільки ви подолали сьогодні й із чим це можна порівняти.",
+  "intent.startRun.title": "Почати пробіжку",
+  "intent.startRun.description": "Відкриває Factum на екрані тренування.",
+  "intent.showDay.title": "Показати мій день",
+  "intent.showDay.description": "Відкриває у Factum підсумок вашого дня.",
+  "intent.showWeek.title": "Показати мій тиждень",
+  "intent.showWeek.description": "Відкриває у Factum підсумок вашого тижня.",
+  "intent.today.nothing": "Сьогодні ще нічого не записано.",
+  "intent.today.example": "Factum поки показує приклад дня. Підключіть Apple Здоров’я в застосунку, щоб побачити свій.",
+  "intent.today.distance": "Ви сьогодні подолали %@.",
+  "intent.today.sentence": "Ви сьогодні подолали %1$@. %2$@"
+}

@@ -1,0 +1,20 @@
+{
+  "collection.empty": "Aquí se irán juntando tus hazañas.",
+  "collection.filter": "Filtrar",
+  "collection.filter.all": "Todo",
+  "collection.settings": "Configuración",
+  "collection.kind.transport": "Transporte",
+  "collection.kind.food": "Comida",
+  "collection.kind.science": "Ciencia",
+  "collection.kind.deep": "Mar profundo",
+  "collection.kind.odd": "Curiosidades",
+  "collection.date.week": "Semana del %@",
+  "collection.date.run": "En una salida, %@",
+  "collection.older.note": "Las antiguas se guardan en tu iPhone. Factum Pro las muestra todas.",
+  "collection.older.button": "Ver Factum Pro",
+  "collection.truth.recorded": "Dato documentado",
+  "collection.truth.disputed": "En disputa: hay versiones",
+  "collection.truth.legend": "Leyenda",
+  "collection.detail.source": "Fuente: %@",
+  "collection.detail.run": "Superada en una salida de %@."
+}

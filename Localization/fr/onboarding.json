@@ -1,0 +1,9 @@
+{
+ "onboarding.welcome.headline": "Tu as fait fort aujourd’hui.\nDécouvre quoi.",
+ "onboarding.welcome.highlight": "Découvre quoi.",
+ "onboarding.welcome.connect": "Connecter Apple Santé",
+ "onboarding.welcome.notnow": "Pas maintenant",
+ "onboarding.connect.failed": "Apple Santé ne s’est pas ouvert. Réessaie.",
+ "onboarding.notifications.body": "Une notification par jour au maximum, le soir, et seulement si tu as bougé. Aucun chiffre sur l’écran verrouillé.",
+ "onboarding.continue": "Continuer"
+}

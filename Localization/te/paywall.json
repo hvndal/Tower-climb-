@@ -1,0 +1,69 @@
+{
+  "paywall.headline": "Factum Proతో పెద్ద ఘనతలు.",
+  "paywall.feature.history": "30 రోజులే కాదు, మీ పూర్తి సేకరణ",
+  "paywall.feature.feats": "మీ నెల రీక్యాప్",
+  "paywall.feature.target": "మీరు పరుగెత్తే లక్ష్య ఘనతను ఎంచుకోండి",
+  "paywall.feature.spoken": "పరుగెత్తేటప్పుడు మాటల్లో కౌంట్‌డౌన్‌లు",
+  "paywall.feature.watch": "పూర్తి Apple Watch యాప్, కాంప్లికేషన్‌లు",
+  "paywall.feature.widgets": "అన్ని విడ్జెట్‌లు",
+  "paywall.feature.share": "షేర్ చిత్రాలకు మరిన్ని శైలులు",
+  "paywall.free": "ఈ రోజు, మీ వారం, లైవ్ పరుగులు, గత 30 రోజులు ఉచితంగానే ఉంటాయి.",
+  "paywall.plan.monthly": "నెలవారీ",
+  "paywall.plan.sixmonths": "6 నెలలు",
+  "paywall.plan.yearly": "వార్షికం",
+  "paywall.bestvalue": "ఉత్తమ విలువ",
+  "paywall.price.monthly": "నెలకు %@",
+  "paywall.price.sixmonths": "6 నెలలకు %@",
+  "paywall.price.yearly": "ఏడాదికి %@",
+  "paywall.permonth": "నెలకు %@",
+  "paywall.saving": "నెలవారీ కంటే %@ తక్కువ",
+  "paywall.trial.days": {
+    "plural": {
+      "one": "%lld రోజు ఉచితం",
+      "other": "%lld రోజులు ఉచితం"
+    }
+  },
+  "paywall.cta.trial": "ఉచిత ట్రయల్ ప్రారంభించండి",
+  "paywall.cta.subscribe": "సబ్‌స్క్రైబ్ చేయండి",
+  "paywall.terms.monthly": "నెలకు %@. మీరు రద్దు చేసే వరకు ప్రతి నెలా పునరుద్ధరించబడుతుంది.",
+  "paywall.terms.sixmonths": "6 నెలలకు %@. మీరు రద్దు చేసే వరకు పునరుద్ధరించబడుతుంది.",
+  "paywall.terms.yearly": "ఏడాదికి %@. మీరు రద్దు చేసే వరకు ప్రతి ఏటా పునరుద్ధరించబడుతుంది.",
+  "paywall.terms.monthly.trial": {
+    "plural": {
+      "one": "%1$lld రోజు ఉచితం, తర్వాత నెలకు %2$@. మీరు రద్దు చేసే వరకు ప్రతి నెలా పునరుద్ధరణ.",
+      "other": "%1$lld రోజులు ఉచితం, తర్వాత నెలకు %2$@. మీరు రద్దు చేసే వరకు ప్రతి నెలా పునరుద్ధరణ."
+    }
+  },
+  "paywall.terms.sixmonths.trial": {
+    "plural": {
+      "one": "%1$lld రోజు ఉచితం, తర్వాత 6 నెలలకు %2$@. మీరు రద్దు చేసే వరకు పునరుద్ధరణ.",
+      "other": "%1$lld రోజులు ఉచితం, తర్వాత 6 నెలలకు %2$@. మీరు రద్దు చేసే వరకు పునరుద్ధరణ."
+    }
+  },
+  "paywall.terms.yearly.trial": {
+    "plural": {
+      "one": "%1$lld రోజు ఉచితం, తర్వాత ఏడాదికి %2$@. మీరు రద్దు చేసే వరకు ప్రతి ఏటా పునరుద్ధరణ.",
+      "other": "%1$lld రోజులు ఉచితం, తర్వాత ఏడాదికి %2$@. మీరు రద్దు చేసే వరకు ప్రతి ఏటా పునరుద్ధరణ."
+    }
+  },
+  "paywall.reminder": {
+    "plural": {
+      "one": "ట్రయల్ ముగియడానికి %lld రోజు ముందు మీకు గుర్తు చేస్తాం.",
+      "other": "ట్రయల్ ముగియడానికి %lld రోజుల ముందు మీకు గుర్తు చేస్తాం."
+    }
+  },
+  "paywall.payment": "మీ Apple ఖాతా ద్వారా చెల్లింపు. పునరుద్ధరణకు కనీసం ఒక రోజు ముందు సెట్టింగ్‌లలో రద్దు చేయండి.",
+  "paywall.keep": "Pro ముగిసినా, ఏదీ తొలగించబడదు.",
+  "paywall.restore": "కొనుగోళ్లను పునరుద్ధరించండి",
+  "paywall.terms.link": "వినియోగ నిబంధనలు",
+  "paywall.privacy.link": "గోప్యత",
+  "paywall.manage": "సబ్‌స్క్రిప్షన్ నిర్వహించండి",
+  "paywall.active": "మీకు Factum Pro ఉంది.",
+  "paywall.unavailable": "App Store స్పందించడం లేదు, కాబట్టి ధరలు చూపలేకపోతున్నాం. ఆన్‌లైన్‌లో ఉన్నప్పుడు మళ్లీ ప్రయత్నించండి.",
+  "paywall.retry": "మళ్లీ ప్రయత్నించండి",
+  "paywall.pending": "ఆమోదం కోసం వేచి ఉన్నాం. ఆమోదం రాగానే Pro దానంతట అదే ఆన్ అవుతుంది.",
+  "paywall.failed": "కొనుగోలు పూర్తి కాలేదు. దయచేసి మళ్లీ ప్రయత్నించండి.",
+  "paywall.restore.done": "Factum Pro తిరిగి వచ్చింది.",
+  "paywall.restore.none": "ఈ Apple ఖాతాలో పునరుద్ధరించడానికి సబ్‌స్క్రిప్షన్ లేదు.",
+  "paywall.restore.failed": "App Storeను చేరలేకపోయాం. తర్వాత మళ్లీ ప్రయత్నించండి."
+}

@@ -1,0 +1,8 @@
+{
+ "CFBundleDisplayName": "Factum",
+ "NSHealthShareUsageDescription": "Factum lit tes pas, ta distance et tes étages montés pour montrer ce que représente ta journée. Tes données Santé restent sur ton appareil.",
+ "NSHealthUpdateUsageDescription": "Factum enregistre tes courses et tes marches, avec leur itinéraire, dans Santé.",
+ "NSLocationWhenInUseUsageDescription": "Factum utilise ta position uniquement pendant une course ou une marche que tu démarres, pour mesurer la distance et tracer ton itinéraire.",
+ "NSMotionUsageDescription": "Factum compte tes pas pour estimer la distance quand le GPS n’est pas disponible.",
+ "NSPhotoLibraryAddUsageDescription": "Factum enregistre une image dans ta photothèque quand tu touches « Garder »."
+}

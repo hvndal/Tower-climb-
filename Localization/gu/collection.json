@@ -1,0 +1,20 @@
+{
+ "collection.empty": "તમારી સિદ્ધિઓ અહીં ભેગી થશે.",
+ "collection.filter": "ફિલ્ટર",
+ "collection.filter.all": "બધા",
+ "collection.settings": "સેટિંગ્સ",
+ "collection.kind.transport": "પરિવહન",
+ "collection.kind.food": "ખોરાક",
+ "collection.kind.science": "વિજ્ઞાન",
+ "collection.kind.deep": "ઊંડો સમુદ્ર",
+ "collection.kind.odd": "અજબગજબ",
+ "collection.date.week": "%@ નું અઠવાડિયું",
+ "collection.date.run": "દોડ દરમિયાન, %@",
+ "collection.older.note": "જૂની સિદ્ધિઓ તમારા iPhone પર રહે છે. Factum Pro તે બધી બતાવે છે.",
+ "collection.older.button": "Factum Pro જુઓ",
+ "collection.truth.recorded": "નોંધાયેલી હકીકત",
+ "collection.truth.disputed": "વિવાદિત: સ્રોતો અલગ પડે છે",
+ "collection.truth.legend": "દંતકથા",
+ "collection.detail.source": "સ્રોત: %@",
+ "collection.detail.run": "%@ ની દોડ દરમિયાન પસાર કરી."
+}

@@ -1,0 +1,126 @@
+{
+ "share.action.share": "שיתוף",
+ "share.action.shareAll": "שיתוף הכול",
+ "share.action.photo": "התמונה שלי",
+ "share.action.save": "שמירה",
+ "share.action.edit": "עריכה",
+ "share.button.card": "שיתוף הכרטיס הזה",
+ "share.all.save": "שמירת הכול ב״תמונות״",
+ "share.cancel": "ביטול",
+ "share.ok": "אישור",
+ "share.save.denied.title": "Factum לא יכול להוסיף ל״תמונות״",
+ "share.save.denied.message": "כדי לשמור תמונות, אפשרו ל-Factum להוסיף תמונות ב״הגדרות״.",
+ "share.save.openSettings": "פתיחת ההגדרות",
+ "share.save.failed": "לא ניתן היה לשמור את התמונה.",
+ "share.error.render": "לא ניתן היה ליצור את התמונה.",
+ "share.edit.title": "הכרטיס שלכם",
+ "share.edit.format": "פורמט",
+ "share.format.story": "סטורי",
+ "share.format.post": "פוסט",
+ "share.format.sticker": "התמונה שלי",
+ "share.edit.name": "הצגת השם שלי",
+ "share.edit.flights": "הצגת קומות",
+ "share.edit.date": "הצגת התאריך",
+ "share.edit.mark": "סימן Factum",
+ "share.edit.done": "סיום",
+ "share.mark.hide": "סימן Factum מוצג. הקשה כפולה להסתרה.",
+ "share.mark.show": "סימן Factum מוסתר. הקשה כפולה להצגה.",
+ "share.photo.title": "התמונה שלי",
+ "share.photo.change": "החלפת תמונה",
+ "share.photo.hint": "גררו, צבטו וסובבו את המדבקה.",
+ "share.photo.failed": "לא ניתן היה לפתוח את התמונה.",
+ "share.photo.sticker": "מדבקה",
+ "share.photo.move.up": "הזזה למעלה",
+ "share.photo.move.down": "הזזה למטה",
+ "share.photo.move.left": "הזזה שמאלה",
+ "share.photo.move.right": "הזזה ימינה",
+ "share.photo.turn.left": "סיבוב שמאלה",
+ "share.photo.turn.right": "סיבוב ימינה",
+ "share.image.example": "יום לדוגמה",
+ "share.image.number.today": "עברתי היום %@.",
+ "share.image.number.week": "עברתי השבוע %@.",
+ "share.image.number.month": "עברתי החודש %@.",
+ "share.image.number.past": "עברתי %@.",
+ "share.image.number.detail.foot": "ברגל",
+ "share.image.number.detail.wheelchair": "בכיסא הגלגלים שלי",
+ "share.image.foot.today": "%@ ברגל היום",
+ "share.image.pushed.today": "%@ בכיסא גלגלים היום",
+ "share.image.foot.soFar": "%@ ברגל היום עד כה",
+ "share.image.pushed.soFar": "%@ בכיסא גלגלים היום עד כה",
+ "share.image.foot.week": "%@ ברגל השבוע",
+ "share.image.pushed.week": "%@ בכיסא גלגלים השבוע",
+ "share.image.foot.month": "%@ ברגל החודש",
+ "share.image.pushed.month": "%@ בכיסא גלגלים החודש",
+ "share.image.foot.past": "%@ ברגל",
+ "share.image.pushed.past": "%@ בכיסא גלגלים",
+ "share.image.bestDay.one": "%@ עשה את רוב העבודה.",
+ "share.image.bestDay.two": "%1$@ ו%2$@ עשו את רוב העבודה.",
+ "share.image.bestDay.detail.foot": "%@ ברגל ביום הכי טוב שלי",
+ "share.image.bestDay.detail.wheelchair": "%@ בכיסא גלגלים ביום הכי טוב שלי",
+ "share.image.about": "בערך %@",
+ "share.image.start": "התחלה",
+ "share.image.stat.onFoot": "ברגל",
+ "share.image.stat.pushed": "בגלגלים",
+ "share.image.stat.bestDay": "היום הכי טוב",
+ "share.edit.style": "סגנון",
+ "share.style.classic": "קלאסי",
+ "share.style.plain": "נקי",
+ "share.style.lime": "ליים",
+ "share.style.pro": "״נקי״ ו״ליים״ הם חלק מ-Factum Pro.",
+ "share.save.done": {
+  "plural": {
+   "one": "נשמר ב״תמונות״",
+   "two": "שתי תמונות נשמרו ב״תמונות״",
+   "other": "%lld תמונות נשמרו ב״תמונות״"
+  }
+ },
+ "share.image.flights.today": {
+  "plural": {
+   "one": "קומה אחת היום",
+   "two": "שתי קומות היום",
+   "other": "%lld קומות היום"
+  }
+ },
+ "share.image.flights.week": {
+  "plural": {
+   "one": "קומה אחת השבוע",
+   "two": "שתי קומות השבוע",
+   "other": "%lld קומות השבוע"
+  }
+ },
+ "share.image.flights.month": {
+  "plural": {
+   "one": "קומה אחת החודש",
+   "two": "שתי קומות החודש",
+   "other": "%lld קומות החודש"
+  }
+ },
+ "share.image.flights.past": {
+  "plural": {
+   "one": "קומה אחת",
+   "two": "שתי קומות",
+   "other": "%lld קומות"
+  }
+ },
+ "share.image.stat.flights": {
+  "plural": {
+   "one": "קומה",
+   "two": "קומות",
+   "other": "קומות"
+  }
+ },
+ "share.image.stat.steps": {
+  "plural": {
+   "one": "צעד",
+   "two": "צעדים",
+   "other": "צעדים"
+  }
+ },
+ "share.image.stat.pushes": {
+  "plural": {
+   "one": "דחיפה",
+   "two": "דחיפות",
+   "other": "דחיפות"
+  }
+ }
+}

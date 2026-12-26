@@ -1,0 +1,118 @@
+{
+ "share.action.share": "شیئر",
+ "share.action.shareAll": "سب شیئر",
+ "share.action.photo": "میری تصویر",
+ "share.action.save": "محفوظ",
+ "share.action.edit": "ترمیم",
+ "share.button.card": "یہ کارڈ شیئر کریں",
+ "share.all.save": "سب کو تصاویر میں محفوظ کریں",
+ "share.cancel": "منسوخ کریں",
+ "share.ok": "ٹھیک ہے",
+ "share.save.done": {
+  "plural": {
+   "one": "تصاویر میں محفوظ ہو گئی",
+   "other": "%lld تصویریں تصاویر میں محفوظ ہو گئیں"
+  }
+ },
+ "share.save.denied.title": "Factum تصاویر میں شامل نہیں کر سکتا",
+ "share.save.denied.message": "تصویریں محفوظ کرنے کے لیے سیٹنگز میں Factum کو تصاویر شامل کرنے کی اجازت دیں۔",
+ "share.save.openSettings": "سیٹنگز کھولیں",
+ "share.save.failed": "تصویر محفوظ نہیں ہو سکی۔",
+ "share.error.render": "تصویر بن نہیں سکی۔",
+ "share.edit.title": "آپ کا کارڈ",
+ "share.edit.format": "فارمیٹ",
+ "share.format.story": "اسٹوری",
+ "share.format.post": "پوسٹ",
+ "share.format.sticker": "میری تصویر",
+ "share.edit.name": "میرا نام دکھائیں",
+ "share.edit.flights": "منزلیں دکھائیں",
+ "share.edit.date": "تاریخ دکھائیں",
+ "share.edit.mark": "Factum نشان",
+ "share.edit.done": "ہو گیا",
+ "share.mark.hide": "Factum نشان دکھایا ہوا۔ چھپانے کو دو بار تھپتھپائیں۔",
+ "share.mark.show": "Factum نشان چھپا ہوا۔ دکھانے کو دو بار تھپتھپائیں۔",
+ "share.photo.title": "میری تصویر",
+ "share.photo.change": "تصویر بدلیں",
+ "share.photo.hint": "اسٹیکر کھینچیں، چٹکی سے بڑا کریں اور گھمائیں۔",
+ "share.photo.failed": "وہ تصویر نہیں کھل سکی۔",
+ "share.photo.sticker": "اسٹیکر",
+ "share.photo.move.up": "اوپر لے جائیں",
+ "share.photo.move.down": "نیچے لے جائیں",
+ "share.photo.move.left": "بائیں لے جائیں",
+ "share.photo.move.right": "دائیں لے جائیں",
+ "share.photo.turn.left": "بائیں گھمائیں",
+ "share.photo.turn.right": "دائیں گھمائیں",
+ "share.image.example": "مثالی دن",
+ "share.image.number.today": "میں نے آج %@ طے کیا۔",
+ "share.image.number.week": "میں نے اس ہفتے %@ طے کیا۔",
+ "share.image.number.month": "میں نے اس مہینے %@ طے کیا۔",
+ "share.image.number.past": "میں نے %@ طے کیا۔",
+ "share.image.number.detail.foot": "پیدل",
+ "share.image.number.detail.wheelchair": "اپنی وہیل چیئر پر",
+ "share.image.foot.today": "آج %@ پیدل",
+ "share.image.pushed.today": "آج وہیل چیئر پر %@",
+ "share.image.foot.soFar": "آج اب تک %@ پیدل",
+ "share.image.pushed.soFar": "آج اب تک وہیل چیئر پر %@",
+ "share.image.foot.week": "اس ہفتے %@ پیدل",
+ "share.image.pushed.week": "اس ہفتے وہیل چیئر پر %@",
+ "share.image.foot.month": "اس مہینے %@ پیدل",
+ "share.image.pushed.month": "اس مہینے وہیل چیئر پر %@",
+ "share.image.foot.past": "%@ پیدل",
+ "share.image.pushed.past": "وہیل چیئر پر %@",
+ "share.image.flights.today": {
+  "plural": {
+   "one": "آج سیڑھیوں کی %lld منزل",
+   "other": "آج سیڑھیوں کی %lld منزلیں"
+  }
+ },
+ "share.image.flights.week": {
+  "plural": {
+   "one": "اس ہفتے سیڑھیوں کی %lld منزل",
+   "other": "اس ہفتے سیڑھیوں کی %lld منزلیں"
+  }
+ },
+ "share.image.flights.month": {
+  "plural": {
+   "one": "اس مہینے سیڑھیوں کی %lld منزل",
+   "other": "اس مہینے سیڑھیوں کی %lld منزلیں"
+  }
+ },
+ "share.image.flights.past": {
+  "plural": {
+   "one": "سیڑھیوں کی %lld منزل",
+   "other": "سیڑھیوں کی %lld منزلیں"
+  }
+ },
+ "share.image.bestDay.one": "سب سے بھاری کام %@ نے کیا۔",
+ "share.image.bestDay.two": "سب سے بھاری کام %1$@ اور %2$@ نے کیا۔",
+ "share.image.bestDay.detail.foot": "میرے بہترین دن %@ پیدل",
+ "share.image.bestDay.detail.wheelchair": "میرے بہترین دن وہیل چیئر پر %@",
+ "share.image.about": "تقریباً %@",
+ "share.image.start": "آغاز",
+ "share.image.stat.onFoot": "پیدل",
+ "share.image.stat.pushed": "وہیل چیئر پر",
+ "share.image.stat.bestDay": "بہترین دن",
+ "share.image.stat.flights": {
+  "plural": {
+   "one": "منزل",
+   "other": "منزلیں"
+  }
+ },
+ "share.image.stat.steps": {
+  "plural": {
+   "one": "قدم",
+   "other": "قدم"
+  }
+ },
+ "share.image.stat.pushes": {
+  "plural": {
+   "one": "دھکا",
+   "other": "دھکے"
+  }
+ },
+ "share.edit.style": "انداز",
+ "share.style.classic": "کلاسک",
+ "share.style.plain": "سادہ",
+ "share.style.lime": "لائم",
+ "share.style.pro": "’سادہ‘ اور ’لائم‘ Factum Pro میں شامل ہیں۔"
+}

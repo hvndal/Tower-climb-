@@ -1,0 +1,110 @@
+{
+ "share.action.share": "共有",
+ "share.action.shareAll": "すべて共有",
+ "share.action.photo": "自分の写真",
+ "share.action.save": "保存",
+ "share.action.edit": "編集",
+ "share.button.card": "このカードを共有",
+ "share.all.save": "すべて「写真」に保存",
+ "share.cancel": "キャンセル",
+ "share.ok": "OK",
+ "share.save.done": {
+  "plural": {
+   "other": "%lld枚を「写真」に保存しました"
+  }
+ },
+ "share.save.denied.title": "Factumは「写真」に追加できません",
+ "share.save.denied.message": "画像を保存するには、「設定」でFactumに写真の追加を許可してください。",
+ "share.save.openSettings": "設定を開く",
+ "share.save.failed": "画像を保存できませんでした。",
+ "share.error.render": "画像を作成できませんでした。",
+ "share.edit.title": "あなたのカード",
+ "share.edit.format": "形式",
+ "share.format.story": "ストーリー",
+ "share.format.post": "投稿",
+ "share.format.sticker": "自分の写真",
+ "share.edit.name": "名前を表示",
+ "share.edit.flights": "階段の階数を表示",
+ "share.edit.date": "日付を表示",
+ "share.edit.mark": "Factumのロゴ",
+ "share.edit.done": "完了",
+ "share.mark.hide": "Factumのロゴ、表示中。ダブルタップで非表示にします。",
+ "share.mark.show": "Factumのロゴ、非表示。ダブルタップで表示します。",
+ "share.photo.title": "自分の写真",
+ "share.photo.change": "写真を変更",
+ "share.photo.hint": "ステッカーはドラッグ、ピンチ、回転できます。",
+ "share.photo.failed": "その写真は開けませんでした。",
+ "share.photo.sticker": "ステッカー",
+ "share.photo.move.up": "上へ移動",
+ "share.photo.move.down": "下へ移動",
+ "share.photo.move.left": "左へ移動",
+ "share.photo.move.right": "右へ移動",
+ "share.photo.turn.left": "左に回転",
+ "share.photo.turn.right": "右に回転",
+ "share.image.example": "サンプルの日",
+ "share.image.number.today": "今日は%@移動しました。",
+ "share.image.number.week": "今週は%@移動しました。",
+ "share.image.number.month": "今月は%@移動しました。",
+ "share.image.number.past": "%@移動しました。",
+ "share.image.number.detail.foot": "徒歩",
+ "share.image.number.detail.wheelchair": "車いすで",
+ "share.image.foot.today": "今日は徒歩で%@",
+ "share.image.pushed.today": "今日は車いすで%@",
+ "share.image.foot.soFar": "今のところ今日は徒歩で%@",
+ "share.image.pushed.soFar": "今のところ今日は車いすで%@",
+ "share.image.foot.week": "今週は徒歩で%@",
+ "share.image.pushed.week": "今週は車いすで%@",
+ "share.image.foot.month": "今月は徒歩で%@",
+ "share.image.pushed.month": "今月は車いすで%@",
+ "share.image.foot.past": "徒歩で%@",
+ "share.image.pushed.past": "車いすで%@",
+ "share.image.flights.today": {
+  "plural": {
+   "other": "今日は階段%lld階分"
+  }
+ },
+ "share.image.flights.week": {
+  "plural": {
+   "other": "今週は階段%lld階分"
+  }
+ },
+ "share.image.flights.month": {
+  "plural": {
+   "other": "今月は階段%lld階分"
+  }
+ },
+ "share.image.flights.past": {
+  "plural": {
+   "other": "階段%lld階分"
+  }
+ },
+ "share.image.bestDay.one": "%@が大活躍でした。",
+ "share.image.bestDay.two": "%1$@と%2$@が大活躍でした。",
+ "share.image.bestDay.detail.foot": "いちばんの日は徒歩で%@",
+ "share.image.bestDay.detail.wheelchair": "いちばんの日は車いすで%@",
+ "share.image.about": "約%@",
+ "share.image.start": "出発",
+ "share.image.stat.onFoot": "徒歩",
+ "share.image.stat.pushed": "車いす",
+ "share.image.stat.bestDay": "最高の日",
+ "share.image.stat.flights": {
+  "plural": {
+   "other": "階分"
+  }
+ },
+ "share.image.stat.steps": {
+  "plural": {
+   "other": "歩"
+  }
+ },
+ "share.image.stat.pushes": {
+  "plural": {
+   "other": "回こぎ"
+  }
+ },
+ "share.edit.style": "スタイル",
+ "share.style.classic": "クラシック",
+ "share.style.plain": "シンプル",
+ "share.style.lime": "ライム",
+ "share.style.pro": "「シンプル」と「ライム」はFactum Proに含まれます。"
+}

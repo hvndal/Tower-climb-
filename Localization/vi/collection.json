@@ -1,0 +1,20 @@
+{
+ "collection.empty": "Các cột mốc của bạn sẽ nằm ở đây.",
+ "collection.filter": "Lọc",
+ "collection.filter.all": "Tất cả",
+ "collection.settings": "Cài đặt",
+ "collection.kind.transport": "Phương tiện",
+ "collection.kind.food": "Đồ ăn",
+ "collection.kind.science": "Khoa học",
+ "collection.kind.deep": "Biển sâu",
+ "collection.kind.odd": "Chuyện lạ",
+ "collection.date.week": "Tuần từ %@",
+ "collection.date.run": "Trong một buổi tập, %@",
+ "collection.older.note": "Mục cũ hơn vẫn nằm trên iPhone. Factum Pro hiển thị tất cả.",
+ "collection.older.button": "Xem Factum Pro",
+ "collection.truth.recorded": "Có ghi chép",
+ "collection.truth.disputed": "Còn tranh cãi giữa các nguồn",
+ "collection.truth.legend": "Truyền thuyết",
+ "collection.detail.source": "Nguồn: %@",
+ "collection.detail.run": "Đã đi qua trong buổi tập dài %@."
+}

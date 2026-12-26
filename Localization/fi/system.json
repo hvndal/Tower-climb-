@@ -1,0 +1,20 @@
+{
+ "notify.day.0": "Päiväsi on koossa. Tätä et arvaa.",
+ "notify.day.1": "Tästä päivästä kertyi jotain. Tule katsomaan mitä.",
+ "notify.day.2": "Päivälläsi on vertailukohta. Tuskin se, jota odotat.",
+ "notify.day.3": "Vertasimme päivääsi maailmaan. Vilkaise.",
+ "notify.day.4": "Päiväsi on valmis, ja vastaus on erikoinen.",
+ "notify.day.5": "Tällä päivällä on uusi mittatikku. Katso mikä.",
+ "notify.day.6": "Päivässäsi odottaa jotain epätodennäköistä.",
+ "notify.day.7": "Päiväsi on mitattu. Mittayksikkö voi yllättää.",
+ "notify.week.0": "Viikkosi on koossa. Tätä et arvaa.",
+ "notify.week.1": "Päiväsi karttuvat. Tule katsomaan, mitä niistä tuli.",
+ "notify.week.2": "Viikkoasi on verrattu johonkin odottamattomaan.",
+ "notify.week.3": "Viikkosi on valmis, ja sen koko on erikoinen.",
+ "notify.week.4": "Kokonainen viikko, yksi outo mittatikku. Vilkaise.",
+ "notify.week.5": "Laskimme viikkosi yhteen. Tulos kannattaa nähdä.",
+ "notify.week.6": "Viikollasi on oma vertailunsa. Aika kummallinen.",
+ "notify.week.7": "Viikossasi odottaa jotain epätodennäköistä.",
+ "notify.trial.body": "Factum Pron maksuton kokeilu päättyy kahden päivän päästä. Se uusiutuu, ellet peru.",
+ "system.spoken.countdown": "Seuraavaksi %2$@. Matkaa %1$@."
+}

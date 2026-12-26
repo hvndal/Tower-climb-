@@ -1,0 +1,64 @@
+{
+ "paywall.headline": "Cột mốc lớn hơn với Factum Pro.",
+ "paywall.feature.history": "Toàn bộ Bộ sưu tập, không chỉ 30 ngày",
+ "paywall.feature.feats": "Tổng kết tháng của bạn",
+ "paywall.feature.target": "Chọn cột mốc để chạy tới",
+ "paywall.feature.spoken": "Đếm ngược bằng giọng nói khi chạy",
+ "paywall.feature.watch": "Ứng dụng Apple Watch đầy đủ và các tổ hợp",
+ "paywall.feature.widgets": "Tất cả tiện ích",
+ "paywall.feature.share": "Thêm kiểu cho ảnh chia sẻ",
+ "paywall.free": "Hôm nay, Tuần của bạn, chạy trực tiếp và 30 ngày gần nhất vẫn miễn phí.",
+ "paywall.plan.monthly": "Hằng tháng",
+ "paywall.plan.sixmonths": "6 tháng",
+ "paywall.plan.yearly": "Hằng năm",
+ "paywall.bestvalue": "Lợi nhất",
+ "paywall.price.monthly": "%@ một tháng",
+ "paywall.price.sixmonths": "%@ mỗi 6 tháng",
+ "paywall.price.yearly": "%@ một năm",
+ "paywall.permonth": "%@ một tháng",
+ "paywall.saving": "Rẻ hơn gói tháng %@",
+ "paywall.trial.days": {
+  "plural": {
+   "other": "%lld ngày miễn phí"
+  }
+ },
+ "paywall.cta.trial": "Dùng thử miễn phí",
+ "paywall.cta.subscribe": "Đăng ký",
+ "paywall.terms.monthly": "%@ một tháng. Tự gia hạn hằng tháng cho đến khi bạn hủy.",
+ "paywall.terms.sixmonths": "%@ mỗi 6 tháng. Tự gia hạn cho đến khi bạn hủy.",
+ "paywall.terms.yearly": "%@ một năm. Tự gia hạn hằng năm cho đến khi bạn hủy.",
+ "paywall.terms.monthly.trial": {
+  "plural": {
+   "other": "%1$lld ngày miễn phí, sau đó %2$@ một tháng. Gia hạn hằng tháng cho đến khi bạn hủy."
+  }
+ },
+ "paywall.terms.sixmonths.trial": {
+  "plural": {
+   "other": "%1$lld ngày miễn phí, sau đó %2$@ mỗi 6 tháng. Tự gia hạn cho đến khi bạn hủy."
+  }
+ },
+ "paywall.terms.yearly.trial": {
+  "plural": {
+   "other": "%1$lld ngày miễn phí, sau đó %2$@ một năm. Gia hạn hằng năm cho đến khi bạn hủy."
+  }
+ },
+ "paywall.reminder": {
+  "plural": {
+   "other": "Chúng tôi sẽ nhắc bạn %lld ngày trước khi hết dùng thử."
+  }
+ },
+ "paywall.payment": "Thanh toán qua Tài khoản Apple. Hủy trong Cài đặt ít nhất một ngày trước khi gia hạn.",
+ "paywall.keep": "Nếu Pro kết thúc, không có gì bị xóa.",
+ "paywall.restore": "Khôi phục mục đã mua",
+ "paywall.terms.link": "Điều khoản sử dụng",
+ "paywall.privacy.link": "Quyền riêng tư",
+ "paywall.manage": "Quản lý gói đăng ký",
+ "paywall.active": "Bạn đang có Factum Pro.",
+ "paywall.unavailable": "App Store không phản hồi nên chưa có giá để hiển thị. Hãy thử lại khi có mạng.",
+ "paywall.retry": "Thử lại",
+ "paywall.pending": "Đang chờ phê duyệt. Pro sẽ tự bật khi được duyệt.",
+ "paywall.failed": "Giao dịch mua chưa thành công. Vui lòng thử lại.",
+ "paywall.restore.done": "Factum Pro đã trở lại.",
+ "paywall.restore.none": "Không có gói nào để khôi phục trên Tài khoản Apple này.",
+ "paywall.restore.failed": "Không kết nối được App Store. Hãy thử lại sau."
+}

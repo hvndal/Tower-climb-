@@ -1,0 +1,16 @@
+{
+ "shortcut.today": [
+  "Mitä tein tänään ${applicationName}-apissa",
+  "Kysy ${applicationName}-apilta, mitä tein tänään"
+ ],
+ "shortcut.startRun": [
+  "Aloita juoksu ${applicationName}-apissa",
+  "Aloita ${applicationName}-juoksu"
+ ],
+ "shortcut.showDay": [
+  "Näytä päiväni ${applicationName}-apissa"
+ ],
+ "shortcut.showWeek": [
+  "Näytä viikkoni ${applicationName}-apissa"
+ ]
+}

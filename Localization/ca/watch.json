@@ -1,0 +1,90 @@
+{
+ "watch.today.sofar": "Avui de moment",
+ "watch.today.example": "Dia d'exemple",
+ "watch.today.onFoot": "A peu",
+ "watch.today.steps": {
+  "plural": {
+   "one": "%lld pas",
+   "other": "%lld passos"
+  }
+ },
+ "watch.today.pushes": {
+  "plural": {
+   "one": "%lld impuls",
+   "other": "%lld impulsos"
+  }
+ },
+ "watch.today.flights": {
+  "plural": {
+   "one": "%lld pis d'escales",
+   "other": "%lld pisos d'escales"
+  }
+ },
+ "watch.today.a11y": "Avui t'has mogut %@.",
+ "watch.today.noData.title": "Avui no hi ha dades de moviment.",
+ "watch.today.noData.detail": "Potser l'accés a Salut està desactivat, o el rellotge s'ha quedat enrere.",
+ "watch.today.tooLittle": "Avui només s'ha registrat una mica de moviment.",
+ "watch.today.paused": "Resums en pausa.",
+ "watch.today.confirm": "Això és molt. %@, és correcte?",
+ "watch.today.confirmYes": "Sí, és correcte",
+ "watch.share.button": "Compartir des de l'iPhone",
+ "watch.handoff.title": "Obre Factum a l'iPhone",
+ "watch.handoff.share": "Comparteix el dia des d'allà.",
+ "watch.connect.headline": "Avui has fet una gran cosa. Mira quina.",
+ "watch.connect.highlight": "Mira quina.",
+ "watch.connect.button": "Connectar Salut d'Apple",
+ "watch.connect.notNow": "Ara no",
+ "watch.connect.failed": "No s'ha pogut accedir a Salut. Torna-ho a provar.",
+ "watch.go.title": "Corre cap a la fita següent.",
+ "watch.go.run": "Començar a córrer",
+ "watch.go.walk": "Començar a caminar",
+ "watch.go.spoken": "Compte enrere parlat",
+ "watch.go.proCaption": "Inclòs a Factum Pro",
+ "watch.pro.title": "Factum Pro",
+ "watch.pro.body": "Córrer des del canell ve amb Factum Pro. Subscriu-t'hi a Factum a l'iPhone.",
+ "watch.pro.open": "Obrir a l'iPhone",
+ "watch.pro.restore": "Restaurar compres",
+ "watch.pro.none": "No s'ha trobat cap subscripció.",
+ "watch.pro.unreachable": "No s'ha pogut contactar amb l'App Store.",
+ "watch.run.next": "A continuació: %1$@, %2$@",
+ "watch.run.to": "per arribar: %@",
+ "watch.run.countdownA11y": "%1$@ per arribar: %2$@",
+ "watch.run.hit.run": "Acabes de córrer %@.",
+ "watch.run.hit.walk": "Acabes de caminar %@.",
+ "watch.run.hit.wheelchair": "Acabes de recórrer %@.",
+ "watch.run.paused": "En pausa",
+ "watch.run.pause": "Pausar",
+ "watch.run.resume": "Reprendre",
+ "watch.run.holdToEnd": "Mantén per acabar",
+ "watch.run.end": "Acabar la sortida",
+ "watch.run.saving": "S'està desant",
+ "watch.run.paceKm": "%@ /km",
+ "watch.run.paceMi": "%@ /mi",
+ "watch.run.noGPS": "Sense GPS. Comptant passos.",
+ "watch.run.precise": "Localització precisa desactivada.",
+ "watch.run.notRecording": "No es desa a Salut.",
+ "watch.summary.none.run": "Una cursa.",
+ "watch.summary.none.walk": "Una caminada.",
+ "watch.summary.one.run": "Una cursa. Una fita.",
+ "watch.summary.feats.run": {
+  "plural": {
+   "one": "Una cursa. %2$@ fita.",
+   "other": "Una cursa. %2$@ fites."
+  }
+ },
+ "watch.summary.one.walk": "Una caminada. Una fita.",
+ "watch.summary.feats.walk": {
+  "plural": {
+   "one": "Una caminada. %2$@ fita.",
+   "other": "Una caminada. %2$@ fites."
+  }
+ },
+ "watch.summary.stats": "%1$@, %2$@",
+ "watch.summary.done": "Fet",
+ "watch.complication.name": "El teu dia",
+ "watch.complication.description": "La distància d'avui i a què equival.",
+ "watch.complication.today": "%@ avui",
+ "watch.complication.noComparison": "Obre Factum per veure la comparació d'avui.",
+ "watch.complication.open": "Obre Factum per veure el teu dia.",
+ "watch.complication.pro": "Factum Pro mostra el teu dia aquí."
+}

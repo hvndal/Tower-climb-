@@ -1,0 +1,20 @@
+{
+ "notify.day.0": "Ja tens el teu dia. Aquest no l'endevinaràs.",
+ "notify.day.1": "El dia d'avui ha sumat alguna cosa. Vine a veure què.",
+ "notify.day.2": "El teu dia té una comparació. Segurament no la que t'esperes.",
+ "notify.day.3": "Hem posat el teu dia al costat del món. Fes-hi un cop d'ull.",
+ "notify.day.4": "El teu dia està a punt, i la resposta és curiosa.",
+ "notify.day.5": "Avui hi ha una vara de mesurar nova. Mira quina és.",
+ "notify.day.6": "Alguna cosa improbable t'espera a «El teu dia».",
+ "notify.day.7": "Hem mesurat el teu dia. La unitat et pot sorprendre.",
+ "notify.week.0": "Ja tens la teva setmana. Aquesta no l'endevinaràs.",
+ "notify.week.1": "Els teus dies van sumant. Vine a veure què fan.",
+ "notify.week.2": "La teva setmana s'ha comparat amb una cosa inesperada.",
+ "notify.week.3": "La teva setmana està a punt, i fa una mida curiosa.",
+ "notify.week.4": "Tota una setmana i una vara de mesurar improbable. Fes-hi un cop d'ull.",
+ "notify.week.5": "Hem sumat la teva setmana. El resultat val la pena.",
+ "notify.week.6": "La teva setmana té una comparació pròpia. Una de ben estranya.",
+ "notify.week.7": "Alguna cosa improbable t'espera a «La teva setmana».",
+ "notify.trial.body": "La prova gratuïta de Factum Pro s'acaba d'aquí a dos dies. Es renovarà si no la cancel·les.",
+ "system.spoken.countdown": "%1$@ per arribar: %2$@."
+}

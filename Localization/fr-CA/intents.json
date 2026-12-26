@@ -1,0 +1,14 @@
+{
+ "intent.today.title": "Qu’ai-je fait aujourd’hui?",
+ "intent.today.description": "Indique la distance parcourue aujourd’hui et ce qu’elle représente.",
+ "intent.startRun.title": "Démarrer une course",
+ "intent.startRun.description": "Ouvre Factum sur l’écran de course.",
+ "intent.showDay.title": "Afficher ma journée",
+ "intent.showDay.description": "Ouvre Factum sur ta journée.",
+ "intent.showWeek.title": "Afficher ma semaine",
+ "intent.showWeek.description": "Ouvre Factum sur ta semaine.",
+ "intent.today.nothing": "Rien n’est encore enregistré pour aujourd’hui.",
+ "intent.today.example": "Factum montre encore un exemple. Connecte Apple Santé dans l’app pour voir ta journée.",
+ "intent.today.distance": "Tu as parcouru %@ aujourd’hui.",
+ "intent.today.sentence": "Tu as parcouru %1$@ aujourd’hui. %2$@"
+}

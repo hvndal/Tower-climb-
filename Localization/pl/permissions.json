@@ -1,0 +1,8 @@
+{
+ "CFBundleDisplayName": "Factum",
+ "NSHealthShareUsageDescription": "Factum odczytuje kroki, dystans i pokonane piętra, aby pokazać, czemu odpowiada twój dzień. Dane ze Zdrowia zostają na twoim urządzeniu.",
+ "NSHealthUpdateUsageDescription": "Factum zapisuje twoje biegi i spacery wraz z trasą w aplikacji Zdrowie.",
+ "NSLocationWhenInUseUsageDescription": "Factum używa lokalizacji tylko podczas biegu lub spaceru, który rozpoczniesz, aby mierzyć dystans i rysować trasę.",
+ "NSMotionUsageDescription": "Factum liczy kroki, aby szacować dystans, gdy GPS jest niedostępny.",
+ "NSPhotoLibraryAddUsageDescription": "Factum zapisuje obrazek w twojej bibliotece zdjęć, gdy stukniesz „Zachowaj”."
+}

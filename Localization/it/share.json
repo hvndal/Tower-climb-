@@ -1,0 +1,118 @@
+{
+ "share.action.share": "Condividi",
+ "share.action.shareAll": "Invia tutte",
+ "share.action.photo": "Mia foto",
+ "share.action.save": "Salva",
+ "share.action.edit": "Modifica",
+ "share.button.card": "Condividi questa scheda",
+ "share.all.save": "Salva tutte in Foto",
+ "share.cancel": "Annulla",
+ "share.ok": "OK",
+ "share.save.done": {
+  "plural": {
+   "one": "Salvata in Foto",
+   "other": "%lld immagini salvate in Foto"
+  }
+ },
+ "share.save.denied.title": "Factum non può aggiungere a Foto",
+ "share.save.denied.message": "Per salvare le immagini, consenti a Factum di aggiungere foto in Impostazioni.",
+ "share.save.openSettings": "Apri Impostazioni",
+ "share.save.failed": "Impossibile salvare l’immagine.",
+ "share.error.render": "Impossibile creare l’immagine.",
+ "share.edit.title": "La tua scheda",
+ "share.edit.format": "Formato",
+ "share.format.story": "Storia",
+ "share.format.post": "Post",
+ "share.format.sticker": "Mia foto",
+ "share.edit.name": "Mostra il mio nome",
+ "share.edit.flights": "Mostra i piani",
+ "share.edit.date": "Mostra la data",
+ "share.edit.mark": "Logo Factum",
+ "share.edit.done": "Fine",
+ "share.mark.hide": "Logo Factum visibile. Tocca due volte per nasconderlo.",
+ "share.mark.show": "Logo Factum nascosto. Tocca due volte per mostrarlo.",
+ "share.photo.title": "La mia foto",
+ "share.photo.change": "Cambia foto",
+ "share.photo.hint": "Trascina, pizzica e ruota l’adesivo.",
+ "share.photo.failed": "Impossibile aprire la foto.",
+ "share.photo.sticker": "Adesivo",
+ "share.photo.move.up": "Sposta su",
+ "share.photo.move.down": "Sposta giù",
+ "share.photo.move.left": "Sposta a sinistra",
+ "share.photo.move.right": "Sposta a destra",
+ "share.photo.turn.left": "Ruota a sinistra",
+ "share.photo.turn.right": "Ruota a destra",
+ "share.image.example": "Giornata di esempio",
+ "share.image.number.today": "Oggi ho percorso %@.",
+ "share.image.number.week": "Questa settimana ho percorso %@.",
+ "share.image.number.month": "Questo mese ho percorso %@.",
+ "share.image.number.past": "Ho percorso %@.",
+ "share.image.number.detail.foot": "A piedi",
+ "share.image.number.detail.wheelchair": "In carrozzina",
+ "share.image.foot.today": "%@ a piedi oggi",
+ "share.image.pushed.today": "%@ in carrozzina oggi",
+ "share.image.foot.soFar": "%@ a piedi finora oggi",
+ "share.image.pushed.soFar": "%@ in carrozzina finora oggi",
+ "share.image.foot.week": "%@ a piedi questa settimana",
+ "share.image.pushed.week": "%@ a spinta questa settimana",
+ "share.image.foot.month": "%@ a piedi questo mese",
+ "share.image.pushed.month": "%@ in carrozzina questo mese",
+ "share.image.foot.past": "%@ a piedi",
+ "share.image.pushed.past": "%@ in carrozzina",
+ "share.image.flights.today": {
+  "plural": {
+   "one": "%lld piano di scale oggi",
+   "other": "%lld piani di scale oggi"
+  }
+ },
+ "share.image.flights.week": {
+  "plural": {
+   "one": "%lld piano di scale questa settimana",
+   "other": "%lld piani di scale questa settimana"
+  }
+ },
+ "share.image.flights.month": {
+  "plural": {
+   "one": "%lld piano di scale questo mese",
+   "other": "%lld piani di scale questo mese"
+  }
+ },
+ "share.image.flights.past": {
+  "plural": {
+   "one": "%lld piano di scale",
+   "other": "%lld piani di scale"
+  }
+ },
+ "share.image.bestDay.one": "Il grosso l’ha fatto %@.",
+ "share.image.bestDay.two": "Il grosso l’hanno fatto %1$@ e %2$@.",
+ "share.image.bestDay.detail.foot": "%@ a piedi nel giorno migliore",
+ "share.image.bestDay.detail.wheelchair": "%@ in carrozzina nel giorno top",
+ "share.image.about": "circa %@",
+ "share.image.start": "partenza",
+ "share.image.stat.onFoot": "a piedi",
+ "share.image.stat.pushed": "a spinta",
+ "share.image.stat.bestDay": "giorno top",
+ "share.image.stat.flights": {
+  "plural": {
+   "one": "piano",
+   "other": "piani"
+  }
+ },
+ "share.image.stat.steps": {
+  "plural": {
+   "one": "passo",
+   "other": "passi"
+  }
+ },
+ "share.image.stat.pushes": {
+  "plural": {
+   "one": "spinta",
+   "other": "spinte"
+  }
+ },
+ "share.edit.style": "Stile",
+ "share.style.classic": "Classico",
+ "share.style.plain": "Semplice",
+ "share.style.lime": "Lime",
+ "share.style.pro": "Semplice e Lime sono inclusi in Factum Pro."
+}

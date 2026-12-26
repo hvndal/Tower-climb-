@@ -1,0 +1,69 @@
+{
+ "paywall.headline": "Nagyobb bravúrok a Factum Próval.",
+ "paywall.feature.history": "A teljes Gyűjteményed, nem csak 30 nap",
+ "paywall.feature.feats": "A hónapod összegzése",
+ "paywall.feature.target": "Válaszd ki, melyik bravúrért futsz",
+ "paywall.feature.spoken": "Hangos visszaszámlálás futás közben",
+ "paywall.feature.watch": "A teljes Apple Watch app és komplikációk",
+ "paywall.feature.widgets": "Minden widget",
+ "paywall.feature.share": "Több stílus a megosztott képekhez",
+ "paywall.free": "A Ma lap, A heted, az élő futás és az utolsó 30 nap ingyenes marad.",
+ "paywall.plan.monthly": "Havi",
+ "paywall.plan.sixmonths": "6 hónap",
+ "paywall.plan.yearly": "Éves",
+ "paywall.bestvalue": "Legjobb ár",
+ "paywall.price.monthly": "%@ / hó",
+ "paywall.price.sixmonths": "%@ / 6 hónap",
+ "paywall.price.yearly": "%@ / év",
+ "paywall.permonth": "%@ / hó",
+ "paywall.saving": "%@ spórolás a havihoz képest",
+ "paywall.trial.days": {
+  "plural": {
+   "one": "%lld nap ingyen",
+   "other": "%lld nap ingyen"
+  }
+ },
+ "paywall.cta.trial": "Ingyenes próba indítása",
+ "paywall.cta.subscribe": "Előfizetés",
+ "paywall.terms.monthly": "%@ havonta. Lemondásig havonta megújul.",
+ "paywall.terms.sixmonths": "%@ 6 havonta. Lemondásig megújul.",
+ "paywall.terms.yearly": "%@ évente. Lemondásig évente megújul.",
+ "paywall.terms.monthly.trial": {
+  "plural": {
+   "one": "%1$lld nap ingyen, utána %2$@ havonta. Lemondásig havonta megújul.",
+   "other": "%1$lld nap ingyen, utána %2$@ havonta. Lemondásig havonta megújul."
+  }
+ },
+ "paywall.terms.sixmonths.trial": {
+  "plural": {
+   "one": "%1$lld nap ingyen, utána %2$@ 6 havonta. Lemondásig megújul.",
+   "other": "%1$lld nap ingyen, utána %2$@ 6 havonta. Lemondásig megújul."
+  }
+ },
+ "paywall.terms.yearly.trial": {
+  "plural": {
+   "one": "%1$lld nap ingyen, utána %2$@ évente. Lemondásig évente megújul.",
+   "other": "%1$lld nap ingyen, utána %2$@ évente. Lemondásig évente megújul."
+  }
+ },
+ "paywall.reminder": {
+  "plural": {
+   "one": "A próbaidő vége előtt %lld nappal emlékeztetünk.",
+   "other": "A próbaidő vége előtt %lld nappal emlékeztetünk."
+  }
+ },
+ "paywall.payment": "Fizetés az Apple-fiókodon keresztül. Megújulás előtt legalább egy nappal mondd le a Beállításokban.",
+ "paywall.keep": "Ha a Pro lejár, semmi nem törlődik.",
+ "paywall.restore": "Vásárlások visszaállítása",
+ "paywall.terms.link": "Feltételek",
+ "paywall.privacy.link": "Adatvédelem",
+ "paywall.manage": "Előfizetés kezelése",
+ "paywall.active": "A Factum Pro aktív.",
+ "paywall.unavailable": "Az App Store nem válaszol, ezért nincsenek árak. Próbáld újra, ha van internet.",
+ "paywall.retry": "Újra",
+ "paywall.pending": "Jóváhagyásra vár. A Pro magától bekapcsol, amint jóváhagyták.",
+ "paywall.failed": "A vásárlás nem sikerült. Próbáld újra.",
+ "paywall.restore.done": "Visszakaptad a Factum Prót.",
+ "paywall.restore.none": "Ezen az Apple-fiókon nincs visszaállítható előfizetés.",
+ "paywall.restore.failed": "Az App Store nem érhető el. Próbáld később."
+}

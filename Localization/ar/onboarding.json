@@ -1,0 +1,9 @@
+{
+ "onboarding.welcome.headline": "أنجزت شيئًا رائعًا اليوم.\nاعرف ما هو.",
+ "onboarding.welcome.highlight": "اعرف ما هو.",
+ "onboarding.welcome.connect": "ربط تطبيق صحتي",
+ "onboarding.welcome.notnow": "ليس الآن",
+ "onboarding.connect.failed": "لم يُفتح تطبيق صحتي. حاول مرة أخرى.",
+ "onboarding.notifications.body": "إشعار واحد يوميًا على الأكثر، مساءً، وفقط إن تحركت. بلا أرقام على شاشة القفل.",
+ "onboarding.continue": "متابعة"
+}

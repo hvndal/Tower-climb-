@@ -1,0 +1,20 @@
+{
+ "notify.day.0": "Ta journée est prête. Tu ne devineras jamais.",
+ "notify.day.1": "Aujourd’hui, ça donne quelque chose. Viens voir.",
+ "notify.day.2": "Ta journée a sa comparaison. Sûrement pas celle que tu crois.",
+ "notify.day.3": "On a mis ta journée face au monde. Jette un œil.",
+ "notify.day.4": "Ta journée est prête, et la réponse est curieuse.",
+ "notify.day.5": "Nouvelle unité de mesure pour aujourd’hui. Viens la voir.",
+ "notify.day.6": "Quelque chose d’improbable t’attend dans Ta journée.",
+ "notify.day.7": "Ta journée a été mesurée. L’unité pourrait te surprendre.",
+ "notify.week.0": "Ta semaine est prête. Tu ne devineras jamais.",
+ "notify.week.1": "Les jours s’additionnent. Viens voir ce que ça donne.",
+ "notify.week.2": "Ta semaine a été comparée à quelque chose d’inattendu.",
+ "notify.week.3": "Ta semaine est prête, et sa taille est curieuse.",
+ "notify.week.4": "Toute une semaine, une seule drôle de mesure. Regarde.",
+ "notify.week.5": "On a fait le total de ta semaine. Ça vaut le coup d’œil.",
+ "notify.week.6": "Ta semaine a sa propre comparaison. Assez étrange.",
+ "notify.week.7": "Quelque chose d’improbable t’attend dans Ta semaine.",
+ "notify.trial.body": "Ton essai Factum Pro se termine dans deux jours. Il se renouvelle sauf résiliation.",
+ "system.spoken.countdown": "Plus que %1$@ : %2$@."
+}

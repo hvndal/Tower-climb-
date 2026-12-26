@@ -1,0 +1,20 @@
+{
+ "collection.empty": "Os teus feitos vão juntar-se aqui.",
+ "collection.filter": "Filtrar",
+ "collection.filter.all": "Todos",
+ "collection.settings": "Definições",
+ "collection.kind.transport": "Transportes",
+ "collection.kind.food": "Comidas",
+ "collection.kind.science": "Ciência",
+ "collection.kind.deep": "Fundo do mar",
+ "collection.kind.odd": "Curiosidades",
+ "collection.date.week": "Semana de %@",
+ "collection.date.run": "Num treino, %@",
+ "collection.older.note": "Os mais antigos ficam no teu iPhone. O Factum Pro mostra todos.",
+ "collection.older.button": "Ver o Factum Pro",
+ "collection.truth.recorded": "Facto registado",
+ "collection.truth.disputed": "Controverso: fontes divergem",
+ "collection.truth.legend": "Lenda",
+ "collection.detail.source": "Fonte: %@",
+ "collection.detail.run": "Passou num percurso de %@."
+}

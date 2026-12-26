@@ -1,0 +1,22 @@
+{
+ "widget.today.name": "今日",
+ "widget.today.description": "今日の積み重ねがどれくらいになるか。",
+ "widget.today.empty": "Factumを開いて今日を見よう。",
+ "widget.today.empty.short": "Factumを開く",
+ "widget.today.distance": "今日%@",
+ "widget.today.under": "今日",
+ "widget.today.ready": "今日の結果ができました。",
+ "widget.example": "サンプルの日",
+ "widget.locked": "このウィジェットはFactum Proの機能です。",
+ "widget.locked.short": "Factum Pro",
+ "widget.live.run": "ラン",
+ "widget.live.walk": "ウォーク",
+ "widget.live.paused": "一時停止中",
+ "widget.live.togo": "%2$@まで%1$@",
+ "widget.live.next": "次は%1$@まで%2$@",
+ "widget.live.passed": {
+  "plural": {
+   "other": "%lld件の記録を通過"
+  }
+ }
+}

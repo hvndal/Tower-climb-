@@ -1,0 +1,20 @@
+{
+ "collection.empty": "آپ کے کارنامے یہاں جمع ہوں گے۔",
+ "collection.filter": "فلٹر",
+ "collection.filter.all": "سب",
+ "collection.settings": "سیٹنگز",
+ "collection.kind.transport": "سفر",
+ "collection.kind.food": "کھانا",
+ "collection.kind.science": "سائنس",
+ "collection.kind.deep": "گہرا سمندر",
+ "collection.kind.odd": "انوکھی باتیں",
+ "collection.date.week": "%@ کا ہفتہ",
+ "collection.date.run": "دوڑ کے دوران، %@",
+ "collection.older.note": "پرانے کارنامے آپ کے iPhone پر محفوظ ہیں۔ Factum Pro سب دکھاتا ہے۔",
+ "collection.older.button": "Factum Pro دیکھیں",
+ "collection.truth.recorded": "مستند حقیقت",
+ "collection.truth.disputed": "متنازع: ذرائع متفق نہیں",
+ "collection.truth.legend": "داستان",
+ "collection.detail.source": "ماخذ: %@",
+ "collection.detail.run": "%@ کی دوڑ کے دوران عبور کیا۔"
+}

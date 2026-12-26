@@ -1,0 +1,95 @@
+{
+ "watch.today.sofar": "Azi, până acum",
+ "watch.today.example": "Zi exemplu",
+ "watch.today.onFoot": "Pe jos",
+ "watch.today.steps": {
+  "plural": {
+   "one": "%lld pas",
+   "few": "%lld pași",
+   "other": "%lld de pași"
+  }
+ },
+ "watch.today.pushes": {
+  "plural": {
+   "one": "%lld împingere",
+   "few": "%lld împingeri",
+   "other": "%lld de împingeri"
+  }
+ },
+ "watch.today.flights": {
+  "plural": {
+   "one": "%lld etaj",
+   "few": "%lld etaje",
+   "other": "%lld de etaje"
+  }
+ },
+ "watch.today.a11y": "Azi ai parcurs %@.",
+ "watch.today.noData.title": "Azi nu sunt date de mișcare.",
+ "watch.today.noData.detail": "Poate accesul la Sănătate e oprit sau ceasul n-a fost cu tine.",
+ "watch.today.tooLittle": "Azi s-a înregistrat doar puțină mișcare.",
+ "watch.today.paused": "Rezumatele sunt în pauză.",
+ "watch.today.confirm": "Asta e mult. %@ e corect?",
+ "watch.today.confirmYes": "Da, e corect",
+ "watch.share.button": "Trimite de pe iPhone",
+ "watch.handoff.title": "Deschide Factum pe iPhone",
+ "watch.handoff.share": "Trimite-ți ziua de acolo.",
+ "watch.connect.headline": "Azi ai făcut ceva grozav. Vezi ce.",
+ "watch.connect.highlight": "Vezi ce.",
+ "watch.connect.button": "Conectează Sănătate",
+ "watch.connect.notNow": "Nu acum",
+ "watch.connect.failed": "Sănătate nu a răspuns. Încearcă din nou.",
+ "watch.go.title": "Aleargă spre reperul următor.",
+ "watch.go.run": "Start alergare",
+ "watch.go.walk": "Start plimbare",
+ "watch.go.spoken": "Anunțuri vocale",
+ "watch.go.proCaption": "Inclus în Factum Pro",
+ "watch.pro.title": "Factum Pro",
+ "watch.pro.body": "Alergările de la încheietură vin cu Factum Pro. Abonează-te în Factum pe iPhone.",
+ "watch.pro.open": "Deschide pe iPhone",
+ "watch.pro.restore": "Restaurează achiziții",
+ "watch.pro.none": "Niciun abonament găsit.",
+ "watch.pro.unreachable": "App Store nu a putut fi contactat.",
+ "watch.run.next": "Urmează: %1$@, %2$@",
+ "watch.run.to": "până la %@",
+ "watch.run.countdownA11y": "%1$@ până la %2$@",
+ "watch.run.hit.run": "Tocmai ai alergat cât %@.",
+ "watch.run.hit.walk": "Tocmai ai mers cât %@.",
+ "watch.run.hit.wheelchair": "Tocmai ai parcurs cât %@.",
+ "watch.run.paused": "În pauză",
+ "watch.run.pause": "Pauză",
+ "watch.run.resume": "Continuă",
+ "watch.run.holdToEnd": "Ține apăsat",
+ "watch.run.end": "Încheie ieșirea",
+ "watch.run.saving": "Se salvează",
+ "watch.run.paceKm": "%@ /km",
+ "watch.run.paceMi": "%@ /mi",
+ "watch.run.noGPS": "Fără GPS. Numărăm pașii.",
+ "watch.run.precise": "Localizarea precisă e oprită.",
+ "watch.run.notRecording": "Nu se salvează în Sănătate.",
+ "watch.summary.none.run": "O alergare.",
+ "watch.summary.none.walk": "O plimbare.",
+ "watch.summary.one.run": "O alergare. Un reper.",
+ "watch.summary.feats.run": {
+  "plural": {
+   "one": "O alergare. %2$@ reper.",
+   "few": "O alergare. %2$@ repere.",
+   "other": "O alergare. %2$@ de repere."
+  }
+ },
+ "watch.summary.one.walk": "O plimbare. Un reper.",
+ "watch.summary.feats.walk": {
+  "plural": {
+   "one": "O plimbare. %2$@ reper.",
+   "few": "O plimbare. %2$@ repere.",
+   "other": "O plimbare. %2$@ de repere."
+  }
+ },
+ "watch.summary.stats": "%1$@, %2$@",
+ "watch.summary.done": "Gata",
+ "watch.complication.name": "Ziua ta",
+ "watch.complication.description": "Distanța de azi și cu ce se compară.",
+ "watch.complication.today": "%@ azi",
+ "watch.complication.noComparison": "Deschide Factum pentru comparația de azi.",
+ "watch.complication.open": "Deschide Factum ca să-ți vezi ziua.",
+ "watch.complication.pro": "Factum Pro îți arată ziua aici."
+}

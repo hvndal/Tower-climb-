@@ -1,0 +1,100 @@
+{
+ "watch.today.sofar": "Пока за сегодня",
+ "watch.today.example": "Пример дня",
+ "watch.today.onFoot": "Пешком",
+ "watch.today.steps": {
+  "plural": {
+   "one": "%lld шаг",
+   "few": "%lld шага",
+   "many": "%lld шагов",
+   "other": "%lld шага"
+  }
+ },
+ "watch.today.pushes": {
+  "plural": {
+   "one": "%lld толчок",
+   "few": "%lld толчка",
+   "many": "%lld толчков",
+   "other": "%lld толчка"
+  }
+ },
+ "watch.today.flights": {
+  "plural": {
+   "one": "%lld этаж по лестницам",
+   "few": "%lld этажа по лестницам",
+   "many": "%lld этажей по лестницам",
+   "other": "%lld этажа по лестницам"
+  }
+ },
+ "watch.today.a11y": "Сегодня вы преодолели %@.",
+ "watch.today.noData.title": "Сегодня нет данных о движении.",
+ "watch.today.noData.detail": "Возможно, нет доступа к «Здоровью» или часов не было с вами.",
+ "watch.today.tooLittle": "Сегодня записано совсем немного движения.",
+ "watch.today.paused": "Итоги на паузе.",
+ "watch.today.confirm": "Вот это да. %@ — всё верно?",
+ "watch.today.confirmYes": "Да, всё верно",
+ "watch.share.button": "Поделиться с iPhone",
+ "watch.handoff.title": "Откройте Factum на iPhone",
+ "watch.handoff.share": "Поделитесь днём оттуда.",
+ "watch.connect.headline": "Сегодня было кое-что крутое. Узнайте что.",
+ "watch.connect.highlight": "Узнайте что.",
+ "watch.connect.button": "Подключить «Здоровье»",
+ "watch.connect.notNow": "Не сейчас",
+ "watch.connect.failed": "«Здоровье» недоступно. Повторите.",
+ "watch.go.title": "Бегите к новому рубежу.",
+ "watch.go.run": "Начать бег",
+ "watch.go.walk": "Начать ходьбу",
+ "watch.go.spoken": "Голосовой отсчёт",
+ "watch.go.proCaption": "Входит в Factum Pro",
+ "watch.pro.title": "Factum Pro",
+ "watch.pro.body": "Пробежки с запястья — в Factum Pro. Оформите подписку в Factum на iPhone.",
+ "watch.pro.open": "Открыть на iPhone",
+ "watch.pro.restore": "Восстановить покупки",
+ "watch.pro.none": "Подписка не найдена.",
+ "watch.pro.unreachable": "Не удалось связаться с App Store.",
+ "watch.run.next": "Дальше: %1$@, %2$@",
+ "watch.run.to": "До: %@",
+ "watch.run.countdownA11y": "%1$@ до: %2$@",
+ "watch.run.hit.run": "Позади: %@.",
+ "watch.run.hit.walk": "Позади: %@.",
+ "watch.run.hit.wheelchair": "Позади: %@.",
+ "watch.run.paused": "Пауза",
+ "watch.run.pause": "Пауза",
+ "watch.run.resume": "Продолжить",
+ "watch.run.holdToEnd": "Удерживайте",
+ "watch.run.end": "Завершить тренировку",
+ "watch.run.saving": "Сохранение",
+ "watch.run.paceKm": "%@ /км",
+ "watch.run.paceMi": "%@ /миля",
+ "watch.run.noGPS": "Нет GPS. Считаем движение.",
+ "watch.run.precise": "Точная геопозиция выкл.",
+ "watch.run.notRecording": "Не сохраняется в «Здоровье».",
+ "watch.summary.none.run": "Одна пробежка.",
+ "watch.summary.none.walk": "Одна прогулка.",
+ "watch.summary.one.run": "Одна пробежка. Один рубеж.",
+ "watch.summary.feats.run": {
+  "plural": {
+   "one": "Одна пробежка. %2$@ рубеж.",
+   "few": "Одна пробежка. %2$@ рубежа.",
+   "many": "Одна пробежка. %2$@ рубежей.",
+   "other": "Одна пробежка. %2$@ рубежа."
+  }
+ },
+ "watch.summary.one.walk": "Одна прогулка. Один рубеж.",
+ "watch.summary.feats.walk": {
+  "plural": {
+   "one": "Одна прогулка. %2$@ рубеж.",
+   "few": "Одна прогулка. %2$@ рубежа.",
+   "many": "Одна прогулка. %2$@ рубежей.",
+   "other": "Одна прогулка. %2$@ рубежа."
+  }
+ },
+ "watch.summary.stats": "%1$@, %2$@",
+ "watch.summary.done": "Готово",
+ "watch.complication.name": "Ваш день",
+ "watch.complication.description": "Расстояние за сегодня и с чем оно сравнимо.",
+ "watch.complication.today": "%@ сегодня",
+ "watch.complication.noComparison": "Откройте Factum: там сравнение дня.",
+ "watch.complication.open": "Откройте Factum, чтобы увидеть свой день.",
+ "watch.complication.pro": "Factum Pro покажет здесь ваш день."
+}

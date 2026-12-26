@@ -1,0 +1,1404 @@
+{
+ "tower_bridge_length": {
+  "exact": {
+   "you": "Máš za sebou most Tower Bridge.",
+   "me": "Mám za sebou most Tower Bridge."
+  },
+  "almost": {
+   "you": "Skoro máš za sebou most Tower Bridge.",
+   "me": "Skoro mám za sebou most Tower Bridge."
+  },
+  "multiple": {
+   "you": "Máš za sebou {n}krát most Tower Bridge.",
+   "me": "Mám za sebou {n}krát most Tower Bridge."
+  },
+  "almost_multiple": {
+   "you": "Máš za sebou skoro {n}krát most Tower Bridge.",
+   "me": "Mám za sebou skoro {n}krát most Tower Bridge."
+  },
+  "more": {
+   "you": "Máš za sebou most Tower Bridge a ještě kousek.",
+   "me": "Mám za sebou most Tower Bridge a ještě kousek."
+  },
+  "more_multiple": {
+   "you": "Máš za sebou víc než {n}krát most Tower Bridge.",
+   "me": "Mám za sebou víc než {n}krát most Tower Bridge."
+  },
+  "detail": "Asi 942 stop, bez přístupových silnic."
+ },
+ "football_pitch_lap": {
+  "exact": {
+   "you": "Máš za sebou okruh kolem fotbalového hřiště.",
+   "me": "Mám za sebou okruh kolem fotbalového hřiště."
+  },
+  "almost": {
+   "you": "Skoro máš za sebou okruh kolem fotbalového hřiště.",
+   "me": "Skoro mám za sebou okruh kolem fotbalového hřiště."
+  },
+  "multiple": {
+   "you": "Máš za sebou {n}krát okruh kolem fotbalového hřiště.",
+   "me": "Mám za sebou {n}krát okruh kolem fotbalového hřiště."
+  },
+  "almost_multiple": {
+   "you": "Máš za sebou skoro {n}krát okruh kolem fotbalového hřiště.",
+   "me": "Mám za sebou skoro {n}krát okruh kolem fotbalového hřiště."
+  },
+  "more": {
+   "you": "Máš za sebou okruh kolem fotbalového hřiště a ještě kousek.",
+   "me": "Mám za sebou okruh kolem fotbalového hřiště a ještě kousek."
+  },
+  "more_multiple": {
+   "you": "Máš za sebou víc než {n}krát okruh kolem fotbalového hřiště.",
+   "me": "Mám za sebou víc než {n}krát okruh kolem fotbalového hřiště."
+  },
+  "detail": "Rozměry hřišť se v mezích pravidel liší, takže to tvoje může být o něco prostornější."
+ },
+ "dom_luis_bridge_length": {
+  "exact": {
+   "you": "Máš za sebou most Dom Luís I v Portu.",
+   "me": "Mám za sebou most Dom Luís I v Portu."
+  },
+  "almost": {
+   "you": "Skoro máš za sebou most Dom Luís I v Portu.",
+   "me": "Skoro mám za sebou most Dom Luís I v Portu."
+  },
+  "multiple": {
+   "you": "Máš za sebou {n}krát most Dom Luís I v Portu.",
+   "me": "Mám za sebou {n}krát most Dom Luís I v Portu."
+  },
+  "almost_multiple": {
+   "you": "Máš za sebou skoro {n}krát most Dom Luís I v Portu.",
+   "me": "Mám za sebou skoro {n}krát most Dom Luís I v Portu."
+  },
+  "more": {
+   "you": "Máš za sebou most Dom Luís I v Portu a ještě kousek.",
+   "me": "Mám za sebou most Dom Luís I v Portu a ještě kousek."
+  },
+  "more_multiple": {
+   "you": "Máš za sebou víc než {n}krát most Dom Luís I v Portu.",
+   "me": "Mám za sebou víc než {n}krát most Dom Luís I v Portu."
+  },
+  "detail": "To je horní patro. Spodní měří jen 564 stop."
+ },
+ "running_track_lap": {
+  "exact": {
+   "you": "Máš za sebou okruh po běžecké dráze.",
+   "me": "Mám za sebou okruh po běžecké dráze."
+  },
+  "almost": {
+   "you": "Skoro máš za sebou okruh po běžecké dráze.",
+   "me": "Skoro mám za sebou okruh po běžecké dráze."
+  },
+  "multiple": {
+   "you": "Máš za sebou {n}krát okruh po běžecké dráze.",
+   "me": "Mám za sebou {n}krát okruh po běžecké dráze."
+  },
+  "almost_multiple": {
+   "you": "Máš za sebou skoro {n}krát okruh po běžecké dráze.",
+   "me": "Mám za sebou skoro {n}krát okruh po běžecké dráze."
+  },
+  "more": {
+   "you": "Máš za sebou okruh po běžecké dráze a ještě kousek.",
+   "me": "Mám za sebou okruh po běžecké dráze a ještě kousek."
+  },
+  "more_multiple": {
+   "you": "Máš za sebou víc než {n}krát okruh po běžecké dráze.",
+   "me": "Mám za sebou víc než {n}krát okruh po běžecké dráze."
+  },
+  "detail": "První dráha standardního venkovního oválu. Vnější dráhy jsou delší."
+ },
+ "eiffel_base_lap": {
+  "exact": {
+   "you": "Máš za sebou okruh kolem paty Eiffelovy věže.",
+   "me": "Mám za sebou okruh kolem paty Eiffelovy věže."
+  },
+  "almost": {
+   "you": "Skoro máš za sebou okruh kolem paty Eiffelovy věže.",
+   "me": "Skoro mám za sebou okruh kolem paty Eiffelovy věže."
+  },
+  "multiple": {
+   "you": "Máš za sebou {n}krát okruh kolem paty Eiffelovy věže.",
+   "me": "Mám za sebou {n}krát okruh kolem paty Eiffelovy věže."
+  },
+  "almost_multiple": {
+   "you": "Máš za sebou skoro {n}krát okruh kolem paty Eiffelovy věže.",
+   "me": "Mám za sebou skoro {n}krát okruh kolem paty Eiffelovy věže."
+  },
+  "more": {
+   "you": "Máš za sebou okruh kolem paty Eiffelovy věže a ještě kousek.",
+   "me": "Mám za sebou okruh kolem paty Eiffelovy věže a ještě kousek."
+  },
+  "more_multiple": {
+   "you": "Máš za sebou víc než {n}krát okruh kolem paty Eiffelovy věže.",
+   "me": "Mám za sebou víc než {n}krát okruh kolem paty Eiffelovy věže."
+  },
+  "detail": "Čtverec mezi jejími čtyřmi nohami, ne delší cesta kolem bezpečnostního plotu."
+ },
+ "charles_bridge_length": {
+  "exact": {
+   "you": "Máš za sebou Karlův most v Praze.",
+   "me": "Mám za sebou Karlův most v Praze."
+  },
+  "almost": {
+   "you": "Skoro máš za sebou Karlův most v Praze.",
+   "me": "Skoro mám za sebou Karlův most v Praze."
+  },
+  "multiple": {
+   "you": "Máš za sebou {n}krát Karlův most v Praze.",
+   "me": "Mám za sebou {n}krát Karlův most v Praze."
+  },
+  "almost_multiple": {
+   "you": "Máš za sebou skoro {n}krát Karlův most v Praze.",
+   "me": "Mám za sebou skoro {n}krát Karlův most v Praze."
+  },
+  "more": {
+   "you": "Máš za sebou Karlův most v Praze a ještě kousek.",
+   "me": "Mám za sebou Karlův most v Praze a ještě kousek."
+  },
+  "more_multiple": {
+   "you": "Máš za sebou víc než {n}krát Karlův most v Praze.",
+   "me": "Mám za sebou víc než {n}krát Karlův most v Praze."
+  },
+  "detail": "Asi 1 693 stop přes Vltavu v Praze."
+ },
+ "colosseum_lap": {
+  "exact": {
+   "you": "Máš za sebou okruh kolem Kolosea.",
+   "me": "Mám za sebou okruh kolem Kolosea."
+  },
+  "almost": {
+   "you": "Skoro máš za sebou okruh kolem Kolosea.",
+   "me": "Skoro mám za sebou okruh kolem Kolosea."
+  },
+  "multiple": {
+   "you": "Máš za sebou {n}krát okruh kolem Kolosea.",
+   "me": "Mám za sebou {n}krát okruh kolem Kolosea."
+  },
+  "almost_multiple": {
+   "you": "Máš za sebou skoro {n}krát okruh kolem Kolosea.",
+   "me": "Mám za sebou skoro {n}krát okruh kolem Kolosea."
+  },
+  "more": {
+   "you": "Máš za sebou okruh kolem Kolosea a ještě kousek.",
+   "me": "Mám za sebou okruh kolem Kolosea a ještě kousek."
+  },
+  "more_multiple": {
+   "you": "Máš za sebou víc než {n}krát okruh kolem Kolosea.",
+   "me": "Mám za sebou víc než {n}krát okruh kolem Kolosea."
+  },
+  "detail": "Zveřejněné údaje o obvodu se pohybují od 1 719 do 1 788 stop."
+ },
+ "erasmus_bridge_length": {
+  "exact": {
+   "you": "Máš za sebou Erasmův most v Rotterdamu.",
+   "me": "Mám za sebou Erasmův most v Rotterdamu."
+  },
+  "almost": {
+   "you": "Skoro máš za sebou Erasmův most v Rotterdamu.",
+   "me": "Skoro mám za sebou Erasmův most v Rotterdamu."
+  },
+  "multiple": {
+   "you": "Máš za sebou {n}krát Erasmův most v Rotterdamu.",
+   "me": "Mám za sebou {n}krát Erasmův most v Rotterdamu."
+  },
+  "almost_multiple": {
+   "you": "Máš za sebou skoro {n}krát Erasmův most v Rotterdamu.",
+   "me": "Mám za sebou skoro {n}krát Erasmův most v Rotterdamu."
+  },
+  "more": {
+   "you": "Máš za sebou Erasmův most v Rotterdamu a ještě kousek.",
+   "me": "Mám za sebou Erasmův most v Rotterdamu a ještě kousek."
+  },
+  "more_multiple": {
+   "you": "Máš za sebou víc než {n}krát Erasmův most v Rotterdamu.",
+   "me": "Mám za sebou víc než {n}krát Erasmův most v Rotterdamu."
+  },
+  "detail": "Celý most. Samotné hlavní pole má 935 stop."
+ },
+ "great_pyramid_lap": {
+  "exact": {
+   "you": "Máš za sebou okruh kolem Velké pyramidy.",
+   "me": "Mám za sebou okruh kolem Velké pyramidy."
+  },
+  "almost": {
+   "you": "Skoro máš za sebou okruh kolem Velké pyramidy.",
+   "me": "Skoro mám za sebou okruh kolem Velké pyramidy."
+  },
+  "multiple": {
+   "you": "Máš za sebou {n}krát okruh kolem Velké pyramidy.",
+   "me": "Mám za sebou {n}krát okruh kolem Velké pyramidy."
+  },
+  "almost_multiple": {
+   "you": "Máš za sebou skoro {n}krát okruh kolem Velké pyramidy.",
+   "me": "Mám za sebou skoro {n}krát okruh kolem Velké pyramidy."
+  },
+  "more": {
+   "you": "Máš za sebou okruh kolem Velké pyramidy a ještě kousek.",
+   "me": "Mám za sebou okruh kolem Velké pyramidy a ještě kousek."
+  },
+  "more_multiple": {
+   "you": "Máš za sebou víc než {n}krát okruh kolem Velké pyramidy.",
+   "me": "Mám za sebou víc než {n}krát okruh kolem Velké pyramidy."
+  },
+  "detail": "Jednou kolem původní základny, po zemi."
+ },
+ "stroget_length": {
+  "exact": {
+   "you": "Máš za sebou délku kodaňské ulice Strøget.",
+   "me": "Mám za sebou délku kodaňské ulice Strøget."
+  },
+  "almost": {
+   "you": "Skoro máš za sebou délku kodaňské ulice Strøget.",
+   "me": "Skoro mám za sebou délku kodaňské ulice Strøget."
+  },
+  "multiple": {
+   "you": "Máš za sebou {n}krát délku kodaňské ulice Strøget.",
+   "me": "Mám za sebou {n}krát délku kodaňské ulice Strøget."
+  },
+  "almost_multiple": {
+   "you": "Máš za sebou skoro {n}krát délku kodaňské ulice Strøget.",
+   "me": "Mám za sebou skoro {n}krát délku kodaňské ulice Strøget."
+  },
+  "more": {
+   "you": "Máš za sebou délku kodaňské ulice Strøget a ještě kousek.",
+   "me": "Mám za sebou délku kodaňské ulice Strøget a ještě kousek."
+  },
+  "more_multiple": {
+   "you": "Máš za sebou víc než {n}krát délku kodaňské ulice Strøget.",
+   "me": "Mám za sebou víc než {n}krát délku kodaňské ulice Strøget."
+  },
+  "detail": "Zhruba 0,7 míle kodaňské nákupní ulice."
+ },
+ "sydney_harbour_bridge_length": {
+  "exact": {
+   "you": "Máš za sebou most Sydney Harbour Bridge.",
+   "me": "Mám za sebou most Sydney Harbour Bridge."
+  },
+  "almost": {
+   "you": "Skoro máš za sebou most Sydney Harbour Bridge.",
+   "me": "Skoro mám za sebou most Sydney Harbour Bridge."
+  },
+  "multiple": {
+   "you": "Máš za sebou {n}krát most Sydney Harbour Bridge.",
+   "me": "Mám za sebou {n}krát most Sydney Harbour Bridge."
+  },
+  "almost_multiple": {
+   "you": "Máš za sebou skoro {n}krát most Sydney Harbour Bridge.",
+   "me": "Mám za sebou skoro {n}krát most Sydney Harbour Bridge."
+  },
+  "more": {
+   "you": "Máš za sebou most Sydney Harbour Bridge a ještě kousek.",
+   "me": "Mám za sebou most Sydney Harbour Bridge a ještě kousek."
+  },
+  "more_multiple": {
+   "you": "Máš za sebou víc než {n}krát most Sydney Harbour Bridge.",
+   "me": "Mám za sebou víc než {n}krát most Sydney Harbour Bridge."
+  },
+  "detail": "To je celý most. Samotný oblouk má rozpětí 1 654 stop."
+ },
+ "la_rambla_length": {
+  "exact": {
+   "you": "Máš za sebou délku La Rambly v Barceloně.",
+   "me": "Mám za sebou délku La Rambly v Barceloně."
+  },
+  "almost": {
+   "you": "Skoro máš za sebou délku La Rambly v Barceloně.",
+   "me": "Skoro mám za sebou délku La Rambly v Barceloně."
+  },
+  "multiple": {
+   "you": "Máš za sebou {n}krát délku La Rambly v Barceloně.",
+   "me": "Mám za sebou {n}krát délku La Rambly v Barceloně."
+  },
+  "almost_multiple": {
+   "you": "Máš za sebou skoro {n}krát délku La Rambly v Barceloně.",
+   "me": "Mám za sebou skoro {n}krát délku La Rambly v Barceloně."
+  },
+  "more": {
+   "you": "Máš za sebou délku La Rambly v Barceloně a ještě kousek.",
+   "me": "Mám za sebou délku La Rambly v Barceloně a ještě kousek."
+  },
+  "more_multiple": {
+   "you": "Máš za sebou víc než {n}krát délku La Rambly v Barceloně.",
+   "me": "Mám za sebou víc než {n}krát délku La Rambly v Barceloně."
+  },
+  "detail": "Z náměstí Plaça de Catalunya ke Kolumbovu sloupu."
+ },
+ "unter_den_linden_length": {
+  "exact": {
+   "you": "Máš za sebou délku berlínské třídy Unter den Linden.",
+   "me": "Mám za sebou délku berlínské třídy Unter den Linden."
+  },
+  "almost": {
+   "you": "Skoro máš za sebou délku berlínské třídy Unter den Linden.",
+   "me": "Skoro mám za sebou délku berlínské třídy Unter den Linden."
+  },
+  "multiple": {
+   "you": "Máš za sebou {n}krát délku berlínské třídy Unter den Linden.",
+   "me": "Mám za sebou {n}krát délku berlínské třídy Unter den Linden."
+  },
+  "almost_multiple": {
+   "you": "Máš za sebou skoro {n}krát délku berlínské třídy Unter den Linden.",
+   "me": "Mám za sebou skoro {n}krát délku berlínské třídy Unter den Linden."
+  },
+  "more": {
+   "you": "Máš za sebou délku berlínské třídy Unter den Linden a ještě kousek.",
+   "me": "Mám za sebou délku berlínské třídy Unter den Linden a ještě kousek."
+  },
+  "more_multiple": {
+   "you": "Máš za sebou víc než {n}krát délku berlínské třídy Unter den Linden.",
+   "me": "Mám za sebou víc než {n}krát délku berlínské třídy Unter den Linden."
+  },
+  "detail": "Jen bulvár, bez delší osy, která pokračuje na západ."
+ },
+ "brooklyn_bridge_length": {
+  "exact": {
+   "you": "Máš za sebou Brooklynský most.",
+   "me": "Mám za sebou Brooklynský most."
+  },
+  "almost": {
+   "you": "Skoro máš za sebou Brooklynský most.",
+   "me": "Skoro mám za sebou Brooklynský most."
+  },
+  "multiple": {
+   "you": "Máš za sebou {n}krát Brooklynský most.",
+   "me": "Mám za sebou {n}krát Brooklynský most."
+  },
+  "almost_multiple": {
+   "you": "Máš za sebou skoro {n}krát Brooklynský most.",
+   "me": "Mám za sebou skoro {n}krát Brooklynský most."
+  },
+  "more": {
+   "you": "Máš za sebou Brooklynský most a ještě kousek.",
+   "me": "Mám za sebou Brooklynský most a ještě kousek."
+  },
+  "more_multiple": {
+   "you": "Máš za sebou víc než {n}krát Brooklynský most.",
+   "me": "Mám za sebou víc než {n}krát Brooklynský most."
+  },
+  "detail": "Asi 6 020 stop, i když některá měření od Centre Street vycházejí o něco kratší."
+ },
+ "golden_gate_length": {
+  "exact": {
+   "you": "Máš za sebou most Golden Gate.",
+   "me": "Mám za sebou most Golden Gate."
+  },
+  "almost": {
+   "you": "Skoro máš za sebou most Golden Gate.",
+   "me": "Skoro mám za sebou most Golden Gate."
+  },
+  "multiple": {
+   "you": "Máš za sebou {n}krát most Golden Gate.",
+   "me": "Mám za sebou {n}krát most Golden Gate."
+  },
+  "almost_multiple": {
+   "you": "Máš za sebou skoro {n}krát most Golden Gate.",
+   "me": "Mám za sebou skoro {n}krát most Golden Gate."
+  },
+  "more": {
+   "you": "Máš za sebou most Golden Gate a ještě kousek.",
+   "me": "Mám za sebou most Golden Gate a ještě kousek."
+  },
+  "more_multiple": {
+   "you": "Máš za sebou víc než {n}krát most Golden Gate.",
+   "me": "Mám za sebou víc než {n}krát most Golden Gate."
+  },
+  "detail": "Údaj provozovatele mostu, včetně nájezdů."
+ },
+ "copacabana_length": {
+  "exact": {
+   "you": "Máš za sebou délku pláže Copacabana.",
+   "me": "Mám za sebou délku pláže Copacabana."
+  },
+  "almost": {
+   "you": "Skoro máš za sebou délku pláže Copacabana.",
+   "me": "Skoro mám za sebou délku pláže Copacabana."
+  },
+  "multiple": {
+   "you": "Máš za sebou {n}krát délku pláže Copacabana.",
+   "me": "Mám za sebou {n}krát délku pláže Copacabana."
+  },
+  "almost_multiple": {
+   "you": "Máš za sebou skoro {n}krát délku pláže Copacabana.",
+   "me": "Mám za sebou skoro {n}krát délku pláže Copacabana."
+  },
+  "more": {
+   "you": "Máš za sebou délku pláže Copacabana a ještě kousek.",
+   "me": "Mám za sebou délku pláže Copacabana a ještě kousek."
+  },
+  "more_multiple": {
+   "you": "Máš za sebou víc než {n}krát délku pláže Copacabana.",
+   "me": "Mám za sebou víc než {n}krát délku pláže Copacabana."
+  },
+  "detail": "Včetně sousední pláže Leme. Samotná Copacabana má asi 1,9 míle."
+ },
+ "oresund_bridge_length": {
+  "exact": {
+   "you": "Máš za sebou Öresundský most.",
+   "me": "Mám za sebou Öresundský most."
+  },
+  "almost": {
+   "you": "Skoro máš za sebou Öresundský most.",
+   "me": "Skoro mám za sebou Öresundský most."
+  },
+  "multiple": {
+   "you": "Máš za sebou {n}krát Öresundský most.",
+   "me": "Mám za sebou {n}krát Öresundský most."
+  },
+  "almost_multiple": {
+   "you": "Máš za sebou skoro {n}krát Öresundský most.",
+   "me": "Mám za sebou skoro {n}krát Öresundský most."
+  },
+  "more": {
+   "you": "Máš za sebou Öresundský most a ještě kousek.",
+   "me": "Mám za sebou Öresundský most a ještě kousek."
+  },
+  "more_multiple": {
+   "you": "Máš za sebou víc než {n}krát Öresundský most.",
+   "me": "Mám za sebou víc než {n}krát Öresundský most."
+  },
+  "detail": "Vede ze Švédska na ostrov Peberholm. Po jednom patře silnice, po druhém koleje."
+ },
+ "central_park_loop": {
+  "exact": {
+   "you": "Máš za sebou okruh Central Parkem.",
+   "me": "Mám za sebou okruh Central Parkem."
+  },
+  "almost": {
+   "you": "Skoro máš za sebou okruh Central Parkem.",
+   "me": "Skoro mám za sebou okruh Central Parkem."
+  },
+  "multiple": {
+   "you": "Máš za sebou {n}krát okruh Central Parkem.",
+   "me": "Mám za sebou {n}krát okruh Central Parkem."
+  },
+  "almost_multiple": {
+   "you": "Máš za sebou skoro {n}krát okruh Central Parkem.",
+   "me": "Mám za sebou skoro {n}krát okruh Central Parkem."
+  },
+  "more": {
+   "you": "Máš za sebou okruh Central Parkem a ještě kousek.",
+   "me": "Mám za sebou okruh Central Parkem a ještě kousek."
+  },
+  "more_multiple": {
+   "you": "Máš za sebou víc než {n}krát okruh Central Parkem.",
+   "me": "Mám za sebou víc než {n}krát okruh Central Parkem."
+  },
+  "detail": "Nejdelší okruh po cestách parku, ne jeho vnější okraj."
+ },
+ "reforma_length": {
+  "exact": {
+   "you": "Máš za sebou délku třídy Paseo de la Reforma v Ciudad de México.",
+   "me": "Mám za sebou délku třídy Paseo de la Reforma v Ciudad de México."
+  },
+  "almost": {
+   "you": "Skoro máš za sebou délku třídy Paseo de la Reforma v Ciudad de México.",
+   "me": "Skoro mám za sebou délku třídy Paseo de la Reforma v Ciudad de México."
+  },
+  "multiple": {
+   "you": "Máš za sebou {n}krát délku třídy Paseo de la Reforma v Ciudad de México.",
+   "me": "Mám za sebou {n}krát délku třídy Paseo de la Reforma v Ciudad de México."
+  },
+  "almost_multiple": {
+   "you": "Máš za sebou skoro {n}krát délku třídy Paseo de la Reforma v Ciudad de México.",
+   "me": "Mám za sebou skoro {n}krát délku třídy Paseo de la Reforma v Ciudad de México."
+  },
+  "more": {
+   "you": "Máš za sebou délku třídy Paseo de la Reforma v Ciudad de México a ještě kousek.",
+   "me": "Mám za sebou délku třídy Paseo de la Reforma v Ciudad de México a ještě kousek."
+  },
+  "more_multiple": {
+   "you": "Máš za sebou víc než {n}krát délku třídy Paseo de la Reforma v Ciudad de México.",
+   "me": "Mám za sebou víc než {n}krát délku třídy Paseo de la Reforma v Ciudad de México."
+  },
+  "detail": "Celá třída. První projekt měřil jen 2 míle."
+ },
+ "seoul_city_wall_lap": {
+  "exact": {
+   "you": "Máš za sebou okruh kolem starých soulských hradeb.",
+   "me": "Mám za sebou okruh kolem starých soulských hradeb."
+  },
+  "almost": {
+   "you": "Skoro máš za sebou okruh kolem starých soulských hradeb.",
+   "me": "Skoro mám za sebou okruh kolem starých soulských hradeb."
+  },
+  "multiple": {
+   "you": "Máš za sebou {n}krát okruh kolem starých soulských hradeb.",
+   "me": "Mám za sebou {n}krát okruh kolem starých soulských hradeb."
+  },
+  "almost_multiple": {
+   "you": "Máš za sebou skoro {n}krát okruh kolem starých soulských hradeb.",
+   "me": "Mám za sebou skoro {n}krát okruh kolem starých soulských hradeb."
+  },
+  "more": {
+   "you": "Máš za sebou okruh kolem starých soulských hradeb a ještě kousek.",
+   "me": "Mám za sebou okruh kolem starých soulských hradeb a ještě kousek."
+  },
+  "more_multiple": {
+   "you": "Máš za sebou víc než {n}krát okruh kolem starých soulských hradeb.",
+   "me": "Mám za sebou víc než {n}krát okruh kolem starých soulských hradeb."
+  },
+  "detail": "Původní hradby. Zachováno nebo obnoveno je asi 9 mil."
+ },
+ "afsluitdijk_length": {
+  "exact": {
+   "you": "Máš za sebou velkou nizozemskou hráz Afsluitdijk.",
+   "me": "Mám za sebou velkou nizozemskou hráz Afsluitdijk."
+  },
+  "almost": {
+   "you": "Skoro máš za sebou velkou nizozemskou hráz Afsluitdijk.",
+   "me": "Skoro mám za sebou velkou nizozemskou hráz Afsluitdijk."
+  },
+  "multiple": {
+   "you": "Máš za sebou {n}krát velkou nizozemskou hráz Afsluitdijk.",
+   "me": "Mám za sebou {n}krát velkou nizozemskou hráz Afsluitdijk."
+  },
+  "almost_multiple": {
+   "you": "Máš za sebou skoro {n}krát velkou nizozemskou hráz Afsluitdijk.",
+   "me": "Mám za sebou skoro {n}krát velkou nizozemskou hráz Afsluitdijk."
+  },
+  "more": {
+   "you": "Máš za sebou velkou nizozemskou hráz Afsluitdijk a ještě kousek.",
+   "me": "Mám za sebou velkou nizozemskou hráz Afsluitdijk a ještě kousek."
+  },
+  "more_multiple": {
+   "you": "Máš za sebou víc než {n}krát velkou nizozemskou hráz Afsluitdijk.",
+   "me": "Mám za sebou víc než {n}krát velkou nizozemskou hráz Afsluitdijk."
+  },
+  "detail": "Asi 19,9 míle hráze a silnice, s vodou na obou stranách."
+ },
+ "manhattan_lap": {
+  "exact": {
+   "you": "Máš za sebou okruh kolem Manhattanu.",
+   "me": "Mám za sebou okruh kolem Manhattanu."
+  },
+  "almost": {
+   "you": "Skoro máš za sebou okruh kolem Manhattanu.",
+   "me": "Skoro mám za sebou okruh kolem Manhattanu."
+  },
+  "multiple": {
+   "you": "Máš za sebou {n}krát okruh kolem Manhattanu.",
+   "me": "Mám za sebou {n}krát okruh kolem Manhattanu."
+  },
+  "almost_multiple": {
+   "you": "Máš za sebou skoro {n}krát okruh kolem Manhattanu.",
+   "me": "Mám za sebou skoro {n}krát okruh kolem Manhattanu."
+  },
+  "more": {
+   "you": "Máš za sebou okruh kolem Manhattanu a ještě kousek.",
+   "me": "Mám za sebou okruh kolem Manhattanu a ještě kousek."
+  },
+  "more_multiple": {
+   "you": "Máš za sebou víc než {n}krát okruh kolem Manhattanu.",
+   "me": "Mám za sebou víc než {n}krát okruh kolem Manhattanu."
+  },
+  "detail": "Great Saunter, každoroční pochod, který se drží pobřeží, jak to jen jde."
+ },
+ "brandenburg_gate_height": {
+  "exact": {
+   "you": "Máš za sebou výšku Braniborské brány.",
+   "me": "Mám za sebou výšku Braniborské brány."
+  },
+  "almost": {
+   "you": "Skoro máš za sebou výšku Braniborské brány.",
+   "me": "Skoro mám za sebou výšku Braniborské brány."
+  },
+  "multiple": {
+   "you": "Máš za sebou {n}krát výšku Braniborské brány.",
+   "me": "Mám za sebou {n}krát výšku Braniborské brány."
+  },
+  "almost_multiple": {
+   "you": "Máš za sebou skoro {n}krát výšku Braniborské brány.",
+   "me": "Mám za sebou skoro {n}krát výšku Braniborské brány."
+  },
+  "more": {
+   "you": "Máš za sebou výšku Braniborské brány a ještě kousek.",
+   "me": "Mám za sebou výšku Braniborské brány a ještě kousek."
+  },
+  "more_multiple": {
+   "you": "Máš za sebou víc než {n}krát výšku Braniborské brány.",
+   "me": "Mám za sebou víc než {n}krát výšku Braniborské brány."
+  },
+  "about": {
+   "you": "Máš za sebou zhruba výšku Braniborské brány.",
+   "me": "Mám za sebou zhruba výšku Braniborské brány."
+  },
+  "detail": "Na vrchol asi 85 stop. Jen výška."
+ },
+ "santa_justa_height": {
+  "exact": {
+   "you": "Máš za sebou výšku lisabonského výtahu Santa Justa.",
+   "me": "Mám za sebou výšku lisabonského výtahu Santa Justa."
+  },
+  "almost": {
+   "you": "Skoro máš za sebou výšku lisabonského výtahu Santa Justa.",
+   "me": "Skoro mám za sebou výšku lisabonského výtahu Santa Justa."
+  },
+  "multiple": {
+   "you": "Máš za sebou {n}krát výšku lisabonského výtahu Santa Justa.",
+   "me": "Mám za sebou {n}krát výšku lisabonského výtahu Santa Justa."
+  },
+  "almost_multiple": {
+   "you": "Máš za sebou skoro {n}krát výšku lisabonského výtahu Santa Justa.",
+   "me": "Mám za sebou skoro {n}krát výšku lisabonského výtahu Santa Justa."
+  },
+  "more": {
+   "you": "Máš za sebou výšku lisabonského výtahu Santa Justa a ještě kousek.",
+   "me": "Mám za sebou výšku lisabonského výtahu Santa Justa a ještě kousek."
+  },
+  "more_multiple": {
+   "you": "Máš za sebou víc než {n}krát výšku lisabonského výtahu Santa Justa.",
+   "me": "Mám za sebou víc než {n}krát výšku lisabonského výtahu Santa Justa."
+  },
+  "about": {
+   "you": "Máš za sebou zhruba výšku lisabonského výtahu Santa Justa.",
+   "me": "Mám za sebou zhruba výšku lisabonského výtahu Santa Justa."
+  },
+  "detail": "148 stop je celková výška stavby."
+ },
+ "pisa_height": {
+  "exact": {
+   "you": "Máš za sebou výšku šikmé věže v Pise.",
+   "me": "Mám za sebou výšku šikmé věže v Pise."
+  },
+  "almost": {
+   "you": "Skoro máš za sebou výšku šikmé věže v Pise.",
+   "me": "Skoro mám za sebou výšku šikmé věže v Pise."
+  },
+  "multiple": {
+   "you": "Máš za sebou {n}krát výšku šikmé věže v Pise.",
+   "me": "Mám za sebou {n}krát výšku šikmé věže v Pise."
+  },
+  "almost_multiple": {
+   "you": "Máš za sebou skoro {n}krát výšku šikmé věže v Pise.",
+   "me": "Mám za sebou skoro {n}krát výšku šikmé věže v Pise."
+  },
+  "more": {
+   "you": "Máš za sebou výšku šikmé věže v Pise a ještě kousek.",
+   "me": "Mám za sebou výšku šikmé věže v Pise a ještě kousek."
+  },
+  "more_multiple": {
+   "you": "Máš za sebou víc než {n}krát výšku šikmé věže v Pise.",
+   "me": "Mám za sebou víc než {n}krát výšku šikmé věže v Pise."
+  },
+  "about": {
+   "you": "Máš za sebou zhruba výšku šikmé věže v Pise.",
+   "me": "Mám za sebou zhruba výšku šikmé věže v Pise."
+  },
+  "detail": "Uvnitř má 294 nebo 296 schodů, podle toho, kdo počítá."
+ },
+ "torre_latino_height": {
+  "exact": {
+   "you": "Máš za sebou výšku mrakodrapu Torre Latinoamericana v Ciudad de México.",
+   "me": "Mám za sebou výšku mrakodrapu Torre Latinoamericana v Ciudad de México."
+  },
+  "almost": {
+   "you": "Skoro máš za sebou výšku mrakodrapu Torre Latinoamericana v Ciudad de México.",
+   "me": "Skoro mám za sebou výšku mrakodrapu Torre Latinoamericana v Ciudad de México."
+  },
+  "multiple": {
+   "you": "Máš za sebou {n}krát výšku mrakodrapu Torre Latinoamericana v Ciudad de México.",
+   "me": "Mám za sebou {n}krát výšku mrakodrapu Torre Latinoamericana v Ciudad de México."
+  },
+  "almost_multiple": {
+   "you": "Máš za sebou skoro {n}krát výšku mrakodrapu Torre Latinoamericana v Ciudad de México.",
+   "me": "Mám za sebou skoro {n}krát výšku mrakodrapu Torre Latinoamericana v Ciudad de México."
+  },
+  "more": {
+   "you": "Máš za sebou výšku mrakodrapu Torre Latinoamericana v Ciudad de México a ještě kousek.",
+   "me": "Mám za sebou výšku mrakodrapu Torre Latinoamericana v Ciudad de México a ještě kousek."
+  },
+  "more_multiple": {
+   "you": "Máš za sebou víc než {n}krát výšku mrakodrapu Torre Latinoamericana v Ciudad de México.",
+   "me": "Mám za sebou víc než {n}krát výšku mrakodrapu Torre Latinoamericana v Ciudad de México."
+  },
+  "about": {
+   "you": "Máš za sebou zhruba výšku mrakodrapu Torre Latinoamericana v Ciudad de México.",
+   "me": "Mám za sebou zhruba výšku mrakodrapu Torre Latinoamericana v Ciudad de México."
+  },
+  "detail": "S anténou 597 stop."
+ },
+ "golden_gate_tower_height": {
+  "exact": {
+   "you": "Máš za sebou výšku věže mostu Golden Gate.",
+   "me": "Mám za sebou výšku věže mostu Golden Gate."
+  },
+  "almost": {
+   "you": "Skoro máš za sebou výšku věže mostu Golden Gate.",
+   "me": "Skoro mám za sebou výšku věže mostu Golden Gate."
+  },
+  "multiple": {
+   "you": "Máš za sebou {n}krát výšku věže mostu Golden Gate.",
+   "me": "Mám za sebou {n}krát výšku věže mostu Golden Gate."
+  },
+  "almost_multiple": {
+   "you": "Máš za sebou skoro {n}krát výšku věže mostu Golden Gate.",
+   "me": "Mám za sebou skoro {n}krát výšku věže mostu Golden Gate."
+  },
+  "more": {
+   "you": "Máš za sebou výšku věže mostu Golden Gate a ještě kousek.",
+   "me": "Mám za sebou výšku věže mostu Golden Gate a ještě kousek."
+  },
+  "more_multiple": {
+   "you": "Máš za sebou víc než {n}krát výšku věže mostu Golden Gate.",
+   "me": "Mám za sebou víc než {n}krát výšku věže mostu Golden Gate."
+  },
+  "about": {
+   "you": "Máš za sebou zhruba výšku věže mostu Golden Gate.",
+   "me": "Mám za sebou zhruba výšku věže mostu Golden Gate."
+  },
+  "detail": "Měřeno od vody. Od vozovky je to 499 stop."
+ },
+ "n_seoul_tower_height": {
+  "exact": {
+   "you": "Máš za sebou výšku věže N Seoul Tower.",
+   "me": "Mám za sebou výšku věže N Seoul Tower."
+  },
+  "almost": {
+   "you": "Skoro máš za sebou výšku věže N Seoul Tower.",
+   "me": "Skoro mám za sebou výšku věže N Seoul Tower."
+  },
+  "multiple": {
+   "you": "Máš za sebou {n}krát výšku věže N Seoul Tower.",
+   "me": "Mám za sebou {n}krát výšku věže N Seoul Tower."
+  },
+  "almost_multiple": {
+   "you": "Máš za sebou skoro {n}krát výšku věže N Seoul Tower.",
+   "me": "Mám za sebou skoro {n}krát výšku věže N Seoul Tower."
+  },
+  "more": {
+   "you": "Máš za sebou výšku věže N Seoul Tower a ještě kousek.",
+   "me": "Mám za sebou výšku věže N Seoul Tower a ještě kousek."
+  },
+  "more_multiple": {
+   "you": "Máš za sebou víc než {n}krát výšku věže N Seoul Tower.",
+   "me": "Mám za sebou víc než {n}krát výšku věže N Seoul Tower."
+  },
+  "about": {
+   "you": "Máš za sebou zhruba výšku věže N Seoul Tower.",
+   "me": "Mám za sebou zhruba výšku věže N Seoul Tower."
+  },
+  "detail": "Jen samotná věž, bez kopce Namsan pod ní."
+ },
+ "tokyo_tower_height": {
+  "exact": {
+   "you": "Máš za sebou výšku Tokyo Tower.",
+   "me": "Mám za sebou výšku Tokyo Tower."
+  },
+  "almost": {
+   "you": "Skoro máš za sebou výšku Tokyo Tower.",
+   "me": "Skoro mám za sebou výšku Tokyo Tower."
+  },
+  "multiple": {
+   "you": "Máš za sebou {n}krát výšku Tokyo Tower.",
+   "me": "Mám za sebou {n}krát výšku Tokyo Tower."
+  },
+  "almost_multiple": {
+   "you": "Máš za sebou skoro {n}krát výšku Tokyo Tower.",
+   "me": "Mám za sebou skoro {n}krát výšku Tokyo Tower."
+  },
+  "more": {
+   "you": "Máš za sebou výšku Tokyo Tower a ještě kousek.",
+   "me": "Mám za sebou výšku Tokyo Tower a ještě kousek."
+  },
+  "more_multiple": {
+   "you": "Máš za sebou víc než {n}krát výšku Tokyo Tower.",
+   "me": "Mám za sebou víc než {n}krát výšku Tokyo Tower."
+  },
+  "about": {
+   "you": "Máš za sebou zhruba výšku Tokyo Tower.",
+   "me": "Mám za sebou zhruba výšku Tokyo Tower."
+  },
+  "detail": "Až po špičku antény."
+ },
+ "berlin_tv_tower_height": {
+  "exact": {
+   "you": "Máš za sebou výšku berlínské televizní věže.",
+   "me": "Mám za sebou výšku berlínské televizní věže."
+  },
+  "almost": {
+   "you": "Skoro máš za sebou výšku berlínské televizní věže.",
+   "me": "Skoro mám za sebou výšku berlínské televizní věže."
+  },
+  "multiple": {
+   "you": "Máš za sebou {n}krát výšku berlínské televizní věže.",
+   "me": "Mám za sebou {n}krát výšku berlínské televizní věže."
+  },
+  "almost_multiple": {
+   "you": "Máš za sebou skoro {n}krát výšku berlínské televizní věže.",
+   "me": "Mám za sebou skoro {n}krát výšku berlínské televizní věže."
+  },
+  "more": {
+   "you": "Máš za sebou výšku berlínské televizní věže a ještě kousek.",
+   "me": "Mám za sebou výšku berlínské televizní věže a ještě kousek."
+  },
+  "more_multiple": {
+   "you": "Máš za sebou víc než {n}krát výšku berlínské televizní věže.",
+   "me": "Mám za sebou víc než {n}krát výšku berlínské televizní věže."
+  },
+  "about": {
+   "you": "Máš za sebou zhruba výšku berlínské televizní věže.",
+   "me": "Mám za sebou zhruba výšku berlínské televizní věže."
+  },
+  "detail": "Včetně antény. Vyhlídka je ve výšce 666 stop."
+ },
+ "sugarloaf_height": {
+  "exact": {
+   "you": "Máš za sebou výšku Cukrové homole v Riu.",
+   "me": "Mám za sebou výšku Cukrové homole v Riu."
+  },
+  "almost": {
+   "you": "Skoro máš za sebou výšku Cukrové homole v Riu.",
+   "me": "Skoro mám za sebou výšku Cukrové homole v Riu."
+  },
+  "multiple": {
+   "you": "Máš za sebou {n}krát výšku Cukrové homole v Riu.",
+   "me": "Mám za sebou {n}krát výšku Cukrové homole v Riu."
+  },
+  "almost_multiple": {
+   "you": "Máš za sebou skoro {n}krát výšku Cukrové homole v Riu.",
+   "me": "Mám za sebou skoro {n}krát výšku Cukrové homole v Riu."
+  },
+  "more": {
+   "you": "Máš za sebou výšku Cukrové homole v Riu a ještě kousek.",
+   "me": "Mám za sebou výšku Cukrové homole v Riu a ještě kousek."
+  },
+  "more_multiple": {
+   "you": "Máš za sebou víc než {n}krát výšku Cukrové homole v Riu.",
+   "me": "Mám za sebou víc než {n}krát výšku Cukrové homole v Riu."
+  },
+  "about": {
+   "you": "Máš za sebou zhruba výšku Cukrové homole v Riu.",
+   "me": "Mám za sebou zhruba výšku Cukrové homole v Riu."
+  },
+  "detail": "Měřeno od přístavu."
+ },
+ "taipei_101_height": {
+  "exact": {
+   "you": "Máš za sebou výšku mrakodrapu Taipei 101.",
+   "me": "Mám za sebou výšku mrakodrapu Taipei 101."
+  },
+  "almost": {
+   "you": "Skoro máš za sebou výšku mrakodrapu Taipei 101.",
+   "me": "Skoro mám za sebou výšku mrakodrapu Taipei 101."
+  },
+  "multiple": {
+   "you": "Máš za sebou {n}krát výšku mrakodrapu Taipei 101.",
+   "me": "Mám za sebou {n}krát výšku mrakodrapu Taipei 101."
+  },
+  "almost_multiple": {
+   "you": "Máš za sebou skoro {n}krát výšku mrakodrapu Taipei 101.",
+   "me": "Mám za sebou skoro {n}krát výšku mrakodrapu Taipei 101."
+  },
+  "more": {
+   "you": "Máš za sebou výšku mrakodrapu Taipei 101 a ještě kousek.",
+   "me": "Mám za sebou výšku mrakodrapu Taipei 101 a ještě kousek."
+  },
+  "more_multiple": {
+   "you": "Máš za sebou víc než {n}krát výšku mrakodrapu Taipei 101.",
+   "me": "Mám za sebou víc než {n}krát výšku mrakodrapu Taipei 101."
+  },
+  "about": {
+   "you": "Máš za sebou zhruba výšku mrakodrapu Taipei 101.",
+   "me": "Mám za sebou zhruba výšku mrakodrapu Taipei 101."
+  },
+  "detail": "Včetně špičky. Střecha je ve výšce 1 474 stop."
+ },
+ "preikestolen_height": {
+  "exact": {
+   "you": "Máš za sebou výšku norského útesu Preikestolen.",
+   "me": "Mám za sebou výšku norského útesu Preikestolen."
+  },
+  "almost": {
+   "you": "Skoro máš za sebou výšku norského útesu Preikestolen.",
+   "me": "Skoro mám za sebou výšku norského útesu Preikestolen."
+  },
+  "multiple": {
+   "you": "Máš za sebou {n}krát výšku norského útesu Preikestolen.",
+   "me": "Mám za sebou {n}krát výšku norského útesu Preikestolen."
+  },
+  "almost_multiple": {
+   "you": "Máš za sebou skoro {n}krát výšku norského útesu Preikestolen.",
+   "me": "Mám za sebou skoro {n}krát výšku norského útesu Preikestolen."
+  },
+  "more": {
+   "you": "Máš za sebou výšku norského útesu Preikestolen a ještě kousek.",
+   "me": "Mám za sebou výšku norského útesu Preikestolen a ještě kousek."
+  },
+  "more_multiple": {
+   "you": "Máš za sebou víc než {n}krát výšku norského útesu Preikestolen.",
+   "me": "Mám za sebou víc než {n}krát výšku norského útesu Preikestolen."
+  },
+  "about": {
+   "you": "Máš za sebou zhruba výšku norského útesu Preikestolen.",
+   "me": "Mám za sebou zhruba výšku norského útesu Preikestolen."
+  },
+  "detail": "To je útes nad fjordem. Turistická stezka začíná výš."
+ },
+ "burj_khalifa_height": {
+  "exact": {
+   "you": "Máš za sebou výšku mrakodrapu Burdž Chalífa.",
+   "me": "Mám za sebou výšku mrakodrapu Burdž Chalífa."
+  },
+  "almost": {
+   "you": "Skoro máš za sebou výšku mrakodrapu Burdž Chalífa.",
+   "me": "Skoro mám za sebou výšku mrakodrapu Burdž Chalífa."
+  },
+  "multiple": {
+   "you": "Máš za sebou {n}krát výšku mrakodrapu Burdž Chalífa.",
+   "me": "Mám za sebou {n}krát výšku mrakodrapu Burdž Chalífa."
+  },
+  "almost_multiple": {
+   "you": "Máš za sebou skoro {n}krát výšku mrakodrapu Burdž Chalífa.",
+   "me": "Mám za sebou skoro {n}krát výšku mrakodrapu Burdž Chalífa."
+  },
+  "more": {
+   "you": "Máš za sebou výšku mrakodrapu Burdž Chalífa a ještě kousek.",
+   "me": "Mám za sebou výšku mrakodrapu Burdž Chalífa a ještě kousek."
+  },
+  "more_multiple": {
+   "you": "Máš za sebou víc než {n}krát výšku mrakodrapu Burdž Chalífa.",
+   "me": "Mám za sebou víc než {n}krát výšku mrakodrapu Burdž Chalífa."
+  },
+  "about": {
+   "you": "Máš za sebou zhruba výšku mrakodrapu Burdž Chalífa.",
+   "me": "Mám za sebou zhruba výšku mrakodrapu Burdž Chalífa."
+  },
+  "detail": "Až k samotné špičce asi 2 720 stop."
+ },
+ "cat_day": {
+  "exact": {
+   "you": "Máš za sebou denní toulky domácí kočky.",
+   "me": "Mám za sebou denní toulky domácí kočky."
+  },
+  "almost": {
+   "you": "Skoro máš za sebou denní toulky domácí kočky.",
+   "me": "Skoro mám za sebou denní toulky domácí kočky."
+  },
+  "multiple": {
+   "you": "Máš za sebou {n}krát denní toulky domácí kočky.",
+   "me": "Mám za sebou {n}krát denní toulky domácí kočky."
+  },
+  "almost_multiple": {
+   "you": "Máš za sebou skoro {n}krát denní toulky domácí kočky.",
+   "me": "Mám za sebou skoro {n}krát denní toulky domácí kočky."
+  },
+  "more": {
+   "you": "Máš za sebou denní toulky domácí kočky a ještě kousek.",
+   "me": "Mám za sebou denní toulky domácí kočky a ještě kousek."
+  },
+  "more_multiple": {
+   "you": "Máš za sebou víc než {n}krát denní toulky domácí kočky.",
+   "me": "Mám za sebou víc než {n}krát denní toulky domácí kočky."
+  },
+  "detail": "Střední hodnota u venkovních koček sledovaných v Dánsku."
+ },
+ "zoo_elephant_day": {
+  "exact": {
+   "you": "Máš za sebou denní pochod slona v zoo.",
+   "me": "Mám za sebou denní pochod slona v zoo."
+  },
+  "almost": {
+   "you": "Skoro máš za sebou denní pochod slona v zoo.",
+   "me": "Skoro mám za sebou denní pochod slona v zoo."
+  },
+  "multiple": {
+   "you": "Máš za sebou {n}krát denní pochod slona v zoo.",
+   "me": "Mám za sebou {n}krát denní pochod slona v zoo."
+  },
+  "almost_multiple": {
+   "you": "Máš za sebou skoro {n}krát denní pochod slona v zoo.",
+   "me": "Mám za sebou skoro {n}krát denní pochod slona v zoo."
+  },
+  "more": {
+   "you": "Máš za sebou denní pochod slona v zoo a ještě kousek.",
+   "me": "Mám za sebou denní pochod slona v zoo a ještě kousek."
+  },
+  "more_multiple": {
+   "you": "Máš za sebou víc než {n}krát denní pochod slona v zoo.",
+   "me": "Mám za sebou víc než {n}krát denní pochod slona v zoo."
+  },
+  "detail": "To je slon v zoo. U divokých se to hodně liší."
+ },
+ "cheetah_day": {
+  "exact": {
+   "you": "Máš za sebou den geparda v Kalahari.",
+   "me": "Mám za sebou den geparda v Kalahari."
+  },
+  "almost": {
+   "you": "Skoro máš za sebou den geparda v Kalahari.",
+   "me": "Skoro mám za sebou den geparda v Kalahari."
+  },
+  "multiple": {
+   "you": "Máš za sebou {n}krát den geparda v Kalahari.",
+   "me": "Mám za sebou {n}krát den geparda v Kalahari."
+  },
+  "almost_multiple": {
+   "you": "Máš za sebou skoro {n}krát den geparda v Kalahari.",
+   "me": "Mám za sebou skoro {n}krát den geparda v Kalahari."
+  },
+  "more": {
+   "you": "Máš za sebou den geparda v Kalahari a ještě kousek.",
+   "me": "Mám za sebou den geparda v Kalahari a ještě kousek."
+  },
+  "more_multiple": {
+   "you": "Máš za sebou víc než {n}krát den geparda v Kalahari.",
+   "me": "Mám za sebou víc než {n}krát den geparda v Kalahari."
+  },
+  "detail": "V jedné kalaharské studii necelých 6,8 míle od startu do cíle. Skutečná cesta byla delší."
+ },
+ "polar_bear_day": {
+  "exact": {
+   "you": "Máš za sebou den ledního medvěda na ledu.",
+   "me": "Mám za sebou den ledního medvěda na ledu."
+  },
+  "almost": {
+   "you": "Skoro máš za sebou den ledního medvěda na ledu.",
+   "me": "Skoro mám za sebou den ledního medvěda na ledu."
+  },
+  "multiple": {
+   "you": "Máš za sebou {n}krát den ledního medvěda na ledu.",
+   "me": "Mám za sebou {n}krát den ledního medvěda na ledu."
+  },
+  "almost_multiple": {
+   "you": "Máš za sebou skoro {n}krát den ledního medvěda na ledu.",
+   "me": "Mám za sebou skoro {n}krát den ledního medvěda na ledu."
+  },
+  "more": {
+   "you": "Máš za sebou den ledního medvěda na ledu a ještě kousek.",
+   "me": "Mám za sebou den ledního medvěda na ledu a ještě kousek."
+  },
+  "more_multiple": {
+   "you": "Máš za sebou víc než {n}krát den ledního medvěda na ledu.",
+   "me": "Mám za sebou víc než {n}krát den ledního medvěda na ledu."
+  },
+  "detail": "Hodně záleží na stavu mořského ledu."
+ },
+ "emperor_penguin_trek": {
+  "exact": {
+   "you": "Máš za sebou pochod tučňáka císařského do kolonie, ten kratší.",
+   "me": "Mám za sebou pochod tučňáka císařského do kolonie, ten kratší."
+  },
+  "almost": {
+   "you": "Skoro máš za sebou pochod tučňáka císařského do kolonie, ten kratší.",
+   "me": "Skoro mám za sebou pochod tučňáka císařského do kolonie, ten kratší."
+  },
+  "multiple": {
+   "you": "Máš za sebou {n}krát pochod tučňáka císařského do kolonie, ten kratší.",
+   "me": "Mám za sebou {n}krát pochod tučňáka císařského do kolonie, ten kratší."
+  },
+  "almost_multiple": {
+   "you": "Máš za sebou skoro {n}krát pochod tučňáka císařského do kolonie, ten kratší.",
+   "me": "Mám za sebou skoro {n}krát pochod tučňáka císařského do kolonie, ten kratší."
+  },
+  "more": {
+   "you": "Máš za sebou pochod tučňáka císařského do kolonie, ten kratší, a ještě kousek.",
+   "me": "Mám za sebou pochod tučňáka císařského do kolonie, ten kratší, a ještě kousek."
+  },
+  "more_multiple": {
+   "you": "Máš za sebou víc než {n}krát pochod tučňáka císařského do kolonie, ten kratší.",
+   "me": "Mám za sebou víc než {n}krát pochod tučňáka císařského do kolonie, ten kratší."
+  },
+  "detail": "Jen jedním směrem, a to ten kratší konec cest, které mohou mít až 75 mil."
+ },
+ "giraffe_height": {
+  "exact": {
+   "you": "Máš za sebou výšku vysoké žirafy.",
+   "me": "Mám za sebou výšku vysoké žirafy."
+  },
+  "almost": {
+   "you": "Skoro máš za sebou výšku vysoké žirafy.",
+   "me": "Skoro mám za sebou výšku vysoké žirafy."
+  },
+  "multiple": {
+   "you": "Máš za sebou {n}krát výšku vysoké žirafy.",
+   "me": "Mám za sebou {n}krát výšku vysoké žirafy."
+  },
+  "almost_multiple": {
+   "you": "Máš za sebou skoro {n}krát výšku vysoké žirafy.",
+   "me": "Mám za sebou skoro {n}krát výšku vysoké žirafy."
+  },
+  "more": {
+   "you": "Máš za sebou výšku vysoké žirafy a ještě kousek.",
+   "me": "Mám za sebou výšku vysoké žirafy a ještě kousek."
+  },
+  "more_multiple": {
+   "you": "Máš za sebou víc než {n}krát výšku vysoké žirafy.",
+   "me": "Mám za sebou víc než {n}krát výšku vysoké žirafy."
+  },
+  "about": {
+   "you": "Máš za sebou zhruba výšku vysoké žirafy.",
+   "me": "Mám za sebou zhruba výšku vysoké žirafy."
+  },
+  "detail": "Velký samec, na horní hranici."
+ },
+ "penguin_dive_climb": {
+  "exact": {
+   "you": "Máš za sebou nejhlubší zaznamenaný ponor tučňáka, jen obráceně.",
+   "me": "Mám za sebou nejhlubší zaznamenaný ponor tučňáka, jen obráceně."
+  },
+  "almost": {
+   "you": "Skoro máš za sebou nejhlubší zaznamenaný ponor tučňáka, jen obráceně.",
+   "me": "Skoro mám za sebou nejhlubší zaznamenaný ponor tučňáka, jen obráceně."
+  },
+  "multiple": {
+   "you": "Máš za sebou {n}krát nejhlubší zaznamenaný ponor tučňáka, jen obráceně.",
+   "me": "Mám za sebou {n}krát nejhlubší zaznamenaný ponor tučňáka, jen obráceně."
+  },
+  "almost_multiple": {
+   "you": "Máš za sebou skoro {n}krát nejhlubší zaznamenaný ponor tučňáka, jen obráceně.",
+   "me": "Mám za sebou skoro {n}krát nejhlubší zaznamenaný ponor tučňáka, jen obráceně."
+  },
+  "more": {
+   "you": "Máš za sebou nejhlubší zaznamenaný ponor tučňáka, jen obráceně, a ještě kousek.",
+   "me": "Mám za sebou nejhlubší zaznamenaný ponor tučňáka, jen obráceně, a ještě kousek."
+  },
+  "more_multiple": {
+   "you": "Máš za sebou víc než {n}krát nejhlubší zaznamenaný ponor tučňáka, jen obráceně.",
+   "me": "Mám za sebou víc než {n}krát nejhlubší zaznamenaný ponor tučňáka, jen obráceně."
+  },
+  "detail": "Tučňák císařský se ponoří až takhle hluboko a pak se zase vynoří."
+ },
+ "moonwalk_apollo11": {
+  "exact": {
+   "you": "Máš za sebou největší vzdálenost od modulu při prvním přistání na Měsíci.",
+   "me": "Mám za sebou největší vzdálenost od modulu při prvním přistání na Měsíci."
+  },
+  "almost": {
+   "you": "Skoro máš za sebou největší vzdálenost od modulu při prvním přistání na Měsíci.",
+   "me": "Skoro mám za sebou největší vzdálenost od modulu při prvním přistání na Měsíci."
+  },
+  "multiple": {
+   "you": "Máš za sebou {n}krát největší vzdálenost od modulu při prvním přistání na Měsíci.",
+   "me": "Mám za sebou {n}krát největší vzdálenost od modulu při prvním přistání na Měsíci."
+  },
+  "almost_multiple": {
+   "you": "Máš za sebou skoro {n}krát největší vzdálenost od modulu při prvním přistání na Měsíci.",
+   "me": "Mám za sebou skoro {n}krát největší vzdálenost od modulu při prvním přistání na Měsíci."
+  },
+  "more": {
+   "you": "Máš za sebou největší vzdálenost od modulu při prvním přistání na Měsíci a ještě kousek.",
+   "me": "Mám za sebou největší vzdálenost od modulu při prvním přistání na Měsíci a ještě kousek."
+  },
+  "more_multiple": {
+   "you": "Máš za sebou víc než {n}krát největší vzdálenost od modulu při prvním přistání na Měsíci.",
+   "me": "Mám za sebou víc než {n}krát největší vzdálenost od modulu při prvním přistání na Měsíci."
+  },
+  "detail": "Nejdál, kam se kterýkoli z astronautů od modulu dostal, jedním směrem."
+ },
+ "moon_golf_shot": {
+  "exact": {
+   "you": "Máš za sebou délku nejdelšího golfového odpalu na Měsíci.",
+   "me": "Mám za sebou délku nejdelšího golfového odpalu na Měsíci."
+  },
+  "almost": {
+   "you": "Skoro máš za sebou délku nejdelšího golfového odpalu na Měsíci.",
+   "me": "Skoro mám za sebou délku nejdelšího golfového odpalu na Měsíci."
+  },
+  "multiple": {
+   "you": "Máš za sebou {n}krát délku nejdelšího golfového odpalu na Měsíci.",
+   "me": "Mám za sebou {n}krát délku nejdelšího golfového odpalu na Měsíci."
+  },
+  "almost_multiple": {
+   "you": "Máš za sebou skoro {n}krát délku nejdelšího golfového odpalu na Měsíci.",
+   "me": "Mám za sebou skoro {n}krát délku nejdelšího golfového odpalu na Měsíci."
+  },
+  "more": {
+   "you": "Máš za sebou délku nejdelšího golfového odpalu na Měsíci a ještě kousek.",
+   "me": "Mám za sebou délku nejdelšího golfového odpalu na Měsíci a ještě kousek."
+  },
+  "more_multiple": {
+   "you": "Máš za sebou víc než {n}krát délku nejdelšího golfového odpalu na Měsíci.",
+   "me": "Mám za sebou víc než {n}krát délku nejdelšího golfového odpalu na Měsíci."
+  },
+  "detail": "Z Apolla 14 v roce 1971, odhadnuto později ze snímků."
+ },
+ "spirit_rover_total": {
+  "exact": {
+   "you": "Máš za sebou všechno, co rover Spirit ujel po Marsu.",
+   "me": "Mám za sebou všechno, co rover Spirit ujel po Marsu."
+  },
+  "almost": {
+   "you": "Skoro máš za sebou všechno, co rover Spirit ujel po Marsu.",
+   "me": "Skoro mám za sebou všechno, co rover Spirit ujel po Marsu."
+  },
+  "multiple": {
+   "you": "Máš za sebou {n}krát všechno, co rover Spirit ujel po Marsu.",
+   "me": "Mám za sebou {n}krát všechno, co rover Spirit ujel po Marsu."
+  },
+  "almost_multiple": {
+   "you": "Máš za sebou skoro {n}krát všechno, co rover Spirit ujel po Marsu.",
+   "me": "Mám za sebou skoro {n}krát všechno, co rover Spirit ujel po Marsu."
+  },
+  "more": {
+   "you": "Máš za sebou všechno, co rover Spirit ujel po Marsu, a ještě kousek.",
+   "me": "Mám za sebou všechno, co rover Spirit ujel po Marsu, a ještě kousek."
+  },
+  "more_multiple": {
+   "you": "Máš za sebou víc než {n}krát všechno, co rover Spirit ujel po Marsu.",
+   "me": "Mám za sebou víc než {n}krát všechno, co rover Spirit ujel po Marsu."
+  },
+  "detail": "Jeho konečný součet. Spiritu to trvalo asi šest let."
+ },
+ "ingenuity_total": {
+  "exact": {
+   "you": "Máš za sebou všechny lety vrtulníku Ingenuity na Marsu.",
+   "me": "Mám za sebou všechny lety vrtulníku Ingenuity na Marsu."
+  },
+  "almost": {
+   "you": "Skoro máš za sebou všechny lety vrtulníku Ingenuity na Marsu.",
+   "me": "Skoro mám za sebou všechny lety vrtulníku Ingenuity na Marsu."
+  },
+  "multiple": {
+   "you": "Máš za sebou {n}krát všechny lety vrtulníku Ingenuity na Marsu.",
+   "me": "Mám za sebou {n}krát všechny lety vrtulníku Ingenuity na Marsu."
+  },
+  "almost_multiple": {
+   "you": "Máš za sebou skoro {n}krát všechny lety vrtulníku Ingenuity na Marsu.",
+   "me": "Mám za sebou skoro {n}krát všechny lety vrtulníku Ingenuity na Marsu."
+  },
+  "more": {
+   "you": "Máš za sebou všechny lety vrtulníku Ingenuity na Marsu a ještě kousek.",
+   "me": "Mám za sebou všechny lety vrtulníku Ingenuity na Marsu a ještě kousek."
+  },
+  "more_multiple": {
+   "you": "Máš za sebou víc než {n}krát všechny lety vrtulníku Ingenuity na Marsu.",
+   "me": "Mám za sebou víc než {n}krát všechny lety vrtulníku Ingenuity na Marsu."
+  },
+  "detail": "Jeho konečný součet za 72 letů na Marsu."
+ },
+ "apollo17_rover": {
+  "exact": {
+   "you": "Máš za sebou všechny jízdy posádky Apolla 17 po Měsíci.",
+   "me": "Mám za sebou všechny jízdy posádky Apolla 17 po Měsíci."
+  },
+  "almost": {
+   "you": "Skoro máš za sebou všechny jízdy posádky Apolla 17 po Měsíci.",
+   "me": "Skoro mám za sebou všechny jízdy posádky Apolla 17 po Měsíci."
+  },
+  "multiple": {
+   "you": "Máš za sebou {n}krát všechny jízdy posádky Apolla 17 po Měsíci.",
+   "me": "Mám za sebou {n}krát všechny jízdy posádky Apolla 17 po Měsíci."
+  },
+  "almost_multiple": {
+   "you": "Máš za sebou skoro {n}krát všechny jízdy posádky Apolla 17 po Měsíci.",
+   "me": "Mám za sebou skoro {n}krát všechny jízdy posádky Apolla 17 po Měsíci."
+  },
+  "more": {
+   "you": "Máš za sebou všechny jízdy posádky Apolla 17 po Měsíci a ještě kousek.",
+   "me": "Mám za sebou všechny jízdy posádky Apolla 17 po Měsíci a ještě kousek."
+  },
+  "more_multiple": {
+   "you": "Máš za sebou víc než {n}krát všechny jízdy posádky Apolla 17 po Měsíci.",
+   "me": "Mám za sebou víc než {n}krát všechny jízdy posádky Apolla 17 po Měsíci."
+  },
+  "detail": "Tři dny jízdy dohromady."
+ },
+ "curiosity_total": {
+  "exact": {
+   "you": "Máš za sebou trasu roveru Curiosity za 14 let na Marsu.",
+   "me": "Mám za sebou trasu roveru Curiosity za 14 let na Marsu."
+  },
+  "almost": {
+   "you": "Skoro máš za sebou trasu roveru Curiosity za 14 let na Marsu.",
+   "me": "Skoro mám za sebou trasu roveru Curiosity za 14 let na Marsu."
+  },
+  "multiple": {
+   "you": "Máš za sebou {n}krát trasu roveru Curiosity za 14 let na Marsu.",
+   "me": "Mám za sebou {n}krát trasu roveru Curiosity za 14 let na Marsu."
+  },
+  "almost_multiple": {
+   "you": "Máš za sebou skoro {n}krát trasu roveru Curiosity za 14 let na Marsu.",
+   "me": "Mám za sebou skoro {n}krát trasu roveru Curiosity za 14 let na Marsu."
+  },
+  "more": {
+   "you": "Máš za sebou trasu roveru Curiosity za 14 let na Marsu a ještě kousek.",
+   "me": "Mám za sebou trasu roveru Curiosity za 14 let na Marsu a ještě kousek."
+  },
+  "more_multiple": {
+   "you": "Máš za sebou víc než {n}krát trasu roveru Curiosity za 14 let na Marsu.",
+   "me": "Mám za sebou víc než {n}krát trasu roveru Curiosity za 14 let na Marsu."
+  },
+  "detail": "Stále jezdí. Součet k prosinci 2026."
+ },
+ "perseverance_total": {
+  "exact": {
+   "you": "Máš za sebou rekordní jízdu roveru Perseverance na Marsu k prosinci 2026.",
+   "me": "Mám za sebou rekordní jízdu roveru Perseverance na Marsu k prosinci 2026."
+  },
+  "almost": {
+   "you": "Skoro máš za sebou rekordní jízdu roveru Perseverance na Marsu k prosinci 2026.",
+   "me": "Skoro mám za sebou rekordní jízdu roveru Perseverance na Marsu k prosinci 2026."
+  },
+  "multiple": {
+   "you": "Máš za sebou {n}krát rekordní jízdu roveru Perseverance na Marsu k prosinci 2026.",
+   "me": "Mám za sebou {n}krát rekordní jízdu roveru Perseverance na Marsu k prosinci 2026."
+  },
+  "almost_multiple": {
+   "you": "Máš za sebou skoro {n}krát rekordní jízdu roveru Perseverance na Marsu k prosinci 2026.",
+   "me": "Mám za sebou skoro {n}krát rekordní jízdu roveru Perseverance na Marsu k prosinci 2026."
+  },
+  "more": {
+   "you": "Máš za sebou rekordní jízdu roveru Perseverance na Marsu k prosinci 2026 a ještě kousek.",
+   "me": "Mám za sebou rekordní jízdu roveru Perseverance na Marsu k prosinci 2026 a ještě kousek."
+  },
+  "more_multiple": {
+   "you": "Máš za sebou víc než {n}krát rekordní jízdu roveru Perseverance na Marsu k prosinci 2026.",
+   "me": "Mám za sebou víc než {n}krát rekordní jízdu roveru Perseverance na Marsu k prosinci 2026."
+  },
+  "detail": "Stále jezdí. Součet k prosinci 2026."
+ },
+ "opportunity_total": {
+  "exact": {
+   "you": "Máš za sebou celou trasu roveru Opportunity na Marsu.",
+   "me": "Mám za sebou celou trasu roveru Opportunity na Marsu."
+  },
+  "almost": {
+   "you": "Skoro máš za sebou celou trasu roveru Opportunity na Marsu.",
+   "me": "Skoro mám za sebou celou trasu roveru Opportunity na Marsu."
+  },
+  "multiple": {
+   "you": "Máš za sebou {n}krát celou trasu roveru Opportunity na Marsu.",
+   "me": "Mám za sebou {n}krát celou trasu roveru Opportunity na Marsu."
+  },
+  "almost_multiple": {
+   "you": "Máš za sebou skoro {n}krát celou trasu roveru Opportunity na Marsu.",
+   "me": "Mám za sebou skoro {n}krát celou trasu roveru Opportunity na Marsu."
+  },
+  "more": {
+   "you": "Máš za sebou celou trasu roveru Opportunity na Marsu a ještě kousek.",
+   "me": "Mám za sebou celou trasu roveru Opportunity na Marsu a ještě kousek."
+  },
+  "more_multiple": {
+   "you": "Máš za sebou víc než {n}krát celou trasu roveru Opportunity na Marsu.",
+   "me": "Mám za sebou víc než {n}krát celou trasu roveru Opportunity na Marsu."
+  },
+  "detail": "Jeho konečný součet. Roveru to trvalo skoro 15 let."
+ },
+ "curiosity_climb": {
+  "exact": {
+   "you": "Máš za sebou výšku, kterou rover Curiosity nastoupal za 14 let na Marsu.",
+   "me": "Mám za sebou výšku, kterou rover Curiosity nastoupal za 14 let na Marsu."
+  },
+  "almost": {
+   "you": "Skoro máš za sebou výšku, kterou rover Curiosity nastoupal za 14 let na Marsu.",
+   "me": "Skoro mám za sebou výšku, kterou rover Curiosity nastoupal za 14 let na Marsu."
+  },
+  "multiple": {
+   "you": "Máš za sebou {n}krát výšku, kterou rover Curiosity nastoupal za 14 let na Marsu.",
+   "me": "Mám za sebou {n}krát výšku, kterou rover Curiosity nastoupal za 14 let na Marsu."
+  },
+  "almost_multiple": {
+   "you": "Máš za sebou skoro {n}krát výšku, kterou rover Curiosity nastoupal za 14 let na Marsu.",
+   "me": "Mám za sebou skoro {n}krát výšku, kterou rover Curiosity nastoupal za 14 let na Marsu."
+  },
+  "more": {
+   "you": "Máš za sebou výšku, kterou rover Curiosity nastoupal za 14 let na Marsu, a ještě kousek.",
+   "me": "Mám za sebou výšku, kterou rover Curiosity nastoupal za 14 let na Marsu, a ještě kousek."
+  },
+  "more_multiple": {
+   "you": "Máš za sebou víc než {n}krát výšku, kterou rover Curiosity nastoupal za 14 let na Marsu.",
+   "me": "Mám za sebou víc než {n}krát výšku, kterou rover Curiosity nastoupal za 14 let na Marsu."
+  },
+  "detail": "Nastoupaná výška k srpnu 2026. Od té doby mohl vystoupat výš."
+ }
+}

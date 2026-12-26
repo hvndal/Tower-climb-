@@ -1,0 +1,14 @@
+{
+ "intent.today.title": "วันนี้ฉันทำอะไรบ้าง",
+ "intent.today.description": "บอกว่าวันนี้คุณไปได้ไกลแค่ไหน และเทียบได้กับอะไร",
+ "intent.startRun.title": "เริ่มวิ่ง",
+ "intent.startRun.description": "เปิด Factum ที่หน้าจอวิ่ง",
+ "intent.showDay.title": "แสดงวันของฉัน",
+ "intent.showDay.description": "เปิด Factum ที่สรุปวันของคุณ",
+ "intent.showWeek.title": "แสดงสัปดาห์ของฉัน",
+ "intent.showWeek.description": "เปิด Factum ที่สรุปสัปดาห์ของคุณ",
+ "intent.today.nothing": "วันนี้ยังไม่มีข้อมูลที่บันทึกไว้",
+ "intent.today.example": "Factum ยังแสดงวันตัวอย่างอยู่ เชื่อมต่อ Apple Health ในแอปเพื่อดูวันของคุณ",
+ "intent.today.distance": "วันนี้คุณไปได้ %@ แล้ว",
+ "intent.today.sentence": "วันนี้คุณไปได้ %1$@ แล้ว %2$@"
+}

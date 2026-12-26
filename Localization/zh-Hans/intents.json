@@ -1,0 +1,14 @@
+{
+ "intent.today.title": "我今天动了多少？",
+ "intent.today.description": "告诉你今天移动了多远，相当于什么。",
+ "intent.startRun.title": "开始跑步",
+ "intent.startRun.description": "打开 Factum 的跑步界面。",
+ "intent.showDay.title": "查看我的一天",
+ "intent.showDay.description": "打开 Factum 的“你的一天”。",
+ "intent.showWeek.title": "查看我的一周",
+ "intent.showWeek.description": "打开 Factum 的“你的一周”。",
+ "intent.today.nothing": "今天还没有任何记录。",
+ "intent.today.example": "Factum 目前显示的是示例数据。在 App 中连接 Apple 健康即可查看你自己的数据。",
+ "intent.today.distance": "你今天移动了%@。",
+ "intent.today.sentence": "你今天移动了%1$@。%2$@"
+}

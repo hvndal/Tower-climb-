@@ -1,0 +1,25 @@
+{
+  "widget.today.name": "Сьогодні",
+  "widget.today.description": "Скільки набирається за ваш день.",
+  "widget.today.empty": "Відкрийте Factum, щоб побачити день.",
+  "widget.today.empty.short": "Відкрити Factum",
+  "widget.today.distance": "%@ сьогодні",
+  "widget.today.under": "сьогодні",
+  "widget.today.ready": "Ваш день готовий.",
+  "widget.example": "Приклад дня",
+  "widget.locked": "Цей віджет входить у Factum Pro.",
+  "widget.locked.short": "Factum Pro",
+  "widget.live.run": "Біг",
+  "widget.live.walk": "Ходьба",
+  "widget.live.paused": "Пауза",
+  "widget.live.togo": "Далі: %2$@, %1$@",
+  "widget.live.next": "Далі: %1$@, %2$@",
+  "widget.live.passed": {
+    "plural": {
+      "one": "Пройдено %lld ціль",
+      "few": "Пройдено %lld цілі",
+      "many": "Пройдено %lld цілей",
+      "other": "Пройдено %lld цілі"
+    }
+  }
+}

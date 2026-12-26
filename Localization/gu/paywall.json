@@ -1,0 +1,69 @@
+{
+ "paywall.headline": "Factum Pro સાથે મોટી સિદ્ધિઓ.",
+ "paywall.feature.history": "માત્ર 30 દિવસ નહીં, તમારો આખો સંગ્રહ",
+ "paywall.feature.feats": "તમારા મહિનાનો સારાંશ",
+ "paywall.feature.target": "કઈ સિદ્ધિ તરફ દોડવું તે પસંદ કરો",
+ "paywall.feature.spoken": "દોડતી વખતે બોલાતાં કાઉન્ટડાઉન",
+ "paywall.feature.watch": "સંપૂર્ણ Apple Watch ઍપ અને complications",
+ "paywall.feature.widgets": "દરેક વિજેટ",
+ "paywall.feature.share": "શેર ચિત્રો માટે વધુ શૈલીઓ",
+ "paywall.free": "આજ, તમારું અઠવાડિયું, લાઇવ દોડ અને છેલ્લા 30 દિવસ મફત રહે છે.",
+ "paywall.plan.monthly": "માસિક",
+ "paywall.plan.sixmonths": "6 મહિના",
+ "paywall.plan.yearly": "વાર્ષિક",
+ "paywall.bestvalue": "સૌથી ફાયદાકારક",
+ "paywall.price.monthly": "દર મહિને %@",
+ "paywall.price.sixmonths": "દર 6 મહિને %@",
+ "paywall.price.yearly": "દર વર્ષે %@",
+ "paywall.permonth": "દર મહિને %@",
+ "paywall.saving": "માસિક કરતાં %@ ઓછું",
+ "paywall.trial.days": {
+  "plural": {
+   "one": "%lld દિવસ મફત",
+   "other": "%lld દિવસ મફત"
+  }
+ },
+ "paywall.cta.trial": "મફત અજમાયશ શરૂ કરો",
+ "paywall.cta.subscribe": "સબ્સ્ક્રાઇબ કરો",
+ "paywall.terms.monthly": "દર મહિને %@. તમે રદ ન કરો ત્યાં સુધી દર મહિને રિન્યૂ થાય છે.",
+ "paywall.terms.sixmonths": "દર 6 મહિને %@. તમે રદ ન કરો ત્યાં સુધી રિન્યૂ થાય છે.",
+ "paywall.terms.yearly": "દર વર્ષે %@. તમે રદ ન કરો ત્યાં સુધી દર વર્ષે રિન્યૂ થાય છે.",
+ "paywall.terms.monthly.trial": {
+  "plural": {
+   "one": "%1$lld દિવસ મફત, પછી દર મહિને %2$@. રદ ન કરો ત્યાં સુધી દર મહિને રિન્યૂ થાય છે.",
+   "other": "%1$lld દિવસ મફત, પછી દર મહિને %2$@. રદ ન કરો ત્યાં સુધી દર મહિને રિન્યૂ થાય છે."
+  }
+ },
+ "paywall.terms.sixmonths.trial": {
+  "plural": {
+   "one": "%1$lld દિવસ મફત, પછી દર 6 મહિને %2$@. રદ ન કરો ત્યાં સુધી રિન્યૂ થાય છે.",
+   "other": "%1$lld દિવસ મફત, પછી દર 6 મહિને %2$@. રદ ન કરો ત્યાં સુધી રિન્યૂ થાય છે."
+  }
+ },
+ "paywall.terms.yearly.trial": {
+  "plural": {
+   "one": "%1$lld દિવસ મફત, પછી દર વર્ષે %2$@. રદ ન કરો ત્યાં સુધી દર વર્ષે રિન્યૂ થાય છે.",
+   "other": "%1$lld દિવસ મફત, પછી દર વર્ષે %2$@. રદ ન કરો ત્યાં સુધી દર વર્ષે રિન્યૂ થાય છે."
+  }
+ },
+ "paywall.reminder": {
+  "plural": {
+   "one": "અજમાયશ પૂરી થવાના %lld દિવસ પહેલાં અમે તમને યાદ કરાવીશું.",
+   "other": "અજમાયશ પૂરી થવાના %lld દિવસ પહેલાં અમે તમને યાદ કરાવીશું."
+  }
+ },
+ "paywall.payment": "ચુકવણી તમારા Apple Account થી થાય છે. રિન્યૂ થવાના ઓછામાં ઓછા એક દિવસ પહેલાં સેટિંગ્સમાં રદ કરો.",
+ "paywall.keep": "Pro પૂરું થાય તો પણ કંઈ ડિલીટ થતું નથી.",
+ "paywall.restore": "ખરીદી પાછી મેળવો",
+ "paywall.terms.link": "વપરાશની શરતો",
+ "paywall.privacy.link": "ગોપનીયતા",
+ "paywall.manage": "સબ્સ્ક્રિપ્શન મેનેજ કરો",
+ "paywall.active": "તમારી પાસે Factum Pro છે.",
+ "paywall.unavailable": "App Store જવાબ આપતું નથી, તેથી કિંમત બતાવી શકાતી નથી. ઑનલાઇન હો ત્યારે ફરી પ્રયાસ કરો.",
+ "paywall.retry": "ફરી પ્રયાસ કરો",
+ "paywall.pending": "મંજૂરીની રાહ છે. મંજૂરી મળતાં Pro આપમેળે ચાલુ થશે.",
+ "paywall.failed": "ખરીદી પૂરી થઈ નહીં. કૃપા કરી ફરી પ્રયાસ કરો.",
+ "paywall.restore.done": "Factum Pro પાછું આવ્યું.",
+ "paywall.restore.none": "આ Apple Account પર પાછું મેળવવા માટે કોઈ સબ્સ્ક્રિપ્શન નથી.",
+ "paywall.restore.failed": "App Store સુધી પહોંચી શકાયું નહીં. પછી ફરી પ્રયાસ કરો."
+}

@@ -1,0 +1,23 @@
+{
+ "widget.today.name": "আজ",
+ "widget.today.description": "আপনার দিন কীসের সমান দাঁড়াল।",
+ "widget.today.empty": "দিন দেখতে Factum খুলুন।",
+ "widget.today.empty.short": "Factum খুলুন",
+ "widget.today.distance": "আজ %@",
+ "widget.today.under": "আজ",
+ "widget.today.ready": "আপনার দিন তৈরি।",
+ "widget.example": "উদাহরণের দিন",
+ "widget.locked": "এই উইজেট Factum Pro-তে আছে।",
+ "widget.locked.short": "Factum Pro",
+ "widget.live.run": "দৌড়",
+ "widget.live.walk": "হাঁটা",
+ "widget.live.paused": "বিরতিতে",
+ "widget.live.togo": "%2$@ পর্যন্ত %1$@",
+ "widget.live.next": "এরপর: %1$@, %2$@",
+ "widget.live.passed": {
+  "plural": {
+   "one": "%lld কীর্তি পার",
+   "other": "%lld কীর্তি পার"
+  }
+ }
+}

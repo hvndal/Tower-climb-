@@ -1,0 +1,8 @@
+{
+ "CFBundleDisplayName": "Factum",
+ "NSHealthShareUsageDescription": "Factum membaca langkah, jarak, dan lantai tangga yang kamu naiki untuk menunjukkan setara apa harimu. Data Kesehatanmu tetap di perangkatmu.",
+ "NSHealthUpdateUsageDescription": "Factum menyimpan lari dan jalanmu, beserta rutenya, ke Kesehatan.",
+ "NSLocationWhenInUseUsageDescription": "Factum memakai lokasimu hanya selama lari atau jalan yang kamu mulai, untuk mengukur jarak dan menggambar rute.",
+ "NSMotionUsageDescription": "Factum menghitung langkahmu untuk memperkirakan jarak saat GPS tidak tersedia.",
+ "NSPhotoLibraryAddUsageDescription": "Factum menyimpan gambar ke perpustakaan fotomu saat kamu mengetuk Simpan."
+}

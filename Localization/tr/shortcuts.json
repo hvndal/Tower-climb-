@@ -1,0 +1,16 @@
+{
+ "shortcut.today": [
+  "${applicationName} ile bugün ne yaptım",
+  "Bugün ne kadar yol aldım, ${applicationName}"
+ ],
+ "shortcut.startRun": [
+  "${applicationName} ile koşu başlat",
+  "${applicationName} uygulamasında koşuya başla"
+ ],
+ "shortcut.showDay": [
+  "${applicationName} ile günümü göster"
+ ],
+ "shortcut.showWeek": [
+  "${applicationName} ile haftamı göster"
+ ]
+}

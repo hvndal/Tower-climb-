@@ -1,0 +1,110 @@
+{
+  "share.action.share": "Kongsi",
+  "share.action.shareAll": "Semua",
+  "share.action.photo": "Foto saya",
+  "share.action.save": "Simpan",
+  "share.action.edit": "Edit",
+  "share.button.card": "Kongsi kad ini",
+  "share.all.save": "Simpan semua ke Foto",
+  "share.cancel": "Batal",
+  "share.ok": "OK",
+  "share.save.done": {
+    "plural": {
+      "other": "Disimpan ke Foto"
+    }
+  },
+  "share.save.denied.title": "Factum tidak dapat menambah ke Foto",
+  "share.save.denied.message": "Untuk menyimpan gambar, benarkan Factum menambah foto dalam Seting.",
+  "share.save.openSettings": "Buka Seting",
+  "share.save.failed": "Gambar tidak dapat disimpan.",
+  "share.error.render": "Gambar tidak dapat dibuat.",
+  "share.edit.title": "Kad anda",
+  "share.edit.format": "Format",
+  "share.format.story": "Cerita",
+  "share.format.post": "Siaran",
+  "share.format.sticker": "Foto saya",
+  "share.edit.name": "Tunjukkan nama saya",
+  "share.edit.flights": "Tunjukkan tingkat tangga",
+  "share.edit.date": "Tunjukkan tarikh",
+  "share.edit.mark": "Tanda Factum",
+  "share.edit.done": "Selesai",
+  "share.mark.hide": "Tanda Factum dipaparkan. Ketik dua kali untuk sembunyikan.",
+  "share.mark.show": "Tanda Factum tersembunyi. Ketik dua kali untuk paparkan.",
+  "share.photo.title": "Foto saya",
+  "share.photo.change": "Tukar foto",
+  "share.photo.hint": "Seret, cubit dan putar pelekat.",
+  "share.photo.failed": "Foto itu tidak dapat dibuka.",
+  "share.photo.sticker": "Pelekat",
+  "share.photo.move.up": "Alih ke atas",
+  "share.photo.move.down": "Alih ke bawah",
+  "share.photo.move.left": "Alih ke kiri",
+  "share.photo.move.right": "Alih ke kanan",
+  "share.photo.turn.left": "Putar ke kiri",
+  "share.photo.turn.right": "Putar ke kanan",
+  "share.image.example": "Hari contoh",
+  "share.image.number.today": "Saya bergerak %@ hari ini.",
+  "share.image.number.week": "Saya bergerak %@ minggu ini.",
+  "share.image.number.month": "Saya bergerak %@ bulan ini.",
+  "share.image.number.past": "Saya bergerak %@.",
+  "share.image.number.detail.foot": "Berjalan kaki",
+  "share.image.number.detail.wheelchair": "Dengan kerusi roda saya",
+  "share.image.foot.today": "%@ berjalan kaki hari ini",
+  "share.image.pushed.today": "%@ dikayuh hari ini",
+  "share.image.foot.soFar": "%@ berjalan kaki setakat hari ini",
+  "share.image.pushed.soFar": "%@ dikayuh setakat hari ini",
+  "share.image.foot.week": "%@ berjalan kaki minggu ini",
+  "share.image.pushed.week": "%@ dikayuh minggu ini",
+  "share.image.foot.month": "%@ berjalan kaki bulan ini",
+  "share.image.pushed.month": "%@ dikayuh bulan ini",
+  "share.image.foot.past": "%@ berjalan kaki",
+  "share.image.pushed.past": "%@ dikayuh",
+  "share.image.flights.today": {
+    "plural": {
+      "other": "%lld tingkat tangga hari ini"
+    }
+  },
+  "share.image.flights.week": {
+    "plural": {
+      "other": "%lld tingkat tangga minggu ini"
+    }
+  },
+  "share.image.flights.month": {
+    "plural": {
+      "other": "%lld tingkat tangga bulan ini"
+    }
+  },
+  "share.image.flights.past": {
+    "plural": {
+      "other": "%lld tingkat tangga"
+    }
+  },
+  "share.image.bestDay.one": "%@ paling banyak menyumbang.",
+  "share.image.bestDay.two": "%1$@ dan %2$@ paling banyak menyumbang.",
+  "share.image.bestDay.detail.foot": "%@ berjalan kaki pada hari terbaik",
+  "share.image.bestDay.detail.wheelchair": "%@ dikayuh pada hari terbaik saya",
+  "share.image.about": "kira-kira %@",
+  "share.image.start": "mula",
+  "share.image.stat.onFoot": "jalan kaki",
+  "share.image.stat.pushed": "dikayuh",
+  "share.image.stat.bestDay": "hari terbaik",
+  "share.image.stat.flights": {
+    "plural": {
+      "other": "tingkat"
+    }
+  },
+  "share.image.stat.steps": {
+    "plural": {
+      "other": "langkah"
+    }
+  },
+  "share.image.stat.pushes": {
+    "plural": {
+      "other": "kayuhan"
+    }
+  },
+  "share.edit.style": "Gaya",
+  "share.style.classic": "Klasik",
+  "share.style.plain": "Polos",
+  "share.style.lime": "Limau",
+  "share.style.pro": "Polos dan Limau disertakan dengan Factum Pro."
+}

@@ -1,0 +1,14 @@
+{
+ "intent.today.title": "இன்று நான் என்ன செய்தேன்?",
+ "intent.today.description": "இன்று நீங்கள் எவ்வளவு தூரம் நகர்ந்தீர்கள், அது எதற்குச் சமம் என்று சொல்லும்.",
+ "intent.startRun.title": "ஓட்டத்தைத் தொடங்கு",
+ "intent.startRun.description": "ஓட்டத் திரையில் Factum-ஐத் திறக்கும்.",
+ "intent.showDay.title": "என் நாளைக் காட்டு",
+ "intent.showDay.description": "உங்கள் நாள் பக்கத்தில் Factum-ஐத் திறக்கும்.",
+ "intent.showWeek.title": "என் வாரத்தைக் காட்டு",
+ "intent.showWeek.description": "உங்கள் வாரம் பக்கத்தில் Factum-ஐத் திறக்கும்.",
+ "intent.today.nothing": "இன்றைக்கு இன்னும் எதுவும் பதிவாகவில்லை.",
+ "intent.today.example": "Factum இன்னும் ஓர் எடுத்துக்காட்டு நாளையே காட்டுகிறது. உங்கள் நாளைப் பார்க்க ஆப்பில் Apple Health-ஐ இணைக்கவும்.",
+ "intent.today.distance": "இன்று நீங்கள் %@ நகர்ந்துள்ளீர்கள்.",
+ "intent.today.sentence": "இன்று நீங்கள் %1$@ நகர்ந்துள்ளீர்கள். %2$@"
+}

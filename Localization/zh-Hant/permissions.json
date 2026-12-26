@@ -1,0 +1,8 @@
+{
+ "CFBundleDisplayName": "Factum",
+ "NSHealthShareUsageDescription": "Factum 讀取你的步數、距離和爬樓層數，以呈現你一天的累積成果。你的健康資料只儲存在你的裝置上。",
+ "NSHealthUpdateUsageDescription": "Factum 會將你的跑步和步行紀錄連同路線存入「健康」App。",
+ "NSLocationWhenInUseUsageDescription": "Factum 僅在你開始的跑步或步行過程中使用你的位置，用於測量距離並繪製路線。",
+ "NSMotionUsageDescription": "當無法使用 GPS 時，Factum 會根據你的步數估算距離。",
+ "NSPhotoLibraryAddUsageDescription": "當你點一下「儲存」時，Factum 會將圖片儲存到你的照片圖庫。"
+}

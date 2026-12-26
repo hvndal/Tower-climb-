@@ -1,0 +1,287 @@
+{
+ "recap.a11y.close": "Закрыть",
+ "recap.a11y.next": "Следующая карточка",
+ "recap.a11y.previous": "Предыдущая карточка",
+ "recap.a11y.position": "Карточка %1$lld из %2$lld",
+ "recap.bridge.1": "Для сравнения",
+ "recap.bridge.2": "Чтобы представить",
+ "recap.bridge.3": "Другими словами",
+ "recap.bridge.4": "Для масштаба",
+ "recap.bridge.5": "Или иначе говоря",
+ "recap.bridge.6": "Бок о бок",
+ "recap.header.hours": "Ваш день как Колизей",
+ "recap.header.twist": "А ещё",
+ "recap.header.best": "По дням",
+ "recap.header.climb": "Прямо вверх",
+ "recap.header.type": "Ваш тип",
+ "recap.header.odd": "Никто не спрашивал, но",
+ "recap.header.ride": "На велосипеде",
+ "recap.header.swim": "В воде",
+ "recap.opener.day.today.named.1": "%1$@,\nсегодня вы преодолели %2$@.",
+ "recap.opener.day.today.named.2": "%1$@,\nваш день — это %2$@.",
+ "recap.opener.day.today.named.3": "%1$@,\nза сегодня набралось %2$@.",
+ "recap.opener.day.today.named.4": "Итог дня, %1$@:\n%2$@.",
+ "recap.opener.day.today.named.5": "%2$@ сегодня.\nВсё ваше, %1$@.",
+ "recap.opener.day.today.named.6": "%1$@,\nсегодня позади %2$@.",
+ "recap.opener.day.today.named.7": "%1$@,\nсегодня вы оставили позади %2$@.",
+ "recap.opener.day.today.named.8": "%2$@.\nЭто ваш день, %1$@.",
+ "recap.opener.day.today.anon.1": "Сегодня вы преодолели\n%@.",
+ "recap.opener.day.today.anon.2": "Ваш день — это\n%@.",
+ "recap.opener.day.today.anon.3": "За сегодня набралось\n%@.",
+ "recap.opener.day.today.anon.4": "Итог дня:\n%@.",
+ "recap.opener.day.today.anon.5": "%@ сегодня.\nВсё ваше.",
+ "recap.opener.day.today.anon.6": "Сегодня позади\n%@.",
+ "recap.opener.day.today.anon.7": "Сегодня вы оставили позади\n%@.",
+ "recap.opener.day.today.anon.8": "%@.\nЭто ваш день.",
+ "recap.opener.day.sofar.named.1": "%1$@,\nк этому часу позади %2$@.",
+ "recap.opener.day.sofar.anon.1": "К этому часу позади\n%@.",
+ "recap.opener.day.sofar.named.2": "%1$@,\nпока за сегодня: %2$@.",
+ "recap.opener.day.sofar.anon.2": "Пока за сегодня:\n%@.",
+ "recap.opener.day.yesterday.named.1": "%1$@,\nвчера вы преодолели %2$@.",
+ "recap.opener.day.yesterday.anon.1": "Вчера вы преодолели\n%@.",
+ "recap.opener.day.yesterday.named.2": "%1$@,\nвчера набралось %2$@.",
+ "recap.opener.day.yesterday.anon.2": "Вчера набралось\n%@.",
+ "recap.opener.day.earlier.named.1": "%1$@,\n%3$@: позади %2$@.",
+ "recap.opener.day.earlier.anon.1": "%2$@: позади\n%1$@.",
+ "recap.opener.week.done.named.1": "%1$@, ваша неделя — %2$@",
+ "recap.opener.week.done.anon.1": "Ваша неделя — %@",
+ "recap.opener.week.done.named.2": "%1$@,\nза ту неделю набралось %2$@.",
+ "recap.opener.week.done.anon.2": "За ту неделю набралось\n%@.",
+ "recap.opener.week.sofar.named.1": "%1$@, неделя пока: %2$@",
+ "recap.opener.week.sofar.anon.1": "Неделя пока:\n%@",
+ "recap.opener.month.done.named.1": "%1$@, ваш месяц — %2$@",
+ "recap.opener.month.done.anon.1": "Ваш месяц —\n%@",
+ "recap.opener.month.sofar.named.1": "%1$@, месяц пока: %2$@",
+ "recap.opener.month.sofar.anon.1": "Месяц пока:\n%@",
+ "recap.opener.week.first": {
+  "plural": {
+   "one": "Ваш первый %2$@ день:\n%3$@ пешком.",
+   "few": "Ваши первые %2$@ дня:\n%3$@ пешком.",
+   "many": "Ваши первые %2$@ дней:\n%3$@ пешком.",
+   "other": "Ваши первые %2$@ дня:\n%3$@ пешком."
+  }
+ },
+ "recap.opener.week.first.wheels": {
+  "plural": {
+   "one": "Ваш первый %2$@ день:\n%3$@.",
+   "few": "Ваши первые %2$@ дня:\n%3$@.",
+   "many": "Ваши первые %2$@ дней:\n%3$@.",
+   "other": "Ваши первые %2$@ дня:\n%3$@."
+  }
+ },
+ "recap.number.both": {
+  "plural": {
+   "one": "Пешком. Шаги: %2$@, этажи: %3$@.",
+   "few": "Пешком. Шаги: %2$@, этажи: %3$@.",
+   "many": "Пешком. Шаги: %2$@, этажи: %3$@.",
+   "other": "Пешком. Шаги: %2$@, этажи: %3$@."
+  }
+ },
+ "recap.number.steps": {
+  "plural": {
+   "one": "Пешком. %2$@ шаг.",
+   "few": "Пешком. %2$@ шага.",
+   "many": "Пешком. %2$@ шагов.",
+   "other": "Пешком. %2$@ шага."
+  }
+ },
+ "recap.number.flights": {
+  "plural": {
+   "one": "Пешком. %2$@ этаж по лестницам.",
+   "few": "Пешком. %2$@ этажа по лестницам.",
+   "many": "Пешком. %2$@ этажей по лестницам.",
+   "other": "Пешком. %2$@ этажа по лестницам."
+  }
+ },
+ "recap.number.foot": "Пешком.",
+ "recap.number.pushes": {
+  "plural": {
+   "one": "%2$@ толчок.",
+   "few": "%2$@ толчка.",
+   "many": "%2$@ толчков.",
+   "other": "%2$@ толчка."
+  }
+ },
+ "recap.number.wheels": "Расстояние на коляске.",
+ "recap.number.week.both": {
+  "plural": {
+   "one": "Пешком за семь дней. Шаги: %2$@, этажи: %3$@.",
+   "few": "Пешком за семь дней. Шаги: %2$@, этажи: %3$@.",
+   "many": "Пешком за семь дней. Шаги: %2$@, этажи: %3$@.",
+   "other": "Пешком за семь дней. Шаги: %2$@, этажи: %3$@."
+  }
+ },
+ "recap.number.week.steps": {
+  "plural": {
+   "one": "Пешком. %2$@ шаг за семь дней.",
+   "few": "Пешком. %2$@ шага за семь дней.",
+   "many": "Пешком. %2$@ шагов за семь дней.",
+   "other": "Пешком. %2$@ шага за семь дней."
+  }
+ },
+ "recap.number.week.pushes": {
+  "plural": {
+   "one": "%2$@ толчок за семь дней.",
+   "few": "%2$@ толчка за семь дней.",
+   "many": "%2$@ толчков за семь дней.",
+   "other": "%2$@ толчка за семь дней."
+  }
+ },
+ "recap.laps.almost": {
+  "plural": {
+   "one": "%2$@ полный круг и ещё большая часть следующего.",
+   "few": "%2$@ полных круга и ещё большая часть следующего.",
+   "many": "%2$@ полных кругов и ещё большая часть следующего.",
+   "other": "%2$@ полного круга и ещё большая часть следующего."
+  }
+ },
+ "recap.towards.percent": "Пройдено %@ пути.",
+ "recap.towards.start": "старт",
+ "recap.as_of": "Данные на %@.",
+ "recap.mark.jets": "пассажирские самолёты",
+ "recap.mark.balloons": "метеозонды",
+ "recap.mark.space": "космос",
+ "recap.mark.whale": "нырок кита",
+ "recap.mark.ocean": "средняя глубина океана",
+ "recap.climb.about_height": "около %@",
+ "recap.hour.headline": "Самый бодрый час — %@.",
+ "recap.hour.lime": "%@",
+ "recap.hour.detail": "%@ за один час.",
+ "recap.hour.almost": {
+  "plural": {
+   "one": "%2$@ за час. Это почти %3$@ круг.",
+   "few": "%2$@ за час. Это почти %3$@ круга.",
+   "many": "%2$@ за час. Это почти %3$@ кругов.",
+   "other": "%2$@ за час. Это почти %3$@ круга."
+  }
+ },
+ "recap.hour.times": {
+  "plural": {
+   "one": "%2$@ за час. Это %3$@ круг.",
+   "few": "%2$@ за час. Это %3$@ круга.",
+   "many": "%2$@ за час. Это %3$@ кругов.",
+   "other": "%2$@ за час. Это %3$@ круга."
+  }
+ },
+ "recap.hour.more": {
+  "plural": {
+   "one": "%2$@ за час. Это больше %3$@ круга.",
+   "few": "%2$@ за час. Это больше %3$@ кругов.",
+   "many": "%2$@ за час. Это больше %3$@ кругов.",
+   "other": "%2$@ за час. Это больше %3$@ круга."
+  }
+ },
+ "recap.climb.detail": {
+  "plural": {
+   "one": "%2$@ этаж по лестницам, около %3$@.",
+   "few": "%2$@ этажа по лестницам, около %3$@.",
+   "many": "%2$@ этажей по лестницам, около %3$@.",
+   "other": "%2$@ этажа по лестницам, около %3$@."
+  }
+ },
+ "recap.climb.topped.golden_gate_tower_height": "Вы поднялись выше Золотых Ворот.",
+ "recap.climb.topped.golden_gate_tower_height.lime": "выше Золотых Ворот.",
+ "recap.climb.topped.golden_gate_tower_height.detail": {
+  "plural": {
+   "one": "%2$@ этаж, около %3$@. Высота опор — %4$@.",
+   "few": "%2$@ этажа, около %3$@. Высота опор — %4$@.",
+   "many": "%2$@ этажей, около %3$@. Высота опор — %4$@.",
+   "other": "%2$@ этажа, около %3$@. Высота опор — %4$@."
+  }
+ },
+ "recap.climb.topped.tokyo_tower_height": "Вы выше Токийской телебашни.",
+ "recap.climb.topped.tokyo_tower_height.lime": "выше Токийской телебашни.",
+ "recap.climb.topped.tokyo_tower_height.detail": {
+  "plural": {
+   "one": "%2$@ этаж, около %3$@. Высота башни — %4$@.",
+   "few": "%2$@ этажа, около %3$@. Высота башни — %4$@.",
+   "many": "%2$@ этажей, около %3$@. Высота башни — %4$@.",
+   "other": "%2$@ этажа, около %3$@. Высота башни — %4$@."
+  }
+ },
+ "recap.twist.colosseum.about": "Ещё вы поднялись примерно на его высоту.",
+ "recap.twist.colosseum.about.lime": "примерно на его высоту.",
+ "recap.twist.colosseum.full": "Ещё вы поднялись на всю его высоту.",
+ "recap.twist.colosseum.full.lime": "на всю его высоту.",
+ "recap.best.one": "Главный вклад — %@.",
+ "recap.best.two": "Главный вклад — %1$@ и %2$@.",
+ "recap.best.detail": "%1$@. %2$@ всей недели за один день.",
+ "recap.best.detail.two": "Примерно по %@.",
+ "recap.type.lastLight.headline": "Ваше время — закат.",
+ "recap.type.lastLight.lime": "закат.",
+ "recap.type.lastLight.detail": "%@ расстояния — после 17:00. День угасал. Вы — нет.",
+ "recap.type.firstLight.headline": "Ваше время — рассвет.",
+ "recap.type.firstLight.lime": "рассвет.",
+ "recap.type.firstLight.detail": "%@ расстояния — до 10:00. День едва начался. Вы уже встали.",
+ "recap.type.lunchBreak.headline": "Ваше время — обеденный перерыв.",
+ "recap.type.lunchBreak.lime": "обеденный перерыв.",
+ "recap.type.lunchBreak.detail": "%@ расстояния — с 11:00 до 14:00.",
+ "recap.type.weekend.headline": "Ваше время — выходные.",
+ "recap.type.weekend.lime": "выходные.",
+ "recap.type.weekend.detail": "%@ расстояния — в выходные.",
+ "recap.odd.elephant": "Вы обошли слона.",
+ "recap.odd.elephant.lime": "обошли слона.",
+ "recap.odd.elephant.wheels": "Вы обогнали слона.",
+ "recap.odd.elephant.wheels.lime": "обогнали слона.",
+ "recap.odd.elephant.day": "На %1$@ больше. Слон в зоопарке проходит в среднем %2$@ в день.",
+ "recap.odd.elephant.week": "На %1$@ больше. Слон в зоопарке проходит в среднем %2$@ в неделю.",
+ "recap.activity.ride": "Вы проехали %@.",
+ "recap.activity.swim": "Вы проплыли %@.",
+ "recap.share.moved": "Мой результат: %@.",
+ "recap.share.foot.today": "%@ пешком сегодня",
+ "recap.share.foot.yesterday": "%@ пешком вчера",
+ "recap.share.foot.day": "%2$@: %1$@ пешком",
+ "recap.share.foot.month": "%@ пешком в этом месяце",
+ "recap.share.foot.past": "%@ пешком",
+ "recap.share.wheels.today": "%@ сегодня",
+ "recap.share.wheels.yesterday": "%@ вчера",
+ "recap.share.wheels.day": "%2$@: %1$@",
+ "recap.share.wheels.month": "%@ в этом месяце",
+ "recap.share.wheels.past": "%@ на коляске",
+ "recap.share.total.foot": "пешком",
+ "recap.share.total.distance": "расстояние",
+ "recap.share.total.flights": {
+  "plural": {
+   "one": "этаж",
+   "few": "этажа",
+   "many": "этажей",
+   "other": "этажа"
+  }
+ },
+ "recap.share.total.pushes": {
+  "plural": {
+   "one": "толчок",
+   "few": "толчка",
+   "many": "толчков",
+   "other": "толчка"
+  }
+ },
+ "recap.share.total.bestday": "лучший день",
+ "recap.share.mark.hide": "Скрыть знак Factum",
+ "recap.share.mark.show": "Показать знак Factum",
+ "recap.name.title": "Как вас называть?",
+ "recap.name.field": "Имя",
+ "recap.name.detail": "Только имя. Оно остаётся на ваших устройствах.",
+ "recap.name.continue": "Продолжить",
+ "recap.name.skip": "Пропустить",
+ "recap.confirm.title": "Вот это да. %@ — всё верно?",
+ "recap.confirm.yes": "Да, всё верно",
+ "recap.confirm.no": "Нет, неверно",
+ "recap.updated": "Обновлено",
+ "recap.lime.colosseum_lap": "Колизея",
+ "recap.lime.colosseum_height": "Колизея",
+ "recap.lime.golden_gate_length": "Золотые Ворота",
+ "recap.lime.golden_gate_tower_height": "Золотые Ворота",
+ "recap.lime.tokyo_tower_height": "Токийской телебашни",
+ "recap.lime.marathon": "марафон",
+ "recap.lime.zoo_elephant_day": "слон в зоопарке",
+ "recap.lime.zoo_elephant_week": "слон в зоопарке",
+ "recap.lime.jp_yamanote_loop": "Яманотэ",
+ "recap.lime.han_river_swim": "Ханган",
+ "recap.lime.garden_snail_day": "садовой улитки",
+ "recap.lime.space_karman_line": "в космосе",
+ "recap.lime.jet_cruise_altitude": "самолёт",
+ "recap.lime.deepest_whale_dive": "кит",
+ "recap.lime.average_ocean_depth": "средн",
+ "recap.lime.challenger_deep": "глубок"
+}

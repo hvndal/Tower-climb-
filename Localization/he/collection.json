@@ -1,0 +1,20 @@
+{
+ "collection.empty": "ההישגים שלכם יתאספו כאן.",
+ "collection.filter": "סינון",
+ "collection.filter.all": "הכול",
+ "collection.settings": "הגדרות",
+ "collection.kind.transport": "תחבורה",
+ "collection.kind.food": "אוכל",
+ "collection.kind.science": "מדע",
+ "collection.kind.deep": "מעמקי הים",
+ "collection.kind.odd": "קוריוזים",
+ "collection.date.week": "השבוע של %@",
+ "collection.date.run": "באימון, %@",
+ "collection.older.note": "הישנים יותר שמורים באייפון. Factum Pro מציג את כולם.",
+ "collection.older.button": "על Factum Pro",
+ "collection.truth.recorded": "עובדה מתועדת",
+ "collection.truth.disputed": "שנוי במחלוקת בין המקורות",
+ "collection.truth.legend": "אגדה",
+ "collection.detail.source": "מקור: %@",
+ "collection.detail.run": "עברתם אותו באימון של %@."
+}

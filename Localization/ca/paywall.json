@@ -1,0 +1,69 @@
+{
+ "paywall.headline": "Fites més grans amb Factum Pro.",
+ "paywall.feature.history": "Tota la Col·lecció, no només 30 dies",
+ "paywall.feature.feats": "El resum del teu mes",
+ "paywall.feature.target": "Tria cap a quina fita corres",
+ "paywall.feature.spoken": "Comptes enrere parlats mentre corres",
+ "paywall.feature.watch": "L'app completa i les complicacions de l'Apple Watch",
+ "paywall.feature.widgets": "Tots els ginys",
+ "paywall.feature.share": "Més estils per a les imatges que comparteixes",
+ "paywall.free": "Avui, La teva setmana, les sortides en directe i els últims 30 dies continuen sent gratis.",
+ "paywall.plan.monthly": "Mensual",
+ "paywall.plan.sixmonths": "6 mesos",
+ "paywall.plan.yearly": "Anual",
+ "paywall.bestvalue": "Millor preu",
+ "paywall.price.monthly": "%@ al mes",
+ "paywall.price.sixmonths": "%@ cada 6 mesos",
+ "paywall.price.yearly": "%@ l'any",
+ "paywall.permonth": "%@ al mes",
+ "paywall.saving": "%@ menys que el mensual",
+ "paywall.trial.days": {
+  "plural": {
+   "one": "%lld dia gratis",
+   "other": "%lld dies gratis"
+  }
+ },
+ "paywall.cta.trial": "Començar la prova gratuïta",
+ "paywall.cta.subscribe": "Subscriure'm",
+ "paywall.terms.monthly": "%@ al mes. Es renova cada mes fins que ho cancel·lis.",
+ "paywall.terms.sixmonths": "%@ cada 6 mesos. Es renova fins que ho cancel·lis.",
+ "paywall.terms.yearly": "%@ l'any. Es renova cada any fins que ho cancel·lis.",
+ "paywall.terms.monthly.trial": {
+  "plural": {
+   "one": "%1$lld dia gratis, després %2$@ al mes. Es renova cada mes fins que ho cancel·lis.",
+   "other": "%1$lld dies gratis, després %2$@ al mes. Es renova cada mes fins que ho cancel·lis."
+  }
+ },
+ "paywall.terms.sixmonths.trial": {
+  "plural": {
+   "one": "%1$lld dia gratis, després %2$@ cada 6 mesos. Es renova fins que ho cancel·lis.",
+   "other": "%1$lld dies gratis, després %2$@ cada 6 mesos. Es renova fins que ho cancel·lis."
+  }
+ },
+ "paywall.terms.yearly.trial": {
+  "plural": {
+   "one": "%1$lld dia gratis, després %2$@ l'any. Es renova cada any fins que ho cancel·lis.",
+   "other": "%1$lld dies gratis, després %2$@ l'any. Es renova cada any fins que ho cancel·lis."
+  }
+ },
+ "paywall.reminder": {
+  "plural": {
+   "one": "T'ho recordarem %lld dia abans que s'acabi la prova.",
+   "other": "T'ho recordarem %lld dies abans que s'acabi la prova."
+  }
+ },
+ "paywall.payment": "Es paga amb el teu compte d'Apple. Cancel·la a Configuració com a mínim un dia abans de la renovació.",
+ "paywall.keep": "Si s'acaba Pro, no s'esborra res.",
+ "paywall.restore": "Restaurar les compres",
+ "paywall.terms.link": "Condicions d'ús",
+ "paywall.privacy.link": "Privacitat",
+ "paywall.manage": "Gestionar la subscripció",
+ "paywall.active": "Ja tens Factum Pro.",
+ "paywall.unavailable": "L'App Store no respon i no es poden mostrar preus. Torna-ho a provar quan tinguis connexió.",
+ "paywall.retry": "Tornar-ho a provar",
+ "paywall.pending": "Pendent d'aprovació. Pro s'activarà sol quan s'aprovi.",
+ "paywall.failed": "La compra no s'ha completat. Torna-ho a provar.",
+ "paywall.restore.done": "Ja tornes a tenir Factum Pro.",
+ "paywall.restore.none": "No hi ha cap subscripció per restaurar en aquest compte d'Apple.",
+ "paywall.restore.failed": "No s'ha pogut contactar amb l'App Store. Torna-ho a provar més tard."
+}

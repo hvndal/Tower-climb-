@@ -1,0 +1,20 @@
+{
+ "collection.empty": "तुमचे पराक्रम इथे जमा होतील.",
+ "collection.filter": "फिल्टर",
+ "collection.filter.all": "सर्व",
+ "collection.settings": "सेटिंग्ज",
+ "collection.kind.transport": "वाहतूक",
+ "collection.kind.food": "खाद्यपदार्थ",
+ "collection.kind.science": "विज्ञान",
+ "collection.kind.deep": "खोल समुद्र",
+ "collection.kind.odd": "गमतीशीर",
+ "collection.date.week": "%@ पासूनचा आठवडा",
+ "collection.date.run": "धावताना, %@",
+ "collection.older.note": "जुने पराक्रम तुमच्या iPhone वर आहेत. Factum Pro मध्ये सर्व दिसतात.",
+ "collection.older.button": "Factum Pro पाहा",
+ "collection.truth.recorded": "नोंदलेले तथ्य",
+ "collection.truth.disputed": "वादग्रस्त: स्रोतांत मतभेद",
+ "collection.truth.legend": "दंतकथा",
+ "collection.detail.source": "स्रोत: %@",
+ "collection.detail.run": "%@ च्या फेरीत पार केलं."
+}

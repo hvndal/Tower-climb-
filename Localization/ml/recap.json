@@ -1,0 +1,251 @@
+{
+ "recap.a11y.close": "അടയ്ക്കൂ",
+ "recap.a11y.next": "അടുത്ത കാർഡ്",
+ "recap.a11y.previous": "മുൻ കാർഡ്",
+ "recap.a11y.position": "%2$lld-ൽ %1$lld-ാം കാർഡ്",
+ "recap.bridge.1": "താരതമ്യത്തിന്",
+ "recap.bridge.2": "ഒന്ന് മനസ്സിൽ കാണാൻ",
+ "recap.bridge.3": "മറ്റൊരു വിധത്തിൽ",
+ "recap.bridge.4": "വലിപ്പം അറിയാൻ",
+ "recap.bridge.5": "അല്ലെങ്കിൽ ഇങ്ങനെ പറയാം",
+ "recap.bridge.6": "അടുത്തടുത്തായി",
+ "recap.header.hours": "നിങ്ങളുടെ ദിവസം, കൊളോസിയമായി",
+ "recap.header.twist": "പിന്നെ",
+ "recap.header.best": "ഓരോ ദിവസവും",
+ "recap.header.climb": "നേരെ മുകളിലേക്ക്",
+ "recap.header.type": "നിങ്ങളുടെ തരം",
+ "recap.header.odd": "ആരും ചോദിച്ചില്ല, എങ്കിലും",
+ "recap.header.ride": "സൈക്കിളിൽ",
+ "recap.header.swim": "വെള്ളത്തിൽ",
+ "recap.opener.day.today.named.1": "%1$@,\nഇന്ന് നിങ്ങൾ %2$@ നീങ്ങി.",
+ "recap.opener.day.today.named.2": "%1$@,\nനിങ്ങളുടെ ദിവസം %2$@ ആയി.",
+ "recap.opener.day.today.named.3": "%1$@,\nഇന്നത്തെ ആകെ %2$@.",
+ "recap.opener.day.today.named.4": "ഇന്നത്തെ ആകെ, %1$@:\n%2$@.",
+ "recap.opener.day.today.named.5": "ഇന്ന് %2$@.\nമുഴുവനും നിങ്ങളുടേത്, %1$@.",
+ "recap.opener.day.today.named.6": "%1$@,\nഇന്ന് നിങ്ങൾ %2$@ പിന്നിട്ടു.",
+ "recap.opener.day.today.named.7": "%1$@,\nഇന്ന് നിങ്ങൾ %2$@ പിന്നിലാക്കി.",
+ "recap.opener.day.today.named.8": "%2$@.\nഅതാണ് നിങ്ങളുടെ ദിവസം, %1$@.",
+ "recap.opener.day.today.anon.1": "ഇന്ന് നിങ്ങൾ\n%@ നീങ്ങി.",
+ "recap.opener.day.today.anon.2": "നിങ്ങളുടെ ദിവസം\n%@ ആയി.",
+ "recap.opener.day.today.anon.3": "ഇന്നത്തെ ആകെ\n%@.",
+ "recap.opener.day.today.anon.4": "ഇന്ന് ആകെ:\n%@.",
+ "recap.opener.day.today.anon.5": "ഇന്ന് %@.\nമുഴുവനും നിങ്ങളുടേത്.",
+ "recap.opener.day.today.anon.6": "ഇന്ന് നിങ്ങൾ\n%@ പിന്നിട്ടു.",
+ "recap.opener.day.today.anon.7": "ഇന്ന് നിങ്ങൾ\n%@ പിന്നിലാക്കി.",
+ "recap.opener.day.today.anon.8": "%@.\nഅതാണ് നിങ്ങളുടെ ദിവസം.",
+ "recap.opener.day.sofar.named.1": "%1$@,\nഇന്ന് ഇതുവരെ നിങ്ങൾ %2$@ നീങ്ങി.",
+ "recap.opener.day.sofar.anon.1": "ഇന്ന് ഇതുവരെ നിങ്ങൾ\n%@ നീങ്ങി.",
+ "recap.opener.day.sofar.named.2": "%1$@,\nഇന്ന് ഇതുവരെ: %2$@.",
+ "recap.opener.day.sofar.anon.2": "ഇന്ന് ഇതുവരെ:\n%@.",
+ "recap.opener.day.yesterday.named.1": "%1$@,\nഇന്നലെ നിങ്ങൾ %2$@ നീങ്ങി.",
+ "recap.opener.day.yesterday.anon.1": "ഇന്നലെ നിങ്ങൾ\n%@ നീങ്ങി.",
+ "recap.opener.day.yesterday.named.2": "%1$@,\nഇന്നലത്തെ ആകെ %2$@.",
+ "recap.opener.day.yesterday.anon.2": "ഇന്നലത്തെ ആകെ\n%@.",
+ "recap.opener.day.earlier.named.1": "%1$@,\n%3$@ നിങ്ങൾ %2$@ നീങ്ങി.",
+ "recap.opener.day.earlier.anon.1": "%2$@ നിങ്ങൾ\n%1$@ നീങ്ങി.",
+ "recap.opener.week.done.named.1": "%1$@, നിങ്ങളുടെ ആഴ്ച %2$@ ആയിരുന്നു",
+ "recap.opener.week.done.anon.1": "നിങ്ങളുടെ ആഴ്ച %@ ആയിരുന്നു",
+ "recap.opener.week.done.named.2": "%1$@,\nആ ആഴ്ച %2$@ ആയി.",
+ "recap.opener.week.done.anon.2": "ആ ആഴ്ച\n%@ ആയി.",
+ "recap.opener.week.sofar.named.1": "%1$@, ഈ ആഴ്ച ഇതുവരെ: %2$@",
+ "recap.opener.week.sofar.anon.1": "ഈ ആഴ്ച ഇതുവരെ:\n%@",
+ "recap.opener.month.done.named.1": "%1$@, നിങ്ങളുടെ മാസം %2$@ ആയിരുന്നു",
+ "recap.opener.month.done.anon.1": "നിങ്ങളുടെ മാസം\n%@ ആയിരുന്നു",
+ "recap.opener.month.sofar.named.1": "%1$@, ഈ മാസം ഇതുവരെ: %2$@",
+ "recap.opener.month.sofar.anon.1": "ഈ മാസം ഇതുവരെ:\n%@",
+ "recap.opener.week.first": {
+  "plural": {
+   "one": "നിങ്ങളുടെ ആദ്യ %2$@ ദിവസം:\n%3$@ കാൽനടയായി.",
+   "other": "നിങ്ങളുടെ ആദ്യ %2$@ ദിവസങ്ങൾ:\n%3$@ കാൽനടയായി."
+  }
+ },
+ "recap.opener.week.first.wheels": {
+  "plural": {
+   "one": "നിങ്ങളുടെ ആദ്യ %2$@ ദിവസം:\n%3$@.",
+   "other": "നിങ്ങളുടെ ആദ്യ %2$@ ദിവസങ്ങൾ:\n%3$@."
+  }
+ },
+ "recap.number.both": {
+  "plural": {
+   "one": "കാൽനടയായി. %2$@ ചുവടും %3$@ നില പടികളും.",
+   "other": "കാൽനടയായി. %2$@ ചുവടുകളും %3$@ നില പടികളും."
+  }
+ },
+ "recap.number.steps": {
+  "plural": {
+   "one": "കാൽനടയായി. %2$@ ചുവട്.",
+   "other": "കാൽനടയായി. %2$@ ചുവടുകൾ."
+  }
+ },
+ "recap.number.flights": {
+  "plural": {
+   "one": "കാൽനടയായി. %2$@ നില പടികൾ.",
+   "other": "കാൽനടയായി. %2$@ നില പടികൾ."
+  }
+ },
+ "recap.number.foot": "കാൽനടയായി.",
+ "recap.number.pushes": {
+  "plural": {
+   "one": "%2$@ തള്ളൽ.",
+   "other": "%2$@ തള്ളലുകൾ."
+  }
+ },
+ "recap.number.wheels": "വീൽചെയർ ദൂരം.",
+ "recap.number.week.both": {
+  "plural": {
+   "one": "ഏഴു ദിവസത്തിൽ കാൽനടയായി: %2$@ ചുവടും %3$@ നില പടികളും.",
+   "other": "ഏഴു ദിവസത്തിൽ കാൽനടയായി: %2$@ ചുവടുകളും %3$@ നില പടികളും."
+  }
+ },
+ "recap.number.week.steps": {
+  "plural": {
+   "one": "ഏഴു ദിവസത്തിൽ കാൽനടയായി: %2$@ ചുവട്.",
+   "other": "ഏഴു ദിവസത്തിൽ കാൽനടയായി: %2$@ ചുവടുകൾ."
+  }
+ },
+ "recap.number.week.pushes": {
+  "plural": {
+   "one": "ഏഴു ദിവസത്തിൽ %2$@ തള്ളൽ.",
+   "other": "ഏഴു ദിവസത്തിൽ %2$@ തള്ളലുകൾ."
+  }
+ },
+ "recap.laps.almost": {
+  "plural": {
+   "one": "%2$@ മുഴുവൻ ചുറ്റ്, അടുത്തതിലും ഏറെ ദൂരം.",
+   "other": "%2$@ മുഴുവൻ ചുറ്റുകൾ, അടുത്തതിലും ഏറെ ദൂരം."
+  }
+ },
+ "recap.towards.percent": "ദൂരത്തിന്റെ %@ പിന്നിട്ടു.",
+ "recap.towards.start": "തുടക്കം",
+ "recap.as_of": "%@ പ്രകാരമുള്ള കണക്കുകൾ.",
+ "recap.mark.jets": "യാത്രാ വിമാനങ്ങൾ",
+ "recap.mark.balloons": "കാലാവസ്ഥാ ബലൂണുകൾ",
+ "recap.mark.space": "ബഹിരാകാശം",
+ "recap.mark.whale": "ആഴമേറിയ തിമിംഗിലക്കുതി",
+ "recap.mark.ocean": "കടലിന്റെ ശരാശരി ആഴം",
+ "recap.climb.about_height": "ഏകദേശം %@",
+ "recap.hour.headline": "നിങ്ങൾ ഉഷാറായ സമയം: %@.",
+ "recap.hour.lime": "സമയം: %@",
+ "recap.hour.detail": "ഒരു മണിക്കൂറിൽ %@.",
+ "recap.hour.almost": {
+  "plural": {
+   "one": "ഒരു മണിക്കൂറിൽ %2$@. അതുമാത്രം ഏതാണ്ട് %3$@ ചുറ്റ്.",
+   "other": "ഒരു മണിക്കൂറിൽ %2$@. അതുമാത്രം ഏതാണ്ട് %3$@ ചുറ്റുകൾ."
+  }
+ },
+ "recap.hour.times": {
+  "plural": {
+   "one": "ഒരു മണിക്കൂറിൽ %2$@. അതുമാത്രം %3$@ ചുറ്റ്.",
+   "other": "ഒരു മണിക്കൂറിൽ %2$@. അതുമാത്രം %3$@ ചുറ്റുകൾ."
+  }
+ },
+ "recap.hour.more": {
+  "plural": {
+   "one": "ഒരു മണിക്കൂറിൽ %2$@. അതുമാത്രം %3$@ ചുറ്റിലേറെ.",
+   "other": "ഒരു മണിക്കൂറിൽ %2$@. അതുമാത്രം %3$@ ചുറ്റുകളിലേറെ."
+  }
+ },
+ "recap.climb.detail": {
+  "plural": {
+   "one": "%2$@ നില പടികൾ, ഏകദേശം %3$@.",
+   "other": "%2$@ നില പടികൾ, ഏകദേശം %3$@."
+  }
+ },
+ "recap.climb.topped.golden_gate_tower_height": "നിങ്ങൾ ഗോൾഡൻ ഗേറ്റിനും മുകളിലെത്തി.",
+ "recap.climb.topped.golden_gate_tower_height.lime": "ഗോൾഡൻ ഗേറ്റിനും മുകളിലെത്തി.",
+ "recap.climb.topped.golden_gate_tower_height.detail": {
+  "plural": {
+   "one": "%2$@ നില, ഏകദേശം %3$@. അതിന്റെ ഗോപുരങ്ങളുടെ ഉയരം %4$@.",
+   "other": "%2$@ നില, ഏകദേശം %3$@. അതിന്റെ ഗോപുരങ്ങളുടെ ഉയരം %4$@."
+  }
+ },
+ "recap.climb.topped.tokyo_tower_height": "നിങ്ങൾ ടോക്കിയോ ടവറിനും മുകളിലെത്തി.",
+ "recap.climb.topped.tokyo_tower_height.lime": "ടോക്കിയോ ടവറിനും മുകളിലെത്തി.",
+ "recap.climb.topped.tokyo_tower_height.detail": {
+  "plural": {
+   "one": "%2$@ നില, ഏകദേശം %3$@. ടവറിന്റെ ഉയരം %4$@.",
+   "other": "%2$@ നില, ഏകദേശം %3$@. ടവറിന്റെ ഉയരം %4$@."
+  }
+ },
+ "recap.twist.colosseum.about": "അതിന്റെ ഏതാണ്ട് മുഴുവൻ ഉയരവും നിങ്ങൾ കയറി.",
+ "recap.twist.colosseum.about.lime": "ഏതാണ്ട് മുഴുവൻ ഉയരവും നിങ്ങൾ കയറി.",
+ "recap.twist.colosseum.full": "അതിന്റെ മുഴുവൻ ഉയരവും നിങ്ങൾ കയറി.",
+ "recap.twist.colosseum.full.lime": "മുഴുവൻ ഉയരവും നിങ്ങൾ കയറി.",
+ "recap.best.one": "ഭാരം ചുമന്ന ദിവസം: %@.",
+ "recap.best.two": "%1$@, %2$@ ദിവസങ്ങളാണ് ഭാരം ചുമന്നത്.",
+ "recap.best.detail": "%1$@. ആഴ്ചയുടെ %2$@ ഒറ്റ ദിവസത്തിൽ.",
+ "recap.best.detail.two": "ഓരോന്നും ഏകദേശം %@.",
+ "recap.type.lastLight.headline": "നിങ്ങൾ സന്ധ്യാനേരത്തെ സഞ്ചാരിയാണ്.",
+ "recap.type.lastLight.lime": "സന്ധ്യാനേരത്തെ സഞ്ചാരിയാണ്.",
+ "recap.type.lastLight.detail": "ദൂരത്തിന്റെ %@ വൈകിട്ട് 5-നു ശേഷം. പകൽ മങ്ങുകയായിരുന്നു. നിങ്ങളാകട്ടെ, നിർത്തിയില്ല.",
+ "recap.type.firstLight.headline": "നിങ്ങൾ പുലർകാല സഞ്ചാരിയാണ്.",
+ "recap.type.firstLight.lime": "പുലർകാല സഞ്ചാരിയാണ്.",
+ "recap.type.firstLight.detail": "ദൂരത്തിന്റെ %@ രാവിലെ 10-നു മുമ്പ്. നേരം വെളുത്തുവരുന്നതേയുള്ളൂ. നിങ്ങളോ, അപ്പോഴേക്കും ഉണർന്നിരുന്നു.",
+ "recap.type.lunchBreak.headline": "നിങ്ങൾ ഉച്ചയിടവേളയിലെ സഞ്ചാരിയാണ്.",
+ "recap.type.lunchBreak.lime": "ഉച്ചയിടവേളയിലെ സഞ്ചാരിയാണ്.",
+ "recap.type.lunchBreak.detail": "ദൂരത്തിന്റെ %@ രാവിലെ 11-നും ഉച്ചയ്ക്ക് 2-നും ഇടയിൽ.",
+ "recap.type.weekend.headline": "നിങ്ങൾ വാരാന്ത്യ സഞ്ചാരിയാണ്.",
+ "recap.type.weekend.lime": "വാരാന്ത്യ സഞ്ചാരിയാണ്.",
+ "recap.type.weekend.detail": "ദൂരത്തിന്റെ %@ വാരാന്ത്യത്തിലായിരുന്നു.",
+ "recap.odd.elephant": "നിങ്ങൾ ഒരു ആനയേക്കാൾ ദൂരം നടന്നു.",
+ "recap.odd.elephant.lime": "ആനയേക്കാൾ ദൂരം നടന്നു.",
+ "recap.odd.elephant.wheels": "നിങ്ങൾ ഒരു ആനയേക്കാൾ ദൂരം സഞ്ചരിച്ചു.",
+ "recap.odd.elephant.wheels.lime": "ആനയേക്കാൾ ദൂരം സഞ്ചരിച്ചു.",
+ "recap.odd.elephant.day": "%1$@ അധികം. മൃഗശാലയിലെ ഒരു ആന ദിവസം ശരാശരി %2$@ നടക്കും.",
+ "recap.odd.elephant.week": "%1$@ അധികം. മൃഗശാലയിലെ ഒരു ആന ആഴ്ചയിൽ ശരാശരി %2$@ നടക്കും.",
+ "recap.activity.ride": "നിങ്ങൾ %@ സൈക്കിൾ ചവിട്ടി.",
+ "recap.activity.swim": "നിങ്ങൾ %@ നീന്തി.",
+ "recap.share.moved": "ഞാൻ %@ നീങ്ങി.",
+ "recap.share.foot.today": "ഇന്ന് കാൽനടയായി %@",
+ "recap.share.foot.yesterday": "ഇന്നലെ കാൽനടയായി %@",
+ "recap.share.foot.day": "%2$@ കാൽനടയായി %1$@",
+ "recap.share.foot.month": "ഈ മാസം കാൽനടയായി %@",
+ "recap.share.foot.past": "കാൽനടയായി %@",
+ "recap.share.wheels.today": "ഇന്ന് %@",
+ "recap.share.wheels.yesterday": "ഇന്നലെ %@",
+ "recap.share.wheels.day": "%2$@ %1$@",
+ "recap.share.wheels.month": "ഈ മാസം %@",
+ "recap.share.wheels.past": "വീൽചെയറിൽ %@",
+ "recap.share.total.foot": "കാൽനടയായി",
+ "recap.share.total.distance": "ദൂരം",
+ "recap.share.total.flights": {
+  "plural": {
+   "one": "നില",
+   "other": "നിലകൾ"
+  }
+ },
+ "recap.share.total.pushes": {
+  "plural": {
+   "one": "തള്ളൽ",
+   "other": "തള്ളലുകൾ"
+  }
+ },
+ "recap.share.total.bestday": "മികച്ച ദിവസം",
+ "recap.share.mark.hide": "Factum ചിഹ്നം മറയ്ക്കൂ",
+ "recap.share.mark.show": "Factum ചിഹ്നം കാണിക്കൂ",
+ "recap.name.title": "നിങ്ങളെ എന്ത് വിളിക്കണം?",
+ "recap.name.field": "പേര്",
+ "recap.name.detail": "ആദ്യ പേര് മാത്രം. അത് നിങ്ങളുടെ ഉപകരണങ്ങളിൽ മാത്രം.",
+ "recap.name.continue": "തുടരൂ",
+ "recap.name.skip": "ഒഴിവാക്കൂ",
+ "recap.confirm.title": "വലിയ ദൂരമാണല്ലോ. %@ ശരിയാണോ?",
+ "recap.confirm.yes": "അതെ, ശരിയാണ്",
+ "recap.confirm.no": "ശരിയല്ല",
+ "recap.updated": "പുതുക്കി",
+ "recap.lime.colosseum_lap": "കൊളോസിയം",
+ "recap.lime.colosseum_height": "കൊളോസിയം",
+ "recap.lime.golden_gate_length": "ഗോൾഡൻ ഗേറ്റ്",
+ "recap.lime.golden_gate_tower_height": "ഗോൾഡൻ ഗേറ്റ്",
+ "recap.lime.tokyo_tower_height": "ടോക്കിയോ",
+ "recap.lime.marathon": "മാരത്തൺ",
+ "recap.lime.zoo_elephant_day": "മൃഗശാലയിലെ ആന",
+ "recap.lime.zoo_elephant_week": "മൃഗശാലയിലെ ആന",
+ "recap.lime.jp_yamanote_loop": "യമനോട്ടെ",
+ "recap.lime.han_river_swim": "ഹാൻ നദി",
+ "recap.lime.garden_snail_day": "വലിയ യാത്രകൾ",
+ "recap.lime.space_karman_line": "ബഹിരാകാശത്ത്",
+ "recap.lime.jet_cruise_altitude": "യാത്രാ വിമാന",
+ "recap.lime.deepest_whale_dive": "തിമിംഗില",
+ "recap.lime.average_ocean_depth": "ശരാശരി",
+ "recap.lime.challenger_deep": "ആഴമേറിയ"
+}

@@ -1,0 +1,118 @@
+{
+ "share.action.share": "ਸਾਂਝਾ",
+ "share.action.shareAll": "ਸਭ ਸਾਂਝੇ",
+ "share.action.photo": "ਮੇਰੀ ਫੋਟੋ",
+ "share.action.save": "ਸਾਂਭੋ",
+ "share.action.edit": "ਸੋਧੋ",
+ "share.button.card": "ਇਹ ਕਾਰਡ ਸਾਂਝਾ ਕਰੋ",
+ "share.all.save": "ਸਭ 'ਫੋਟੋਆਂ' ਵਿੱਚ ਸਾਂਭੋ",
+ "share.cancel": "ਰੱਦ ਕਰੋ",
+ "share.ok": "ਠੀਕ ਹੈ",
+ "share.save.done": {
+  "plural": {
+   "one": "'ਫੋਟੋਆਂ' ਵਿੱਚ ਸਾਂਭੀ",
+   "other": "%lld ਤਸਵੀਰਾਂ 'ਫੋਟੋਆਂ' ਵਿੱਚ ਸਾਂਭੀਆਂ"
+  }
+ },
+ "share.save.denied.title": "Factum 'ਫੋਟੋਆਂ' ਵਿੱਚ ਜੋੜ ਨਹੀਂ ਸਕਦਾ",
+ "share.save.denied.message": "ਤਸਵੀਰਾਂ ਸਾਂਭਣ ਲਈ, ਸੈਟਿੰਗਾਂ ਵਿੱਚ Factum ਨੂੰ ਫੋਟੋਆਂ ਜੋੜਨ ਦੀ ਇਜਾਜ਼ਤ ਦਿਓ।",
+ "share.save.openSettings": "ਸੈਟਿੰਗਾਂ ਖੋਲ੍ਹੋ",
+ "share.save.failed": "ਤਸਵੀਰ ਸਾਂਭੀ ਨਹੀਂ ਜਾ ਸਕੀ।",
+ "share.error.render": "ਤਸਵੀਰ ਬਣ ਨਹੀਂ ਸਕੀ।",
+ "share.edit.title": "ਤੁਹਾਡਾ ਕਾਰਡ",
+ "share.edit.format": "ਫਾਰਮੈਟ",
+ "share.format.story": "ਸਟੋਰੀ",
+ "share.format.post": "ਪੋਸਟ",
+ "share.format.sticker": "ਮੇਰੀ ਫੋਟੋ",
+ "share.edit.name": "ਮੇਰਾ ਨਾਮ ਦਿਖਾਓ",
+ "share.edit.flights": "ਮੰਜ਼ਿਲਾਂ ਦਿਖਾਓ",
+ "share.edit.date": "ਤਾਰੀਖ਼ ਦਿਖਾਓ",
+ "share.edit.mark": "Factum ਨਿਸ਼ਾਨ",
+ "share.edit.done": "ਹੋ ਗਿਆ",
+ "share.mark.hide": "Factum ਨਿਸ਼ਾਨ ਦਿਸ ਰਿਹਾ ਹੈ। ਲੁਕਾਉਣ ਲਈ ਦੋ ਵਾਰ ਟੈਪ ਕਰੋ।",
+ "share.mark.show": "Factum ਨਿਸ਼ਾਨ ਲੁਕਿਆ ਹੈ। ਦਿਖਾਉਣ ਲਈ ਦੋ ਵਾਰ ਟੈਪ ਕਰੋ।",
+ "share.photo.title": "ਮੇਰੀ ਫੋਟੋ",
+ "share.photo.change": "ਫੋਟੋ ਬਦਲੋ",
+ "share.photo.hint": "ਸਟਿੱਕਰ ਖਿੱਚੋ, ਚੁਟਕੀ ਨਾਲ ਵੱਡਾ-ਛੋਟਾ ਕਰੋ ਅਤੇ ਘੁਮਾਓ।",
+ "share.photo.failed": "ਉਹ ਫੋਟੋ ਖੁੱਲ੍ਹ ਨਹੀਂ ਸਕੀ।",
+ "share.photo.sticker": "ਸਟਿੱਕਰ",
+ "share.photo.move.up": "ਉੱਪਰ ਲਿਜਾਓ",
+ "share.photo.move.down": "ਹੇਠਾਂ ਲਿਜਾਓ",
+ "share.photo.move.left": "ਖੱਬੇ ਲਿਜਾਓ",
+ "share.photo.move.right": "ਸੱਜੇ ਲਿਜਾਓ",
+ "share.photo.turn.left": "ਖੱਬੇ ਘੁਮਾਓ",
+ "share.photo.turn.right": "ਸੱਜੇ ਘੁਮਾਓ",
+ "share.image.example": "ਨਮੂਨੇ ਵਾਲਾ ਦਿਨ",
+ "share.image.number.today": "ਮੈਂ ਅੱਜ %@ ਦਾ ਸਫ਼ਰ ਕੀਤਾ।",
+ "share.image.number.week": "ਮੈਂ ਇਸ ਹਫ਼ਤੇ %@ ਦਾ ਸਫ਼ਰ ਕੀਤਾ।",
+ "share.image.number.month": "ਮੈਂ ਇਸ ਮਹੀਨੇ %@ ਦਾ ਸਫ਼ਰ ਕੀਤਾ।",
+ "share.image.number.past": "ਮੈਂ %@ ਦਾ ਸਫ਼ਰ ਕੀਤਾ।",
+ "share.image.number.detail.foot": "ਪੈਦਲ",
+ "share.image.number.detail.wheelchair": "ਮੇਰੀ ਵ੍ਹੀਲਚੇਅਰ 'ਤੇ",
+ "share.image.foot.today": "ਅੱਜ %@ ਪੈਦਲ",
+ "share.image.pushed.today": "ਅੱਜ %@ ਧੱਕ ਕੇ",
+ "share.image.foot.soFar": "ਅੱਜ ਹੁਣ ਤੱਕ %@ ਪੈਦਲ",
+ "share.image.pushed.soFar": "ਅੱਜ ਹੁਣ ਤੱਕ %@ ਧੱਕ ਕੇ",
+ "share.image.foot.week": "ਇਸ ਹਫ਼ਤੇ %@ ਪੈਦਲ",
+ "share.image.pushed.week": "ਇਸ ਹਫ਼ਤੇ %@ ਧੱਕ ਕੇ",
+ "share.image.foot.month": "ਇਸ ਮਹੀਨੇ %@ ਪੈਦਲ",
+ "share.image.pushed.month": "ਇਸ ਮਹੀਨੇ %@ ਧੱਕ ਕੇ",
+ "share.image.foot.past": "%@ ਪੈਦਲ",
+ "share.image.pushed.past": "%@ ਧੱਕ ਕੇ",
+ "share.image.flights.today": {
+  "plural": {
+   "one": "ਅੱਜ ਪੌੜੀਆਂ ਦੀ %lld ਮੰਜ਼ਿਲ",
+   "other": "ਅੱਜ ਪੌੜੀਆਂ ਦੀਆਂ %lld ਮੰਜ਼ਿਲਾਂ"
+  }
+ },
+ "share.image.flights.week": {
+  "plural": {
+   "one": "ਇਸ ਹਫ਼ਤੇ ਪੌੜੀਆਂ ਦੀ %lld ਮੰਜ਼ਿਲ",
+   "other": "ਇਸ ਹਫ਼ਤੇ ਪੌੜੀਆਂ ਦੀਆਂ %lld ਮੰਜ਼ਿਲਾਂ"
+  }
+ },
+ "share.image.flights.month": {
+  "plural": {
+   "one": "ਇਸ ਮਹੀਨੇ ਪੌੜੀਆਂ ਦੀ %lld ਮੰਜ਼ਿਲ",
+   "other": "ਇਸ ਮਹੀਨੇ ਪੌੜੀਆਂ ਦੀਆਂ %lld ਮੰਜ਼ਿਲਾਂ"
+  }
+ },
+ "share.image.flights.past": {
+  "plural": {
+   "one": "ਪੌੜੀਆਂ ਦੀ %lld ਮੰਜ਼ਿਲ",
+   "other": "ਪੌੜੀਆਂ ਦੀਆਂ %lld ਮੰਜ਼ਿਲਾਂ"
+  }
+ },
+ "share.image.bestDay.one": "%@ ਨੇ ਸਭ ਤੋਂ ਵੱਧ ਜ਼ੋਰ ਲਾਇਆ।",
+ "share.image.bestDay.two": "%1$@ ਅਤੇ %2$@ ਨੇ ਸਭ ਤੋਂ ਵੱਧ ਜ਼ੋਰ ਲਾਇਆ।",
+ "share.image.bestDay.detail.foot": "ਮੇਰੇ ਸਭ ਤੋਂ ਵਧੀਆ ਦਿਨ %@ ਪੈਦਲ",
+ "share.image.bestDay.detail.wheelchair": "ਮੇਰੇ ਸਭ ਤੋਂ ਵਧੀਆ ਦਿਨ %@ ਧੱਕ ਕੇ",
+ "share.image.about": "ਲਗਭਗ %@",
+ "share.image.start": "ਸ਼ੁਰੂ",
+ "share.image.stat.onFoot": "ਪੈਦਲ",
+ "share.image.stat.pushed": "ਧੱਕ ਕੇ",
+ "share.image.stat.bestDay": "ਵਧੀਆ ਦਿਨ",
+ "share.image.stat.flights": {
+  "plural": {
+   "one": "ਮੰਜ਼ਿਲ",
+   "other": "ਮੰਜ਼ਿਲਾਂ"
+  }
+ },
+ "share.image.stat.steps": {
+  "plural": {
+   "one": "ਕਦਮ",
+   "other": "ਕਦਮ"
+  }
+ },
+ "share.image.stat.pushes": {
+  "plural": {
+   "one": "ਪੁਸ਼",
+   "other": "ਪੁਸ਼"
+  }
+ },
+ "share.edit.style": "ਸਟਾਈਲ",
+ "share.style.classic": "ਕਲਾਸਿਕ",
+ "share.style.plain": "ਸਾਦਾ",
+ "share.style.lime": "ਲਾਈਮ",
+ "share.style.pro": "ਸਾਦਾ ਅਤੇ ਲਾਈਮ Factum Pro ਨਾਲ ਮਿਲਦੇ ਹਨ।"
+}

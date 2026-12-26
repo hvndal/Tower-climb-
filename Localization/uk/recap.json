@@ -1,0 +1,287 @@
+{
+  "recap.a11y.close": "Закрити",
+  "recap.a11y.next": "Наступна картка",
+  "recap.a11y.previous": "Попередня картка",
+  "recap.a11y.position": "Картка %1$lld з %2$lld",
+  "recap.bridge.1": "Для порівняння",
+  "recap.bridge.2": "Щоб уявити це",
+  "recap.bridge.3": "Іншими словами",
+  "recap.bridge.4": "Для масштабу",
+  "recap.bridge.5": "Або, інакше кажучи",
+  "recap.bridge.6": "Поруч",
+  "recap.header.hours": "Ваш день як Колізей",
+  "recap.header.twist": "А ще",
+  "recap.header.best": "День за днем",
+  "recap.header.climb": "Прямо вгору",
+  "recap.header.type": "Ваш тип",
+  "recap.header.odd": "Ніхто не питав, але",
+  "recap.header.ride": "На велосипеді",
+  "recap.header.swim": "У воді",
+  "recap.opener.day.today.named.1": "%1$@,\nсьогодні ви подолали %2$@.",
+  "recap.opener.day.today.named.2": "%1$@,\nваш день — це %2$@.",
+  "recap.opener.day.today.named.3": "%1$@,\nсьогодні набралося %2$@.",
+  "recap.opener.day.today.named.4": "Підсумок дня, %1$@:\n%2$@.",
+  "recap.opener.day.today.named.5": "%2$@ за сьогодні.\nУсе ваше, %1$@.",
+  "recap.opener.day.today.named.6": "%1$@,\nза вами сьогодні %2$@.",
+  "recap.opener.day.today.named.7": "%1$@,\nсьогодні позаду %2$@.",
+  "recap.opener.day.today.named.8": "%2$@.\nОсь ваш день, %1$@.",
+  "recap.opener.day.today.anon.1": "Сьогодні ви подолали\n%@.",
+  "recap.opener.day.today.anon.2": "Ваш день — це\n%@.",
+  "recap.opener.day.today.anon.3": "Сьогодні набралося\n%@.",
+  "recap.opener.day.today.anon.4": "Підсумок дня:\n%@.",
+  "recap.opener.day.today.anon.5": "%@ за сьогодні.\nУсе ваше.",
+  "recap.opener.day.today.anon.6": "За вами сьогодні\n%@.",
+  "recap.opener.day.today.anon.7": "Сьогодні позаду\n%@.",
+  "recap.opener.day.today.anon.8": "%@.\nОсь ваш день.",
+  "recap.opener.day.sofar.named.1": "%1$@,\nнаразі сьогодні ви подолали %2$@.",
+  "recap.opener.day.sofar.anon.1": "Наразі сьогодні ви подолали\n%@.",
+  "recap.opener.day.sofar.named.2": "%1$@,\nпоки що сьогодні: %2$@.",
+  "recap.opener.day.sofar.anon.2": "Поки що сьогодні:\n%@.",
+  "recap.opener.day.yesterday.named.1": "%1$@,\nучора ви подолали %2$@.",
+  "recap.opener.day.yesterday.anon.1": "Учора ви подолали\n%@.",
+  "recap.opener.day.yesterday.named.2": "%1$@,\nучора набралося %2$@.",
+  "recap.opener.day.yesterday.anon.2": "Учора набралося\n%@.",
+  "recap.opener.day.earlier.named.1": "%1$@, %3$@:\nви подолали %2$@.",
+  "recap.opener.day.earlier.anon.1": "%2$@: ви подолали\n%1$@.",
+  "recap.opener.week.done.named.1": "%1$@, ваш тиждень — %2$@",
+  "recap.opener.week.done.anon.1": "Ваш тиждень — %@",
+  "recap.opener.week.done.named.2": "%1$@,\nтой тиждень склав %2$@.",
+  "recap.opener.week.done.anon.2": "Той тиждень склав\n%@.",
+  "recap.opener.week.sofar.named.1": "%1$@, тиждень поки що: %2$@",
+  "recap.opener.week.sofar.anon.1": "Ваш тиждень поки що:\n%@",
+  "recap.opener.month.done.named.1": "%1$@, ваш місяць — %2$@",
+  "recap.opener.month.done.anon.1": "Ваш місяць —\n%@",
+  "recap.opener.month.sofar.named.1": "%1$@, місяць поки що: %2$@",
+  "recap.opener.month.sofar.anon.1": "Ваш місяць поки що:\n%@",
+  "recap.opener.week.first": {
+    "plural": {
+      "one": "Ваш перший %2$@ день:\n%3$@ пішки.",
+      "few": "Ваші перші %2$@ дні:\n%3$@ пішки.",
+      "many": "Ваші перші %2$@ днів:\n%3$@ пішки.",
+      "other": "Ваші перші %2$@ дня:\n%3$@ пішки."
+    }
+  },
+  "recap.opener.week.first.wheels": {
+    "plural": {
+      "one": "Ваш перший %2$@ день:\n%3$@.",
+      "few": "Ваші перші %2$@ дні:\n%3$@.",
+      "many": "Ваші перші %2$@ днів:\n%3$@.",
+      "other": "Ваші перші %2$@ дня:\n%3$@."
+    }
+  },
+  "recap.number.both": {
+    "plural": {
+      "one": "Пішки. Кроки: %2$@, поверхи сходами: %3$@.",
+      "few": "Пішки. Кроки: %2$@, поверхи сходами: %3$@.",
+      "many": "Пішки. Кроки: %2$@, поверхи сходами: %3$@.",
+      "other": "Пішки. Кроки: %2$@, поверхи сходами: %3$@."
+    }
+  },
+  "recap.number.steps": {
+    "plural": {
+      "one": "Пішки. Кроки: %2$@.",
+      "few": "Пішки. Кроки: %2$@.",
+      "many": "Пішки. Кроки: %2$@.",
+      "other": "Пішки. Кроки: %2$@."
+    }
+  },
+  "recap.number.flights": {
+    "plural": {
+      "one": "Пішки. Поверхи сходами: %2$@.",
+      "few": "Пішки. Поверхи сходами: %2$@.",
+      "many": "Пішки. Поверхи сходами: %2$@.",
+      "other": "Пішки. Поверхи сходами: %2$@."
+    }
+  },
+  "recap.number.foot": "Пішки.",
+  "recap.number.pushes": {
+    "plural": {
+      "one": "%2$@ поштовх.",
+      "few": "%2$@ поштовхи.",
+      "many": "%2$@ поштовхів.",
+      "other": "%2$@ поштовху."
+    }
+  },
+  "recap.number.wheels": "Відстань на кріслі колісному.",
+  "recap.number.week.both": {
+    "plural": {
+      "one": "Пішки за сім днів. Кроки: %2$@, поверхи: %3$@.",
+      "few": "Пішки за сім днів. Кроки: %2$@, поверхи: %3$@.",
+      "many": "Пішки за сім днів. Кроки: %2$@, поверхи: %3$@.",
+      "other": "Пішки за сім днів. Кроки: %2$@, поверхи: %3$@."
+    }
+  },
+  "recap.number.week.steps": {
+    "plural": {
+      "one": "Пішки за сім днів. Кроки: %2$@.",
+      "few": "Пішки за сім днів. Кроки: %2$@.",
+      "many": "Пішки за сім днів. Кроки: %2$@.",
+      "other": "Пішки за сім днів. Кроки: %2$@."
+    }
+  },
+  "recap.number.week.pushes": {
+    "plural": {
+      "one": "%2$@ поштовх за сім днів.",
+      "few": "%2$@ поштовхи за сім днів.",
+      "many": "%2$@ поштовхів за сім днів.",
+      "other": "%2$@ поштовху за сім днів."
+    }
+  },
+  "recap.laps.almost": {
+    "plural": {
+      "one": "%2$@ повне коло й уже чимала частина наступного.",
+      "few": "%2$@ повні кола й уже чимала частина наступного.",
+      "many": "%2$@ повних кіл і вже чимала частина наступного.",
+      "other": "%2$@ повного кола й уже чимала частина наступного."
+    }
+  },
+  "recap.towards.percent": "%@ шляху позаду.",
+  "recap.towards.start": "старт",
+  "recap.as_of": "Дані станом на %@.",
+  "recap.mark.jets": "пасажирські літаки",
+  "recap.mark.balloons": "метеозонди",
+  "recap.mark.space": "космос",
+  "recap.mark.whale": "найглибше пірнання кита",
+  "recap.mark.ocean": "середня глибина океану",
+  "recap.climb.about_height": "приблизно %@",
+  "recap.hour.headline": "Ви ожили о %@.",
+  "recap.hour.lime": "о %@",
+  "recap.hour.detail": "%@ за одну годину.",
+  "recap.hour.almost": {
+    "plural": {
+      "one": "%2$@ за годину. Лише за неї майже %3$@ коло.",
+      "few": "%2$@ за годину. Лише за неї майже %3$@ кола.",
+      "many": "%2$@ за годину. Лише за неї майже %3$@ кіл.",
+      "other": "%2$@ за годину. Лише за неї майже %3$@ кола."
+    }
+  },
+  "recap.hour.times": {
+    "plural": {
+      "one": "%2$@ за годину. Лише за неї — %3$@ коло.",
+      "few": "%2$@ за годину. Лише за неї — %3$@ кола.",
+      "many": "%2$@ за годину. Лише за неї — %3$@ кіл.",
+      "other": "%2$@ за годину. Лише за неї — %3$@ кола."
+    }
+  },
+  "recap.hour.more": {
+    "plural": {
+      "one": "%2$@ за годину. Лише за неї понад %3$@ коло.",
+      "few": "%2$@ за годину. Лише за неї понад %3$@ кола.",
+      "many": "%2$@ за годину. Лише за неї понад %3$@ кіл.",
+      "other": "%2$@ за годину. Лише за неї понад %3$@ кола."
+    }
+  },
+  "recap.climb.detail": {
+    "plural": {
+      "one": "%2$@ поверх сходами, приблизно %3$@.",
+      "few": "%2$@ поверхи сходами, приблизно %3$@.",
+      "many": "%2$@ поверхів сходами, приблизно %3$@.",
+      "other": "%2$@ поверху сходами, приблизно %3$@."
+    }
+  },
+  "recap.climb.topped.golden_gate_tower_height": "Ви вище за «Золоті Ворота».",
+  "recap.climb.topped.golden_gate_tower_height.lime": "вище за «Золоті Ворота».",
+  "recap.climb.topped.golden_gate_tower_height.detail": {
+    "plural": {
+      "one": "%2$@ поверх, приблизно %3$@. Висота веж — %4$@.",
+      "few": "%2$@ поверхи, приблизно %3$@. Висота веж — %4$@.",
+      "many": "%2$@ поверхів, приблизно %3$@. Висота веж — %4$@.",
+      "other": "%2$@ поверху, приблизно %3$@. Висота веж — %4$@."
+    }
+  },
+  "recap.climb.topped.tokyo_tower_height": "Ви вище за Токійську вежу.",
+  "recap.climb.topped.tokyo_tower_height.lime": "вище за Токійську вежу.",
+  "recap.climb.topped.tokyo_tower_height.detail": {
+    "plural": {
+      "one": "%2$@ поверх, приблизно %3$@. Висота вежі — %4$@.",
+      "few": "%2$@ поверхи, приблизно %3$@. Висота вежі — %4$@.",
+      "many": "%2$@ поверхів, приблизно %3$@. Висота вежі — %4$@.",
+      "other": "%2$@ поверху, приблизно %3$@. Висота вежі — %4$@."
+    }
+  },
+  "recap.twist.colosseum.about": "А ще ви піднялися майже на всю його висоту.",
+  "recap.twist.colosseum.about.lime": "майже на всю його висоту.",
+  "recap.twist.colosseum.full": "А ще ви піднялися на всю його висоту.",
+  "recap.twist.colosseum.full.lime": "на всю його висоту.",
+  "recap.best.one": "Основний внесок: %@.",
+  "recap.best.two": "Основний внесок: %1$@ і %2$@.",
+  "recap.best.detail": "%1$@. %2$@ тижня за один день.",
+  "recap.best.detail.two": "Приблизно по %@.",
+  "recap.type.lastLight.headline": "Ви — вечірня пташка.",
+  "recap.type.lastLight.lime": "вечірня пташка.",
+  "recap.type.lastLight.detail": "%@ відстані — після 17:00. День згасав. Ви — ні.",
+  "recap.type.firstLight.headline": "Ви — рання пташка.",
+  "recap.type.firstLight.lime": "рання пташка.",
+  "recap.type.firstLight.detail": "%@ відстані — до 10:00. День ледь почався. Ви вже були в русі.",
+  "recap.type.lunchBreak.headline": "Ви рухаєтеся в обід.",
+  "recap.type.lunchBreak.lime": "в обід.",
+  "recap.type.lunchBreak.detail": "%@ відстані — між 11:00 та 14:00.",
+  "recap.type.weekend.headline": "Ваш час — вихідні.",
+  "recap.type.weekend.lime": "вихідні.",
+  "recap.type.weekend.detail": "%@ відстані — у вихідні.",
+  "recap.odd.elephant": "Ви пройшли більше за слона.",
+  "recap.odd.elephant.lime": "більше за слона.",
+  "recap.odd.elephant.wheels": "Ви випередили слона.",
+  "recap.odd.elephant.wheels.lime": "випередили слона.",
+  "recap.odd.elephant.day": "На %1$@ більше. Слон у зоопарку долає в середньому %2$@ на день.",
+  "recap.odd.elephant.week": "На %1$@ більше. Слон у зоопарку долає в середньому %2$@ на тиждень.",
+  "recap.activity.ride": "Велосипедом: %@.",
+  "recap.activity.swim": "Уплав: %@.",
+  "recap.share.moved": "За мною %@.",
+  "recap.share.foot.today": "%@ пішки сьогодні",
+  "recap.share.foot.yesterday": "%@ пішки вчора",
+  "recap.share.foot.day": "%1$@ пішки, %2$@",
+  "recap.share.foot.month": "%@ пішки цього місяця",
+  "recap.share.foot.past": "%@ пішки",
+  "recap.share.wheels.today": "%@ сьогодні",
+  "recap.share.wheels.yesterday": "%@ учора",
+  "recap.share.wheels.day": "%1$@, %2$@",
+  "recap.share.wheels.month": "%@ цього місяця",
+  "recap.share.wheels.past": "%@ на кріслі колісному",
+  "recap.share.total.foot": "пішки",
+  "recap.share.total.distance": "відстань",
+  "recap.share.total.flights": {
+    "plural": {
+      "one": "поверх",
+      "few": "поверхи",
+      "many": "поверхів",
+      "other": "поверху"
+    }
+  },
+  "recap.share.total.pushes": {
+    "plural": {
+      "one": "поштовх",
+      "few": "поштовхи",
+      "many": "поштовхів",
+      "other": "поштовху"
+    }
+  },
+  "recap.share.total.bestday": "топ-день",
+  "recap.share.mark.hide": "Сховати позначку Factum",
+  "recap.share.mark.show": "Показати позначку Factum",
+  "recap.name.title": "Як до вас звертатися?",
+  "recap.name.field": "Ім’я",
+  "recap.name.detail": "Лише ім’я. Воно залишається на ваших пристроях.",
+  "recap.name.continue": "Продовжити",
+  "recap.name.skip": "Пропустити",
+  "recap.confirm.title": "Ого, чимало. %@ — це правильно?",
+  "recap.confirm.yes": "Так, правильно",
+  "recap.confirm.no": "Неправильно",
+  "recap.updated": "Оновлено",
+  "recap.lime.colosseum_lap": "Колізе",
+  "recap.lime.colosseum_height": "Колізе",
+  "recap.lime.golden_gate_length": "«Золоті Ворота»",
+  "recap.lime.golden_gate_tower_height": "«Золоті Ворота»",
+  "recap.lime.tokyo_tower_height": "Токійськ",
+  "recap.lime.marathon": "марафон",
+  "recap.lime.zoo_elephant_day": "слон",
+  "recap.lime.zoo_elephant_week": "слон",
+  "recap.lime.jp_yamanote_loop": "Яманоте",
+  "recap.lime.han_river_swim": "Ханган",
+  "recap.lime.garden_snail_day": "вилаз",
+  "recap.lime.space_karman_line": "космос",
+  "recap.lime.jet_cruise_altitude": "пасажирськ",
+  "recap.lime.deepest_whale_dive": "найглибшого пірнання",
+  "recap.lime.average_ocean_depth": "середн",
+  "recap.lime.challenger_deep": "найглибш"
+}

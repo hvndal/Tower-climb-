@@ -1,0 +1,23 @@
+{
+ "widget.today.name": "Aujourd’hui",
+ "widget.today.description": "Ce que représente ta journée.",
+ "widget.today.empty": "Ouvre Factum pour voir ta journée.",
+ "widget.today.empty.short": "Ouvre Factum",
+ "widget.today.distance": "%@ aujourd’hui",
+ "widget.today.under": "aujourd’hui",
+ "widget.today.ready": "Ta journée est prête.",
+ "widget.example": "Journée d’exemple",
+ "widget.locked": "Ce widget est inclus dans Factum Pro.",
+ "widget.locked.short": "Factum Pro",
+ "widget.live.run": "Course",
+ "widget.live.walk": "Marche",
+ "widget.live.paused": "En pause",
+ "widget.live.togo": "Plus que %1$@ : %2$@",
+ "widget.live.next": "Ensuite : %1$@, %2$@",
+ "widget.live.passed": {
+  "plural": {
+   "one": "%lld exploit passé",
+   "other": "%lld exploits passés"
+  }
+ }
+}

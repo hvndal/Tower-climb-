@@ -1,0 +1,20 @@
+{
+  "notify.day.0": "Hari anda sudah siap. Anda takkan dapat teka yang ini.",
+  "notify.day.1": "Hari ini ada maknanya. Jom tengok.",
+  "notify.day.2": "Hari anda ada perbandingan. Mungkin bukan yang anda jangka.",
+  "notify.day.3": "Kami bandingkan hari anda dengan dunia. Jom tengok.",
+  "notify.day.4": "Hari anda sudah sedia, dan jawapannya menarik.",
+  "notify.day.5": "Hari ini ada ukuran baharu. Jom tengok.",
+  "notify.day.6": "Sesuatu yang di luar dugaan menunggu dalam Hari anda.",
+  "notify.day.7": "Hari anda sudah diukur. Unitnya mungkin mengejutkan.",
+  "notify.week.0": "Minggu anda sudah siap. Anda takkan dapat teka yang ini.",
+  "notify.week.1": "Hari-hari anda terkumpul. Jom lihat jadinya.",
+  "notify.week.2": "Minggu anda dibandingkan dengan sesuatu di luar dugaan.",
+  "notify.week.3": "Minggu anda sudah sedia, dan saiznya menarik.",
+  "notify.week.4": "Seminggu penuh, satu ukuran luar biasa. Jom tengok.",
+  "notify.week.5": "Kami jumlahkan minggu anda. Hasilnya berbaloi dilihat.",
+  "notify.week.6": "Minggu anda ada perbandingan tersendiri. Yang pelik.",
+  "notify.week.7": "Sesuatu yang di luar dugaan menunggu dalam Minggu anda.",
+  "notify.trial.body": "Percubaan percuma Factum Pro tamat dalam dua hari. Ia diperbaharui kecuali dibatalkan.",
+  "system.spoken.countdown": "%1$@ lagi ke %2$@."
+}

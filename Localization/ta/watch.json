@@ -1,0 +1,90 @@
+{
+ "watch.today.sofar": "இன்று இதுவரை",
+ "watch.today.example": "எடுத்துக்காட்டு நாள்",
+ "watch.today.onFoot": "கால்நடையாக",
+ "watch.today.steps": {
+  "plural": {
+   "one": "%lld அடி",
+   "other": "%lld அடிகள்"
+  }
+ },
+ "watch.today.pushes": {
+  "plural": {
+   "one": "%lld தள்ளு",
+   "other": "%lld தள்ளுகள்"
+  }
+ },
+ "watch.today.flights": {
+  "plural": {
+   "one": "%lld மாடிப்படித் தளம்",
+   "other": "%lld மாடிப்படித் தளங்கள்"
+  }
+ },
+ "watch.today.a11y": "இன்று நீங்கள் %@ நகர்ந்தீர்கள்.",
+ "watch.today.noData.title": "இன்று அசைவுத் தரவு இல்லை.",
+ "watch.today.noData.detail": "Health அனுமதி அணைந்திருக்கலாம், அல்லது வாட்ச் உடன் வராமல் இருந்திருக்கலாம்.",
+ "watch.today.tooLittle": "இன்று சிறிதளவு அசைவே பதிவானது.",
+ "watch.today.paused": "தொகுப்புரைகள் நிறுத்தம்.",
+ "watch.today.confirm": "இது பெரிய அளவு. %@ சரிதானா?",
+ "watch.today.confirmYes": "ஆம், சரிதான்",
+ "watch.share.button": "iPhone-இலிருந்து பகிர்",
+ "watch.handoff.title": "iPhone-இல் Factum-ஐத் திற",
+ "watch.handoff.share": "அங்கிருந்து உங்கள் நாளைப் பகிருங்கள்.",
+ "watch.connect.headline": "அருமையான ஒன்றைச் செய்தீர்கள். பாருங்கள்.",
+ "watch.connect.highlight": "பாருங்கள்.",
+ "watch.connect.button": "Apple Health-ஐ இணை",
+ "watch.connect.notNow": "இப்போது வேண்டாம்",
+ "watch.connect.failed": "Health-ஐ அணுக முடியவில்லை. மீண்டும் முயல்க.",
+ "watch.go.title": "அடுத்த சாதனைக்கு ஓடுங்கள்.",
+ "watch.go.run": "ஓட்டம் தொடங்கு",
+ "watch.go.walk": "நடை தொடங்கு",
+ "watch.go.spoken": "குரல் அறிவிப்பு",
+ "watch.go.proCaption": "Factum Pro-வில் உள்ளது",
+ "watch.pro.title": "Factum Pro",
+ "watch.pro.body": "மணிக்கட்டிலிருந்து ஓட Factum Pro தேவை. iPhone-இல் Factum-இல் சந்தா சேருங்கள்.",
+ "watch.pro.open": "iPhone-இல் திற",
+ "watch.pro.restore": "வாங்கியதை மீட்டமை",
+ "watch.pro.none": "சந்தா எதுவும் இல்லை.",
+ "watch.pro.unreachable": "App Store-ஐ அணுக முடியவில்லை.",
+ "watch.run.next": "அடுத்து: %1$@, %2$@",
+ "watch.run.to": "%@ வரை",
+ "watch.run.countdownA11y": "%2$@ வரை %1$@",
+ "watch.run.hit.run": "ஓடி முடித்தது: %@.",
+ "watch.run.hit.walk": "நடந்து முடித்தது: %@.",
+ "watch.run.hit.wheelchair": "கடந்து முடித்தது: %@.",
+ "watch.run.paused": "இடைநிறுத்தம்",
+ "watch.run.pause": "இடைநிறுத்து",
+ "watch.run.resume": "தொடர்",
+ "watch.run.holdToEnd": "முடிக்க அழுத்து",
+ "watch.run.end": "ஓட்டம் அல்லது நடையை முடி",
+ "watch.run.saving": "சேமிக்கிறது",
+ "watch.run.paceKm": "%@ /கி.மீ",
+ "watch.run.paceMi": "%@ /மைல்",
+ "watch.run.noGPS": "GPS இல்லை. அடிகளை எண்ணுகிறது.",
+ "watch.run.precise": "துல்லிய இருப்பிடம் அணைப்பு.",
+ "watch.run.notRecording": "Health-இல் சேமிக்கவில்லை.",
+ "watch.summary.none.run": "ஓர் ஓட்டம்.",
+ "watch.summary.none.walk": "ஒரு நடை.",
+ "watch.summary.one.run": "ஓர் ஓட்டம். ஒரு சாதனை.",
+ "watch.summary.feats.run": {
+  "plural": {
+   "one": "ஓர் ஓட்டம். %2$@ சாதனை.",
+   "other": "ஓர் ஓட்டம். %2$@ சாதனைகள்."
+  }
+ },
+ "watch.summary.one.walk": "ஒரு நடை. ஒரு சாதனை.",
+ "watch.summary.feats.walk": {
+  "plural": {
+   "one": "ஒரு நடை. %2$@ சாதனை.",
+   "other": "ஒரு நடை. %2$@ சாதனைகள்."
+  }
+ },
+ "watch.summary.stats": "%1$@, %2$@",
+ "watch.summary.done": "முடிந்தது",
+ "watch.complication.name": "உங்கள் நாள்",
+ "watch.complication.description": "இன்றைய தூரமும் அது எதற்குச் சமம் என்பதும்.",
+ "watch.complication.today": "இன்று %@",
+ "watch.complication.noComparison": "இன்றைய ஒப்பீட்டுக்கு Factum-ஐத் திறங்கள்.",
+ "watch.complication.open": "உங்கள் நாளைக் காண Factum-ஐத் திறங்கள்.",
+ "watch.complication.pro": "Factum Pro உங்கள் நாளை இங்கே காட்டும்."
+}

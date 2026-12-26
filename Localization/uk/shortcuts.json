@@ -1,0 +1,19 @@
+{
+ "shortcut.today": [
+  "Що в мене сьогодні у ${applicationName}",
+  "Скільки я подолав сьогодні у ${applicationName}",
+  "Скільки я подолала сьогодні у ${applicationName}"
+ ],
+ "shortcut.startRun": [
+  "Почати пробіжку в ${applicationName}",
+  "Почни пробіжку в ${applicationName}"
+ ],
+ "shortcut.showDay": [
+  "Показати мій день у ${applicationName}",
+  "Покажи мій день у ${applicationName}"
+ ],
+ "shortcut.showWeek": [
+  "Показати мій тиждень у ${applicationName}",
+  "Покажи мій тиждень у ${applicationName}"
+ ]
+}

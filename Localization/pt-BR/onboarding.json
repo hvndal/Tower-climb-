@@ -1,0 +1,9 @@
+{
+ "onboarding.welcome.headline": "Você fez algo ótimo hoje.\nVeja o quê.",
+ "onboarding.welcome.highlight": "Veja o quê.",
+ "onboarding.welcome.connect": "Conectar ao app Saúde",
+ "onboarding.welcome.notnow": "Agora não",
+ "onboarding.connect.failed": "O app Saúde não abriu. Tente de novo.",
+ "onboarding.notifications.body": "No máximo uma notificação por dia, à noite, e só se você se movimentou. Sem números na Tela Bloqueada.",
+ "onboarding.continue": "Continuar"
+}

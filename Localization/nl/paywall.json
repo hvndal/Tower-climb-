@@ -1,0 +1,69 @@
+{
+ "paywall.headline": "Grotere mijlpalen met Factum Pro.",
+ "paywall.feature.history": "Je hele verzameling, niet alleen 30 dagen",
+ "paywall.feature.feats": "Je maand in een terugblik",
+ "paywall.feature.target": "Kies de mijlpaal waar je naartoe loopt",
+ "paywall.feature.spoken": "Gesproken aftellen tijdens het lopen",
+ "paywall.feature.watch": "De volledige Apple Watch-app en complicaties",
+ "paywall.feature.widgets": "Alle widgets",
+ "paywall.feature.share": "Meer stijlen voor deelfoto’s",
+ "paywall.free": "Vandaag, Je week, live tochten en de laatste 30 dagen blijven gratis.",
+ "paywall.plan.monthly": "Maandelijks",
+ "paywall.plan.sixmonths": "6 maanden",
+ "paywall.plan.yearly": "Jaarlijks",
+ "paywall.bestvalue": "Voordeligst",
+ "paywall.price.monthly": "%@ per maand",
+ "paywall.price.sixmonths": "%@ per 6 maanden",
+ "paywall.price.yearly": "%@ per jaar",
+ "paywall.permonth": "%@ per maand",
+ "paywall.saving": "%@ minder dan per maand",
+ "paywall.trial.days": {
+  "plural": {
+   "one": "%lld dag gratis",
+   "other": "%lld dagen gratis"
+  }
+ },
+ "paywall.cta.trial": "Start gratis proefperiode",
+ "paywall.cta.subscribe": "Abonneer",
+ "paywall.terms.monthly": "%@ per maand. Wordt elke maand verlengd tot je opzegt.",
+ "paywall.terms.sixmonths": "%@ per 6 maanden. Wordt verlengd tot je opzegt.",
+ "paywall.terms.yearly": "%@ per jaar. Wordt elk jaar verlengd tot je opzegt.",
+ "paywall.terms.monthly.trial": {
+  "plural": {
+   "one": "%1$lld dag gratis, daarna %2$@ per maand. Maandelijks verlengd tot je opzegt.",
+   "other": "%1$lld dagen gratis, daarna %2$@ per maand. Maandelijks verlengd tot je opzegt."
+  }
+ },
+ "paywall.terms.sixmonths.trial": {
+  "plural": {
+   "one": "%1$lld dag gratis, daarna %2$@ per 6 maanden. Verlengd tot je opzegt.",
+   "other": "%1$lld dagen gratis, daarna %2$@ per 6 maanden. Verlengd tot je opzegt."
+  }
+ },
+ "paywall.terms.yearly.trial": {
+  "plural": {
+   "one": "%1$lld dag gratis, daarna %2$@ per jaar. Jaarlijks verlengd tot je opzegt.",
+   "other": "%1$lld dagen gratis, daarna %2$@ per jaar. Jaarlijks verlengd tot je opzegt."
+  }
+ },
+ "paywall.reminder": {
+  "plural": {
+   "one": "We herinneren je %lld dag voor het einde van de proefperiode.",
+   "other": "We herinneren je %lld dagen voor het einde van de proefperiode."
+  }
+ },
+ "paywall.payment": "Betaling via je Apple Account. Zeg minstens een dag voor verlenging op in Instellingen.",
+ "paywall.keep": "Stopt Pro, dan wordt er niets verwijderd.",
+ "paywall.restore": "Herstel aankopen",
+ "paywall.terms.link": "Gebruiksvoorwaarden",
+ "paywall.privacy.link": "Privacy",
+ "paywall.manage": "Beheer abonnement",
+ "paywall.active": "Je hebt Factum Pro.",
+ "paywall.unavailable": "De App Store reageert niet, dus er zijn geen prijzen. Probeer het opnieuw als je online bent.",
+ "paywall.retry": "Probeer opnieuw",
+ "paywall.pending": "Wacht op goedkeuring. Pro gaat vanzelf aan zodra het is goedgekeurd.",
+ "paywall.failed": "De aankoop is niet gelukt. Probeer het opnieuw.",
+ "paywall.restore.done": "Factum Pro is terug.",
+ "paywall.restore.none": "Geen abonnement om te herstellen op deze Apple Account.",
+ "paywall.restore.failed": "De App Store was niet bereikbaar. Probeer het later opnieuw."
+}

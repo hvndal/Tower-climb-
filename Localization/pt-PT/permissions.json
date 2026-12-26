@@ -1,0 +1,8 @@
+{
+ "CFBundleDisplayName": "Factum",
+ "NSHealthShareUsageDescription": "O Factum lê os teus passos, distância e lanços de escadas para mostrar o que o teu dia representa. Os teus dados de saúde ficam no teu dispositivo.",
+ "NSHealthUpdateUsageDescription": "O Factum guarda na app Saúde as tuas corridas e caminhadas, com o trajeto.",
+ "NSLocationWhenInUseUsageDescription": "O Factum usa a tua localização apenas durante uma corrida ou caminhada iniciada por ti, para medir a distância e desenhar o trajeto.",
+ "NSMotionUsageDescription": "O Factum conta os teus passos para estimar a distância quando o GPS não está disponível.",
+ "NSPhotoLibraryAddUsageDescription": "O Factum guarda uma imagem na tua fototeca quando tocas em Guardar."
+}

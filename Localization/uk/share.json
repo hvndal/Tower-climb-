@@ -1,0 +1,134 @@
+{
+ "share.action.share": "Надіслати",
+ "share.action.shareAll": "Усі картки",
+ "share.action.photo": "Моє фото",
+ "share.action.save": "Зберегти",
+ "share.action.edit": "Змінити",
+ "share.button.card": "Поділитися цією карткою",
+ "share.all.save": "Зберегти все у Фото",
+ "share.cancel": "Скасувати",
+ "share.ok": "OK",
+ "share.save.done": {
+  "plural": {
+   "one": "Збережено у Фото: %lld",
+   "few": "Збережено у Фото: %lld",
+   "many": "Збережено у Фото: %lld",
+   "other": "Збережено у Фото: %lld"
+  }
+ },
+ "share.save.denied.title": "Factum не може додавати у Фото",
+ "share.save.denied.message": "Щоб зберігати картинки, дозвольте Factum додавати фото в Параметрах.",
+ "share.save.openSettings": "Відкрити параметри",
+ "share.save.failed": "Не вдалося зберегти картинку.",
+ "share.error.render": "Не вдалося створити картинку.",
+ "share.edit.title": "Ваша картка",
+ "share.edit.format": "Формат",
+ "share.format.story": "Сторіс",
+ "share.format.post": "Допис",
+ "share.format.sticker": "Моє фото",
+ "share.edit.name": "Показати моє ім’я",
+ "share.edit.flights": "Показати поверхи",
+ "share.edit.date": "Показати дату",
+ "share.edit.mark": "Позначка Factum",
+ "share.edit.done": "Готово",
+ "share.mark.hide": "Позначку Factum показано. Торкніться двічі, щоб сховати.",
+ "share.mark.show": "Позначку Factum сховано. Торкніться двічі, щоб показати.",
+ "share.photo.title": "Моє фото",
+ "share.photo.change": "Змінити фото",
+ "share.photo.hint": "Тягніть, масштабуйте й повертайте наліпку.",
+ "share.photo.failed": "Не вдалося відкрити це фото.",
+ "share.photo.sticker": "Наліпка",
+ "share.photo.move.up": "Вгору",
+ "share.photo.move.down": "Вниз",
+ "share.photo.move.left": "Ліворуч",
+ "share.photo.move.right": "Праворуч",
+ "share.photo.turn.left": "Повернути ліворуч",
+ "share.photo.turn.right": "Повернути праворуч",
+ "share.image.example": "Приклад дня",
+ "share.image.number.today": "За мною %@ сьогодні.",
+ "share.image.number.week": "За мною %@ за тиждень.",
+ "share.image.number.month": "За мною %@ за місяць.",
+ "share.image.number.past": "За мною %@.",
+ "share.image.number.detail.foot": "Пішки",
+ "share.image.number.detail.wheelchair": "На моєму кріслі колісному",
+ "share.image.foot.today": "%@ пішки сьогодні",
+ "share.image.pushed.today": "%@ на колесах сьогодні",
+ "share.image.foot.soFar": "%@ пішки за сьогодні поки що",
+ "share.image.pushed.soFar": "%@ на колесах поки що сьогодні",
+ "share.image.foot.week": "%@ пішки за тиждень",
+ "share.image.pushed.week": "%@ на колесах за тиждень",
+ "share.image.foot.month": "%@ пішки за місяць",
+ "share.image.pushed.month": "%@ на колесах за місяць",
+ "share.image.foot.past": "%@ пішки",
+ "share.image.pushed.past": "%@ на колесах",
+ "share.image.flights.today": {
+  "plural": {
+   "one": "%lld поверх сходами сьогодні",
+   "few": "%lld поверхи сходами сьогодні",
+   "many": "%lld поверхів сходами сьогодні",
+   "other": "%lld поверху сходами сьогодні"
+  }
+ },
+ "share.image.flights.week": {
+  "plural": {
+   "one": "%lld поверх сходами за тиждень",
+   "few": "%lld поверхи сходами за тиждень",
+   "many": "%lld поверхів сходами за тиждень",
+   "other": "%lld поверху сходами за тиждень"
+  }
+ },
+ "share.image.flights.month": {
+  "plural": {
+   "one": "%lld поверх сходами за місяць",
+   "few": "%lld поверхи сходами за місяць",
+   "many": "%lld поверхів сходами за місяць",
+   "other": "%lld поверху сходами за місяць"
+  }
+ },
+ "share.image.flights.past": {
+  "plural": {
+   "one": "%lld поверх сходами",
+   "few": "%lld поверхи сходами",
+   "many": "%lld поверхів сходами",
+   "other": "%lld поверху сходами"
+  }
+ },
+ "share.image.bestDay.one": "Основний внесок: %@.",
+ "share.image.bestDay.two": "Основний внесок: %1$@ і %2$@.",
+ "share.image.bestDay.detail.foot": "%@ пішки в мій найкращий день",
+ "share.image.bestDay.detail.wheelchair": "%@ на колесах у найкращий день",
+ "share.image.about": "≈ %@",
+ "share.image.start": "старт",
+ "share.image.stat.onFoot": "пішки",
+ "share.image.stat.pushed": "на колесах",
+ "share.image.stat.bestDay": "топ-день",
+ "share.image.stat.flights": {
+  "plural": {
+   "one": "поверх",
+   "few": "поверхи",
+   "many": "поверхів",
+   "other": "поверху"
+  }
+ },
+ "share.image.stat.steps": {
+  "plural": {
+   "one": "крок",
+   "few": "кроки",
+   "many": "кроків",
+   "other": "кроку"
+  }
+ },
+ "share.image.stat.pushes": {
+  "plural": {
+   "one": "поштовх",
+   "few": "поштовхи",
+   "many": "поштовхів",
+   "other": "поштовху"
+  }
+ },
+ "share.edit.style": "Стиль",
+ "share.style.classic": "Класичний",
+ "share.style.plain": "Простий",
+ "share.style.lime": "Лайм",
+ "share.style.pro": "«Простий» і «Лайм» входять у Factum Pro."
+}

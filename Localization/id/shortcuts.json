@@ -1,0 +1,14 @@
+{
+ "shortcut.today": [
+  "Apa yang kulakukan hari ini di ${applicationName}"
+ ],
+ "shortcut.startRun": [
+  "Mulai lari di ${applicationName}"
+ ],
+ "shortcut.showDay": [
+  "Tampilkan hariku di ${applicationName}"
+ ],
+ "shortcut.showWeek": [
+  "Tampilkan mingguku di ${applicationName}"
+ ]
+}

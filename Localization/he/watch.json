@@ -1,0 +1,95 @@
+{
+ "watch.today.sofar": "היום עד כה",
+ "watch.today.example": "יום לדוגמה",
+ "watch.today.onFoot": "ברגל",
+ "watch.today.a11y": "עברתם היום %@.",
+ "watch.today.noData.title": "אין נתוני תנועה היום.",
+ "watch.today.noData.detail": "ייתכן שהגישה ל״בריאות״ כבויה, או שהשעון נשאר מאחור.",
+ "watch.today.tooLittle": "היום נרשמה רק תנועה מועטה.",
+ "watch.today.paused": "הסיכומים בהשהיה.",
+ "watch.today.confirm": "זה מספר גדול. %@, נכון?",
+ "watch.today.confirmYes": "כן, נכון",
+ "watch.share.button": "שיתוף מהאייפון",
+ "watch.handoff.title": "פתחו את Factum באייפון",
+ "watch.handoff.share": "שתפו את היום שלכם משם.",
+ "watch.connect.headline": "היום עשיתם משהו גדול. גלו מה.",
+ "watch.connect.highlight": "גלו מה.",
+ "watch.connect.button": "חיבור ל״בריאות״",
+ "watch.connect.notNow": "לא עכשיו",
+ "watch.connect.failed": "לא ניתן להגיע ל״בריאות״. נסו שוב.",
+ "watch.go.title": "רוצו להישג הבא.",
+ "watch.go.run": "התחלת ריצה",
+ "watch.go.walk": "התחלת הליכה",
+ "watch.go.spoken": "ספירה קולית",
+ "watch.go.proCaption": "כלול ב-Factum Pro",
+ "watch.pro.title": "Factum Pro",
+ "watch.pro.body": "ריצות מהשעון כלולות ב-Factum Pro. הרשמה למינוי ב-Factum באייפון.",
+ "watch.pro.open": "פתיחה באייפון",
+ "watch.pro.restore": "שחזור רכישות",
+ "watch.pro.none": "לא נמצא מינוי.",
+ "watch.pro.unreachable": "לא ניתן להגיע ל-App Store.",
+ "watch.run.next": "הבא: %1$@, %2$@",
+ "watch.run.to": "עד %@",
+ "watch.run.countdownA11y": "עוד %1$@ עד %2$@",
+ "watch.run.hit.run": "רצתם עכשיו: %@.",
+ "watch.run.hit.walk": "הלכתם עכשיו: %@.",
+ "watch.run.hit.wheelchair": "עברתם עכשיו: %@.",
+ "watch.run.paused": "בהשהיה",
+ "watch.run.pause": "השהיה",
+ "watch.run.resume": "המשך",
+ "watch.run.holdToEnd": "החזיקו לסיום",
+ "watch.run.end": "סיום ריצה או הליכה",
+ "watch.run.saving": "בשמירה",
+ "watch.run.paceKm": "%@ /ק״מ",
+ "watch.run.paceMi": "%@ /מייל",
+ "watch.run.noGPS": "אין GPS. סופרים צעדים.",
+ "watch.run.precise": "מיקום מדויק כבוי.",
+ "watch.run.notRecording": "לא נשמר ב״בריאות״.",
+ "watch.summary.none.run": "ריצה אחת.",
+ "watch.summary.none.walk": "הליכה אחת.",
+ "watch.summary.one.run": "ריצה אחת. הישג אחד.",
+ "watch.summary.one.walk": "הליכה אחת. הישג אחד.",
+ "watch.summary.stats": "%1$@, %2$@",
+ "watch.summary.done": "סיום",
+ "watch.complication.name": "היום שלכם",
+ "watch.complication.description": "המרחק של היום ולמה הוא משתווה.",
+ "watch.complication.today": "%@ היום",
+ "watch.complication.noComparison": "פתחו את Factum להשוואה של היום.",
+ "watch.complication.open": "פתחו את Factum לראות את היום.",
+ "watch.complication.pro": "Factum Pro מציג כאן את היום.",
+ "watch.today.steps": {
+  "plural": {
+   "one": "צעד אחד",
+   "two": "שני צעדים",
+   "other": "%lld צעדים"
+  }
+ },
+ "watch.today.pushes": {
+  "plural": {
+   "one": "דחיפה אחת",
+   "two": "שתי דחיפות",
+   "other": "%lld דחיפות"
+  }
+ },
+ "watch.today.flights": {
+  "plural": {
+   "one": "קומה אחת",
+   "two": "שתי קומות",
+   "other": "%lld קומות"
+  }
+ },
+ "watch.summary.feats.run": {
+  "plural": {
+   "one": "ריצה אחת. %2$@ הישגים.",
+   "two": "ריצה אחת. %2$@ הישגים.",
+   "other": "ריצה אחת. %2$@ הישגים."
+  }
+ },
+ "watch.summary.feats.walk": {
+  "plural": {
+   "one": "הליכה אחת. %2$@ הישגים.",
+   "two": "הליכה אחת. %2$@ הישגים.",
+   "other": "הליכה אחת. %2$@ הישגים."
+  }
+ }
+}

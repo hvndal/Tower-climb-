@@ -1,0 +1,20 @@
+{
+  "collection.empty": "మీ ఘనతలు ఇక్కడ చేరుతాయి.",
+  "collection.filter": "ఫిల్టర్",
+  "collection.filter.all": "అన్నీ",
+  "collection.settings": "సెట్టింగ్‌లు",
+  "collection.kind.transport": "రవాణా",
+  "collection.kind.food": "ఆహారం",
+  "collection.kind.science": "సైన్స్",
+  "collection.kind.deep": "లోతైన సముద్రం",
+  "collection.kind.odd": "వింతలు",
+  "collection.date.week": "%@ వారం",
+  "collection.date.run": "ఒక పరుగులో, %@",
+  "collection.older.note": "పాతవి మీ iPhoneలోనే ఉంటాయి. Factum Pro అన్నింటినీ చూపిస్తుంది.",
+  "collection.older.button": "Factum Pro చూడండి",
+  "collection.truth.recorded": "నమోదైన వాస్తవం",
+  "collection.truth.disputed": "వివాదాస్పదం: భిన్నాభిప్రాయాలు",
+  "collection.truth.legend": "ఐతిహ్యం",
+  "collection.detail.source": "మూలం: %@",
+  "collection.detail.run": "%@ దూరపు పరుగులో దాటారు."
+}

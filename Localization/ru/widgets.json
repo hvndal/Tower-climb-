@@ -1,0 +1,25 @@
+{
+ "widget.today.name": "Сегодня",
+ "widget.today.description": "Во что складывается ваш день.",
+ "widget.today.empty": "Откройте Factum, чтобы увидеть день.",
+ "widget.today.empty.short": "Откройте Factum",
+ "widget.today.distance": "%@ сегодня",
+ "widget.today.under": "сегодня",
+ "widget.today.ready": "Ваш день готов.",
+ "widget.example": "Пример дня",
+ "widget.locked": "Этот виджет входит в Factum Pro.",
+ "widget.locked.short": "Factum Pro",
+ "widget.live.run": "Пробежка",
+ "widget.live.walk": "Прогулка",
+ "widget.live.paused": "Пауза",
+ "widget.live.togo": "%2$@ через %1$@",
+ "widget.live.next": "Дальше: %1$@, %2$@",
+ "widget.live.passed": {
+  "plural": {
+   "one": "Пройден %lld рубеж",
+   "few": "Пройдено %lld рубежа",
+   "many": "Пройдено %lld рубежей",
+   "other": "Пройдено %lld рубежа"
+  }
+ }
+}

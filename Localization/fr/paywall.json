@@ -1,0 +1,69 @@
+{
+ "paywall.headline": "Vois plus grand avec Factum Pro.",
+ "paywall.feature.history": "Toute ta Collection, pas juste 30 jours",
+ "paywall.feature.feats": "Le récap de ton mois",
+ "paywall.feature.target": "Choisis l’exploit vers lequel courir",
+ "paywall.feature.spoken": "Le décompte vocal pendant ta course",
+ "paywall.feature.watch": "L’app Apple Watch complète et ses complications",
+ "paywall.feature.widgets": "Tous les widgets",
+ "paywall.feature.share": "Plus de styles d’images à partager",
+ "paywall.free": "Aujourd’hui, Ta semaine, les courses en direct et les 30 derniers jours restent gratuits.",
+ "paywall.plan.monthly": "Mensuel",
+ "paywall.plan.sixmonths": "6 mois",
+ "paywall.plan.yearly": "Annuel",
+ "paywall.bestvalue": "Meilleur prix",
+ "paywall.price.monthly": "%@ par mois",
+ "paywall.price.sixmonths": "%@ tous les 6 mois",
+ "paywall.price.yearly": "%@ par an",
+ "paywall.permonth": "%@ par mois",
+ "paywall.saving": "%@ de moins qu’en mensuel",
+ "paywall.cta.trial": "Essayer gratuitement",
+ "paywall.cta.subscribe": "S’abonner",
+ "paywall.terms.monthly": "%@ par mois. Renouvelé chaque mois jusqu’à résiliation.",
+ "paywall.terms.sixmonths": "%@ tous les 6 mois. Renouvelé jusqu’à résiliation.",
+ "paywall.terms.yearly": "%@ par an. Renouvelé chaque année jusqu’à résiliation.",
+ "paywall.payment": "Payé via ton compte Apple. Résilie dans Réglages au moins un jour avant le renouvellement.",
+ "paywall.keep": "Si Pro s’arrête, rien n’est supprimé.",
+ "paywall.restore": "Restaurer les achats",
+ "paywall.terms.link": "Conditions",
+ "paywall.privacy.link": "Confidentialité",
+ "paywall.manage": "Gérer l’abonnement",
+ "paywall.active": "Tu as Factum Pro.",
+ "paywall.trial.days": {
+  "plural": {
+   "one": "%lld jour offert",
+   "other": "%lld jours offerts"
+  }
+ },
+ "paywall.terms.monthly.trial": {
+  "plural": {
+   "one": "%1$lld jour offert, puis %2$@ par mois. Renouvelé chaque mois jusqu’à résiliation.",
+   "other": "%1$lld jours offerts, puis %2$@ par mois. Renouvelé chaque mois jusqu’à résiliation."
+  }
+ },
+ "paywall.terms.sixmonths.trial": {
+  "plural": {
+   "one": "%1$lld jour offert, puis %2$@ tous les 6 mois. Renouvelé jusqu’à résiliation.",
+   "other": "%1$lld jours offerts, puis %2$@ tous les 6 mois. Renouvelé jusqu’à résiliation."
+  }
+ },
+ "paywall.terms.yearly.trial": {
+  "plural": {
+   "one": "%1$lld jour offert, puis %2$@ par an. Renouvelé chaque année jusqu’à résiliation.",
+   "other": "%1$lld jours offerts, puis %2$@ par an. Renouvelé chaque année jusqu’à résiliation."
+  }
+ },
+ "paywall.reminder": {
+  "plural": {
+   "one": "Nous te prévenons %lld jour avant la fin de l’essai.",
+   "other": "Nous te prévenons %lld jours avant la fin de l’essai."
+  }
+ },
+ "paywall.unavailable": "L’App Store ne répond pas, donc pas de prix à afficher. Réessaie une fois en ligne.",
+ "paywall.retry": "Réessayer",
+ "paywall.pending": "En attente d’approbation. Pro s’activera automatiquement une fois l’achat approuvé.",
+ "paywall.failed": "L’achat n’a pas abouti. Réessaie.",
+ "paywall.restore.done": "Factum Pro est de retour.",
+ "paywall.restore.none": "Aucun abonnement à restaurer sur ce compte Apple.",
+ "paywall.restore.failed": "L’App Store est injoignable. Réessaie plus tard."
+}

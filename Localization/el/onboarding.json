@@ -1,0 +1,9 @@
+{
+ "onboarding.welcome.headline": "Έκανες κάτι σπουδαίο σήμερα.\nΔες τι.",
+ "onboarding.welcome.highlight": "Δες τι.",
+ "onboarding.welcome.connect": "Σύνδεση Apple Health",
+ "onboarding.welcome.notnow": "Όχι τώρα",
+ "onboarding.connect.failed": "Το Apple Health δεν άνοιξε. Δοκίμασε ξανά.",
+ "onboarding.notifications.body": "Το πολύ μία ειδοποίηση τη μέρα, το βράδυ, και μόνο αν έχεις κινηθεί. Χωρίς αριθμούς στην οθόνη κλειδώματος.",
+ "onboarding.continue": "Συνέχεια"
+}

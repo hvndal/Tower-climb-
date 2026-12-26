@@ -1,0 +1,20 @@
+{
+ "collection.empty": "Hier verzamel je je mijlpalen.",
+ "collection.filter": "Filter",
+ "collection.filter.all": "Alles",
+ "collection.settings": "Instellingen",
+ "collection.kind.transport": "Vervoer",
+ "collection.kind.food": "Eten",
+ "collection.kind.science": "Wetenschap",
+ "collection.kind.deep": "Diepzee",
+ "collection.kind.odd": "Rariteiten",
+ "collection.date.week": "Week van %@",
+ "collection.date.run": "Onderweg, %@",
+ "collection.older.note": "Oudere staan nog op je iPhone. Met Factum Pro zie je ze allemaal.",
+ "collection.older.button": "Bekijk Factum Pro",
+ "collection.truth.recorded": "Vastgelegd feit",
+ "collection.truth.disputed": "Omstreden: bronnen verschillen",
+ "collection.truth.legend": "Legende",
+ "collection.detail.source": "Bron: %@",
+ "collection.detail.run": "Gepasseerd tijdens een tocht van %@."
+}

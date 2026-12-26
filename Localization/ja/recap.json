@@ -1,0 +1,233 @@
+{
+  "recap.a11y.close": "閉じる",
+  "recap.a11y.next": "次のカード",
+  "recap.a11y.previous": "前のカード",
+  "recap.a11y.position": "カード %1$lld/%2$lld",
+  "recap.bridge.1": "くらべてみると",
+  "recap.bridge.2": "こう考えると",
+  "recap.bridge.3": "言いかえると",
+  "recap.bridge.4": "スケール感でいうと",
+  "recap.bridge.5": "別の言い方をすれば",
+  "recap.bridge.6": "並べてみると",
+  "recap.header.hours": "コロッセオで見る1日",
+  "recap.header.twist": "さらに",
+  "recap.header.best": "日ごとの記録",
+  "recap.header.climb": "まっすぐ上へ",
+  "recap.header.type": "あなたのタイプ",
+  "recap.header.odd": "聞かれてないけど",
+  "recap.header.ride": "自転車で",
+  "recap.header.swim": "水の中で",
+  "recap.opener.day.today.named.1": "%1$@さん、\n今日は%2$@移動しました。",
+  "recap.opener.day.today.named.2": "%1$@さん、\n今日の記録は%2$@です。",
+  "recap.opener.day.today.named.3": "%1$@さん、\n今日は合わせて%2$@でした。",
+  "recap.opener.day.today.named.4": "%1$@さんの今日の合計:\n%2$@。",
+  "recap.opener.day.today.named.5": "今日は%2$@。\n%1$@さん、まるごとあなたの記録です。",
+  "recap.opener.day.today.named.6": "%1$@さん、\n今日は%2$@進みました。",
+  "recap.opener.day.today.named.7": "%1$@さん、\n今日の道のりは%2$@でした。",
+  "recap.opener.day.today.named.8": "%2$@。\nこれが%1$@さんの1日です。",
+  "recap.opener.day.today.anon.1": "今日は\n%@移動しました。",
+  "recap.opener.day.today.anon.2": "今日の記録は\n%@です。",
+  "recap.opener.day.today.anon.3": "今日は合わせて\n%@でした。",
+  "recap.opener.day.today.anon.4": "今日の合計:\n%@。",
+  "recap.opener.day.today.anon.5": "今日は%@。\nまるごとあなたの記録です。",
+  "recap.opener.day.today.anon.6": "今日は\n%@進みました。",
+  "recap.opener.day.today.anon.7": "今日の道のりは\n%@でした。",
+  "recap.opener.day.today.anon.8": "%@。\nこれがあなたの1日です。",
+  "recap.opener.day.sofar.named.1": "%1$@さん、\n今のところ今日は%2$@移動しました。",
+  "recap.opener.day.sofar.anon.1": "今のところ今日は\n%@移動しました。",
+  "recap.opener.day.sofar.named.2": "%1$@さん、\n今日ここまで: %2$@。",
+  "recap.opener.day.sofar.anon.2": "今日ここまで:\n%@。",
+  "recap.opener.day.yesterday.named.1": "%1$@さん、\n昨日は%2$@移動しました。",
+  "recap.opener.day.yesterday.anon.1": "昨日は\n%@移動しました。",
+  "recap.opener.day.yesterday.named.2": "%1$@さん、\n昨日の記録は%2$@です。",
+  "recap.opener.day.yesterday.anon.2": "昨日の記録は\n%@です。",
+  "recap.opener.day.earlier.named.1": "%1$@さん、\n%3$@は%2$@移動しました。",
+  "recap.opener.day.earlier.anon.1": "%2$@は\n%1$@移動しました。",
+  "recap.opener.week.done.named.1": "%1$@さん、今週は%2$@でした",
+  "recap.opener.week.done.anon.1": "今週は%@でした",
+  "recap.opener.week.done.named.2": "%1$@さん、\nその週は%2$@でした。",
+  "recap.opener.week.done.anon.2": "その週は\n%@でした。",
+  "recap.opener.week.sofar.named.1": "%1$@さん、今週ここまで: %2$@",
+  "recap.opener.week.sofar.anon.1": "今週ここまで:\n%@",
+  "recap.opener.month.done.named.1": "%1$@さん、今月は%2$@でした",
+  "recap.opener.month.done.anon.1": "今月は\n%@でした",
+  "recap.opener.month.sofar.named.1": "%1$@さん、今月ここまで: %2$@",
+  "recap.opener.month.sofar.anon.1": "今月ここまで:\n%@",
+  "recap.opener.week.first": {
+    "plural": {
+      "other": "最初の%2$@日間:\n徒歩で%3$@。"
+    }
+  },
+  "recap.opener.week.first.wheels": {
+    "plural": {
+      "other": "最初の%2$@日間:\n%3$@。"
+    }
+  },
+  "recap.number.both": {
+    "plural": {
+      "other": "徒歩。%2$@歩、階段%3$@階分。"
+    }
+  },
+  "recap.number.steps": {
+    "plural": {
+      "other": "徒歩。%2$@歩。"
+    }
+  },
+  "recap.number.flights": {
+    "plural": {
+      "other": "徒歩。階段%2$@階分。"
+    }
+  },
+  "recap.number.foot": "徒歩の記録です。",
+  "recap.number.pushes": {
+    "plural": {
+      "other": "%2$@回こぎました。"
+    }
+  },
+  "recap.number.wheels": "車いすの移動距離です。",
+  "recap.number.week.both": {
+    "plural": {
+      "other": "徒歩。7日間で%2$@歩、階段%3$@階分。"
+    }
+  },
+  "recap.number.week.steps": {
+    "plural": {
+      "other": "徒歩。7日間で%2$@歩。"
+    }
+  },
+  "recap.number.week.pushes": {
+    "plural": {
+      "other": "7日間で%2$@回こぎました。"
+    }
+  },
+  "recap.laps.almost": {
+    "plural": {
+      "other": "まるまる%2$@周、次の周もかなり進みました。"
+    }
+  },
+  "recap.towards.percent": "ゴールまで%@進みました。",
+  "recap.towards.start": "出発",
+  "recap.as_of": "%@時点の数値です。",
+  "recap.mark.jets": "旅客機",
+  "recap.mark.balloons": "気象観測気球",
+  "recap.mark.space": "宇宙",
+  "recap.mark.whale": "クジラの最深潜水",
+  "recap.mark.ocean": "海の平均水深",
+  "recap.climb.about_height": "約%@",
+  "recap.hour.headline": "%@に、いちばん活発でした。",
+  "recap.hour.lime": "%@に",
+  "recap.hour.detail": "1時間で%@。",
+  "recap.hour.almost": {
+    "plural": {
+      "other": "1時間で%2$@。これだけで%3$@周にあと少しです。"
+    }
+  },
+  "recap.hour.times": {
+    "plural": {
+      "other": "1時間で%2$@。これだけで%3$@周です。"
+    }
+  },
+  "recap.hour.more": {
+    "plural": {
+      "other": "1時間で%2$@。これだけで%3$@周以上です。"
+    }
+  },
+  "recap.climb.detail": {
+    "plural": {
+      "other": "階段%2$@階分、約%3$@。"
+    }
+  },
+  "recap.climb.topped.golden_gate_tower_height": "ゴールデンゲートを超えました。",
+  "recap.climb.topped.golden_gate_tower_height.lime": "超えました。",
+  "recap.climb.topped.golden_gate_tower_height.detail": {
+    "plural": {
+      "other": "%2$@階分、約%3$@。橋の主塔は%4$@です。"
+    }
+  },
+  "recap.climb.topped.tokyo_tower_height": "東京タワーを超えました。",
+  "recap.climb.topped.tokyo_tower_height.lime": "超えました。",
+  "recap.climb.topped.tokyo_tower_height.detail": {
+    "plural": {
+      "other": "%2$@階分、約%3$@。タワーの高さは%4$@です。"
+    }
+  },
+  "recap.twist.colosseum.about": "その高さも、ほぼ同じだけ上りました。",
+  "recap.twist.colosseum.about.lime": "ほぼ同じだけ上りました。",
+  "recap.twist.colosseum.full": "その高さも、まるごと上りました。",
+  "recap.twist.colosseum.full.lime": "まるごと上りました。",
+  "recap.best.one": "%@が大活躍でした。",
+  "recap.best.two": "%1$@と%2$@が大活躍でした。",
+  "recap.best.detail": "%1$@。1週間の%2$@を1日で。",
+  "recap.best.detail.two": "それぞれ約%@です。",
+  "recap.type.lastLight.headline": "あなたは夕暮れ型です。",
+  "recap.type.lastLight.lime": "夕暮れ型です。",
+  "recap.type.lastLight.detail": "移動距離の%@は17時以降。日が暮れても、あなたは止まりません。",
+  "recap.type.firstLight.headline": "あなたは朝型です。",
+  "recap.type.firstLight.lime": "朝型です。",
+  "recap.type.firstLight.detail": "移動距離の%@は午前10時前。日が昇るころには、もう動いていました。",
+  "recap.type.lunchBreak.headline": "あなたは昼休み型です。",
+  "recap.type.lunchBreak.lime": "昼休み型です。",
+  "recap.type.lunchBreak.detail": "移動距離の%@は11時から14時の間でした。",
+  "recap.type.weekend.headline": "あなたは週末型です。",
+  "recap.type.weekend.lime": "週末型です。",
+  "recap.type.weekend.detail": "移動距離の%@は週末でした。",
+  "recap.odd.elephant": "ゾウよりたくさん歩きました。",
+  "recap.odd.elephant.lime": "よりたくさん歩きました。",
+  "recap.odd.elephant.wheels": "ゾウより遠くへ進みました。",
+  "recap.odd.elephant.wheels.lime": "より遠くへ進みました。",
+  "recap.odd.elephant.day": "%1$@上回りました。動物園のゾウは1日平均%2$@です。",
+  "recap.odd.elephant.week": "%1$@上回りました。動物園のゾウは1週間平均%2$@です。",
+  "recap.activity.ride": "自転車で%@走りました。",
+  "recap.activity.swim": "%@泳ぎました。",
+  "recap.share.moved": "%@移動しました。",
+  "recap.share.foot.today": "今日は徒歩で%@",
+  "recap.share.foot.yesterday": "昨日は徒歩で%@",
+  "recap.share.foot.day": "%2$@は徒歩で%1$@",
+  "recap.share.foot.month": "今月は徒歩で%@",
+  "recap.share.foot.past": "徒歩で%@",
+  "recap.share.wheels.today": "今日は%@",
+  "recap.share.wheels.yesterday": "昨日は%@",
+  "recap.share.wheels.day": "%2$@は%1$@",
+  "recap.share.wheels.month": "今月は%@",
+  "recap.share.wheels.past": "車いすで%@",
+  "recap.share.total.foot": "徒歩",
+  "recap.share.total.distance": "距離",
+  "recap.share.total.flights": {
+    "plural": {
+      "other": "階分"
+    }
+  },
+  "recap.share.total.pushes": {
+    "plural": {
+      "other": "回こぎ"
+    }
+  },
+  "recap.share.total.bestday": "最高の日",
+  "recap.share.mark.hide": "Factumのロゴを隠す",
+  "recap.share.mark.show": "Factumのロゴを表示",
+  "recap.name.title": "何とお呼びしましょう？",
+  "recap.name.field": "名（下の名前）",
+  "recap.name.detail": "下の名前だけで大丈夫です。お使いのデバイスにのみ保存されます。",
+  "recap.name.continue": "続ける",
+  "recap.name.skip": "スキップ",
+  "recap.confirm.title": "大きな数字です。%@で合っていますか？",
+  "recap.confirm.yes": "はい、合っています",
+  "recap.confirm.no": "違います",
+  "recap.updated": "更新あり",
+  "recap.lime.colosseum_lap": "コロッセオ",
+  "recap.lime.colosseum_height": "コロッセオ",
+  "recap.lime.golden_gate_length": "ゴールデン・ゲート・ブリッジ",
+  "recap.lime.golden_gate_tower_height": "ゴールデン・ゲート・ブリッジ",
+  "recap.lime.tokyo_tower_height": "東京タワー",
+  "recap.lime.marathon": "マラソン",
+  "recap.lime.zoo_elephant_day": "動物園のゾウ",
+  "recap.lime.zoo_elephant_week": "動物園のゾウ",
+  "recap.lime.jp_yamanote_loop": "山手線",
+  "recap.lime.han_river_swim": "漢江",
+  "recap.lime.garden_snail_day": "大遠出",
+  "recap.lime.space_karman_line": "宇宙",
+  "recap.lime.jet_cruise_altitude": "旅客機",
+  "recap.lime.deepest_whale_dive": "クジラ",
+  "recap.lime.average_ocean_depth": "平均的な",
+  "recap.lime.challenger_deep": "いちばん深い地点"
+}

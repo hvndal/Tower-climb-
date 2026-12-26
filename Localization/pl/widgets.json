@@ -1,0 +1,25 @@
+{
+ "widget.today.name": "Dziś",
+ "widget.today.description": "Na co składa się twój dzień.",
+ "widget.today.empty": "Otwórz Factum i zobacz swój dzień.",
+ "widget.today.empty.short": "Otwórz Factum",
+ "widget.today.distance": "%@ dziś",
+ "widget.today.under": "dziś",
+ "widget.today.ready": "Twój dzień jest gotowy.",
+ "widget.example": "Przykładowy dzień",
+ "widget.locked": "Ten widżet jest częścią Factum Pro.",
+ "widget.locked.short": "Factum Pro",
+ "widget.live.run": "Bieg",
+ "widget.live.walk": "Spacer",
+ "widget.live.paused": "Pauza",
+ "widget.live.togo": "%1$@ do celu: %2$@",
+ "widget.live.next": "Dalej: %1$@, %2$@",
+ "widget.live.passed": {
+  "plural": {
+   "one": "%lld wyczyn za tobą",
+   "few": "%lld wyczyny za tobą",
+   "many": "%lld wyczynów za tobą",
+   "other": "%lld wyczynu za tobą"
+  }
+ }
+}

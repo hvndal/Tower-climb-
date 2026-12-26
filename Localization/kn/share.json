@@ -1,0 +1,118 @@
+{
+ "share.action.share": "ಹಂಚಿ",
+ "share.action.shareAll": "ಎಲ್ಲಾ ಹಂಚಿ",
+ "share.action.photo": "ನನ್ನ ಫೋಟೊ",
+ "share.action.save": "ಉಳಿಸಿ",
+ "share.action.edit": "ಬದಲಿಸಿ",
+ "share.button.card": "ಈ ಕಾರ್ಡ್ ಹಂಚಿಕೊಳ್ಳಿ",
+ "share.all.save": "ಎಲ್ಲವನ್ನೂ ಫೋಟೊಸ್‌ಗೆ ಉಳಿಸಿ",
+ "share.cancel": "ರದ್ದುಮಾಡಿ",
+ "share.ok": "ಸರಿ",
+ "share.save.done": {
+  "plural": {
+   "one": "ಫೋಟೊಸ್‌ಗೆ ಉಳಿಸಲಾಗಿದೆ",
+   "other": "ಫೋಟೊಸ್‌ಗೆ %lld ಚಿತ್ರಗಳನ್ನು ಉಳಿಸಲಾಗಿದೆ"
+  }
+ },
+ "share.save.denied.title": "ಫೋಟೊಸ್‌ಗೆ ಸೇರಿಸಲು Factum ಗೆ ಆಗದು",
+ "share.save.denied.message": "ಚಿತ್ರ ಉಳಿಸಲು, ಸೆಟ್ಟಿಂಗ್‌ಗಳಲ್ಲಿ ಫೋಟೊ ಸೇರಿಸಲು Factum ಗೆ ಅನುಮತಿಸಿ.",
+ "share.save.openSettings": "ಸೆಟ್ಟಿಂಗ್ ತೆರೆಯಿರಿ",
+ "share.save.failed": "ಚಿತ್ರವನ್ನು ಉಳಿಸಲಾಗಲಿಲ್ಲ.",
+ "share.error.render": "ಚಿತ್ರವನ್ನು ರಚಿಸಲಾಗಲಿಲ್ಲ.",
+ "share.edit.title": "ನಿಮ್ಮ ಕಾರ್ಡ್",
+ "share.edit.format": "ಸ್ವರೂಪ",
+ "share.format.story": "ಸ್ಟೋರಿ",
+ "share.format.post": "ಪೋಸ್ಟ್",
+ "share.format.sticker": "ನನ್ನ ಫೋಟೊ",
+ "share.edit.name": "ನನ್ನ ಹೆಸರು ತೋರಿಸಿ",
+ "share.edit.flights": "ಮಹಡಿಗಳನ್ನು ತೋರಿಸಿ",
+ "share.edit.date": "ದಿನಾಂಕ ತೋರಿಸಿ",
+ "share.edit.mark": "Factum ಗುರುತು",
+ "share.edit.done": "ಆಯಿತು",
+ "share.mark.hide": "Factum ಗುರುತು ಕಾಣುತ್ತಿದೆ. ಮರೆಮಾಡಲು ಎರಡು ಬಾರಿ ಟ್ಯಾಪ್ ಮಾಡಿ.",
+ "share.mark.show": "Factum ಗುರುತು ಮರೆಯಾಗಿದೆ. ತೋರಿಸಲು ಎರಡು ಬಾರಿ ಟ್ಯಾಪ್ ಮಾಡಿ.",
+ "share.photo.title": "ನನ್ನ ಫೋಟೊ",
+ "share.photo.change": "ಫೋಟೊ ಬದಲಿಸಿ",
+ "share.photo.hint": "ಸ್ಟಿಕರ್ ಎಳೆಯಿರಿ, ಪಿಂಚ್ ಮಾಡಿ, ತಿರುಗಿಸಿ.",
+ "share.photo.failed": "ಆ ಫೋಟೊ ತೆರೆಯಲಾಗಲಿಲ್ಲ.",
+ "share.photo.sticker": "ಸ್ಟಿಕರ್",
+ "share.photo.move.up": "ಮೇಲೆ ಸರಿಸಿ",
+ "share.photo.move.down": "ಕೆಳಗೆ ಸರಿಸಿ",
+ "share.photo.move.left": "ಎಡಕ್ಕೆ ಸರಿಸಿ",
+ "share.photo.move.right": "ಬಲಕ್ಕೆ ಸರಿಸಿ",
+ "share.photo.turn.left": "ಎಡಕ್ಕೆ ತಿರುಗಿಸಿ",
+ "share.photo.turn.right": "ಬಲಕ್ಕೆ ತಿರುಗಿಸಿ",
+ "share.image.example": "ಉದಾಹರಣೆ ದಿನ",
+ "share.image.number.today": "ನಾನು ಇಂದು %@ ಸಾಗಿದೆ.",
+ "share.image.number.week": "ನಾನು ಈ ವಾರ %@ ಸಾಗಿದೆ.",
+ "share.image.number.month": "ನಾನು ಈ ತಿಂಗಳು %@ ಸಾಗಿದೆ.",
+ "share.image.number.past": "ನಾನು %@ ಸಾಗಿದೆ.",
+ "share.image.number.detail.foot": "ಕಾಲ್ನಡಿಗೆಯಲ್ಲಿ",
+ "share.image.number.detail.wheelchair": "ನನ್ನ ವೀಲ್‌ಚೇರ್‌ನಲ್ಲಿ",
+ "share.image.foot.today": "ಇಂದು ಕಾಲ್ನಡಿಗೆಯಲ್ಲಿ %@",
+ "share.image.pushed.today": "ಇಂದು %@ ತಳ್ಳಿದೆ",
+ "share.image.foot.soFar": "ಇಂದು ಇದುವರೆಗೆ ಕಾಲ್ನಡಿಗೆಯಲ್ಲಿ %@",
+ "share.image.pushed.soFar": "ಇಂದು ಇದುವರೆಗೆ %@ ತಳ್ಳಿದೆ",
+ "share.image.foot.week": "ಈ ವಾರ ಕಾಲ್ನಡಿಗೆಯಲ್ಲಿ %@",
+ "share.image.pushed.week": "ಈ ವಾರ %@ ತಳ್ಳಿದೆ",
+ "share.image.foot.month": "ಈ ತಿಂಗಳು ಕಾಲ್ನಡಿಗೆಯಲ್ಲಿ %@",
+ "share.image.pushed.month": "ಈ ತಿಂಗಳು %@ ತಳ್ಳಿದೆ",
+ "share.image.foot.past": "ಕಾಲ್ನಡಿಗೆಯಲ್ಲಿ %@",
+ "share.image.pushed.past": "%@ ತಳ್ಳಿದೆ",
+ "share.image.flights.today": {
+  "plural": {
+   "one": "ಇಂದು %lld ಮಹಡಿ ಮೆಟ್ಟಿಲು",
+   "other": "ಇಂದು %lld ಮಹಡಿಗಳ ಮೆಟ್ಟಿಲು"
+  }
+ },
+ "share.image.flights.week": {
+  "plural": {
+   "one": "ಈ ವಾರ %lld ಮಹಡಿ ಮೆಟ್ಟಿಲು",
+   "other": "ಈ ವಾರ %lld ಮಹಡಿಗಳ ಮೆಟ್ಟಿಲು"
+  }
+ },
+ "share.image.flights.month": {
+  "plural": {
+   "one": "ಈ ತಿಂಗಳು %lld ಮಹಡಿ ಮೆಟ್ಟಿಲು",
+   "other": "ಈ ತಿಂಗಳು %lld ಮಹಡಿಗಳ ಮೆಟ್ಟಿಲು"
+  }
+ },
+ "share.image.flights.past": {
+  "plural": {
+   "one": "%lld ಮಹಡಿ ಮೆಟ್ಟಿಲು",
+   "other": "%lld ಮಹಡಿಗಳ ಮೆಟ್ಟಿಲು"
+  }
+ },
+ "share.image.bestDay.one": "%@ ಹೆಚ್ಚಿನ ಭಾರ ಹೊತ್ತಿತು.",
+ "share.image.bestDay.two": "%1$@ ಮತ್ತು %2$@ ಹೆಚ್ಚಿನ ಭಾರ ಹೊತ್ತವು.",
+ "share.image.bestDay.detail.foot": "ನನ್ನ ಉತ್ತಮ ದಿನ ಕಾಲ್ನಡಿಗೆಯಲ್ಲಿ %@",
+ "share.image.bestDay.detail.wheelchair": "ನನ್ನ ಉತ್ತಮ ದಿನ %@ ತಳ್ಳಿದೆ",
+ "share.image.about": "ಸುಮಾರು %@",
+ "share.image.start": "ಆರಂಭ",
+ "share.image.stat.onFoot": "ಕಾಲ್ನಡಿಗೆ",
+ "share.image.stat.pushed": "ತಳ್ಳಿದ್ದು",
+ "share.image.stat.bestDay": "ಉತ್ತಮ ದಿನ",
+ "share.image.stat.flights": {
+  "plural": {
+   "one": "ಮಹಡಿ",
+   "other": "ಮಹಡಿಗಳು"
+  }
+ },
+ "share.image.stat.steps": {
+  "plural": {
+   "one": "ಹೆಜ್ಜೆ",
+   "other": "ಹೆಜ್ಜೆಗಳು"
+  }
+ },
+ "share.image.stat.pushes": {
+  "plural": {
+   "one": "ತಳ್ಳು",
+   "other": "ತಳ್ಳುಗಳು"
+  }
+ },
+ "share.edit.style": "ಶೈಲಿ",
+ "share.style.classic": "ಕ್ಲಾಸಿಕ್",
+ "share.style.plain": "ಸರಳ",
+ "share.style.lime": "ಲೈಮ್",
+ "share.style.pro": "ಸರಳ ಮತ್ತು ಲೈಮ್ Factum Pro ಜೊತೆ ಬರುತ್ತವೆ."
+}

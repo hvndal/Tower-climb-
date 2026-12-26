@@ -1,0 +1,9 @@
+{
+ "onboarding.welcome.headline": "你今天做成了一件了不起的事。\n看看是什麼。",
+ "onboarding.welcome.highlight": "看看是什麼。",
+ "onboarding.welcome.connect": "連接 Apple 健康",
+ "onboarding.welcome.notnow": "以後再說",
+ "onboarding.connect.failed": "無法打開 Apple 健康，請重試。",
+ "onboarding.notifications.body": "每天最多一則通知，在傍晚傳送，而且僅當你活動過。鎖定螢幕上不顯示任何數字。",
+ "onboarding.continue": "繼續"
+}

@@ -1,0 +1,90 @@
+{
+ "watch.today.sofar": "Pour l’instant",
+ "watch.today.example": "Exemple",
+ "watch.today.onFoot": "À pied",
+ "watch.today.a11y": "Tu as fait %@ aujourd’hui.",
+ "watch.today.noData.title": "Pas de données aujourd’hui.",
+ "watch.today.noData.detail": "L’accès à Santé est peut-être coupé, ou ta montre est restée à l’écart.",
+ "watch.today.tooLittle": "Seul un peu de mouvement enregistré aujourd’hui.",
+ "watch.today.paused": "Récaps en pause.",
+ "watch.today.confirm": "C’est énorme. %@, c’est bien ça?",
+ "watch.today.confirmYes": "Oui, c’est ça",
+ "watch.share.button": "Partager depuis ton iPhone",
+ "watch.handoff.title": "Ouvre Factum sur ton iPhone",
+ "watch.handoff.share": "Partage ta journée de là-bas.",
+ "watch.connect.headline": "Tu as fait fort aujourd’hui. Découvre quoi.",
+ "watch.connect.highlight": "Découvre quoi.",
+ "watch.connect.button": "Connecter Santé",
+ "watch.connect.notNow": "Plus tard",
+ "watch.connect.failed": "Santé est injoignable. Réessaie.",
+ "watch.go.title": "Cours vers le prochain exploit.",
+ "watch.go.run": "Courir",
+ "watch.go.walk": "Marcher",
+ "watch.go.spoken": "Décompte vocal",
+ "watch.go.proCaption": "Inclus dans Factum Pro",
+ "watch.pro.title": "Factum Pro",
+ "watch.pro.body": "Courir depuis le poignet est inclus dans Factum Pro. Abonne-toi dans Factum sur ton iPhone.",
+ "watch.pro.open": "Ouvrir sur iPhone",
+ "watch.pro.restore": "Restaurer les achats",
+ "watch.pro.none": "Aucun abonnement trouvé.",
+ "watch.pro.unreachable": "L’App Store est injoignable.",
+ "watch.run.next": "Ensuite : %1$@, %2$@",
+ "watch.run.to": "avant %@",
+ "watch.run.countdownA11y": "Plus que %1$@ : %2$@",
+ "watch.run.hit.run": "Tu viens de parcourir %@.",
+ "watch.run.hit.walk": "Tu viens de parcourir %@.",
+ "watch.run.hit.wheelchair": "Tu viens de parcourir %@.",
+ "watch.run.paused": "En pause",
+ "watch.run.pause": "Pause",
+ "watch.run.resume": "Reprendre",
+ "watch.run.holdToEnd": "Appui long : fin",
+ "watch.run.end": "Terminer la séance",
+ "watch.run.saving": "Enregistrement",
+ "watch.run.paceKm": "%@ /km",
+ "watch.run.paceMi": "%@ /mi",
+ "watch.run.noGPS": "Sans GPS. Calcul par tes pas.",
+ "watch.run.precise": "Position exacte désactivée.",
+ "watch.run.notRecording": "Non enregistré dans Santé.",
+ "watch.summary.none.run": "Une course.",
+ "watch.summary.none.walk": "Une marche.",
+ "watch.summary.one.run": "Une course. Un exploit.",
+ "watch.summary.one.walk": "Une marche. Un exploit.",
+ "watch.summary.stats": "%1$@, %2$@",
+ "watch.summary.done": "OK",
+ "watch.complication.name": "Ta journée",
+ "watch.complication.description": "La distance du jour et ce qu’elle représente.",
+ "watch.complication.today": "%@ auj.",
+ "watch.complication.noComparison": "Ouvre Factum pour la comparaison du jour.",
+ "watch.complication.open": "Ouvre Factum pour voir ta journée.",
+ "watch.complication.pro": "Factum Pro montre ta journée ici.",
+ "watch.today.steps": {
+  "plural": {
+   "one": "%lld pas",
+   "other": "%lld pas"
+  }
+ },
+ "watch.today.pushes": {
+  "plural": {
+   "one": "%lld poussée",
+   "other": "%lld poussées"
+  }
+ },
+ "watch.today.flights": {
+  "plural": {
+   "one": "%lld étage monté",
+   "other": "%lld étages montés"
+  }
+ },
+ "watch.summary.feats.run": {
+  "plural": {
+   "one": "Une course. %2$@ exploit.",
+   "other": "Une course. %2$@ exploits."
+  }
+ },
+ "watch.summary.feats.walk": {
+  "plural": {
+   "one": "Une marche. %2$@ exploit.",
+   "other": "Une marche. %2$@ exploits."
+  }
+ }
+}

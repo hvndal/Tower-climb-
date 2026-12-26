@@ -1,0 +1,14 @@
+{
+ "intent.today.title": "Hvad nåede jeg i dag?",
+ "intent.today.description": "Fortæller, hvor langt du har bevæget dig i dag, og hvad det svarer til.",
+ "intent.startRun.title": "Start en løbetur",
+ "intent.startRun.description": "Åbner Factum på løbeskærmen.",
+ "intent.showDay.title": "Vis min dag",
+ "intent.showDay.description": "Åbner Factum på din dag.",
+ "intent.showWeek.title": "Vis min uge",
+ "intent.showWeek.description": "Åbner Factum på din uge.",
+ "intent.today.nothing": "Der er ikke registreret noget i dag endnu.",
+ "intent.today.example": "Factum viser stadig en eksempeldag. Forbind Apple Sundhed i appen for at se din egen.",
+ "intent.today.distance": "Du har bevæget dig %@ i dag.",
+ "intent.today.sentence": "Du har bevæget dig %1$@ i dag. %2$@"
+}

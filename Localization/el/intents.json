@@ -1,0 +1,14 @@
+{
+ "intent.today.title": "Τι έκανα σήμερα;",
+ "intent.today.description": "Σου λέει πόσο κινήθηκες σήμερα και με τι ισοδυναμεί.",
+ "intent.startRun.title": "Ξεκίνα τρέξιμο",
+ "intent.startRun.description": "Ανοίγει το Factum στην οθόνη τρεξίματος.",
+ "intent.showDay.title": "Δείξε τη μέρα μου",
+ "intent.showDay.description": "Ανοίγει το Factum στη μέρα σου.",
+ "intent.showWeek.title": "Δείξε την εβδομάδα μου",
+ "intent.showWeek.description": "Ανοίγει το Factum στην εβδομάδα σου.",
+ "intent.today.nothing": "Δεν υπάρχει ακόμη κάτι καταγεγραμμένο για σήμερα.",
+ "intent.today.example": "Το Factum δείχνει ακόμη παράδειγμα. Σύνδεσε το Apple Health στην εφαρμογή για να δεις τη δική σου μέρα.",
+ "intent.today.distance": "Σήμερα κινήθηκες %@.",
+ "intent.today.sentence": "Σήμερα κινήθηκες %1$@. %2$@"
+}

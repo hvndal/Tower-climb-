@@ -1,0 +1,90 @@
+{
+ "watch.today.sofar": "Ως τώρα σήμερα",
+ "watch.today.example": "Παράδειγμα",
+ "watch.today.onFoot": "Με τα πόδια",
+ "watch.today.steps": {
+  "plural": {
+   "one": "%lld βήμα",
+   "other": "%lld βήματα"
+  }
+ },
+ "watch.today.pushes": {
+  "plural": {
+   "one": "%lld ώθηση",
+   "other": "%lld ωθήσεις"
+  }
+ },
+ "watch.today.flights": {
+  "plural": {
+   "one": "%lld όροφος",
+   "other": "%lld όροφοι"
+  }
+ },
+ "watch.today.a11y": "Σήμερα κινήθηκες %@.",
+ "watch.today.noData.title": "Χωρίς δεδομένα κίνησης σήμερα.",
+ "watch.today.noData.detail": "Ίσως η Υγεία είναι κλειστή ή το ρολόι έμεινε πίσω.",
+ "watch.today.tooLittle": "Σήμερα καταγράφηκε μόνο λίγη κίνηση.",
+ "watch.today.paused": "Ανασκοπήσεις σε παύση.",
+ "watch.today.confirm": "Μεγάλο νούμερο. Είναι σωστό το %@;",
+ "watch.today.confirmYes": "Ναι, σωστό",
+ "watch.share.button": "Κοινοποίηση από το iPhone",
+ "watch.handoff.title": "Άνοιξε το Factum στο iPhone",
+ "watch.handoff.share": "Κοινοποίησε τη μέρα σου από εκεί.",
+ "watch.connect.headline": "Έκανες κάτι σπουδαίο σήμερα. Δες τι.",
+ "watch.connect.highlight": "Δες τι.",
+ "watch.connect.button": "Σύνδεση Apple Health",
+ "watch.connect.notNow": "Όχι τώρα",
+ "watch.connect.failed": "Η Υγεία δεν ανταποκρίθηκε. Ξαναδοκίμασε.",
+ "watch.go.title": "Τρέξε ως τον επόμενο άθλο.",
+ "watch.go.run": "Τρέξιμο",
+ "watch.go.walk": "Περπάτημα",
+ "watch.go.spoken": "Φωνητική μέτρηση",
+ "watch.go.proCaption": "Περιλαμβάνεται στο Factum Pro",
+ "watch.pro.title": "Factum Pro",
+ "watch.pro.body": "Τα τρεξίματα από τον καρπό ανήκουν στο Factum Pro. Κάνε εγγραφή στο Factum στο iPhone.",
+ "watch.pro.open": "Άνοιγμα στο iPhone",
+ "watch.pro.restore": "Επαναφορά αγορών",
+ "watch.pro.none": "Δεν βρέθηκε συνδρομή.",
+ "watch.pro.unreachable": "Το App Store δεν ανταποκρίθηκε.",
+ "watch.run.next": "Επόμενο: %1$@, %2$@",
+ "watch.run.to": "ως: %@",
+ "watch.run.countdownA11y": "%1$@ ως: %2$@",
+ "watch.run.hit.run": "Μόλις έτρεξες: %@.",
+ "watch.run.hit.walk": "Μόλις περπάτησες: %@.",
+ "watch.run.hit.wheelchair": "Μόλις κάλυψες: %@.",
+ "watch.run.paused": "Σε παύση",
+ "watch.run.pause": "Παύση",
+ "watch.run.resume": "Συνέχεια",
+ "watch.run.holdToEnd": "Κράτα για τέλος",
+ "watch.run.end": "Τέλος τρεξίματος ή βόλτας",
+ "watch.run.saving": "Αποθήκευση",
+ "watch.run.paceKm": "%@ /χλμ.",
+ "watch.run.paceMi": "%@ /μίλι",
+ "watch.run.noGPS": "Χωρίς GPS. Μετράμε βήματα.",
+ "watch.run.precise": "Ακριβής τοποθεσία ανενεργή.",
+ "watch.run.notRecording": "Δεν αποθηκεύεται στην Υγεία.",
+ "watch.summary.none.run": "Ένα τρέξιμο.",
+ "watch.summary.none.walk": "Ένα περπάτημα.",
+ "watch.summary.one.run": "Ένα τρέξιμο. Ένας άθλος.",
+ "watch.summary.feats.run": {
+  "plural": {
+   "one": "Ένα τρέξιμο. %2$@ άθλος.",
+   "other": "Ένα τρέξιμο. %2$@ άθλοι."
+  }
+ },
+ "watch.summary.one.walk": "Ένα περπάτημα. Ένας άθλος.",
+ "watch.summary.feats.walk": {
+  "plural": {
+   "one": "Ένα περπάτημα. %2$@ άθλος.",
+   "other": "Ένα περπάτημα. %2$@ άθλοι."
+  }
+ },
+ "watch.summary.stats": "%1$@, %2$@",
+ "watch.summary.done": "Τέλος",
+ "watch.complication.name": "Η μέρα σου",
+ "watch.complication.description": "Η σημερινή απόσταση και με τι ισοδυναμεί.",
+ "watch.complication.today": "%@ σήμερα",
+ "watch.complication.noComparison": "Άνοιξε το Factum για τη σύγκριση.",
+ "watch.complication.open": "Άνοιξε το Factum και δες τη μέρα σου.",
+ "watch.complication.pro": "Το Factum Pro δείχνει εδώ τη μέρα σου."
+}

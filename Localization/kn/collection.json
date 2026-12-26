@@ -1,0 +1,20 @@
+{
+ "collection.empty": "ನಿಮ್ಮ ಸಾಧನೆಗಳು ಇಲ್ಲಿ ಸೇರುತ್ತವೆ.",
+ "collection.filter": "ಫಿಲ್ಟರ್",
+ "collection.filter.all": "ಎಲ್ಲಾ",
+ "collection.settings": "ಸೆಟ್ಟಿಂಗ್‌ಗಳು",
+ "collection.kind.transport": "ಸಾರಿಗೆ",
+ "collection.kind.food": "ಆಹಾರ",
+ "collection.kind.science": "ವಿಜ್ಞಾನ",
+ "collection.kind.deep": "ಆಳಸಮುದ್ರ",
+ "collection.kind.odd": "ವಿಚಿತ್ರಗಳು",
+ "collection.date.week": "%@ ರ ವಾರ",
+ "collection.date.run": "ಓಟದಲ್ಲಿ, %@",
+ "collection.older.note": "ಹಳೆಯವು ನಿಮ್ಮ iPhone ನಲ್ಲೇ ಇವೆ. Factum Pro ಅವೆಲ್ಲವನ್ನೂ ತೋರಿಸುತ್ತದೆ.",
+ "collection.older.button": "Factum Pro ನೋಡಿ",
+ "collection.truth.recorded": "ದಾಖಲಾದ ಸಂಗತಿ",
+ "collection.truth.disputed": "ವಿವಾದಿತ: ಮೂಲಗಳಲ್ಲಿ ಭಿನ್ನತೆ",
+ "collection.truth.legend": "ದಂತಕಥೆ",
+ "collection.detail.source": "ಮೂಲ: %@",
+ "collection.detail.run": "%@ ಓಟದಲ್ಲಿ ದಾಟಿದ್ದು."
+}

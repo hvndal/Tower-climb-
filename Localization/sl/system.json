@@ -1,0 +1,20 @@
+{
+ "notify.day.0": "Tvoj dan je tu. Tega ne uganeš.",
+ "notify.day.1": "Današnji dan se je v nekaj seštel. Poglej, v kaj.",
+ "notify.day.2": "Tvoj dan ima primerjavo. Verjetno ne tiste, ki jo pričakuješ.",
+ "notify.day.3": "Tvoj dan smo postavili ob bok svetu. Poglej.",
+ "notify.day.4": "Tvoj dan je pripravljen in odgovor je nenavaden.",
+ "notify.day.5": "Danes velja novo merilo. Poglej, katero.",
+ "notify.day.6": "V Tvojem dnevu čaka nekaj neverjetnega.",
+ "notify.day.7": "Tvoj dan je izmerjen. Enota te morda preseneti.",
+ "notify.week.0": "Tvoj teden je tu. Tega ne uganeš.",
+ "notify.week.1": "Dnevi se seštevajo. Poglej, kaj je nastalo.",
+ "notify.week.2": "Tvoj teden smo primerjali z nečim nepričakovanim.",
+ "notify.week.3": "Tvoj teden je pripravljen in ima posebno velikost.",
+ "notify.week.4": "Cel teden, eno nenavadno merilo. Poglej.",
+ "notify.week.5": "Sešteli smo tvoj teden. Izid je vreden pogleda.",
+ "notify.week.6": "Tvoj teden ima čisto svojo primerjavo. Precej nenavadno.",
+ "notify.week.7": "V Tvojem tednu čaka nekaj neverjetnega.",
+ "notify.trial.body": "Brezplačni preizkus Factum Pro se izteče čez dva dni. Obnovi se, če ga ne prekličeš.",
+ "system.spoken.countdown": "Sledi: %2$@. Še %1$@."
+}

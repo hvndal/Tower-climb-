@@ -1,0 +1,8 @@
+{
+  "CFBundleDisplayName": "Factum",
+  "NSHealthShareUsageDescription": "Factum читає ваші кроки, відстань і пройдені поверхи, щоб показати, що набралося за день. Дані «Здоров’я» залишаються на пристрої.",
+  "NSHealthUpdateUsageDescription": "Factum зберігає ваші пробіжки й прогулянки разом із маршрутом у «Здоров’я».",
+  "NSLocationWhenInUseUsageDescription": "Factum використовує геопозицію лише під час розпочатого вами бігу чи ходьби, щоб міряти відстань і малювати маршрут.",
+  "NSMotionUsageDescription": "Factum рахує ваші кроки, щоб оцінити відстань, коли GPS недоступний.",
+  "NSPhotoLibraryAddUsageDescription": "Factum зберігає картинку у вашу медіатеку, коли ви торкаєтеся «Зберегти»."
+}

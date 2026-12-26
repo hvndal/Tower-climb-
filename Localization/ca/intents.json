@@ -1,0 +1,14 @@
+{
+ "intent.today.title": "Què he fet avui?",
+ "intent.today.description": "Et diu quant t'has mogut avui i a què equival.",
+ "intent.startRun.title": "Començar una cursa",
+ "intent.startRun.description": "Obre Factum a la pantalla de cursa.",
+ "intent.showDay.title": "Mostra el meu dia",
+ "intent.showDay.description": "Obre Factum al teu dia.",
+ "intent.showWeek.title": "Mostra la meva setmana",
+ "intent.showWeek.description": "Obre Factum a la teva setmana.",
+ "intent.today.nothing": "Avui encara no hi ha res registrat.",
+ "intent.today.example": "Factum encara mostra un dia d'exemple. Connecta Salut d'Apple a l'app per veure el teu.",
+ "intent.today.distance": "Avui t'has mogut %@.",
+ "intent.today.sentence": "Avui t'has mogut %1$@. %2$@"
+}

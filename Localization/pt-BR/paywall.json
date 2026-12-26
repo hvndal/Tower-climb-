@@ -1,0 +1,74 @@
+{
+ "paywall.headline": "Feitos maiores com o Factum Pro.",
+ "paywall.feature.history": "Sua Coleção inteira, não só 30 dias",
+ "paywall.feature.feats": "Seu mês em resumo",
+ "paywall.feature.target": "Escolha o feito que você quer alcançar",
+ "paywall.feature.spoken": "Contagem falada enquanto você corre",
+ "paywall.feature.watch": "App completo do Apple Watch e complicações",
+ "paywall.feature.widgets": "Todos os widgets",
+ "paywall.feature.share": "Mais estilos de imagens para compartilhar",
+ "paywall.free": "Hoje, Sua semana, treinos ao vivo e os últimos 30 dias continuam grátis.",
+ "paywall.plan.monthly": "Mensal",
+ "paywall.plan.sixmonths": "6 meses",
+ "paywall.plan.yearly": "Anual",
+ "paywall.bestvalue": "Melhor opção",
+ "paywall.price.monthly": "%@ por mês",
+ "paywall.price.sixmonths": "%@ a cada 6 meses",
+ "paywall.price.yearly": "%@ por ano",
+ "paywall.permonth": "%@ por mês",
+ "paywall.saving": "%@ a menos que o mensal",
+ "paywall.trial.days": {
+  "plural": {
+   "one": "%lld dia grátis",
+   "many": "%lld dias grátis",
+   "other": "%lld dias grátis"
+  }
+ },
+ "paywall.cta.trial": "Começar teste grátis",
+ "paywall.cta.subscribe": "Assinar",
+ "paywall.terms.monthly": "%@ por mês. Renova todo mês até você cancelar.",
+ "paywall.terms.sixmonths": "%@ a cada 6 meses. Renova até você cancelar.",
+ "paywall.terms.yearly": "%@ por ano. Renova todo ano até você cancelar.",
+ "paywall.terms.monthly.trial": {
+  "plural": {
+   "one": "%1$lld dia grátis, depois %2$@ por mês. Renova todo mês até você cancelar.",
+   "many": "%1$lld dias grátis, depois %2$@ por mês. Renova todo mês até você cancelar.",
+   "other": "%1$lld dias grátis, depois %2$@ por mês. Renova todo mês até você cancelar."
+  }
+ },
+ "paywall.terms.sixmonths.trial": {
+  "plural": {
+   "one": "%1$lld dia grátis, depois %2$@ a cada 6 meses. Renova até você cancelar.",
+   "many": "%1$lld dias grátis, depois %2$@ a cada 6 meses. Renova até você cancelar.",
+   "other": "%1$lld dias grátis, depois %2$@ a cada 6 meses. Renova até você cancelar."
+  }
+ },
+ "paywall.terms.yearly.trial": {
+  "plural": {
+   "one": "%1$lld dia grátis, depois %2$@ por ano. Renova todo ano até você cancelar.",
+   "many": "%1$lld dias grátis, depois %2$@ por ano. Renova todo ano até você cancelar.",
+   "other": "%1$lld dias grátis, depois %2$@ por ano. Renova todo ano até você cancelar."
+  }
+ },
+ "paywall.reminder": {
+  "plural": {
+   "one": "Avisamos %lld dia antes do fim do teste.",
+   "many": "Avisamos %lld dias antes do fim do teste.",
+   "other": "Avisamos %lld dias antes do fim do teste."
+  }
+ },
+ "paywall.payment": "Cobrança na sua Conta Apple. Cancele em Ajustes pelo menos um dia antes da renovação.",
+ "paywall.keep": "Se o Pro acabar, nada é apagado.",
+ "paywall.restore": "Restaurar compras",
+ "paywall.terms.link": "Termos de uso",
+ "paywall.privacy.link": "Privacidade",
+ "paywall.manage": "Gerenciar assinatura",
+ "paywall.active": "Você tem o Factum Pro.",
+ "paywall.unavailable": "A App Store não está respondendo, então não há preços para mostrar. Tente de novo quando estiver online.",
+ "paywall.retry": "Tentar de novo",
+ "paywall.pending": "Aguardando aprovação. O Pro é ativado sozinho assim que for aprovado.",
+ "paywall.failed": "A compra não foi concluída. Tente de novo.",
+ "paywall.restore.done": "O Factum Pro está de volta.",
+ "paywall.restore.none": "Nenhuma assinatura para restaurar nesta Conta Apple.",
+ "paywall.restore.failed": "Não foi possível acessar a App Store. Tente mais tarde."
+}

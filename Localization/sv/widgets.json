@@ -1,0 +1,23 @@
+{
+ "widget.today.name": "I dag",
+ "widget.today.description": "Vad din dag motsvarar.",
+ "widget.today.empty": "Öppna Factum och se din dag.",
+ "widget.today.empty.short": "Öppna Factum",
+ "widget.today.distance": "%@ i dag",
+ "widget.today.under": "i dag",
+ "widget.today.ready": "Din dag är redo.",
+ "widget.example": "Exempeldag",
+ "widget.locked": "Den här widgeten ingår i Factum Pro.",
+ "widget.locked.short": "Factum Pro",
+ "widget.live.run": "Löpning",
+ "widget.live.walk": "Promenad",
+ "widget.live.paused": "Pausad",
+ "widget.live.togo": "%1$@ till %2$@",
+ "widget.live.next": "Nästa: %1$@, %2$@",
+ "widget.live.passed": {
+  "plural": {
+   "one": "%lld bragd passerad",
+   "other": "%lld bragder passerade"
+  }
+ }
+}

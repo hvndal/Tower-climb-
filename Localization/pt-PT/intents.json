@@ -1,0 +1,14 @@
+{
+ "intent.today.title": "O que fiz hoje?",
+ "intent.today.description": "Diz quanto percorreste hoje e o que isso representa.",
+ "intent.startRun.title": "Iniciar uma corrida",
+ "intent.startRun.description": "Abre o Factum no ecrã de corrida.",
+ "intent.showDay.title": "Mostrar o meu dia",
+ "intent.showDay.description": "Abre o Factum no teu dia.",
+ "intent.showWeek.title": "Mostrar a minha semana",
+ "intent.showWeek.description": "Abre o Factum na tua semana.",
+ "intent.today.nothing": "Ainda não há nada registado para hoje.",
+ "intent.today.example": "O Factum ainda mostra um dia de exemplo. Liga a app Saúde no Factum para veres o teu.",
+ "intent.today.distance": "Já percorreste %@ hoje.",
+ "intent.today.sentence": "Já percorreste %1$@ hoje. %2$@"
+}

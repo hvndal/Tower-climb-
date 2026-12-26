@@ -1,0 +1,22 @@
+{
+ "widget.today.name": "Hôm nay",
+ "widget.today.description": "Cả ngày của bạn cộng lại thành gì.",
+ "widget.today.empty": "Mở Factum để xem ngày của bạn.",
+ "widget.today.empty.short": "Mở Factum",
+ "widget.today.distance": "%@ hôm nay",
+ "widget.today.under": "hôm nay",
+ "widget.today.ready": "Ngày của bạn đã sẵn sàng.",
+ "widget.example": "Ngày mẫu",
+ "widget.locked": "Tiện ích này đi kèm Factum Pro.",
+ "widget.locked.short": "Factum Pro",
+ "widget.live.run": "Chạy bộ",
+ "widget.live.walk": "Đi bộ",
+ "widget.live.paused": "Đã tạm dừng",
+ "widget.live.togo": "Còn %1$@ tới %2$@",
+ "widget.live.next": "Tiếp: %1$@, %2$@",
+ "widget.live.passed": {
+  "plural": {
+   "other": "Đã qua %lld cột mốc"
+  }
+ }
+}

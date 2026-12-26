@@ -1,0 +1,20 @@
+{
+ "notify.day.0": "Tvůj den je tady. Tohle neuhodneš.",
+ "notify.day.1": "Dnešek dal něco dohromady. Pojď se podívat, co.",
+ "notify.day.2": "Tvůj den má srovnání. Asi ne to, které čekáš.",
+ "notify.day.3": "Porovnali jsme tvůj den se světem. Mrkni na to.",
+ "notify.day.4": "Tvůj den je připravený a odpověď je zajímavá.",
+ "notify.day.5": "Dnešek má nové měřítko. Podívej se, jaké.",
+ "notify.day.6": "V tvém dni se skrývá něco nečekaného.",
+ "notify.day.7": "Tvůj den je změřený. Jednotka tě možná překvapí.",
+ "notify.week.0": "Tvůj týden je tady. Tohle neuhodneš.",
+ "notify.week.1": "Tvoje dny se sčítají. Pojď se podívat, co z nich je.",
+ "notify.week.2": "Tvůj týden jsme porovnali s něčím nečekaným.",
+ "notify.week.3": "Tvůj týden je připravený a má zajímavou velikost.",
+ "notify.week.4": "Celý týden, jedno nečekané měřítko. Mrkni na to.",
+ "notify.week.5": "Sečetli jsme tvůj týden. Výsledek stojí za pohled.",
+ "notify.week.6": "Tvůj týden má vlastní srovnání. A dost zvláštní.",
+ "notify.week.7": "V tvém týdnu se skrývá něco nečekaného.",
+ "notify.trial.body": "Zkušební verze Factum Pro skončí za dva dny. Pokud ji nezrušíš, obnoví se.",
+ "system.spoken.countdown": "Další: %2$@. Zbývá %1$@."
+}

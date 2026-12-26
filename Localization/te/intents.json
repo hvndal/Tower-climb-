@@ -1,0 +1,14 @@
+{
+  "intent.today.title": "ఈ రోజు నేను ఏం చేశాను?",
+  "intent.today.description": "ఈ రోజు మీరు ఎంత దూరం వెళ్లారో, అది దేనికి సమానమో చెబుతుంది.",
+  "intent.startRun.title": "పరుగు ప్రారంభించండి",
+  "intent.startRun.description": "Factumను పరుగు స్క్రీన్‌లో తెరుస్తుంది.",
+  "intent.showDay.title": "నా రోజు చూపించండి",
+  "intent.showDay.description": "Factumను మీ రోజు వద్ద తెరుస్తుంది.",
+  "intent.showWeek.title": "నా వారం చూపించండి",
+  "intent.showWeek.description": "Factumను మీ వారం వద్ద తెరుస్తుంది.",
+  "intent.today.nothing": "ఈ రోజుకు ఇంకా ఏమీ నమోదు కాలేదు.",
+  "intent.today.example": "Factum ఇంకా ఉదాహరణ రోజునే చూపిస్తోంది. మీది చూడటానికి యాప్‌లో Apple Healthను కనెక్ట్ చేయండి.",
+  "intent.today.distance": "ఈ రోజు మీరు %@ ప్రయాణించారు.",
+  "intent.today.sentence": "ఈ రోజు మీరు %1$@ ప్రయాణించారు. %2$@"
+}

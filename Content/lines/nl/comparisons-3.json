@@ -1,0 +1,1291 @@
+{
+ "naples_longest_pizza": {
+  "exact": {
+   "you": "Je hebt de mijlenlange pizza van Napels van eind tot eind afgelegd.",
+   "me": "Ik heb de mijlenlange pizza van Napels van eind tot eind afgelegd."
+  },
+  "almost": {
+   "you": "Je hebt bijna de mijlenlange pizza van Napels van eind tot eind afgelegd.",
+   "me": "Ik heb bijna de mijlenlange pizza van Napels van eind tot eind afgelegd."
+  },
+  "multiple": {
+   "you": "Je hebt de mijlenlange pizza van Napels {n} keer afgelegd.",
+   "me": "Ik heb de mijlenlange pizza van Napels {n} keer afgelegd."
+  },
+  "almost_multiple": {
+   "you": "Je hebt de mijlenlange pizza van Napels bijna {n} keer afgelegd.",
+   "me": "Ik heb de mijlenlange pizza van Napels bijna {n} keer afgelegd."
+  },
+  "more": {
+   "you": "Je hebt de mijlenlange pizza van Napels van eind tot eind afgelegd, en nog een stukje meer.",
+   "me": "Ik heb de mijlenlange pizza van Napels van eind tot eind afgelegd, en nog een stukje meer."
+  },
+  "more_multiple": {
+   "you": "Je hebt de mijlenlange pizza van Napels meer dan {n} keer afgelegd.",
+   "me": "Ik heb de mijlenlange pizza van Napels meer dan {n} keer afgelegd."
+  },
+  "detail": "250 koks maakten hem in 2016 aan de boulevard. Californië maakte er later een van 253 voet langer. Napels heeft de korst niet becommentarieerd."
+ },
+ "venetian_gondola_length": {
+  "multiple": {
+   "you": "Je hebt de lengte van {n} Venetiaanse gondels afgelegd, neus aan staart geparkeerd.",
+   "me": "Ik heb de lengte van {n} Venetiaanse gondels afgelegd, neus aan staart geparkeerd."
+  },
+  "detail": "Elke gondel bestaat uit ongeveer 280 stukken hout. Bij die van jou werd niet gezongen."
+ },
+ "stelvio_ride": {
+  "exact": {
+   "you": "Je hebt zo ver gefietst als de klim over de Stelviopas.",
+   "me": "Ik heb zo ver gefietst als de klim over de Stelviopas."
+  },
+  "almost": {
+   "you": "Je hebt bijna zo ver gefietst als de klim over de Stelviopas.",
+   "me": "Ik heb bijna zo ver gefietst als de klim over de Stelviopas."
+  },
+  "multiple": {
+   "you": "Je hebt {n} keer de lengte van de Stelvioklim gefietst.",
+   "me": "Ik heb {n} keer de lengte van de Stelvioklim gefietst."
+  },
+  "almost_multiple": {
+   "you": "Je hebt bijna {n} keer de lengte van de Stelvioklim gefietst.",
+   "me": "Ik heb bijna {n} keer de lengte van de Stelvioklim gefietst."
+  },
+  "more": {
+   "you": "Je hebt zo ver gefietst als de klim over de Stelviopas, en nog een stukje meer.",
+   "me": "Ik heb zo ver gefietst als de klim over de Stelviopas, en nog een stukje meer."
+  },
+  "more_multiple": {
+   "you": "Je hebt meer dan {n} keer de lengte van de Stelvioklim gefietst.",
+   "me": "Ik heb meer dan {n} keer de lengte van de Stelvioklim gefietst."
+  },
+  "detail": "De echte heeft 48 genummerde haarspeldbochten, voor als je de tel kwijtraakt of hoopt."
+ },
+ "santa_clara_island_swim": {
+  "exact": {
+   "you": "Je hebt ver genoeg gezwommen om het eilandje van San Sebastián te bereiken.",
+   "me": "Ik heb ver genoeg gezwommen om het eilandje van San Sebastián te bereiken."
+  },
+  "almost": {
+   "you": "Je hebt bijna ver genoeg gezwommen om het eilandje van San Sebastián te bereiken.",
+   "me": "Ik heb bijna ver genoeg gezwommen om het eilandje van San Sebastián te bereiken."
+  },
+  "multiple": {
+   "you": "Je hebt {n} keer de afstand naar het eilandje van San Sebastián gezwommen.",
+   "me": "Ik heb {n} keer de afstand naar het eilandje van San Sebastián gezwommen."
+  },
+  "almost_multiple": {
+   "you": "Je hebt bijna {n} keer de afstand naar het eilandje van San Sebastián gezwommen.",
+   "me": "Ik heb bijna {n} keer de afstand naar het eilandje van San Sebastián gezwommen."
+  },
+  "more": {
+   "you": "Je hebt ver genoeg gezwommen om het eilandje van San Sebastián te bereiken, en nog een stukje meer.",
+   "me": "Ik heb ver genoeg gezwommen om het eilandje van San Sebastián te bereiken, en nog een stukje meer."
+  },
+  "more_multiple": {
+   "you": "Je hebt meer dan {n} keer de afstand naar het eilandje van San Sebastián gezwommen.",
+   "me": "Ik heb meer dan {n} keer de afstand naar het eilandje van San Sebastián gezwommen."
+  },
+  "detail": "Het strand van het eiland is nog geen 100 voet, dus houd een plekje vrij."
+ },
+ "vizcaya_bridge_length": {
+  "exact": {
+   "you": "Je hebt de hele overspanning van de zweefbrug bij Bilbao afgelegd.",
+   "me": "Ik heb de hele overspanning van de zweefbrug bij Bilbao afgelegd."
+  },
+  "almost": {
+   "you": "Je hebt bijna de hele overspanning van de zweefbrug bij Bilbao afgelegd.",
+   "me": "Ik heb bijna de hele overspanning van de zweefbrug bij Bilbao afgelegd."
+  },
+  "multiple": {
+   "you": "Je hebt {n} keer de overspanning van de zweefbrug bij Bilbao afgelegd.",
+   "me": "Ik heb {n} keer de overspanning van de zweefbrug bij Bilbao afgelegd."
+  },
+  "almost_multiple": {
+   "you": "Je hebt bijna {n} keer de overspanning van de zweefbrug bij Bilbao afgelegd.",
+   "me": "Ik heb bijna {n} keer de overspanning van de zweefbrug bij Bilbao afgelegd."
+  },
+  "more": {
+   "you": "Je hebt de hele overspanning van de zweefbrug bij Bilbao afgelegd, en nog een stukje meer.",
+   "me": "Ik heb de hele overspanning van de zweefbrug bij Bilbao afgelegd, en nog een stukje meer."
+  },
+  "more_multiple": {
+   "you": "Je hebt meer dan {n} keer de overspanning van de zweefbrug bij Bilbao afgelegd.",
+   "me": "Ik heb meer dan {n} keer de overspanning van de zweefbrug bij Bilbao afgelegd."
+  },
+  "detail": "Sinds 1893 vervoert hij mensen in een cabine aan kabels. Een brug die ook denkt dat hij een boot is."
+ },
+ "segovia_aqueduct_height": {
+  "exact": {
+   "you": "Je hebt de hoogte van het Romeinse aquaduct van Segovia beklommen.",
+   "me": "Ik heb de hoogte van het Romeinse aquaduct van Segovia beklommen."
+  },
+  "almost": {
+   "you": "Je hebt bijna de hoogte van het Romeinse aquaduct van Segovia beklommen.",
+   "me": "Ik heb bijna de hoogte van het Romeinse aquaduct van Segovia beklommen."
+  },
+  "multiple": {
+   "you": "Je hebt {n} keer de hoogte van het Romeinse aquaduct van Segovia beklommen.",
+   "me": "Ik heb {n} keer de hoogte van het Romeinse aquaduct van Segovia beklommen."
+  },
+  "almost_multiple": {
+   "you": "Je hebt bijna {n} keer de hoogte van het Romeinse aquaduct van Segovia beklommen.",
+   "me": "Ik heb bijna {n} keer de hoogte van het Romeinse aquaduct van Segovia beklommen."
+  },
+  "more": {
+   "you": "Je hebt de hoogte van het Romeinse aquaduct van Segovia beklommen, en nog een stukje meer.",
+   "me": "Ik heb de hoogte van het Romeinse aquaduct van Segovia beklommen, en nog een stukje meer."
+  },
+  "more_multiple": {
+   "you": "Je hebt meer dan {n} keer de hoogte van het Romeinse aquaduct van Segovia beklommen.",
+   "me": "Ik heb meer dan {n} keer de hoogte van het Romeinse aquaduct van Segovia beklommen."
+  },
+  "about": {
+   "you": "Je hebt ongeveer de hoogte van het Romeinse aquaduct van Segovia beklommen.",
+   "me": "Ik heb ongeveer de hoogte van het Romeinse aquaduct van Segovia beklommen."
+  },
+  "detail": "De bogen houden zonder mortel. Bouwpakketmeubels, let op."
+ },
+ "iberian_lynx_day": {
+  "exact": {
+   "you": "Je hebt zoveel terrein afgelegd als een Iberische lynx op een gemiddelde dag.",
+   "me": "Ik heb zoveel terrein afgelegd als een Iberische lynx op een gemiddelde dag."
+  },
+  "almost": {
+   "you": "Je hebt bijna zoveel terrein afgelegd als een Iberische lynx op een gemiddelde dag.",
+   "me": "Ik heb bijna zoveel terrein afgelegd als een Iberische lynx op een gemiddelde dag."
+  },
+  "multiple": {
+   "you": "Je hebt zoveel terrein afgelegd als een Iberische lynx in {n} dagen.",
+   "me": "Ik heb zoveel terrein afgelegd als een Iberische lynx in {n} dagen."
+  },
+  "almost_multiple": {
+   "you": "Je hebt zoveel terrein afgelegd als een Iberische lynx in bijna {n} dagen.",
+   "me": "Ik heb zoveel terrein afgelegd als een Iberische lynx in bijna {n} dagen."
+  },
+  "more": {
+   "you": "Je hebt zoveel terrein afgelegd als een Iberische lynx op een gemiddelde dag, en nog een stukje meer.",
+   "me": "Ik heb zoveel terrein afgelegd als een Iberische lynx op een gemiddelde dag, en nog een stukje meer."
+  },
+  "more_multiple": {
+   "you": "Je hebt zoveel terrein afgelegd als een Iberische lynx in meer dan {n} dagen.",
+   "me": "Ik heb zoveel terrein afgelegd als een Iberische lynx in meer dan {n} dagen."
+  },
+  "detail": "De lynx doet het om konijnen te zoeken. Jij had vast andere redenen."
+ },
+ "mexico_giant_torta": {
+  "exact": {
+   "you": "Je hebt de lengte van het reuzenbroodje van Mexico-Stad afgelegd.",
+   "me": "Ik heb de lengte van het reuzenbroodje van Mexico-Stad afgelegd."
+  },
+  "almost": {
+   "you": "Je hebt bijna de lengte van het reuzenbroodje van Mexico-Stad afgelegd.",
+   "me": "Ik heb bijna de lengte van het reuzenbroodje van Mexico-Stad afgelegd."
+  },
+  "multiple": {
+   "you": "Je hebt {n} keer de lengte van het reuzenbroodje van Mexico-Stad afgelegd.",
+   "me": "Ik heb {n} keer de lengte van het reuzenbroodje van Mexico-Stad afgelegd."
+  },
+  "almost_multiple": {
+   "you": "Je hebt bijna {n} keer de lengte van het reuzenbroodje van Mexico-Stad afgelegd.",
+   "me": "Ik heb bijna {n} keer de lengte van het reuzenbroodje van Mexico-Stad afgelegd."
+  },
+  "more": {
+   "you": "Je hebt de lengte van het reuzenbroodje van Mexico-Stad afgelegd, en nog een stukje meer.",
+   "me": "Ik heb de lengte van het reuzenbroodje van Mexico-Stad afgelegd, en nog een stukje meer."
+  },
+  "more_multiple": {
+   "you": "Je hebt meer dan {n} keer de lengte van het reuzenbroodje van Mexico-Stad afgelegd.",
+   "me": "Ik heb meer dan {n} keer de lengte van het reuzenbroodje van Mexico-Stad afgelegd."
+  },
+  "detail": "328 voet en zo’n 1,7 ton, gemaakt in 2026. Er kwam vermoedelijk een servet bij kijken."
+ },
+ "cablebus_line2_length": {
+  "exact": {
+   "you": "Je hebt de lengte van een hele kabelbaanlijn door Mexico-Stad afgelegd.",
+   "me": "Ik heb de lengte van een hele kabelbaanlijn door Mexico-Stad afgelegd."
+  },
+  "almost": {
+   "you": "Je hebt bijna de lengte van een hele kabelbaanlijn door Mexico-Stad afgelegd.",
+   "me": "Ik heb bijna de lengte van een hele kabelbaanlijn door Mexico-Stad afgelegd."
+  },
+  "multiple": {
+   "you": "Je hebt {n} keer de lengte van de langste kabelbaanlijn van Mexico-Stad afgelegd.",
+   "me": "Ik heb {n} keer de lengte van de langste kabelbaanlijn van Mexico-Stad afgelegd."
+  },
+  "almost_multiple": {
+   "you": "Je hebt bijna {n} keer de lengte van de langste kabelbaanlijn van Mexico-Stad afgelegd.",
+   "me": "Ik heb bijna {n} keer de lengte van de langste kabelbaanlijn van Mexico-Stad afgelegd."
+  },
+  "more": {
+   "you": "Je hebt de lengte van een hele kabelbaanlijn door Mexico-Stad afgelegd, en nog een stukje meer.",
+   "me": "Ik heb de lengte van een hele kabelbaanlijn door Mexico-Stad afgelegd, en nog een stukje meer."
+  },
+  "more_multiple": {
+   "you": "Je hebt meer dan {n} keer de lengte van de langste kabelbaanlijn van Mexico-Stad afgelegd.",
+   "me": "Ik heb meer dan {n} keer de lengte van de langste kabelbaanlijn van Mexico-Stad afgelegd."
+  },
+  "detail": "Zeven stations en 305 cabines, allemaal boven het verkeer. Jij niet."
+ },
+ "monarch_butterfly_day": {
+  "exact": {
+   "you": "Je hebt zoveel terrein afgelegd als een trekkende monarchvlinder op een dag.",
+   "me": "Ik heb zoveel terrein afgelegd als een trekkende monarchvlinder op een dag."
+  },
+  "almost": {
+   "you": "Je hebt bijna zoveel terrein afgelegd als een trekkende monarchvlinder op een dag.",
+   "me": "Ik heb bijna zoveel terrein afgelegd als een trekkende monarchvlinder op een dag."
+  },
+  "multiple": {
+   "you": "Je hebt zoveel terrein afgelegd als een trekkende monarchvlinder in {n} dagen.",
+   "me": "Ik heb zoveel terrein afgelegd als een trekkende monarchvlinder in {n} dagen."
+  },
+  "almost_multiple": {
+   "you": "Je hebt zoveel terrein afgelegd als een trekkende monarchvlinder in bijna {n} dagen.",
+   "me": "Ik heb zoveel terrein afgelegd als een trekkende monarchvlinder in bijna {n} dagen."
+  },
+  "more": {
+   "you": "Je hebt zoveel terrein afgelegd als een trekkende monarchvlinder op een dag, en nog een stukje meer.",
+   "me": "Ik heb zoveel terrein afgelegd als een trekkende monarchvlinder op een dag, en nog een stukje meer."
+  },
+  "more_multiple": {
+   "you": "Je hebt zoveel terrein afgelegd als een trekkende monarchvlinder in meer dan {n} dagen.",
+   "me": "Ik heb zoveel terrein afgelegd als een trekkende monarchvlinder in meer dan {n} dagen."
+  },
+  "detail": "Hij haalt 50 tot 100 mijl per dag, op nectar, zonder bagage."
+ },
+ "angel_independencia_height": {
+  "exact": {
+   "you": "Je hebt de hoogte van de Onafhankelijkheidsengel in Mexico-Stad beklommen.",
+   "me": "Ik heb de hoogte van de Onafhankelijkheidsengel in Mexico-Stad beklommen."
+  },
+  "almost": {
+   "you": "Je hebt bijna de hoogte van de Onafhankelijkheidsengel in Mexico-Stad beklommen.",
+   "me": "Ik heb bijna de hoogte van de Onafhankelijkheidsengel in Mexico-Stad beklommen."
+  },
+  "multiple": {
+   "you": "Je hebt {n} keer de hoogte van de Onafhankelijkheidsengel in Mexico-Stad beklommen.",
+   "me": "Ik heb {n} keer de hoogte van de Onafhankelijkheidsengel in Mexico-Stad beklommen."
+  },
+  "almost_multiple": {
+   "you": "Je hebt bijna {n} keer de hoogte van de Onafhankelijkheidsengel in Mexico-Stad beklommen.",
+   "me": "Ik heb bijna {n} keer de hoogte van de Onafhankelijkheidsengel in Mexico-Stad beklommen."
+  },
+  "more": {
+   "you": "Je hebt de hoogte van de Onafhankelijkheidsengel in Mexico-Stad beklommen, en nog een stukje meer.",
+   "me": "Ik heb de hoogte van de Onafhankelijkheidsengel in Mexico-Stad beklommen, en nog een stukje meer."
+  },
+  "more_multiple": {
+   "you": "Je hebt meer dan {n} keer de hoogte van de Onafhankelijkheidsengel in Mexico-Stad beklommen.",
+   "me": "Ik heb meer dan {n} keer de hoogte van de Onafhankelijkheidsengel in Mexico-Stad beklommen."
+  },
+  "about": {
+   "you": "Je hebt ongeveer de hoogte van de Onafhankelijkheidsengel in Mexico-Stad beklommen.",
+   "me": "Ik heb ongeveer de hoogte van de Onafhankelijkheidsengel in Mexico-Stad beklommen."
+  },
+  "detail": "Strikt genomen is de Engel een gevleugelde Victoria. Niemand heeft het hart om het de stad te vertellen."
+ },
+ "sapucai_parade_length": {
+  "exact": {
+   "you": "Je hebt de hele lengte van de sambaparadelaan van Rio afgelegd.",
+   "me": "Ik heb de hele lengte van de sambaparadelaan van Rio afgelegd."
+  },
+  "almost": {
+   "you": "Je hebt bijna de hele lengte van de sambaparadelaan van Rio afgelegd.",
+   "me": "Ik heb bijna de hele lengte van de sambaparadelaan van Rio afgelegd."
+  },
+  "multiple": {
+   "you": "Je hebt {n} keer de hele lengte van de sambaparadelaan van Rio afgelegd.",
+   "me": "Ik heb {n} keer de hele lengte van de sambaparadelaan van Rio afgelegd."
+  },
+  "almost_multiple": {
+   "you": "Je hebt bijna {n} keer de hele lengte van de sambaparadelaan van Rio afgelegd.",
+   "me": "Ik heb bijna {n} keer de hele lengte van de sambaparadelaan van Rio afgelegd."
+  },
+  "more": {
+   "you": "Je hebt de hele lengte van de sambaparadelaan van Rio afgelegd, en nog een stukje meer.",
+   "me": "Ik heb de hele lengte van de sambaparadelaan van Rio afgelegd, en nog een stukje meer."
+  },
+  "more_multiple": {
+   "you": "Je hebt meer dan {n} keer de hele lengte van de sambaparadelaan van Rio afgelegd.",
+   "me": "Ik heb meer dan {n} keer de hele lengte van de sambaparadelaan van Rio afgelegd."
+  },
+  "detail": "Ongeveer 2.300 voet laan. Veren zijn optioneel."
+ },
+ "elevador_lacerda_height": {
+  "exact": {
+   "you": "Je hebt de hoogte van de grote openbare lift van Salvador beklommen.",
+   "me": "Ik heb de hoogte van de grote openbare lift van Salvador beklommen."
+  },
+  "almost": {
+   "you": "Je hebt bijna de hoogte van de grote openbare lift van Salvador beklommen.",
+   "me": "Ik heb bijna de hoogte van de grote openbare lift van Salvador beklommen."
+  },
+  "multiple": {
+   "you": "Je hebt {n} keer de hoogte van de grote openbare lift van Salvador beklommen.",
+   "me": "Ik heb {n} keer de hoogte van de grote openbare lift van Salvador beklommen."
+  },
+  "almost_multiple": {
+   "you": "Je hebt bijna {n} keer de hoogte van de grote openbare lift van Salvador beklommen.",
+   "me": "Ik heb bijna {n} keer de hoogte van de grote openbare lift van Salvador beklommen."
+  },
+  "more": {
+   "you": "Je hebt de hoogte van de grote openbare lift van Salvador beklommen, en nog een stukje meer.",
+   "me": "Ik heb de hoogte van de grote openbare lift van Salvador beklommen, en nog een stukje meer."
+  },
+  "more_multiple": {
+   "you": "Je hebt meer dan {n} keer de hoogte van de grote openbare lift van Salvador beklommen.",
+   "me": "Ik heb meer dan {n} keer de hoogte van de grote openbare lift van Salvador beklommen."
+  },
+  "about": {
+   "you": "Je hebt ongeveer de hoogte van de grote openbare lift van Salvador beklommen.",
+   "me": "Ik heb ongeveer de hoogte van de grote openbare lift van Salvador beklommen."
+  },
+  "detail": "De rit duurt ongeveer 30 seconden, de rij niet meegerekend."
+ },
+ "avenida_paulista_length": {
+  "exact": {
+   "you": "Je hebt de hele Avenida Paulista in São Paulo afgelegd.",
+   "me": "Ik heb de hele Avenida Paulista in São Paulo afgelegd."
+  },
+  "almost": {
+   "you": "Je hebt bijna de hele Avenida Paulista in São Paulo afgelegd.",
+   "me": "Ik heb bijna de hele Avenida Paulista in São Paulo afgelegd."
+  },
+  "multiple": {
+   "you": "Je hebt de hele Avenida Paulista in São Paulo {n} keer afgelegd.",
+   "me": "Ik heb de hele Avenida Paulista in São Paulo {n} keer afgelegd."
+  },
+  "almost_multiple": {
+   "you": "Je hebt de hele Avenida Paulista in São Paulo bijna {n} keer afgelegd.",
+   "me": "Ik heb de hele Avenida Paulista in São Paulo bijna {n} keer afgelegd."
+  },
+  "more": {
+   "you": "Je hebt de hele Avenida Paulista in São Paulo afgelegd, en nog een stukje meer.",
+   "me": "Ik heb de hele Avenida Paulista in São Paulo afgelegd, en nog een stukje meer."
+  },
+  "more_multiple": {
+   "you": "Je hebt de hele Avenida Paulista in São Paulo meer dan {n} keer afgelegd.",
+   "me": "Ik heb de hele Avenida Paulista in São Paulo meer dan {n} keer afgelegd."
+  },
+  "detail": "Geopend in 1891. Op zondag gaat hij dicht voor auto’s, wat ieders humeur goeddoet."
+ },
+ "sao_silvestre_race": {
+  "exact": {
+   "you": "Je hebt de afstand van de oudejaarsloop van São Paulo afgelegd.",
+   "me": "Ik heb de afstand van de oudejaarsloop van São Paulo afgelegd."
+  },
+  "almost": {
+   "you": "Je hebt bijna de afstand van de oudejaarsloop van São Paulo afgelegd.",
+   "me": "Ik heb bijna de afstand van de oudejaarsloop van São Paulo afgelegd."
+  },
+  "multiple": {
+   "you": "Je hebt {n} keer de afstand van de oudejaarsloop van São Paulo afgelegd.",
+   "me": "Ik heb {n} keer de afstand van de oudejaarsloop van São Paulo afgelegd."
+  },
+  "almost_multiple": {
+   "you": "Je hebt bijna {n} keer de afstand van de oudejaarsloop van São Paulo afgelegd.",
+   "me": "Ik heb bijna {n} keer de afstand van de oudejaarsloop van São Paulo afgelegd."
+  },
+  "more": {
+   "you": "Je hebt de afstand van de oudejaarsloop van São Paulo afgelegd, en nog een stukje meer.",
+   "me": "Ik heb de afstand van de oudejaarsloop van São Paulo afgelegd, en nog een stukje meer."
+  },
+  "more_multiple": {
+   "you": "Je hebt meer dan {n} keer de afstand van de oudejaarsloop van São Paulo afgelegd.",
+   "me": "Ik heb meer dan {n} keer de afstand van de oudejaarsloop van São Paulo afgelegd."
+  },
+  "detail": "Tegen het eind gaat het de Brigadeiro op, omdat iemand december te makkelijk vond."
+ },
+ "nazare_record_wave": {
+  "exact": {
+   "you": "Je hebt de hoogte van de recordgolf die bij Nazaré is gesurft beklommen.",
+   "me": "Ik heb de hoogte van de recordgolf die bij Nazaré is gesurft beklommen."
+  },
+  "almost": {
+   "you": "Je hebt bijna de hoogte van de recordgolf die bij Nazaré is gesurft beklommen.",
+   "me": "Ik heb bijna de hoogte van de recordgolf die bij Nazaré is gesurft beklommen."
+  },
+  "multiple": {
+   "you": "Je hebt {n} keer de hoogte van de recordgolf die bij Nazaré is gesurft beklommen.",
+   "me": "Ik heb {n} keer de hoogte van de recordgolf die bij Nazaré is gesurft beklommen."
+  },
+  "almost_multiple": {
+   "you": "Je hebt bijna {n} keer de hoogte van de recordgolf die bij Nazaré is gesurft beklommen.",
+   "me": "Ik heb bijna {n} keer de hoogte van de recordgolf die bij Nazaré is gesurft beklommen."
+  },
+  "more": {
+   "you": "Je hebt de hoogte van de recordgolf die bij Nazaré is gesurft beklommen, en nog een stukje meer.",
+   "me": "Ik heb de hoogte van de recordgolf die bij Nazaré is gesurft beklommen, en nog een stukje meer."
+  },
+  "more_multiple": {
+   "you": "Je hebt meer dan {n} keer de hoogte van de recordgolf die bij Nazaré is gesurft beklommen.",
+   "me": "Ik heb meer dan {n} keer de hoogte van de recordgolf die bij Nazaré is gesurft beklommen."
+  },
+  "about": {
+   "you": "Je hebt ongeveer de hoogte van de recordgolf die bij Nazaré is gesurft beklommen.",
+   "me": "Ik heb ongeveer de hoogte van de recordgolf die bij Nazaré is gesurft beklommen."
+  },
+  "detail": "Het officiële record is 86 voet, uit 2020. Trappen staan stil, dat helpt."
+ },
+ "arouca_516_bridge": {
+  "exact": {
+   "you": "Je hebt de lengte van de reusachtige hangbrug bij Arouca in Portugal afgelegd.",
+   "me": "Ik heb de lengte van de reusachtige hangbrug bij Arouca in Portugal afgelegd."
+  },
+  "almost": {
+   "you": "Je hebt bijna de lengte van de reusachtige hangbrug bij Arouca in Portugal afgelegd.",
+   "me": "Ik heb bijna de lengte van de reusachtige hangbrug bij Arouca in Portugal afgelegd."
+  },
+  "multiple": {
+   "you": "Je hebt {n} keer de lengte van de reusachtige hangbrug bij Arouca afgelegd.",
+   "me": "Ik heb {n} keer de lengte van de reusachtige hangbrug bij Arouca afgelegd."
+  },
+  "almost_multiple": {
+   "you": "Je hebt bijna {n} keer de lengte van de reusachtige hangbrug bij Arouca afgelegd.",
+   "me": "Ik heb bijna {n} keer de lengte van de reusachtige hangbrug bij Arouca afgelegd."
+  },
+  "more": {
+   "you": "Je hebt de lengte van de reusachtige hangbrug bij Arouca in Portugal afgelegd, en nog een stukje meer.",
+   "me": "Ik heb de lengte van de reusachtige hangbrug bij Arouca in Portugal afgelegd, en nog een stukje meer."
+  },
+  "more_multiple": {
+   "you": "Je hebt meer dan {n} keer de lengte van de reusachtige hangbrug bij Arouca afgelegd.",
+   "me": "Ik heb meer dan {n} keer de lengte van de reusachtige hangbrug bij Arouca afgelegd."
+  },
+  "detail": "Hij hangt 574 voet boven de rivier. Hij heet 516 omdat hij 516 meter lang is. Efficiënte mensen."
+ },
+ "transpraia_beach_train": {
+  "exact": {
+   "you": "Je hebt de hele lijn van het strandtreintje bij Lissabon afgelegd.",
+   "me": "Ik heb de hele lijn van het strandtreintje bij Lissabon afgelegd."
+  },
+  "almost": {
+   "you": "Je hebt bijna de hele lijn van het strandtreintje bij Lissabon afgelegd.",
+   "me": "Ik heb bijna de hele lijn van het strandtreintje bij Lissabon afgelegd."
+  },
+  "multiple": {
+   "you": "Je hebt de lijn van het strandtreintje bij Lissabon {n} keer afgelegd.",
+   "me": "Ik heb de lijn van het strandtreintje bij Lissabon {n} keer afgelegd."
+  },
+  "almost_multiple": {
+   "you": "Je hebt de lijn van het strandtreintje bij Lissabon bijna {n} keer afgelegd.",
+   "me": "Ik heb de lijn van het strandtreintje bij Lissabon bijna {n} keer afgelegd."
+  },
+  "more": {
+   "you": "Je hebt de hele lijn van het strandtreintje bij Lissabon afgelegd, en nog een stukje meer.",
+   "me": "Ik heb de hele lijn van het strandtreintje bij Lissabon afgelegd, en nog een stukje meer."
+  },
+  "more_multiple": {
+   "you": "Je hebt de lijn van het strandtreintje bij Lissabon meer dan {n} keer afgelegd.",
+   "me": "Ik heb de lijn van het strandtreintje bij Lissabon meer dan {n} keer afgelegd."
+  },
+  "detail": "Het vervoerde zo’n 60 jaar strandgangers en stopte in 2020. Jij hield je aan de dienstregeling."
+ },
+ "ecopista_do_dao_ride": {
+  "exact": {
+   "you": "Je hebt de hele Dão-spoorfietsroute in Portugal gefietst.",
+   "me": "Ik heb de hele Dão-spoorfietsroute in Portugal gefietst."
+  },
+  "almost": {
+   "you": "Je hebt bijna de hele Dão-spoorfietsroute in Portugal gefietst.",
+   "me": "Ik heb bijna de hele Dão-spoorfietsroute in Portugal gefietst."
+  },
+  "multiple": {
+   "you": "Je hebt {n} keer de lengte van de Dão-spoorfietsroute gefietst.",
+   "me": "Ik heb {n} keer de lengte van de Dão-spoorfietsroute gefietst."
+  },
+  "almost_multiple": {
+   "you": "Je hebt bijna {n} keer de lengte van de Dão-spoorfietsroute gefietst.",
+   "me": "Ik heb bijna {n} keer de lengte van de Dão-spoorfietsroute gefietst."
+  },
+  "more": {
+   "you": "Je hebt de hele Dão-spoorfietsroute in Portugal gefietst, en nog een stukje meer.",
+   "me": "Ik heb de hele Dão-spoorfietsroute in Portugal gefietst, en nog een stukje meer."
+  },
+  "more_multiple": {
+   "you": "Je hebt meer dan {n} keer de lengte van de Dão-spoorfietsroute gefietst.",
+   "me": "Ik heb meer dan {n} keer de lengte van de Dão-spoorfietsroute gefietst."
+  },
+  "detail": "Vroeger was het een spoorlijn. De treinen stopten; het uitzicht niet."
+ },
+ "snail_race_course": {
+  "multiple": {
+   "you": "Je hebt de lengte van het parcours van het WK slakkenracen ongeveer {n} keer afgelegd.",
+   "me": "Ik heb de lengte van het parcours van het WK slakkenracen ongeveer {n} keer afgelegd."
+  },
+  "detail": "13 inch lang. Het record is twee minuten. Je had niet eens sla nodig."
+ },
+ "papa_westray_flight": {
+  "exact": {
+   "you": "Je hebt de afstand van de kortste lijnvlucht ter wereld afgelegd.",
+   "me": "Ik heb de afstand van de kortste lijnvlucht ter wereld afgelegd."
+  },
+  "almost": {
+   "you": "Je hebt bijna de afstand van de kortste lijnvlucht ter wereld afgelegd.",
+   "me": "Ik heb bijna de afstand van de kortste lijnvlucht ter wereld afgelegd."
+  },
+  "multiple": {
+   "you": "Je hebt {n} keer de afstand van de kortste lijnvlucht ter wereld afgelegd.",
+   "me": "Ik heb {n} keer de afstand van de kortste lijnvlucht ter wereld afgelegd."
+  },
+  "almost_multiple": {
+   "you": "Je hebt bijna {n} keer de afstand van de kortste lijnvlucht ter wereld afgelegd.",
+   "me": "Ik heb bijna {n} keer de afstand van de kortste lijnvlucht ter wereld afgelegd."
+  },
+  "more": {
+   "you": "Je hebt de afstand van de kortste lijnvlucht ter wereld afgelegd, en nog een stukje meer.",
+   "me": "Ik heb de afstand van de kortste lijnvlucht ter wereld afgelegd, en nog een stukje meer."
+  },
+  "more_multiple": {
+   "you": "Je hebt meer dan {n} keer de afstand van de kortste lijnvlucht ter wereld afgelegd.",
+   "me": "Ik heb meer dan {n} keer de afstand van de kortste lijnvlucht ter wereld afgelegd."
+  },
+  "detail": "Hij huppelt tussen twee Orkney-eilanden, ongeveer de lengte van de startbaan van Edinburgh. Jij zag de grond beter."
+ },
+ "falkirk_wheel_lift": {
+  "exact": {
+   "you": "Je bent zo hoog geklommen als een kanaalboot bij het Falkirk Wheel.",
+   "me": "Ik ben zo hoog geklommen als een kanaalboot bij het Falkirk Wheel."
+  },
+  "almost": {
+   "you": "Je bent bijna zo hoog geklommen als een kanaalboot bij het Falkirk Wheel.",
+   "me": "Ik ben bijna zo hoog geklommen als een kanaalboot bij het Falkirk Wheel."
+  },
+  "multiple": {
+   "you": "Je bent {n} keer zo hoog geklommen als een kanaalboot bij het Falkirk Wheel.",
+   "me": "Ik ben {n} keer zo hoog geklommen als een kanaalboot bij het Falkirk Wheel."
+  },
+  "almost_multiple": {
+   "you": "Je bent bijna {n} keer zo hoog geklommen als een kanaalboot bij het Falkirk Wheel.",
+   "me": "Ik ben bijna {n} keer zo hoog geklommen als een kanaalboot bij het Falkirk Wheel."
+  },
+  "more": {
+   "you": "Je bent zo hoog geklommen als een kanaalboot bij het Falkirk Wheel, en nog een stukje meer.",
+   "me": "Ik ben zo hoog geklommen als een kanaalboot bij het Falkirk Wheel, en nog een stukje meer."
+  },
+  "more_multiple": {
+   "you": "Je bent meer dan {n} keer zo hoog geklommen als een kanaalboot bij het Falkirk Wheel.",
+   "me": "Ik ben meer dan {n} keer zo hoog geklommen als een kanaalboot bij het Falkirk Wheel."
+  },
+  "detail": "Schotland bouwde een draaiende botenlift. Vroeger waren het 11 sluizen en een thermoskan thee."
+ },
+ "wombat_night": {
+  "exact": {
+   "you": "Je hebt zoveel terrein afgelegd als een wombat op een wilde avond.",
+   "me": "Ik heb zoveel terrein afgelegd als een wombat op een wilde avond."
+  },
+  "almost": {
+   "you": "Je hebt bijna zoveel terrein afgelegd als een wombat op een wilde avond.",
+   "me": "Ik heb bijna zoveel terrein afgelegd als een wombat op een wilde avond."
+  },
+  "multiple": {
+   "you": "Je hebt zoveel terrein afgelegd als een wombat op {n} wilde avonden.",
+   "me": "Ik heb zoveel terrein afgelegd als een wombat op {n} wilde avonden."
+  },
+  "almost_multiple": {
+   "you": "Je hebt zoveel terrein afgelegd als een wombat op bijna {n} wilde avonden.",
+   "me": "Ik heb zoveel terrein afgelegd als een wombat op bijna {n} wilde avonden."
+  },
+  "more": {
+   "you": "Je hebt zoveel terrein afgelegd als een wombat op een wilde avond, en nog een stukje meer.",
+   "me": "Ik heb zoveel terrein afgelegd als een wombat op een wilde avond, en nog een stukje meer."
+  },
+  "more_multiple": {
+   "you": "Je hebt zoveel terrein afgelegd als een wombat op meer dan {n} wilde avonden.",
+   "me": "Ik heb zoveel terrein afgelegd als een wombat op meer dan {n} wilde avonden."
+  },
+  "detail": "Tot 2 mijl, vooral grazend in het donker. Geen oordeel."
+ },
+ "busselton_jetty_length": {
+  "exact": {
+   "you": "Je hebt de hele Busselton Jetty afgelegd.",
+   "me": "Ik heb de hele Busselton Jetty afgelegd."
+  },
+  "almost": {
+   "you": "Je hebt bijna de hele Busselton Jetty afgelegd.",
+   "me": "Ik heb bijna de hele Busselton Jetty afgelegd."
+  },
+  "multiple": {
+   "you": "Je hebt de hele Busselton Jetty {n} keer afgelegd.",
+   "me": "Ik heb de hele Busselton Jetty {n} keer afgelegd."
+  },
+  "almost_multiple": {
+   "you": "Je hebt de hele Busselton Jetty bijna {n} keer afgelegd.",
+   "me": "Ik heb de hele Busselton Jetty bijna {n} keer afgelegd."
+  },
+  "more": {
+   "you": "Je hebt de hele Busselton Jetty afgelegd, en nog een stukje meer.",
+   "me": "Ik heb de hele Busselton Jetty afgelegd, en nog een stukje meer."
+  },
+  "more_multiple": {
+   "you": "Je hebt de hele Busselton Jetty meer dan {n} keer afgelegd.",
+   "me": "Ik heb de hele Busselton Jetty meer dan {n} keer afgelegd."
+  },
+  "detail": "De baai was te ondiep voor schepen, dus bleven ze ongeveer een eeuw lang pier aanbouwen."
+ },
+ "big_merino_height": {
+  "exact": {
+   "you": "Je hebt de hoogte van het reusachtige betonnen schaap van Australië beklommen.",
+   "me": "Ik heb de hoogte van het reusachtige betonnen schaap van Australië beklommen."
+  },
+  "almost": {
+   "you": "Je hebt bijna de hoogte van het reusachtige betonnen schaap van Australië beklommen.",
+   "me": "Ik heb bijna de hoogte van het reusachtige betonnen schaap van Australië beklommen."
+  },
+  "multiple": {
+   "you": "Je hebt {n} reusachtige betonnen schapen op elkaar beklommen.",
+   "me": "Ik heb {n} reusachtige betonnen schapen op elkaar beklommen."
+  },
+  "almost_multiple": {
+   "you": "Je hebt bijna {n} reusachtige betonnen schapen op elkaar beklommen.",
+   "me": "Ik heb bijna {n} reusachtige betonnen schapen op elkaar beklommen."
+  },
+  "more": {
+   "you": "Je hebt de hoogte van het reusachtige betonnen schaap van Australië beklommen, en nog een stukje meer.",
+   "me": "Ik heb de hoogte van het reusachtige betonnen schaap van Australië beklommen, en nog een stukje meer."
+  },
+  "more_multiple": {
+   "you": "Je hebt meer dan {n} reusachtige betonnen schapen op elkaar beklommen.",
+   "me": "Ik heb meer dan {n} reusachtige betonnen schapen op elkaar beklommen."
+  },
+  "about": {
+   "you": "Je hebt ongeveer de hoogte van het reusachtige betonnen schaap van Australië beklommen.",
+   "me": "Ik heb ongeveer de hoogte van het reusachtige betonnen schaap van Australië beklommen."
+  },
+  "detail": "De Big Merino in Goulburn weegt 107 ton. Niet proberen te scheren."
+ },
+ "pier_to_pub_swim": {
+  "exact": {
+   "you": "Je hebt de afstand van de Australische Pier to Pub-race gezwommen.",
+   "me": "Ik heb de afstand van de Australische Pier to Pub-race gezwommen."
+  },
+  "almost": {
+   "you": "Je hebt bijna de afstand van de Australische Pier to Pub-race gezwommen.",
+   "me": "Ik heb bijna de afstand van de Australische Pier to Pub-race gezwommen."
+  },
+  "multiple": {
+   "you": "Je hebt {n} keer de afstand van de Pier to Pub-race gezwommen.",
+   "me": "Ik heb {n} keer de afstand van de Pier to Pub-race gezwommen."
+  },
+  "almost_multiple": {
+   "you": "Je hebt bijna {n} keer de afstand van de Pier to Pub-race gezwommen.",
+   "me": "Ik heb bijna {n} keer de afstand van de Pier to Pub-race gezwommen."
+  },
+  "more": {
+   "you": "Je hebt de afstand van de Australische Pier to Pub-race gezwommen, en nog een stukje meer.",
+   "me": "Ik heb de afstand van de Australische Pier to Pub-race gezwommen, en nog een stukje meer."
+  },
+  "more_multiple": {
+   "you": "Je hebt meer dan {n} keer de afstand van de Pier to Pub-race gezwommen.",
+   "me": "Ik heb meer dan {n} keer de afstand van de Pier to Pub-race gezwommen."
+  },
+  "detail": "Driekwart mijl door zee bij Lorne. Misschien de duidelijkste finish in de sport."
+ },
+ "duquesne_incline_climb": {
+  "exact": {
+   "you": "Je bent zo hoog geklommen als de Duquesne Incline in Pittsburgh.",
+   "me": "Ik ben zo hoog geklommen als de Duquesne Incline in Pittsburgh."
+  },
+  "almost": {
+   "you": "Je bent bijna zo hoog geklommen als de Duquesne Incline in Pittsburgh.",
+   "me": "Ik ben bijna zo hoog geklommen als de Duquesne Incline in Pittsburgh."
+  },
+  "multiple": {
+   "you": "Je hebt {n} keer de klim van de Duquesne Incline in Pittsburgh geëvenaard.",
+   "me": "Ik heb {n} keer de klim van de Duquesne Incline in Pittsburgh geëvenaard."
+  },
+  "almost_multiple": {
+   "you": "Je hebt bijna {n} keer de klim van de Duquesne Incline in Pittsburgh geëvenaard.",
+   "me": "Ik heb bijna {n} keer de klim van de Duquesne Incline in Pittsburgh geëvenaard."
+  },
+  "more": {
+   "you": "Je bent zo hoog geklommen als de Duquesne Incline in Pittsburgh, en nog een stukje meer.",
+   "me": "Ik ben zo hoog geklommen als de Duquesne Incline in Pittsburgh, en nog een stukje meer."
+  },
+  "more_multiple": {
+   "you": "Je hebt meer dan {n} keer de klim van de Duquesne Incline in Pittsburgh geëvenaard.",
+   "me": "Ik heb meer dan {n} keer de klim van de Duquesne Incline in Pittsburgh geëvenaard."
+  },
+  "detail": "Geopend in 1877 en nog steeds op en neer over dezelfde 400 voet. Lijkt blij met het uitzicht."
+ },
+ "ice_resurfacer_trip": {
+  "exact": {
+   "you": "Je hebt zoveel terrein afgelegd als een dweilmachine in één rit.",
+   "me": "Ik heb zoveel terrein afgelegd als een dweilmachine in één rit."
+  },
+  "almost": {
+   "you": "Je hebt bijna zoveel terrein afgelegd als een dweilmachine in één rit.",
+   "me": "Ik heb bijna zoveel terrein afgelegd als een dweilmachine in één rit."
+  },
+  "multiple": {
+   "you": "Je hebt zoveel terrein afgelegd als een dweilmachine in {n} ritten.",
+   "me": "Ik heb zoveel terrein afgelegd als een dweilmachine in {n} ritten."
+  },
+  "almost_multiple": {
+   "you": "Je hebt zoveel terrein afgelegd als een dweilmachine in bijna {n} ritten.",
+   "me": "Ik heb zoveel terrein afgelegd als een dweilmachine in bijna {n} ritten."
+  },
+  "more": {
+   "you": "Je hebt zoveel terrein afgelegd als een dweilmachine in één rit, en nog een stukje meer.",
+   "me": "Ik heb zoveel terrein afgelegd als een dweilmachine in één rit, en nog een stukje meer."
+  },
+  "more_multiple": {
+   "you": "Je hebt zoveel terrein afgelegd als een dweilmachine in meer dan {n} ritten.",
+   "me": "Ik heb zoveel terrein afgelegd als een dweilmachine in meer dan {n} ritten."
+  },
+  "detail": "Die rijdt per rit ongeveer driekwart mijl, en op de een of andere manier kijkt iedereen."
+ },
+ "space_karman_line": {
+  "exact": {
+   "you": "Recht omhoog zou je in de ruimte zijn.",
+   "me": "Recht omhoog zou ik in de ruimte zijn."
+  },
+  "almost": {
+   "you": "Recht omhoog zou je bijna in de ruimte zijn.",
+   "me": "Recht omhoog zou ik bijna in de ruimte zijn."
+  },
+  "detail": "Volgens de gangbare definitie begint de ruimte op 62 mijl hoogte. Voor veel mensen is de zee verder weg."
+ },
+ "jet_cruise_altitude": {
+  "exact": {
+   "you": "Recht omhoog zou je ter hoogte van de passagiersvliegtuigen zijn.",
+   "me": "Recht omhoog zou ik ter hoogte van de passagiersvliegtuigen zijn."
+  },
+  "almost": {
+   "you": "Recht omhoog zou je bijna ter hoogte van de passagiersvliegtuigen zijn.",
+   "me": "Recht omhoog zou ik bijna ter hoogte van de passagiersvliegtuigen zijn."
+  },
+  "detail": "Ongeveer waar het karretje met snacks langskomt."
+ },
+ "highest_parachute_jump": {
+  "exact": {
+   "you": "Recht omhoog zou je op de hoogte zijn waar de hoogste parachutesprong begon.",
+   "me": "Recht omhoog zou ik op de hoogte zijn waar de hoogste parachutesprong begon."
+  },
+  "almost": {
+   "you": "Recht omhoog zou je bijna op de hoogte zijn waar de hoogste parachutesprong begon.",
+   "me": "Recht omhoog zou ik bijna op de hoogte zijn waar de hoogste parachutesprong begon."
+  },
+  "multiple": {
+   "you": "Recht omhoog is dat {n} keer de hoogste parachutesprong.",
+   "me": "Recht omhoog is dat {n} keer de hoogste parachutesprong."
+  },
+  "almost_multiple": {
+   "you": "Recht omhoog is dat bijna {n} keer de hoogste parachutesprong.",
+   "me": "Recht omhoog is dat bijna {n} keer de hoogste parachutesprong."
+  },
+  "more": {
+   "you": "Recht omhoog zou je zelfs hoger zijn dan waar de hoogste parachutesprong begon.",
+   "me": "Recht omhoog zou ik zelfs hoger zijn dan waar de hoogste parachutesprong begon."
+  },
+  "more_multiple": {
+   "you": "Recht omhoog is dat meer dan {n} keer de hoogste parachutesprong.",
+   "me": "Recht omhoog is dat meer dan {n} keer de hoogste parachutesprong."
+  },
+  "detail": "Een ballon deed er tweeënhalf uur over om daar te komen."
+ },
+ "weather_balloon_peak": {
+  "exact": {
+   "you": "Recht omhoog zou je op de hoogte zijn waar weerballonnen meestal knappen.",
+   "me": "Recht omhoog zou ik op de hoogte zijn waar weerballonnen meestal knappen."
+  },
+  "almost": {
+   "you": "Recht omhoog zou je bijna op de hoogte zijn waar weerballonnen meestal knappen.",
+   "me": "Recht omhoog zou ik bijna op de hoogte zijn waar weerballonnen meestal knappen."
+  },
+  "detail": "Dan is de ballon zo breed als een klein busje lang is. Jij ging zijwaarts, wat verstandig was."
+ },
+ "highest_bird_flight": {
+  "exact": {
+   "you": "Recht omhoog zou je ter hoogte van de hoogst gemeten vogel zijn.",
+   "me": "Recht omhoog zou ik ter hoogte van de hoogst gemeten vogel zijn."
+  },
+  "almost": {
+   "you": "Recht omhoog zou je bijna ter hoogte van de hoogst gemeten vogel zijn.",
+   "me": "Recht omhoog zou ik bijna ter hoogte van de hoogst gemeten vogel zijn."
+  },
+  "multiple": {
+   "you": "Recht omhoog is dat {n} keer de hoogste vogelvlucht ooit.",
+   "me": "Recht omhoog is dat {n} keer de hoogste vogelvlucht ooit."
+  },
+  "almost_multiple": {
+   "you": "Recht omhoog is dat bijna {n} keer de hoogste vogelvlucht ooit.",
+   "me": "Recht omhoog is dat bijna {n} keer de hoogste vogelvlucht ooit."
+  },
+  "more": {
+   "you": "Recht omhoog zou je zelfs hoger zijn dan de hoogst gemeten vogel.",
+   "me": "Recht omhoog zou ik zelfs hoger zijn dan de hoogst gemeten vogel."
+  },
+  "more_multiple": {
+   "you": "Recht omhoog is dat meer dan {n} keer de hoogste vogelvlucht ooit.",
+   "me": "Recht omhoog is dat meer dan {n} keer de hoogste vogelvlucht ooit."
+  },
+  "detail": "Een Rüppells gier, op 37.100 voet, met heel weinig concurrentie."
+ },
+ "everest_height_as_distance": {
+  "exact": {
+   "you": "Rechtop gezet is je afstand zo hoog als de Mount Everest.",
+   "me": "Rechtop gezet is mijn afstand zo hoog als de Mount Everest."
+  },
+  "almost": {
+   "you": "Rechtop gezet is je afstand bijna zo hoog als de Mount Everest.",
+   "me": "Rechtop gezet is mijn afstand bijna zo hoog als de Mount Everest."
+  },
+  "multiple": {
+   "you": "Rechtop gezet is je afstand zo hoog als {n} keer de Mount Everest.",
+   "me": "Rechtop gezet is mijn afstand zo hoog als {n} keer de Mount Everest."
+  },
+  "almost_multiple": {
+   "you": "Rechtop gezet is je afstand bijna zo hoog als {n} keer de Mount Everest.",
+   "me": "Rechtop gezet is mijn afstand bijna zo hoog als {n} keer de Mount Everest."
+  },
+  "more": {
+   "you": "Rechtop gezet is je afstand hoger dan de Mount Everest.",
+   "me": "Rechtop gezet is mijn afstand hoger dan de Mount Everest."
+  },
+  "more_multiple": {
+   "you": "Rechtop gezet is je afstand hoger dan {n} keer de Mount Everest op elkaar.",
+   "me": "Rechtop gezet is mijn afstand hoger dan {n} keer de Mount Everest op elkaar."
+  },
+  "detail": "29.032 voet boven zeeniveau, zoals Nepal en China in 2020 overeenkwamen."
+ },
+ "cirrus_clouds": {
+  "exact": {
+   "you": "Recht omhoog zou je ter hoogte van de hoge, ijle wolken zijn.",
+   "me": "Recht omhoog zou ik ter hoogte van de hoge, ijle wolken zijn."
+  },
+  "almost": {
+   "you": "Recht omhoog zou je bijna ter hoogte van de hoge, ijle wolken zijn.",
+   "me": "Recht omhoog zou ik bijna ter hoogte van de hoge, ijle wolken zijn."
+  },
+  "detail": "Cirrus bestaat volledig uit ijskristallen. Heel mooi, neem een trui mee."
+ },
+ "noctilucent_clouds": {
+  "exact": {
+   "you": "Recht omhoog zou je zo hoog zijn als de hoogste wolken op aarde.",
+   "me": "Recht omhoog zou ik zo hoog zijn als de hoogste wolken op aarde."
+  },
+  "almost": {
+   "you": "Recht omhoog zou je bijna zo hoog zijn als de hoogste wolken op aarde.",
+   "me": "Recht omhoog zou ik bijna zo hoog zijn als de hoogste wolken op aarde."
+  },
+  "detail": "Ze verschijnen na zonsondergang en vooral in de zomer, net als sommige familieleden."
+ },
+ "tropopause_equator": {
+  "exact": {
+   "you": "Recht omhoog vanaf de evenaar zou je vrijwel al het weer onder je hebben.",
+   "me": "Recht omhoog vanaf de evenaar zou ik vrijwel al het weer onder me hebben."
+  },
+  "almost": {
+   "you": "Recht omhoog vanaf de evenaar zou je bijna al het weer onder je hebben.",
+   "me": "Recht omhoog vanaf de evenaar zou ik bijna al het weer onder me hebben."
+  },
+  "detail": "Bijna al het weer speelt zich onder deze lijn af. Paraplu optioneel."
+ },
+ "iss_altitude": {
+  "exact": {
+   "you": "Recht omhoog zou je ter hoogte van het internationale ruimtestation zijn.",
+   "me": "Recht omhoog zou ik ter hoogte van het internationale ruimtestation zijn."
+  },
+  "almost": {
+   "you": "Recht omhoog zou je bijna ter hoogte van het internationale ruimtestation zijn.",
+   "me": "Recht omhoog zou ik bijna ter hoogte van het internationale ruimtestation zijn."
+  },
+  "detail": "In 2013 maakte een kleine robot daar een praatje. Hij is inmiddels verhuisd."
+ },
+ "olympus_mons_height": {
+  "exact": {
+   "you": "Recht omhoog op Mars zou je ter hoogte van de top van de grootste vulkaan zijn.",
+   "me": "Recht omhoog op Mars zou ik ter hoogte van de top van de grootste vulkaan zijn."
+  },
+  "almost": {
+   "you": "Recht omhoog op Mars zou je bijna ter hoogte van de top van de grootste vulkaan zijn.",
+   "me": "Recht omhoog op Mars zou ik bijna ter hoogte van de top van de grootste vulkaan zijn."
+  },
+  "multiple": {
+   "you": "Recht omhoog op Mars is dat {n} keer zo hoog als de grootste vulkaan.",
+   "me": "Recht omhoog op Mars is dat {n} keer zo hoog als de grootste vulkaan."
+  },
+  "almost_multiple": {
+   "you": "Recht omhoog op Mars is dat bijna {n} keer zo hoog als de grootste vulkaan.",
+   "me": "Recht omhoog op Mars is dat bijna {n} keer zo hoog als de grootste vulkaan."
+  },
+  "more_multiple": {
+   "you": "Recht omhoog op Mars is dat meer dan {n} keer zo hoog als de grootste vulkaan.",
+   "me": "Recht omhoog op Mars is dat meer dan {n} keer zo hoog als de grootste vulkaan."
+  },
+  "detail": "Olympus Mons is ongeveer tweeënhalve Everest hoog. Mars doet niet aan subtiel."
+ },
+ "sunlight_zone_depth": {
+  "exact": {
+   "you": "Recht omlaag zou je op de bodem van de zonverlichte zeelaag zijn.",
+   "me": "Recht omlaag zou ik op de bodem van de zonverlichte zeelaag zijn."
+  },
+  "almost": {
+   "you": "Recht omlaag zou je bijna op de bodem van de zonverlichte zeelaag zijn.",
+   "me": "Recht omlaag zou ik bijna op de bodem van de zonverlichte zeelaag zijn."
+  },
+  "multiple": {
+   "you": "Recht omlaag is dat {n} keer de hele zonverlichte zeelaag.",
+   "me": "Recht omlaag is dat {n} keer de hele zonverlichte zeelaag."
+  },
+  "almost_multiple": {
+   "you": "Recht omlaag is dat bijna {n} keer de hele zonverlichte zeelaag.",
+   "me": "Recht omlaag is dat bijna {n} keer de hele zonverlichte zeelaag."
+  },
+  "more": {
+   "you": "Recht omlaag zou je tot onder de zonverlichte zeelaag komen.",
+   "me": "Recht omlaag zou ik tot onder de zonverlichte zeelaag komen."
+  },
+  "more_multiple": {
+   "you": "Recht omlaag is dat meer dan {n} keer de hele zonverlichte zeelaag.",
+   "me": "Recht omlaag is dat meer dan {n} keer de hele zonverlichte zeelaag."
+  },
+  "detail": "Onder 660 voet is het te donker voor planten. Neem een boek en een zaklamp mee."
+ },
+ "deepest_whale_dive": {
+  "exact": {
+   "you": "Recht omlaag zou je zo diep zijn als de diepste walvisduik ooit gemeten.",
+   "me": "Recht omlaag zou ik zo diep zijn als de diepste walvisduik ooit gemeten."
+  },
+  "almost": {
+   "you": "Recht omlaag zou je bijna zo diep zijn als de diepste walvisduik ooit gemeten.",
+   "me": "Recht omlaag zou ik bijna zo diep zijn als de diepste walvisduik ooit gemeten."
+  },
+  "multiple": {
+   "you": "Recht omlaag is dat {n} keer de diepste walvisduik ooit gemeten.",
+   "me": "Recht omlaag is dat {n} keer de diepste walvisduik ooit gemeten."
+  },
+  "almost_multiple": {
+   "you": "Recht omlaag is dat bijna {n} keer de diepste walvisduik ooit gemeten.",
+   "me": "Recht omlaag is dat bijna {n} keer de diepste walvisduik ooit gemeten."
+  },
+  "more": {
+   "you": "Recht omlaag zou je zelfs dieper zijn dan de diepste walvisduik ooit gemeten.",
+   "me": "Recht omlaag zou ik zelfs dieper zijn dan de diepste walvisduik ooit gemeten."
+  },
+  "more_multiple": {
+   "you": "Recht omlaag is dat meer dan {n} keer de diepste walvisduik ooit gemeten.",
+   "me": "Recht omlaag is dat meer dan {n} keer de diepste walvisduik ooit gemeten."
+  },
+  "detail": "Eén dolfijnspitssnuitdier van Cuvier, één ademteug, 9.816 voet. Daarna moest hij weer omhoog."
+ },
+ "average_ocean_depth": {
+  "exact": {
+   "you": "Recht omlaag zou je op de bodem van de gemiddelde oceaan staan.",
+   "me": "Recht omlaag zou ik op de bodem van de gemiddelde oceaan staan."
+  },
+  "almost": {
+   "you": "Recht omlaag zou je bijna op de bodem van de gemiddelde oceaan staan.",
+   "me": "Recht omlaag zou ik bijna op de bodem van de gemiddelde oceaan staan."
+  },
+  "multiple": {
+   "you": "Recht omlaag is dat {n} keer de gemiddelde oceaan.",
+   "me": "Recht omlaag is dat {n} keer de gemiddelde oceaan."
+  },
+  "almost_multiple": {
+   "you": "Recht omlaag is dat bijna {n} keer de gemiddelde oceaan.",
+   "me": "Recht omlaag is dat bijna {n} keer de gemiddelde oceaan."
+  },
+  "more_multiple": {
+   "you": "Recht omlaag is dat meer dan {n} keer de gemiddelde oceaan.",
+   "me": "Recht omlaag is dat meer dan {n} keer de gemiddelde oceaan."
+  },
+  "detail": "Geen oceaan is natuurlijk gemiddeld. Maar als er een was: 12.080 voet."
+ },
+ "challenger_deep": {
+  "exact": {
+   "you": "Recht omlaag zou je op het diepste punt van de oceaan zijn.",
+   "me": "Recht omlaag zou ik op het diepste punt van de oceaan zijn."
+  },
+  "almost": {
+   "you": "Recht omlaag zou je bijna op het diepste punt van de oceaan zijn.",
+   "me": "Recht omlaag zou ik bijna op het diepste punt van de oceaan zijn."
+  },
+  "multiple": {
+   "you": "Recht omlaag is dat {n} keer het diepste punt van de oceaan.",
+   "me": "Recht omlaag is dat {n} keer het diepste punt van de oceaan."
+  },
+  "almost_multiple": {
+   "you": "Recht omlaag is dat bijna {n} keer het diepste punt van de oceaan.",
+   "me": "Recht omlaag is dat bijna {n} keer het diepste punt van de oceaan."
+  },
+  "more": {
+   "you": "Recht omlaag zou je zelfs dieper zijn dan het diepste punt van de oceaan.",
+   "me": "Recht omlaag zou ik zelfs dieper zijn dan het diepste punt van de oceaan."
+  },
+  "more_multiple": {
+   "you": "Recht omlaag is dat meer dan {n} keer het diepste punt van de oceaan.",
+   "me": "Recht omlaag is dat meer dan {n} keer het diepste punt van de oceaan."
+  },
+  "detail": "Het heet Challenger Deep. Ruim, donker, geen bereik."
+ },
+ "deepest_borehole": {
+  "exact": {
+   "you": "Recht omlaag zou je op de bodem van het diepste gat ooit geboord zijn.",
+   "me": "Recht omlaag zou ik op de bodem van het diepste gat ooit geboord zijn."
+  },
+  "almost": {
+   "you": "Recht omlaag zou je bijna op de bodem van het diepste gat ooit geboord zijn.",
+   "me": "Recht omlaag zou ik bijna op de bodem van het diepste gat ooit geboord zijn."
+  },
+  "multiple": {
+   "you": "Recht omlaag is dat {n} keer het diepste gat ooit geboord.",
+   "me": "Recht omlaag is dat {n} keer het diepste gat ooit geboord."
+  },
+  "almost_multiple": {
+   "you": "Recht omlaag is dat bijna {n} keer het diepste gat ooit geboord.",
+   "me": "Recht omlaag is dat bijna {n} keer het diepste gat ooit geboord."
+  },
+  "more": {
+   "you": "Recht omlaag zou je zelfs dieper zijn dan het diepste gat ooit geboord.",
+   "me": "Recht omlaag zou ik zelfs dieper zijn dan het diepste gat ooit geboord."
+  },
+  "more_multiple": {
+   "you": "Recht omlaag is dat meer dan {n} keer het diepste gat ooit geboord.",
+   "me": "Recht omlaag is dat meer dan {n} keer het diepste gat ooit geboord."
+  },
+  "detail": "Het boren begon in 1970 en was er in 1989. Jij was sneller."
+ },
+ "neapolitan_pizzas": {
+  "multiple": {
+   "you": "Dat zijn ongeveer {n} Napolitaanse pizza’s, rand aan rand.",
+   "me": "Dat zijn ongeveer {n} Napolitaanse pizza’s, rand aan rand."
+  },
+  "detail": "Elk ongeveer 14 inch, het grootst dat de officiële regels toestaan. Extra large kennen ze niet."
+ },
+ "shortest_legal_bananas": {
+  "multiple": {
+   "you": "Dat zijn ongeveer {n} van de kortste bananen die de Europese regels doorgaans toestaan, achter elkaar gelegd.",
+   "me": "Dat zijn ongeveer {n} van de kortste bananen die de Europese regels doorgaans toestaan, achter elkaar gelegd."
+  },
+  "detail": "Elk 5,5 inch. Ja, er zijn regels voor bananen."
+ },
+ "spaghetti_end_to_end": {
+  "multiple": {
+   "you": "Dat zijn ongeveer {n} slierten droge spaghetti, achter elkaar gelegd.",
+   "me": "Dat zijn ongeveer {n} slierten droge spaghetti, achter elkaar gelegd."
+  },
+  "detail": "Elk 10 inch, en niet één doormidden gebroken. We zijn geen monsters."
+ },
+ "dna_in_one_cell": {
+  "multiple": {
+   "you": "Je hebt de lengte afgelegd van al het DNA in {n} van je cellen, afgerold.",
+   "me": "Ik heb de lengte afgelegd van al het DNA in {n} van mijn cellen, afgerold."
+  },
+  "detail": "Ongeveer 6,5 voet per cel, en je hebt biljoenen cellen. Geen haast."
+ },
+ "light_microsecond": {
+  "multiple": {
+   "you": "Licht zou daar ongeveer {n} miljoensten van een seconde over doen.",
+   "me": "Licht zou daar ongeveer {n} miljoensten van een seconde over doen."
+  },
+  "detail": "Eerlijk is eerlijk: licht stopt nooit om naar een hond te kijken."
+ },
+ "sound_one_second": {
+  "multiple": {
+   "you": "Geluid zou daar ongeveer {n} seconden over doen.",
+   "me": "Geluid zou daar ongeveer {n} seconden over doen."
+  },
+  "detail": "Geluid is sneller. Jij bent beter gezelschap."
+ },
+ "earth_spin_one_second": {
+  "multiple": {
+   "you": "Op de evenaar draait de aarde zo ver in ongeveer {n} seconden.",
+   "me": "Op de evenaar draait de aarde zo ver in ongeveer {n} seconden."
+  },
+  "detail": "Ze heeft 4,5 miljard jaar kunnen oefenen."
+ },
+ "earth_orbit_one_second": {
+  "exact": {
+   "you": "Je hebt afgelegd wat de aarde in één seconde om de zon aflegt.",
+   "me": "Ik heb afgelegd wat de aarde in één seconde om de zon aflegt."
+  },
+  "almost": {
+   "you": "Je hebt bijna afgelegd wat de aarde in één seconde om de zon aflegt.",
+   "me": "Ik heb bijna afgelegd wat de aarde in één seconde om de zon aflegt."
+  },
+  "multiple": {
+   "you": "Je hebt afgelegd wat de aarde in {n} seconden om de zon aflegt.",
+   "me": "Ik heb afgelegd wat de aarde in {n} seconden om de zon aflegt."
+  },
+  "almost_multiple": {
+   "you": "Je hebt afgelegd wat de aarde in bijna {n} seconden om de zon aflegt.",
+   "me": "Ik heb afgelegd wat de aarde in bijna {n} seconden om de zon aflegt."
+  },
+  "more": {
+   "you": "Je hebt afgelegd wat de aarde in één seconde om de zon aflegt, en nog een stukje meer.",
+   "me": "Ik heb afgelegd wat de aarde in één seconde om de zon aflegt, en nog een stukje meer."
+  },
+  "more_multiple": {
+   "you": "Je hebt afgelegd wat de aarde in meer dan {n} seconden om de zon aflegt.",
+   "me": "Ik heb afgelegd wat de aarde in meer dan {n} seconden om de zon aflegt."
+  },
+  "detail": "Je zat er toen op, dus technisch deed je beide."
+ },
+ "garden_snail_day": {
+  "multiple": {
+   "you": "Je hebt {n} grote uitstapjes van een tuinslak afgelegd.",
+   "me": "Ik heb {n} grote uitstapjes van een tuinslak afgelegd."
+  },
+  "detail": "Slakken reizen in konvooi en delen elkaars slijm. We nemen aan dat jij dat niet deed."
+ },
+ "honeybee_heather_trip": {
+  "exact": {
+   "you": "Je bent zo ver gegaan als een honingbij voor goede heide.",
+   "me": "Ik ben zo ver gegaan als een honingbij voor goede heide."
+  },
+  "almost": {
+   "you": "Je bent bijna zo ver gegaan als een honingbij voor goede heide.",
+   "me": "Ik ben bijna zo ver gegaan als een honingbij voor goede heide."
+  },
+  "multiple": {
+   "you": "Je bent {n} keer zo ver gegaan als een honingbij voor goede heide.",
+   "me": "Ik ben {n} keer zo ver gegaan als een honingbij voor goede heide."
+  },
+  "almost_multiple": {
+   "you": "Je bent bijna {n} keer zo ver gegaan als een honingbij voor goede heide.",
+   "me": "Ik ben bijna {n} keer zo ver gegaan als een honingbij voor goede heide."
+  },
+  "more": {
+   "you": "Je bent zo ver gegaan als een honingbij voor goede heide, en nog een stukje meer.",
+   "me": "Ik ben zo ver gegaan als een honingbij voor goede heide, en nog een stukje meer."
+  },
+  "more_multiple": {
+   "you": "Je bent meer dan {n} keer zo ver gegaan als een honingbij voor goede heide.",
+   "me": "Ik ben meer dan {n} keer zo ver gegaan als een honingbij voor goede heide."
+  },
+  "detail": "Dat is enkele reis. Ze moet de boodschappen nog naar huis dragen."
+ },
+ "phobos_length": {
+  "exact": {
+   "you": "Je hebt de volle lengte van een van de manen van Mars afgelegd.",
+   "me": "Ik heb de volle lengte van een van de manen van Mars afgelegd."
+  },
+  "almost": {
+   "you": "Je hebt bijna de volle lengte van een van de manen van Mars afgelegd.",
+   "me": "Ik heb bijna de volle lengte van een van de manen van Mars afgelegd."
+  },
+  "multiple": {
+   "you": "Je hebt {n} keer de volle lengte van een van de manen van Mars afgelegd.",
+   "me": "Ik heb {n} keer de volle lengte van een van de manen van Mars afgelegd."
+  },
+  "almost_multiple": {
+   "you": "Je hebt bijna {n} keer de volle lengte van een van de manen van Mars afgelegd.",
+   "me": "Ik heb bijna {n} keer de volle lengte van een van de manen van Mars afgelegd."
+  },
+  "more": {
+   "you": "Je hebt de volle lengte van een van de manen van Mars afgelegd, en nog een stukje meer.",
+   "me": "Ik heb de volle lengte van een van de manen van Mars afgelegd, en nog een stukje meer."
+  },
+  "more_multiple": {
+   "you": "Je hebt meer dan {n} keer de volle lengte van een van de manen van Mars afgelegd.",
+   "me": "Ik heb meer dan {n} keer de volle lengte van een van de manen van Mars afgelegd."
+  },
+  "detail": "Phobos is 17 mijl lang en heeft de vorm van een aardappel. Woorden van NASA, niet van ons."
+ },
+ "neutron_star_width": {
+  "exact": {
+   "you": "Je hebt de breedte van een hele neutronenster afgelegd.",
+   "me": "Ik heb de breedte van een hele neutronenster afgelegd."
+  },
+  "almost": {
+   "you": "Je hebt bijna de breedte van een hele neutronenster afgelegd.",
+   "me": "Ik heb bijna de breedte van een hele neutronenster afgelegd."
+  },
+  "detail": "De massa van een zon op de ruimte van een stad. Parkeren is een nachtmerrie."
+ },
+ "cd_spiral_track": {
+  "exact": {
+   "you": "Je hebt het hele spiraalspoor van een cd afgelegd, uitgerold.",
+   "me": "Ik heb het hele spiraalspoor van een cd afgelegd, uitgerold."
+  },
+  "almost": {
+   "you": "Je hebt bijna het hele spiraalspoor van een cd afgelegd, uitgerold.",
+   "me": "Ik heb bijna het hele spiraalspoor van een cd afgelegd, uitgerold."
+  },
+  "multiple": {
+   "you": "Je hebt het hele spiraalspoor van {n} cd’s afgelegd, uitgerold.",
+   "me": "Ik heb het hele spiraalspoor van {n} cd’s afgelegd, uitgerold."
+  },
+  "almost_multiple": {
+   "you": "Je hebt het hele spiraalspoor van bijna {n} cd’s afgelegd, uitgerold.",
+   "me": "Ik heb het hele spiraalspoor van bijna {n} cd’s afgelegd, uitgerold."
+  },
+  "more": {
+   "you": "Je hebt het hele spiraalspoor van een cd afgelegd, uitgerold, en nog een stukje meer.",
+   "me": "Ik heb het hele spiraalspoor van een cd afgelegd, uitgerold, en nog een stukje meer."
+  },
+  "more_multiple": {
+   "you": "Je hebt het hele spiraalspoor van meer dan {n} cd’s afgelegd, uitgerold.",
+   "me": "Ik heb het hele spiraalspoor van meer dan {n} cd’s afgelegd, uitgerold."
+  },
+  "detail": "Eén spiraal, 74 minuten, inclusief het nummer dat iedereen overslaat."
+ },
+ "space_fifth": {
+  "exact": {
+   "you": "Recht omhoog zou je een vijfde op weg naar de ruimte zijn.",
+   "me": "Recht omhoog zou ik een vijfde op weg naar de ruimte zijn."
+  },
+  "almost": {
+   "you": "Recht omhoog zou je bijna een vijfde op weg naar de ruimte zijn.",
+   "me": "Recht omhoog zou ik bijna een vijfde op weg naar de ruimte zijn."
+  },
+  "detail": "De ruimte begint op ongeveer 62 mijl hoogte. Dichterbij dan de meeste weekendtripjes."
+ },
+ "space_three_quarters": {
+  "exact": {
+   "you": "Recht omhoog zou je driekwart op weg naar de ruimte zijn.",
+   "me": "Recht omhoog zou ik driekwart op weg naar de ruimte zijn."
+  },
+  "almost": {
+   "you": "Recht omhoog zou je bijna driekwart op weg naar de ruimte zijn.",
+   "me": "Recht omhoog zou ik bijna driekwart op weg naar de ruimte zijn."
+  },
+  "detail": "De ruimte begint op ongeveer 62 mijl hoogte. De lucht is hier al bijna zwart."
+ },
+ "space_tenth": {
+  "exact": {
+   "you": "Recht omhoog zou je een tiende op weg naar de ruimte zijn.",
+   "me": "Recht omhoog zou ik een tiende op weg naar de ruimte zijn."
+  },
+  "almost": {
+   "you": "Recht omhoog zou je bijna een tiende op weg naar de ruimte zijn.",
+   "me": "Recht omhoog zou ik bijna een tiende op weg naar de ruimte zijn."
+  },
+  "detail": "De ruimte begint op ongeveer 62 mijl hoogte. Dat is dichterbij dan je denkt."
+ },
+ "space_quarter": {
+  "exact": {
+   "you": "Recht omhoog zou je een kwart op weg naar de ruimte zijn.",
+   "me": "Recht omhoog zou ik een kwart op weg naar de ruimte zijn."
+  },
+  "almost": {
+   "you": "Recht omhoog zou je bijna een kwart op weg naar de ruimte zijn.",
+   "me": "Recht omhoog zou ik bijna een kwart op weg naar de ruimte zijn."
+  },
+  "detail": "De ruimte begint op ongeveer 62 mijl hoogte. Nog geen file gezien."
+ },
+ "space_third": {
+  "exact": {
+   "you": "Recht omhoog zou je een derde op weg naar de ruimte zijn.",
+   "me": "Recht omhoog zou ik een derde op weg naar de ruimte zijn."
+  },
+  "almost": {
+   "you": "Recht omhoog zou je bijna een derde op weg naar de ruimte zijn.",
+   "me": "Recht omhoog zou ik bijna een derde op weg naar de ruimte zijn."
+  },
+  "detail": "De ruimte begint op ongeveer 62 mijl hoogte. Omkeren kan nog."
+ },
+ "space_half": {
+  "exact": {
+   "you": "Recht omhoog zou je halverwege de ruimte zijn.",
+   "me": "Recht omhoog zou ik halverwege de ruimte zijn."
+  },
+  "almost": {
+   "you": "Recht omhoog zou je bijna halverwege de ruimte zijn.",
+   "me": "Recht omhoog zou ik bijna halverwege de ruimte zijn."
+  },
+  "detail": "De ruimte begint op ongeveer 62 mijl hoogte. Je hebt het weer en de vogels achter je gelaten."
+ }
+}

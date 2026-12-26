@@ -1,0 +1,8 @@
+{
+ "CFBundleDisplayName": "Factum",
+ "NSHealthShareUsageDescription": "Factum อ่านจำนวนก้าว ระยะทาง และจำนวนชั้นที่ขึ้น เพื่อแสดงว่าวันของคุณรวมแล้วเท่ากับอะไร ข้อมูลสุขภาพของคุณอยู่ในอุปกรณ์ของคุณเท่านั้น",
+ "NSHealthUpdateUsageDescription": "Factum บันทึกการวิ่งและการเดินของคุณพร้อมเส้นทางลงในแอปสุขภาพ",
+ "NSLocationWhenInUseUsageDescription": "Factum ใช้ตำแหน่งของคุณเฉพาะระหว่างการวิ่งหรือเดินที่คุณเริ่ม เพื่อวัดระยะทางและวาดเส้นทาง",
+ "NSMotionUsageDescription": "Factum นับก้าวของคุณเพื่อประมาณระยะทางเมื่อใช้ GPS ไม่ได้",
+ "NSPhotoLibraryAddUsageDescription": "Factum บันทึกรูปลงคลังรูปภาพของคุณเมื่อคุณแตะบันทึก"
+}

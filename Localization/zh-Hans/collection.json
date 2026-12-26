@@ -1,0 +1,20 @@
+{
+ "collection.empty": "你达成的成就会收在这里。",
+ "collection.filter": "筛选",
+ "collection.filter.all": "全部",
+ "collection.settings": "设置",
+ "collection.kind.transport": "交通",
+ "collection.kind.food": "美食",
+ "collection.kind.science": "科学",
+ "collection.kind.deep": "深海",
+ "collection.kind.odd": "趣闻",
+ "collection.date.week": "%@ 起的一周",
+ "collection.date.run": "%@的运动中",
+ "collection.older.note": "更早的记录仍保存在你的 iPhone 上，Factum Pro 可全部查看。",
+ "collection.older.button": "了解 Factum Pro",
+ "collection.truth.recorded": "有记载的事实",
+ "collection.truth.disputed": "存在争议：说法不一",
+ "collection.truth.legend": "传说",
+ "collection.detail.source": "来源：%@",
+ "collection.detail.run": "在一次 %@ 的运动中途经。"
+}

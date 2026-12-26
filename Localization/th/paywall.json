@@ -1,0 +1,64 @@
+{
+ "paywall.headline": "หมุดหมายที่ใหญ่ขึ้นกับ Factum Pro",
+ "paywall.feature.history": "คอลเลกชันทั้งหมดของคุณ ไม่ใช่แค่ 30 วัน",
+ "paywall.feature.feats": "สรุปเดือนของคุณ",
+ "paywall.feature.target": "เลือกหมุดหมายที่จะวิ่งไปให้ถึง",
+ "paywall.feature.spoken": "เสียงนับถอยหลังขณะวิ่ง",
+ "paywall.feature.watch": "แอป Apple Watch และคอมพลิเคชันเต็มรูปแบบ",
+ "paywall.feature.widgets": "วิดเจ็ตครบทุกแบบ",
+ "paywall.feature.share": "สไตล์รูปแชร์เพิ่มเติม",
+ "paywall.free": "วันนี้ สัปดาห์ของคุณ การวิ่งสด และ 30 วันล่าสุด ยังฟรีเหมือนเดิม",
+ "paywall.plan.monthly": "รายเดือน",
+ "paywall.plan.sixmonths": "6 เดือน",
+ "paywall.plan.yearly": "รายปี",
+ "paywall.bestvalue": "คุ้มที่สุด",
+ "paywall.price.monthly": "%@ ต่อเดือน",
+ "paywall.price.sixmonths": "%@ ทุก 6 เดือน",
+ "paywall.price.yearly": "%@ ต่อปี",
+ "paywall.permonth": "%@ ต่อเดือน",
+ "paywall.saving": "ถูกกว่ารายเดือน %@",
+ "paywall.trial.days": {
+  "plural": {
+   "other": "ฟรี %lld วัน"
+  }
+ },
+ "paywall.cta.trial": "เริ่มทดลองใช้ฟรี",
+ "paywall.cta.subscribe": "สมัครสมาชิก",
+ "paywall.terms.monthly": "%@ ต่อเดือน ต่ออายุทุกเดือนจนกว่าคุณจะยกเลิก",
+ "paywall.terms.sixmonths": "%@ ทุก 6 เดือน ต่ออายุจนกว่าคุณจะยกเลิก",
+ "paywall.terms.yearly": "%@ ต่อปี ต่ออายุทุกปีจนกว่าคุณจะยกเลิก",
+ "paywall.terms.monthly.trial": {
+  "plural": {
+   "other": "ฟรี %1$lld วัน จากนั้น %2$@ ต่อเดือน ต่ออายุทุกเดือนจนกว่าคุณจะยกเลิก"
+  }
+ },
+ "paywall.terms.sixmonths.trial": {
+  "plural": {
+   "other": "ฟรี %1$lld วัน จากนั้น %2$@ ทุก 6 เดือน ต่ออายุจนกว่าคุณจะยกเลิก"
+  }
+ },
+ "paywall.terms.yearly.trial": {
+  "plural": {
+   "other": "ฟรี %1$lld วัน จากนั้น %2$@ ต่อปี ต่ออายุทุกปีจนกว่าคุณจะยกเลิก"
+  }
+ },
+ "paywall.reminder": {
+  "plural": {
+   "other": "เราจะเตือนคุณ %lld วันก่อนช่วงทดลองสิ้นสุด"
+  }
+ },
+ "paywall.payment": "ชำระผ่านบัญชี Apple ของคุณ ยกเลิกได้ในการตั้งค่าอย่างน้อยหนึ่งวันก่อนต่ออายุ",
+ "paywall.keep": "หาก Pro สิ้นสุด จะไม่มีข้อมูลใดถูกลบ",
+ "paywall.restore": "กู้คืนการซื้อ",
+ "paywall.terms.link": "ข้อกำหนดการใช้งาน",
+ "paywall.privacy.link": "ความเป็นส่วนตัว",
+ "paywall.manage": "จัดการการสมัครสมาชิก",
+ "paywall.active": "คุณมี Factum Pro แล้ว",
+ "paywall.unavailable": "App Store ไม่ตอบสนอง จึงยังไม่มีราคาแสดง ลองอีกครั้งเมื่อออนไลน์",
+ "paywall.retry": "ลองอีกครั้ง",
+ "paywall.pending": "กำลังรอการอนุมัติ Pro จะเปิดใช้เองเมื่ออนุมัติแล้ว",
+ "paywall.failed": "การซื้อไม่สำเร็จ โปรดลองอีกครั้ง",
+ "paywall.restore.done": "Factum Pro กลับมาแล้ว",
+ "paywall.restore.none": "ไม่มีการสมัครสมาชิกให้กู้คืนในบัญชี Apple นี้",
+ "paywall.restore.failed": "ติดต่อ App Store ไม่ได้ ลองอีกครั้งภายหลัง"
+}

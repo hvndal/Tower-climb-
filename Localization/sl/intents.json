@@ -1,0 +1,14 @@
+{
+ "intent.today.title": "Kako je šlo danes?",
+ "intent.today.description": "Pove, koliko gibanja je danes za tabo in čemu to ustreza.",
+ "intent.startRun.title": "Začni tek",
+ "intent.startRun.description": "Odpre Factum na zaslonu za tek.",
+ "intent.showDay.title": "Pokaži moj dan",
+ "intent.showDay.description": "Odpre Factum pri tvojem dnevu.",
+ "intent.showWeek.title": "Pokaži moj teden",
+ "intent.showWeek.description": "Odpre Factum pri tvojem tednu.",
+ "intent.today.nothing": "Za danes še ni ničesar zabeleženega.",
+ "intent.today.example": "Factum še prikazuje vzorčni dan. Za ogled svojega v aplikaciji poveži Apple Health.",
+ "intent.today.distance": "Danes je za tabo %@ gibanja.",
+ "intent.today.sentence": "Danes je za tabo %1$@ gibanja. %2$@"
+}

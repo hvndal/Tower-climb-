@@ -1,0 +1,20 @@
+{
+ "collection.empty": "Тут збиратимуться ваші досягнення.",
+ "collection.filter": "Фільтр",
+ "collection.filter.all": "Усі",
+ "collection.settings": "Параметри",
+ "collection.kind.transport": "Транспорт",
+ "collection.kind.food": "Їжа",
+ "collection.kind.science": "Наука",
+ "collection.kind.deep": "Глибини моря",
+ "collection.kind.odd": "Дивини",
+ "collection.date.week": "Тиждень з %@",
+ "collection.date.run": "На тренуванні, %@",
+ "collection.older.note": "Старіші записи зберігаються на вашому iPhone. Factum Pro показує всі.",
+ "collection.older.button": "Про Factum Pro",
+ "collection.truth.recorded": "Підтверджений факт",
+ "collection.truth.disputed": "Спірно: джерела різняться",
+ "collection.truth.legend": "Легенда",
+ "collection.detail.source": "Джерело: %@",
+ "collection.detail.run": "Пройдено за тренування на %@."
+}

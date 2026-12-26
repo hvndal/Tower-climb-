@@ -1,0 +1,20 @@
+{
+ "collection.empty": "Dina bragder samlas här.",
+ "collection.filter": "Filter",
+ "collection.filter.all": "Alla",
+ "collection.settings": "Inställningar",
+ "collection.kind.transport": "Transport",
+ "collection.kind.food": "Mat",
+ "collection.kind.science": "Vetenskap",
+ "collection.kind.deep": "Djuphavet",
+ "collection.kind.odd": "Kuriositeter",
+ "collection.date.week": "Veckan från %@",
+ "collection.date.run": "På en tur, %@",
+ "collection.older.note": "Äldre finns kvar på din iPhone. Factum Pro visar alla.",
+ "collection.older.button": "Se Factum Pro",
+ "collection.truth.recorded": "Dokumenterat",
+ "collection.truth.disputed": "Omtvistat: källor skiljer sig",
+ "collection.truth.legend": "Legend",
+ "collection.detail.source": "Källa: %@",
+ "collection.detail.run": "Passerad på en tur på %@."
+}

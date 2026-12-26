@@ -1,0 +1,74 @@
+{
+ "paywall.headline": "הישגים גדולים יותר עם Factum Pro.",
+ "paywall.feature.history": "כל האוסף, לא רק 30 ימים",
+ "paywall.feature.feats": "סיכום החודש שלכם",
+ "paywall.feature.target": "בחירת הישג לרוץ אליו",
+ "paywall.feature.spoken": "ספירה לאחור קולית בזמן ריצה",
+ "paywall.feature.watch": "אפליקציית Apple Watch המלאה והקומפליקציות",
+ "paywall.feature.widgets": "כל הווידג׳טים",
+ "paywall.feature.share": "עוד סגנונות לתמונות שיתוף",
+ "paywall.free": "היום, השבוע שלכם, ריצות בזמן אמת ו-30 הימים האחרונים נשארים בחינם.",
+ "paywall.plan.monthly": "חודשי",
+ "paywall.plan.sixmonths": "6 חודשים",
+ "paywall.plan.yearly": "שנתי",
+ "paywall.bestvalue": "הכי משתלם",
+ "paywall.price.monthly": "%@ לחודש",
+ "paywall.price.sixmonths": "%@ כל 6 חודשים",
+ "paywall.price.yearly": "%@ לשנה",
+ "paywall.permonth": "%@ לחודש",
+ "paywall.saving": "%@ פחות מהמסלול החודשי",
+ "paywall.cta.trial": "להתחלת ניסיון חינם",
+ "paywall.cta.subscribe": "הרשמה למינוי",
+ "paywall.terms.monthly": "%@ לחודש. מתחדש כל חודש עד לביטול.",
+ "paywall.terms.sixmonths": "%@ כל 6 חודשים. מתחדש עד לביטול.",
+ "paywall.terms.yearly": "%@ לשנה. מתחדש כל שנה עד לביטול.",
+ "paywall.payment": "התשלום דרך חשבון Apple. אפשר לבטל בהגדרות לפחות יום לפני החידוש.",
+ "paywall.keep": "אם Pro מסתיים, שום דבר לא נמחק.",
+ "paywall.restore": "שחזור רכישות",
+ "paywall.terms.link": "תנאי שימוש",
+ "paywall.privacy.link": "פרטיות",
+ "paywall.manage": "ניהול המינוי",
+ "paywall.active": "יש לכם Factum Pro.",
+ "paywall.unavailable": "ה-App Store לא עונה, ולכן אין מחירים להצגה. נסו שוב כשתהיו מחוברים.",
+ "paywall.retry": "ניסיון חוזר",
+ "paywall.pending": "ממתינים לאישור. Pro יופעל לבד אחרי שיאושר.",
+ "paywall.failed": "הרכישה לא הושלמה. נסו שוב.",
+ "paywall.restore.done": "Factum Pro חזר.",
+ "paywall.restore.none": "אין בחשבון Apple הזה מינוי לשחזור.",
+ "paywall.restore.failed": "לא ניתן היה להגיע ל-App Store. נסו שוב מאוחר יותר.",
+ "paywall.trial.days": {
+  "plural": {
+   "one": "יום אחד חינם",
+   "two": "יומיים חינם",
+   "other": "%lld ימים חינם"
+  }
+ },
+ "paywall.terms.monthly.trial": {
+  "plural": {
+   "one": "יום אחד חינם, ואז %2$@ לחודש. מתחדש כל חודש עד לביטול.",
+   "two": "יומיים חינם, ואז %2$@ לחודש. מתחדש כל חודש עד לביטול.",
+   "other": "%1$lld ימים חינם, ואז %2$@ לחודש. מתחדש כל חודש עד לביטול."
+  }
+ },
+ "paywall.terms.sixmonths.trial": {
+  "plural": {
+   "one": "יום אחד חינם, ואז %2$@ כל 6 חודשים. מתחדש עד לביטול.",
+   "two": "יומיים חינם, ואז %2$@ כל 6 חודשים. מתחדש עד לביטול.",
+   "other": "%1$lld ימים חינם, ואז %2$@ כל 6 חודשים. מתחדש עד לביטול."
+  }
+ },
+ "paywall.terms.yearly.trial": {
+  "plural": {
+   "one": "יום אחד חינם, ואז %2$@ לשנה. מתחדש כל שנה עד לביטול.",
+   "two": "יומיים חינם, ואז %2$@ לשנה. מתחדש כל שנה עד לביטול.",
+   "other": "%1$lld ימים חינם, ואז %2$@ לשנה. מתחדש כל שנה עד לביטול."
+  }
+ },
+ "paywall.reminder": {
+  "plural": {
+   "one": "נזכיר לכם יום אחד לפני סוף הניסיון.",
+   "two": "נזכיר לכם יומיים לפני סוף הניסיון.",
+   "other": "נזכיר לכם %lld ימים לפני סוף הניסיון."
+  }
+ }
+}

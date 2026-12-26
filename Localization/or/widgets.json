@@ -1,0 +1,23 @@
+{
+ "widget.today.name": "ଆଜି",
+ "widget.today.description": "ଆପଣଙ୍କ ଦିନର ମୋଟ କେତେ।",
+ "widget.today.empty": "ନିଜ ଦିନ ଦେଖିବାକୁ Factum ଖୋଲନ୍ତୁ।",
+ "widget.today.empty.short": "Factum ଖୋଲନ୍ତୁ",
+ "widget.today.distance": "ଆଜି %@",
+ "widget.today.under": "ଆଜି",
+ "widget.today.ready": "ଆପଣଙ୍କ ଦିନ ପ୍ରସ୍ତୁତ।",
+ "widget.example": "ଉଦାହରଣ ଦିନ",
+ "widget.locked": "ଏହି ୱିଜେଟ୍ Factum Pro ସହ ମିଳେ।",
+ "widget.locked.short": "Factum Pro",
+ "widget.live.run": "ଦୌଡ଼",
+ "widget.live.walk": "ପଦଚାରଣା",
+ "widget.live.paused": "ବିରତି",
+ "widget.live.togo": "%2$@ ପର୍ଯ୍ୟନ୍ତ %1$@",
+ "widget.live.next": "ପରବର୍ତ୍ତୀ: %1$@, %2$@",
+ "widget.live.passed": {
+  "plural": {
+   "one": "%lldଟି କୀର୍ତ୍ତି ଅତିକ୍ରମ",
+   "other": "%lldଟି କୀର୍ତ୍ତି ଅତିକ୍ରମ"
+  }
+ }
+}

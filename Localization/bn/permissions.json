@@ -1,0 +1,8 @@
+{
+ "CFBundleDisplayName": "Factum",
+ "NSHealthShareUsageDescription": "আপনার দিনটা কীসের সমান তা দেখাতে Factum আপনার পদক্ষেপ, দূরত্ব ও ওঠা তলার সংখ্যা পড়ে। আপনার হেলথ ডেটা আপনার ডিভাইসেই থাকে।",
+ "NSHealthUpdateUsageDescription": "Factum আপনার দৌড় ও হাঁটা, রুটসহ, হেলথ অ্যাপে সেভ করে।",
+ "NSLocationWhenInUseUsageDescription": "দূরত্ব মাপতে ও রুট আঁকতে Factum কেবল আপনার শুরু করা দৌড় বা হাঁটার সময় লোকেশন ব্যবহার করে।",
+ "NSMotionUsageDescription": "GPS না থাকলে দূরত্ব আন্দাজ করতে Factum আপনার পদক্ষেপ গোনে।",
+ "NSPhotoLibraryAddUsageDescription": "আপনি সেভ-এ ট্যাপ করলে Factum আপনার ফটো লাইব্রেরিতে ছবি সেভ করে।"
+}

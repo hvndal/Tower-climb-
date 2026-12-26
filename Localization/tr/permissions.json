@@ -1,0 +1,8 @@
+{
+ "CFBundleDisplayName": "Factum",
+ "NSHealthShareUsageDescription": "Factum, gününün neye denk geldiğini göstermek için adımlarını, mesafeni ve çıktığın katları okur. Sağlık verilerin aygıtında kalır.",
+ "NSHealthUpdateUsageDescription": "Factum, koşu ve yürüyüşlerini rotalarıyla birlikte Sağlık’a kaydeder.",
+ "NSLocationWhenInUseUsageDescription": "Factum konumunu yalnızca senin başlattığın koşu veya yürüyüş sırasında, mesafeyi ölçmek ve rotanı çizmek için kullanır.",
+ "NSMotionUsageDescription": "Factum, GPS yokken mesafeyi tahmin etmek için adımlarını sayar.",
+ "NSPhotoLibraryAddUsageDescription": "Kaydet’e dokunduğunda Factum fotoğraf arşivine bir görsel kaydeder."
+}

@@ -1,0 +1,269 @@
+{
+ "recap.a11y.close": "Zavřít",
+ "recap.a11y.next": "Další karta",
+ "recap.a11y.previous": "Předchozí karta",
+ "recap.a11y.position": "Karta %1$lld z %2$lld",
+ "recap.bridge.1": "Pro srovnání",
+ "recap.bridge.2": "Pro představu",
+ "recap.bridge.3": "Jinými slovy",
+ "recap.bridge.4": "Aby bylo s čím srovnat",
+ "recap.bridge.5": "Nebo taky jinak",
+ "recap.bridge.6": "Vedle sebe",
+ "recap.header.hours": "Tvůj den jako Koloseum",
+ "recap.header.twist": "A navíc",
+ "recap.header.best": "Den po dni",
+ "recap.header.climb": "Přímo vzhůru",
+ "recap.header.type": "Tvůj typ",
+ "recap.header.odd": "Nikdo se neptal, ale",
+ "recap.header.ride": "Na kole",
+ "recap.header.swim": "Ve vodě",
+ "recap.opener.day.today.named.1": "%1$@,\ndnes máš za sebou %2$@.",
+ "recap.opener.day.today.named.2": "%1$@,\ntvůj den dal dohromady %2$@.",
+ "recap.opener.day.today.named.3": "%1$@,\nza dnešek se nasčítalo %2$@.",
+ "recap.opener.day.today.named.4": "Dnešní součet, %1$@:\n%2$@.",
+ "recap.opener.day.today.named.5": "%2$@ za dnešek.\nVšechno tvoje, %1$@.",
+ "recap.opener.day.today.named.6": "%1$@,\ndnešní vzdálenost: %2$@.",
+ "recap.opener.day.today.named.7": "%1$@,\ndnes už je za tebou %2$@.",
+ "recap.opener.day.today.named.8": "%2$@.\nTo je tvůj den, %1$@.",
+ "recap.opener.day.today.anon.1": "Dnes máš za sebou\n%@.",
+ "recap.opener.day.today.anon.2": "Tvůj den dal dohromady\n%@.",
+ "recap.opener.day.today.anon.3": "Za dnešek se nasčítalo\n%@.",
+ "recap.opener.day.today.anon.4": "Dnešní součet:\n%@.",
+ "recap.opener.day.today.anon.5": "%@ za dnešek.\nVšechno tvoje.",
+ "recap.opener.day.today.anon.6": "Dnešní vzdálenost:\n%@.",
+ "recap.opener.day.today.anon.7": "Dnes už je za tebou\n%@.",
+ "recap.opener.day.today.anon.8": "%@.\nTo je tvůj den.",
+ "recap.opener.day.sofar.named.1": "%1$@,\nzatím máš dnes za sebou %2$@.",
+ "recap.opener.day.sofar.anon.1": "Zatím máš dnes za sebou\n%@.",
+ "recap.opener.day.sofar.named.2": "%1$@,\nzatím dnes: %2$@.",
+ "recap.opener.day.sofar.anon.2": "Zatím dnes:\n%@.",
+ "recap.opener.day.yesterday.named.1": "%1$@,\nvčera máš na kontě %2$@.",
+ "recap.opener.day.yesterday.anon.1": "Včera máš na kontě\n%@.",
+ "recap.opener.day.yesterday.named.2": "%1$@,\nvčerejšek dal dohromady %2$@.",
+ "recap.opener.day.yesterday.anon.2": "Včerejšek dal dohromady\n%@.",
+ "recap.opener.day.earlier.named.1": "%1$@,\n%3$@: za tebou %2$@.",
+ "recap.opener.day.earlier.anon.1": "%2$@: za tebou\n%1$@.",
+ "recap.opener.week.done.named.1": "%1$@, tvůj týden: %2$@",
+ "recap.opener.week.done.anon.1": "Tvůj týden: %@",
+ "recap.opener.week.done.named.2": "%1$@,\nten týden dal dohromady %2$@.",
+ "recap.opener.week.done.anon.2": "Ten týden dal dohromady\n%@.",
+ "recap.opener.week.sofar.named.1": "%1$@, tvůj týden zatím: %2$@",
+ "recap.opener.week.sofar.anon.1": "Tvůj týden zatím:\n%@",
+ "recap.opener.month.done.named.1": "%1$@, tvůj měsíc: %2$@",
+ "recap.opener.month.done.anon.1": "Tvůj měsíc:\n%@",
+ "recap.opener.month.sofar.named.1": "%1$@, tvůj měsíc zatím: %2$@",
+ "recap.opener.month.sofar.anon.1": "Tvůj měsíc zatím:\n%@",
+ "recap.number.foot": "Pěšky.",
+ "recap.number.wheels": "Vzdálenost na vozíku.",
+ "recap.towards.percent": "%@ cesty za tebou.",
+ "recap.towards.start": "start",
+ "recap.as_of": "Údaje: %@.",
+ "recap.mark.jets": "dopravní letadla",
+ "recap.mark.balloons": "meteorologické balony",
+ "recap.mark.space": "vesmír",
+ "recap.mark.whale": "nejhlubší ponor velryby",
+ "recap.mark.ocean": "průměrná hloubka oceánu",
+ "recap.climb.about_height": "asi %@",
+ "recap.hour.headline": "Nejvíc to žilo kolem %@.",
+ "recap.hour.lime": "kolem %@",
+ "recap.hour.detail": "%@ za jednu hodinu.",
+ "recap.climb.topped.golden_gate_tower_height": "Výš než Golden Gate.",
+ "recap.climb.topped.golden_gate_tower_height.lime": "než Golden Gate.",
+ "recap.climb.topped.tokyo_tower_height": "Výš než Tokyo Tower.",
+ "recap.climb.topped.tokyo_tower_height.lime": "než Tokyo Tower.",
+ "recap.twist.colosseum.about": "A stoupání zhruba na celou jeho výšku.",
+ "recap.twist.colosseum.about.lime": "zhruba na celou jeho výšku.",
+ "recap.twist.colosseum.full": "A stoupání na celou jeho výšku.",
+ "recap.twist.colosseum.full.lime": "na celou jeho výšku.",
+ "recap.best.one": "Hlavní tahoun: %@.",
+ "recap.best.two": "Hlavní tahouni: %1$@ a %2$@.",
+ "recap.best.detail": "%1$@. %2$@ celého týdne za jediný den.",
+ "recap.best.detail.two": "Asi %@ každý.",
+ "recap.type.lastLight.headline": "Patříš k večerním typům.",
+ "recap.type.lastLight.lime": "večerním typům.",
+ "recap.type.lastLight.detail": "%@ vzdálenosti přišlo po 17. hodině. Den končil, ty ne.",
+ "recap.type.firstLight.headline": "Patříš k ranním typům.",
+ "recap.type.firstLight.lime": "ranním typům.",
+ "recap.type.firstLight.detail": "%@ vzdálenosti přišlo před 10. hodinou. Den se teprve probouzel, ty už ne.",
+ "recap.type.lunchBreak.headline": "Patříš k poledním typům.",
+ "recap.type.lunchBreak.lime": "poledním typům.",
+ "recap.type.lunchBreak.detail": "%@ vzdálenosti přišlo mezi 11. a 14. hodinou.",
+ "recap.type.weekend.headline": "Patříš k víkendovým typům.",
+ "recap.type.weekend.lime": "víkendovým typům.",
+ "recap.type.weekend.detail": "%@ vzdálenosti přišlo o víkendu.",
+ "recap.odd.elephant": "Máš náskok před slonem.",
+ "recap.odd.elephant.lime": "náskok před slonem.",
+ "recap.odd.elephant.wheels": "Máš náskok před slonem.",
+ "recap.odd.elephant.wheels.lime": "náskok před slonem.",
+ "recap.odd.elephant.day": "O %1$@ víc. Slon v zoo zvládne v průměru %2$@ denně.",
+ "recap.odd.elephant.week": "O %1$@ víc. Slon v zoo zvládne v průměru %2$@ týdně.",
+ "recap.activity.ride": "Na kole: %@.",
+ "recap.activity.swim": "Plavání: %@.",
+ "recap.share.moved": "Mám za sebou %@.",
+ "recap.share.foot.today": "dnes %@ pěšky",
+ "recap.share.foot.yesterday": "včera %@ pěšky",
+ "recap.share.foot.day": "%2$@: %1$@ pěšky",
+ "recap.share.foot.month": "tento měsíc %@ pěšky",
+ "recap.share.foot.past": "%@ pěšky",
+ "recap.share.wheels.today": "dnes %@",
+ "recap.share.wheels.yesterday": "včera %@",
+ "recap.share.wheels.day": "%2$@: %1$@",
+ "recap.share.wheels.month": "tento měsíc %@",
+ "recap.share.wheels.past": "%@ na vozíku",
+ "recap.share.total.foot": "pěšky",
+ "recap.share.total.distance": "vzdálenost",
+ "recap.share.total.bestday": "nejlepší den",
+ "recap.share.mark.hide": "Skrýt značku Factum",
+ "recap.share.mark.show": "Zobrazit značku Factum",
+ "recap.name.title": "Jak ti máme říkat?",
+ "recap.name.field": "Křestní jméno",
+ "recap.name.detail": "Jen křestní jméno. Zůstane ve tvých zařízeních.",
+ "recap.name.continue": "Pokračovat",
+ "recap.name.skip": "Přeskočit",
+ "recap.confirm.title": "To je pořádná dálka. Je %@ správně?",
+ "recap.confirm.yes": "Ano, je to správně",
+ "recap.confirm.no": "Není to správně",
+ "recap.updated": "Aktualizováno",
+ "recap.lime.colosseum_lap": "Kolosea",
+ "recap.lime.colosseum_height": "Kolosea",
+ "recap.lime.golden_gate_length": "Golden Gate",
+ "recap.lime.golden_gate_tower_height": "Golden Gate",
+ "recap.lime.tokyo_tower_height": "Tokyo Tower",
+ "recap.lime.marathon": "maraton",
+ "recap.lime.zoo_elephant_day": "slon",
+ "recap.lime.zoo_elephant_week": "slon",
+ "recap.lime.jp_yamanote_loop": "Jamanote",
+ "recap.lime.han_river_swim": "Han",
+ "recap.lime.garden_snail_day": "výlet",
+ "recap.lime.space_karman_line": "vesmír",
+ "recap.lime.jet_cruise_altitude": "dopravní letadla",
+ "recap.lime.deepest_whale_dive": "velryb",
+ "recap.lime.average_ocean_depth": "průměrn",
+ "recap.lime.challenger_deep": "nejhlubší",
+ "recap.opener.week.first": {
+  "plural": {
+   "one": "Tvůj první %2$@ den:\n%3$@ pěšky.",
+   "few": "Tvoje první %2$@ dny:\n%3$@ pěšky.",
+   "other": "Tvých prvních %2$@ dní:\n%3$@ pěšky."
+  }
+ },
+ "recap.opener.week.first.wheels": {
+  "plural": {
+   "one": "Tvůj první %2$@ den:\n%3$@.",
+   "few": "Tvoje první %2$@ dny:\n%3$@.",
+   "other": "Tvých prvních %2$@ dní:\n%3$@."
+  }
+ },
+ "recap.number.both": {
+  "plural": {
+   "one": "Pěšky. Kroky: %2$@, a %3$@ patro po schodech.",
+   "few": "Pěšky. Kroky: %2$@, a %3$@ patra po schodech.",
+   "other": "Pěšky. Kroky: %2$@, a %3$@ pater po schodech."
+  }
+ },
+ "recap.number.steps": {
+  "plural": {
+   "one": "Pěšky. %2$@ krok.",
+   "few": "Pěšky. %2$@ kroky.",
+   "other": "Pěšky. %2$@ kroků."
+  }
+ },
+ "recap.number.flights": {
+  "plural": {
+   "one": "Pěšky. %2$@ patro po schodech.",
+   "few": "Pěšky. %2$@ patra po schodech.",
+   "other": "Pěšky. %2$@ pater po schodech."
+  }
+ },
+ "recap.number.pushes": {
+  "plural": {
+   "one": "%2$@ záběr.",
+   "few": "%2$@ záběry.",
+   "other": "%2$@ záběrů."
+  }
+ },
+ "recap.number.week.both": {
+  "plural": {
+   "one": "Pěšky za sedm dní. Kroky: %2$@, a %3$@ patro.",
+   "few": "Pěšky za sedm dní. Kroky: %2$@, a %3$@ patra.",
+   "other": "Pěšky za sedm dní. Kroky: %2$@, a %3$@ pater."
+  }
+ },
+ "recap.number.week.steps": {
+  "plural": {
+   "one": "Pěšky. %2$@ krok za sedm dní.",
+   "few": "Pěšky. %2$@ kroky za sedm dní.",
+   "other": "Pěšky. %2$@ kroků za sedm dní."
+  }
+ },
+ "recap.number.week.pushes": {
+  "plural": {
+   "one": "%2$@ záběr za sedm dní.",
+   "few": "%2$@ záběry za sedm dní.",
+   "other": "%2$@ záběrů za sedm dní."
+  }
+ },
+ "recap.laps.almost": {
+  "plural": {
+   "one": "%2$@ celý okruh a velký kus dalšího.",
+   "few": "%2$@ celé okruhy a velký kus dalšího.",
+   "other": "%2$@ celých okruhů a velký kus dalšího."
+  }
+ },
+ "recap.share.total.flights": {
+  "plural": {
+   "one": "patro",
+   "few": "patra",
+   "other": "pater"
+  }
+ },
+ "recap.share.total.pushes": {
+  "plural": {
+   "one": "záběr",
+   "few": "záběry",
+   "other": "záběrů"
+  }
+ },
+ "recap.hour.almost": {
+  "plural": {
+   "one": "%2$@ za jednu hodinu. Sama o sobě skoro %3$@ okruh.",
+   "few": "%2$@ za jednu hodinu. Sama o sobě skoro %3$@ okruhy.",
+   "other": "%2$@ za jednu hodinu. Sama o sobě skoro %3$@ okruhů."
+  }
+ },
+ "recap.hour.times": {
+  "plural": {
+   "one": "%2$@ za jednu hodinu. Sama o sobě %3$@ okruh.",
+   "few": "%2$@ za jednu hodinu. Sama o sobě %3$@ okruhy.",
+   "other": "%2$@ za jednu hodinu. Sama o sobě %3$@ okruhů."
+  }
+ },
+ "recap.hour.more": {
+  "plural": {
+   "one": "%2$@ za jednu hodinu. Sama o sobě víc než %3$@ okruh.",
+   "few": "%2$@ za jednu hodinu. Sama o sobě víc než %3$@ okruhy.",
+   "other": "%2$@ za jednu hodinu. Sama o sobě víc než %3$@ okruhů."
+  }
+ },
+ "recap.climb.detail": {
+  "plural": {
+   "one": "%2$@ patro po schodech, asi %3$@.",
+   "few": "%2$@ patra po schodech, asi %3$@.",
+   "other": "%2$@ pater po schodech, asi %3$@."
+  }
+ },
+ "recap.climb.topped.golden_gate_tower_height.detail": {
+  "plural": {
+   "one": "%2$@ patro, asi %3$@. Jeho věže měří %4$@.",
+   "few": "%2$@ patra, asi %3$@. Jeho věže měří %4$@.",
+   "other": "%2$@ pater, asi %3$@. Jeho věže měří %4$@."
+  }
+ },
+ "recap.climb.topped.tokyo_tower_height.detail": {
+  "plural": {
+   "one": "%2$@ patro, asi %3$@. Věž měří %4$@.",
+   "few": "%2$@ patra, asi %3$@. Věž měří %4$@.",
+   "other": "%2$@ pater, asi %3$@. Věž měří %4$@."
+  }
+ }
+}

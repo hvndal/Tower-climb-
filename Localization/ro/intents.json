@@ -1,0 +1,14 @@
+{
+ "intent.today.title": "Ce am făcut azi?",
+ "intent.today.description": "Îți spune cât te-ai mișcat azi și cu ce se compară.",
+ "intent.startRun.title": "Începe o alergare",
+ "intent.startRun.description": "Deschide Factum pe ecranul de alergare.",
+ "intent.showDay.title": "Arată ziua mea",
+ "intent.showDay.description": "Deschide Factum la Ziua ta.",
+ "intent.showWeek.title": "Arată săptămâna mea",
+ "intent.showWeek.description": "Deschide Factum la Săptămâna ta.",
+ "intent.today.nothing": "Încă nu e nimic înregistrat pentru azi.",
+ "intent.today.example": "Factum arată încă o zi exemplu. Conectează Sănătate în aplicație ca să o vezi pe a ta.",
+ "intent.today.distance": "Azi ai parcurs %@.",
+ "intent.today.sentence": "Azi ai parcurs %1$@. %2$@"
+}

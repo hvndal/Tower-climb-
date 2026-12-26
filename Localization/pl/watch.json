@@ -1,0 +1,100 @@
+{
+ "watch.today.sofar": "Dziś do tej pory",
+ "watch.today.example": "Przykładowy dzień",
+ "watch.today.onFoot": "Pieszo",
+ "watch.today.steps": {
+  "plural": {
+   "one": "%lld krok",
+   "few": "%lld kroki",
+   "many": "%lld kroków",
+   "other": "%lld kroku"
+  }
+ },
+ "watch.today.pushes": {
+  "plural": {
+   "one": "%lld pchnięcie",
+   "few": "%lld pchnięcia",
+   "many": "%lld pchnięć",
+   "other": "%lld pchnięcia"
+  }
+ },
+ "watch.today.flights": {
+  "plural": {
+   "one": "%lld piętro po schodach",
+   "few": "%lld piętra po schodach",
+   "many": "%lld pięter po schodach",
+   "other": "%lld piętra po schodach"
+  }
+ },
+ "watch.today.a11y": "Dziś masz za sobą %@.",
+ "watch.today.noData.title": "Dziś brak danych o ruchu.",
+ "watch.today.noData.detail": "Dostęp do Zdrowia może być wyłączony albo zegarek został gdzie indziej.",
+ "watch.today.tooLittle": "Dziś zapisało się tylko trochę ruchu.",
+ "watch.today.paused": "Podsumowania wstrzymane.",
+ "watch.today.confirm": "To sporo. Czy %@ się zgadza?",
+ "watch.today.confirmYes": "Tak, zgadza się",
+ "watch.share.button": "Udostępnij z iPhone’a",
+ "watch.handoff.title": "Otwórz Factum na iPhonie",
+ "watch.handoff.share": "Stamtąd udostępnisz swój dzień.",
+ "watch.connect.headline": "Dziś coś wielkiego za tobą. Zobacz co.",
+ "watch.connect.highlight": "Zobacz co.",
+ "watch.connect.button": "Połącz ze Zdrowiem",
+ "watch.connect.notNow": "Nie teraz",
+ "watch.connect.failed": "Brak połączenia ze Zdrowiem. Spróbuj ponownie.",
+ "watch.go.title": "Biegnij do wyczynu.",
+ "watch.go.run": "Start biegu",
+ "watch.go.walk": "Start spaceru",
+ "watch.go.spoken": "Odliczanie głosowe",
+ "watch.go.proCaption": "W ramach Factum Pro",
+ "watch.pro.title": "Factum Pro",
+ "watch.pro.body": "Biegi z nadgarstka są w Factum Pro. Subskrybuj w Factum na iPhonie.",
+ "watch.pro.open": "Otwórz na iPhonie",
+ "watch.pro.restore": "Przywróć zakupy",
+ "watch.pro.none": "Nie znaleziono subskrypcji.",
+ "watch.pro.unreachable": "Nie udało się połączyć z App Store.",
+ "watch.run.next": "Dalej: %1$@, %2$@",
+ "watch.run.to": "do celu: %@",
+ "watch.run.countdownA11y": "%1$@ do celu: %2$@",
+ "watch.run.hit.run": "Zaliczone biegiem: %@.",
+ "watch.run.hit.walk": "Zaliczone spacerem: %@.",
+ "watch.run.hit.wheelchair": "Za tobą: %@.",
+ "watch.run.paused": "Pauza",
+ "watch.run.pause": "Pauza",
+ "watch.run.resume": "Wznów",
+ "watch.run.holdToEnd": "Przytrzymaj",
+ "watch.run.end": "Zakończ bieg lub spacer",
+ "watch.run.saving": "Zapisywanie",
+ "watch.run.paceKm": "%@ /km",
+ "watch.run.paceMi": "%@ /mi",
+ "watch.run.noGPS": "Brak GPS. Liczymy kroki.",
+ "watch.run.precise": "Dokładna lokalizacja wyłączona.",
+ "watch.run.notRecording": "Bez zapisu w Zdrowiu.",
+ "watch.summary.none.run": "Jeden bieg.",
+ "watch.summary.none.walk": "Jeden spacer.",
+ "watch.summary.one.run": "Jeden bieg. Jeden wyczyn.",
+ "watch.summary.feats.run": {
+  "plural": {
+   "one": "Jeden bieg. %2$@ wyczyn.",
+   "few": "Jeden bieg. %2$@ wyczyny.",
+   "many": "Jeden bieg. %2$@ wyczynów.",
+   "other": "Jeden bieg. %2$@ wyczynu."
+  }
+ },
+ "watch.summary.one.walk": "Jeden spacer. Jeden wyczyn.",
+ "watch.summary.feats.walk": {
+  "plural": {
+   "one": "Jeden spacer. %2$@ wyczyn.",
+   "few": "Jeden spacer. %2$@ wyczyny.",
+   "many": "Jeden spacer. %2$@ wyczynów.",
+   "other": "Jeden spacer. %2$@ wyczynu."
+  }
+ },
+ "watch.summary.stats": "%1$@, %2$@",
+ "watch.summary.done": "Gotowe",
+ "watch.complication.name": "Twój dzień",
+ "watch.complication.description": "Dzisiejszy dystans i z czym go porównać.",
+ "watch.complication.today": "%@ dziś",
+ "watch.complication.noComparison": "Otwórz Factum po dzisiejsze porównanie.",
+ "watch.complication.open": "Otwórz Factum i zobacz swój dzień.",
+ "watch.complication.pro": "Z Factum Pro dzień widać tutaj."
+}

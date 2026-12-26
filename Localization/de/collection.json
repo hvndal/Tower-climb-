@@ -1,0 +1,20 @@
+{
+ "collection.empty": "Hier sammeln sich deine Erfolge.",
+ "collection.filter": "Filter",
+ "collection.filter.all": "Alle",
+ "collection.settings": "Einstellungen",
+ "collection.kind.transport": "Verkehr",
+ "collection.kind.food": "Essen",
+ "collection.kind.science": "Wissenschaft",
+ "collection.kind.deep": "Tiefsee",
+ "collection.kind.odd": "Kurioses",
+ "collection.date.week": "Woche vom %@",
+ "collection.date.run": "Unterwegs, %@",
+ "collection.older.note": "Ältere bleiben auf deinem iPhone. Factum Pro zeigt sie alle.",
+ "collection.older.button": "Factum Pro ansehen",
+ "collection.truth.recorded": "Belegte Tatsache",
+ "collection.truth.disputed": "Umstritten: Quellen uneins",
+ "collection.truth.legend": "Legende",
+ "collection.detail.source": "Quelle: %@",
+ "collection.detail.run": "Erreicht auf einer Strecke von %@."
+}

@@ -1,0 +1,251 @@
+{
+ "recap.a11y.close": "Κλείσιμο",
+ "recap.a11y.next": "Επόμενη κάρτα",
+ "recap.a11y.previous": "Προηγούμενη κάρτα",
+ "recap.a11y.position": "Κάρτα %1$lld από %2$lld",
+ "recap.bridge.1": "Για σύγκριση",
+ "recap.bridge.2": "Για να το φανταστείς",
+ "recap.bridge.3": "Με άλλα λόγια",
+ "recap.bridge.4": "Για την κλίμακα",
+ "recap.bridge.5": "Ή αλλιώς",
+ "recap.bridge.6": "Δίπλα δίπλα",
+ "recap.header.hours": "Η μέρα σου ως Κολοσσαίο",
+ "recap.header.twist": "Και μετά",
+ "recap.header.best": "Μέρα με τη μέρα",
+ "recap.header.climb": "Κατευθείαν πάνω",
+ "recap.header.type": "Ο τύπος σου",
+ "recap.header.odd": "Δεν ρώτησε κανείς, αλλά",
+ "recap.header.ride": "Με το ποδήλατο",
+ "recap.header.swim": "Στο νερό",
+ "recap.opener.day.today.named.1": "%1$@,\nσήμερα κινήθηκες %2$@.",
+ "recap.opener.day.today.named.2": "%1$@,\nη μέρα σου έφτασε τα %2$@.",
+ "recap.opener.day.today.named.3": "%1$@,\nτο σήμερα μάζεψε %2$@.",
+ "recap.opener.day.today.named.4": "Σημερινό σύνολο, %1$@:\n%2$@.",
+ "recap.opener.day.today.named.5": "%2$@ σήμερα.\nΌλα δικά σου, %1$@.",
+ "recap.opener.day.today.named.6": "%1$@,\nκάλυψες %2$@ σήμερα.",
+ "recap.opener.day.today.named.7": "%1$@,\nάφησες πίσω σου %2$@ σήμερα.",
+ "recap.opener.day.today.named.8": "%2$@.\nΑυτή ήταν η μέρα σου, %1$@.",
+ "recap.opener.day.today.anon.1": "Σήμερα κινήθηκες\n%@.",
+ "recap.opener.day.today.anon.2": "Η μέρα σου έφτασε τα\n%@.",
+ "recap.opener.day.today.anon.3": "Το σήμερα μάζεψε\n%@.",
+ "recap.opener.day.today.anon.4": "Σημερινό σύνολο:\n%@.",
+ "recap.opener.day.today.anon.5": "%@ σήμερα.\nΌλα δικά σου.",
+ "recap.opener.day.today.anon.6": "Κάλυψες\n%@ σήμερα.",
+ "recap.opener.day.today.anon.7": "Άφησες πίσω σου\n%@ σήμερα.",
+ "recap.opener.day.today.anon.8": "%@.\nΑυτή ήταν η μέρα σου.",
+ "recap.opener.day.sofar.named.1": "%1$@,\nως τώρα σήμερα κινήθηκες %2$@.",
+ "recap.opener.day.sofar.anon.1": "Ως τώρα κινήθηκες\n%@ σήμερα.",
+ "recap.opener.day.sofar.named.2": "%1$@,\nως τώρα σήμερα: %2$@.",
+ "recap.opener.day.sofar.anon.2": "Ως τώρα σήμερα:\n%@.",
+ "recap.opener.day.yesterday.named.1": "%1$@,\nχθες κινήθηκες %2$@.",
+ "recap.opener.day.yesterday.anon.1": "Χθες κινήθηκες\n%@.",
+ "recap.opener.day.yesterday.named.2": "%1$@,\nτο χθες έφτασε τα %2$@.",
+ "recap.opener.day.yesterday.anon.2": "Το χθες έφτασε τα\n%@.",
+ "recap.opener.day.earlier.named.1": "%1$@,\n%3$@ κινήθηκες %2$@.",
+ "recap.opener.day.earlier.anon.1": "Κινήθηκες %1$@\n(%2$@).",
+ "recap.opener.week.done.named.1": "%1$@, η εβδομάδα σου: %2$@",
+ "recap.opener.week.done.anon.1": "Η εβδομάδα σου: %@",
+ "recap.opener.week.done.named.2": "%1$@,\nεκείνη η εβδομάδα έφτασε τα %2$@.",
+ "recap.opener.week.done.anon.2": "Εκείνη η εβδομάδα έφτασε τα\n%@.",
+ "recap.opener.week.sofar.named.1": "%1$@, η εβδομάδα ως τώρα: %2$@",
+ "recap.opener.week.sofar.anon.1": "Η εβδομάδα σου ως τώρα:\n%@",
+ "recap.opener.month.done.named.1": "%1$@, ο μήνας σου: %2$@",
+ "recap.opener.month.done.anon.1": "Ο μήνας σου:\n%@",
+ "recap.opener.month.sofar.named.1": "%1$@, ο μήνας ως τώρα: %2$@",
+ "recap.opener.month.sofar.anon.1": "Ο μήνας σου ως τώρα:\n%@",
+ "recap.opener.week.first": {
+  "plural": {
+   "one": "Η πρώτη σου %2$@ μέρα:\n%3$@ με τα πόδια.",
+   "other": "Οι πρώτες σου %2$@ μέρες:\n%3$@ με τα πόδια."
+  }
+ },
+ "recap.opener.week.first.wheels": {
+  "plural": {
+   "one": "Η πρώτη σου %2$@ μέρα:\n%3$@.",
+   "other": "Οι πρώτες σου %2$@ μέρες:\n%3$@."
+  }
+ },
+ "recap.number.both": {
+  "plural": {
+   "one": "Με τα πόδια. Βήματα: %2$@, όροφοι: %3$@.",
+   "other": "Με τα πόδια. Βήματα: %2$@, όροφοι: %3$@."
+  }
+ },
+ "recap.number.steps": {
+  "plural": {
+   "one": "Με τα πόδια. %2$@ βήμα.",
+   "other": "Με τα πόδια. %2$@ βήματα."
+  }
+ },
+ "recap.number.flights": {
+  "plural": {
+   "one": "Με τα πόδια. %2$@ όροφος.",
+   "other": "Με τα πόδια. %2$@ όροφοι."
+  }
+ },
+ "recap.number.foot": "Με τα πόδια.",
+ "recap.number.pushes": {
+  "plural": {
+   "one": "%2$@ ώθηση.",
+   "other": "%2$@ ωθήσεις."
+  }
+ },
+ "recap.number.wheels": "Απόσταση με αμαξίδιο.",
+ "recap.number.week.both": {
+  "plural": {
+   "one": "Με τα πόδια. Βήματα: %2$@, όροφοι: %3$@, σε επτά μέρες.",
+   "other": "Με τα πόδια. Βήματα: %2$@, όροφοι: %3$@, σε επτά μέρες."
+  }
+ },
+ "recap.number.week.steps": {
+  "plural": {
+   "one": "Με τα πόδια. %2$@ βήμα, σε επτά μέρες.",
+   "other": "Με τα πόδια. %2$@ βήματα, σε επτά μέρες."
+  }
+ },
+ "recap.number.week.pushes": {
+  "plural": {
+   "one": "%2$@ ώθηση, σε επτά μέρες.",
+   "other": "%2$@ ωθήσεις, σε επτά μέρες."
+  }
+ },
+ "recap.laps.almost": {
+  "plural": {
+   "one": "%2$@ πλήρης γύρος και πολύς από τον επόμενο.",
+   "other": "%2$@ πλήρεις γύροι και πολύς από τον επόμενο."
+  }
+ },
+ "recap.towards.percent": "%@ του δρόμου ως εκεί.",
+ "recap.towards.start": "αρχή",
+ "recap.as_of": "Στοιχεία ως %@.",
+ "recap.mark.jets": "επιβατικά αεροπλάνα",
+ "recap.mark.balloons": "μετεωρολογικά μπαλόνια",
+ "recap.mark.space": "διάστημα",
+ "recap.mark.whale": "βαθύτερη κατάδυση φάλαινας",
+ "recap.mark.ocean": "μέσο βάθος ωκεανού",
+ "recap.climb.about_height": "περίπου %@",
+ "recap.hour.headline": "Ζωντάνεψες στις %@.",
+ "recap.hour.lime": "στις %@",
+ "recap.hour.detail": "%@ σε μία ώρα.",
+ "recap.hour.almost": {
+  "plural": {
+   "one": "%2$@ σε μία ώρα. Από μόνη της, σχεδόν %3$@ γύρος.",
+   "other": "%2$@ σε μία ώρα. Από μόνη της, σχεδόν %3$@ γύροι."
+  }
+ },
+ "recap.hour.times": {
+  "plural": {
+   "one": "%2$@ σε μία ώρα. Από μόνη της, %3$@ γύρος.",
+   "other": "%2$@ σε μία ώρα. Από μόνη της, %3$@ γύροι."
+  }
+ },
+ "recap.hour.more": {
+  "plural": {
+   "one": "%2$@ σε μία ώρα. Από μόνη της, πάνω από %3$@ γύρος.",
+   "other": "%2$@ σε μία ώρα. Από μόνη της, πάνω από %3$@ γύροι."
+  }
+ },
+ "recap.climb.detail": {
+  "plural": {
+   "one": "%2$@ όροφος, περίπου %3$@.",
+   "other": "%2$@ όροφοι, περίπου %3$@."
+  }
+ },
+ "recap.climb.topped.golden_gate_tower_height": "Ξεπέρασες την Γκόλντεν Γκέιτ.",
+ "recap.climb.topped.golden_gate_tower_height.lime": "την Γκόλντεν Γκέιτ.",
+ "recap.climb.topped.golden_gate_tower_height.detail": {
+  "plural": {
+   "one": "%2$@ όροφος, περίπου %3$@. Οι πύργοι της φτάνουν τα %4$@.",
+   "other": "%2$@ όροφοι, περίπου %3$@. Οι πύργοι της φτάνουν τα %4$@."
+  }
+ },
+ "recap.climb.topped.tokyo_tower_height": "Ξεπέρασες τον Πύργο του Τόκιο.",
+ "recap.climb.topped.tokyo_tower_height.lime": "τον Πύργο του Τόκιο.",
+ "recap.climb.topped.tokyo_tower_height.detail": {
+  "plural": {
+   "one": "%2$@ όροφος, περίπου %3$@. Ο πύργος φτάνει τα %4$@.",
+   "other": "%2$@ όροφοι, περίπου %3$@. Ο πύργος φτάνει τα %4$@."
+  }
+ },
+ "recap.twist.colosseum.about": "Ανέβηκες και σχεδόν όλο του το ύψος.",
+ "recap.twist.colosseum.about.lime": "όλο του το ύψος.",
+ "recap.twist.colosseum.full": "Ανέβηκες και όλο του το ύψος.",
+ "recap.twist.colosseum.full.lime": "όλο του το ύψος.",
+ "recap.best.one": "%@: σήκωσε το βάρος.",
+ "recap.best.two": "%1$@ και %2$@ σήκωσαν το βάρος.",
+ "recap.best.detail": "%1$@. Το %2$@ της εβδομάδας σου σε μία μέρα.",
+ "recap.best.detail.two": "Περίπου %@ η καθεμία.",
+ "recap.type.lastLight.headline": "Κινείσαι με το τελευταίο φως.",
+ "recap.type.lastLight.lime": "με το τελευταίο φως.",
+ "recap.type.lastLight.detail": "Το %@ της απόστασής σου ήρθε μετά τις 5 μ.μ. Η μέρα έγερνε. Εσύ όχι.",
+ "recap.type.firstLight.headline": "Κινείσαι με το πρώτο φως.",
+ "recap.type.firstLight.lime": "με το πρώτο φως.",
+ "recap.type.firstLight.detail": "Το %@ της απόστασής σου ήρθε πριν τις 10 π.μ. Η μέρα μόλις ξυπνούσε. Εσύ είχες ήδη ξυπνήσει.",
+ "recap.type.lunchBreak.headline": "Κινείσαι στο μεσημεριανό διάλειμμα.",
+ "recap.type.lunchBreak.lime": "στο μεσημεριανό διάλειμμα.",
+ "recap.type.lunchBreak.detail": "Το %@ της απόστασής σου ήρθε από τις 11 π.μ. ως τις 2 μ.μ.",
+ "recap.type.weekend.headline": "Κινείσαι τα Σαββατοκύριακα.",
+ "recap.type.weekend.lime": "τα Σαββατοκύριακα.",
+ "recap.type.weekend.detail": "Το %@ της απόστασής σου ήρθε το Σαββατοκύριακο.",
+ "recap.odd.elephant": "Περπάτησες περισσότερο από ελέφαντα.",
+ "recap.odd.elephant.lime": "από ελέφαντα.",
+ "recap.odd.elephant.wheels": "Ταξίδεψες πιο μακριά από ελέφαντα.",
+ "recap.odd.elephant.wheels.lime": "πιο μακριά από ελέφαντα.",
+ "recap.odd.elephant.day": "Κατά %1$@. Ένας ελέφαντας ζωολογικού κήπου κάνει κατά μέσο όρο %2$@ τη μέρα.",
+ "recap.odd.elephant.week": "Κατά %1$@. Ένας ελέφαντας ζωολογικού κήπου κάνει κατά μέσο όρο %2$@ την εβδομάδα.",
+ "recap.activity.ride": "Έκανες %@ με ποδήλατο.",
+ "recap.activity.swim": "Κολύμπησες %@.",
+ "recap.share.moved": "Κινήθηκα %@.",
+ "recap.share.foot.today": "%@ με τα πόδια σήμερα",
+ "recap.share.foot.yesterday": "%@ με τα πόδια χθες",
+ "recap.share.foot.day": "%1$@ με τα πόδια, %2$@",
+ "recap.share.foot.month": "%@ με τα πόδια αυτόν τον μήνα",
+ "recap.share.foot.past": "%@ με τα πόδια",
+ "recap.share.wheels.today": "%@ σήμερα",
+ "recap.share.wheels.yesterday": "%@ χθες",
+ "recap.share.wheels.day": "%1$@, %2$@",
+ "recap.share.wheels.month": "%@ αυτόν τον μήνα",
+ "recap.share.wheels.past": "%@ με αμαξίδιο",
+ "recap.share.total.foot": "με τα πόδια",
+ "recap.share.total.distance": "απόσταση",
+ "recap.share.total.flights": {
+  "plural": {
+   "one": "όροφος",
+   "other": "όροφοι"
+  }
+ },
+ "recap.share.total.pushes": {
+  "plural": {
+   "one": "ώθηση",
+   "other": "ωθήσεις"
+  }
+ },
+ "recap.share.total.bestday": "καλύτερη μέρα",
+ "recap.share.mark.hide": "Απόκρυψη σήματος Factum",
+ "recap.share.mark.show": "Εμφάνιση σήματος Factum",
+ "recap.name.title": "Πώς να σε λέμε;",
+ "recap.name.field": "Όνομα",
+ "recap.name.detail": "Μόνο το μικρό όνομα. Μένει στις δικές σου συσκευές.",
+ "recap.name.continue": "Συνέχεια",
+ "recap.name.skip": "Παράλειψη",
+ "recap.confirm.title": "Μεγάλο νούμερο. Είναι σωστό το %@;",
+ "recap.confirm.yes": "Ναι, σωστό",
+ "recap.confirm.no": "Δεν είναι σωστό",
+ "recap.updated": "Ενημερώθηκε",
+ "recap.lime.colosseum_lap": "Κολοσσαίου",
+ "recap.lime.colosseum_height": "Κολοσσαίου",
+ "recap.lime.golden_gate_length": "γέφυρα Γκόλντεν Γκέιτ",
+ "recap.lime.golden_gate_tower_height": "Γκόλντεν Γκέιτ",
+ "recap.lime.tokyo_tower_height": "Πύργου του Τόκιο",
+ "recap.lime.marathon": "μαραθ",
+ "recap.lime.zoo_elephant_day": "ελέφαντα",
+ "recap.lime.zoo_elephant_week": "ελέφαντα",
+ "recap.lime.jp_yamanote_loop": "γραμμής Γιαμανότε",
+ "recap.lime.han_river_swim": "ποταμό Χαν",
+ "recap.lime.garden_snail_day": "μεγάλες εξόδους",
+ "recap.lime.space_karman_line": "στο διάστημα",
+ "recap.lime.jet_cruise_altitude": "επιβατικών αεροπλάνων",
+ "recap.lime.deepest_whale_dive": "βαθύτερη καταγεγραμμένη",
+ "recap.lime.average_ocean_depth": "μέσ",
+ "recap.lime.challenger_deep": "βαθύτερο σημείο"
+}

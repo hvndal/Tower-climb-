@@ -1,0 +1,22 @@
+{
+ "widget.today.name": "วันนี้",
+ "widget.today.description": "วันของคุณรวมแล้วเท่ากับอะไร",
+ "widget.today.empty": "เปิด Factum เพื่อดูวันของคุณ",
+ "widget.today.empty.short": "เปิด Factum",
+ "widget.today.distance": "วันนี้ %@",
+ "widget.today.under": "วันนี้",
+ "widget.today.ready": "สรุปวันของคุณพร้อมแล้ว",
+ "widget.example": "วันตัวอย่าง",
+ "widget.locked": "วิดเจ็ตนี้มาพร้อม Factum Pro",
+ "widget.locked.short": "Factum Pro",
+ "widget.live.run": "วิ่ง",
+ "widget.live.walk": "เดิน",
+ "widget.live.paused": "หยุดพักอยู่",
+ "widget.live.togo": "อีก %1$@ ถึง %2$@",
+ "widget.live.next": "ถัดไป: %1$@, %2$@",
+ "widget.live.passed": {
+  "plural": {
+   "other": "ผ่านแล้ว %lld หมุดหมาย"
+  }
+ }
+}

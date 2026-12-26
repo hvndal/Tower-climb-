@@ -1,0 +1,90 @@
+{
+ "watch.today.sofar": "ഇന്ന് ഇതുവരെ",
+ "watch.today.example": "ഉദാഹരണ ദിവസം",
+ "watch.today.onFoot": "കാൽനടയായി",
+ "watch.today.steps": {
+  "plural": {
+   "one": "%lld ചുവട്",
+   "other": "%lld ചുവടുകൾ"
+  }
+ },
+ "watch.today.pushes": {
+  "plural": {
+   "one": "%lld തള്ളൽ",
+   "other": "%lld തള്ളലുകൾ"
+  }
+ },
+ "watch.today.flights": {
+  "plural": {
+   "one": "%lld നില പടികൾ",
+   "other": "%lld നില പടികൾ"
+  }
+ },
+ "watch.today.a11y": "ഇന്ന് നിങ്ങൾ %@ നീങ്ങി.",
+ "watch.today.noData.title": "ഇന്ന് ചലന ഡാറ്റ ഇല്ല.",
+ "watch.today.noData.detail": "ഹെൽത്ത് അനുമതി ഓഫാകാം, അല്ലെങ്കിൽ വാച്ച് കൂടെ ഇല്ലായിരിക്കാം.",
+ "watch.today.tooLittle": "ഇന്ന് അല്പം ചലനം മാത്രം രേഖപ്പെടുത്തി.",
+ "watch.today.paused": "റീക്യാപ്പുകൾ നിർത്തിവെച്ചു.",
+ "watch.today.confirm": "വലിയ ദൂരമാണല്ലോ. %@ ശരിയാണോ?",
+ "watch.today.confirmYes": "അതെ, ശരിയാണ്",
+ "watch.share.button": "iPhone-ൽ നിന്ന് പങ്കിടൂ",
+ "watch.handoff.title": "iPhone-ൽ Factum തുറക്കൂ",
+ "watch.handoff.share": "അവിടെ നിന്ന് ദിവസം പങ്കിടൂ.",
+ "watch.connect.headline": "ഇന്ന് നിങ്ങൾ വലിയൊരു കാര്യം ചെയ്തു. അതെന്തെന്ന് കാണൂ.",
+ "watch.connect.highlight": "അതെന്തെന്ന് കാണൂ.",
+ "watch.connect.button": "Apple Health ബന്ധിപ്പിക്കൂ",
+ "watch.connect.notNow": "ഇപ്പോൾ വേണ്ട",
+ "watch.connect.failed": "ഹെൽത്തിൽ എത്താനായില്ല. വീണ്ടും ശ്രമിക്കൂ.",
+ "watch.go.title": "അടുത്ത നേട്ടത്തിലേക്ക് ഓടൂ.",
+ "watch.go.run": "ഓട്ടം തുടങ്ങൂ",
+ "watch.go.walk": "നടത്തം തുടങ്ങൂ",
+ "watch.go.spoken": "ശബ്ദ കൗണ്ട്ഡൗൺ",
+ "watch.go.proCaption": "Factum Pro-യിൽ ഉൾപ്പെടുന്നു",
+ "watch.pro.title": "Factum Pro",
+ "watch.pro.body": "കൈത്തണ്ടയിൽ നിന്നുള്ള ഓട്ടം Factum Pro-യിൽ. iPhone-ലെ Factum-ൽ സബ്സ്ക്രൈബ് ചെയ്യൂ.",
+ "watch.pro.open": "iPhone-ൽ തുറക്കൂ",
+ "watch.pro.restore": "പുനഃസ്ഥാപിക്കൂ",
+ "watch.pro.none": "സബ്സ്ക്രിപ്ഷൻ കണ്ടെത്തിയില്ല.",
+ "watch.pro.unreachable": "App Store-ൽ എത്താനായില്ല.",
+ "watch.run.next": "അടുത്തത്: %1$@, %2$@",
+ "watch.run.to": "ലക്ഷ്യം: %@",
+ "watch.run.countdownA11y": "%2$@ എത്താൻ ഇനി %1$@",
+ "watch.run.hit.run": "ഇപ്പോൾ ഓടിയ ദൂരം: %@.",
+ "watch.run.hit.walk": "ഇപ്പോൾ നടന്ന ദൂരം: %@.",
+ "watch.run.hit.wheelchair": "ഇപ്പോൾ പിന്നിട്ട ദൂരം: %@.",
+ "watch.run.paused": "നിർത്തി",
+ "watch.run.pause": "നിർത്തൂ",
+ "watch.run.resume": "തുടരൂ",
+ "watch.run.holdToEnd": "അമർത്തിപ്പിടിക്കൂ",
+ "watch.run.end": "ഓട്ടമോ നടത്തമോ അവസാനിപ്പിക്കൂ",
+ "watch.run.saving": "സേവ് ചെയ്യുന്നു",
+ "watch.run.paceKm": "%@ /കി.മീ",
+ "watch.run.paceMi": "%@ /മൈൽ",
+ "watch.run.noGPS": "GPS ഇല്ല. ചുവടുകൾ എണ്ണുന്നു.",
+ "watch.run.precise": "കൃത്യ ലൊക്കേഷൻ ഓഫാണ്.",
+ "watch.run.notRecording": "ഹെൽത്തിൽ സേവ് ആകുന്നില്ല.",
+ "watch.summary.none.run": "ഒരു ഓട്ടം.",
+ "watch.summary.none.walk": "ഒരു നടത്തം.",
+ "watch.summary.one.run": "ഒരു ഓട്ടം. ഒരു നേട്ടം.",
+ "watch.summary.feats.run": {
+  "plural": {
+   "one": "ഒരു ഓട്ടം. %2$@ നേട്ടം.",
+   "other": "ഒരു ഓട്ടം. %2$@ നേട്ടങ്ങൾ."
+  }
+ },
+ "watch.summary.one.walk": "ഒരു നടത്തം. ഒരു നേട്ടം.",
+ "watch.summary.feats.walk": {
+  "plural": {
+   "one": "ഒരു നടത്തം. %2$@ നേട്ടം.",
+   "other": "ഒരു നടത്തം. %2$@ നേട്ടങ്ങൾ."
+  }
+ },
+ "watch.summary.stats": "%1$@, %2$@",
+ "watch.summary.done": "പൂർത്തിയായി",
+ "watch.complication.name": "നിങ്ങളുടെ ദിവസം",
+ "watch.complication.description": "ഇന്നത്തെ ദൂരവും അതിന്റെ താരതമ്യവും.",
+ "watch.complication.today": "ഇന്ന് %@",
+ "watch.complication.noComparison": "ഇന്നത്തെ താരതമ്യത്തിന് Factum തുറക്കൂ.",
+ "watch.complication.open": "നിങ്ങളുടെ ദിവസം കാണാൻ Factum തുറക്കൂ.",
+ "watch.complication.pro": "Factum Pro നിങ്ങളുടെ ദിവസം ഇവിടെ കാണിക്കും."
+}

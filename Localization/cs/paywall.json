@@ -1,0 +1,74 @@
+{
+ "paywall.headline": "Větší mety s Factum Pro.",
+ "paywall.feature.history": "Celá Sbírka, nejen 30 dní",
+ "paywall.feature.feats": "Shrnutí tvého měsíce",
+ "paywall.feature.target": "Výběr mety, ke které běžíš",
+ "paywall.feature.spoken": "Hlasové odpočítávání při běhu",
+ "paywall.feature.watch": "Celá aplikace pro Apple Watch a komplikace",
+ "paywall.feature.widgets": "Všechny widgety",
+ "paywall.feature.share": "Více stylů obrázků ke sdílení",
+ "paywall.free": "Dnes, Tvůj týden, živé běhy a posledních 30 dní zůstávají zdarma.",
+ "paywall.plan.monthly": "Měsíční",
+ "paywall.plan.sixmonths": "6 měsíců",
+ "paywall.plan.yearly": "Roční",
+ "paywall.bestvalue": "Nejvýhodnější",
+ "paywall.price.monthly": "%@ měsíčně",
+ "paywall.price.sixmonths": "%@ za 6 měsíců",
+ "paywall.price.yearly": "%@ ročně",
+ "paywall.permonth": "%@ měsíčně",
+ "paywall.saving": "O %@ levnější než měsíční",
+ "paywall.cta.trial": "Vyzkoušet zdarma",
+ "paywall.cta.subscribe": "Předplatit",
+ "paywall.terms.monthly": "%@ měsíčně. Obnovuje se každý měsíc, dokud předplatné nezrušíš.",
+ "paywall.terms.sixmonths": "%@ za 6 měsíců. Obnovuje se, dokud předplatné nezrušíš.",
+ "paywall.terms.yearly": "%@ ročně. Obnovuje se každý rok, dokud předplatné nezrušíš.",
+ "paywall.payment": "Platí se přes účet Apple. Zruš v Nastavení aspoň den před obnovením.",
+ "paywall.keep": "Když Pro skončí, nic se nesmaže.",
+ "paywall.restore": "Obnovit nákupy",
+ "paywall.terms.link": "Podmínky použití",
+ "paywall.privacy.link": "Soukromí",
+ "paywall.manage": "Spravovat předplatné",
+ "paywall.active": "Máš Factum Pro.",
+ "paywall.unavailable": "App Store neodpovídá, takže nejsou k dispozici ceny. Zkus to znovu, až budeš online.",
+ "paywall.retry": "Zkusit znovu",
+ "paywall.pending": "Čeká se na schválení. Po schválení se Pro zapne samo.",
+ "paywall.failed": "Nákup neproběhl. Zkus to prosím znovu.",
+ "paywall.restore.done": "Factum Pro je zpět.",
+ "paywall.restore.none": "Na tomto účtu Apple není co obnovit.",
+ "paywall.restore.failed": "App Store není dostupný. Zkus to později.",
+ "paywall.trial.days": {
+  "plural": {
+   "one": "%lld den zdarma",
+   "few": "%lld dny zdarma",
+   "other": "%lld dní zdarma"
+  }
+ },
+ "paywall.terms.monthly.trial": {
+  "plural": {
+   "one": "%1$lld den zdarma, pak %2$@ měsíčně. Obnovuje se každý měsíc, dokud nezrušíš.",
+   "few": "%1$lld dny zdarma, pak %2$@ měsíčně. Obnovuje se každý měsíc, dokud nezrušíš.",
+   "other": "%1$lld dní zdarma, pak %2$@ měsíčně. Obnovuje se každý měsíc, dokud nezrušíš."
+  }
+ },
+ "paywall.terms.sixmonths.trial": {
+  "plural": {
+   "one": "%1$lld den zdarma, pak %2$@ za 6 měsíců. Obnovuje se, dokud nezrušíš.",
+   "few": "%1$lld dny zdarma, pak %2$@ za 6 měsíců. Obnovuje se, dokud nezrušíš.",
+   "other": "%1$lld dní zdarma, pak %2$@ za 6 měsíců. Obnovuje se, dokud nezrušíš."
+  }
+ },
+ "paywall.terms.yearly.trial": {
+  "plural": {
+   "one": "%1$lld den zdarma, pak %2$@ ročně. Obnovuje se každý rok, dokud nezrušíš.",
+   "few": "%1$lld dny zdarma, pak %2$@ ročně. Obnovuje se každý rok, dokud nezrušíš.",
+   "other": "%1$lld dní zdarma, pak %2$@ ročně. Obnovuje se každý rok, dokud nezrušíš."
+  }
+ },
+ "paywall.reminder": {
+  "plural": {
+   "one": "Připomeneme se %lld den před koncem zkušební doby.",
+   "few": "Připomeneme se %lld dny před koncem zkušební doby.",
+   "other": "Připomeneme se %lld dní před koncem zkušební doby."
+  }
+ }
+}

@@ -1,0 +1,90 @@
+{
+ "watch.today.sofar": "আজ এ পর্যন্ত",
+ "watch.today.example": "উদাহরণের দিন",
+ "watch.today.onFoot": "পায়ে হেঁটে",
+ "watch.today.steps": {
+  "plural": {
+   "one": "%lld পদক্ষেপ",
+   "other": "%lld পদক্ষেপ"
+  }
+ },
+ "watch.today.pushes": {
+  "plural": {
+   "one": "%lld পুশ",
+   "other": "%lld পুশ"
+  }
+ },
+ "watch.today.flights": {
+  "plural": {
+   "one": "সিঁড়ি %lld তলা",
+   "other": "সিঁড়ি %lld তলা"
+  }
+ },
+ "watch.today.a11y": "আজ আপনি %@ চলেছেন।",
+ "watch.today.noData.title": "আজ চলাচলের ডেটা নেই।",
+ "watch.today.noData.detail": "হেলথের অনুমতি বন্ধ থাকতে পারে, বা ঘড়িটি সঙ্গে ছিল না।",
+ "watch.today.tooLittle": "আজ অল্প একটু চলাচল রেকর্ড হয়েছে।",
+ "watch.today.paused": "রিক্যাপ বিরতিতে আছে।",
+ "watch.today.confirm": "বেশ বড় সংখ্যা। %@ কি ঠিক?",
+ "watch.today.confirmYes": "হ্যাঁ, ঠিক",
+ "watch.share.button": "iPhone থেকে শেয়ার করুন",
+ "watch.handoff.title": "iPhone-এ Factum খুলুন",
+ "watch.handoff.share": "সেখান থেকে দিনটি শেয়ার করুন।",
+ "watch.connect.headline": "আজ দারুণ কিছু করেছেন। দেখুন কী।",
+ "watch.connect.highlight": "দেখুন কী।",
+ "watch.connect.button": "Apple Health জুড়ুন",
+ "watch.connect.notNow": "এখন নয়",
+ "watch.connect.failed": "হেলথে পৌঁছানো যায়নি। আবার চেষ্টা করুন।",
+ "watch.go.title": "পরের কীর্তির দিকে দৌড়ান।",
+ "watch.go.run": "দৌড় শুরু",
+ "watch.go.walk": "হাঁটা শুরু",
+ "watch.go.spoken": "কণ্ঠে কাউন্টডাউন",
+ "watch.go.proCaption": "Factum Pro-তে আছে",
+ "watch.pro.title": "Factum Pro",
+ "watch.pro.body": "কব্জি থেকে দৌড় Factum Pro-তে আছে। iPhone-এ Factum থেকে সাবস্ক্রাইব করুন।",
+ "watch.pro.open": "iPhone-এ খুলুন",
+ "watch.pro.restore": "কেনা পুনরুদ্ধার",
+ "watch.pro.none": "কোনো সাবস্ক্রিপশন নেই।",
+ "watch.pro.unreachable": "App Store-এ পৌঁছানো যায়নি।",
+ "watch.run.next": "এরপর: %1$@, %2$@",
+ "watch.run.to": "%@ পর্যন্ত",
+ "watch.run.countdownA11y": "%2$@ পর্যন্ত বাকি %1$@",
+ "watch.run.hit.run": "দৌড়ে পেরোলেন: %@।",
+ "watch.run.hit.walk": "হেঁটে পেরোলেন: %@।",
+ "watch.run.hit.wheelchair": "পেরোলেন: %@।",
+ "watch.run.paused": "বিরতিতে",
+ "watch.run.pause": "থামান",
+ "watch.run.resume": "আবার চালু",
+ "watch.run.holdToEnd": "শেষ করতে ধরুন",
+ "watch.run.end": "দৌড় বা হাঁটা শেষ করুন",
+ "watch.run.saving": "সেভ হচ্ছে",
+ "watch.run.paceKm": "%@ /কিমি",
+ "watch.run.paceMi": "%@ /মাইল",
+ "watch.run.noGPS": "GPS নেই। চলাচল গুনছি।",
+ "watch.run.precise": "সুনির্দিষ্ট লোকেশন বন্ধ।",
+ "watch.run.notRecording": "হেলথে সেভ হচ্ছে না।",
+ "watch.summary.none.run": "এক দৌড়।",
+ "watch.summary.none.walk": "এক হাঁটা।",
+ "watch.summary.one.run": "এক দৌড়। এক কীর্তি।",
+ "watch.summary.feats.run": {
+  "plural": {
+   "one": "এক দৌড়। %2$@টি কীর্তি।",
+   "other": "এক দৌড়। %2$@টি কীর্তি।"
+  }
+ },
+ "watch.summary.one.walk": "এক হাঁটা। এক কীর্তি।",
+ "watch.summary.feats.walk": {
+  "plural": {
+   "one": "এক হাঁটা। %2$@টি কীর্তি।",
+   "other": "এক হাঁটা। %2$@টি কীর্তি।"
+  }
+ },
+ "watch.summary.stats": "%1$@, %2$@",
+ "watch.summary.done": "সম্পন্ন",
+ "watch.complication.name": "আপনার দিন",
+ "watch.complication.description": "আজকের দূরত্ব আর তা কীসের সমান।",
+ "watch.complication.today": "আজ %@",
+ "watch.complication.noComparison": "আজকের তুলনা দেখতে Factum খুলুন।",
+ "watch.complication.open": "দিন দেখতে Factum খুলুন।",
+ "watch.complication.pro": "Factum Pro এখানে আপনার দিন দেখায়।"
+}

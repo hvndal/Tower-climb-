@@ -1,0 +1,85 @@
+{
+ "watch.today.sofar": "오늘 지금까지",
+ "watch.today.example": "예시 데이터",
+ "watch.today.onFoot": "두 발로",
+ "watch.today.steps": {
+  "plural": {
+   "other": "%lld걸음"
+  }
+ },
+ "watch.today.pushes": {
+  "plural": {
+   "other": "밀기 %lld번"
+  }
+ },
+ "watch.today.flights": {
+  "plural": {
+   "other": "계단 %lld층"
+  }
+ },
+ "watch.today.a11y": "오늘 %@ 이동했어요.",
+ "watch.today.noData.title": "오늘 움직임 데이터가 없어요.",
+ "watch.today.noData.detail": "건강 접근이 꺼져 있거나 시계를 두고 왔을 수 있어요.",
+ "watch.today.tooLittle": "오늘은 움직임이 조금만 기록됐어요.",
+ "watch.today.paused": "리캡이 일시정지됐어요.",
+ "watch.today.confirm": "엄청난 거리네요. %@ 맞나요?",
+ "watch.today.confirmYes": "네, 맞아요",
+ "watch.share.button": "iPhone에서 공유",
+ "watch.handoff.title": "iPhone에서 Factum 열기",
+ "watch.handoff.share": "거기에서 하루를 공유하세요.",
+ "watch.connect.headline": "오늘 멋진 일을 했어요. 뭔지 볼까요?",
+ "watch.connect.highlight": "뭔지 볼까요?",
+ "watch.connect.button": "Apple 건강 연결",
+ "watch.connect.notNow": "나중에",
+ "watch.connect.failed": "건강 앱에 연결 못 했어요. 다시 시도하세요.",
+ "watch.go.title": "다음 업적까지 달려요.",
+ "watch.go.run": "달리기 시작",
+ "watch.go.walk": "걷기 시작",
+ "watch.go.spoken": "음성 카운트다운",
+ "watch.go.proCaption": "Factum Pro에 포함",
+ "watch.pro.title": "Factum Pro",
+ "watch.pro.body": "손목에서 시작하는 달리기는 Factum Pro 기능이에요. iPhone의 Factum에서 구독하세요.",
+ "watch.pro.open": "iPhone에서 열기",
+ "watch.pro.restore": "구입 복원",
+ "watch.pro.none": "구독을 찾지 못했어요.",
+ "watch.pro.unreachable": "App Store에 연결할 수 없었어요.",
+ "watch.run.next": "다음: %1$@, %2$@",
+ "watch.run.to": "%@까지",
+ "watch.run.countdownA11y": "%2$@까지 %1$@",
+ "watch.run.hit.run": "방금 %@만큼 달렸어요.",
+ "watch.run.hit.walk": "방금 %@만큼 걸었어요.",
+ "watch.run.hit.wheelchair": "방금 %@만큼 지나왔어요.",
+ "watch.run.paused": "일시정지됨",
+ "watch.run.pause": "일시정지",
+ "watch.run.resume": "계속하기",
+ "watch.run.holdToEnd": "길게 눌러 종료",
+ "watch.run.end": "달리기·걷기 종료",
+ "watch.run.saving": "저장 중",
+ "watch.run.paceKm": "%@ /km",
+ "watch.run.paceMi": "%@ /mi",
+ "watch.run.noGPS": "GPS 없음. 걸음으로 재는 중.",
+ "watch.run.precise": "정확한 위치가 꺼져 있어요.",
+ "watch.run.notRecording": "건강 앱에 저장 안 됨.",
+ "watch.summary.none.run": "달리기 한 번.",
+ "watch.summary.none.walk": "걷기 한 번.",
+ "watch.summary.one.run": "달리기 한 번. 업적 하나.",
+ "watch.summary.feats.run": {
+  "plural": {
+   "other": "달리기 한 번. 업적 %2$@개."
+  }
+ },
+ "watch.summary.one.walk": "걷기 한 번. 업적 하나.",
+ "watch.summary.feats.walk": {
+  "plural": {
+   "other": "걷기 한 번. 업적 %2$@개."
+  }
+ },
+ "watch.summary.stats": "%1$@, %2$@",
+ "watch.summary.done": "완료",
+ "watch.complication.name": "나의 하루",
+ "watch.complication.description": "오늘 움직인 거리와 비교.",
+ "watch.complication.today": "오늘 %@",
+ "watch.complication.noComparison": "Factum을 열어 오늘의 비교를 확인하세요.",
+ "watch.complication.open": "Factum을 열어 하루를 확인하세요.",
+ "watch.complication.pro": "여기에 하루를 보여주는 건 Factum Pro예요."
+}

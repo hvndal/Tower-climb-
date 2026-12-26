@@ -1,0 +1,20 @@
+{
+ "collection.empty": "Tu sa budú zbierať vaše míľniky.",
+ "collection.filter": "Filter",
+ "collection.filter.all": "Všetko",
+ "collection.settings": "Nastavenia",
+ "collection.kind.transport": "Doprava",
+ "collection.kind.food": "Jedlo",
+ "collection.kind.science": "Veda",
+ "collection.kind.deep": "Hlbiny mora",
+ "collection.kind.odd": "Kuriozity",
+ "collection.date.week": "Týždeň od %@",
+ "collection.date.run": "Pri behu, %@",
+ "collection.older.note": "Staršie zostávajú vo vašom iPhone. Factum Pro zobrazí všetky.",
+ "collection.older.button": "Zobraziť Factum Pro",
+ "collection.truth.recorded": "Doložený fakt",
+ "collection.truth.disputed": "Sporné: zdroje sa líšia",
+ "collection.truth.legend": "Legenda",
+ "collection.detail.source": "Zdroj: %@",
+ "collection.detail.run": "Prekonané na trase %@."
+}

@@ -1,0 +1,9 @@
+{
+ "onboarding.welcome.headline": "Bugün harika bir şey yaptın.\nNe olduğunu gör.",
+ "onboarding.welcome.highlight": "Ne olduğunu gör.",
+ "onboarding.welcome.connect": "Apple Sağlık’ı bağla",
+ "onboarding.welcome.notnow": "Şimdi değil",
+ "onboarding.connect.failed": "Apple Sağlık açılmadı. Tekrar dene.",
+ "onboarding.notifications.body": "Günde en fazla bir bildirim, akşam ve yalnızca hareket ettiysen. Kilit Ekranı’nda sayı görünmez.",
+ "onboarding.continue": "Devam"
+}

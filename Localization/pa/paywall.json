@@ -1,0 +1,69 @@
+{
+ "paywall.headline": "Factum Pro ਨਾਲ ਵੱਡੇ ਕਾਰਨਾਮੇ।",
+ "paywall.feature.history": "ਤੁਹਾਡਾ ਪੂਰਾ ਸੰਗ੍ਰਹਿ, ਸਿਰਫ਼ 30 ਦਿਨ ਨਹੀਂ",
+ "paywall.feature.feats": "ਤੁਹਾਡੇ ਮਹੀਨੇ ਦਾ ਸਾਰ",
+ "paywall.feature.target": "ਚੁਣੋ ਕਿ ਕਿਹੜੇ ਕਾਰਨਾਮੇ ਵੱਲ ਦੌੜਨਾ ਹੈ",
+ "paywall.feature.spoken": "ਦੌੜਦੇ ਸਮੇਂ ਬੋਲਵੀਂ ਗਿਣਤੀ",
+ "paywall.feature.watch": "ਪੂਰੀ Apple Watch ਐਪ ਅਤੇ ਕੰਪਲੀਕੇਸ਼ਨਾਂ",
+ "paywall.feature.widgets": "ਹਰ ਵਿਜੇਟ",
+ "paywall.feature.share": "ਸਾਂਝੀਆਂ ਤਸਵੀਰਾਂ ਲਈ ਹੋਰ ਸਟਾਈਲ",
+ "paywall.free": "ਅੱਜ, ਤੁਹਾਡਾ ਹਫ਼ਤਾ, ਲਾਈਵ ਦੌੜਾਂ ਅਤੇ ਪਿਛਲੇ 30 ਦਿਨ ਮੁਫ਼ਤ ਰਹਿੰਦੇ ਹਨ।",
+ "paywall.plan.monthly": "ਮਹੀਨਾਵਾਰ",
+ "paywall.plan.sixmonths": "6 ਮਹੀਨੇ",
+ "paywall.plan.yearly": "ਸਾਲਾਨਾ",
+ "paywall.bestvalue": "ਸਭ ਤੋਂ ਕਿਫ਼ਾਇਤੀ",
+ "paywall.price.monthly": "%@ ਪ੍ਰਤੀ ਮਹੀਨਾ",
+ "paywall.price.sixmonths": "%@ ਹਰ 6 ਮਹੀਨੇ",
+ "paywall.price.yearly": "%@ ਪ੍ਰਤੀ ਸਾਲ",
+ "paywall.permonth": "%@ ਪ੍ਰਤੀ ਮਹੀਨਾ",
+ "paywall.saving": "ਮਹੀਨਾਵਾਰ ਤੋਂ %@ ਘੱਟ",
+ "paywall.trial.days": {
+  "plural": {
+   "one": "%lld ਦਿਨ ਮੁਫ਼ਤ",
+   "other": "%lld ਦਿਨ ਮੁਫ਼ਤ"
+  }
+ },
+ "paywall.cta.trial": "ਮੁਫ਼ਤ ਅਜ਼ਮਾਇਸ਼ ਸ਼ੁਰੂ ਕਰੋ",
+ "paywall.cta.subscribe": "ਸਬਸਕ੍ਰਾਈਬ ਕਰੋ",
+ "paywall.terms.monthly": "%@ ਪ੍ਰਤੀ ਮਹੀਨਾ। ਰੱਦ ਕਰਨ ਤੱਕ ਹਰ ਮਹੀਨੇ ਨਵਿਆਇਆ ਜਾਂਦਾ ਹੈ।",
+ "paywall.terms.sixmonths": "%@ ਹਰ 6 ਮਹੀਨੇ। ਰੱਦ ਕਰਨ ਤੱਕ ਨਵਿਆਇਆ ਜਾਂਦਾ ਹੈ।",
+ "paywall.terms.yearly": "%@ ਪ੍ਰਤੀ ਸਾਲ। ਰੱਦ ਕਰਨ ਤੱਕ ਹਰ ਸਾਲ ਨਵਿਆਇਆ ਜਾਂਦਾ ਹੈ।",
+ "paywall.terms.monthly.trial": {
+  "plural": {
+   "one": "%1$lld ਦਿਨ ਮੁਫ਼ਤ, ਫਿਰ %2$@ ਪ੍ਰਤੀ ਮਹੀਨਾ। ਰੱਦ ਕਰਨ ਤੱਕ ਹਰ ਮਹੀਨੇ ਨਵਿਆਇਆ ਜਾਂਦਾ ਹੈ।",
+   "other": "%1$lld ਦਿਨ ਮੁਫ਼ਤ, ਫਿਰ %2$@ ਪ੍ਰਤੀ ਮਹੀਨਾ। ਰੱਦ ਕਰਨ ਤੱਕ ਹਰ ਮਹੀਨੇ ਨਵਿਆਇਆ ਜਾਂਦਾ ਹੈ।"
+  }
+ },
+ "paywall.terms.sixmonths.trial": {
+  "plural": {
+   "one": "%1$lld ਦਿਨ ਮੁਫ਼ਤ, ਫਿਰ %2$@ ਹਰ 6 ਮਹੀਨੇ। ਰੱਦ ਕਰਨ ਤੱਕ ਨਵਿਆਇਆ ਜਾਂਦਾ ਹੈ।",
+   "other": "%1$lld ਦਿਨ ਮੁਫ਼ਤ, ਫਿਰ %2$@ ਹਰ 6 ਮਹੀਨੇ। ਰੱਦ ਕਰਨ ਤੱਕ ਨਵਿਆਇਆ ਜਾਂਦਾ ਹੈ।"
+  }
+ },
+ "paywall.terms.yearly.trial": {
+  "plural": {
+   "one": "%1$lld ਦਿਨ ਮੁਫ਼ਤ, ਫਿਰ %2$@ ਪ੍ਰਤੀ ਸਾਲ। ਰੱਦ ਕਰਨ ਤੱਕ ਹਰ ਸਾਲ ਨਵਿਆਇਆ ਜਾਂਦਾ ਹੈ।",
+   "other": "%1$lld ਦਿਨ ਮੁਫ਼ਤ, ਫਿਰ %2$@ ਪ੍ਰਤੀ ਸਾਲ। ਰੱਦ ਕਰਨ ਤੱਕ ਹਰ ਸਾਲ ਨਵਿਆਇਆ ਜਾਂਦਾ ਹੈ।"
+  }
+ },
+ "paywall.reminder": {
+  "plural": {
+   "one": "ਅਜ਼ਮਾਇਸ਼ ਖਤਮ ਹੋਣ ਤੋਂ %lld ਦਿਨ ਪਹਿਲਾਂ ਅਸੀਂ ਯਾਦ ਕਰਾਵਾਂਗੇ।",
+   "other": "ਅਜ਼ਮਾਇਸ਼ ਖਤਮ ਹੋਣ ਤੋਂ %lld ਦਿਨ ਪਹਿਲਾਂ ਅਸੀਂ ਯਾਦ ਕਰਾਵਾਂਗੇ।"
+  }
+ },
+ "paywall.payment": "ਭੁਗਤਾਨ ਤੁਹਾਡੇ Apple ਖਾਤੇ ਰਾਹੀਂ। ਨਵਿਆਉਣ ਤੋਂ ਘੱਟੋ-ਘੱਟ ਇੱਕ ਦਿਨ ਪਹਿਲਾਂ ਸੈਟਿੰਗਾਂ ਵਿੱਚ ਰੱਦ ਕਰੋ।",
+ "paywall.keep": "Pro ਖਤਮ ਹੋਵੇ ਤਾਂ ਵੀ ਕੁਝ ਨਹੀਂ ਮਿਟਦਾ।",
+ "paywall.restore": "ਖਰੀਦਾਂ ਬਹਾਲ ਕਰੋ",
+ "paywall.terms.link": "ਵਰਤੋਂ ਦੀਆਂ ਸ਼ਰਤਾਂ",
+ "paywall.privacy.link": "ਪਰਦੇਦਾਰੀ",
+ "paywall.manage": "ਸਬਸਕ੍ਰਿਪਸ਼ਨ ਸੰਭਾਲੋ",
+ "paywall.active": "ਤੁਹਾਡੇ ਕੋਲ Factum Pro ਹੈ।",
+ "paywall.unavailable": "App Store ਜਵਾਬ ਨਹੀਂ ਦੇ ਰਿਹਾ, ਇਸ ਲਈ ਕੀਮਤਾਂ ਨਹੀਂ ਦਿਖ ਸਕਦੀਆਂ। ਆਨਲਾਈਨ ਹੋ ਕੇ ਦੁਬਾਰਾ ਕੋਸ਼ਿਸ਼ ਕਰੋ।",
+ "paywall.retry": "ਦੁਬਾਰਾ ਕੋਸ਼ਿਸ਼ ਕਰੋ",
+ "paywall.pending": "ਮਨਜ਼ੂਰੀ ਦੀ ਉਡੀਕ ਹੈ। ਮਨਜ਼ੂਰ ਹੁੰਦੇ ਹੀ Pro ਆਪੇ ਚਾਲੂ ਹੋ ਜਾਵੇਗਾ।",
+ "paywall.failed": "ਖਰੀਦ ਪੂਰੀ ਨਹੀਂ ਹੋਈ। ਕਿਰਪਾ ਕਰਕੇ ਦੁਬਾਰਾ ਕੋਸ਼ਿਸ਼ ਕਰੋ।",
+ "paywall.restore.done": "Factum Pro ਵਾਪਸ ਆ ਗਿਆ।",
+ "paywall.restore.none": "ਇਸ Apple ਖਾਤੇ 'ਤੇ ਬਹਾਲ ਕਰਨ ਲਈ ਕੋਈ ਸਬਸਕ੍ਰਿਪਸ਼ਨ ਨਹੀਂ।",
+ "paywall.restore.failed": "App Store ਤੱਕ ਪਹੁੰਚ ਨਹੀਂ ਹੋਈ। ਬਾਅਦ ਵਿੱਚ ਕੋਸ਼ਿਸ਼ ਕਰੋ।"
+}

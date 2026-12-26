@@ -1,0 +1,18 @@
+{
+ "shortcut.today": [
+  "Cosa ho fatto oggi in ${applicationName}",
+  "Quanta strada ho fatto oggi con ${applicationName}"
+ ],
+ "shortcut.startRun": [
+  "Inizia una corsa con ${applicationName}",
+  "Fai partire una corsa in ${applicationName}"
+ ],
+ "shortcut.showDay": [
+  "Mostra la mia giornata in ${applicationName}",
+  "Apri la mia giornata con ${applicationName}"
+ ],
+ "shortcut.showWeek": [
+  "Mostra la mia settimana in ${applicationName}",
+  "Apri la mia settimana con ${applicationName}"
+ ]
+}

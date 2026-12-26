@@ -1,0 +1,23 @@
+{
+ "widget.today.name": "ഇന്ന്",
+ "widget.today.description": "നിങ്ങളുടെ ദിവസം എത്രത്തോളമായി.",
+ "widget.today.empty": "ദിവസം കാണാൻ Factum തുറക്കൂ.",
+ "widget.today.empty.short": "Factum തുറക്കൂ",
+ "widget.today.distance": "ഇന്ന് %@",
+ "widget.today.under": "ഇന്ന്",
+ "widget.today.ready": "നിങ്ങളുടെ ദിവസം തയ്യാർ.",
+ "widget.example": "ഉദാഹരണ ദിവസം",
+ "widget.locked": "ഈ വിജറ്റ് Factum Pro-യിൽ ലഭിക്കും.",
+ "widget.locked.short": "Factum Pro",
+ "widget.live.run": "ഓട്ടം",
+ "widget.live.walk": "നടത്തം",
+ "widget.live.paused": "നിർത്തി",
+ "widget.live.togo": "%2$@: ഇനി %1$@",
+ "widget.live.next": "അടുത്തത്: %1$@, %2$@",
+ "widget.live.passed": {
+  "plural": {
+   "one": "%lld നേട്ടം പിന്നിട്ടു",
+   "other": "%lld നേട്ടങ്ങൾ പിന്നിട്ടു"
+  }
+ }
+}

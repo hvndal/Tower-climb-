@@ -1,0 +1,8 @@
+{
+ "CFBundleDisplayName": "Factum",
+ "NSHealthShareUsageDescription": "Factum liest deine Schritte, Distanz und Stockwerke, um zu zeigen, was dein Tag ergibt. Deine Health-Daten bleiben auf deinem Gerät.",
+ "NSHealthUpdateUsageDescription": "Factum sichert deine Läufe und Spaziergänge samt Route in Health.",
+ "NSLocationWhenInUseUsageDescription": "Factum nutzt deinen Standort nur während eines Laufs oder Spaziergangs, den du startest, um die Distanz zu messen und die Route zu zeichnen.",
+ "NSMotionUsageDescription": "Factum zählt deine Schritte, um die Distanz zu schätzen, wenn kein GPS verfügbar ist.",
+ "NSPhotoLibraryAddUsageDescription": "Factum sichert ein Bild in deiner Fotomediathek, wenn du auf „Sichern“ tippst."
+}

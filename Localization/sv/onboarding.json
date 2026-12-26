@@ -1,0 +1,9 @@
+{
+ "onboarding.welcome.headline": "Du har gjort något stort i dag.\nSe vad.",
+ "onboarding.welcome.highlight": "Se vad.",
+ "onboarding.welcome.connect": "Anslut Apple Hälsa",
+ "onboarding.welcome.notnow": "Inte nu",
+ "onboarding.connect.failed": "Apple Hälsa öppnades inte. Försök igen.",
+ "onboarding.notifications.body": "Högst en notis om dagen, på kvällen, och bara när du har rört dig. Inga siffror på låsskärmen.",
+ "onboarding.continue": "Fortsätt"
+}

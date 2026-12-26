@@ -1,0 +1,69 @@
+{
+ "paywall.headline": "Μεγαλύτεροι άθλοι με Factum Pro.",
+ "paywall.feature.history": "Όλη η Συλλογή σου, όχι μόνο 30 μέρες",
+ "paywall.feature.feats": "Ο μήνας σου σε ανασκόπηση",
+ "paywall.feature.target": "Διάλεξε τον άθλο προς τον οποίο τρέχεις",
+ "paywall.feature.spoken": "Φωνητικές αντίστροφες μετρήσεις όσο τρέχεις",
+ "paywall.feature.watch": "Πλήρης εφαρμογή Apple Watch και επιπλοκές",
+ "paywall.feature.widgets": "Όλα τα widget",
+ "paywall.feature.share": "Περισσότερα στιλ εικόνων κοινοποίησης",
+ "paywall.free": "Το Σήμερα, η Εβδομάδα σου, οι ζωντανές διαδρομές και οι τελευταίες 30 μέρες μένουν δωρεάν.",
+ "paywall.plan.monthly": "Μηνιαίο",
+ "paywall.plan.sixmonths": "6 μήνες",
+ "paywall.plan.yearly": "Ετήσιο",
+ "paywall.bestvalue": "Πιο συμφέρον",
+ "paywall.price.monthly": "%@ τον μήνα",
+ "paywall.price.sixmonths": "%@ ανά 6 μήνες",
+ "paywall.price.yearly": "%@ τον χρόνο",
+ "paywall.permonth": "%@ τον μήνα",
+ "paywall.saving": "%@ λιγότερο από το μηνιαίο",
+ "paywall.trial.days": {
+  "plural": {
+   "one": "%lld μέρα δωρεάν",
+   "other": "%lld μέρες δωρεάν"
+  }
+ },
+ "paywall.cta.trial": "Δωρεάν δοκιμή",
+ "paywall.cta.subscribe": "Εγγραφή",
+ "paywall.terms.monthly": "%@ τον μήνα. Ανανεώνεται κάθε μήνα μέχρι να ακυρώσεις.",
+ "paywall.terms.sixmonths": "%@ ανά 6 μήνες. Ανανεώνεται μέχρι να ακυρώσεις.",
+ "paywall.terms.yearly": "%@ τον χρόνο. Ανανεώνεται κάθε χρόνο μέχρι να ακυρώσεις.",
+ "paywall.terms.monthly.trial": {
+  "plural": {
+   "one": "%1$lld μέρα δωρεάν, μετά %2$@ τον μήνα. Ανανεώνεται κάθε μήνα μέχρι να ακυρώσεις.",
+   "other": "%1$lld μέρες δωρεάν, μετά %2$@ τον μήνα. Ανανεώνεται κάθε μήνα μέχρι να ακυρώσεις."
+  }
+ },
+ "paywall.terms.sixmonths.trial": {
+  "plural": {
+   "one": "%1$lld μέρα δωρεάν, μετά %2$@ ανά 6 μήνες. Ανανεώνεται μέχρι να ακυρώσεις.",
+   "other": "%1$lld μέρες δωρεάν, μετά %2$@ ανά 6 μήνες. Ανανεώνεται μέχρι να ακυρώσεις."
+  }
+ },
+ "paywall.terms.yearly.trial": {
+  "plural": {
+   "one": "%1$lld μέρα δωρεάν, μετά %2$@ τον χρόνο. Ανανεώνεται κάθε χρόνο μέχρι να ακυρώσεις.",
+   "other": "%1$lld μέρες δωρεάν, μετά %2$@ τον χρόνο. Ανανεώνεται κάθε χρόνο μέχρι να ακυρώσεις."
+  }
+ },
+ "paywall.reminder": {
+  "plural": {
+   "one": "Σε ειδοποιούμε %lld μέρα πριν λήξει η δοκιμή.",
+   "other": "Σε ειδοποιούμε %lld μέρες πριν λήξει η δοκιμή."
+  }
+ },
+ "paywall.payment": "Πληρωμή από τον Λογαριασμό Apple σου. Ακύρωσε στις Ρυθμίσεις τουλάχιστον μία μέρα πριν την ανανέωση.",
+ "paywall.keep": "Αν λήξει το Pro, δεν διαγράφεται τίποτα.",
+ "paywall.restore": "Επαναφορά αγορών",
+ "paywall.terms.link": "Όροι χρήσης",
+ "paywall.privacy.link": "Απόρρητο",
+ "paywall.manage": "Διαχείριση συνδρομής",
+ "paywall.active": "Έχεις το Factum Pro.",
+ "paywall.unavailable": "Το App Store δεν απαντά, οπότε δεν υπάρχουν τιμές. Δοκίμασε ξανά όταν συνδεθείς στο διαδίκτυο.",
+ "paywall.retry": "Δοκίμασε ξανά",
+ "paywall.pending": "Αναμονή έγκρισης. Το Pro ενεργοποιείται μόνο του μόλις εγκριθεί.",
+ "paywall.failed": "Η αγορά δεν ολοκληρώθηκε. Δοκίμασε ξανά.",
+ "paywall.restore.done": "Το Factum Pro επανήλθε.",
+ "paywall.restore.none": "Καμία συνδρομή για επαναφορά σε αυτόν τον Λογαριασμό Apple.",
+ "paywall.restore.failed": "Δεν ήταν δυνατή η σύνδεση με το App Store. Δοκίμασε αργότερα."
+}

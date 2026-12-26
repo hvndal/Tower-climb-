@@ -1,0 +1,118 @@
+{
+  "share.action.share": "షేర్",
+  "share.action.shareAll": "అన్నీ షేర్",
+  "share.action.photo": "నా ఫోటో",
+  "share.action.save": "సేవ్",
+  "share.action.edit": "ఎడిట్",
+  "share.button.card": "ఈ కార్డ్‌ను షేర్ చేయండి",
+  "share.all.save": "అన్నీ ఫోటోస్‌లో సేవ్ చేయండి",
+  "share.cancel": "రద్దు",
+  "share.ok": "సరే",
+  "share.save.done": {
+    "plural": {
+      "one": "ఫోటోస్‌లో సేవ్ అయింది",
+      "other": "%lld చిత్రాలు ఫోటోస్‌లో సేవ్ అయ్యాయి"
+    }
+  },
+  "share.save.denied.title": "Factum ఫోటోస్‌లో చేర్చలేకపోతోంది",
+  "share.save.denied.message": "చిత్రాలు సేవ్ చేయడానికి, సెట్టింగ్‌లలో Factumకు ఫోటోలు చేర్చే అనుమతి ఇవ్వండి.",
+  "share.save.openSettings": "సెట్టింగ్‌లు తెరవండి",
+  "share.save.failed": "చిత్రాన్ని సేవ్ చేయలేకపోయాం.",
+  "share.error.render": "చిత్రాన్ని రూపొందించలేకపోయాం.",
+  "share.edit.title": "మీ కార్డ్",
+  "share.edit.format": "ఫార్మాట్",
+  "share.format.story": "స్టోరీ",
+  "share.format.post": "పోస్ట్",
+  "share.format.sticker": "నా ఫోటో",
+  "share.edit.name": "నా పేరు చూపించండి",
+  "share.edit.flights": "అంతస్తులు చూపించండి",
+  "share.edit.date": "తేదీ చూపించండి",
+  "share.edit.mark": "Factum గుర్తు",
+  "share.edit.done": "పూర్తయింది",
+  "share.mark.hide": "Factum గుర్తు కనిపిస్తోంది. దాచడానికి రెండుసార్లు నొక్కండి.",
+  "share.mark.show": "Factum గుర్తు దాగి ఉంది. చూపడానికి రెండుసార్లు నొక్కండి.",
+  "share.photo.title": "నా ఫోటో",
+  "share.photo.change": "ఫోటో మార్చండి",
+  "share.photo.hint": "స్టిక్కర్‌ను లాగండి, చిటికిలించండి, తిప్పండి.",
+  "share.photo.failed": "ఆ ఫోటో తెరవలేకపోయాం.",
+  "share.photo.sticker": "స్టిక్కర్",
+  "share.photo.move.up": "పైకి జరపండి",
+  "share.photo.move.down": "కిందికి జరపండి",
+  "share.photo.move.left": "ఎడమకు జరపండి",
+  "share.photo.move.right": "కుడికి జరపండి",
+  "share.photo.turn.left": "ఎడమకు తిప్పండి",
+  "share.photo.turn.right": "కుడికి తిప్పండి",
+  "share.image.example": "ఉదాహరణ రోజు",
+  "share.image.number.today": "ఈ రోజు %@ ప్రయాణించాను.",
+  "share.image.number.week": "ఈ వారం %@ ప్రయాణించాను.",
+  "share.image.number.month": "ఈ నెల %@ ప్రయాణించాను.",
+  "share.image.number.past": "నేను %@ ప్రయాణించాను.",
+  "share.image.number.detail.foot": "కాలినడకన",
+  "share.image.number.detail.wheelchair": "నా వీల్‌చైర్‌లో",
+  "share.image.foot.today": "ఈ రోజు కాలినడకన %@",
+  "share.image.pushed.today": "ఈ రోజు %@ పుష్ చేశాను",
+  "share.image.foot.soFar": "ఇప్పటివరకు కాలినడకన %@",
+  "share.image.pushed.soFar": "ఇప్పటివరకు %@ పుష్ చేశాను",
+  "share.image.foot.week": "ఈ వారం కాలినడకన %@",
+  "share.image.pushed.week": "ఈ వారం %@ పుష్ చేశాను",
+  "share.image.foot.month": "ఈ నెల కాలినడకన %@",
+  "share.image.pushed.month": "ఈ నెల %@ పుష్ చేశాను",
+  "share.image.foot.past": "కాలినడకన %@",
+  "share.image.pushed.past": "%@ పుష్ చేశాను",
+  "share.image.flights.today": {
+    "plural": {
+      "one": "ఈ రోజు %lld మెట్ల అంతస్తు",
+      "other": "ఈ రోజు %lld మెట్ల అంతస్తులు"
+    }
+  },
+  "share.image.flights.week": {
+    "plural": {
+      "one": "ఈ వారం %lld మెట్ల అంతస్తు",
+      "other": "ఈ వారం %lld మెట్ల అంతస్తులు"
+    }
+  },
+  "share.image.flights.month": {
+    "plural": {
+      "one": "ఈ నెల %lld మెట్ల అంతస్తు",
+      "other": "ఈ నెల %lld మెట్ల అంతస్తులు"
+    }
+  },
+  "share.image.flights.past": {
+    "plural": {
+      "one": "%lld మెట్ల అంతస్తు",
+      "other": "%lld మెట్ల అంతస్తులు"
+    }
+  },
+  "share.image.bestDay.one": "%@ నాడే ఎక్కువ భారం మోసింది.",
+  "share.image.bestDay.two": "%1$@, %2$@ ఎక్కువ భారం మోశాయి.",
+  "share.image.bestDay.detail.foot": "నా ఉత్తమ రోజున కాలినడకన %@",
+  "share.image.bestDay.detail.wheelchair": "నా ఉత్తమ రోజున %@ పుష్ చేశాను",
+  "share.image.about": "సుమారు %@",
+  "share.image.start": "ప్రారంభం",
+  "share.image.stat.onFoot": "కాలినడక",
+  "share.image.stat.pushed": "పుష్ దూరం",
+  "share.image.stat.bestDay": "ఉత్తమ రోజు",
+  "share.image.stat.flights": {
+    "plural": {
+      "one": "అంతస్తు",
+      "other": "అంతస్తులు"
+    }
+  },
+  "share.image.stat.steps": {
+    "plural": {
+      "one": "అడుగు",
+      "other": "అడుగులు"
+    }
+  },
+  "share.image.stat.pushes": {
+    "plural": {
+      "one": "పుష్",
+      "other": "పుష్‌లు"
+    }
+  },
+  "share.edit.style": "శైలి",
+  "share.style.classic": "క్లాసిక్",
+  "share.style.plain": "సాదా",
+  "share.style.lime": "లైమ్",
+  "share.style.pro": "సాదా, లైమ్ శైలులు Factum Proతో వస్తాయి."
+}

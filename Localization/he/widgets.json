@@ -1,0 +1,24 @@
+{
+ "widget.today.name": "היום",
+ "widget.today.description": "במה מסתכם היום שלכם.",
+ "widget.today.empty": "פתחו את Factum לראות את היום.",
+ "widget.today.empty.short": "פתחו את Factum",
+ "widget.today.distance": "%@ היום",
+ "widget.today.under": "היום",
+ "widget.today.ready": "היום שלכם מוכן.",
+ "widget.example": "יום לדוגמה",
+ "widget.locked": "הווידג׳ט הזה כלול ב-Factum Pro.",
+ "widget.locked.short": "Factum Pro",
+ "widget.live.run": "ריצה",
+ "widget.live.walk": "הליכה",
+ "widget.live.paused": "בהשהיה",
+ "widget.live.togo": "%1$@ עד %2$@",
+ "widget.live.next": "הבא: %1$@, %2$@",
+ "widget.live.passed": {
+  "plural": {
+   "one": "עברתם הישג אחד",
+   "two": "עברתם שני הישגים",
+   "other": "עברתם %lld הישגים"
+  }
+ }
+}

@@ -1,0 +1,20 @@
+{
+ "notify.day.0": "Twój dzień już jest. Tego nie zgadniesz.",
+ "notify.day.1": "Z dzisiaj coś się uzbierało. Zajrzyj i zobacz co.",
+ "notify.day.2": "Twój dzień ma porównanie. Raczej nie to, którego się spodziewasz.",
+ "notify.day.3": "Przyłożyliśmy twój dzień do świata. Rzuć okiem.",
+ "notify.day.4": "Twój dzień jest gotowy, a odpowiedź ciekawa.",
+ "notify.day.5": "Dzisiaj ma nową miarkę. Zobacz jaką.",
+ "notify.day.6": "W Twoim dniu czeka coś nieoczywistego.",
+ "notify.day.7": "Twój dzień zmierzony. Jednostka może zaskoczyć.",
+ "notify.week.0": "Twój tydzień już jest. Tego nie zgadniesz.",
+ "notify.week.1": "Twoje dni się sumują. Zobacz, co z nich wyszło.",
+ "notify.week.2": "Twój tydzień przyłożony do czegoś niespodziewanego.",
+ "notify.week.3": "Twój tydzień jest gotowy i ma ciekawy rozmiar.",
+ "notify.week.4": "Cały tydzień i jedna niecodzienna miarka. Zajrzyj.",
+ "notify.week.5": "Zsumowaliśmy twój tydzień. Wynik wart spojrzenia.",
+ "notify.week.6": "Twój tydzień ma własne porównanie. Dość osobliwe.",
+ "notify.week.7": "W Twoim tygodniu czeka coś nieoczywistego.",
+ "notify.trial.body": "Darmowy okres Factum Pro kończy się za dwa dni. Odnowi się, jeśli nie anulujesz.",
+ "system.spoken.countdown": "Dalej: %2$@. Zostało %1$@."
+}

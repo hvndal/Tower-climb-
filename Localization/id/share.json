@@ -1,0 +1,110 @@
+{
+ "share.action.share": "Bagikan",
+ "share.action.shareAll": "Bagi semua",
+ "share.action.photo": "Fotoku",
+ "share.action.save": "Simpan",
+ "share.action.edit": "Edit",
+ "share.button.card": "Bagikan kartu ini",
+ "share.all.save": "Simpan semua ke Foto",
+ "share.cancel": "Batal",
+ "share.ok": "OK",
+ "share.save.done": {
+  "plural": {
+   "other": "%lld gambar disimpan ke Foto"
+  }
+ },
+ "share.save.denied.title": "Factum tidak bisa menambah ke Foto",
+ "share.save.denied.message": "Untuk menyimpan gambar, izinkan Factum menambah foto di Pengaturan.",
+ "share.save.openSettings": "Buka Pengaturan",
+ "share.save.failed": "Gambar tidak bisa disimpan.",
+ "share.error.render": "Gambar tidak bisa dibuat.",
+ "share.edit.title": "Kartumu",
+ "share.edit.format": "Format",
+ "share.format.story": "Story",
+ "share.format.post": "Postingan",
+ "share.format.sticker": "Fotoku",
+ "share.edit.name": "Tampilkan namaku",
+ "share.edit.flights": "Tampilkan lantai",
+ "share.edit.date": "Tampilkan tanggal",
+ "share.edit.mark": "Tanda Factum",
+ "share.edit.done": "Selesai",
+ "share.mark.hide": "Tanda Factum tampil. Ketuk dua kali untuk sembunyikan.",
+ "share.mark.show": "Tanda Factum tersembunyi. Ketuk dua kali untuk tampilkan.",
+ "share.photo.title": "Fotoku",
+ "share.photo.change": "Ganti foto",
+ "share.photo.hint": "Seret, cubit, dan putar stikernya.",
+ "share.photo.failed": "Foto itu tidak bisa dibuka.",
+ "share.photo.sticker": "Stiker",
+ "share.photo.move.up": "Geser ke atas",
+ "share.photo.move.down": "Geser ke bawah",
+ "share.photo.move.left": "Geser ke kiri",
+ "share.photo.move.right": "Geser ke kanan",
+ "share.photo.turn.left": "Putar ke kiri",
+ "share.photo.turn.right": "Putar ke kanan",
+ "share.image.example": "Contoh hari",
+ "share.image.number.today": "Aku bergerak %@ hari ini.",
+ "share.image.number.week": "Aku bergerak %@ minggu ini.",
+ "share.image.number.month": "Aku bergerak %@ bulan ini.",
+ "share.image.number.past": "Aku bergerak %@.",
+ "share.image.number.detail.foot": "Berjalan kaki",
+ "share.image.number.detail.wheelchair": "Di kursi rodaku",
+ "share.image.foot.today": "%@ jalan kaki hari ini",
+ "share.image.pushed.today": "%@ didorong hari ini",
+ "share.image.foot.soFar": "%@ jalan kaki sampai sekarang",
+ "share.image.pushed.soFar": "%@ didorong sampai sekarang",
+ "share.image.foot.week": "%@ jalan kaki minggu ini",
+ "share.image.pushed.week": "%@ didorong minggu ini",
+ "share.image.foot.month": "%@ jalan kaki bulan ini",
+ "share.image.pushed.month": "%@ didorong bulan ini",
+ "share.image.foot.past": "%@ jalan kaki",
+ "share.image.pushed.past": "%@ didorong",
+ "share.image.flights.today": {
+  "plural": {
+   "other": "%lld lantai tangga hari ini"
+  }
+ },
+ "share.image.flights.week": {
+  "plural": {
+   "other": "%lld lantai tangga minggu ini"
+  }
+ },
+ "share.image.flights.month": {
+  "plural": {
+   "other": "%lld lantai tangga bulan ini"
+  }
+ },
+ "share.image.flights.past": {
+  "plural": {
+   "other": "%lld lantai tangga"
+  }
+ },
+ "share.image.bestDay.one": "%@ jadi andalanku.",
+ "share.image.bestDay.two": "%1$@ dan %2$@ jadi andalanku.",
+ "share.image.bestDay.detail.foot": "%@ jalan kaki di hari terbaikku",
+ "share.image.bestDay.detail.wheelchair": "%@ didorong di hari terbaikku",
+ "share.image.about": "sekitar %@",
+ "share.image.start": "mulai",
+ "share.image.stat.onFoot": "jalan kaki",
+ "share.image.stat.pushed": "didorong",
+ "share.image.stat.bestDay": "hari terbaik",
+ "share.image.stat.flights": {
+  "plural": {
+   "other": "lantai"
+  }
+ },
+ "share.image.stat.steps": {
+  "plural": {
+   "other": "langkah"
+  }
+ },
+ "share.image.stat.pushes": {
+  "plural": {
+   "other": "dorongan"
+  }
+ },
+ "share.edit.style": "Gaya",
+ "share.style.classic": "Klasik",
+ "share.style.plain": "Polos",
+ "share.style.lime": "Lime",
+ "share.style.pro": "Polos dan Lime termasuk dalam Factum Pro."
+}

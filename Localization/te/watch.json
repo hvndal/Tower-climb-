@@ -1,0 +1,90 @@
+{
+  "watch.today.sofar": "ఇప్పటివరకు ఈ రోజు",
+  "watch.today.example": "ఉదాహరణ రోజు",
+  "watch.today.onFoot": "కాలినడకన",
+  "watch.today.steps": {
+    "plural": {
+      "one": "%lld అడుగు",
+      "other": "%lld అడుగులు"
+    }
+  },
+  "watch.today.pushes": {
+    "plural": {
+      "one": "%lld పుష్",
+      "other": "%lld పుష్‌లు"
+    }
+  },
+  "watch.today.flights": {
+    "plural": {
+      "one": "%lld మెట్ల అంతస్తు",
+      "other": "%lld మెట్ల అంతస్తులు"
+    }
+  },
+  "watch.today.a11y": "ఈ రోజు మీరు %@ ప్రయాణించారు.",
+  "watch.today.noData.title": "ఈ రోజు కదలిక డేటా లేదు.",
+  "watch.today.noData.detail": "Health అనుమతి ఆఫ్‌లో ఉండవచ్చు, లేదా వాచ్ మీతో లేకపోవచ్చు.",
+  "watch.today.tooLittle": "ఈ రోజు కొద్దిపాటి కదలికే నమోదైంది.",
+  "watch.today.paused": "రీక్యాప్‌లు పాజ్‌లో ఉన్నాయి.",
+  "watch.today.confirm": "ఇది పెద్ద సంఖ్యే. %@ సరైనదేనా?",
+  "watch.today.confirmYes": "అవును, సరైనదే",
+  "watch.share.button": "iPhone నుంచి షేర్ చేయండి",
+  "watch.handoff.title": "iPhoneలో Factum తెరవండి",
+  "watch.handoff.share": "అక్కడి నుంచి మీ రోజు షేర్ చేయండి.",
+  "watch.connect.headline": "ఈ రోజు గొప్ప పని చేశారు. ఏంటో చూడండి.",
+  "watch.connect.highlight": "ఏంటో చూడండి.",
+  "watch.connect.button": "Apple Health కనెక్ట్",
+  "watch.connect.notNow": "ఇప్పుడు కాదు",
+  "watch.connect.failed": "Healthను చేరలేకపోయాం. మళ్లీ ప్రయత్నించండి.",
+  "watch.go.title": "తర్వాతి ఘనతకు పరుగెత్తండి.",
+  "watch.go.run": "పరుగు ప్రారంభం",
+  "watch.go.walk": "నడక ప్రారంభం",
+  "watch.go.spoken": "మాటల కౌంట్‌డౌన్",
+  "watch.go.proCaption": "Factum Proలో భాగం",
+  "watch.pro.title": "Factum Pro",
+  "watch.pro.body": "మణికట్టు నుంచి పరుగులు Factum Proతో వస్తాయి. iPhoneలోని Factumలో సబ్‌స్క్రైబ్ చేయండి.",
+  "watch.pro.open": "iPhoneలో తెరవండి",
+  "watch.pro.restore": "కొనుగోళ్ల పునరుద్ధరణ",
+  "watch.pro.none": "సబ్‌స్క్రిప్షన్ కనబడలేదు.",
+  "watch.pro.unreachable": "App Storeను చేరలేకపోయాం.",
+  "watch.run.next": "తర్వాత: %1$@, %2$@",
+  "watch.run.to": "గమ్యం: %@",
+  "watch.run.countdownA11y": "%2$@ కి ఇంకా %1$@",
+  "watch.run.hit.run": "ఇప్పుడే పరుగెత్తేశారు: %@.",
+  "watch.run.hit.walk": "ఇప్పుడే నడిచేశారు: %@.",
+  "watch.run.hit.wheelchair": "ఇప్పుడే పూర్తి చేశారు: %@.",
+  "watch.run.paused": "పాజ్ చేశారు",
+  "watch.run.pause": "పాజ్",
+  "watch.run.resume": "కొనసాగించండి",
+  "watch.run.holdToEnd": "ముగించడానికి నొక్కి ఉంచండి",
+  "watch.run.end": "పరుగు లేదా నడక ముగించండి",
+  "watch.run.saving": "సేవ్ అవుతోంది",
+  "watch.run.paceKm": "%@ /km",
+  "watch.run.paceMi": "%@ /mi",
+  "watch.run.noGPS": "GPS లేదు. అడుగులు లెక్కిస్తున్నాం.",
+  "watch.run.precise": "ఖచ్చితమైన లొకేషన్ ఆఫ్‌లో ఉంది.",
+  "watch.run.notRecording": "Healthలో సేవ్ కావడం లేదు.",
+  "watch.summary.none.run": "ఒక పరుగు.",
+  "watch.summary.none.walk": "ఒక నడక.",
+  "watch.summary.one.run": "ఒక పరుగు. ఒక ఘనత.",
+  "watch.summary.feats.run": {
+    "plural": {
+      "one": "ఒక పరుగు. %2$@ ఘనత.",
+      "other": "ఒక పరుగు. %2$@ ఘనతలు."
+    }
+  },
+  "watch.summary.one.walk": "ఒక నడక. ఒక ఘనత.",
+  "watch.summary.feats.walk": {
+    "plural": {
+      "one": "ఒక నడక. %2$@ ఘనత.",
+      "other": "ఒక నడక. %2$@ ఘనతలు."
+    }
+  },
+  "watch.summary.stats": "%1$@, %2$@",
+  "watch.summary.done": "పూర్తయింది",
+  "watch.complication.name": "మీ రోజు",
+  "watch.complication.description": "నేటి దూరం, అది దేనికి సమానమో.",
+  "watch.complication.today": "నేడు %@",
+  "watch.complication.noComparison": "నేటి పోలిక కోసం Factum తెరవండి.",
+  "watch.complication.open": "మీ రోజు చూడటానికి Factum తెరవండి.",
+  "watch.complication.pro": "Factum Pro మీ రోజును ఇక్కడ చూపుతుంది."
+}

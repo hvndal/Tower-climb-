@@ -1,0 +1,9 @@
+{
+ "onboarding.welcome.headline": "আজ আপনি দারুণ কিছু করেছেন।\nদেখুন কী।",
+ "onboarding.welcome.highlight": "দেখুন কী।",
+ "onboarding.welcome.connect": "Apple Health সংযুক্ত করুন",
+ "onboarding.welcome.notnow": "এখন নয়",
+ "onboarding.connect.failed": "Apple Health খোলেনি। আবার চেষ্টা করুন।",
+ "onboarding.notifications.body": "দিনে বড়জোর একটি নোটিফিকেশন, সন্ধ্যায়, আর কেবল আপনি চলাফেরা করলে। লক স্ক্রিনে কোনো সংখ্যা নয়।",
+ "onboarding.continue": "চালিয়ে যান"
+}

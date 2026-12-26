@@ -1,0 +1,20 @@
+{
+  "collection.empty": "Itt gyűlnek majd a bravúrjaid.",
+  "collection.filter": "Szűrő",
+  "collection.filter.all": "Mind",
+  "collection.settings": "Beállítások",
+  "collection.kind.transport": "Közlekedés",
+  "collection.kind.food": "Ételek",
+  "collection.kind.science": "Tudomány",
+  "collection.kind.deep": "Mélytenger",
+  "collection.kind.odd": "Érdekességek",
+  "collection.date.week": "%@ hete",
+  "collection.date.run": "Futás közben, %@",
+  "collection.older.note": "A régebbiek megvannak az iPhone-odon. A Factum Pro mindet mutatja.",
+  "collection.older.button": "Factum Pro megnézése",
+  "collection.truth.recorded": "Dokumentált tény",
+  "collection.truth.disputed": "Vitatott: eltérő források",
+  "collection.truth.legend": "Legenda",
+  "collection.detail.source": "Forrás: %@",
+  "collection.detail.run": "Egy futás közben haladtál el mellette (%@)."
+}

@@ -1,0 +1,85 @@
+{
+  "watch.today.sofar": "今日ここまで",
+  "watch.today.example": "サンプルの日",
+  "watch.today.onFoot": "徒歩",
+  "watch.today.steps": {
+    "plural": {
+      "other": "%lld歩"
+    }
+  },
+  "watch.today.pushes": {
+    "plural": {
+      "other": "%lld回こぎ"
+    }
+  },
+  "watch.today.flights": {
+    "plural": {
+      "other": "階段%lld階分"
+    }
+  },
+  "watch.today.a11y": "今日は%@移動しました。",
+  "watch.today.noData.title": "今日の移動データがありません。",
+  "watch.today.noData.detail": "ヘルスケアへのアクセスがオフか、時計を着けていなかったのかもしれません。",
+  "watch.today.tooLittle": "今日記録された移動は、ほんの少しでした。",
+  "watch.today.paused": "まとめは一時停止中です。",
+  "watch.today.confirm": "大きな数字です。%@で合っていますか？",
+  "watch.today.confirmYes": "はい、合っています",
+  "watch.share.button": "iPhoneで共有",
+  "watch.handoff.title": "iPhoneでFactumを開く",
+  "watch.handoff.share": "そこから1日を共有できます。",
+  "watch.connect.headline": "今日、すごいことをしました。何をしたか見よう。",
+  "watch.connect.highlight": "何をしたか見よう。",
+  "watch.connect.button": "ヘルスケアに接続",
+  "watch.connect.notNow": "今はしない",
+  "watch.connect.failed": "ヘルスケアに接続できませんでした。もう一度お試しください。",
+  "watch.go.title": "次の記録まで走ろう。",
+  "watch.go.run": "ランを開始",
+  "watch.go.walk": "ウォーク開始",
+  "watch.go.spoken": "音声カウントダウン",
+  "watch.go.proCaption": "Factum Proに含まれます",
+  "watch.pro.title": "Factum Pro",
+  "watch.pro.body": "手首からのランはFactum Proの機能です。iPhoneのFactumで登録してください。",
+  "watch.pro.open": "iPhoneで開く",
+  "watch.pro.restore": "購入を復元",
+  "watch.pro.none": "サブスクリプションがありません。",
+  "watch.pro.unreachable": "App Storeに接続できませんでした。",
+  "watch.run.next": "次は%1$@まで%2$@",
+  "watch.run.to": "%@まで",
+  "watch.run.countdownA11y": "%2$@まで%1$@",
+  "watch.run.hit.run": "%@分を走りました。",
+  "watch.run.hit.walk": "%@分を歩きました。",
+  "watch.run.hit.wheelchair": "%@分を進みました。",
+  "watch.run.paused": "一時停止中",
+  "watch.run.pause": "一時停止",
+  "watch.run.resume": "再開",
+  "watch.run.holdToEnd": "長押しで終了",
+  "watch.run.end": "ランまたはウォークを終了",
+  "watch.run.saving": "保存中",
+  "watch.run.paceKm": "%@/km",
+  "watch.run.paceMi": "%@/mi",
+  "watch.run.noGPS": "GPSなし。歩数で計測中。",
+  "watch.run.precise": "正確な位置情報がオフです。",
+  "watch.run.notRecording": "ヘルスケアに未保存。",
+  "watch.summary.none.run": "1回のラン。",
+  "watch.summary.none.walk": "1回のウォーク。",
+  "watch.summary.one.run": "1回のランで1件の記録。",
+  "watch.summary.feats.run": {
+    "plural": {
+      "other": "1回のランで%2$@件の記録。"
+    }
+  },
+  "watch.summary.one.walk": "1回のウォークで1件の記録。",
+  "watch.summary.feats.walk": {
+    "plural": {
+      "other": "1回のウォークで%2$@件の記録。"
+    }
+  },
+  "watch.summary.stats": "%1$@、%2$@",
+  "watch.summary.done": "完了",
+  "watch.complication.name": "今日のまとめ",
+  "watch.complication.description": "今日の距離と、それがどれくらいか。",
+  "watch.complication.today": "今日%@",
+  "watch.complication.noComparison": "Factumで今日の比較を見よう。",
+  "watch.complication.open": "Factumを開いて今日を見よう。",
+  "watch.complication.pro": "Factum Proで今日の記録を表示。"
+}

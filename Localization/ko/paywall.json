@@ -1,0 +1,64 @@
+{
+ "paywall.headline": "Factum Pro로 더 큰 업적을.",
+ "paywall.feature.history": "30일 넘는 전체 컬렉션",
+ "paywall.feature.feats": "한 달 리캡",
+ "paywall.feature.target": "달리며 향할 업적 고르기",
+ "paywall.feature.spoken": "달리는 동안 음성 카운트다운",
+ "paywall.feature.watch": "Apple Watch 앱 전체와 컴플리케이션",
+ "paywall.feature.widgets": "모든 위젯",
+ "paywall.feature.share": "더 다양한 공유 이미지 스타일",
+ "paywall.free": "‘오늘’, ‘나의 한 주’, 실시간 운동, 최근 30일은 계속 무료예요.",
+ "paywall.plan.monthly": "월간",
+ "paywall.plan.sixmonths": "6개월",
+ "paywall.plan.yearly": "연간",
+ "paywall.bestvalue": "가장 알뜰",
+ "paywall.price.monthly": "월 %@",
+ "paywall.price.sixmonths": "6개월마다 %@",
+ "paywall.price.yearly": "연 %@",
+ "paywall.permonth": "월 %@",
+ "paywall.saving": "월간보다 %@ 저렴",
+ "paywall.trial.days": {
+  "plural": {
+   "other": "%lld일 무료"
+  }
+ },
+ "paywall.cta.trial": "무료 체험 시작",
+ "paywall.cta.subscribe": "구독하기",
+ "paywall.terms.monthly": "월 %@. 해지할 때까지 매월 자동 갱신돼요.",
+ "paywall.terms.sixmonths": "6개월마다 %@. 해지할 때까지 자동 갱신돼요.",
+ "paywall.terms.yearly": "연 %@. 해지할 때까지 매년 자동 갱신돼요.",
+ "paywall.terms.monthly.trial": {
+  "plural": {
+   "other": "%1$lld일 무료 후 월 %2$@. 해지할 때까지 매월 자동 갱신돼요."
+  }
+ },
+ "paywall.terms.sixmonths.trial": {
+  "plural": {
+   "other": "%1$lld일 무료 후 6개월마다 %2$@. 해지할 때까지 자동 갱신돼요."
+  }
+ },
+ "paywall.terms.yearly.trial": {
+  "plural": {
+   "other": "%1$lld일 무료 후 연 %2$@. 해지할 때까지 매년 자동 갱신돼요."
+  }
+ },
+ "paywall.reminder": {
+  "plural": {
+   "other": "체험 종료 %lld일 전에 알려드려요."
+  }
+ },
+ "paywall.payment": "Apple 계정으로 결제돼요. 갱신 최소 하루 전에 설정에서 해지하세요.",
+ "paywall.keep": "Pro가 끝나도 아무것도 지워지지 않아요.",
+ "paywall.restore": "구입 복원",
+ "paywall.terms.link": "이용 약관",
+ "paywall.privacy.link": "개인정보 보호",
+ "paywall.manage": "구독 관리",
+ "paywall.active": "Factum Pro 이용 중이에요.",
+ "paywall.unavailable": "App Store가 응답하지 않아 가격을 표시할 수 없어요. 온라인 상태에서 다시 시도해 주세요.",
+ "paywall.retry": "다시 시도",
+ "paywall.pending": "승인을 기다리는 중이에요. 승인되면 Pro가 자동으로 켜져요.",
+ "paywall.failed": "구입이 완료되지 않았어요. 다시 시도해 주세요.",
+ "paywall.restore.done": "Factum Pro가 돌아왔어요.",
+ "paywall.restore.none": "이 Apple 계정에는 복원할 구독이 없어요.",
+ "paywall.restore.failed": "App Store에 연결할 수 없었어요. 나중에 다시 시도해 주세요."
+}

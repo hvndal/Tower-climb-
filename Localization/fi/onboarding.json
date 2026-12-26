@@ -1,0 +1,9 @@
+{
+ "onboarding.welcome.headline": "Teit tänään jotain hienoa.\nKatso mitä.",
+ "onboarding.welcome.highlight": "Katso mitä.",
+ "onboarding.welcome.connect": "Yhdistä Apple Terveys",
+ "onboarding.welcome.notnow": "Ei nyt",
+ "onboarding.connect.failed": "Apple Terveys ei avautunut. Yritä uudelleen.",
+ "onboarding.notifications.body": "Enintään yksi ilmoitus päivässä, illalla ja vain jos olet liikkunut. Ei lukuja lukitulla näytöllä.",
+ "onboarding.continue": "Jatka"
+}

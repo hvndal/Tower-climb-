@@ -1,0 +1,23 @@
+{
+ "widget.today.name": "Σήμερα",
+ "widget.today.description": "Με τι ισοδυναμεί η μέρα σου.",
+ "widget.today.empty": "Άνοιξε το Factum και δες τη μέρα σου.",
+ "widget.today.empty.short": "Άνοιξε το Factum",
+ "widget.today.distance": "%@ σήμερα",
+ "widget.today.under": "σήμερα",
+ "widget.today.ready": "Η μέρα σου είναι έτοιμη.",
+ "widget.example": "Ημέρα-παράδειγμα",
+ "widget.locked": "Αυτό το widget ανήκει στο Factum Pro.",
+ "widget.locked.short": "Factum Pro",
+ "widget.live.run": "Τρέξιμο",
+ "widget.live.walk": "Περπάτημα",
+ "widget.live.paused": "Σε παύση",
+ "widget.live.togo": "%1$@ ως: %2$@",
+ "widget.live.next": "Επόμενο: %1$@, %2$@",
+ "widget.live.passed": {
+  "plural": {
+   "one": "Πέρασες %lld άθλο",
+   "other": "Πέρασες %lld άθλους"
+  }
+ }
+}

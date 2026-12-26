@@ -1,0 +1,8 @@
+{
+ "CFBundleDisplayName": "Factum",
+ "NSHealthShareUsageDescription": "Το Factum διαβάζει τα βήματα, την απόσταση και τους ορόφους σου για να δείξει με τι ισοδυναμεί η μέρα σου. Τα δεδομένα Υγείας μένουν στη συσκευή σου.",
+ "NSHealthUpdateUsageDescription": "Το Factum αποθηκεύει τα τρεξίματα και τα περπατήματά σου, με τη διαδρομή τους, στην Υγεία.",
+ "NSLocationWhenInUseUsageDescription": "Το Factum χρησιμοποιεί την τοποθεσία σου μόνο όσο κρατά τρέξιμο ή περπάτημα που ξεκινάς, για να μετρήσει απόσταση και να σχεδιάσει τη διαδρομή.",
+ "NSMotionUsageDescription": "Το Factum μετρά τα βήματά σου για να υπολογίσει την απόσταση όταν δεν υπάρχει GPS.",
+ "NSPhotoLibraryAddUsageDescription": "Το Factum αποθηκεύει μια εικόνα στη συλλογή φωτογραφιών σου όταν πατάς Αποθήκευση."
+}

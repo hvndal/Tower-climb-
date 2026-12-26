@@ -1,0 +1,118 @@
+{
+ "share.action.share": "Teilen",
+ "share.action.shareAll": "Alle teilen",
+ "share.action.photo": "Mein Foto",
+ "share.action.save": "Sichern",
+ "share.action.edit": "Ändern",
+ "share.button.card": "Diese Karte teilen",
+ "share.all.save": "Alle in Fotos sichern",
+ "share.cancel": "Abbrechen",
+ "share.ok": "OK",
+ "share.save.done": {
+  "plural": {
+   "one": "In Fotos gesichert",
+   "other": "%lld Bilder in Fotos gesichert"
+  }
+ },
+ "share.save.denied.title": "Factum darf nicht in Fotos sichern",
+ "share.save.denied.message": "Erlaube Factum in den Einstellungen, Fotos hinzuzufügen, um Bilder zu sichern.",
+ "share.save.openSettings": "Einstellungen öffnen",
+ "share.save.failed": "Das Bild konnte nicht gesichert werden.",
+ "share.error.render": "Das Bild konnte nicht erstellt werden.",
+ "share.edit.title": "Deine Karte",
+ "share.edit.format": "Format",
+ "share.format.story": "Story",
+ "share.format.post": "Beitrag",
+ "share.format.sticker": "Mein Foto",
+ "share.edit.name": "Meinen Namen zeigen",
+ "share.edit.flights": "Stockwerke zeigen",
+ "share.edit.date": "Datum zeigen",
+ "share.edit.mark": "Factum-Logo",
+ "share.edit.done": "Fertig",
+ "share.mark.hide": "Factum-Logo, sichtbar. Doppeltippen zum Ausblenden.",
+ "share.mark.show": "Factum-Logo, verborgen. Doppeltippen zum Einblenden.",
+ "share.photo.title": "Mein Foto",
+ "share.photo.change": "Foto wechseln",
+ "share.photo.hint": "Sticker ziehen, aufziehen und drehen.",
+ "share.photo.failed": "Das Foto ließ sich nicht öffnen.",
+ "share.photo.sticker": "Sticker",
+ "share.photo.move.up": "Nach oben",
+ "share.photo.move.down": "Nach unten",
+ "share.photo.move.left": "Nach links",
+ "share.photo.move.right": "Nach rechts",
+ "share.photo.turn.left": "Nach links drehen",
+ "share.photo.turn.right": "Nach rechts drehen",
+ "share.image.example": "Beispieltag",
+ "share.image.number.today": "Ich habe heute %@ zurückgelegt.",
+ "share.image.number.week": "Ich habe diese Woche %@ zurückgelegt.",
+ "share.image.number.month": "Ich habe diesen Monat %@ zurückgelegt.",
+ "share.image.number.past": "Ich habe %@ zurückgelegt.",
+ "share.image.number.detail.foot": "Zu Fuß",
+ "share.image.number.detail.wheelchair": "In meinem Rollstuhl",
+ "share.image.foot.today": "%@ zu Fuß heute",
+ "share.image.pushed.today": "%@ heute im Rollstuhl",
+ "share.image.foot.soFar": "Bisher heute %@ zu Fuß",
+ "share.image.pushed.soFar": "Bisher heute %@ im Rollstuhl",
+ "share.image.foot.week": "%@ zu Fuß diese Woche",
+ "share.image.pushed.week": "%@ diese Woche im Rollstuhl",
+ "share.image.foot.month": "%@ zu Fuß diesen Monat",
+ "share.image.pushed.month": "%@ diesen Monat im Rollstuhl",
+ "share.image.foot.past": "%@ zu Fuß",
+ "share.image.pushed.past": "%@ im Rollstuhl",
+ "share.image.flights.today": {
+  "plural": {
+   "one": "%lld Stockwerk heute",
+   "other": "%lld Stockwerke heute"
+  }
+ },
+ "share.image.flights.week": {
+  "plural": {
+   "one": "%lld Stockwerk diese Woche",
+   "other": "%lld Stockwerke diese Woche"
+  }
+ },
+ "share.image.flights.month": {
+  "plural": {
+   "one": "%lld Stockwerk diesen Monat",
+   "other": "%lld Stockwerke diesen Monat"
+  }
+ },
+ "share.image.flights.past": {
+  "plural": {
+   "one": "%lld Stockwerk",
+   "other": "%lld Stockwerke"
+  }
+ },
+ "share.image.bestDay.one": "Der %@ hat die Hauptarbeit gemacht.",
+ "share.image.bestDay.two": "%1$@ und %2$@ haben die Hauptarbeit gemacht.",
+ "share.image.bestDay.detail.foot": "%@ zu Fuß an meinem besten Tag",
+ "share.image.bestDay.detail.wheelchair": "%@ im Rollstuhl an meinem besten Tag",
+ "share.image.about": "etwa %@",
+ "share.image.start": "Start",
+ "share.image.stat.onFoot": "zu Fuß",
+ "share.image.stat.pushed": "im Rollstuhl",
+ "share.image.stat.bestDay": "bester Tag",
+ "share.image.stat.flights": {
+  "plural": {
+   "one": "Stockwerk",
+   "other": "Stockwerke"
+  }
+ },
+ "share.image.stat.steps": {
+  "plural": {
+   "one": "Schritt",
+   "other": "Schritte"
+  }
+ },
+ "share.image.stat.pushes": {
+  "plural": {
+   "one": "Anschub",
+   "other": "Anschübe"
+  }
+ },
+ "share.edit.style": "Stil",
+ "share.style.classic": "Klassisch",
+ "share.style.plain": "Schlicht",
+ "share.style.lime": "Limette",
+ "share.style.pro": "„Schlicht“ und „Limette“ gehören zu Factum Pro."
+}

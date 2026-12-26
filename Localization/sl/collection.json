@@ -1,0 +1,20 @@
+{
+ "collection.empty": "Tu se bodo zbirali tvoji dosežki.",
+ "collection.filter": "Filter",
+ "collection.filter.all": "Vse",
+ "collection.settings": "Nastavitve",
+ "collection.kind.transport": "Promet",
+ "collection.kind.food": "Hrana",
+ "collection.kind.science": "Znanost",
+ "collection.kind.deep": "Globine morja",
+ "collection.kind.odd": "Posebnosti",
+ "collection.date.week": "Teden od %@",
+ "collection.date.run": "Na poti, %@",
+ "collection.older.note": "Starejši ostanejo shranjeni v iPhonu. Vse prikaže Factum Pro.",
+ "collection.older.button": "Poglej Factum Pro",
+ "collection.truth.recorded": "Zabeleženo dejstvo",
+ "collection.truth.disputed": "Sporno: viri se razlikujejo",
+ "collection.truth.legend": "Legenda",
+ "collection.detail.source": "Vir: %@",
+ "collection.detail.run": "Doseženo na poti, dolgi %@."
+}

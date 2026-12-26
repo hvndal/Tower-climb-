@@ -1,0 +1,14 @@
+{
+ "intent.today.title": "Mitä tein tänään?",
+ "intent.today.description": "Kertoo, kuinka paljon liikuit tänään ja mitä se vastaa.",
+ "intent.startRun.title": "Aloita juoksu",
+ "intent.startRun.description": "Avaa Factumin juoksunäkymään.",
+ "intent.showDay.title": "Näytä päiväni",
+ "intent.showDay.description": "Avaa Factumin päivääsi.",
+ "intent.showWeek.title": "Näytä viikkoni",
+ "intent.showWeek.description": "Avaa Factumin viikkoosi.",
+ "intent.today.nothing": "Tälle päivälle ei ole vielä kirjattu mitään.",
+ "intent.today.example": "Factum näyttää yhä esimerkkipäivää. Yhdistä Apple Terveys apissa, niin näet omasi.",
+ "intent.today.distance": "Olet liikkunut tänään %@.",
+ "intent.today.sentence": "Olet liikkunut tänään %1$@. %2$@"
+}

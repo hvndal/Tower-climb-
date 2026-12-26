@@ -1,0 +1,20 @@
+{
+ "collection.empty": "Aquí s'aniran aplegant les teves fites.",
+ "collection.filter": "Filtrar",
+ "collection.filter.all": "Totes",
+ "collection.settings": "Configuració",
+ "collection.kind.transport": "Transport",
+ "collection.kind.food": "Menjar",
+ "collection.kind.science": "Ciència",
+ "collection.kind.deep": "Mar profund",
+ "collection.kind.odd": "Curiositats",
+ "collection.date.week": "Setmana: %@",
+ "collection.date.run": "En una sortida, %@",
+ "collection.older.note": "Les més antigues es desen a l'iPhone. Amb Factum Pro les veus totes.",
+ "collection.older.button": "Veure Factum Pro",
+ "collection.truth.recorded": "Fet documentat",
+ "collection.truth.disputed": "Discutit: fonts diverses",
+ "collection.truth.legend": "Llegenda",
+ "collection.detail.source": "Font: %@",
+ "collection.detail.run": "Superada en una sortida de %@."
+}

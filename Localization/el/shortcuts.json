@@ -1,0 +1,14 @@
+{
+ "shortcut.today": [
+  "Τι έκανα σήμερα στο ${applicationName}"
+ ],
+ "shortcut.startRun": [
+  "Ξεκίνα τρέξιμο στο ${applicationName}"
+ ],
+ "shortcut.showDay": [
+  "Δείξε τη μέρα μου στο ${applicationName}"
+ ],
+ "shortcut.showWeek": [
+  "Δείξε την εβδομάδα μου στο ${applicationName}"
+ ]
+}

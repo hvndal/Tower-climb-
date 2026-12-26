@@ -1,0 +1,20 @@
+{
+ "collection.empty": "I tuoi traguardi si raccoglieranno qui.",
+ "collection.filter": "Filtro",
+ "collection.filter.all": "Tutti",
+ "collection.settings": "Impostazioni",
+ "collection.kind.transport": "Trasporti",
+ "collection.kind.food": "Cibo",
+ "collection.kind.science": "Scienza",
+ "collection.kind.deep": "Abissi",
+ "collection.kind.odd": "Curiosità",
+ "collection.date.week": "Settimana: %@",
+ "collection.date.run": "In allenamento, %@",
+ "collection.older.note": "I meno recenti restano sul tuo iPhone. Con Factum Pro li vedi tutti.",
+ "collection.older.button": "Scopri Factum Pro",
+ "collection.truth.recorded": "Dato documentato",
+ "collection.truth.disputed": "Dibattuto: fonti discordi",
+ "collection.truth.legend": "Leggenda",
+ "collection.detail.source": "Fonte: %@",
+ "collection.detail.run": "Superato in un’uscita di %@."
+}

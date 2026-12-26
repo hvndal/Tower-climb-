@@ -1,0 +1,14 @@
+{
+ "intent.today.title": "Bugün ne yaptım?",
+ "intent.today.description": "Bugün ne kadar yol aldığını ve bunun neye denk geldiğini söyler.",
+ "intent.startRun.title": "Koşu başlat",
+ "intent.startRun.description": "Factum’u koşu ekranında açar.",
+ "intent.showDay.title": "Günümü göster",
+ "intent.showDay.description": "Factum’u gününün özetiyle açar.",
+ "intent.showWeek.title": "Haftamı göster",
+ "intent.showWeek.description": "Factum’u haftanın özetiyle açar.",
+ "intent.today.nothing": "Bugün için henüz bir kayıt yok.",
+ "intent.today.example": "Factum hâlâ örnek bir gün gösteriyor. Kendi gününü görmek için uygulamada Apple Sağlık’ı bağla.",
+ "intent.today.distance": "Bugün %@ yol aldın.",
+ "intent.today.sentence": "Bugün %1$@ yol aldın. %2$@"
+}

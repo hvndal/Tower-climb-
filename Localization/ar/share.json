@@ -1,0 +1,150 @@
+{
+ "share.action.share": "مشاركة",
+ "share.action.shareAll": "مشاركة الكل",
+ "share.action.photo": "صورتي",
+ "share.action.save": "حفظ",
+ "share.action.edit": "تعديل",
+ "share.button.card": "مشاركة هذه البطاقة",
+ "share.all.save": "حفظ الكل في الصور",
+ "share.cancel": "إلغاء",
+ "share.ok": "حسنًا",
+ "share.save.denied.title": "لا يستطيع Factum الإضافة إلى الصور",
+ "share.save.denied.message": "لحفظ الصور، اسمح لـFactum بإضافة الصور من الإعدادات.",
+ "share.save.openSettings": "فتح الإعدادات",
+ "share.save.failed": "تعذر حفظ الصورة.",
+ "share.error.render": "تعذر إنشاء الصورة.",
+ "share.edit.title": "بطاقتك",
+ "share.edit.format": "التنسيق",
+ "share.format.story": "قصة",
+ "share.format.post": "منشور",
+ "share.format.sticker": "صورتي",
+ "share.edit.name": "إظهار اسمي",
+ "share.edit.flights": "إظهار الطوابق",
+ "share.edit.date": "إظهار التاريخ",
+ "share.edit.mark": "شعار Factum",
+ "share.edit.done": "تم",
+ "share.mark.hide": "شعار Factum ظاهر. انقر مرتين لإخفائه.",
+ "share.mark.show": "شعار Factum مخفي. انقر مرتين لإظهاره.",
+ "share.photo.title": "صورتي",
+ "share.photo.change": "تغيير الصورة",
+ "share.photo.hint": "اسحب الملصق وكبّره ودوّره.",
+ "share.photo.failed": "تعذر فتح تلك الصورة.",
+ "share.photo.sticker": "الملصق",
+ "share.photo.move.up": "تحريك للأعلى",
+ "share.photo.move.down": "تحريك للأسفل",
+ "share.photo.move.left": "تحريك لليسار",
+ "share.photo.move.right": "تحريك لليمين",
+ "share.photo.turn.left": "تدوير لليسار",
+ "share.photo.turn.right": "تدوير لليمين",
+ "share.image.example": "يوم تجريبي",
+ "share.image.number.today": "تحركت %@ اليوم.",
+ "share.image.number.week": "تحركت %@ هذا الأسبوع.",
+ "share.image.number.month": "تحركت %@ هذا الشهر.",
+ "share.image.number.past": "تحركت %@.",
+ "share.image.number.detail.foot": "سيرًا على القدمين",
+ "share.image.number.detail.wheelchair": "على كرسيي المتحرك",
+ "share.image.foot.today": "%@ سيرًا على القدمين اليوم",
+ "share.image.pushed.today": "%@ دفعًا اليوم",
+ "share.image.foot.soFar": "%@ سيرًا على القدمين حتى الآن اليوم",
+ "share.image.pushed.soFar": "%@ دفعًا حتى الآن اليوم",
+ "share.image.foot.week": "%@ سيرًا على القدمين هذا الأسبوع",
+ "share.image.pushed.week": "%@ دفعًا هذا الأسبوع",
+ "share.image.foot.month": "%@ سيرًا على القدمين هذا الشهر",
+ "share.image.pushed.month": "%@ دفعًا هذا الشهر",
+ "share.image.foot.past": "%@ سيرًا على القدمين",
+ "share.image.pushed.past": "%@ دفعًا",
+ "share.image.bestDay.one": "%@ حمل العبء الأكبر.",
+ "share.image.bestDay.two": "%1$@ و%2$@ حملا العبء الأكبر.",
+ "share.image.bestDay.detail.foot": "%@ سيرًا في أفضل أيامي",
+ "share.image.bestDay.detail.wheelchair": "%@ دفعًا في أفضل أيامي",
+ "share.image.about": "نحو %@",
+ "share.image.start": "البداية",
+ "share.image.stat.onFoot": "سيرًا",
+ "share.image.stat.pushed": "دفعًا",
+ "share.image.stat.bestDay": "أفضل يوم",
+ "share.edit.style": "النمط",
+ "share.style.classic": "كلاسيكي",
+ "share.style.plain": "بسيط",
+ "share.style.lime": "ليموني",
+ "share.style.pro": "النمطان البسيط والليموني ضمن Factum Pro.",
+ "share.save.done": {
+  "plural": {
+   "zero": "حُفظت %lld صورة في الصور",
+   "one": "حُفظت في الصور",
+   "two": "حُفظت صورتان في الصور",
+   "few": "حُفظت %lld صور في الصور",
+   "many": "حُفظت %lld صورة في الصور",
+   "other": "حُفظت %lld صورة في الصور"
+  }
+ },
+ "share.image.flights.today": {
+  "plural": {
+   "zero": "%lld طابق اليوم",
+   "one": "طابق واحد اليوم",
+   "two": "طابقان اليوم",
+   "few": "%lld طوابق اليوم",
+   "many": "%lld طابقًا اليوم",
+   "other": "%lld طابق اليوم"
+  }
+ },
+ "share.image.flights.week": {
+  "plural": {
+   "zero": "%lld طابق هذا الأسبوع",
+   "one": "طابق واحد هذا الأسبوع",
+   "two": "طابقان هذا الأسبوع",
+   "few": "%lld طوابق هذا الأسبوع",
+   "many": "%lld طابقًا هذا الأسبوع",
+   "other": "%lld طابق هذا الأسبوع"
+  }
+ },
+ "share.image.flights.month": {
+  "plural": {
+   "zero": "%lld طابق هذا الشهر",
+   "one": "طابق واحد هذا الشهر",
+   "two": "طابقان هذا الشهر",
+   "few": "%lld طوابق هذا الشهر",
+   "many": "%lld طابقًا هذا الشهر",
+   "other": "%lld طابق هذا الشهر"
+  }
+ },
+ "share.image.flights.past": {
+  "plural": {
+   "zero": "%lld طابق",
+   "one": "طابق واحد",
+   "two": "طابقان",
+   "few": "%lld طوابق",
+   "many": "%lld طابقًا",
+   "other": "%lld طابق"
+  }
+ },
+ "share.image.stat.flights": {
+  "plural": {
+   "zero": "طابق",
+   "one": "طابق",
+   "two": "طابقان",
+   "few": "طوابق",
+   "many": "طابقًا",
+   "other": "طابق"
+  }
+ },
+ "share.image.stat.steps": {
+  "plural": {
+   "zero": "خطوة",
+   "one": "خطوة",
+   "two": "خطوتان",
+   "few": "خطوات",
+   "many": "خطوة",
+   "other": "خطوة"
+  }
+ },
+ "share.image.stat.pushes": {
+  "plural": {
+   "zero": "دفعة",
+   "one": "دفعة",
+   "two": "دفعتان",
+   "few": "دفعات",
+   "many": "دفعة",
+   "other": "دفعة"
+  }
+ }
+}

@@ -1,0 +1,90 @@
+{
+  "watch.today.sofar": "Ma eddig",
+  "watch.today.example": "Mintanap",
+  "watch.today.onFoot": "Gyalog",
+  "watch.today.steps": {
+    "plural": {
+      "one": "%lld lépés",
+      "other": "%lld lépés"
+    }
+  },
+  "watch.today.pushes": {
+    "plural": {
+      "one": "%lld hajtás",
+      "other": "%lld hajtás"
+    }
+  },
+  "watch.today.flights": {
+    "plural": {
+      "one": "%lld emelet lépcső",
+      "other": "%lld emelet lépcső"
+    }
+  },
+  "watch.today.a11y": "Ma %@ utat tettél meg.",
+  "watch.today.noData.title": "Ma nincs mozgásadat.",
+  "watch.today.noData.detail": "Lehet, hogy az Egészség-hozzáférés ki van kapcsolva, vagy az óra otthon maradt.",
+  "watch.today.tooLittle": "Ma csak kevés mozgást rögzítettünk.",
+  "watch.today.paused": "Az összegzések szünetelnek.",
+  "watch.today.confirm": "Ez nem semmi. Tényleg %@?",
+  "watch.today.confirmYes": "Igen, annyi",
+  "watch.share.button": "Megosztás az iPhone-odról",
+  "watch.handoff.title": "Nyisd meg a Factumot az iPhone-on",
+  "watch.handoff.share": "Onnan oszthatod meg a napod.",
+  "watch.connect.headline": "Ma valami nagyot csináltál. Nézd meg, mit.",
+  "watch.connect.highlight": "Nézd meg, mit.",
+  "watch.connect.button": "Egészség kapcsolása",
+  "watch.connect.notNow": "Most nem",
+  "watch.connect.failed": "Az Egészség nem érhető el. Próbáld újra.",
+  "watch.go.title": "Fuss a következő bravúrig.",
+  "watch.go.run": "Futás indítása",
+  "watch.go.walk": "Séta indítása",
+  "watch.go.spoken": "Hangos számlálás",
+  "watch.go.proCaption": "A Factum Pro része",
+  "watch.pro.title": "Factum Pro",
+  "watch.pro.body": "A csuklóról indított futás a Factum Pro része. Az iPhone-os Factumban fizethetsz elő.",
+  "watch.pro.open": "Tovább iPhone-on",
+  "watch.pro.restore": "Visszaállítás",
+  "watch.pro.none": "Nem találtunk előfizetést.",
+  "watch.pro.unreachable": "Az App Store nem érhető el.",
+  "watch.run.next": "Következő: %1$@, %2$@",
+  "watch.run.to": "cél: %@",
+  "watch.run.countdownA11y": "%1$@ múlva: %2$@",
+  "watch.run.hit.run": "Lefutottad: %@.",
+  "watch.run.hit.walk": "Lesétáltad: %@.",
+  "watch.run.hit.wheelchair": "Megtetted: %@.",
+  "watch.run.paused": "Szünetel",
+  "watch.run.pause": "Szünet",
+  "watch.run.resume": "Folytatás",
+  "watch.run.holdToEnd": "Tartsd nyomva",
+  "watch.run.end": "Futás vagy séta befejezése",
+  "watch.run.saving": "Mentés",
+  "watch.run.paceKm": "%@ /km",
+  "watch.run.paceMi": "%@ /mi",
+  "watch.run.noGPS": "Nincs GPS. Lépésekből mérünk.",
+  "watch.run.precise": "A Pontos hely ki van kapcsolva.",
+  "watch.run.notRecording": "Nem mentjük az Egészségbe.",
+  "watch.summary.none.run": "Egy futás.",
+  "watch.summary.none.walk": "Egy séta.",
+  "watch.summary.one.run": "Egy futás. Egy bravúr.",
+  "watch.summary.feats.run": {
+    "plural": {
+      "one": "Egy futás. %2$@ bravúr.",
+      "other": "Egy futás. %2$@ bravúr."
+    }
+  },
+  "watch.summary.one.walk": "Egy séta. Egy bravúr.",
+  "watch.summary.feats.walk": {
+    "plural": {
+      "one": "Egy séta. %2$@ bravúr.",
+      "other": "Egy séta. %2$@ bravúr."
+    }
+  },
+  "watch.summary.stats": "%1$@, %2$@",
+  "watch.summary.done": "Kész",
+  "watch.complication.name": "A napod",
+  "watch.complication.description": "A mai távod és hogy mivel ér fel.",
+  "watch.complication.today": "Ma %@",
+  "watch.complication.noComparison": "Nyisd meg a Factumot a mai hasonlatért.",
+  "watch.complication.open": "Nyisd meg a Factumot a napodért.",
+  "watch.complication.pro": "A Factum Pro itt mutatja a napodat."
+}

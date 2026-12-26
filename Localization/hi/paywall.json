@@ -1,0 +1,69 @@
+{
+  "paywall.headline": "Factum Pro संग बड़ी उपलब्धियाँ।",
+  "paywall.feature.history": "पूरा संग्रह, सिर्फ़ 30 दिन नहीं",
+  "paywall.feature.feats": "आपके महीने का सार",
+  "paywall.feature.target": "चुनें किस उपलब्धि की ओर दौड़ना है",
+  "paywall.feature.spoken": "दौड़ते समय बोलकर काउंटडाउन",
+  "paywall.feature.watch": "पूरा Apple Watch ऐप और कॉम्प्लिकेशन",
+  "paywall.feature.widgets": "हर विजेट",
+  "paywall.feature.share": "शेयर तस्वीरों के और स्टाइल",
+  "paywall.free": "आज, आपका हफ़्ता, लाइव दौड़ और पिछले 30 दिन मुफ़्त रहते हैं।",
+  "paywall.plan.monthly": "मासिक",
+  "paywall.plan.sixmonths": "6 महीने",
+  "paywall.plan.yearly": "सालाना",
+  "paywall.bestvalue": "सबसे किफ़ायती",
+  "paywall.price.monthly": "%@ प्रति माह",
+  "paywall.price.sixmonths": "%@ हर 6 महीने",
+  "paywall.price.yearly": "%@ प्रति वर्ष",
+  "paywall.permonth": "%@ प्रति माह",
+  "paywall.saving": "मासिक से %@ कम",
+  "paywall.trial.days": {
+    "plural": {
+      "one": "%lld दिन मुफ़्त",
+      "other": "%lld दिन मुफ़्त"
+    }
+  },
+  "paywall.cta.trial": "मुफ़्त ट्रायल शुरू करें",
+  "paywall.cta.subscribe": "सदस्यता लें",
+  "paywall.terms.monthly": "%@ प्रति माह। रद्द करने तक हर महीने नवीनीकरण।",
+  "paywall.terms.sixmonths": "%@ हर 6 महीने। रद्द करने तक नवीनीकरण।",
+  "paywall.terms.yearly": "%@ प्रति वर्ष। रद्द करने तक हर साल नवीनीकरण।",
+  "paywall.terms.monthly.trial": {
+    "plural": {
+      "one": "%1$lld दिन मुफ़्त, फिर %2$@ प्रति माह। रद्द करने तक हर महीने नवीनीकरण।",
+      "other": "%1$lld दिन मुफ़्त, फिर %2$@ प्रति माह। रद्द करने तक हर महीने नवीनीकरण।"
+    }
+  },
+  "paywall.terms.sixmonths.trial": {
+    "plural": {
+      "one": "%1$lld दिन मुफ़्त, फिर %2$@ हर 6 महीने। रद्द करने तक नवीनीकरण।",
+      "other": "%1$lld दिन मुफ़्त, फिर %2$@ हर 6 महीने। रद्द करने तक नवीनीकरण।"
+    }
+  },
+  "paywall.terms.yearly.trial": {
+    "plural": {
+      "one": "%1$lld दिन मुफ़्त, फिर %2$@ प्रति वर्ष। रद्द करने तक हर साल नवीनीकरण।",
+      "other": "%1$lld दिन मुफ़्त, फिर %2$@ प्रति वर्ष। रद्द करने तक हर साल नवीनीकरण।"
+    }
+  },
+  "paywall.reminder": {
+    "plural": {
+      "one": "ट्रायल खत्म होने से %lld दिन पहले हम याद दिलाएँगे।",
+      "other": "ट्रायल खत्म होने से %lld दिन पहले हम याद दिलाएँगे।"
+    }
+  },
+  "paywall.payment": "भुगतान आपके Apple खाते से। नवीनीकरण से कम से कम एक दिन पहले सेटिंग्ज़ में रद्द करें।",
+  "paywall.keep": "Pro खत्म होने पर भी कुछ नहीं मिटता।",
+  "paywall.restore": "ख़रीदारी बहाल करें",
+  "paywall.terms.link": "उपयोग की शर्तें",
+  "paywall.privacy.link": "गोपनीयता",
+  "paywall.manage": "सदस्यता प्रबंधित करें",
+  "paywall.active": "आपके पास Factum Pro है।",
+  "paywall.unavailable": "App Store से जवाब नहीं आ रहा, इसलिए कीमतें नहीं दिख रहीं। ऑनलाइन होने पर फिर कोशिश करें।",
+  "paywall.retry": "फिर कोशिश करें",
+  "paywall.pending": "मंज़ूरी का इंतज़ार है। मंज़ूरी मिलते ही Pro अपने-आप चालू हो जाएगा।",
+  "paywall.failed": "ख़रीदारी पूरी नहीं हुई। कृपया फिर कोशिश करें।",
+  "paywall.restore.done": "Factum Pro वापस आ गया।",
+  "paywall.restore.none": "इस Apple खाते पर बहाल करने को कोई सदस्यता नहीं।",
+  "paywall.restore.failed": "App Store से संपर्क नहीं हो सका। बाद में कोशिश करें।"
+}

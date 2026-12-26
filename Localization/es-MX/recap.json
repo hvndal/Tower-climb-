@@ -1,0 +1,251 @@
+{
+  "recap.a11y.close": "Cerrar",
+  "recap.a11y.next": "Tarjeta siguiente",
+  "recap.a11y.previous": "Tarjeta anterior",
+  "recap.a11y.position": "Tarjeta %1$lld de %2$lld",
+  "recap.bridge.1": "Para comparar",
+  "recap.bridge.2": "Para hacerte una idea",
+  "recap.bridge.3": "En otras palabras",
+  "recap.bridge.4": "A escala",
+  "recap.bridge.5": "O dicho de otro modo",
+  "recap.bridge.6": "Lado a lado",
+  "recap.header.hours": "Tu día, hecho Coliseo",
+  "recap.header.twist": "Y además",
+  "recap.header.best": "Día a día",
+  "recap.header.climb": "Hacia arriba",
+  "recap.header.type": "Tu estilo",
+  "recap.header.odd": "Nadie preguntó, pero",
+  "recap.header.ride": "En bici",
+  "recap.header.swim": "En el agua",
+  "recap.opener.day.today.named.1": "%1$@,\nhoy te moviste %2$@.",
+  "recap.opener.day.today.named.2": "%1$@,\ntu día sumó %2$@.",
+  "recap.opener.day.today.named.3": "%1$@,\nhoy en total fueron %2$@.",
+  "recap.opener.day.today.named.4": "Total de hoy, %1$@:\n%2$@.",
+  "recap.opener.day.today.named.5": "%2$@ hoy.\nTodo tuyo, %1$@.",
+  "recap.opener.day.today.named.6": "%1$@,\nhoy recorriste %2$@.",
+  "recap.opener.day.today.named.7": "%1$@,\nhoy dejaste atrás %2$@.",
+  "recap.opener.day.today.named.8": "%2$@.\nAsí fue tu día, %1$@.",
+  "recap.opener.day.today.anon.1": "Hoy te moviste\n%@.",
+  "recap.opener.day.today.anon.2": "Tu día sumó\n%@.",
+  "recap.opener.day.today.anon.3": "Lo de hoy suma\n%@.",
+  "recap.opener.day.today.anon.4": "Total de hoy:\n%@.",
+  "recap.opener.day.today.anon.5": "%@ hoy.\nTodo tuyo.",
+  "recap.opener.day.today.anon.6": "Hoy recorriste\n%@.",
+  "recap.opener.day.today.anon.7": "Hoy dejaste atrás\n%@.",
+  "recap.opener.day.today.anon.8": "%@.\nAsí fue tu día.",
+  "recap.opener.day.sofar.named.1": "%1$@,\nen lo que va del día te moviste %2$@.",
+  "recap.opener.day.sofar.anon.1": "En lo que va del día te moviste\n%@.",
+  "recap.opener.day.sofar.named.2": "%1$@,\nhasta ahora hoy: %2$@.",
+  "recap.opener.day.sofar.anon.2": "Hasta ahora hoy:\n%@.",
+  "recap.opener.day.yesterday.named.1": "%1$@,\nayer te moviste %2$@.",
+  "recap.opener.day.yesterday.anon.1": "Ayer te moviste\n%@.",
+  "recap.opener.day.yesterday.named.2": "%1$@,\nayer sumaste %2$@.",
+  "recap.opener.day.yesterday.anon.2": "Ayer sumaste\n%@.",
+  "recap.opener.day.earlier.named.1": "%1$@,\nte moviste %2$@ el %3$@.",
+  "recap.opener.day.earlier.anon.1": "Te moviste %1$@\nel %2$@.",
+  "recap.opener.week.done.named.1": "%1$@, tu semana fue de %2$@",
+  "recap.opener.week.done.anon.1": "Tu semana fue de %@",
+  "recap.opener.week.done.named.2": "%1$@,\nesa semana sumó %2$@.",
+  "recap.opener.week.done.anon.2": "Esa semana sumó\n%@.",
+  "recap.opener.week.sofar.named.1": "%1$@, tu semana hasta ahora: %2$@",
+  "recap.opener.week.sofar.anon.1": "Tu semana hasta ahora:\n%@",
+  "recap.opener.month.done.named.1": "%1$@, tu mes fue de %2$@",
+  "recap.opener.month.done.anon.1": "Tu mes fue de\n%@",
+  "recap.opener.month.sofar.named.1": "%1$@, tu mes hasta ahora: %2$@",
+  "recap.opener.month.sofar.anon.1": "Tu mes hasta ahora:\n%@",
+  "recap.opener.week.first": {
+    "plural": {
+      "one": "Tu primer %2$@ día:\n%3$@ a pie.",
+      "other": "Tus primeros %2$@ días:\n%3$@ a pie."
+    }
+  },
+  "recap.opener.week.first.wheels": {
+    "plural": {
+      "one": "Tu primer %2$@ día:\n%3$@.",
+      "other": "Tus primeros %2$@ días:\n%3$@."
+    }
+  },
+  "recap.number.both": {
+    "plural": {
+      "one": "A pie. Pasos: %2$@. Pisos subidos: %3$@.",
+      "other": "A pie. Pasos: %2$@. Pisos subidos: %3$@."
+    }
+  },
+  "recap.number.steps": {
+    "plural": {
+      "one": "A pie. %2$@ paso.",
+      "other": "A pie. %2$@ pasos."
+    }
+  },
+  "recap.number.flights": {
+    "plural": {
+      "one": "A pie. %2$@ piso de escaleras.",
+      "other": "A pie. %2$@ pisos de escaleras."
+    }
+  },
+  "recap.number.foot": "A pie.",
+  "recap.number.pushes": {
+    "plural": {
+      "one": "%2$@ impulso.",
+      "other": "%2$@ impulsos."
+    }
+  },
+  "recap.number.wheels": "Distancia en silla de ruedas.",
+  "recap.number.week.both": {
+    "plural": {
+      "one": "A pie, en siete días. Pasos: %2$@. Pisos: %3$@.",
+      "other": "A pie, en siete días. Pasos: %2$@. Pisos: %3$@."
+    }
+  },
+  "recap.number.week.steps": {
+    "plural": {
+      "one": "A pie. %2$@ paso en siete días.",
+      "other": "A pie. %2$@ pasos en siete días."
+    }
+  },
+  "recap.number.week.pushes": {
+    "plural": {
+      "one": "%2$@ impulso en siete días.",
+      "other": "%2$@ impulsos en siete días."
+    }
+  },
+  "recap.laps.almost": {
+    "plural": {
+      "one": "%2$@ vuelta completa y más de media de otra.",
+      "other": "%2$@ vueltas completas y más de media de otra."
+    }
+  },
+  "recap.towards.percent": "Llevas el %@ del camino.",
+  "recap.towards.start": "salida",
+  "recap.as_of": "Cifras de %@.",
+  "recap.mark.jets": "aviones de pasajeros",
+  "recap.mark.balloons": "globos sonda",
+  "recap.mark.space": "espacio",
+  "recap.mark.whale": "buceo récord de ballena",
+  "recap.mark.ocean": "profundidad media",
+  "recap.climb.about_height": "unos %@",
+  "recap.hour.headline": "Tu hora fuerte: %@",
+  "recap.hour.lime": "%@",
+  "recap.hour.detail": "%@ en una hora.",
+  "recap.hour.almost": {
+    "plural": {
+      "one": "%2$@ en una hora. Solo con eso, casi %3$@ vuelta.",
+      "other": "%2$@ en una hora. Solo con eso, casi %3$@ vueltas."
+    }
+  },
+  "recap.hour.times": {
+    "plural": {
+      "one": "%2$@ en una hora. Solo con eso, %3$@ vuelta.",
+      "other": "%2$@ en una hora. Solo con eso, %3$@ vueltas."
+    }
+  },
+  "recap.hour.more": {
+    "plural": {
+      "one": "%2$@ en una hora. Solo con eso, más de %3$@ vuelta.",
+      "other": "%2$@ en una hora. Solo con eso, más de %3$@ vueltas."
+    }
+  },
+  "recap.climb.detail": {
+    "plural": {
+      "one": "%2$@ piso de escaleras, unos %3$@.",
+      "other": "%2$@ pisos de escaleras, unos %3$@."
+    }
+  },
+  "recap.climb.topped.golden_gate_tower_height": "Superaste el Golden Gate.",
+  "recap.climb.topped.golden_gate_tower_height.lime": "superado el Golden Gate.",
+  "recap.climb.topped.golden_gate_tower_height.detail": {
+    "plural": {
+      "one": "%2$@ piso, unos %3$@. Sus torres miden %4$@.",
+      "other": "%2$@ pisos, unos %3$@. Sus torres miden %4$@."
+    }
+  },
+  "recap.climb.topped.tokyo_tower_height": "Superaste la Torre de Tokio.",
+  "recap.climb.topped.tokyo_tower_height.lime": "superado la Torre de Tokio.",
+  "recap.climb.topped.tokyo_tower_height.detail": {
+    "plural": {
+      "one": "%2$@ piso, unos %3$@. La torre mide %4$@.",
+      "other": "%2$@ pisos, unos %3$@. La torre mide %4$@."
+    }
+  },
+  "recap.twist.colosseum.about": "Y subiste más o menos su altura.",
+  "recap.twist.colosseum.about.lime": "más o menos su altura.",
+  "recap.twist.colosseum.full": "Y subiste toda su altura.",
+  "recap.twist.colosseum.full.lime": "toda su altura.",
+  "recap.best.one": "El %@ hizo el trabajo pesado.",
+  "recap.best.two": "El %1$@ y el %2$@ cargaron con todo.",
+  "recap.best.detail": "%1$@. El %2$@ de tu semana en un día.",
+  "recap.best.detail.two": "Unos %@ cada día.",
+  "recap.type.lastLight.headline": "Lo tuyo es la última luz.",
+  "recap.type.lastLight.lime": "la última luz.",
+  "recap.type.lastLight.detail": "El %@ de tu distancia, después de las 5 p.m. El día se apagaba. Tú no.",
+  "recap.type.firstLight.headline": "Lo tuyo es la primera luz.",
+  "recap.type.firstLight.lime": "la primera luz.",
+  "recap.type.firstLight.detail": "El %@ de tu distancia, antes de las 10 a.m. El día aún bostezaba. Tú, no.",
+  "recap.type.lunchBreak.headline": "Lo tuyo es el mediodía.",
+  "recap.type.lunchBreak.lime": "el mediodía.",
+  "recap.type.lunchBreak.detail": "El %@ de tu distancia, entre las 11 a.m. y las 2 p.m.",
+  "recap.type.weekend.headline": "Lo tuyo es el fin de semana.",
+  "recap.type.weekend.lime": "el fin de semana.",
+  "recap.type.weekend.detail": "El %@ de tu distancia llegó en fin de semana.",
+  "recap.odd.elephant": "Caminaste más que un elefante.",
+  "recap.odd.elephant.lime": "más que un elefante.",
+  "recap.odd.elephant.wheels": "Llegaste más lejos que un elefante.",
+  "recap.odd.elephant.wheels.lime": "más lejos que un elefante.",
+  "recap.odd.elephant.day": "%1$@ de más. Un elefante de zoológico recorre en promedio %2$@ al día.",
+  "recap.odd.elephant.week": "%1$@ de más. Un elefante de zoológico recorre en promedio %2$@ por semana.",
+  "recap.activity.ride": "Pedaleaste %@.",
+  "recap.activity.swim": "Nadaste %@.",
+  "recap.share.moved": "Me moví %@.",
+  "recap.share.foot.today": "%@ a pie hoy",
+  "recap.share.foot.yesterday": "%@ a pie ayer",
+  "recap.share.foot.day": "%1$@ a pie el %2$@",
+  "recap.share.foot.month": "%@ a pie este mes",
+  "recap.share.foot.past": "%@ a pie",
+  "recap.share.wheels.today": "%@ hoy",
+  "recap.share.wheels.yesterday": "%@ ayer",
+  "recap.share.wheels.day": "%1$@ el %2$@",
+  "recap.share.wheels.month": "%@ este mes",
+  "recap.share.wheels.past": "%@ en silla",
+  "recap.share.total.foot": "a pie",
+  "recap.share.total.distance": "distancia",
+  "recap.share.total.flights": {
+    "plural": {
+      "one": "piso",
+      "other": "pisos"
+    }
+  },
+  "recap.share.total.pushes": {
+    "plural": {
+      "one": "impulso",
+      "other": "impulsos"
+    }
+  },
+  "recap.share.total.bestday": "mejor día",
+  "recap.share.mark.hide": "Ocultar el logo de Factum",
+  "recap.share.mark.show": "Mostrar el logo de Factum",
+  "recap.name.title": "¿Cómo te llamas?",
+  "recap.name.field": "Nombre",
+  "recap.name.detail": "Solo el nombre. No sale de tus dispositivos.",
+  "recap.name.continue": "Continuar",
+  "recap.name.skip": "Omitir",
+  "recap.confirm.title": "¡Qué cifra! ¿Es correcto %@?",
+  "recap.confirm.yes": "Sí, es correcto",
+  "recap.confirm.no": "No es correcto",
+  "recap.updated": "Actualizado",
+  "recap.lime.colosseum_lap": "Coliseo",
+  "recap.lime.colosseum_height": "Coliseo",
+  "recap.lime.golden_gate_length": "Golden Gate",
+  "recap.lime.golden_gate_tower_height": "Golden Gate",
+  "recap.lime.tokyo_tower_height": "Torre de Tokio",
+  "recap.lime.marathon": "marat",
+  "recap.lime.zoo_elephant_day": "elefante de zoológico",
+  "recap.lime.zoo_elephant_week": "elefante de zoológico",
+  "recap.lime.jp_yamanote_loop": "línea Yamanote",
+  "recap.lime.han_river_swim": "río Han",
+  "recap.lime.garden_snail_day": "grandes excursiones",
+  "recap.lime.space_karman_line": "en el espacio",
+  "recap.lime.jet_cruise_altitude": "aviones de pasajeros",
+  "recap.lime.deepest_whale_dive": "ballena",
+  "recap.lime.average_ocean_depth": "profundidad media",
+  "recap.lime.challenger_deep": "punto más profundo"
+}

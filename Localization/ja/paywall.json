@@ -1,0 +1,64 @@
+{
+ "paywall.headline": "Factum Proで、もっと大きな記録を。",
+ "paywall.feature.history": "30日分だけでなく、コレクション全体",
+ "paywall.feature.feats": "あなたの1か月をまとめて",
+ "paywall.feature.target": "目指して走る記録を選べる",
+ "paywall.feature.spoken": "走りながら聞く音声カウントダウン",
+ "paywall.feature.watch": "Apple Watchアプリの全機能とコンプリケーション",
+ "paywall.feature.widgets": "すべてのウィジェット",
+ "paywall.feature.share": "共有画像のスタイルが増える",
+ "paywall.free": "「今日」「今週のまとめ」、ライブラン、直近30日分はずっと無料です。",
+ "paywall.plan.monthly": "月額",
+ "paywall.plan.sixmonths": "6か月",
+ "paywall.plan.yearly": "年額",
+ "paywall.bestvalue": "一番お得",
+ "paywall.price.monthly": "月額%@",
+ "paywall.price.sixmonths": "6か月ごとに%@",
+ "paywall.price.yearly": "年額%@",
+ "paywall.permonth": "月あたり%@",
+ "paywall.saving": "月額より%@お得",
+ "paywall.trial.days": {
+  "plural": {
+   "other": "%lld日間無料"
+  }
+ },
+ "paywall.cta.trial": "無料トライアルを開始",
+ "paywall.cta.subscribe": "登録する",
+ "paywall.terms.monthly": "月額%@。解約するまで毎月自動更新されます。",
+ "paywall.terms.sixmonths": "6か月ごとに%@。解約するまで自動更新されます。",
+ "paywall.terms.yearly": "年額%@。解約するまで毎年自動更新されます。",
+ "paywall.terms.monthly.trial": {
+  "plural": {
+   "other": "%1$lld日間無料、その後は月額%2$@。解約するまで毎月自動更新されます。"
+  }
+ },
+ "paywall.terms.sixmonths.trial": {
+  "plural": {
+   "other": "%1$lld日間無料、その後は6か月ごとに%2$@。解約するまで自動更新されます。"
+  }
+ },
+ "paywall.terms.yearly.trial": {
+  "plural": {
+   "other": "%1$lld日間無料、その後は年額%2$@。解約するまで毎年自動更新されます。"
+  }
+ },
+ "paywall.reminder": {
+  "plural": {
+   "other": "トライアル終了の%lld日前にお知らせします。"
+  }
+ },
+ "paywall.payment": "お支払いはApple Accountで行います。更新日の1日以上前に「設定」で解約できます。",
+ "paywall.keep": "Proが終了しても、何も削除されません。",
+ "paywall.restore": "購入を復元",
+ "paywall.terms.link": "利用規約",
+ "paywall.privacy.link": "プライバシー",
+ "paywall.manage": "サブスクリプションを管理",
+ "paywall.active": "Factum Proをご利用中です。",
+ "paywall.unavailable": "App Storeが応答しないため、価格を表示できません。オンラインになったら、もう一度お試しください。",
+ "paywall.retry": "再試行",
+ "paywall.pending": "承認待ちです。承認されると、Proは自動的に有効になります。",
+ "paywall.failed": "購入を完了できませんでした。もう一度お試しください。",
+ "paywall.restore.done": "Factum Proが復元されました。",
+ "paywall.restore.none": "このApple Accountには復元できるサブスクリプションがありません。",
+ "paywall.restore.failed": "App Storeに接続できませんでした。しばらくしてからお試しください。"
+}

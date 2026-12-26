@@ -1,0 +1,24 @@
+{
+ "widget.today.name": "Dnes",
+ "widget.today.description": "Čo dáva váš deň dokopy.",
+ "widget.today.empty": "Otvorte Factum a pozrite si svoj deň.",
+ "widget.today.empty.short": "Otvoriť Factum",
+ "widget.today.distance": "Dnes %@",
+ "widget.today.under": "dnes",
+ "widget.today.ready": "Váš deň je pripravený.",
+ "widget.example": "Ukážkový deň",
+ "widget.locked": "Tento widget je súčasťou Factum Pro.",
+ "widget.locked.short": "Factum Pro",
+ "widget.live.run": "Beh",
+ "widget.live.walk": "Chôdza",
+ "widget.live.paused": "Pozastavené",
+ "widget.live.togo": "%2$@: ešte %1$@",
+ "widget.live.next": "Ďalej: %1$@, %2$@",
+ "widget.live.passed": {
+  "plural": {
+   "one": "%lld míľnik za vami",
+   "few": "%lld míľniky za vami",
+   "other": "%lld míľnikov za vami"
+  }
+ }
+}

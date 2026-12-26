@@ -1,0 +1,8 @@
+{
+ "CFBundleDisplayName": "Factum",
+ "NSHealthShareUsageDescription": "Factum lukee askeleesi, matkasi ja kiivetyt kerrokset näyttääkseen, mitä päiväsi vastaa. Terveystietosi pysyvät laitteessasi.",
+ "NSHealthUpdateUsageDescription": "Factum tallentaa juoksusi ja kävelysi reitteineen Terveys-appiin.",
+ "NSLocationWhenInUseUsageDescription": "Factum käyttää sijaintiasi vain aloittamasi juoksun tai kävelyn aikana matkan mittaamiseen ja reitin piirtämiseen.",
+ "NSMotionUsageDescription": "Factum laskee askeleesi arvioidakseen matkan, kun GPS ei ole käytettävissä.",
+ "NSPhotoLibraryAddUsageDescription": "Factum tallentaa kuvan kuvakirjastoosi, kun napautat Tallenna."
+}

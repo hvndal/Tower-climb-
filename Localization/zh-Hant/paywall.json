@@ -1,0 +1,64 @@
+{
+ "paywall.headline": "用 Factum Pro 解鎖更大的成就。",
+ "paywall.feature.history": "檢視全部收藏，不止最近 30 天",
+ "paywall.feature.feats": "你的月度回顧",
+ "paywall.feature.target": "挑選你要衝向的成就",
+ "paywall.feature.spoken": "跑步時語音距離倒數",
+ "paywall.feature.watch": "完整的 Apple Watch App 和複雜功能",
+ "paywall.feature.widgets": "全部小工具",
+ "paywall.feature.share": "更多分享圖片樣式",
+ "paywall.free": "「今天」、「你的一週」、即時跑步和最近 30 天始終免費。",
+ "paywall.plan.monthly": "每月方案",
+ "paywall.plan.sixmonths": "6 個月",
+ "paywall.plan.yearly": "年度方案",
+ "paywall.bestvalue": "最超值",
+ "paywall.price.monthly": "%@/月",
+ "paywall.price.sixmonths": "%@/6 個月",
+ "paywall.price.yearly": "%@/年",
+ "paywall.permonth": "約 %@/月",
+ "paywall.saving": "比按月訂閱省 %@",
+ "paywall.trial.days": {
+  "plural": {
+   "other": "免費試用 %lld 天"
+  }
+ },
+ "paywall.cta.trial": "開始免費試用",
+ "paywall.cta.subscribe": "訂閱",
+ "paywall.terms.monthly": "每月 %@。每月自動續訂，直至取消。",
+ "paywall.terms.sixmonths": "每 6 個月 %@。自動續訂，直至取消。",
+ "paywall.terms.yearly": "每年 %@。每年自動續訂，直至取消。",
+ "paywall.terms.monthly.trial": {
+  "plural": {
+   "other": "免費試用 %1$lld 天，之後每月 %2$@。每月自動續訂，直至取消。"
+  }
+ },
+ "paywall.terms.sixmonths.trial": {
+  "plural": {
+   "other": "免費試用 %1$lld 天，之後每 6 個月 %2$@。自動續訂，直至取消。"
+  }
+ },
+ "paywall.terms.yearly.trial": {
+  "plural": {
+   "other": "免費試用 %1$lld 天，之後每年 %2$@。每年自動續訂，直至取消。"
+  }
+ },
+ "paywall.reminder": {
+  "plural": {
+   "other": "試用結束前 %lld 天，我們會提醒你。"
+  }
+ },
+ "paywall.payment": "透過你的 Apple 帳號付款。請至少在續訂前一天在「設定」中取消。",
+ "paywall.keep": "即使 Pro 到期，也不會刪除任何內容。",
+ "paywall.restore": "回復購買",
+ "paywall.terms.link": "使用條款",
+ "paywall.privacy.link": "隱私權",
+ "paywall.manage": "管理訂閱",
+ "paywall.active": "你已訂閱 Factum Pro。",
+ "paywall.unavailable": "App Store 目前沒有回應，無法顯示價格。請連接網路後再試一次。",
+ "paywall.retry": "重試",
+ "paywall.pending": "正在等待批准。核准後 Pro 會自動開通。",
+ "paywall.failed": "購買未成功，請重試。",
+ "paywall.restore.done": "Factum Pro 已回復。",
+ "paywall.restore.none": "此 Apple 帳號沒有可回復的訂閱。",
+ "paywall.restore.failed": "無法連接 App Store，請稍後再試。"
+}

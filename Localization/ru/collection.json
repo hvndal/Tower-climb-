@@ -1,0 +1,20 @@
+{
+ "collection.empty": "Здесь будут собираться ваши рубежи.",
+ "collection.filter": "Фильтр",
+ "collection.filter.all": "Все",
+ "collection.settings": "Настройки",
+ "collection.kind.transport": "Транспорт",
+ "collection.kind.food": "Еда",
+ "collection.kind.science": "Наука",
+ "collection.kind.deep": "Глубины",
+ "collection.kind.odd": "Курьёзы",
+ "collection.date.week": "Неделя с %@",
+ "collection.date.run": "Тренировка, %@",
+ "collection.older.note": "Старые записи хранятся на iPhone. Factum Pro показывает все.",
+ "collection.older.button": "Открыть Factum Pro",
+ "collection.truth.recorded": "Задокументировано",
+ "collection.truth.disputed": "Спорно: источники расходятся",
+ "collection.truth.legend": "Легенда",
+ "collection.detail.source": "Источник: %@",
+ "collection.detail.run": "Пройдено на дистанции %@."
+}

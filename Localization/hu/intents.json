@@ -1,0 +1,14 @@
+{
+ "intent.today.title": "Mit csináltam ma?",
+ "intent.today.description": "Megmondja, mennyit mozogtál ma, és az mivel ér fel.",
+ "intent.startRun.title": "Futás indítása",
+ "intent.startRun.description": "Megnyitja a Factum futás képernyőjét.",
+ "intent.showDay.title": "Mutasd a napomat",
+ "intent.showDay.description": "Megnyitja a napod a Factumban.",
+ "intent.showWeek.title": "Mutasd a hetemet",
+ "intent.showWeek.description": "Megnyitja a heted a Factumban.",
+ "intent.today.nothing": "Mára még nincs rögzített adat.",
+ "intent.today.example": "A Factum még mintanapot mutat. Kapcsold az appot az Apple Egészséghez, hogy a sajátodat lásd.",
+ "intent.today.distance": "Ma %@ utat tettél meg.",
+ "intent.today.sentence": "Ma %1$@ utat tettél meg. %2$@"
+}

@@ -1,0 +1,14 @@
+{
+ "intent.today.title": "آج میں نے کیا کیا؟",
+ "intent.today.description": "بتاتا ہے کہ آج آپ نے کتنا فاصلہ طے کیا اور وہ کس کے برابر ہے۔",
+ "intent.startRun.title": "دوڑ شروع کریں",
+ "intent.startRun.description": "Factum کو دوڑ والی اسکرین پر کھولتا ہے۔",
+ "intent.showDay.title": "میرا دن دکھائیں",
+ "intent.showDay.description": "Factum کو ’آپ کا دن‘ پر کھولتا ہے۔",
+ "intent.showWeek.title": "میرا ہفتہ دکھائیں",
+ "intent.showWeek.description": "Factum کو ’آپ کا ہفتہ‘ پر کھولتا ہے۔",
+ "intent.today.nothing": "آج ابھی کچھ ریکارڈ نہیں ہوا۔",
+ "intent.today.example": "Factum ابھی ایک مثالی دن دکھا رہا ہے۔ اپنا دن دیکھنے کے لیے ایپ میں Apple Health جوڑیں۔",
+ "intent.today.distance": "آج آپ نے %@ طے کیا۔",
+ "intent.today.sentence": "آج آپ نے %1$@ طے کیا۔ %2$@"
+}

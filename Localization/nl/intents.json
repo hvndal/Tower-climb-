@@ -1,0 +1,14 @@
+{
+ "intent.today.title": "Wat heb ik vandaag gedaan?",
+ "intent.today.description": "Vertelt hoe ver je vandaag bent gekomen en wat dat betekent.",
+ "intent.startRun.title": "Start een run",
+ "intent.startRun.description": "Opent Factum op het loopscherm.",
+ "intent.showDay.title": "Toon mijn dag",
+ "intent.showDay.description": "Opent Factum op je dag.",
+ "intent.showWeek.title": "Toon mijn week",
+ "intent.showWeek.description": "Opent Factum op je week.",
+ "intent.today.nothing": "Voor vandaag is er nog niets geregistreerd.",
+ "intent.today.example": "Factum toont nog een voorbeelddag. Koppel Apple Gezondheid in de app om die van jou te zien.",
+ "intent.today.distance": "Je hebt vandaag %@ afgelegd.",
+ "intent.today.sentence": "Je hebt vandaag %1$@ afgelegd. %2$@"
+}

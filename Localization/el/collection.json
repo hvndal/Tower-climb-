@@ -1,0 +1,20 @@
+{
+ "collection.empty": "Οι άθλοι σου θα μαζεύονται εδώ.",
+ "collection.filter": "Φίλτρο",
+ "collection.filter.all": "Όλα",
+ "collection.settings": "Ρυθμίσεις",
+ "collection.kind.transport": "Μεταφορές",
+ "collection.kind.food": "Φαγητό",
+ "collection.kind.science": "Επιστήμη",
+ "collection.kind.deep": "Βαθιά θάλασσα",
+ "collection.kind.odd": "Παράξενα",
+ "collection.date.week": "Εβδομάδα από %@",
+ "collection.date.run": "Σε διαδρομή, %@",
+ "collection.older.note": "Τα παλιότερα μένουν στο iPhone σου. Το Factum Pro τα δείχνει όλα.",
+ "collection.older.button": "Δες το Factum Pro",
+ "collection.truth.recorded": "Καταγεγραμμένο στοιχείο",
+ "collection.truth.disputed": "Αμφιλεγόμενο: οι πηγές διαφωνούν",
+ "collection.truth.legend": "Θρύλος",
+ "collection.detail.source": "Πηγή: %@",
+ "collection.detail.run": "Πέρασες αυτόν τον άθλο σε διαδρομή %@."
+}

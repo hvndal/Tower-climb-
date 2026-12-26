@@ -1,0 +1,14 @@
+{
+ "intent.today.title": "מה עשיתי היום?",
+ "intent.today.description": "כמה זזתם היום ובמה זה מסתכם.",
+ "intent.startRun.title": "התחלת ריצה",
+ "intent.startRun.description": "פתיחת Factum במסך הריצה.",
+ "intent.showDay.title": "הצגת היום שלי",
+ "intent.showDay.description": "פתיחת Factum על היום שלכם.",
+ "intent.showWeek.title": "הצגת השבוע שלי",
+ "intent.showWeek.description": "פתיחת Factum על השבוע שלכם.",
+ "intent.today.nothing": "עדיין לא נרשם דבר להיום.",
+ "intent.today.example": "Factum עדיין מציג יום לדוגמה. חברו את ״בריאות״ של Apple באפליקציה כדי לראות את שלכם.",
+ "intent.today.distance": "עברתם היום %@.",
+ "intent.today.sentence": "עברתם היום %1$@. %2$@"
+}

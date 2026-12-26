@@ -1,0 +1,110 @@
+{
+ "watch.today.sofar": "اليوم حتى الآن",
+ "watch.today.example": "يوم تجريبي",
+ "watch.today.onFoot": "سيرًا على القدمين",
+ "watch.today.a11y": "تحركت %@ اليوم.",
+ "watch.today.noData.title": "لا بيانات حركة اليوم.",
+ "watch.today.noData.detail": "ربما الوصول إلى صحتي متوقف، أو بقيت ساعتك بعيدة عنك.",
+ "watch.today.tooLittle": "لم تُسجَّل إلا حركة قليلة اليوم.",
+ "watch.today.paused": "الملخصات متوقفة.",
+ "watch.today.confirm": "هذا رقم كبير. هل %@ صحيح؟",
+ "watch.today.confirmYes": "نعم، صحيح",
+ "watch.share.button": "مشاركة من iPhone",
+ "watch.handoff.title": "افتح Factum على iPhone",
+ "watch.handoff.share": "شارك يومك من هناك.",
+ "watch.connect.headline": "أنجزت شيئًا رائعًا اليوم. اعرف ما هو.",
+ "watch.connect.highlight": "اعرف ما هو.",
+ "watch.connect.button": "ربط تطبيق صحتي",
+ "watch.connect.notNow": "ليس الآن",
+ "watch.connect.failed": "تعذر الوصول إلى صحتي. حاول مجددًا.",
+ "watch.go.title": "اجرِ نحو الإنجاز التالي.",
+ "watch.go.run": "بدء الجري",
+ "watch.go.walk": "بدء المشي",
+ "watch.go.spoken": "العد المنطوق",
+ "watch.go.proCaption": "ضمن Factum Pro",
+ "watch.pro.title": "Factum Pro",
+ "watch.pro.body": "الجري من معصمك ضمن Factum Pro. اشترك في Factum على iPhone.",
+ "watch.pro.open": "فتح على iPhone",
+ "watch.pro.restore": "استعادة المشتريات",
+ "watch.pro.none": "لم يُعثر على اشتراك.",
+ "watch.pro.unreachable": "تعذر الوصول إلى App Store.",
+ "watch.run.next": "التالي: %1$@، %2$@",
+ "watch.run.to": "إلى %@",
+ "watch.run.countdownA11y": "%1$@ إلى %2$@",
+ "watch.run.hit.run": "ركضت للتو مسافة %@.",
+ "watch.run.hit.walk": "مشيت للتو مسافة %@.",
+ "watch.run.hit.wheelchair": "قطعت للتو مسافة %@.",
+ "watch.run.paused": "متوقف مؤقتًا",
+ "watch.run.pause": "إيقاف مؤقت",
+ "watch.run.resume": "استئناف",
+ "watch.run.holdToEnd": "اضغط للإنهاء",
+ "watch.run.end": "إنهاء الجري أو المشي",
+ "watch.run.saving": "جارٍ الحفظ",
+ "watch.run.paceKm": "%@ /كم",
+ "watch.run.paceMi": "%@ /ميل",
+ "watch.run.noGPS": "لا GPS. يُحسب من الحركة.",
+ "watch.run.precise": "الموقع الدقيق متوقف.",
+ "watch.run.notRecording": "لا يُحفظ في صحتي.",
+ "watch.summary.none.run": "جولة جري واحدة.",
+ "watch.summary.none.walk": "جولة مشي واحدة.",
+ "watch.summary.one.run": "جري واحد. إنجاز واحد.",
+ "watch.summary.one.walk": "مشي واحد. إنجاز واحد.",
+ "watch.summary.stats": "%1$@، %2$@",
+ "watch.summary.done": "تم",
+ "watch.complication.name": "يومك",
+ "watch.complication.description": "مسافة اليوم وما تعادله.",
+ "watch.complication.today": "%@ اليوم",
+ "watch.complication.noComparison": "افتح Factum لمقارنة اليوم.",
+ "watch.complication.open": "افتح Factum لرؤية يومك.",
+ "watch.complication.pro": "يعرض Factum Pro يومك هنا.",
+ "watch.today.steps": {
+  "plural": {
+   "zero": "%lld خطوة",
+   "one": "خطوة واحدة",
+   "two": "خطوتان",
+   "few": "%lld خطوات",
+   "many": "%lld خطوة",
+   "other": "%lld خطوة"
+  }
+ },
+ "watch.today.pushes": {
+  "plural": {
+   "zero": "%lld دفعة",
+   "one": "دفعة واحدة",
+   "two": "دفعتان",
+   "few": "%lld دفعات",
+   "many": "%lld دفعة",
+   "other": "%lld دفعة"
+  }
+ },
+ "watch.today.flights": {
+  "plural": {
+   "zero": "%lld طابق",
+   "one": "طابق واحد",
+   "two": "طابقان",
+   "few": "%lld طوابق",
+   "many": "%lld طابقًا",
+   "other": "%lld طابق"
+  }
+ },
+ "watch.summary.feats.run": {
+  "plural": {
+   "zero": "جري واحد. الإنجازات: %2$@.",
+   "one": "جري واحد. الإنجازات: %2$@.",
+   "two": "جري واحد. الإنجازات: %2$@.",
+   "few": "جري واحد. الإنجازات: %2$@.",
+   "many": "جري واحد. الإنجازات: %2$@.",
+   "other": "جري واحد. الإنجازات: %2$@."
+  }
+ },
+ "watch.summary.feats.walk": {
+  "plural": {
+   "zero": "مشي واحد. الإنجازات: %2$@.",
+   "one": "مشي واحد. الإنجازات: %2$@.",
+   "two": "مشي واحد. الإنجازات: %2$@.",
+   "few": "مشي واحد. الإنجازات: %2$@.",
+   "many": "مشي واحد. الإنجازات: %2$@.",
+   "other": "مشي واحد. الإنجازات: %2$@."
+  }
+ }
+}

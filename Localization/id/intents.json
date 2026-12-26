@@ -1,0 +1,14 @@
+{
+ "intent.today.title": "Apa yang kulakukan hari ini?",
+ "intent.today.description": "Memberi tahu sejauh apa kamu bergerak hari ini dan setara apa jumlahnya.",
+ "intent.startRun.title": "Mulai lari",
+ "intent.startRun.description": "Membuka Factum di layar lari.",
+ "intent.showDay.title": "Tampilkan hariku",
+ "intent.showDay.description": "Membuka Factum di Harimu.",
+ "intent.showWeek.title": "Tampilkan mingguku",
+ "intent.showWeek.description": "Membuka Factum di Minggumu.",
+ "intent.today.nothing": "Belum ada yang tercatat untuk hari ini.",
+ "intent.today.example": "Factum masih menampilkan contoh hari. Hubungkan Apple Kesehatan di app untuk melihat milikmu.",
+ "intent.today.distance": "Kamu sudah bergerak %@ hari ini.",
+ "intent.today.sentence": "Kamu sudah bergerak %1$@ hari ini. %2$@"
+}

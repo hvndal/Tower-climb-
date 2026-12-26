@@ -1,0 +1,20 @@
+{
+  "notify.day.0": "Megvan a napod. Ezt nem fogod kitalálni.",
+  "notify.day.1": "A mai napból összejött valami. Gyere, nézd meg, mi.",
+  "notify.day.2": "Van mihez mérni a napodat. Talán nem arra számítasz.",
+  "notify.day.3": "A napodat a világhoz mértük. Nézd meg.",
+  "notify.day.4": "Kész a napod, és a válasz elég érdekes.",
+  "notify.day.5": "A mai napnak új mércéje van. Nézd meg, mi.",
+  "notify.day.6": "Valami valószínűtlen vár rád A napod nézetben.",
+  "notify.day.7": "Megmértük a napodat. A mértékegység meglephet.",
+  "notify.week.0": "Megvan a heted. Ezt nem fogod kitalálni.",
+  "notify.week.1": "Gyűlnek a napjaid. Gyere, nézd meg, mi lett belőlük.",
+  "notify.week.2": "A hetedet valami váratlanhoz mértük.",
+  "notify.week.3": "Kész a heted, és érdekes a mérete.",
+  "notify.week.4": "Egy egész hét, egy valószínűtlen mércével. Nézd meg.",
+  "notify.week.5": "Összeadtuk a hetedet. Az eredmény megér egy pillantást.",
+  "notify.week.6": "A hetednek saját hasonlata van. Elég furcsa.",
+  "notify.week.7": "Valami valószínűtlen vár rád A heted nézetben.",
+  "notify.trial.body": "Az ingyenes Factum Pro próbád két nap múlva lejár. Ha nem mondod le, megújul.",
+  "system.spoken.countdown": "%1$@ múlva: %2$@."
+}

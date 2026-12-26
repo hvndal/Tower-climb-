@@ -1,0 +1,79 @@
+{
+ "paywall.headline": "Večji dosežki s Factum Pro.",
+ "paywall.feature.history": "Vsa tvoja zbirka, ne le zadnjih 30 dni",
+ "paywall.feature.feats": "Povzetek tvojega meseca",
+ "paywall.feature.target": "Izbira dosežka, proti kateremu tečeš",
+ "paywall.feature.spoken": "Glasovno odštevanje med tekom",
+ "paywall.feature.watch": "Celotna aplikacija za Apple Watch in dodatki na številčnici",
+ "paywall.feature.widgets": "Vsi pripomočki",
+ "paywall.feature.share": "Več slogov za slike za deljenje",
+ "paywall.free": "Danes, Tvoj teden, vadbe v živo in zadnjih 30 dni ostanejo brezplačni.",
+ "paywall.plan.monthly": "Mesečno",
+ "paywall.plan.sixmonths": "6 mesecev",
+ "paywall.plan.yearly": "Letno",
+ "paywall.bestvalue": "Najugodneje",
+ "paywall.price.monthly": "%@ na mesec",
+ "paywall.price.sixmonths": "%@ na 6 mesecev",
+ "paywall.price.yearly": "%@ na leto",
+ "paywall.permonth": "%@ na mesec",
+ "paywall.saving": "%@ manj kot mesečno",
+ "paywall.trial.days": {
+  "plural": {
+   "one": "%lld dan brezplačno",
+   "two": "%lld dneva brezplačno",
+   "few": "%lld dni brezplačno",
+   "other": "%lld dni brezplačno"
+  }
+ },
+ "paywall.cta.trial": "Začni preizkus",
+ "paywall.cta.subscribe": "Naroči se",
+ "paywall.terms.monthly": "%@ na mesec. Obnavlja se vsak mesec, dokler ne prekličeš.",
+ "paywall.terms.sixmonths": "%@ na 6 mesecev. Obnavlja se, dokler ne prekličeš.",
+ "paywall.terms.yearly": "%@ na leto. Obnavlja se vsako leto, dokler ne prekličeš.",
+ "paywall.terms.monthly.trial": {
+  "plural": {
+   "one": "%1$lld dan brezplačno, nato %2$@ na mesec. Obnavlja se vsak mesec, dokler ne prekličeš.",
+   "two": "%1$lld dneva brezplačno, nato %2$@ na mesec. Obnavlja se vsak mesec, dokler ne prekličeš.",
+   "few": "%1$lld dni brezplačno, nato %2$@ na mesec. Obnavlja se vsak mesec, dokler ne prekličeš.",
+   "other": "%1$lld dni brezplačno, nato %2$@ na mesec. Obnavlja se vsak mesec, dokler ne prekličeš."
+  }
+ },
+ "paywall.terms.sixmonths.trial": {
+  "plural": {
+   "one": "%1$lld dan brezplačno, nato %2$@ na 6 mesecev. Obnavlja se, dokler ne prekličeš.",
+   "two": "%1$lld dneva brezplačno, nato %2$@ na 6 mesecev. Obnavlja se, dokler ne prekličeš.",
+   "few": "%1$lld dni brezplačno, nato %2$@ na 6 mesecev. Obnavlja se, dokler ne prekličeš.",
+   "other": "%1$lld dni brezplačno, nato %2$@ na 6 mesecev. Obnavlja se, dokler ne prekličeš."
+  }
+ },
+ "paywall.terms.yearly.trial": {
+  "plural": {
+   "one": "%1$lld dan brezplačno, nato %2$@ na leto. Obnavlja se vsako leto, dokler ne prekličeš.",
+   "two": "%1$lld dneva brezplačno, nato %2$@ na leto. Obnavlja se vsako leto, dokler ne prekličeš.",
+   "few": "%1$lld dni brezplačno, nato %2$@ na leto. Obnavlja se vsako leto, dokler ne prekličeš.",
+   "other": "%1$lld dni brezplačno, nato %2$@ na leto. Obnavlja se vsako leto, dokler ne prekličeš."
+  }
+ },
+ "paywall.reminder": {
+  "plural": {
+   "one": "Opomnimo te %lld dan pred koncem preizkusa.",
+   "two": "Opomnimo te %lld dneva pred koncem preizkusa.",
+   "few": "Opomnimo te %lld dni pred koncem preizkusa.",
+   "other": "Opomnimo te %lld dni pred koncem preizkusa."
+  }
+ },
+ "paywall.payment": "Plačilo prek računa Apple. Prekliči v Nastavitvah vsaj en dan pred obnovitvijo.",
+ "paywall.keep": "Če se Pro konča, se nič ne izbriše.",
+ "paywall.restore": "Obnovi nakupe",
+ "paywall.terms.link": "Pogoji uporabe",
+ "paywall.privacy.link": "Zasebnost",
+ "paywall.manage": "Upravljaj naročnino",
+ "paywall.active": "Imaš Factum Pro.",
+ "paywall.unavailable": "App Store se ne odziva, zato ni cen. Poskusi znova, ko bo na voljo internetna povezava.",
+ "paywall.retry": "Poskusi znova",
+ "paywall.pending": "Čaka na odobritev. Pro se po odobritvi vklopi sam.",
+ "paywall.failed": "Nakup ni uspel. Poskusi znova.",
+ "paywall.restore.done": "Factum Pro je spet tu.",
+ "paywall.restore.none": "Na tem računu Apple ni naročnine za obnovitev.",
+ "paywall.restore.failed": "App Store ni dosegljiv. Poskusi znova pozneje."
+}

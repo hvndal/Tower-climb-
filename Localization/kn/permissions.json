@@ -1,0 +1,8 @@
+{
+ "CFBundleDisplayName": "Factum",
+ "NSHealthShareUsageDescription": "ನಿಮ್ಮ ದಿನ ಯಾವುದಕ್ಕೆ ಸಮ ಎಂದು ತೋರಿಸಲು Factum ನಿಮ್ಮ ಹೆಜ್ಜೆ, ದೂರ ಮತ್ತು ಹತ್ತಿದ ಮಹಡಿಗಳನ್ನು ಓದುತ್ತದೆ. ನಿಮ್ಮ Health ಡೇಟಾ ನಿಮ್ಮ ಸಾಧನದಲ್ಲೇ ಇರುತ್ತದೆ.",
+ "NSHealthUpdateUsageDescription": "Factum ನಿಮ್ಮ ಓಟ ಮತ್ತು ನಡಿಗೆಗಳನ್ನು ಅವುಗಳ ಮಾರ್ಗದೊಂದಿಗೆ Health ನಲ್ಲಿ ಉಳಿಸುತ್ತದೆ.",
+ "NSLocationWhenInUseUsageDescription": "ನೀವು ಶುರುಮಾಡಿದ ಓಟ ಅಥವಾ ನಡಿಗೆಯ ಸಮಯದಲ್ಲಿ ಮಾತ್ರ, ದೂರ ಅಳೆಯಲು ಮತ್ತು ಮಾರ್ಗ ಬಿಡಿಸಲು Factum ನಿಮ್ಮ ಸ್ಥಳ ಬಳಸುತ್ತದೆ.",
+ "NSMotionUsageDescription": "GPS ಲಭ್ಯವಿಲ್ಲದಾಗ ದೂರ ಅಂದಾಜಿಸಲು Factum ನಿಮ್ಮ ಹೆಜ್ಜೆಗಳನ್ನು ಎಣಿಸುತ್ತದೆ.",
+ "NSPhotoLibraryAddUsageDescription": "ನೀವು ಉಳಿಸು ಒತ್ತಿದಾಗ Factum ಚಿತ್ರವನ್ನು ನಿಮ್ಮ ಫೋಟೊ ಲೈಬ್ರರಿಯಲ್ಲಿ ಉಳಿಸುತ್ತದೆ."
+}

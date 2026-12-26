@@ -1,0 +1,14 @@
+{
+ "intent.today.title": "오늘 뭐 했지?",
+ "intent.today.description": "오늘 얼마나 움직였고 그게 어느 정도인지 알려줘요.",
+ "intent.startRun.title": "달리기 시작",
+ "intent.startRun.description": "달리기 화면에서 Factum을 열어요.",
+ "intent.showDay.title": "내 하루 보기",
+ "intent.showDay.description": "Factum에서 ‘나의 하루’를 열어요.",
+ "intent.showWeek.title": "내 한 주 보기",
+ "intent.showWeek.description": "Factum에서 ‘나의 한 주’를 열어요.",
+ "intent.today.nothing": "오늘은 아직 기록이 없어요.",
+ "intent.today.example": "Factum은 아직 예시 데이터를 보여주고 있어요. 앱에서 Apple 건강을 연결하면 내 기록을 볼 수 있어요.",
+ "intent.today.distance": "오늘 %@ 이동했어요.",
+ "intent.today.sentence": "오늘 %1$@ 이동했어요. %2$@"
+}

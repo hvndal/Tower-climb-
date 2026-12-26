@@ -1,0 +1,85 @@
+{
+ "watch.today.sofar": "Hari ini sejauh ini",
+ "watch.today.example": "Contoh hari",
+ "watch.today.onFoot": "Jalan kaki",
+ "watch.today.steps": {
+  "plural": {
+   "other": "%lld langkah"
+  }
+ },
+ "watch.today.pushes": {
+  "plural": {
+   "other": "%lld dorongan"
+  }
+ },
+ "watch.today.flights": {
+  "plural": {
+   "other": "%lld lantai tangga"
+  }
+ },
+ "watch.today.a11y": "Kamu bergerak %@ hari ini.",
+ "watch.today.noData.title": "Tidak ada data gerak hari ini.",
+ "watch.today.noData.detail": "Akses Kesehatan mungkin mati, atau jam tanganmu tertinggal.",
+ "watch.today.tooLittle": "Hanya sedikit gerakan tercatat hari ini.",
+ "watch.today.paused": "Rangkuman dijeda.",
+ "watch.today.confirm": "Besar sekali. Apakah %@ benar?",
+ "watch.today.confirmYes": "Ya, benar",
+ "watch.share.button": "Bagikan dari iPhone",
+ "watch.handoff.title": "Buka Factum di iPhone-mu",
+ "watch.handoff.share": "Bagikan harimu dari sana.",
+ "watch.connect.headline": "Hari ini kamu hebat. Lihat apa.",
+ "watch.connect.highlight": "Lihat apa.",
+ "watch.connect.button": "Hubungkan Kesehatan",
+ "watch.connect.notNow": "Nanti saja",
+ "watch.connect.failed": "Kesehatan tidak bisa dihubungi. Coba lagi.",
+ "watch.go.title": "Lari ke pencapaian berikutnya.",
+ "watch.go.run": "Mulai lari",
+ "watch.go.walk": "Mulai jalan",
+ "watch.go.spoken": "Hitung mundur suara",
+ "watch.go.proCaption": "Termasuk dalam Factum Pro",
+ "watch.pro.title": "Factum Pro",
+ "watch.pro.body": "Lari dari pergelangan tangan ada di Factum Pro. Berlangganan lewat Factum di iPhone.",
+ "watch.pro.open": "Buka di iPhone",
+ "watch.pro.restore": "Pulihkan Pembelian",
+ "watch.pro.none": "Langganan tidak ditemukan.",
+ "watch.pro.unreachable": "App Store tidak bisa dihubungi.",
+ "watch.run.next": "Berikutnya: %1$@, %2$@",
+ "watch.run.to": "menuju %@",
+ "watch.run.countdownA11y": "%1$@ menuju %2$@",
+ "watch.run.hit.run": "Kamu baru saja berlari sejauh %@.",
+ "watch.run.hit.walk": "Kamu baru saja berjalan sejauh %@.",
+ "watch.run.hit.wheelchair": "Kamu baru saja menempuh %@.",
+ "watch.run.paused": "Dijeda",
+ "watch.run.pause": "Jeda",
+ "watch.run.resume": "Lanjutkan",
+ "watch.run.holdToEnd": "Tahan untuk usai",
+ "watch.run.end": "Akhiri lari atau jalan",
+ "watch.run.saving": "Menyimpan",
+ "watch.run.paceKm": "%@ /km",
+ "watch.run.paceMi": "%@ /mi",
+ "watch.run.noGPS": "Tanpa GPS. Hitung langkah.",
+ "watch.run.precise": "Lokasi Tepat nonaktif.",
+ "watch.run.notRecording": "Tak tersimpan di Kesehatan.",
+ "watch.summary.none.run": "Satu lari.",
+ "watch.summary.none.walk": "Satu jalan.",
+ "watch.summary.one.run": "Satu lari. Satu pencapaian.",
+ "watch.summary.feats.run": {
+  "plural": {
+   "other": "Satu lari. %2$@ pencapaian."
+  }
+ },
+ "watch.summary.one.walk": "Satu jalan. Satu pencapaian.",
+ "watch.summary.feats.walk": {
+  "plural": {
+   "other": "Satu jalan. %2$@ pencapaian."
+  }
+ },
+ "watch.summary.stats": "%1$@, %2$@",
+ "watch.summary.done": "Selesai",
+ "watch.complication.name": "Harimu",
+ "watch.complication.description": "Jarak hari ini dan setara apa.",
+ "watch.complication.today": "%@ hari ini",
+ "watch.complication.noComparison": "Buka Factum untuk perbandingan hari ini.",
+ "watch.complication.open": "Buka Factum untuk melihat harimu.",
+ "watch.complication.pro": "Factum Pro menampilkan harimu di sini."
+}

@@ -1,0 +1,14 @@
+{
+ "intent.today.title": "ಇಂದು ನಾನು ಏನು ಮಾಡಿದೆ?",
+ "intent.today.description": "ಇಂದು ನೀವು ಎಷ್ಟು ದೂರ ಸಾಗಿದಿರಿ, ಅದು ಯಾವುದಕ್ಕೆ ಸಮ ಎಂದು ಹೇಳುತ್ತದೆ.",
+ "intent.startRun.title": "ಓಟ ಶುರುಮಾಡಿ",
+ "intent.startRun.description": "Factum ಅನ್ನು ಓಟದ ತೆರೆಯಲ್ಲಿ ತೆರೆಯುತ್ತದೆ.",
+ "intent.showDay.title": "ನನ್ನ ದಿನ ತೋರಿಸಿ",
+ "intent.showDay.description": "Factum ಅನ್ನು ನಿಮ್ಮ ದಿನದಲ್ಲಿ ತೆರೆಯುತ್ತದೆ.",
+ "intent.showWeek.title": "ನನ್ನ ವಾರ ತೋರಿಸಿ",
+ "intent.showWeek.description": "Factum ಅನ್ನು ನಿಮ್ಮ ವಾರದಲ್ಲಿ ತೆರೆಯುತ್ತದೆ.",
+ "intent.today.nothing": "ಇಂದಿಗೆ ಇನ್ನೂ ಏನೂ ದಾಖಲಾಗಿಲ್ಲ.",
+ "intent.today.example": "Factum ಇನ್ನೂ ಉದಾಹರಣೆ ದಿನ ತೋರಿಸುತ್ತಿದೆ. ನಿಮ್ಮದನ್ನು ನೋಡಲು ಆ್ಯಪ್‌ನಲ್ಲಿ Apple Health ಸಂಪರ್ಕಿಸಿ.",
+ "intent.today.distance": "ನೀವು ಇಂದು %@ ಸಾಗಿದ್ದೀರಿ.",
+ "intent.today.sentence": "ನೀವು ಇಂದು %1$@ ಸಾಗಿದ್ದೀರಿ. %2$@"
+}

@@ -1,0 +1,22 @@
+{
+ "widget.today.name": "今天",
+ "widget.today.description": "你的一天累积起来相当于什么。",
+ "widget.today.empty": "打开 Factum 查看你的一天。",
+ "widget.today.empty.short": "打开 Factum",
+ "widget.today.distance": "今天%@",
+ "widget.today.under": "今天",
+ "widget.today.ready": "你的一天准备好了。",
+ "widget.example": "示例日",
+ "widget.locked": "此小组件由 Factum Pro 提供。",
+ "widget.locked.short": "Factum Pro",
+ "widget.live.run": "跑步",
+ "widget.live.walk": "步行",
+ "widget.live.paused": "已暂停",
+ "widget.live.togo": "距%2$@还有 %1$@",
+ "widget.live.next": "下一个：%1$@，%2$@",
+ "widget.live.passed": {
+  "plural": {
+   "other": "已途经 %lld 个成就"
+  }
+ }
+}

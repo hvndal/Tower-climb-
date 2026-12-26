@@ -1,0 +1,126 @@
+{
+ "share.action.share": "Sdílet",
+ "share.action.shareAll": "Sdílet vše",
+ "share.action.photo": "Moje fotka",
+ "share.action.save": "Uložit",
+ "share.action.edit": "Upravit",
+ "share.button.card": "Sdílet tuto kartu",
+ "share.all.save": "Uložit vše do Fotek",
+ "share.cancel": "Zrušit",
+ "share.ok": "OK",
+ "share.save.denied.title": "Factum nemůže přidávat do Fotek",
+ "share.save.denied.message": "Chceš-li obrázky ukládat, povol v Nastavení, aby Factum mohl přidávat fotky.",
+ "share.save.openSettings": "Otevřít Nastavení",
+ "share.save.failed": "Obrázek se nepodařilo uložit.",
+ "share.error.render": "Obrázek se nepodařilo vytvořit.",
+ "share.edit.title": "Tvoje karta",
+ "share.edit.format": "Formát",
+ "share.format.story": "Story",
+ "share.format.post": "Příspěvek",
+ "share.format.sticker": "Moje fotka",
+ "share.edit.name": "Zobrazit jméno",
+ "share.edit.flights": "Zobrazit patra",
+ "share.edit.date": "Zobrazit datum",
+ "share.edit.mark": "Značka Factum",
+ "share.edit.done": "Hotovo",
+ "share.mark.hide": "Značka Factum je vidět. Dvojím klepnutím ji skryješ.",
+ "share.mark.show": "Značka Factum je skrytá. Dvojím klepnutím ji zobrazíš.",
+ "share.photo.title": "Moje fotka",
+ "share.photo.change": "Změnit fotku",
+ "share.photo.hint": "Nálepku táhni, zvětšuj dvěma prsty a otáčej.",
+ "share.photo.failed": "Tuhle fotku se nepodařilo otevřít.",
+ "share.photo.sticker": "Nálepka",
+ "share.photo.move.up": "Posunout nahoru",
+ "share.photo.move.down": "Posunout dolů",
+ "share.photo.move.left": "Posunout doleva",
+ "share.photo.move.right": "Posunout doprava",
+ "share.photo.turn.left": "Otočit doleva",
+ "share.photo.turn.right": "Otočit doprava",
+ "share.image.example": "Ukázkový den",
+ "share.image.number.today": "Dnes mám za sebou %@.",
+ "share.image.number.week": "Tento týden mám za sebou %@.",
+ "share.image.number.month": "Tento měsíc mám za sebou %@.",
+ "share.image.number.past": "Mám za sebou %@.",
+ "share.image.number.detail.foot": "Pěšky",
+ "share.image.number.detail.wheelchair": "Na vozíku",
+ "share.image.foot.today": "dnes %@ pěšky",
+ "share.image.pushed.today": "dnes %@ na vozíku",
+ "share.image.foot.soFar": "dnes zatím %@ pěšky",
+ "share.image.pushed.soFar": "dnes zatím %@ na vozíku",
+ "share.image.foot.week": "tento týden %@ pěšky",
+ "share.image.pushed.week": "tento týden %@ na vozíku",
+ "share.image.foot.month": "tento měsíc %@ pěšky",
+ "share.image.pushed.month": "tento měsíc %@ na vozíku",
+ "share.image.foot.past": "%@ pěšky",
+ "share.image.pushed.past": "%@ na vozíku",
+ "share.image.bestDay.one": "Hlavní tahoun: %@.",
+ "share.image.bestDay.two": "Hlavní tahouni: %1$@ a %2$@.",
+ "share.image.bestDay.detail.foot": "%@ pěšky v nejlepší den",
+ "share.image.bestDay.detail.wheelchair": "%@ na vozíku v nejlepší den",
+ "share.image.about": "asi %@",
+ "share.image.start": "start",
+ "share.image.stat.onFoot": "pěšky",
+ "share.image.stat.pushed": "na vozíku",
+ "share.image.stat.bestDay": "nejlepší den",
+ "share.edit.style": "Styl",
+ "share.style.classic": "Klasický",
+ "share.style.plain": "Čistý",
+ "share.style.lime": "Limetkový",
+ "share.style.pro": "Čistý a Limetkový styl jsou součástí Factum Pro.",
+ "share.save.done": {
+  "plural": {
+   "one": "Uloženo do Fotek",
+   "few": "Do Fotek uloženy %lld obrázky",
+   "other": "Do Fotek uloženo %lld obrázků"
+  }
+ },
+ "share.image.flights.today": {
+  "plural": {
+   "one": "dnes %lld patro po schodech",
+   "few": "dnes %lld patra po schodech",
+   "other": "dnes %lld pater po schodech"
+  }
+ },
+ "share.image.flights.week": {
+  "plural": {
+   "one": "tento týden %lld patro po schodech",
+   "few": "tento týden %lld patra po schodech",
+   "other": "tento týden %lld pater po schodech"
+  }
+ },
+ "share.image.flights.month": {
+  "plural": {
+   "one": "tento měsíc %lld patro po schodech",
+   "few": "tento měsíc %lld patra po schodech",
+   "other": "tento měsíc %lld pater po schodech"
+  }
+ },
+ "share.image.flights.past": {
+  "plural": {
+   "one": "%lld patro po schodech",
+   "few": "%lld patra po schodech",
+   "other": "%lld pater po schodech"
+  }
+ },
+ "share.image.stat.flights": {
+  "plural": {
+   "one": "patro",
+   "few": "patra",
+   "other": "pater"
+  }
+ },
+ "share.image.stat.steps": {
+  "plural": {
+   "one": "krok",
+   "few": "kroky",
+   "other": "kroků"
+  }
+ },
+ "share.image.stat.pushes": {
+  "plural": {
+   "one": "záběr",
+   "few": "záběry",
+   "other": "záběrů"
+  }
+ }
+}

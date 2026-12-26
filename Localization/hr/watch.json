@@ -1,0 +1,95 @@
+{
+ "watch.today.sofar": "Dosad danas",
+ "watch.today.example": "Primjer dana",
+ "watch.today.onFoot": "Pješice",
+ "watch.today.steps": {
+  "plural": {
+   "one": "%lld korak",
+   "few": "%lld koraka",
+   "other": "%lld koraka"
+  }
+ },
+ "watch.today.pushes": {
+  "plural": {
+   "one": "%lld guranje",
+   "few": "%lld guranja",
+   "other": "%lld guranja"
+  }
+ },
+ "watch.today.flights": {
+  "plural": {
+   "one": "%lld kat stuba",
+   "few": "%lld kata stuba",
+   "other": "%lld katova stuba"
+  }
+ },
+ "watch.today.a11y": "Danas je iza tebe %@.",
+ "watch.today.noData.title": "Danas nema podataka.",
+ "watch.today.noData.detail": "Možda je pristup Zdravlju isključen ili sat nije bio uz tebe.",
+ "watch.today.tooLittle": "Danas je zabilježeno samo malo kretanja.",
+ "watch.today.paused": "Pregledi su pauzirani.",
+ "watch.today.confirm": "To je puno. Je li %@ točno?",
+ "watch.today.confirmYes": "Da, točno je",
+ "watch.share.button": "Podijeli s iPhonea",
+ "watch.handoff.title": "Otvori Factum na iPhoneu",
+ "watch.handoff.share": "Ondje podijeli svoj dan.",
+ "watch.connect.headline": "Danas se dogodilo nešto sjajno. Pogledaj što.",
+ "watch.connect.highlight": "Pogledaj što.",
+ "watch.connect.button": "Poveži Apple Zdravlje",
+ "watch.connect.notNow": "Ne sada",
+ "watch.connect.failed": "Zdravlje nije dostupno. Pokušaj ponovno.",
+ "watch.go.title": "Trči do sljedećeg pothvata.",
+ "watch.go.run": "Kreni trčati",
+ "watch.go.walk": "Kreni hodati",
+ "watch.go.spoken": "Glasovno odbrojavanje",
+ "watch.go.proCaption": "Uključeno u Factum Pro",
+ "watch.pro.title": "Factum Pro",
+ "watch.pro.body": "Trčanja sa zapešća dolaze uz Factum Pro. Pretplati se u aplikaciji Factum na iPhoneu.",
+ "watch.pro.open": "Otvori na iPhoneu",
+ "watch.pro.restore": "Vrati kupnje",
+ "watch.pro.none": "Pretplata nije pronađena.",
+ "watch.pro.unreachable": "App Store nije dostupan.",
+ "watch.run.next": "Sljedeće: %1$@, %2$@",
+ "watch.run.to": "do cilja: %@",
+ "watch.run.countdownA11y": "%1$@ do cilja: %2$@",
+ "watch.run.hit.run": "Istrčano: %@.",
+ "watch.run.hit.walk": "Prohodano: %@.",
+ "watch.run.hit.wheelchair": "Prijeđeno: %@.",
+ "watch.run.paused": "Pauzirano",
+ "watch.run.pause": "Pauza",
+ "watch.run.resume": "Nastavi",
+ "watch.run.holdToEnd": "Drži za kraj",
+ "watch.run.end": "Završi trčanje ili šetnju",
+ "watch.run.saving": "Spremanje",
+ "watch.run.paceKm": "%@ /km",
+ "watch.run.paceMi": "%@ /mi",
+ "watch.run.noGPS": "Nema GPS-a. Brojimo korake.",
+ "watch.run.precise": "Točna lokacija je isključena.",
+ "watch.run.notRecording": "Ne sprema se u Zdravlje.",
+ "watch.summary.none.run": "Jedno trčanje.",
+ "watch.summary.none.walk": "Jedna šetnja.",
+ "watch.summary.one.run": "Jedno trčanje. Jedan pothvat.",
+ "watch.summary.feats.run": {
+  "plural": {
+   "one": "Jedno trčanje. %2$@ pothvat.",
+   "few": "Jedno trčanje. %2$@ pothvata.",
+   "other": "Jedno trčanje. %2$@ pothvata."
+  }
+ },
+ "watch.summary.one.walk": "Jedna šetnja. Jedan pothvat.",
+ "watch.summary.feats.walk": {
+  "plural": {
+   "one": "Jedna šetnja. %2$@ pothvat.",
+   "few": "Jedna šetnja. %2$@ pothvata.",
+   "other": "Jedna šetnja. %2$@ pothvata."
+  }
+ },
+ "watch.summary.stats": "%1$@, %2$@",
+ "watch.summary.done": "Gotovo",
+ "watch.complication.name": "Tvoj dan",
+ "watch.complication.description": "Današnja udaljenost i čemu odgovara.",
+ "watch.complication.today": "%@ danas",
+ "watch.complication.noComparison": "Otvori Factum za današnju usporedbu.",
+ "watch.complication.open": "Otvori Factum i pogledaj dan.",
+ "watch.complication.pro": "Factum Pro prikazuje tvoj dan ovdje."
+}

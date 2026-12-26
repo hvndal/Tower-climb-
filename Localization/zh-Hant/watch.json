@@ -1,0 +1,85 @@
+{
+ "watch.today.sofar": "今天至今",
+ "watch.today.example": "範例日",
+ "watch.today.onFoot": "步行與跑步",
+ "watch.today.steps": {
+  "plural": {
+   "other": "%lld 步"
+  }
+ },
+ "watch.today.pushes": {
+  "plural": {
+   "other": "推動 %lld 次"
+  }
+ },
+ "watch.today.flights": {
+  "plural": {
+   "other": "爬樓 %lld 層"
+  }
+ },
+ "watch.today.a11y": "你今天移動了%@。",
+ "watch.today.noData.title": "今天沒有運動資料。",
+ "watch.today.noData.detail": "可能是「健康」取用權限已關閉，也可能手錶沒戴在身邊。",
+ "watch.today.tooLittle": "今天只記錄到很少的活動。",
+ "watch.today.paused": "回顧已暫停。",
+ "watch.today.confirm": "這可不小。%@沒錯嗎？",
+ "watch.today.confirmYes": "沒錯",
+ "watch.share.button": "用 iPhone 分享",
+ "watch.handoff.title": "在 iPhone 上開啟 Factum",
+ "watch.handoff.share": "從那裡分享你的一天。",
+ "watch.connect.headline": "你今天做成了一件了不起的事。看看是什麼。",
+ "watch.connect.highlight": "看看是什麼。",
+ "watch.connect.button": "連接 Apple 健康",
+ "watch.connect.notNow": "以後再說",
+ "watch.connect.failed": "無法連接「健康」，請重試。",
+ "watch.go.title": "跑向下一個成就。",
+ "watch.go.run": "開始跑步",
+ "watch.go.walk": "開始步行",
+ "watch.go.spoken": "語音距離倒數",
+ "watch.go.proCaption": "Factum Pro 包含",
+ "watch.pro.title": "Factum Pro",
+ "watch.pro.body": "手腕開跑是 Factum Pro 功能。請在 iPhone 的 Factum 中訂閱。",
+ "watch.pro.open": "在 iPhone 開啟",
+ "watch.pro.restore": "回復購買",
+ "watch.pro.none": "未找到訂閱。",
+ "watch.pro.unreachable": "無法連接 App Store。",
+ "watch.run.next": "下一個：%1$@，%2$@",
+ "watch.run.to": "到%@",
+ "watch.run.countdownA11y": "距%2$@還有%1$@",
+ "watch.run.hit.run": "你剛剛跑完了%@。",
+ "watch.run.hit.walk": "你剛剛走完了%@。",
+ "watch.run.hit.wheelchair": "你剛剛完成了%@。",
+ "watch.run.paused": "已暫停",
+ "watch.run.pause": "暫停",
+ "watch.run.resume": "繼續",
+ "watch.run.holdToEnd": "按住結束",
+ "watch.run.end": "結束跑步或步行",
+ "watch.run.saving": "正在儲存",
+ "watch.run.paceKm": "%@/公里",
+ "watch.run.paceMi": "%@/英里",
+ "watch.run.noGPS": "無 GPS，按步數計算。",
+ "watch.run.precise": "「精確位置」已關閉。",
+ "watch.run.notRecording": "未存入「健康」。",
+ "watch.summary.none.run": "一次跑步。",
+ "watch.summary.none.walk": "一次步行。",
+ "watch.summary.one.run": "一次跑步，一個成就。",
+ "watch.summary.feats.run": {
+  "plural": {
+   "other": "一次跑步，%2$@個成就。"
+  }
+ },
+ "watch.summary.one.walk": "一次步行，一個成就。",
+ "watch.summary.feats.walk": {
+  "plural": {
+   "other": "一次步行，%2$@個成就。"
+  }
+ },
+ "watch.summary.stats": "%1$@，%2$@",
+ "watch.summary.done": "完成",
+ "watch.complication.name": "你的一天",
+ "watch.complication.description": "今天的距離，以及相當於什麼。",
+ "watch.complication.today": "今天%@",
+ "watch.complication.noComparison": "開啟 Factum 檢視今天的對照。",
+ "watch.complication.open": "開啟 Factum 檢視你的一天。",
+ "watch.complication.pro": "Factum Pro 在此顯示你的一天。"
+}

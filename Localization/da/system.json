@@ -1,0 +1,20 @@
+{
+ "notify.day.0": "Din dag er klar. Den her gætter du ikke.",
+ "notify.day.1": "Dagen blev til noget. Kom og se hvad.",
+ "notify.day.2": "Din dag har fået en sammenligning. Nok ikke den, du venter.",
+ "notify.day.3": "Vi har holdt din dag op mod verden. Tag et kig.",
+ "notify.day.4": "Din dag er klar, og svaret er lidt sjovt.",
+ "notify.day.5": "I dag har fået en ny målestok. Se hvilken.",
+ "notify.day.6": "Noget usandsynligt venter i Din dag.",
+ "notify.day.7": "Din dag er målt op. Enheden kan overraske.",
+ "notify.week.0": "Din uge er klar. Den her gætter du ikke.",
+ "notify.week.1": "Dine dage løber op. Kom og se, hvad de bliver til.",
+ "notify.week.2": "Din uge er blevet sammenlignet med noget uventet.",
+ "notify.week.3": "Din uge er klar, og den har en sjov størrelse.",
+ "notify.week.4": "En hel uge, én usandsynlig målestok. Tag et kig.",
+ "notify.week.5": "Vi har lagt din uge sammen. Resultatet er et kig værd.",
+ "notify.week.6": "Din uge har sin egen sammenligning. En mærkelig en.",
+ "notify.week.7": "Noget usandsynligt venter i Din uge.",
+ "notify.trial.body": "Din gratis prøve på Factum Pro slutter om to dage. Den fornyes, medmindre du opsiger.",
+ "system.spoken.countdown": "%1$@ til %2$@."
+}

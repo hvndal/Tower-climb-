@@ -1,0 +1,9 @@
+{
+ "onboarding.welcome.headline": "Avui has fet una gran cosa.\nMira quina.",
+ "onboarding.welcome.highlight": "Mira quina.",
+ "onboarding.welcome.connect": "Connectar amb Salut d'Apple",
+ "onboarding.welcome.notnow": "Ara no",
+ "onboarding.connect.failed": "No s'ha obert Salut d'Apple. Torna-ho a provar.",
+ "onboarding.notifications.body": "Com a molt una notificació al dia, al vespre, i només si t'has mogut. Sense xifres a la pantalla bloquejada.",
+ "onboarding.continue": "Continuar"
+}

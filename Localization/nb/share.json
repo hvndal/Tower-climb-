@@ -1,0 +1,118 @@
+{
+ "share.action.share": "Del",
+ "share.action.shareAll": "Del alle",
+ "share.action.photo": "Mitt bilde",
+ "share.action.save": "Arkiver",
+ "share.action.edit": "Rediger",
+ "share.button.card": "Del dette kortet",
+ "share.all.save": "Arkiver alle i Bilder",
+ "share.cancel": "Avbryt",
+ "share.ok": "OK",
+ "share.save.done": {
+  "plural": {
+   "one": "Arkivert i Bilder",
+   "other": "%lld bilder arkivert i Bilder"
+  }
+ },
+ "share.save.denied.title": "Factum kan ikke legge til i Bilder",
+ "share.save.denied.message": "For å arkivere bilder, gi Factum lov til å legge til bilder i Innstillinger.",
+ "share.save.openSettings": "Åpne Innstillinger",
+ "share.save.failed": "Bildet kunne ikke arkiveres.",
+ "share.error.render": "Bildet kunne ikke lages.",
+ "share.edit.title": "Kortet ditt",
+ "share.edit.format": "Format",
+ "share.format.story": "Historie",
+ "share.format.post": "Innlegg",
+ "share.format.sticker": "Mitt bilde",
+ "share.edit.name": "Vis navnet mitt",
+ "share.edit.flights": "Vis etasjer",
+ "share.edit.date": "Vis datoen",
+ "share.edit.mark": "Factum-merke",
+ "share.edit.done": "Ferdig",
+ "share.mark.hide": "Factum-merke, vist. Dobbelttrykk for å skjule.",
+ "share.mark.show": "Factum-merke, skjult. Dobbelttrykk for å vise.",
+ "share.photo.title": "Mitt bilde",
+ "share.photo.change": "Bytt bilde",
+ "share.photo.hint": "Dra, knip og vri klistremerket.",
+ "share.photo.failed": "Det bildet kunne ikke åpnes.",
+ "share.photo.sticker": "Klistremerke",
+ "share.photo.move.up": "Flytt opp",
+ "share.photo.move.down": "Flytt ned",
+ "share.photo.move.left": "Flytt til venstre",
+ "share.photo.move.right": "Flytt til høyre",
+ "share.photo.turn.left": "Vri mot venstre",
+ "share.photo.turn.right": "Vri mot høyre",
+ "share.image.example": "Eksempeldag",
+ "share.image.number.today": "Jeg beveget meg %@ i dag.",
+ "share.image.number.week": "Jeg beveget meg %@ denne uken.",
+ "share.image.number.month": "Jeg beveget meg %@ denne måneden.",
+ "share.image.number.past": "Jeg beveget meg %@.",
+ "share.image.number.detail.foot": "Til fots",
+ "share.image.number.detail.wheelchair": "I rullestolen min",
+ "share.image.foot.today": "%@ til fots i dag",
+ "share.image.pushed.today": "%@ i rullestol i dag",
+ "share.image.foot.soFar": "%@ til fots så langt i dag",
+ "share.image.pushed.soFar": "%@ i rullestol så langt i dag",
+ "share.image.foot.week": "%@ til fots denne uken",
+ "share.image.pushed.week": "%@ i rullestol denne uken",
+ "share.image.foot.month": "%@ til fots denne måneden",
+ "share.image.pushed.month": "%@ i rullestol denne måneden",
+ "share.image.foot.past": "%@ til fots",
+ "share.image.pushed.past": "%@ i rullestol",
+ "share.image.flights.today": {
+  "plural": {
+   "one": "%lld etasje opp i dag",
+   "other": "%lld etasjer opp i dag"
+  }
+ },
+ "share.image.flights.week": {
+  "plural": {
+   "one": "%lld etasje opp denne uken",
+   "other": "%lld etasjer opp denne uken"
+  }
+ },
+ "share.image.flights.month": {
+  "plural": {
+   "one": "%lld etasje opp denne måneden",
+   "other": "%lld etasjer opp denne måneden"
+  }
+ },
+ "share.image.flights.past": {
+  "plural": {
+   "one": "%lld etasje opp",
+   "other": "%lld etasjer opp"
+  }
+ },
+ "share.image.bestDay.one": "Det tyngste taket tok %@.",
+ "share.image.bestDay.two": "Det tyngste taket tok %1$@ og %2$@.",
+ "share.image.bestDay.detail.foot": "%@ til fots på min beste dag",
+ "share.image.bestDay.detail.wheelchair": "%@ i rullestol på min beste dag",
+ "share.image.about": "omtrent %@",
+ "share.image.start": "start",
+ "share.image.stat.onFoot": "til fots",
+ "share.image.stat.pushed": "i rullestol",
+ "share.image.stat.bestDay": "beste dag",
+ "share.image.stat.flights": {
+  "plural": {
+   "one": "etasje",
+   "other": "etasjer"
+  }
+ },
+ "share.image.stat.steps": {
+  "plural": {
+   "one": "skritt",
+   "other": "skritt"
+  }
+ },
+ "share.image.stat.pushes": {
+  "plural": {
+   "one": "skyv",
+   "other": "skyv"
+  }
+ },
+ "share.edit.style": "Stil",
+ "share.style.classic": "Klassisk",
+ "share.style.plain": "Enkel",
+ "share.style.lime": "Lime",
+ "share.style.pro": "Enkel og Lime følger med Factum Pro."
+}

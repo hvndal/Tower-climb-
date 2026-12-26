@@ -1,0 +1,20 @@
+{
+ "collection.empty": "Reperele tale se vor aduna aici.",
+ "collection.filter": "Filtru",
+ "collection.filter.all": "Toate",
+ "collection.settings": "Configurări",
+ "collection.kind.transport": "Transport",
+ "collection.kind.food": "Mâncare",
+ "collection.kind.science": "Știință",
+ "collection.kind.deep": "Adâncuri",
+ "collection.kind.odd": "Ciudățenii",
+ "collection.date.week": "Săptămâna din %@",
+ "collection.date.run": "La o ieșire, %@",
+ "collection.older.note": "Cele mai vechi rămân pe iPhone. Factum Pro ți le arată pe toate.",
+ "collection.older.button": "Vezi Factum Pro",
+ "collection.truth.recorded": "Fapt documentat",
+ "collection.truth.disputed": "Disputat: sursele diferă",
+ "collection.truth.legend": "Legendă",
+ "collection.detail.source": "Sursa: %@",
+ "collection.detail.run": "Atins într-o ieșire de %@."
+}

@@ -1,0 +1,15 @@
+{
+ "shortcut.today": [
+  "Kako je šlo danes v ${applicationName}",
+  "Kaj pravi ${applicationName} o današnjem dnevu"
+ ],
+ "shortcut.startRun": [
+  "Začni tek v ${applicationName}"
+ ],
+ "shortcut.showDay": [
+  "Pokaži moj dan v ${applicationName}"
+ ],
+ "shortcut.showWeek": [
+  "Pokaži moj teden v ${applicationName}"
+ ]
+}

@@ -1,0 +1,18 @@
+{
+ "shortcut.today": [
+  "${applicationName}で今日は何をした",
+  "${applicationName}で今日の記録を教えて"
+ ],
+ "shortcut.startRun": [
+  "${applicationName}でランを開始",
+  "${applicationName}でランを始めて"
+ ],
+ "shortcut.showDay": [
+  "${applicationName}で今日のまとめを見せて",
+  "${applicationName}で今日の記録を表示"
+ ],
+ "shortcut.showWeek": [
+  "${applicationName}で今週のまとめを見せて",
+  "${applicationName}で今週の記録を表示"
+ ]
+}

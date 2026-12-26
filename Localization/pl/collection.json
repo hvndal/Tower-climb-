@@ -1,0 +1,20 @@
+{
+ "collection.empty": "Tu zbiorą się twoje wyczyny.",
+ "collection.filter": "Filtr",
+ "collection.filter.all": "Wszystko",
+ "collection.settings": "Ustawienia",
+ "collection.kind.transport": "Transport",
+ "collection.kind.food": "Jedzenie",
+ "collection.kind.science": "Nauka",
+ "collection.kind.deep": "Głębiny",
+ "collection.kind.odd": "Osobliwości",
+ "collection.date.week": "Tydzień od %@",
+ "collection.date.run": "Na trasie, %@",
+ "collection.older.note": "Starsze czekają na twoim iPhonie. Factum Pro pokazuje wszystkie.",
+ "collection.older.button": "Zobacz Factum Pro",
+ "collection.truth.recorded": "Udokumentowany fakt",
+ "collection.truth.disputed": "Sporne: źródła się różnią",
+ "collection.truth.legend": "Legenda",
+ "collection.detail.source": "Źródło: %@",
+ "collection.detail.run": "Zaliczone na trasie: %@."
+}

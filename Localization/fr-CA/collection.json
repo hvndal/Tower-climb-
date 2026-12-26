@@ -1,0 +1,20 @@
+{
+ "collection.empty": "Tes exploits s’afficheront ici.",
+ "collection.filter": "Filtrer",
+ "collection.filter.all": "Tout",
+ "collection.settings": "Réglages",
+ "collection.kind.transport": "Transports",
+ "collection.kind.food": "Cuisine",
+ "collection.kind.science": "Sciences",
+ "collection.kind.deep": "Grands fonds",
+ "collection.kind.odd": "Insolites",
+ "collection.date.week": "Semaine du %@",
+ "collection.date.run": "En séance, le %@",
+ "collection.older.note": "Les plus anciens restent sur ton iPhone. Factum Pro les affiche tous.",
+ "collection.older.button": "Voir Factum Pro",
+ "collection.truth.recorded": "Fait établi",
+ "collection.truth.disputed": "Débattu : les sources divergent",
+ "collection.truth.legend": "Légende",
+ "collection.detail.source": "Source : %@",
+ "collection.detail.run": "Passé lors d’une séance de %@."
+}

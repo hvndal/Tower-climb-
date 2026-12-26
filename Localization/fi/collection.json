@@ -1,0 +1,20 @@
+{
+  "collection.empty": "Saavutuksesi kertyvät tänne.",
+  "collection.filter": "Suodata",
+  "collection.filter.all": "Kaikki",
+  "collection.settings": "Asetukset",
+  "collection.kind.transport": "Liikenne",
+  "collection.kind.food": "Ruoka",
+  "collection.kind.science": "Tiede",
+  "collection.kind.deep": "Syvänmeri",
+  "collection.kind.odd": "Kummallisuudet",
+  "collection.date.week": "Viikko alkaen %@",
+  "collection.date.run": "Lenkillä, %@",
+  "collection.older.note": "Vanhemmat säilyvät iPhonessasi. Factum Pro näyttää ne kaikki.",
+  "collection.older.button": "Katso Factum Pro",
+  "collection.truth.recorded": "Dokumentoitu tieto",
+  "collection.truth.disputed": "Kiistanalainen tieto",
+  "collection.truth.legend": "Legenda",
+  "collection.detail.source": "Lähde: %@",
+  "collection.detail.run": "Ohitettu: lenkin pituus %@."
+}

@@ -1,0 +1,9 @@
+{
+ "onboarding.welcome.headline": "Azi ai făcut ceva grozav.\nVezi ce.",
+ "onboarding.welcome.highlight": "Vezi ce.",
+ "onboarding.welcome.connect": "Conectează Sănătate",
+ "onboarding.welcome.notnow": "Nu acum",
+ "onboarding.connect.failed": "Sănătate nu s-a deschis. Încearcă din nou.",
+ "onboarding.notifications.body": "Cel mult o notificare pe zi, seara, doar dacă te-ai mișcat. Fără cifre pe ecranul de blocare.",
+ "onboarding.continue": "Continuă"
+}

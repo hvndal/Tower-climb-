@@ -1,0 +1,20 @@
+{
+ "collection.empty": "달성한 업적이 여기에 모여요.",
+ "collection.filter": "필터",
+ "collection.filter.all": "전체",
+ "collection.settings": "설정",
+ "collection.kind.transport": "교통수단",
+ "collection.kind.food": "음식",
+ "collection.kind.science": "과학",
+ "collection.kind.deep": "심해",
+ "collection.kind.odd": "별난 것",
+ "collection.date.week": "%@ 주",
+ "collection.date.run": "%@ 운동 중",
+ "collection.older.note": "오래된 업적은 iPhone에 보관돼요. Factum Pro에서 모두 볼 수 있어요.",
+ "collection.older.button": "Factum Pro 보기",
+ "collection.truth.recorded": "기록된 사실",
+ "collection.truth.disputed": "논쟁 중: 자료마다 달라요",
+ "collection.truth.legend": "전설",
+ "collection.detail.source": "출처: %@",
+ "collection.detail.run": "%@ 운동 중에 지나왔어요."
+}

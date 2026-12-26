@@ -1,0 +1,110 @@
+{
+ "share.action.share": "공유",
+ "share.action.shareAll": "모두 공유",
+ "share.action.photo": "내 사진",
+ "share.action.save": "저장",
+ "share.action.edit": "편집",
+ "share.button.card": "이 카드 공유",
+ "share.all.save": "모두 ‘사진’에 저장",
+ "share.cancel": "취소",
+ "share.ok": "확인",
+ "share.save.done": {
+  "plural": {
+   "other": "‘사진’에 저장됨"
+  }
+ },
+ "share.save.denied.title": "‘사진’에 추가할 수 없어요",
+ "share.save.denied.message": "이미지를 저장하려면 설정에서 Factum의 사진 추가를 허용해 주세요.",
+ "share.save.openSettings": "설정 열기",
+ "share.save.failed": "이미지를 저장하지 못했어요.",
+ "share.error.render": "이미지를 만들지 못했어요.",
+ "share.edit.title": "내 카드",
+ "share.edit.format": "형식",
+ "share.format.story": "스토리",
+ "share.format.post": "게시물",
+ "share.format.sticker": "내 사진",
+ "share.edit.name": "내 이름 표시",
+ "share.edit.flights": "층수 표시",
+ "share.edit.date": "날짜 표시",
+ "share.edit.mark": "Factum 마크",
+ "share.edit.done": "완료",
+ "share.mark.hide": "Factum 마크 표시됨. 이중 탭하여 숨기기.",
+ "share.mark.show": "Factum 마크 숨김. 이중 탭하여 표시.",
+ "share.photo.title": "내 사진",
+ "share.photo.change": "사진 바꾸기",
+ "share.photo.hint": "스티커를 드래그, 확대·축소, 회전해 보세요.",
+ "share.photo.failed": "사진을 열 수 없었어요.",
+ "share.photo.sticker": "스티커",
+ "share.photo.move.up": "위로 이동",
+ "share.photo.move.down": "아래로 이동",
+ "share.photo.move.left": "왼쪽으로 이동",
+ "share.photo.move.right": "오른쪽으로 이동",
+ "share.photo.turn.left": "왼쪽으로 회전",
+ "share.photo.turn.right": "오른쪽으로 회전",
+ "share.image.example": "예시 데이터",
+ "share.image.number.today": "오늘 %@ 이동했어요.",
+ "share.image.number.week": "이번 주 %@ 이동했어요.",
+ "share.image.number.month": "이번 달 %@ 이동했어요.",
+ "share.image.number.past": "%@ 이동했어요.",
+ "share.image.number.detail.foot": "두 발로",
+ "share.image.number.detail.wheelchair": "휠체어로",
+ "share.image.foot.today": "오늘 두 발로 %@",
+ "share.image.pushed.today": "오늘 휠체어로 %@",
+ "share.image.foot.soFar": "오늘 지금까지 두 발로 %@",
+ "share.image.pushed.soFar": "오늘 지금까지 휠체어로 %@",
+ "share.image.foot.week": "이번 주 두 발로 %@",
+ "share.image.pushed.week": "이번 주 휠체어로 %@",
+ "share.image.foot.month": "이번 달 두 발로 %@",
+ "share.image.pushed.month": "이번 달 휠체어로 %@",
+ "share.image.foot.past": "두 발로 %@",
+ "share.image.pushed.past": "휠체어로 %@",
+ "share.image.flights.today": {
+  "plural": {
+   "other": "오늘 계단 %lld층"
+  }
+ },
+ "share.image.flights.week": {
+  "plural": {
+   "other": "이번 주 계단 %lld층"
+  }
+ },
+ "share.image.flights.month": {
+  "plural": {
+   "other": "이번 달 계단 %lld층"
+  }
+ },
+ "share.image.flights.past": {
+  "plural": {
+   "other": "계단 %lld층"
+  }
+ },
+ "share.image.bestDay.one": "%@이 큰 몫을 했어요.",
+ "share.image.bestDay.two": "%1$@과 %2$@이 큰 몫을 했어요.",
+ "share.image.bestDay.detail.foot": "최고의 날 두 발로 %@",
+ "share.image.bestDay.detail.wheelchair": "최고의 날 휠체어로 %@",
+ "share.image.about": "약 %@",
+ "share.image.start": "출발",
+ "share.image.stat.onFoot": "두 발로",
+ "share.image.stat.pushed": "휠체어로",
+ "share.image.stat.bestDay": "최고의 날",
+ "share.image.stat.flights": {
+  "plural": {
+   "other": "층"
+  }
+ },
+ "share.image.stat.steps": {
+  "plural": {
+   "other": "걸음"
+  }
+ },
+ "share.image.stat.pushes": {
+  "plural": {
+   "other": "밀기"
+  }
+ },
+ "share.edit.style": "스타일",
+ "share.style.classic": "클래식",
+ "share.style.plain": "심플",
+ "share.style.lime": "라임",
+ "share.style.pro": "‘심플’과 ‘라임’은 Factum Pro에서 쓸 수 있어요."
+}

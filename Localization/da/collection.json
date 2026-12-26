@@ -1,0 +1,20 @@
+{
+ "collection.empty": "Dine bedrifter samles her.",
+ "collection.filter": "Filtrer",
+ "collection.filter.all": "Alle",
+ "collection.settings": "Indstillinger",
+ "collection.kind.transport": "Transport",
+ "collection.kind.food": "Mad",
+ "collection.kind.science": "Videnskab",
+ "collection.kind.deep": "Dybhavet",
+ "collection.kind.odd": "Kuriositeter",
+ "collection.date.week": "Ugen fra %@",
+ "collection.date.run": "På en tur, %@",
+ "collection.older.note": "Ældre bedrifter gemmes på din iPhone. Factum Pro viser dem alle.",
+ "collection.older.button": "Se Factum Pro",
+ "collection.truth.recorded": "Dokumenteret",
+ "collection.truth.disputed": "Omstridt: kilder uenige",
+ "collection.truth.legend": "Sagn",
+ "collection.detail.source": "Kilde: %@",
+ "collection.detail.run": "Passeret på en tur på %@."
+}

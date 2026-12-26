@@ -1,0 +1,16 @@
+{
+ "shortcut.today": [
+  "Hvad nåede jeg i dag i ${applicationName}",
+  "Hvor langt er jeg kommet i dag i ${applicationName}"
+ ],
+ "shortcut.startRun": [
+  "Start en løbetur i ${applicationName}",
+  "Start et løb med ${applicationName}"
+ ],
+ "shortcut.showDay": [
+  "Vis min dag i ${applicationName}"
+ ],
+ "shortcut.showWeek": [
+  "Vis min uge i ${applicationName}"
+ ]
+}

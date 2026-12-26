@@ -1,0 +1,95 @@
+{
+ "watch.today.sofar": "Zatím dnes",
+ "watch.today.example": "Ukázkový den",
+ "watch.today.onFoot": "Pěšky",
+ "watch.today.a11y": "Dnes máš za sebou %@.",
+ "watch.today.noData.title": "Dnes žádná data o pohybu.",
+ "watch.today.noData.detail": "Možná je vypnutý přístup ke Zdraví nebo hodinky zůstaly jinde.",
+ "watch.today.tooLittle": "Dnes se zaznamenalo jen málo pohybu.",
+ "watch.today.paused": "Shrnutí jsou pozastavená.",
+ "watch.today.confirm": "To je pořádná dálka. Je %@ správně?",
+ "watch.today.confirmYes": "Ano, správně",
+ "watch.share.button": "Sdílet z iPhonu",
+ "watch.handoff.title": "Otevři Factum v iPhonu",
+ "watch.handoff.share": "Odtud svůj den nasdílíš.",
+ "watch.connect.headline": "Dnes se ti něco povedlo. Zjisti co.",
+ "watch.connect.highlight": "Zjisti co.",
+ "watch.connect.button": "Propojit se Zdravím",
+ "watch.connect.notNow": "Teď ne",
+ "watch.connect.failed": "Zdraví není dostupné. Zkus to znovu.",
+ "watch.go.title": "Běž k další metě.",
+ "watch.go.run": "Začít běh",
+ "watch.go.walk": "Začít chůzi",
+ "watch.go.spoken": "Hlasový odpočet",
+ "watch.go.proCaption": "Součást Factum Pro",
+ "watch.pro.title": "Factum Pro",
+ "watch.pro.body": "Běhy ze zápěstí jsou součástí Factum Pro. Předplatíš ve Factum v iPhonu.",
+ "watch.pro.open": "Otevřít v iPhonu",
+ "watch.pro.restore": "Obnovit nákupy",
+ "watch.pro.none": "Předplatné nenalezeno.",
+ "watch.pro.unreachable": "App Store není dostupný.",
+ "watch.run.next": "Další: %1$@, %2$@",
+ "watch.run.to": "cíl: %@",
+ "watch.run.countdownA11y": "%1$@, cíl: %2$@",
+ "watch.run.hit.run": "Hotovo: %@.",
+ "watch.run.hit.walk": "Máš za sebou: %@.",
+ "watch.run.hit.wheelchair": "Zdoláno: %@.",
+ "watch.run.paused": "Pozastaveno",
+ "watch.run.pause": "Pauza",
+ "watch.run.resume": "Pokračovat",
+ "watch.run.holdToEnd": "Podrž a ukonči",
+ "watch.run.end": "Ukončit běh nebo chůzi",
+ "watch.run.saving": "Ukládání",
+ "watch.run.paceKm": "%@ /km",
+ "watch.run.paceMi": "%@ /mi",
+ "watch.run.noGPS": "Bez GPS. Měří se pohyb.",
+ "watch.run.precise": "Přesná poloha je vypnutá.",
+ "watch.run.notRecording": "Neukládá se do Zdraví.",
+ "watch.summary.none.run": "Jeden běh.",
+ "watch.summary.none.walk": "Jedna chůze.",
+ "watch.summary.one.run": "Jeden běh. Jedna meta.",
+ "watch.summary.one.walk": "Jedna chůze. Jedna meta.",
+ "watch.summary.stats": "%1$@, %2$@",
+ "watch.summary.done": "Hotovo",
+ "watch.complication.name": "Tvůj den",
+ "watch.complication.description": "Dnešní vzdálenost a čemu odpovídá.",
+ "watch.complication.today": "dnes %@",
+ "watch.complication.noComparison": "Srovnání dne najdeš ve Factum.",
+ "watch.complication.open": "Otevři Factum a uvidíš svůj den.",
+ "watch.complication.pro": "Tvůj den tu ukáže Factum Pro.",
+ "watch.today.steps": {
+  "plural": {
+   "one": "%lld krok",
+   "few": "%lld kroky",
+   "other": "%lld kroků"
+  }
+ },
+ "watch.today.pushes": {
+  "plural": {
+   "one": "%lld záběr",
+   "few": "%lld záběry",
+   "other": "%lld záběrů"
+  }
+ },
+ "watch.today.flights": {
+  "plural": {
+   "one": "%lld patro po schodech",
+   "few": "%lld patra po schodech",
+   "other": "%lld pater po schodech"
+  }
+ },
+ "watch.summary.feats.run": {
+  "plural": {
+   "one": "Jeden běh. %2$@ meta.",
+   "few": "Jeden běh. %2$@ mety.",
+   "other": "Jeden běh. %2$@ met."
+  }
+ },
+ "watch.summary.feats.walk": {
+  "plural": {
+   "one": "Jedna chůze. %2$@ meta.",
+   "few": "Jedna chůze. %2$@ mety.",
+   "other": "Jedna chůze. %2$@ met."
+  }
+ }
+}

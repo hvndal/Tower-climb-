@@ -1,0 +1,8 @@
+{
+ "CFBundleDisplayName": "Factum",
+ "NSHealthShareUsageDescription": "A Factum beolvassa a lépéseidet, a távot és a megmászott emeleteket, hogy megmutassa, mivel ér fel a napod. Az egészségadataid az eszközödön maradnak.",
+ "NSHealthUpdateUsageDescription": "A Factum az Egészség appba menti a futásaidat és sétáidat, az útvonallal együtt.",
+ "NSLocationWhenInUseUsageDescription": "A Factum csak az általad indított futás vagy séta alatt használja a helyzetedet, a táv méréséhez és az útvonal rajzolásához.",
+ "NSMotionUsageDescription": "A Factum a lépéseidet számolja a táv becsléséhez, amikor nincs GPS.",
+ "NSPhotoLibraryAddUsageDescription": "A Factum képet ment a fotótáradba, amikor a Mentés gombra koppintasz."
+}

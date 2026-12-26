@@ -1,0 +1,118 @@
+{
+ "share.action.share": "Compartir",
+ "share.action.shareAll": "Enviar tot",
+ "share.action.photo": "Foto meva",
+ "share.action.save": "Desar",
+ "share.action.edit": "Editar",
+ "share.button.card": "Compartir aquesta targeta",
+ "share.all.save": "Desar-les totes a Fotos",
+ "share.cancel": "Cancel·lar",
+ "share.ok": "D'acord",
+ "share.save.done": {
+  "plural": {
+   "one": "S'ha desat a Fotos",
+   "other": "S'han desat %lld imatges a Fotos"
+  }
+ },
+ "share.save.denied.title": "Factum no pot afegir res a Fotos",
+ "share.save.denied.message": "Per desar imatges, permet que Factum afegeixi fotos a Configuració.",
+ "share.save.openSettings": "Obrir Configuració",
+ "share.save.failed": "No s'ha pogut desar la imatge.",
+ "share.error.render": "No s'ha pogut crear la imatge.",
+ "share.edit.title": "La teva targeta",
+ "share.edit.format": "Format",
+ "share.format.story": "Història",
+ "share.format.post": "Publicació",
+ "share.format.sticker": "Foto meva",
+ "share.edit.name": "Mostrar el meu nom",
+ "share.edit.flights": "Mostrar els pisos",
+ "share.edit.date": "Mostrar la data",
+ "share.edit.mark": "Marca Factum",
+ "share.edit.done": "Fet",
+ "share.mark.hide": "Marca Factum, visible. Toca dues vegades per amagar-la.",
+ "share.mark.show": "Marca Factum, amagada. Toca dues vegades per mostrar-la.",
+ "share.photo.title": "Foto meva",
+ "share.photo.change": "Canviar de foto",
+ "share.photo.hint": "Arrossega, pessiga i gira l'adhesiu.",
+ "share.photo.failed": "No s'ha pogut obrir aquesta foto.",
+ "share.photo.sticker": "Adhesiu",
+ "share.photo.move.up": "Moure amunt",
+ "share.photo.move.down": "Moure avall",
+ "share.photo.move.left": "Moure a l'esquerra",
+ "share.photo.move.right": "Moure a la dreta",
+ "share.photo.turn.left": "Girar a l'esquerra",
+ "share.photo.turn.right": "Girar a la dreta",
+ "share.image.example": "Dia d'exemple",
+ "share.image.number.today": "Avui m'he mogut %@.",
+ "share.image.number.week": "Aquesta setmana m'he mogut %@.",
+ "share.image.number.month": "Aquest mes m'he mogut %@.",
+ "share.image.number.past": "M'he mogut %@.",
+ "share.image.number.detail.foot": "A peu",
+ "share.image.number.detail.wheelchair": "En cadira de rodes",
+ "share.image.foot.today": "%@ a peu avui",
+ "share.image.pushed.today": "%@ en cadira avui",
+ "share.image.foot.soFar": "%@ a peu de moment avui",
+ "share.image.pushed.soFar": "%@ en cadira de moment avui",
+ "share.image.foot.week": "%@ a peu aquesta setmana",
+ "share.image.pushed.week": "%@ en cadira aquesta setmana",
+ "share.image.foot.month": "%@ a peu aquest mes",
+ "share.image.pushed.month": "%@ en cadira aquest mes",
+ "share.image.foot.past": "%@ a peu",
+ "share.image.pushed.past": "%@ en cadira",
+ "share.image.flights.today": {
+  "plural": {
+   "one": "%lld pis d'escales avui",
+   "other": "%lld pisos d'escales avui"
+  }
+ },
+ "share.image.flights.week": {
+  "plural": {
+   "one": "%lld pis d'escales aquesta setmana",
+   "other": "%lld pisos d'escales aquesta setmana"
+  }
+ },
+ "share.image.flights.month": {
+  "plural": {
+   "one": "%lld pis d'escales aquest mes",
+   "other": "%lld pisos d'escales aquest mes"
+  }
+ },
+ "share.image.flights.past": {
+  "plural": {
+   "one": "%lld pis d'escales",
+   "other": "%lld pisos d'escales"
+  }
+ },
+ "share.image.bestDay.one": "El %@ va fer el gros de la feina.",
+ "share.image.bestDay.two": "El %1$@ i el %2$@ van fer el gros de la feina.",
+ "share.image.bestDay.detail.foot": "%@ a peu el meu millor dia",
+ "share.image.bestDay.detail.wheelchair": "%@ en cadira el meu millor dia",
+ "share.image.about": "uns %@",
+ "share.image.start": "sortida",
+ "share.image.stat.onFoot": "a peu",
+ "share.image.stat.pushed": "en cadira",
+ "share.image.stat.bestDay": "millor dia",
+ "share.image.stat.flights": {
+  "plural": {
+   "one": "pis",
+   "other": "pisos"
+  }
+ },
+ "share.image.stat.steps": {
+  "plural": {
+   "one": "pas",
+   "other": "passos"
+  }
+ },
+ "share.image.stat.pushes": {
+  "plural": {
+   "one": "impuls",
+   "other": "impulsos"
+  }
+ },
+ "share.edit.style": "Estil",
+ "share.style.classic": "Clàssic",
+ "share.style.plain": "Llis",
+ "share.style.lime": "Llima",
+ "share.style.pro": "Llis i Llima venen amb Factum Pro."
+}

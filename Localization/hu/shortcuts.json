@@ -1,0 +1,16 @@
+{
+ "shortcut.today": [
+  "Mit csináltam ma a ${applicationName} appban",
+  "Mennyit mozogtam ma a ${applicationName} szerint"
+ ],
+ "shortcut.startRun": [
+  "Indíts futást a ${applicationName} appban",
+  "Futás indítása a ${applicationName} appban"
+ ],
+ "shortcut.showDay": [
+  "Mutasd a napomat a ${applicationName} appban"
+ ],
+ "shortcut.showWeek": [
+  "Mutasd a hetemet a ${applicationName} appban"
+ ]
+}

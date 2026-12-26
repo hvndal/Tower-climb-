@@ -1,0 +1,20 @@
+{
+ "collection.empty": "உங்கள் சாதனைகள் இங்கே சேரும்.",
+ "collection.filter": "வடிகட்டு",
+ "collection.filter.all": "அனைத்தும்",
+ "collection.settings": "அமைப்புகள்",
+ "collection.kind.transport": "போக்குவரத்து",
+ "collection.kind.food": "உணவு",
+ "collection.kind.science": "அறிவியல்",
+ "collection.kind.deep": "ஆழ்கடல்",
+ "collection.kind.odd": "விநோதங்கள்",
+ "collection.date.week": "%@ தொடங்கும் வாரம்",
+ "collection.date.run": "ஓட்டத்தின்போது, %@",
+ "collection.older.note": "பழையவை உங்கள் iPhone-இல் பத்திரமாக உள்ளன. Factum Pro அனைத்தையும் காட்டும்.",
+ "collection.older.button": "Factum Pro-ஐப் பார்",
+ "collection.truth.recorded": "பதிவான உண்மை",
+ "collection.truth.disputed": "விவாதத்துக்குரியது: ஆதாரங்கள் வேறுபடுகின்றன",
+ "collection.truth.legend": "புராணக்கதை",
+ "collection.detail.source": "ஆதாரம்: %@",
+ "collection.detail.run": "%@ ஓட்டத்தின்போது கடந்தது."
+}

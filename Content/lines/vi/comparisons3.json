@@ -1,0 +1,1291 @@
+{
+ "naples_longest_pizza": {
+  "exact": {
+   "you": "Bạn đã đi hết chiếc pizza dài một dặm ở Napoli, từ đầu đến cuối.",
+   "me": "Mình đã đi hết chiếc pizza dài một dặm ở Napoli, từ đầu đến cuối."
+  },
+  "almost": {
+   "you": "Bạn gần như đã tới cuối chiếc pizza dài một dặm ở Napoli.",
+   "me": "Mình gần như đã tới cuối chiếc pizza dài một dặm ở Napoli."
+  },
+  "multiple": {
+   "you": "Bạn đã đi hết chiếc pizza dài một dặm ở Napoli {n} lần.",
+   "me": "Mình đã đi hết chiếc pizza dài một dặm ở Napoli {n} lần."
+  },
+  "almost_multiple": {
+   "you": "Bạn gần như đã đi hết chiếc pizza dài một dặm ở Napoli {n} lần.",
+   "me": "Mình gần như đã đi hết chiếc pizza dài một dặm ở Napoli {n} lần."
+  },
+  "more": {
+   "you": "Bạn đã đi hết chiếc pizza dài một dặm ở Napoli, từ đầu đến cuối, còn hơn thế.",
+   "me": "Mình đã đi hết chiếc pizza dài một dặm ở Napoli, từ đầu đến cuối, còn hơn thế."
+  },
+  "more_multiple": {
+   "you": "Bạn đã đi hết chiếc pizza dài một dặm ở Napoli hơn {n} lần.",
+   "me": "Mình đã đi hết chiếc pizza dài một dặm ở Napoli hơn {n} lần."
+  },
+  "detail": "250 đầu bếp làm nó trên bờ biển năm 2016. Sau đó California làm chiếc dài hơn 253 feet. Napoli chưa bình luận gì về phần viền bánh."
+ },
+ "venetian_gondola_length": {
+  "multiple": {
+   "you": "Bạn đã đi hết chiều dài {n} chiếc thuyền gondola Venice nối đuôi nhau.",
+   "me": "Mình đã đi hết chiều dài {n} chiếc thuyền gondola Venice nối đuôi nhau."
+  },
+  "detail": "Mỗi chiếc ghép từ khoảng 280 mảnh gỗ. Chiếc của bạn không kèm tiếng hát."
+ },
+ "stelvio_ride": {
+  "exact": {
+   "you": "Bạn đã đạp xa bằng đường leo đèo Stelvio.",
+   "me": "Mình đã đạp xa bằng đường leo đèo Stelvio."
+  },
+  "almost": {
+   "you": "Bạn gần như đã đạp xa bằng đường leo đèo Stelvio.",
+   "me": "Mình gần như đã đạp xa bằng đường leo đèo Stelvio."
+  },
+  "multiple": {
+   "you": "Bạn đã đạp hết đường leo đèo Stelvio {n} lần.",
+   "me": "Mình đã đạp hết đường leo đèo Stelvio {n} lần."
+  },
+  "almost_multiple": {
+   "you": "Bạn gần như đã đạp hết đường leo đèo Stelvio {n} lần.",
+   "me": "Mình gần như đã đạp hết đường leo đèo Stelvio {n} lần."
+  },
+  "more": {
+   "you": "Bạn đã đạp xa bằng đường leo đèo Stelvio, còn hơn thế.",
+   "me": "Mình đã đạp xa bằng đường leo đèo Stelvio, còn hơn thế."
+  },
+  "more_multiple": {
+   "you": "Bạn đã đạp hết đường leo đèo Stelvio hơn {n} lần.",
+   "me": "Mình đã đạp hết đường leo đèo Stelvio hơn {n} lần."
+  },
+  "detail": "Đường thật có 48 khúc cua tay áo được đánh số, phòng khi bạn mất đếm hoặc mất hy vọng."
+ },
+ "santa_clara_island_swim": {
+  "exact": {
+   "you": "Bạn đã bơi đủ xa để tới hòn đảo nhỏ ở San Sebastián.",
+   "me": "Mình đã bơi đủ xa để tới hòn đảo nhỏ ở San Sebastián."
+  },
+  "almost": {
+   "you": "Bạn gần như đã bơi đủ xa để tới hòn đảo nhỏ ở San Sebastián.",
+   "me": "Mình gần như đã bơi đủ xa để tới hòn đảo nhỏ ở San Sebastián."
+  },
+  "multiple": {
+   "you": "Bạn đã bơi hết quãng đến hòn đảo nhỏ ở San Sebastián {n} lần.",
+   "me": "Mình đã bơi hết quãng đến hòn đảo nhỏ ở San Sebastián {n} lần."
+  },
+  "almost_multiple": {
+   "you": "Bạn gần như đã bơi hết quãng đến hòn đảo nhỏ ở San Sebastián {n} lần.",
+   "me": "Mình gần như đã bơi hết quãng đến hòn đảo nhỏ ở San Sebastián {n} lần."
+  },
+  "more": {
+   "you": "Bạn đã bơi đủ xa để tới hòn đảo nhỏ ở San Sebastián, còn hơn thế.",
+   "me": "Mình đã bơi đủ xa để tới hòn đảo nhỏ ở San Sebastián, còn hơn thế."
+  },
+  "more_multiple": {
+   "you": "Bạn đã bơi hết quãng đến hòn đảo nhỏ ở San Sebastián hơn {n} lần.",
+   "me": "Mình đã bơi hết quãng đến hòn đảo nhỏ ở San Sebastián hơn {n} lần."
+  },
+  "detail": "Bãi biển trên đảo dài chưa tới 100 feet, nên nhớ giữ chỗ cho người khác."
+ },
+ "vizcaya_bridge_length": {
+  "exact": {
+   "you": "Bạn đã đi hết nhịp cầu phà treo gần Bilbao.",
+   "me": "Mình đã đi hết nhịp cầu phà treo gần Bilbao."
+  },
+  "almost": {
+   "you": "Bạn gần như đã đi hết nhịp cầu phà treo gần Bilbao.",
+   "me": "Mình gần như đã đi hết nhịp cầu phà treo gần Bilbao."
+  },
+  "multiple": {
+   "you": "Bạn đã đi hết nhịp cầu phà treo gần Bilbao {n} lần.",
+   "me": "Mình đã đi hết nhịp cầu phà treo gần Bilbao {n} lần."
+  },
+  "almost_multiple": {
+   "you": "Bạn gần như đã đi hết nhịp cầu phà treo gần Bilbao {n} lần.",
+   "me": "Mình gần như đã đi hết nhịp cầu phà treo gần Bilbao {n} lần."
+  },
+  "more": {
+   "you": "Bạn đã đi hết nhịp cầu phà treo gần Bilbao, còn hơn thế.",
+   "me": "Mình đã đi hết nhịp cầu phà treo gần Bilbao, còn hơn thế."
+  },
+  "more_multiple": {
+   "you": "Bạn đã đi hết nhịp cầu phà treo gần Bilbao hơn {n} lần.",
+   "me": "Mình đã đi hết nhịp cầu phà treo gần Bilbao hơn {n} lần."
+  },
+  "detail": "Từ năm 1893, nó chở người qua sông trong khoang treo bằng dây cáp. Một cây cầu nghĩ mình cũng là thuyền."
+ },
+ "segovia_aqueduct_height": {
+  "exact": {
+   "you": "Bạn đã leo cao bằng cầu dẫn nước La Mã ở Segovia.",
+   "me": "Mình đã leo cao bằng cầu dẫn nước La Mã ở Segovia."
+  },
+  "almost": {
+   "you": "Bạn gần như đã leo cao bằng cầu dẫn nước La Mã ở Segovia.",
+   "me": "Mình gần như đã leo cao bằng cầu dẫn nước La Mã ở Segovia."
+  },
+  "multiple": {
+   "you": "Bạn đã leo cao bằng cầu dẫn nước La Mã ở Segovia {n} lần.",
+   "me": "Mình đã leo cao bằng cầu dẫn nước La Mã ở Segovia {n} lần."
+  },
+  "almost_multiple": {
+   "you": "Bạn gần như đã leo cao bằng cầu dẫn nước La Mã ở Segovia {n} lần.",
+   "me": "Mình gần như đã leo cao bằng cầu dẫn nước La Mã ở Segovia {n} lần."
+  },
+  "more": {
+   "you": "Bạn đã leo cao bằng cầu dẫn nước La Mã ở Segovia, còn hơn thế.",
+   "me": "Mình đã leo cao bằng cầu dẫn nước La Mã ở Segovia, còn hơn thế."
+  },
+  "more_multiple": {
+   "you": "Bạn đã leo cao bằng cầu dẫn nước La Mã ở Segovia hơn {n} lần.",
+   "me": "Mình đã leo cao bằng cầu dẫn nước La Mã ở Segovia hơn {n} lần."
+  },
+  "detail": "Các vòm đá giữ nhau mà không cần chút vữa nào. Đồ nội thất lắp ráp nên học hỏi.",
+  "about": {
+   "you": "Bạn đã leo cao xấp xỉ cầu dẫn nước La Mã ở Segovia.",
+   "me": "Mình đã leo cao xấp xỉ cầu dẫn nước La Mã ở Segovia."
+  }
+ },
+ "iberian_lynx_day": {
+  "exact": {
+   "you": "Bạn đã đi xa bằng một ngày bình thường của linh miêu Iberia.",
+   "me": "Mình đã đi xa bằng một ngày bình thường của linh miêu Iberia."
+  },
+  "almost": {
+   "you": "Bạn gần như đã đi xa bằng một ngày bình thường của linh miêu Iberia.",
+   "me": "Mình gần như đã đi xa bằng một ngày bình thường của linh miêu Iberia."
+  },
+  "multiple": {
+   "you": "Bạn đã đi xa bằng {n} ngày của linh miêu Iberia.",
+   "me": "Mình đã đi xa bằng {n} ngày của linh miêu Iberia."
+  },
+  "almost_multiple": {
+   "you": "Bạn gần như đã đi xa bằng {n} ngày của linh miêu Iberia.",
+   "me": "Mình gần như đã đi xa bằng {n} ngày của linh miêu Iberia."
+  },
+  "more": {
+   "you": "Bạn đã đi xa bằng một ngày bình thường của linh miêu Iberia, còn hơn thế.",
+   "me": "Mình đã đi xa bằng một ngày bình thường của linh miêu Iberia, còn hơn thế."
+  },
+  "more_multiple": {
+   "you": "Bạn đã đi xa bằng hơn {n} ngày của linh miêu Iberia.",
+   "me": "Mình đã đi xa bằng hơn {n} ngày của linh miêu Iberia."
+  },
+  "detail": "Linh miêu đi chừng đó để tìm thỏ. Chắc bạn có lý do khác."
+ },
+ "mexico_giant_torta": {
+  "exact": {
+   "you": "Bạn đã đi hết chiều dài ổ bánh mì kẹp khổng lồ ở Thành phố Mexico.",
+   "me": "Mình đã đi hết chiều dài ổ bánh mì kẹp khổng lồ ở Thành phố Mexico."
+  },
+  "almost": {
+   "you": "Bạn gần như đã đi hết chiều dài ổ bánh mì kẹp khổng lồ ở Thành phố Mexico.",
+   "me": "Mình gần như đã đi hết chiều dài ổ bánh mì kẹp khổng lồ ở Thành phố Mexico."
+  },
+  "multiple": {
+   "you": "Bạn đã đi hết chiều dài ổ bánh mì kẹp khổng lồ ở Thành phố Mexico {n} lần.",
+   "me": "Mình đã đi hết chiều dài ổ bánh mì kẹp khổng lồ ở Thành phố Mexico {n} lần."
+  },
+  "almost_multiple": {
+   "you": "Bạn gần như đã đi hết chiều dài ổ bánh mì kẹp khổng lồ ở Thành phố Mexico {n} lần.",
+   "me": "Mình gần như đã đi hết chiều dài ổ bánh mì kẹp khổng lồ ở Thành phố Mexico {n} lần."
+  },
+  "more": {
+   "you": "Bạn đã đi hết chiều dài ổ bánh mì kẹp khổng lồ ở Thành phố Mexico, còn hơn thế.",
+   "me": "Mình đã đi hết chiều dài ổ bánh mì kẹp khổng lồ ở Thành phố Mexico, còn hơn thế."
+  },
+  "more_multiple": {
+   "you": "Bạn đã đi hết chiều dài ổ bánh mì kẹp khổng lồ ở Thành phố Mexico hơn {n} lần.",
+   "me": "Mình đã đi hết chiều dài ổ bánh mì kẹp khổng lồ ở Thành phố Mexico hơn {n} lần."
+  },
+  "detail": "328 feet, khoảng 1,7 tấn, làm năm 2026. Chắc có dùng đến khăn ăn."
+ },
+ "cablebus_line2_length": {
+  "exact": {
+   "you": "Bạn đã đi hết cả một tuyến cáp treo xuyên Thành phố Mexico.",
+   "me": "Mình đã đi hết cả một tuyến cáp treo xuyên Thành phố Mexico."
+  },
+  "almost": {
+   "you": "Bạn gần như đã đi hết cả một tuyến cáp treo xuyên Thành phố Mexico.",
+   "me": "Mình gần như đã đi hết cả một tuyến cáp treo xuyên Thành phố Mexico."
+  },
+  "multiple": {
+   "you": "Bạn đã đi hết tuyến cáp treo dài nhất Thành phố Mexico {n} lần.",
+   "me": "Mình đã đi hết tuyến cáp treo dài nhất Thành phố Mexico {n} lần."
+  },
+  "almost_multiple": {
+   "you": "Bạn gần như đã đi hết tuyến cáp treo dài nhất Thành phố Mexico {n} lần.",
+   "me": "Mình gần như đã đi hết tuyến cáp treo dài nhất Thành phố Mexico {n} lần."
+  },
+  "more": {
+   "you": "Bạn đã đi hết cả một tuyến cáp treo xuyên Thành phố Mexico, còn hơn thế.",
+   "me": "Mình đã đi hết cả một tuyến cáp treo xuyên Thành phố Mexico, còn hơn thế."
+  },
+  "more_multiple": {
+   "you": "Bạn đã đi hết tuyến cáp treo dài nhất Thành phố Mexico hơn {n} lần.",
+   "me": "Mình đã đi hết tuyến cáp treo dài nhất Thành phố Mexico hơn {n} lần."
+  },
+  "detail": "Bảy ga và 305 cabin, tất cả đều ở trên dòng xe. Bạn thì không."
+ },
+ "monarch_butterfly_day": {
+  "exact": {
+   "you": "Bạn đã đi xa bằng một ngày của bướm vua di cư.",
+   "me": "Mình đã đi xa bằng một ngày của bướm vua di cư."
+  },
+  "almost": {
+   "you": "Bạn gần như đã đi xa bằng một ngày của bướm vua di cư.",
+   "me": "Mình gần như đã đi xa bằng một ngày của bướm vua di cư."
+  },
+  "multiple": {
+   "you": "Bạn đã đi xa bằng {n} ngày của bướm vua di cư.",
+   "me": "Mình đã đi xa bằng {n} ngày của bướm vua di cư."
+  },
+  "almost_multiple": {
+   "you": "Bạn gần như đã đi xa bằng {n} ngày của bướm vua di cư.",
+   "me": "Mình gần như đã đi xa bằng {n} ngày của bướm vua di cư."
+  },
+  "more": {
+   "you": "Bạn đã đi xa bằng một ngày của bướm vua di cư, còn hơn thế.",
+   "me": "Mình đã đi xa bằng một ngày của bướm vua di cư, còn hơn thế."
+  },
+  "more_multiple": {
+   "you": "Bạn đã đi xa bằng hơn {n} ngày của bướm vua di cư.",
+   "me": "Mình đã đi xa bằng hơn {n} ngày của bướm vua di cư."
+  },
+  "detail": "Nó có thể bay 50 đến 100 dặm một ngày, chỉ uống mật hoa, không hành lý."
+ },
+ "angel_independencia_height": {
+  "exact": {
+   "you": "Bạn đã leo cao bằng Thiên thần Độc lập ở Thành phố Mexico.",
+   "me": "Mình đã leo cao bằng Thiên thần Độc lập ở Thành phố Mexico."
+  },
+  "almost": {
+   "you": "Bạn gần như đã leo cao bằng Thiên thần Độc lập ở Thành phố Mexico.",
+   "me": "Mình gần như đã leo cao bằng Thiên thần Độc lập ở Thành phố Mexico."
+  },
+  "multiple": {
+   "you": "Bạn đã leo cao bằng Thiên thần Độc lập ở Thành phố Mexico {n} lần.",
+   "me": "Mình đã leo cao bằng Thiên thần Độc lập ở Thành phố Mexico {n} lần."
+  },
+  "almost_multiple": {
+   "you": "Bạn gần như đã leo cao bằng Thiên thần Độc lập ở Thành phố Mexico {n} lần.",
+   "me": "Mình gần như đã leo cao bằng Thiên thần Độc lập ở Thành phố Mexico {n} lần."
+  },
+  "more": {
+   "you": "Bạn đã leo cao bằng Thiên thần Độc lập ở Thành phố Mexico, còn hơn thế.",
+   "me": "Mình đã leo cao bằng Thiên thần Độc lập ở Thành phố Mexico, còn hơn thế."
+  },
+  "more_multiple": {
+   "you": "Bạn đã leo cao bằng Thiên thần Độc lập ở Thành phố Mexico hơn {n} lần.",
+   "me": "Mình đã leo cao bằng Thiên thần Độc lập ở Thành phố Mexico hơn {n} lần."
+  },
+  "detail": "Nói cho đúng, Thiên thần là tượng Nữ thần Chiến thắng có cánh. Không ai nỡ nói với thành phố.",
+  "about": {
+   "you": "Bạn đã leo cao xấp xỉ Thiên thần Độc lập ở Thành phố Mexico.",
+   "me": "Mình đã leo cao xấp xỉ Thiên thần Độc lập ở Thành phố Mexico."
+  }
+ },
+ "sapucai_parade_length": {
+  "exact": {
+   "you": "Bạn đã đi hết đại lộ diễu hành samba ở Rio.",
+   "me": "Mình đã đi hết đại lộ diễu hành samba ở Rio."
+  },
+  "almost": {
+   "you": "Bạn gần như đã đi hết đại lộ diễu hành samba ở Rio.",
+   "me": "Mình gần như đã đi hết đại lộ diễu hành samba ở Rio."
+  },
+  "multiple": {
+   "you": "Bạn đã đi hết đại lộ diễu hành samba ở Rio {n} lần.",
+   "me": "Mình đã đi hết đại lộ diễu hành samba ở Rio {n} lần."
+  },
+  "almost_multiple": {
+   "you": "Bạn gần như đã đi hết đại lộ diễu hành samba ở Rio {n} lần.",
+   "me": "Mình gần như đã đi hết đại lộ diễu hành samba ở Rio {n} lần."
+  },
+  "more": {
+   "you": "Bạn đã đi hết đại lộ diễu hành samba ở Rio, còn hơn thế.",
+   "me": "Mình đã đi hết đại lộ diễu hành samba ở Rio, còn hơn thế."
+  },
+  "more_multiple": {
+   "you": "Bạn đã đi hết đại lộ diễu hành samba ở Rio hơn {n} lần.",
+   "me": "Mình đã đi hết đại lộ diễu hành samba ở Rio hơn {n} lần."
+  },
+  "detail": "Khoảng 2.300 feet đại lộ. Lông vũ thì tùy chọn."
+ },
+ "elevador_lacerda_height": {
+  "exact": {
+   "you": "Bạn đã leo cao bằng thang máy công cộng nổi tiếng của Salvador.",
+   "me": "Mình đã leo cao bằng thang máy công cộng nổi tiếng của Salvador."
+  },
+  "almost": {
+   "you": "Bạn gần như đã leo cao bằng thang máy công cộng nổi tiếng của Salvador.",
+   "me": "Mình gần như đã leo cao bằng thang máy công cộng nổi tiếng của Salvador."
+  },
+  "multiple": {
+   "you": "Bạn đã leo cao bằng thang máy công cộng nổi tiếng của Salvador {n} lần.",
+   "me": "Mình đã leo cao bằng thang máy công cộng nổi tiếng của Salvador {n} lần."
+  },
+  "almost_multiple": {
+   "you": "Bạn gần như đã leo cao bằng thang máy công cộng nổi tiếng của Salvador {n} lần.",
+   "me": "Mình gần như đã leo cao bằng thang máy công cộng nổi tiếng của Salvador {n} lần."
+  },
+  "more": {
+   "you": "Bạn đã leo cao bằng thang máy công cộng nổi tiếng của Salvador, còn hơn thế.",
+   "me": "Mình đã leo cao bằng thang máy công cộng nổi tiếng của Salvador, còn hơn thế."
+  },
+  "more_multiple": {
+   "you": "Bạn đã leo cao bằng thang máy công cộng nổi tiếng của Salvador hơn {n} lần.",
+   "me": "Mình đã leo cao bằng thang máy công cộng nổi tiếng của Salvador hơn {n} lần."
+  },
+  "detail": "Đi thang mất khoảng 30 giây, chưa kể xếp hàng.",
+  "about": {
+   "you": "Bạn đã leo cao xấp xỉ thang máy công cộng nổi tiếng của Salvador.",
+   "me": "Mình đã leo cao xấp xỉ thang máy công cộng nổi tiếng của Salvador."
+  }
+ },
+ "avenida_paulista_length": {
+  "exact": {
+   "you": "Bạn đã đi hết đại lộ Paulista ở São Paulo.",
+   "me": "Mình đã đi hết đại lộ Paulista ở São Paulo."
+  },
+  "almost": {
+   "you": "Bạn gần như đã đi hết đại lộ Paulista ở São Paulo.",
+   "me": "Mình gần như đã đi hết đại lộ Paulista ở São Paulo."
+  },
+  "multiple": {
+   "you": "Bạn đã đi hết đại lộ Paulista ở São Paulo {n} lần.",
+   "me": "Mình đã đi hết đại lộ Paulista ở São Paulo {n} lần."
+  },
+  "almost_multiple": {
+   "you": "Bạn gần như đã đi hết đại lộ Paulista ở São Paulo {n} lần.",
+   "me": "Mình gần như đã đi hết đại lộ Paulista ở São Paulo {n} lần."
+  },
+  "more": {
+   "you": "Bạn đã đi hết đại lộ Paulista ở São Paulo, còn hơn thế.",
+   "me": "Mình đã đi hết đại lộ Paulista ở São Paulo, còn hơn thế."
+  },
+  "more_multiple": {
+   "you": "Bạn đã đi hết đại lộ Paulista ở São Paulo hơn {n} lần.",
+   "me": "Mình đã đi hết đại lộ Paulista ở São Paulo hơn {n} lần."
+  },
+  "detail": "Mở năm 1891. Chủ nhật cấm ô tô, ai cũng vui hơn."
+ },
+ "sao_silvestre_race": {
+  "exact": {
+   "you": "Bạn đã đi hết cự ly cuộc chạy đêm giao thừa ở São Paulo.",
+   "me": "Mình đã đi hết cự ly cuộc chạy đêm giao thừa ở São Paulo."
+  },
+  "almost": {
+   "you": "Bạn gần như đã đi hết cự ly cuộc chạy đêm giao thừa ở São Paulo.",
+   "me": "Mình gần như đã đi hết cự ly cuộc chạy đêm giao thừa ở São Paulo."
+  },
+  "multiple": {
+   "you": "Bạn đã đi hết cự ly cuộc chạy đêm giao thừa ở São Paulo {n} lần.",
+   "me": "Mình đã đi hết cự ly cuộc chạy đêm giao thừa ở São Paulo {n} lần."
+  },
+  "almost_multiple": {
+   "you": "Bạn gần như đã đi hết cự ly cuộc chạy đêm giao thừa ở São Paulo {n} lần.",
+   "me": "Mình gần như đã đi hết cự ly cuộc chạy đêm giao thừa ở São Paulo {n} lần."
+  },
+  "more": {
+   "you": "Bạn đã đi hết cự ly cuộc chạy đêm giao thừa ở São Paulo, còn hơn thế.",
+   "me": "Mình đã đi hết cự ly cuộc chạy đêm giao thừa ở São Paulo, còn hơn thế."
+  },
+  "more_multiple": {
+   "you": "Bạn đã đi hết cự ly cuộc chạy đêm giao thừa ở São Paulo hơn {n} lần.",
+   "me": "Mình đã đi hết cự ly cuộc chạy đêm giao thừa ở São Paulo hơn {n} lần."
+  },
+  "detail": "Gần cuối đường đua là dốc Brigadeiro, vì có người thấy tháng 12 còn quá dễ."
+ },
+ "nazare_record_wave": {
+  "exact": {
+   "you": "Bạn đã leo cao bằng con sóng kỷ lục được lướt ở Nazaré.",
+   "me": "Mình đã leo cao bằng con sóng kỷ lục được lướt ở Nazaré."
+  },
+  "almost": {
+   "you": "Bạn gần như đã leo cao bằng con sóng kỷ lục được lướt ở Nazaré.",
+   "me": "Mình gần như đã leo cao bằng con sóng kỷ lục được lướt ở Nazaré."
+  },
+  "multiple": {
+   "you": "Bạn đã leo cao bằng con sóng kỷ lục được lướt ở Nazaré {n} lần.",
+   "me": "Mình đã leo cao bằng con sóng kỷ lục được lướt ở Nazaré {n} lần."
+  },
+  "almost_multiple": {
+   "you": "Bạn gần như đã leo cao bằng con sóng kỷ lục được lướt ở Nazaré {n} lần.",
+   "me": "Mình gần như đã leo cao bằng con sóng kỷ lục được lướt ở Nazaré {n} lần."
+  },
+  "more": {
+   "you": "Bạn đã leo cao bằng con sóng kỷ lục được lướt ở Nazaré, còn hơn thế.",
+   "me": "Mình đã leo cao bằng con sóng kỷ lục được lướt ở Nazaré, còn hơn thế."
+  },
+  "more_multiple": {
+   "you": "Bạn đã leo cao bằng con sóng kỷ lục được lướt ở Nazaré hơn {n} lần.",
+   "me": "Mình đã leo cao bằng con sóng kỷ lục được lướt ở Nazaré hơn {n} lần."
+  },
+  "detail": "Kỷ lục chính thức là 86 feet, lập năm 2020. Cầu thang đứng yên, đỡ hơn nhiều.",
+  "about": {
+   "you": "Bạn đã leo cao xấp xỉ con sóng kỷ lục được lướt ở Nazaré.",
+   "me": "Mình đã leo cao xấp xỉ con sóng kỷ lục được lướt ở Nazaré."
+  }
+ },
+ "arouca_516_bridge": {
+  "exact": {
+   "you": "Bạn đã đi hết cây cầu treo khổng lồ ở Arouca, Bồ Đào Nha.",
+   "me": "Mình đã đi hết cây cầu treo khổng lồ ở Arouca, Bồ Đào Nha."
+  },
+  "almost": {
+   "you": "Bạn gần như đã đi hết cây cầu treo khổng lồ ở Arouca, Bồ Đào Nha.",
+   "me": "Mình gần như đã đi hết cây cầu treo khổng lồ ở Arouca, Bồ Đào Nha."
+  },
+  "multiple": {
+   "you": "Bạn đã đi hết cây cầu treo khổng lồ ở Arouca, Bồ Đào Nha {n} lần.",
+   "me": "Mình đã đi hết cây cầu treo khổng lồ ở Arouca, Bồ Đào Nha {n} lần."
+  },
+  "almost_multiple": {
+   "you": "Bạn gần như đã đi hết cây cầu treo khổng lồ ở Arouca, Bồ Đào Nha {n} lần.",
+   "me": "Mình gần như đã đi hết cây cầu treo khổng lồ ở Arouca, Bồ Đào Nha {n} lần."
+  },
+  "more": {
+   "you": "Bạn đã đi hết cây cầu treo khổng lồ ở Arouca, Bồ Đào Nha, còn hơn thế.",
+   "me": "Mình đã đi hết cây cầu treo khổng lồ ở Arouca, Bồ Đào Nha, còn hơn thế."
+  },
+  "more_multiple": {
+   "you": "Bạn đã đi hết cây cầu treo khổng lồ ở Arouca, Bồ Đào Nha hơn {n} lần.",
+   "me": "Mình đã đi hết cây cầu treo khổng lồ ở Arouca, Bồ Đào Nha hơn {n} lần."
+  },
+  "detail": "Cầu treo cao 574 feet trên sông. Tên là 516 vì nó dài 516 mét. Người ta làm việc gọn gàng thật."
+ },
+ "transpraia_beach_train": {
+  "exact": {
+   "you": "Bạn đã đi hết tuyến tàu biển nhỏ gần Lisbon.",
+   "me": "Mình đã đi hết tuyến tàu biển nhỏ gần Lisbon."
+  },
+  "almost": {
+   "you": "Bạn gần như đã đi hết tuyến tàu biển nhỏ gần Lisbon.",
+   "me": "Mình gần như đã đi hết tuyến tàu biển nhỏ gần Lisbon."
+  },
+  "multiple": {
+   "you": "Bạn đã đi hết tuyến tàu biển nhỏ gần Lisbon {n} lần.",
+   "me": "Mình đã đi hết tuyến tàu biển nhỏ gần Lisbon {n} lần."
+  },
+  "almost_multiple": {
+   "you": "Bạn gần như đã đi hết tuyến tàu biển nhỏ gần Lisbon {n} lần.",
+   "me": "Mình gần như đã đi hết tuyến tàu biển nhỏ gần Lisbon {n} lần."
+  },
+  "more": {
+   "you": "Bạn đã đi hết tuyến tàu biển nhỏ gần Lisbon, còn hơn thế.",
+   "me": "Mình đã đi hết tuyến tàu biển nhỏ gần Lisbon, còn hơn thế."
+  },
+  "more_multiple": {
+   "you": "Bạn đã đi hết tuyến tàu biển nhỏ gần Lisbon hơn {n} lần.",
+   "me": "Mình đã đi hết tuyến tàu biển nhỏ gần Lisbon hơn {n} lần."
+  },
+  "detail": "Nó chở khách tắm biển khoảng 60 năm rồi ngừng năm 2020. Bạn vẫn đúng giờ."
+ },
+ "ecopista_do_dao_ride": {
+  "exact": {
+   "you": "Bạn đã đạp hết đường ray cũ Dão của Bồ Đào Nha.",
+   "me": "Mình đã đạp hết đường ray cũ Dão của Bồ Đào Nha."
+  },
+  "almost": {
+   "you": "Bạn gần như đã đạp hết đường ray cũ Dão của Bồ Đào Nha.",
+   "me": "Mình gần như đã đạp hết đường ray cũ Dão của Bồ Đào Nha."
+  },
+  "multiple": {
+   "you": "Bạn đã đạp hết đường ray cũ Dão của Bồ Đào Nha {n} lần.",
+   "me": "Mình đã đạp hết đường ray cũ Dão của Bồ Đào Nha {n} lần."
+  },
+  "almost_multiple": {
+   "you": "Bạn gần như đã đạp hết đường ray cũ Dão của Bồ Đào Nha {n} lần.",
+   "me": "Mình gần như đã đạp hết đường ray cũ Dão của Bồ Đào Nha {n} lần."
+  },
+  "more": {
+   "you": "Bạn đã đạp hết đường ray cũ Dão của Bồ Đào Nha, còn hơn thế.",
+   "me": "Mình đã đạp hết đường ray cũ Dão của Bồ Đào Nha, còn hơn thế."
+  },
+  "more_multiple": {
+   "you": "Bạn đã đạp hết đường ray cũ Dão của Bồ Đào Nha hơn {n} lần.",
+   "me": "Mình đã đạp hết đường ray cũ Dão của Bồ Đào Nha hơn {n} lần."
+  },
+  "detail": "Trước đây là đường sắt. Tàu đã ngừng, cảnh thì vẫn còn."
+ },
+ "snail_race_course": {
+  "multiple": {
+   "you": "Bạn đã đi khoảng {n} lần đường đua của Giải đua ốc sên thế giới.",
+   "me": "Mình đã đi khoảng {n} lần đường đua của Giải đua ốc sên thế giới."
+  },
+  "detail": "Dài 13 inch. Kỷ lục là hai phút. Bạn còn chẳng cần đến lá xà lách."
+ },
+ "papa_westray_flight": {
+  "exact": {
+   "you": "Bạn đã đi hết quãng chuyến bay thương mại ngắn nhất thế giới.",
+   "me": "Mình đã đi hết quãng chuyến bay thương mại ngắn nhất thế giới."
+  },
+  "almost": {
+   "you": "Bạn gần như đã đi hết quãng chuyến bay thương mại ngắn nhất thế giới.",
+   "me": "Mình gần như đã đi hết quãng chuyến bay thương mại ngắn nhất thế giới."
+  },
+  "multiple": {
+   "you": "Bạn đã đi hết quãng chuyến bay thương mại ngắn nhất thế giới {n} lần.",
+   "me": "Mình đã đi hết quãng chuyến bay thương mại ngắn nhất thế giới {n} lần."
+  },
+  "almost_multiple": {
+   "you": "Bạn gần như đã đi hết quãng chuyến bay thương mại ngắn nhất thế giới {n} lần.",
+   "me": "Mình gần như đã đi hết quãng chuyến bay thương mại ngắn nhất thế giới {n} lần."
+  },
+  "more": {
+   "you": "Bạn đã đi hết quãng chuyến bay thương mại ngắn nhất thế giới, còn hơn thế.",
+   "me": "Mình đã đi hết quãng chuyến bay thương mại ngắn nhất thế giới, còn hơn thế."
+  },
+  "more_multiple": {
+   "you": "Bạn đã đi hết quãng chuyến bay thương mại ngắn nhất thế giới hơn {n} lần.",
+   "me": "Mình đã đi hết quãng chuyến bay thương mại ngắn nhất thế giới hơn {n} lần."
+  },
+  "detail": "Nó nhảy giữa hai đảo Orkney, cỡ chiều dài đường băng sân bay Edinburgh. Bạn ngắm mặt đất rõ hơn."
+ },
+ "falkirk_wheel_lift": {
+  "exact": {
+   "you": "Bạn đã leo cao bằng mức thuyền được nâng lên ở Falkirk Wheel.",
+   "me": "Mình đã leo cao bằng mức thuyền được nâng lên ở Falkirk Wheel."
+  },
+  "almost": {
+   "you": "Bạn gần như đã leo cao bằng mức thuyền được nâng lên ở Falkirk Wheel.",
+   "me": "Mình gần như đã leo cao bằng mức thuyền được nâng lên ở Falkirk Wheel."
+  },
+  "multiple": {
+   "you": "Bạn đã leo đủ độ cao thuyền được nâng ở Falkirk Wheel {n} lần.",
+   "me": "Mình đã leo đủ độ cao thuyền được nâng ở Falkirk Wheel {n} lần."
+  },
+  "almost_multiple": {
+   "you": "Bạn gần như đã leo đủ độ cao thuyền được nâng ở Falkirk Wheel {n} lần.",
+   "me": "Mình gần như đã leo đủ độ cao thuyền được nâng ở Falkirk Wheel {n} lần."
+  },
+  "more": {
+   "you": "Bạn đã leo cao bằng mức thuyền được nâng lên ở Falkirk Wheel, còn hơn thế.",
+   "me": "Mình đã leo cao bằng mức thuyền được nâng lên ở Falkirk Wheel, còn hơn thế."
+  },
+  "more_multiple": {
+   "you": "Bạn đã leo đủ độ cao thuyền được nâng ở Falkirk Wheel hơn {n} lần.",
+   "me": "Mình đã leo đủ độ cao thuyền được nâng ở Falkirk Wheel hơn {n} lần."
+  },
+  "detail": "Scotland làm thang nâng xoay cho thuyền. Trước đó cần 11 âu thuyền và một bình trà."
+ },
+ "wombat_night": {
+  "exact": {
+   "you": "Bạn đã đi xa bằng một đêm đi chơi lớn của gấu túi mũi trần.",
+   "me": "Mình đã đi xa bằng một đêm đi chơi lớn của gấu túi mũi trần."
+  },
+  "almost": {
+   "you": "Bạn gần như đã đi xa bằng một đêm đi chơi lớn của gấu túi mũi trần.",
+   "me": "Mình gần như đã đi xa bằng một đêm đi chơi lớn của gấu túi mũi trần."
+  },
+  "multiple": {
+   "you": "Bạn đã đi xa bằng {n} đêm đi chơi lớn của gấu túi mũi trần.",
+   "me": "Mình đã đi xa bằng {n} đêm đi chơi lớn của gấu túi mũi trần."
+  },
+  "almost_multiple": {
+   "you": "Bạn gần như đã đi xa bằng {n} đêm đi chơi lớn của gấu túi mũi trần.",
+   "me": "Mình gần như đã đi xa bằng {n} đêm đi chơi lớn của gấu túi mũi trần."
+  },
+  "more": {
+   "you": "Bạn đã đi xa bằng một đêm đi chơi lớn của gấu túi mũi trần, còn hơn thế.",
+   "me": "Mình đã đi xa bằng một đêm đi chơi lớn của gấu túi mũi trần, còn hơn thế."
+  },
+  "more_multiple": {
+   "you": "Bạn đã đi xa bằng hơn {n} đêm đi chơi lớn của gấu túi mũi trần.",
+   "me": "Mình đã đi xa bằng hơn {n} đêm đi chơi lớn của gấu túi mũi trần."
+  },
+  "detail": "Tới 2 dặm, chủ yếu gặm cỏ trong bóng tối. Không phán xét gì cả."
+ },
+ "busselton_jetty_length": {
+  "exact": {
+   "you": "Bạn đã đi hết chiều dài cầu cảng Busselton.",
+   "me": "Mình đã đi hết chiều dài cầu cảng Busselton."
+  },
+  "almost": {
+   "you": "Bạn gần như đã đi hết chiều dài cầu cảng Busselton.",
+   "me": "Mình gần như đã đi hết chiều dài cầu cảng Busselton."
+  },
+  "multiple": {
+   "you": "Bạn đã đi hết chiều dài cầu cảng Busselton {n} lần.",
+   "me": "Mình đã đi hết chiều dài cầu cảng Busselton {n} lần."
+  },
+  "almost_multiple": {
+   "you": "Bạn gần như đã đi hết chiều dài cầu cảng Busselton {n} lần.",
+   "me": "Mình gần như đã đi hết chiều dài cầu cảng Busselton {n} lần."
+  },
+  "more": {
+   "you": "Bạn đã đi hết chiều dài cầu cảng Busselton, còn hơn thế.",
+   "me": "Mình đã đi hết chiều dài cầu cảng Busselton, còn hơn thế."
+  },
+  "more_multiple": {
+   "you": "Bạn đã đi hết chiều dài cầu cảng Busselton hơn {n} lần.",
+   "me": "Mình đã đi hết chiều dài cầu cảng Busselton hơn {n} lần."
+  },
+  "detail": "Vịnh quá nông cho tàu thuyền, nên người ta nối dài cầu suốt khoảng một thế kỷ."
+ },
+ "big_merino_height": {
+  "exact": {
+   "you": "Bạn đã leo cao bằng con cừu bê tông khổng lồ của Úc.",
+   "me": "Mình đã leo cao bằng con cừu bê tông khổng lồ của Úc."
+  },
+  "almost": {
+   "you": "Bạn gần như đã leo cao bằng con cừu bê tông khổng lồ của Úc.",
+   "me": "Mình gần như đã leo cao bằng con cừu bê tông khổng lồ của Úc."
+  },
+  "multiple": {
+   "you": "Bạn đã leo cao bằng {n} con cừu bê tông khổng lồ chồng lên nhau.",
+   "me": "Mình đã leo cao bằng {n} con cừu bê tông khổng lồ chồng lên nhau."
+  },
+  "almost_multiple": {
+   "you": "Bạn gần như đã leo cao bằng {n} con cừu bê tông khổng lồ chồng lên nhau.",
+   "me": "Mình gần như đã leo cao bằng {n} con cừu bê tông khổng lồ chồng lên nhau."
+  },
+  "more": {
+   "you": "Bạn đã leo cao bằng con cừu bê tông khổng lồ của Úc, còn hơn thế.",
+   "me": "Mình đã leo cao bằng con cừu bê tông khổng lồ của Úc, còn hơn thế."
+  },
+  "more_multiple": {
+   "you": "Bạn đã leo cao bằng hơn {n} con cừu bê tông khổng lồ chồng lên nhau.",
+   "me": "Mình đã leo cao bằng hơn {n} con cừu bê tông khổng lồ chồng lên nhau."
+  },
+  "detail": "Big Merino ở Goulburn nặng 107 tấn. Xin đừng thử xén lông.",
+  "about": {
+   "you": "Bạn đã leo cao xấp xỉ con cừu bê tông khổng lồ của Úc.",
+   "me": "Mình đã leo cao xấp xỉ con cừu bê tông khổng lồ của Úc."
+  }
+ },
+ "pier_to_pub_swim": {
+  "exact": {
+   "you": "Bạn đã bơi hết cự ly giải Pier to Pub của Úc.",
+   "me": "Mình đã bơi hết cự ly giải Pier to Pub của Úc."
+  },
+  "almost": {
+   "you": "Bạn gần như đã bơi hết cự ly giải Pier to Pub của Úc.",
+   "me": "Mình gần như đã bơi hết cự ly giải Pier to Pub của Úc."
+  },
+  "multiple": {
+   "you": "Bạn đã bơi hết cự ly giải Pier to Pub của Úc {n} lần.",
+   "me": "Mình đã bơi hết cự ly giải Pier to Pub của Úc {n} lần."
+  },
+  "almost_multiple": {
+   "you": "Bạn gần như đã bơi hết cự ly giải Pier to Pub của Úc {n} lần.",
+   "me": "Mình gần như đã bơi hết cự ly giải Pier to Pub của Úc {n} lần."
+  },
+  "more": {
+   "you": "Bạn đã bơi hết cự ly giải Pier to Pub của Úc, còn hơn thế.",
+   "me": "Mình đã bơi hết cự ly giải Pier to Pub của Úc, còn hơn thế."
+  },
+  "more_multiple": {
+   "you": "Bạn đã bơi hết cự ly giải Pier to Pub của Úc hơn {n} lần.",
+   "me": "Mình đã bơi hết cự ly giải Pier to Pub của Úc hơn {n} lần."
+  },
+  "detail": "Ba phần tư dặm trên biển ở Lorne. Có lẽ là vạch đích rõ ràng nhất trong thể thao."
+ },
+ "duquesne_incline_climb": {
+  "exact": {
+   "you": "Bạn đã leo cao bằng tàu dốc Duquesne ở Pittsburgh.",
+   "me": "Mình đã leo cao bằng tàu dốc Duquesne ở Pittsburgh."
+  },
+  "almost": {
+   "you": "Bạn gần như đã leo cao bằng tàu dốc Duquesne ở Pittsburgh.",
+   "me": "Mình gần như đã leo cao bằng tàu dốc Duquesne ở Pittsburgh."
+  },
+  "multiple": {
+   "you": "Bạn đã leo đủ độ cao của tàu dốc Duquesne ở Pittsburgh {n} lần.",
+   "me": "Mình đã leo đủ độ cao của tàu dốc Duquesne ở Pittsburgh {n} lần."
+  },
+  "almost_multiple": {
+   "you": "Bạn gần như đã leo đủ độ cao của tàu dốc Duquesne ở Pittsburgh {n} lần.",
+   "me": "Mình gần như đã leo đủ độ cao của tàu dốc Duquesne ở Pittsburgh {n} lần."
+  },
+  "more": {
+   "you": "Bạn đã leo cao bằng tàu dốc Duquesne ở Pittsburgh, còn hơn thế.",
+   "me": "Mình đã leo cao bằng tàu dốc Duquesne ở Pittsburgh, còn hơn thế."
+  },
+  "more_multiple": {
+   "you": "Bạn đã leo đủ độ cao của tàu dốc Duquesne ở Pittsburgh hơn {n} lần.",
+   "me": "Mình đã leo đủ độ cao của tàu dốc Duquesne ở Pittsburgh hơn {n} lần."
+  },
+  "detail": "Mở năm 1877 và vẫn lên xuống đúng 400 feet đó. Trông nó hài lòng với quang cảnh."
+ },
+ "ice_resurfacer_trip": {
+  "exact": {
+   "you": "Bạn đã đi xa bằng một lượt chạy của xe làm phẳng băng.",
+   "me": "Mình đã đi xa bằng một lượt chạy của xe làm phẳng băng."
+  },
+  "almost": {
+   "you": "Bạn gần như đã đi xa bằng một lượt chạy của xe làm phẳng băng.",
+   "me": "Mình gần như đã đi xa bằng một lượt chạy của xe làm phẳng băng."
+  },
+  "multiple": {
+   "you": "Bạn đã đi xa bằng {n} lượt chạy của xe làm phẳng băng.",
+   "me": "Mình đã đi xa bằng {n} lượt chạy của xe làm phẳng băng."
+  },
+  "almost_multiple": {
+   "you": "Bạn gần như đã đi xa bằng {n} lượt chạy của xe làm phẳng băng.",
+   "me": "Mình gần như đã đi xa bằng {n} lượt chạy của xe làm phẳng băng."
+  },
+  "more": {
+   "you": "Bạn đã đi xa bằng một lượt chạy của xe làm phẳng băng, còn hơn thế.",
+   "me": "Mình đã đi xa bằng một lượt chạy của xe làm phẳng băng, còn hơn thế."
+  },
+  "more_multiple": {
+   "you": "Bạn đã đi xa bằng hơn {n} lượt chạy của xe làm phẳng băng.",
+   "me": "Mình đã đi xa bằng hơn {n} lượt chạy của xe làm phẳng băng."
+  },
+  "detail": "Mỗi lượt khoảng ba phần tư dặm, và không hiểu sao ai cũng nhìn."
+ },
+ "space_karman_line": {
+  "exact": {
+   "you": "Nếu đi thẳng lên, bạn đã ở ngoài vũ trụ.",
+   "me": "Nếu đi thẳng lên, mình đã ở ngoài vũ trụ."
+  },
+  "almost": {
+   "you": "Nếu đi thẳng lên, bạn gần như đã ở ngoài vũ trụ.",
+   "me": "Nếu đi thẳng lên, mình gần như đã ở ngoài vũ trụ."
+  },
+  "detail": "Theo định nghĩa thông thường, vũ trụ bắt đầu ở độ cao 62 dặm. Với nhiều người, biển còn xa hơn."
+ },
+ "jet_cruise_altitude": {
+  "exact": {
+   "you": "Nếu đi thẳng lên, bạn đã ngang tầm máy bay chở khách.",
+   "me": "Nếu đi thẳng lên, mình đã ngang tầm máy bay chở khách."
+  },
+  "almost": {
+   "you": "Nếu đi thẳng lên, bạn gần như đã ngang tầm máy bay chở khách.",
+   "me": "Nếu đi thẳng lên, mình gần như đã ngang tầm máy bay chở khách."
+  },
+  "detail": "Đúng khoảng lúc xe đẩy đồ ăn đi tới."
+ },
+ "highest_parachute_jump": {
+  "exact": {
+   "you": "Nếu đi thẳng lên, bạn đã ở nơi cú nhảy dù cao nhất bắt đầu.",
+   "me": "Nếu đi thẳng lên, mình đã ở nơi cú nhảy dù cao nhất bắt đầu."
+  },
+  "almost": {
+   "you": "Nếu đi thẳng lên, bạn gần như đã ở nơi cú nhảy dù cao nhất bắt đầu.",
+   "me": "Nếu đi thẳng lên, mình gần như đã ở nơi cú nhảy dù cao nhất bắt đầu."
+  },
+  "multiple": {
+   "you": "Nếu đi thẳng lên, đó là {n} lần độ cao cú nhảy dù cao nhất.",
+   "me": "Nếu đi thẳng lên, đó là {n} lần độ cao cú nhảy dù cao nhất."
+  },
+  "almost_multiple": {
+   "you": "Nếu đi thẳng lên, đó là gần {n} lần độ cao cú nhảy dù cao nhất.",
+   "me": "Nếu đi thẳng lên, đó là gần {n} lần độ cao cú nhảy dù cao nhất."
+  },
+  "more": {
+   "you": "Nếu đi thẳng lên, bạn đã cao hơn nơi cú nhảy dù cao nhất bắt đầu.",
+   "me": "Nếu đi thẳng lên, mình đã cao hơn nơi cú nhảy dù cao nhất bắt đầu."
+  },
+  "more_multiple": {
+   "you": "Nếu đi thẳng lên, đó là hơn {n} lần độ cao cú nhảy dù cao nhất.",
+   "me": "Nếu đi thẳng lên, đó là hơn {n} lần độ cao cú nhảy dù cao nhất."
+  },
+  "detail": "Khinh khí cầu mất hai tiếng rưỡi mới lên tới đó."
+ },
+ "weather_balloon_peak": {
+  "exact": {
+   "you": "Nếu đi thẳng lên, bạn đã ở độ cao bóng thám không thường nổ.",
+   "me": "Nếu đi thẳng lên, mình đã ở độ cao bóng thám không thường nổ."
+  },
+  "almost": {
+   "you": "Nếu đi thẳng lên, bạn gần như đã ở độ cao bóng thám không thường nổ.",
+   "me": "Nếu đi thẳng lên, mình gần như đã ở độ cao bóng thám không thường nổ."
+  },
+  "detail": "Lúc đó quả bóng rộng bằng chiều dài một chiếc xe buýt nhỏ. Bạn đi ngang, thế là khôn."
+ },
+ "highest_bird_flight": {
+  "exact": {
+   "you": "Nếu đi thẳng lên, bạn đã ngang con chim bay cao nhất từng ghi nhận.",
+   "me": "Nếu đi thẳng lên, mình đã ngang con chim bay cao nhất từng ghi nhận."
+  },
+  "almost": {
+   "you": "Nếu đi thẳng lên, bạn gần như đã ngang con chim bay cao nhất từng ghi nhận.",
+   "me": "Nếu đi thẳng lên, mình gần như đã ngang con chim bay cao nhất từng ghi nhận."
+  },
+  "multiple": {
+   "you": "Nếu đi thẳng lên, đó là {n} lần độ cao chim bay kỷ lục.",
+   "me": "Nếu đi thẳng lên, đó là {n} lần độ cao chim bay kỷ lục."
+  },
+  "almost_multiple": {
+   "you": "Nếu đi thẳng lên, đó là gần {n} lần độ cao chim bay kỷ lục.",
+   "me": "Nếu đi thẳng lên, đó là gần {n} lần độ cao chim bay kỷ lục."
+  },
+  "more": {
+   "you": "Nếu đi thẳng lên, bạn đã cao hơn mọi con chim từng được ghi nhận.",
+   "me": "Nếu đi thẳng lên, mình đã cao hơn mọi con chim từng được ghi nhận."
+  },
+  "more_multiple": {
+   "you": "Nếu đi thẳng lên, đó là hơn {n} lần độ cao chim bay kỷ lục.",
+   "me": "Nếu đi thẳng lên, đó là hơn {n} lần độ cao chim bay kỷ lục."
+  },
+  "detail": "Một con kền kền Rüppell, ở độ cao 37.100 feet, gần như không có đối thủ."
+ },
+ "everest_height_as_distance": {
+  "exact": {
+   "you": "Dựng đứng lên, quãng đường của bạn cao bằng đỉnh Everest.",
+   "me": "Dựng đứng lên, quãng đường của mình cao bằng đỉnh Everest."
+  },
+  "almost": {
+   "you": "Dựng đứng lên, quãng đường của bạn gần cao bằng đỉnh Everest.",
+   "me": "Dựng đứng lên, quãng đường của mình gần cao bằng đỉnh Everest."
+  },
+  "multiple": {
+   "you": "Dựng đứng lên, quãng đường của bạn cao bằng {n} ngọn Everest.",
+   "me": "Dựng đứng lên, quãng đường của mình cao bằng {n} ngọn Everest."
+  },
+  "almost_multiple": {
+   "you": "Dựng đứng lên, quãng đường của bạn gần cao bằng {n} ngọn Everest.",
+   "me": "Dựng đứng lên, quãng đường của mình gần cao bằng {n} ngọn Everest."
+  },
+  "more": {
+   "you": "Dựng đứng lên, quãng đường của bạn cao hơn đỉnh Everest.",
+   "me": "Dựng đứng lên, quãng đường của mình cao hơn đỉnh Everest."
+  },
+  "more_multiple": {
+   "you": "Dựng đứng lên, quãng đường của bạn cao hơn {n} ngọn Everest chồng lên nhau.",
+   "me": "Dựng đứng lên, quãng đường của mình cao hơn {n} ngọn Everest chồng lên nhau."
+  },
+  "detail": "29.032 feet so với mực nước biển, theo thống nhất của Nepal và Trung Quốc năm 2020."
+ },
+ "cirrus_clouds": {
+  "exact": {
+   "you": "Nếu đi thẳng lên, bạn đã ngang tầm những đám mây ti mỏng trên cao.",
+   "me": "Nếu đi thẳng lên, mình đã ngang tầm những đám mây ti mỏng trên cao."
+  },
+  "almost": {
+   "you": "Nếu đi thẳng lên, bạn gần như đã ngang tầm những đám mây ti mỏng trên cao.",
+   "me": "Nếu đi thẳng lên, mình gần như đã ngang tầm những đám mây ti mỏng trên cao."
+  },
+  "detail": "Mây ti toàn là tinh thể băng. Rất đẹp, nhớ mang áo ấm."
+ },
+ "noctilucent_clouds": {
+  "exact": {
+   "you": "Nếu đi thẳng lên, bạn đã cao bằng những đám mây cao nhất Trái Đất.",
+   "me": "Nếu đi thẳng lên, mình đã cao bằng những đám mây cao nhất Trái Đất."
+  },
+  "almost": {
+   "you": "Nếu đi thẳng lên, bạn gần như đã cao bằng những đám mây cao nhất Trái Đất.",
+   "me": "Nếu đi thẳng lên, mình gần như đã cao bằng những đám mây cao nhất Trái Đất."
+  },
+  "detail": "Chúng xuất hiện sau hoàng hôn, chủ yếu vào mùa hè, như vài người họ hàng."
+ },
+ "tropopause_equator": {
+  "exact": {
+   "you": "Đi thẳng lên từ xích đạo, bạn đã bỏ lại gần hết thời tiết phía dưới.",
+   "me": "Đi thẳng lên từ xích đạo, mình đã bỏ lại gần hết thời tiết phía dưới."
+  },
+  "almost": {
+   "you": "Đi thẳng lên từ xích đạo, bạn sắp bỏ lại được gần hết thời tiết phía dưới.",
+   "me": "Đi thẳng lên từ xích đạo, mình sắp bỏ lại được gần hết thời tiết phía dưới."
+  },
+  "detail": "Gần như mọi hiện tượng thời tiết xảy ra dưới mốc này. Ô không bắt buộc."
+ },
+ "iss_altitude": {
+  "exact": {
+   "you": "Nếu đi thẳng lên, bạn đã ngang tầm Trạm Vũ trụ Quốc tế.",
+   "me": "Nếu đi thẳng lên, mình đã ngang tầm Trạm Vũ trụ Quốc tế."
+  },
+  "almost": {
+   "you": "Nếu đi thẳng lên, bạn gần như đã ngang tầm Trạm Vũ trụ Quốc tế.",
+   "me": "Nếu đi thẳng lên, mình gần như đã ngang tầm Trạm Vũ trụ Quốc tế."
+  },
+  "detail": "Năm 2013, một robot nhỏ từng trò chuyện trên đó. Giờ nó đã dọn đi."
+ },
+ "olympus_mons_height": {
+  "exact": {
+   "you": "Đi thẳng lên trên Sao Hỏa, bạn đã ngang đỉnh núi lửa cao nhất ở đó.",
+   "me": "Đi thẳng lên trên Sao Hỏa, mình đã ngang đỉnh núi lửa cao nhất ở đó."
+  },
+  "almost": {
+   "you": "Đi thẳng lên trên Sao Hỏa, bạn gần như đã ngang đỉnh núi lửa cao nhất ở đó.",
+   "me": "Đi thẳng lên trên Sao Hỏa, mình gần như đã ngang đỉnh núi lửa cao nhất ở đó."
+  },
+  "multiple": {
+   "you": "Đi thẳng lên trên Sao Hỏa, đó là {n} lần độ cao núi lửa cao nhất ở đó.",
+   "me": "Đi thẳng lên trên Sao Hỏa, đó là {n} lần độ cao núi lửa cao nhất ở đó."
+  },
+  "almost_multiple": {
+   "you": "Đi thẳng lên trên Sao Hỏa, đó là gần {n} lần độ cao núi lửa cao nhất ở đó.",
+   "me": "Đi thẳng lên trên Sao Hỏa, đó là gần {n} lần độ cao núi lửa cao nhất ở đó."
+  },
+  "more_multiple": {
+   "you": "Đi thẳng lên trên Sao Hỏa, đó là hơn {n} lần độ cao núi lửa cao nhất ở đó.",
+   "me": "Đi thẳng lên trên Sao Hỏa, đó là hơn {n} lần độ cao núi lửa cao nhất ở đó."
+  },
+  "detail": "Olympus Mons cao chừng hai lần rưỡi Everest. Sao Hỏa không biết khiêm tốn."
+ },
+ "sunlight_zone_depth": {
+  "exact": {
+   "you": "Nếu đi thẳng xuống, bạn đã ở đáy tầng biển có ánh sáng.",
+   "me": "Nếu đi thẳng xuống, mình đã ở đáy tầng biển có ánh sáng."
+  },
+  "almost": {
+   "you": "Nếu đi thẳng xuống, bạn gần như đã ở đáy tầng biển có ánh sáng.",
+   "me": "Nếu đi thẳng xuống, mình gần như đã ở đáy tầng biển có ánh sáng."
+  },
+  "multiple": {
+   "you": "Nếu đi thẳng xuống, đó là {n} lần cả tầng biển có ánh sáng.",
+   "me": "Nếu đi thẳng xuống, đó là {n} lần cả tầng biển có ánh sáng."
+  },
+  "almost_multiple": {
+   "you": "Nếu đi thẳng xuống, đó là gần {n} lần cả tầng biển có ánh sáng.",
+   "me": "Nếu đi thẳng xuống, đó là gần {n} lần cả tầng biển có ánh sáng."
+  },
+  "more": {
+   "you": "Nếu đi thẳng xuống, bạn đã ở dưới tầng biển có ánh sáng.",
+   "me": "Nếu đi thẳng xuống, mình đã ở dưới tầng biển có ánh sáng."
+  },
+  "more_multiple": {
+   "you": "Nếu đi thẳng xuống, đó là hơn {n} lần cả tầng biển có ánh sáng.",
+   "me": "Nếu đi thẳng xuống, đó là hơn {n} lần cả tầng biển có ánh sáng."
+  },
+  "detail": "Dưới 660 feet thì quá tối cho thực vật. Nhớ mang sách và đèn pin."
+ },
+ "deepest_whale_dive": {
+  "exact": {
+   "you": "Nếu đi thẳng xuống, bạn đã ở sâu bằng cá voi từng lặn sâu nhất.",
+   "me": "Nếu đi thẳng xuống, mình đã ở sâu bằng cá voi từng lặn sâu nhất."
+  },
+  "almost": {
+   "you": "Nếu đi thẳng xuống, bạn gần như đã ở sâu bằng cá voi từng lặn sâu nhất.",
+   "me": "Nếu đi thẳng xuống, mình gần như đã ở sâu bằng cá voi từng lặn sâu nhất."
+  },
+  "multiple": {
+   "you": "Nếu đi thẳng xuống, đó là {n} lần cú lặn kỷ lục của cá voi.",
+   "me": "Nếu đi thẳng xuống, đó là {n} lần cú lặn kỷ lục của cá voi."
+  },
+  "almost_multiple": {
+   "you": "Nếu đi thẳng xuống, đó là gần {n} lần cú lặn kỷ lục của cá voi.",
+   "me": "Nếu đi thẳng xuống, đó là gần {n} lần cú lặn kỷ lục của cá voi."
+  },
+  "more": {
+   "you": "Nếu đi thẳng xuống, bạn đã ở sâu hơn mọi cá voi từng được ghi nhận.",
+   "me": "Nếu đi thẳng xuống, mình đã ở sâu hơn mọi cá voi từng được ghi nhận."
+  },
+  "more_multiple": {
+   "you": "Nếu đi thẳng xuống, đó là hơn {n} lần cú lặn kỷ lục của cá voi.",
+   "me": "Nếu đi thẳng xuống, đó là hơn {n} lần cú lặn kỷ lục của cá voi."
+  },
+  "detail": "Một con cá voi mõm khoằm Cuvier, một hơi thở, 9.816 feet. Rồi nó còn phải ngoi lên."
+ },
+ "average_ocean_depth": {
+  "exact": {
+   "you": "Nếu đi thẳng xuống, bạn đã chạm đáy ở độ sâu trung bình của đại dương.",
+   "me": "Nếu đi thẳng xuống, mình đã chạm đáy ở độ sâu trung bình của đại dương."
+  },
+  "almost": {
+   "you": "Nếu đi thẳng xuống, bạn gần như đã chạm đáy ở độ sâu trung bình của đại dương.",
+   "me": "Nếu đi thẳng xuống, mình gần như đã chạm đáy ở độ sâu trung bình của đại dương."
+  },
+  "multiple": {
+   "you": "Nếu đi thẳng xuống, đó là {n} lần độ sâu trung bình của đại dương.",
+   "me": "Nếu đi thẳng xuống, đó là {n} lần độ sâu trung bình của đại dương."
+  },
+  "almost_multiple": {
+   "you": "Nếu đi thẳng xuống, đó là gần {n} lần độ sâu trung bình của đại dương.",
+   "me": "Nếu đi thẳng xuống, đó là gần {n} lần độ sâu trung bình của đại dương."
+  },
+  "more_multiple": {
+   "you": "Nếu đi thẳng xuống, đó là hơn {n} lần độ sâu trung bình của đại dương.",
+   "me": "Nếu đi thẳng xuống, đó là hơn {n} lần độ sâu trung bình của đại dương."
+  },
+  "detail": "Tất nhiên chẳng đại dương nào là trung bình. Nhưng nếu có thì là 12.080 feet."
+ },
+ "challenger_deep": {
+  "exact": {
+   "you": "Nếu đi thẳng xuống, bạn đã ở điểm sâu nhất đại dương.",
+   "me": "Nếu đi thẳng xuống, mình đã ở điểm sâu nhất đại dương."
+  },
+  "almost": {
+   "you": "Nếu đi thẳng xuống, bạn gần như đã ở điểm sâu nhất đại dương.",
+   "me": "Nếu đi thẳng xuống, mình gần như đã ở điểm sâu nhất đại dương."
+  },
+  "multiple": {
+   "you": "Nếu đi thẳng xuống, đó là {n} lần độ sâu của điểm sâu nhất đại dương.",
+   "me": "Nếu đi thẳng xuống, đó là {n} lần độ sâu của điểm sâu nhất đại dương."
+  },
+  "almost_multiple": {
+   "you": "Nếu đi thẳng xuống, đó là gần {n} lần độ sâu của điểm sâu nhất đại dương.",
+   "me": "Nếu đi thẳng xuống, đó là gần {n} lần độ sâu của điểm sâu nhất đại dương."
+  },
+  "more": {
+   "you": "Nếu đi thẳng xuống, bạn đã ở sâu hơn điểm sâu nhất đại dương.",
+   "me": "Nếu đi thẳng xuống, mình đã ở sâu hơn điểm sâu nhất đại dương."
+  },
+  "more_multiple": {
+   "you": "Nếu đi thẳng xuống, đó là hơn {n} lần độ sâu của điểm sâu nhất đại dương.",
+   "me": "Nếu đi thẳng xuống, đó là hơn {n} lần độ sâu của điểm sâu nhất đại dương."
+  },
+  "detail": "Nơi đó tên là Challenger Deep. Rộng rãi, tối om, không có sóng điện thoại."
+ },
+ "deepest_borehole": {
+  "exact": {
+   "you": "Nếu đi thẳng xuống, bạn đã ở đáy hố khoan sâu nhất từng có.",
+   "me": "Nếu đi thẳng xuống, mình đã ở đáy hố khoan sâu nhất từng có."
+  },
+  "almost": {
+   "you": "Nếu đi thẳng xuống, bạn gần như đã ở đáy hố khoan sâu nhất từng có.",
+   "me": "Nếu đi thẳng xuống, mình gần như đã ở đáy hố khoan sâu nhất từng có."
+  },
+  "multiple": {
+   "you": "Nếu đi thẳng xuống, đó là {n} lần độ sâu hố khoan sâu nhất từng có.",
+   "me": "Nếu đi thẳng xuống, đó là {n} lần độ sâu hố khoan sâu nhất từng có."
+  },
+  "almost_multiple": {
+   "you": "Nếu đi thẳng xuống, đó là gần {n} lần độ sâu hố khoan sâu nhất từng có.",
+   "me": "Nếu đi thẳng xuống, đó là gần {n} lần độ sâu hố khoan sâu nhất từng có."
+  },
+  "more": {
+   "you": "Nếu đi thẳng xuống, bạn đã ở sâu hơn hố khoan sâu nhất từng có.",
+   "me": "Nếu đi thẳng xuống, mình đã ở sâu hơn hố khoan sâu nhất từng có."
+  },
+  "more_multiple": {
+   "you": "Nếu đi thẳng xuống, đó là hơn {n} lần độ sâu hố khoan sâu nhất từng có.",
+   "me": "Nếu đi thẳng xuống, đó là hơn {n} lần độ sâu hố khoan sâu nhất từng có."
+  },
+  "detail": "Khoan từ năm 1970, đến 1989 mới tới đó. Bạn nhanh hơn."
+ },
+ "neapolitan_pizzas": {
+  "multiple": {
+   "you": "Đó là khoảng {n} chiếc pizza Napoli xếp sát mép nhau.",
+   "me": "Đó là khoảng {n} chiếc pizza Napoli xếp sát mép nhau."
+  },
+  "detail": "Mỗi chiếc khoảng 14 inch, cỡ lớn nhất luật chính thức cho phép. Luật không có cỡ siêu to."
+ },
+ "shortest_legal_bananas": {
+  "multiple": {
+   "you": "Đó là khoảng {n} quả chuối ngắn nhất mà quy định châu Âu thường cho phép, xếp nối đuôi nhau.",
+   "me": "Đó là khoảng {n} quả chuối ngắn nhất mà quy định châu Âu thường cho phép, xếp nối đuôi nhau."
+  },
+  "detail": "Mỗi quả 5,5 inch. Vâng, chuối cũng có quy định."
+ },
+ "spaghetti_end_to_end": {
+  "multiple": {
+   "you": "Đó là khoảng {n} sợi mì spaghetti khô nối đầu nhau.",
+   "me": "Đó là khoảng {n} sợi mì spaghetti khô nối đầu nhau."
+  },
+  "detail": "Mỗi sợi 10 inch, không sợi nào bị bẻ đôi. Chúng tôi đâu có ác."
+ },
+ "dna_in_one_cell": {
+  "multiple": {
+   "you": "Bạn đã đi hết chiều dài toàn bộ DNA trong {n} tế bào của mình, khi duỗi thẳng.",
+   "me": "Mình đã đi hết chiều dài toàn bộ DNA trong {n} tế bào của mình, khi duỗi thẳng."
+  },
+  "detail": "Mỗi tế bào khoảng 6,5 feet, mà bạn có hàng nghìn tỉ tế bào. Không vội."
+ },
+ "light_microsecond": {
+  "multiple": {
+   "you": "Ánh sáng cần khoảng {n} phần triệu giây để đi hết quãng đó.",
+   "me": "Ánh sáng cần khoảng {n} phần triệu giây để đi hết quãng đó."
+  },
+  "detail": "Công bằng mà nói, ánh sáng không bao giờ dừng lại ngắm chó."
+ },
+ "sound_one_second": {
+  "multiple": {
+   "you": "Âm thanh cần khoảng {n} giây để đi hết quãng đó.",
+   "me": "Âm thanh cần khoảng {n} giây để đi hết quãng đó."
+  },
+  "detail": "Âm thanh nhanh hơn. Bạn thì đi cùng vui hơn."
+ },
+ "earth_spin_one_second": {
+  "multiple": {
+   "you": "Ở xích đạo, Trái Đất quay được chừng đó trong khoảng {n} giây.",
+   "me": "Ở xích đạo, Trái Đất quay được chừng đó trong khoảng {n} giây."
+  },
+  "detail": "Nó đã có 4,5 tỉ năm luyện tập."
+ },
+ "earth_orbit_one_second": {
+  "exact": {
+   "you": "Bạn đã đi được quãng Trái Đất đi quanh Mặt Trời trong một giây.",
+   "me": "Mình đã đi được quãng Trái Đất đi quanh Mặt Trời trong một giây."
+  },
+  "almost": {
+   "you": "Bạn gần như đã đi được quãng Trái Đất đi quanh Mặt Trời trong một giây.",
+   "me": "Mình gần như đã đi được quãng Trái Đất đi quanh Mặt Trời trong một giây."
+  },
+  "multiple": {
+   "you": "Bạn đã đi được quãng Trái Đất đi quanh Mặt Trời trong {n} giây.",
+   "me": "Mình đã đi được quãng Trái Đất đi quanh Mặt Trời trong {n} giây."
+  },
+  "almost_multiple": {
+   "you": "Bạn gần như đã đi được quãng Trái Đất đi quanh Mặt Trời trong {n} giây.",
+   "me": "Mình gần như đã đi được quãng Trái Đất đi quanh Mặt Trời trong {n} giây."
+  },
+  "more": {
+   "you": "Bạn đã đi được quãng Trái Đất đi quanh Mặt Trời trong một giây, còn hơn thế.",
+   "me": "Mình đã đi được quãng Trái Đất đi quanh Mặt Trời trong một giây, còn hơn thế."
+  },
+  "more_multiple": {
+   "you": "Bạn đã đi được quãng Trái Đất đi quanh Mặt Trời trong hơn {n} giây.",
+   "me": "Mình đã đi được quãng Trái Đất đi quanh Mặt Trời trong hơn {n} giây."
+  },
+  "detail": "Lúc đó bạn cũng đang ở trên nó, nên tính ra bạn làm cả hai."
+ },
+ "garden_snail_day": {
+  "multiple": {
+   "you": "Bạn đã đi được {n} ngày rong chơi hết cỡ của ốc sên vườn.",
+   "me": "Mình đã đi được {n} ngày rong chơi hết cỡ của ốc sên vườn."
+  },
+  "detail": "Ốc sên đi thành đoàn và dùng chung chất nhờn. Tin là bạn không làm thế."
+ },
+ "honeybee_heather_trip": {
+  "exact": {
+   "you": "Bạn đã đi xa bằng một con ong mật bay đi tìm hoa thạch nam ngon.",
+   "me": "Mình đã đi xa bằng một con ong mật bay đi tìm hoa thạch nam ngon."
+  },
+  "almost": {
+   "you": "Bạn đã đi xa gần bằng một con ong mật bay đi tìm hoa thạch nam ngon.",
+   "me": "Mình đã đi xa gần bằng một con ong mật bay đi tìm hoa thạch nam ngon."
+  },
+  "multiple": {
+   "you": "Bạn đã đi xa bằng một con ong mật bay đi tìm hoa thạch nam ngon {n} lần.",
+   "me": "Mình đã đi xa bằng một con ong mật bay đi tìm hoa thạch nam ngon {n} lần."
+  },
+  "almost_multiple": {
+   "you": "Bạn gần như đã đi xa bằng một con ong mật bay đi tìm hoa thạch nam ngon {n} lần.",
+   "me": "Mình gần như đã đi xa bằng một con ong mật bay đi tìm hoa thạch nam ngon {n} lần."
+  },
+  "more": {
+   "you": "Bạn đã đi xa bằng một con ong mật bay đi tìm hoa thạch nam ngon, còn hơn thế.",
+   "me": "Mình đã đi xa bằng một con ong mật bay đi tìm hoa thạch nam ngon, còn hơn thế."
+  },
+  "more_multiple": {
+   "you": "Bạn đã đi xa bằng một con ong mật bay đi tìm hoa thạch nam ngon hơn {n} lần.",
+   "me": "Mình đã đi xa bằng một con ong mật bay đi tìm hoa thạch nam ngon hơn {n} lần."
+  },
+  "detail": "Đó là một chiều. Nó còn phải tha hàng về nhà."
+ },
+ "phobos_length": {
+  "exact": {
+   "you": "Bạn đã đi hết chiều dài một vệ tinh của Sao Hỏa.",
+   "me": "Mình đã đi hết chiều dài một vệ tinh của Sao Hỏa."
+  },
+  "almost": {
+   "you": "Bạn gần như đã đi hết chiều dài một vệ tinh của Sao Hỏa.",
+   "me": "Mình gần như đã đi hết chiều dài một vệ tinh của Sao Hỏa."
+  },
+  "multiple": {
+   "you": "Bạn đã đi hết chiều dài một vệ tinh của Sao Hỏa {n} lần.",
+   "me": "Mình đã đi hết chiều dài một vệ tinh của Sao Hỏa {n} lần."
+  },
+  "almost_multiple": {
+   "you": "Bạn gần như đã đi hết chiều dài một vệ tinh của Sao Hỏa {n} lần.",
+   "me": "Mình gần như đã đi hết chiều dài một vệ tinh của Sao Hỏa {n} lần."
+  },
+  "more": {
+   "you": "Bạn đã đi hết chiều dài một vệ tinh của Sao Hỏa, còn hơn thế.",
+   "me": "Mình đã đi hết chiều dài một vệ tinh của Sao Hỏa, còn hơn thế."
+  },
+  "more_multiple": {
+   "you": "Bạn đã đi hết chiều dài một vệ tinh của Sao Hỏa hơn {n} lần.",
+   "me": "Mình đã đi hết chiều dài một vệ tinh của Sao Hỏa hơn {n} lần."
+  },
+  "detail": "Phobos dài 17 dặm và có hình củ khoai tây. Chữ của NASA, không phải của chúng tôi."
+ },
+ "neutron_star_width": {
+  "exact": {
+   "you": "Bạn đã đi hết bề ngang cả một sao neutron.",
+   "me": "Mình đã đi hết bề ngang cả một sao neutron."
+  },
+  "almost": {
+   "you": "Bạn gần như đã đi hết bề ngang cả một sao neutron.",
+   "me": "Mình gần như đã đi hết bề ngang cả một sao neutron."
+  },
+  "detail": "Khối lượng một mặt trời nhét trong cỡ một thành phố. Tìm chỗ đỗ xe là ác mộng."
+ },
+ "cd_spiral_track": {
+  "exact": {
+   "you": "Bạn đã đi hết rãnh xoắn ốc của một đĩa CD, khi duỗi thẳng.",
+   "me": "Mình đã đi hết rãnh xoắn ốc của một đĩa CD, khi duỗi thẳng."
+  },
+  "almost": {
+   "you": "Bạn gần như đã đi hết rãnh xoắn ốc của một đĩa CD, khi duỗi thẳng.",
+   "me": "Mình gần như đã đi hết rãnh xoắn ốc của một đĩa CD, khi duỗi thẳng."
+  },
+  "multiple": {
+   "you": "Bạn đã đi hết rãnh xoắn ốc của {n} đĩa CD, khi duỗi thẳng.",
+   "me": "Mình đã đi hết rãnh xoắn ốc của {n} đĩa CD, khi duỗi thẳng."
+  },
+  "almost_multiple": {
+   "you": "Bạn gần như đã đi hết rãnh xoắn ốc của {n} đĩa CD, khi duỗi thẳng.",
+   "me": "Mình gần như đã đi hết rãnh xoắn ốc của {n} đĩa CD, khi duỗi thẳng."
+  },
+  "more": {
+   "you": "Bạn đã đi hết rãnh xoắn ốc của một đĩa CD, khi duỗi thẳng, còn hơn thế.",
+   "me": "Mình đã đi hết rãnh xoắn ốc của một đĩa CD, khi duỗi thẳng, còn hơn thế."
+  },
+  "more_multiple": {
+   "you": "Bạn đã đi hết rãnh xoắn ốc của hơn {n} đĩa CD, khi duỗi thẳng.",
+   "me": "Mình đã đi hết rãnh xoắn ốc của hơn {n} đĩa CD, khi duỗi thẳng."
+  },
+  "detail": "Một đường xoắn, 74 phút, tính cả bài ai cũng bấm bỏ qua."
+ },
+ "space_fifth": {
+  "exact": {
+   "you": "Nếu đi thẳng lên, bạn đã được một phần năm đường vào vũ trụ.",
+   "me": "Nếu đi thẳng lên, mình đã được một phần năm đường vào vũ trụ."
+  },
+  "almost": {
+   "you": "Nếu đi thẳng lên, bạn gần như đã được một phần năm đường vào vũ trụ.",
+   "me": "Nếu đi thẳng lên, mình gần như đã được một phần năm đường vào vũ trụ."
+  },
+  "detail": "Vũ trụ bắt đầu ở khoảng 62 dặm. Gần hơn đa số chuyến đi cuối tuần."
+ },
+ "space_three_quarters": {
+  "exact": {
+   "you": "Nếu đi thẳng lên, bạn đã được ba phần tư đường vào vũ trụ.",
+   "me": "Nếu đi thẳng lên, mình đã được ba phần tư đường vào vũ trụ."
+  },
+  "almost": {
+   "you": "Nếu đi thẳng lên, bạn gần như đã được ba phần tư đường vào vũ trụ.",
+   "me": "Nếu đi thẳng lên, mình gần như đã được ba phần tư đường vào vũ trụ."
+  },
+  "detail": "Vũ trụ bắt đầu ở khoảng 62 dặm. Từ đây bầu trời gần như đen."
+ },
+ "space_tenth": {
+  "exact": {
+   "you": "Nếu đi thẳng lên, bạn đã được một phần mười đường vào vũ trụ.",
+   "me": "Nếu đi thẳng lên, mình đã được một phần mười đường vào vũ trụ."
+  },
+  "almost": {
+   "you": "Nếu đi thẳng lên, bạn gần như đã được một phần mười đường vào vũ trụ.",
+   "me": "Nếu đi thẳng lên, mình gần như đã được một phần mười đường vào vũ trụ."
+  },
+  "detail": "Vũ trụ bắt đầu ở khoảng 62 dặm. Gần hơn bạn tưởng."
+ },
+ "space_quarter": {
+  "exact": {
+   "you": "Nếu đi thẳng lên, bạn đã được một phần tư đường vào vũ trụ.",
+   "me": "Nếu đi thẳng lên, mình đã được một phần tư đường vào vũ trụ."
+  },
+  "almost": {
+   "you": "Nếu đi thẳng lên, bạn gần như đã được một phần tư đường vào vũ trụ.",
+   "me": "Nếu đi thẳng lên, mình gần như đã được một phần tư đường vào vũ trụ."
+  },
+  "detail": "Vũ trụ bắt đầu ở khoảng 62 dặm. Đến giờ chưa kẹt xe."
+ },
+ "space_third": {
+  "exact": {
+   "you": "Nếu đi thẳng lên, bạn đã được một phần ba đường vào vũ trụ.",
+   "me": "Nếu đi thẳng lên, mình đã được một phần ba đường vào vũ trụ."
+  },
+  "almost": {
+   "you": "Nếu đi thẳng lên, bạn gần như đã được một phần ba đường vào vũ trụ.",
+   "me": "Nếu đi thẳng lên, mình gần như đã được một phần ba đường vào vũ trụ."
+  },
+  "detail": "Vũ trụ bắt đầu ở khoảng 62 dặm. Vẫn còn kịp quay lại."
+ },
+ "space_half": {
+  "exact": {
+   "you": "Nếu đi thẳng lên, bạn đã đi được nửa đường vào vũ trụ.",
+   "me": "Nếu đi thẳng lên, mình đã đi được nửa đường vào vũ trụ."
+  },
+  "almost": {
+   "you": "Nếu đi thẳng lên, bạn gần như đã đi được nửa đường vào vũ trụ.",
+   "me": "Nếu đi thẳng lên, mình gần như đã đi được nửa đường vào vũ trụ."
+  },
+  "detail": "Vũ trụ bắt đầu ở khoảng 62 dặm. Bạn đã bỏ lại thời tiết và chim chóc phía sau."
+ }
+}

@@ -1,0 +1,126 @@
+{
+ "share.action.share": "Trimite",
+ "share.action.shareAll": "Trimite tot",
+ "share.action.photo": "Poza mea",
+ "share.action.save": "Salvează",
+ "share.action.edit": "Editează",
+ "share.button.card": "Trimite acest card",
+ "share.all.save": "Salvează tot în Poze",
+ "share.cancel": "Anulează",
+ "share.ok": "OK",
+ "share.save.done": {
+  "plural": {
+   "one": "Salvată în Poze",
+   "few": "%lld imagini salvate în Poze",
+   "other": "%lld de imagini salvate în Poze"
+  }
+ },
+ "share.save.denied.title": "Factum nu poate adăuga în Poze",
+ "share.save.denied.message": "Ca să salvezi imagini, permite-i lui Factum să adauge poze din Configurări.",
+ "share.save.openSettings": "Deschide Configurări",
+ "share.save.failed": "Imaginea nu a putut fi salvată.",
+ "share.error.render": "Imaginea nu a putut fi creată.",
+ "share.edit.title": "Cardul tău",
+ "share.edit.format": "Format",
+ "share.format.story": "Story",
+ "share.format.post": "Postare",
+ "share.format.sticker": "Poza mea",
+ "share.edit.name": "Arată numele meu",
+ "share.edit.flights": "Arată etajele",
+ "share.edit.date": "Arată data",
+ "share.edit.mark": "Sigla Factum",
+ "share.edit.done": "Gata",
+ "share.mark.hide": "Sigla Factum, afișată. Atinge de două ori ca s-o ascunzi.",
+ "share.mark.show": "Sigla Factum, ascunsă. Atinge de două ori ca s-o arăți.",
+ "share.photo.title": "Poza mea",
+ "share.photo.change": "Schimbă poza",
+ "share.photo.hint": "Trage, ciupește și rotește stickerul.",
+ "share.photo.failed": "Poza nu a putut fi deschisă.",
+ "share.photo.sticker": "Sticker",
+ "share.photo.move.up": "Mută în sus",
+ "share.photo.move.down": "Mută în jos",
+ "share.photo.move.left": "Mută la stânga",
+ "share.photo.move.right": "Mută la dreapta",
+ "share.photo.turn.left": "Rotește la stânga",
+ "share.photo.turn.right": "Rotește la dreapta",
+ "share.image.example": "Zi exemplu",
+ "share.image.number.today": "Azi am parcurs %@.",
+ "share.image.number.week": "Săptămâna asta am parcurs %@.",
+ "share.image.number.month": "Luna asta am parcurs %@.",
+ "share.image.number.past": "Am parcurs %@.",
+ "share.image.number.detail.foot": "Pe jos",
+ "share.image.number.detail.wheelchair": "În scaunul meu rulant",
+ "share.image.foot.today": "%@ pe jos azi",
+ "share.image.pushed.today": "%@ în scaun rulant azi",
+ "share.image.foot.soFar": "%@ pe jos azi, până acum",
+ "share.image.pushed.soFar": "%@ în scaun rulant până acum",
+ "share.image.foot.week": "%@ pe jos săptămâna asta",
+ "share.image.pushed.week": "%@ în scaun rulant săptămâna asta",
+ "share.image.foot.month": "%@ pe jos luna asta",
+ "share.image.pushed.month": "%@ în scaun rulant luna asta",
+ "share.image.foot.past": "%@ pe jos",
+ "share.image.pushed.past": "%@ în scaun rulant",
+ "share.image.flights.today": {
+  "plural": {
+   "one": "%lld etaj urcat azi",
+   "few": "%lld etaje urcate azi",
+   "other": "%lld de etaje urcate azi"
+  }
+ },
+ "share.image.flights.week": {
+  "plural": {
+   "one": "%lld etaj urcat săptămâna asta",
+   "few": "%lld etaje urcate săptămâna asta",
+   "other": "%lld de etaje urcate săptămâna asta"
+  }
+ },
+ "share.image.flights.month": {
+  "plural": {
+   "one": "%lld etaj urcat luna asta",
+   "few": "%lld etaje urcate luna asta",
+   "other": "%lld de etaje urcate luna asta"
+  }
+ },
+ "share.image.flights.past": {
+  "plural": {
+   "one": "%lld etaj urcat",
+   "few": "%lld etaje urcate",
+   "other": "%lld de etaje urcate"
+  }
+ },
+ "share.image.bestDay.one": "Grosul a venit %@.",
+ "share.image.bestDay.two": "Grosul a venit %1$@ și %2$@.",
+ "share.image.bestDay.detail.foot": "%@ pe jos în ziua mea de vârf",
+ "share.image.bestDay.detail.wheelchair": "%@ în scaun rulant în ziua mea de vârf",
+ "share.image.about": "circa %@",
+ "share.image.start": "start",
+ "share.image.stat.onFoot": "pe jos",
+ "share.image.stat.pushed": "pe roți",
+ "share.image.stat.bestDay": "ziua de vârf",
+ "share.image.stat.flights": {
+  "plural": {
+   "one": "etaj",
+   "few": "etaje",
+   "other": "etaje"
+  }
+ },
+ "share.image.stat.steps": {
+  "plural": {
+   "one": "pas",
+   "few": "pași",
+   "other": "pași"
+  }
+ },
+ "share.image.stat.pushes": {
+  "plural": {
+   "one": "împingere",
+   "few": "împingeri",
+   "other": "împingeri"
+  }
+ },
+ "share.edit.style": "Stil",
+ "share.style.classic": "Clasic",
+ "share.style.plain": "Simplu",
+ "share.style.lime": "Lime",
+ "share.style.pro": "Simplu și Lime vin cu Factum Pro."
+}

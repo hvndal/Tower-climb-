@@ -1,0 +1,118 @@
+{
+ "share.action.share": "શેર કરો",
+ "share.action.shareAll": "બધું શેર",
+ "share.action.photo": "મારો ફોટો",
+ "share.action.save": "સાચવો",
+ "share.action.edit": "ફેરફાર",
+ "share.button.card": "આ કાર્ડ શેર કરો",
+ "share.all.save": "બધું Photos માં સાચવો",
+ "share.cancel": "રદ કરો",
+ "share.ok": "OK",
+ "share.save.done": {
+  "plural": {
+   "one": "Photos માં સાચવ્યું",
+   "other": "%lld ચિત્રો Photos માં સાચવ્યાં"
+  }
+ },
+ "share.save.denied.title": "Factum Photos માં ઉમેરી શકતું નથી",
+ "share.save.denied.message": "ચિત્રો સાચવવા સેટિંગ્સમાં Factum ને ફોટા ઉમેરવાની પરવાનગી આપો.",
+ "share.save.openSettings": "સેટિંગ્સ ખોલો",
+ "share.save.failed": "ચિત્ર સાચવી શકાયું નહીં.",
+ "share.error.render": "ચિત્ર બનાવી શકાયું નહીં.",
+ "share.edit.title": "તમારું કાર્ડ",
+ "share.edit.format": "ફૉર્મેટ",
+ "share.format.story": "સ્ટોરી",
+ "share.format.post": "પોસ્ટ",
+ "share.format.sticker": "મારો ફોટો",
+ "share.edit.name": "મારું નામ બતાવો",
+ "share.edit.flights": "માળ બતાવો",
+ "share.edit.date": "તારીખ બતાવો",
+ "share.edit.mark": "Factum ચિહ્ન",
+ "share.edit.done": "થઈ ગયું",
+ "share.mark.hide": "Factum ચિહ્ન દેખાય છે. છુપાવવા બે વાર ટૅપ કરો.",
+ "share.mark.show": "Factum ચિહ્ન છુપાયેલું છે. બતાવવા બે વાર ટૅપ કરો.",
+ "share.photo.title": "મારો ફોટો",
+ "share.photo.change": "ફોટો બદલો",
+ "share.photo.hint": "સ્ટિકરને ખેંચો, ચપટીથી નાનું-મોટું કરો, ફેરવો.",
+ "share.photo.failed": "તે ફોટો ખોલી શકાયો નહીં.",
+ "share.photo.sticker": "સ્ટિકર",
+ "share.photo.move.up": "ઉપર ખસેડો",
+ "share.photo.move.down": "નીચે ખસેડો",
+ "share.photo.move.left": "ડાબે ખસેડો",
+ "share.photo.move.right": "જમણે ખસેડો",
+ "share.photo.turn.left": "ડાબે ફેરવો",
+ "share.photo.turn.right": "જમણે ફેરવો",
+ "share.image.example": "ઉદાહરણનો દિવસ",
+ "share.image.number.today": "મેં આજે %@ કાપ્યું.",
+ "share.image.number.week": "મેં આ અઠવાડિયે %@ કાપ્યું.",
+ "share.image.number.month": "મેં આ મહિને %@ કાપ્યું.",
+ "share.image.number.past": "મેં %@ કાપ્યું.",
+ "share.image.number.detail.foot": "પગપાળા",
+ "share.image.number.detail.wheelchair": "મારી વ્હીલચેરમાં",
+ "share.image.foot.today": "આજે પગપાળા %@",
+ "share.image.pushed.today": "આજે %@ પુશ કર્યું",
+ "share.image.foot.soFar": "આજે અત્યાર સુધી પગપાળા %@",
+ "share.image.pushed.soFar": "આજે અત્યાર સુધી %@ પુશ",
+ "share.image.foot.week": "આ અઠવાડિયે પગપાળા %@",
+ "share.image.pushed.week": "આ અઠવાડિયે %@ પુશ કર્યું",
+ "share.image.foot.month": "આ મહિને પગપાળા %@",
+ "share.image.pushed.month": "આ મહિને %@ પુશ કર્યું",
+ "share.image.foot.past": "પગપાળા %@",
+ "share.image.pushed.past": "%@ પુશ કર્યું",
+ "share.image.flights.today": {
+  "plural": {
+   "one": "આજે %lld માળની સીડી",
+   "other": "આજે %lld માળની સીડી"
+  }
+ },
+ "share.image.flights.week": {
+  "plural": {
+   "one": "આ અઠવાડિયે %lld માળની સીડી",
+   "other": "આ અઠવાડિયે %lld માળની સીડી"
+  }
+ },
+ "share.image.flights.month": {
+  "plural": {
+   "one": "આ મહિને %lld માળની સીડી",
+   "other": "આ મહિને %lld માળની સીડી"
+  }
+ },
+ "share.image.flights.past": {
+  "plural": {
+   "one": "%lld માળની સીડી",
+   "other": "%lld માળની સીડી"
+  }
+ },
+ "share.image.bestDay.one": "સૌથી વધુ મહેનત %@ની રહી.",
+ "share.image.bestDay.two": "%1$@ અને %2$@ની સૌથી વધુ મહેનત રહી.",
+ "share.image.bestDay.detail.foot": "શ્રેષ્ઠ દિવસે પગપાળા %@",
+ "share.image.bestDay.detail.wheelchair": "શ્રેષ્ઠ દિવસે %@ પુશ",
+ "share.image.about": "લગભગ %@",
+ "share.image.start": "શરૂ",
+ "share.image.stat.onFoot": "પગપાળા",
+ "share.image.stat.pushed": "પુશ",
+ "share.image.stat.bestDay": "શ્રેષ્ઠ દિવસ",
+ "share.image.stat.flights": {
+  "plural": {
+   "one": "માળ",
+   "other": "માળ"
+  }
+ },
+ "share.image.stat.steps": {
+  "plural": {
+   "one": "પગલું",
+   "other": "પગલાં"
+  }
+ },
+ "share.image.stat.pushes": {
+  "plural": {
+   "one": "પુશ",
+   "other": "પુશ"
+  }
+ },
+ "share.edit.style": "શૈલી",
+ "share.style.classic": "ક્લાસિક",
+ "share.style.plain": "સાદું",
+ "share.style.lime": "લાઇમ",
+ "share.style.pro": "સાદું અને લાઇમ Factum Pro સાથે મળે છે."
+}

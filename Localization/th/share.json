@@ -1,0 +1,110 @@
+{
+  "share.action.share": "แชร์",
+  "share.action.shareAll": "แชร์ทั้งหมด",
+  "share.action.photo": "รูปของฉัน",
+  "share.action.save": "บันทึก",
+  "share.action.edit": "แก้ไข",
+  "share.button.card": "แชร์การ์ดนี้",
+  "share.all.save": "บันทึกทั้งหมดลงรูปภาพ",
+  "share.cancel": "ยกเลิก",
+  "share.ok": "ตกลง",
+  "share.save.done": {
+    "plural": {
+      "other": "บันทึกลงรูปภาพแล้ว"
+    }
+  },
+  "share.save.denied.title": "Factum เพิ่มรูปลงรูปภาพไม่ได้",
+  "share.save.denied.message": "หากต้องการบันทึกรูป ให้อนุญาต Factum เพิ่มรูปภาพในการตั้งค่า",
+  "share.save.openSettings": "เปิดการตั้งค่า",
+  "share.save.failed": "บันทึกรูปไม่ได้",
+  "share.error.render": "สร้างรูปไม่ได้",
+  "share.edit.title": "การ์ดของคุณ",
+  "share.edit.format": "รูปแบบ",
+  "share.format.story": "สตอรี่",
+  "share.format.post": "โพสต์",
+  "share.format.sticker": "รูปของฉัน",
+  "share.edit.name": "แสดงชื่อของฉัน",
+  "share.edit.flights": "แสดงจำนวนชั้น",
+  "share.edit.date": "แสดงวันที่",
+  "share.edit.mark": "โลโก้ Factum",
+  "share.edit.done": "เสร็จ",
+  "share.mark.hide": "โลโก้ Factum แสดงอยู่ แตะสองครั้งเพื่อซ่อน",
+  "share.mark.show": "โลโก้ Factum ซ่อนอยู่ แตะสองครั้งเพื่อแสดง",
+  "share.photo.title": "รูปของฉัน",
+  "share.photo.change": "เปลี่ยนรูป",
+  "share.photo.hint": "ลาก บีบ และหมุนสติกเกอร์",
+  "share.photo.failed": "เปิดรูปนั้นไม่ได้",
+  "share.photo.sticker": "สติกเกอร์",
+  "share.photo.move.up": "ย้ายขึ้น",
+  "share.photo.move.down": "ย้ายลง",
+  "share.photo.move.left": "ย้ายไปซ้าย",
+  "share.photo.move.right": "ย้ายไปขวา",
+  "share.photo.turn.left": "หมุนซ้าย",
+  "share.photo.turn.right": "หมุนขวา",
+  "share.image.example": "วันตัวอย่าง",
+  "share.image.number.today": "วันนี้ฉันไปได้ %@",
+  "share.image.number.week": "สัปดาห์นี้ฉันไปได้ %@",
+  "share.image.number.month": "เดือนนี้ฉันไปได้ %@",
+  "share.image.number.past": "ฉันไปได้ %@",
+  "share.image.number.detail.foot": "ด้วยสองเท้า",
+  "share.image.number.detail.wheelchair": "ด้วยวีลแชร์ของฉัน",
+  "share.image.foot.today": "เดินเท้า %@ วันนี้",
+  "share.image.pushed.today": "เข็น %@ วันนี้",
+  "share.image.foot.soFar": "เดินเท้า %@ แล้ววันนี้",
+  "share.image.pushed.soFar": "เข็น %@ แล้ววันนี้",
+  "share.image.foot.week": "เดินเท้า %@ สัปดาห์นี้",
+  "share.image.pushed.week": "เข็น %@ สัปดาห์นี้",
+  "share.image.foot.month": "เดินเท้า %@ เดือนนี้",
+  "share.image.pushed.month": "เข็น %@ เดือนนี้",
+  "share.image.foot.past": "เดินเท้า %@",
+  "share.image.pushed.past": "เข็น %@",
+  "share.image.flights.today": {
+    "plural": {
+      "other": "ขึ้นบันได %lld ชั้นวันนี้"
+    }
+  },
+  "share.image.flights.week": {
+    "plural": {
+      "other": "ขึ้นบันได %lld ชั้นสัปดาห์นี้"
+    }
+  },
+  "share.image.flights.month": {
+    "plural": {
+      "other": "ขึ้นบันได %lld ชั้นเดือนนี้"
+    }
+  },
+  "share.image.flights.past": {
+    "plural": {
+      "other": "ขึ้นบันได %lld ชั้น"
+    }
+  },
+  "share.image.bestDay.one": "%@ คือวันที่ออกแรงมากที่สุด",
+  "share.image.bestDay.two": "%1$@ และ %2$@ คือวันที่ออกแรงมากที่สุด",
+  "share.image.bestDay.detail.foot": "เดินเท้า %@ ในวันที่ดีที่สุด",
+  "share.image.bestDay.detail.wheelchair": "เข็น %@ ในวันที่ดีที่สุด",
+  "share.image.about": "ประมาณ %@",
+  "share.image.start": "เริ่ม",
+  "share.image.stat.onFoot": "เดินเท้า",
+  "share.image.stat.pushed": "เข็น",
+  "share.image.stat.bestDay": "วันที่ดีที่สุด",
+  "share.image.stat.flights": {
+    "plural": {
+      "other": "ชั้น"
+    }
+  },
+  "share.image.stat.steps": {
+    "plural": {
+      "other": "ก้าว"
+    }
+  },
+  "share.image.stat.pushes": {
+    "plural": {
+      "other": "ครั้งที่เข็น"
+    }
+  },
+  "share.edit.style": "สไตล์",
+  "share.style.classic": "คลาสสิก",
+  "share.style.plain": "เรียบ",
+  "share.style.lime": "ไลม์",
+  "share.style.pro": "สไตล์เรียบและไลม์มาพร้อม Factum Pro"
+}

@@ -1,0 +1,8 @@
+{
+ "CFBundleDisplayName": "Factum",
+ "NSHealthShareUsageDescription": "Factum läser dina steg, din sträcka och dina trappor för att visa vad din dag motsvarar. Hälsodatan stannar på din enhet.",
+ "NSHealthUpdateUsageDescription": "Factum sparar dina löprundor och promenader, med rutten, i Hälsa.",
+ "NSLocationWhenInUseUsageDescription": "Factum använder din plats bara under en löprunda eller promenad som du startar, för att mäta sträckan och rita din rutt.",
+ "NSMotionUsageDescription": "Factum räknar dina steg för att uppskatta sträckan när GPS inte är tillgängligt.",
+ "NSPhotoLibraryAddUsageDescription": "Factum sparar en bild i ditt bildbibliotek när du trycker på Spara."
+}

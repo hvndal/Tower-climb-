@@ -1,0 +1,23 @@
+{
+ "widget.today.name": "આજ",
+ "widget.today.description": "તમારા દિવસનો સરવાળો.",
+ "widget.today.empty": "તમારો દિવસ જોવા Factum ખોલો.",
+ "widget.today.empty.short": "Factum ખોલો",
+ "widget.today.distance": "આજે %@",
+ "widget.today.under": "આજે",
+ "widget.today.ready": "તમારો દિવસ તૈયાર છે.",
+ "widget.example": "ઉદાહરણનો દિવસ",
+ "widget.locked": "આ વિજેટ Factum Pro સાથે મળે છે.",
+ "widget.locked.short": "Factum Pro",
+ "widget.live.run": "દોડ",
+ "widget.live.walk": "વૉક",
+ "widget.live.paused": "થોભાવેલું",
+ "widget.live.togo": "%2$@: %1$@ બાકી",
+ "widget.live.next": "આગળ: %1$@, %2$@",
+ "widget.live.passed": {
+  "plural": {
+   "one": "%lld સિદ્ધિ પાર",
+   "other": "%lld સિદ્ધિઓ પાર"
+  }
+ }
+}

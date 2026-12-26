@@ -1,0 +1,14 @@
+{
+ "intent.today.title": "Co dziś za mną?",
+ "intent.today.description": "Mówi, jaki dystans masz dziś za sobą i czemu on odpowiada.",
+ "intent.startRun.title": "Rozpocznij bieg",
+ "intent.startRun.description": "Otwiera Factum na ekranie biegu.",
+ "intent.showDay.title": "Pokaż mój dzień",
+ "intent.showDay.description": "Otwiera w Factum Twój dzień.",
+ "intent.showWeek.title": "Pokaż mój tydzień",
+ "intent.showWeek.description": "Otwiera w Factum Twój tydzień.",
+ "intent.today.nothing": "Na dziś nie ma jeszcze żadnych zapisów.",
+ "intent.today.example": "Factum nadal pokazuje przykładowy dzień. Połącz w apce Zdrowie, by zobaczyć swój.",
+ "intent.today.distance": "Dziś masz za sobą %@.",
+ "intent.today.sentence": "Dziś masz za sobą %1$@. %2$@"
+}

@@ -1,0 +1,14 @@
+{
+ "intent.today.title": "Co mám dnes za sebou?",
+ "intent.today.description": "Řekne, jakou vzdálenost dnes máš a čemu odpovídá.",
+ "intent.startRun.title": "Začít běh",
+ "intent.startRun.description": "Otevře Factum na obrazovce běhu.",
+ "intent.showDay.title": "Zobrazit můj den",
+ "intent.showDay.description": "Otevře Factum s přehledem tvého dne.",
+ "intent.showWeek.title": "Zobrazit můj týden",
+ "intent.showWeek.description": "Otevře Factum s přehledem tvého týdne.",
+ "intent.today.nothing": "Na dnešek zatím není nic zaznamenáno.",
+ "intent.today.example": "Factum zatím ukazuje ukázkový den. Propoj v aplikaci Zdraví a uvidíš ten svůj.",
+ "intent.today.distance": "Dnes máš za sebou %@.",
+ "intent.today.sentence": "Dnes máš za sebou %1$@. %2$@"
+}

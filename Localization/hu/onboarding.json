@@ -1,0 +1,9 @@
+{
+ "onboarding.welcome.headline": "Ma valami nagyot csináltál.\nNézd meg, mit.",
+ "onboarding.welcome.highlight": "Nézd meg, mit.",
+ "onboarding.welcome.connect": "Apple Egészség kapcsolása",
+ "onboarding.welcome.notnow": "Most nem",
+ "onboarding.connect.failed": "Az Apple Egészség nem nyílt meg. Próbáld újra.",
+ "onboarding.notifications.body": "Naponta legfeljebb egy értesítés, este, és csak ha mozogtál. A zárolt képernyőn nincsenek számok.",
+ "onboarding.continue": "Folytatás"
+}

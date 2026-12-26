@@ -1,0 +1,20 @@
+{
+ "notify.day.0": "Je dag staat klaar. Deze raad je niet.",
+ "notify.day.1": "Vandaag leverde iets op. Kom maar kijken.",
+ "notify.day.2": "Je dag heeft een vergelijking. Vast niet de verwachte.",
+ "notify.day.3": "We hielden je dag naast de wereld. Kijk eens.",
+ "notify.day.4": "Je dag is klaar, en het antwoord is bijzonder.",
+ "notify.day.5": "Vandaag heeft een nieuwe meetlat. Kijk welke.",
+ "notify.day.6": "In Je dag wacht iets onwaarschijnlijks.",
+ "notify.day.7": "Je dag is opgemeten. De maat kan verrassen.",
+ "notify.week.0": "Je week staat klaar. Deze raad je niet.",
+ "notify.week.1": "Je dagen tikken aan. Kom zien wat ze samen opleveren.",
+ "notify.week.2": "Je week ligt naast iets onverwachts.",
+ "notify.week.3": "Je week is klaar, met een opvallend formaat.",
+ "notify.week.4": "Een hele week, één rare meetlat. Kijk eens.",
+ "notify.week.5": "We telden je week op. De uitkomst is een blik waard.",
+ "notify.week.6": "Je week heeft een eigen vergelijking. Een vreemde.",
+ "notify.week.7": "In Je week wacht iets onwaarschijnlijks.",
+ "notify.trial.body": "Je gratis Factum Pro-proef stopt over twee dagen. Hij wordt verlengd tenzij je opzegt.",
+ "system.spoken.countdown": "%1$@ tot %2$@."
+}

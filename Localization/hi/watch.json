@@ -1,0 +1,90 @@
+{
+  "watch.today.sofar": "आज अब तक",
+  "watch.today.example": "नमूना दिन",
+  "watch.today.onFoot": "पैदल",
+  "watch.today.steps": {
+    "plural": {
+      "one": "%lld क़दम",
+      "other": "%lld क़दम"
+    }
+  },
+  "watch.today.pushes": {
+    "plural": {
+      "one": "%lld पुश",
+      "other": "%lld पुश"
+    }
+  },
+  "watch.today.flights": {
+    "plural": {
+      "one": "सीढ़ियों की %lld मंज़िल",
+      "other": "सीढ़ियों की %lld मंज़िलें"
+    }
+  },
+  "watch.today.a11y": "आपने आज %@ तय किए।",
+  "watch.today.noData.title": "आज का कोई हरकत डेटा नहीं।",
+  "watch.today.noData.detail": "हो सकता है सेहत की अनुमति बंद हो, या घड़ी साथ न रही हो।",
+  "watch.today.tooLittle": "आज थोड़ी-सी ही हरकत दर्ज हुई।",
+  "watch.today.paused": "सार रुके हुए हैं।",
+  "watch.today.confirm": "यह तो बड़ी दूरी है। क्या %@ सही है?",
+  "watch.today.confirmYes": "हाँ, सही है",
+  "watch.share.button": "अपने iPhone से शेयर करें",
+  "watch.handoff.title": "iPhone पर Factum खोलें",
+  "watch.handoff.share": "वहाँ से अपना दिन शेयर करें।",
+  "watch.connect.headline": "आज आपने कुछ बढ़िया किया। देखिए क्या।",
+  "watch.connect.highlight": "देखिए क्या।",
+  "watch.connect.button": "Apple सेहत जोड़ें",
+  "watch.connect.notNow": "अभी नहीं",
+  "watch.connect.failed": "सेहत से संपर्क नहीं हो सका। फिर कोशिश करें।",
+  "watch.go.title": "अगली उपलब्धि तक दौड़ें।",
+  "watch.go.run": "दौड़ शुरू करें",
+  "watch.go.walk": "सैर शुरू करें",
+  "watch.go.spoken": "बोलकर काउंटडाउन",
+  "watch.go.proCaption": "Factum Pro में शामिल",
+  "watch.pro.title": "Factum Pro",
+  "watch.pro.body": "कलाई से दौड़ Factum Pro में मिलती है। अपने iPhone पर Factum में सदस्यता लें।",
+  "watch.pro.open": "iPhone पर खोलें",
+  "watch.pro.restore": "ख़रीदारी बहाल करें",
+  "watch.pro.none": "कोई सदस्यता नहीं मिली।",
+  "watch.pro.unreachable": "App Store से संपर्क नहीं हो सका।",
+  "watch.run.next": "अगला: %1$@, %2$@",
+  "watch.run.to": "अगला: %@",
+  "watch.run.countdownA11y": "%1$@ बाकी: %2$@",
+  "watch.run.hit.run": "अभी दौड़कर पूरा: %@।",
+  "watch.run.hit.walk": "अभी चलकर पूरा: %@।",
+  "watch.run.hit.wheelchair": "अभी तय किया: %@।",
+  "watch.run.paused": "रुका हुआ",
+  "watch.run.pause": "रोकें",
+  "watch.run.resume": "जारी रखें",
+  "watch.run.holdToEnd": "दबाकर समाप्त करें",
+  "watch.run.end": "दौड़ या सैर समाप्त करें",
+  "watch.run.saving": "सेव हो रहा है",
+  "watch.run.paceKm": "%@ /किमी",
+  "watch.run.paceMi": "%@ /मील",
+  "watch.run.noGPS": "GPS नहीं। क़दम गिन रहे हैं।",
+  "watch.run.precise": "सटीक लोकेशन बंद है।",
+  "watch.run.notRecording": "सेहत में सेव नहीं हो रहा।",
+  "watch.summary.none.run": "एक दौड़।",
+  "watch.summary.none.walk": "एक सैर।",
+  "watch.summary.one.run": "एक दौड़। एक उपलब्धि।",
+  "watch.summary.feats.run": {
+    "plural": {
+      "one": "एक दौड़। %2$@ उपलब्धि।",
+      "other": "एक दौड़। %2$@ उपलब्धियाँ।"
+    }
+  },
+  "watch.summary.one.walk": "एक सैर। एक उपलब्धि।",
+  "watch.summary.feats.walk": {
+    "plural": {
+      "one": "एक सैर। %2$@ उपलब्धि।",
+      "other": "एक सैर। %2$@ उपलब्धियाँ।"
+    }
+  },
+  "watch.summary.stats": "%1$@, %2$@",
+  "watch.summary.done": "पूर्ण",
+  "watch.complication.name": "आपका दिन",
+  "watch.complication.description": "आज की दूरी और वह किसके बराबर है।",
+  "watch.complication.today": "आज %@",
+  "watch.complication.noComparison": "आज की तुलना के लिए Factum खोलें।",
+  "watch.complication.open": "दिन देखने के लिए Factum खोलें।",
+  "watch.complication.pro": "Factum Pro आपका दिन यहाँ दिखाता है।"
+}

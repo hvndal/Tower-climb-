@@ -1,0 +1,95 @@
+{
+  "watch.today.sofar": "Dnes zatiaľ",
+  "watch.today.example": "Ukážkový deň",
+  "watch.today.onFoot": "Pešo",
+  "watch.today.steps": {
+    "plural": {
+      "one": "%lld krok",
+      "few": "%lld kroky",
+      "other": "%lld krokov"
+    }
+  },
+  "watch.today.pushes": {
+    "plural": {
+      "one": "%lld záber",
+      "few": "%lld zábery",
+      "other": "%lld záberov"
+    }
+  },
+  "watch.today.flights": {
+    "plural": {
+      "one": "%lld poschodie po schodoch",
+      "few": "%lld poschodia po schodoch",
+      "other": "%lld poschodí po schodoch"
+    }
+  },
+  "watch.today.a11y": "Dnes máte za sebou %@.",
+  "watch.today.noData.title": "Dnes žiadne údaje o pohybe.",
+  "watch.today.noData.detail": "Prístup k Zdraviu môže byť vypnutý alebo hodinky ostali doma.",
+  "watch.today.tooLittle": "Dnes sa zaznamenalo len trochu pohybu.",
+  "watch.today.paused": "Rekapitulácie sú pozastavené.",
+  "watch.today.confirm": "To je poriadny kus. Sedí %@?",
+  "watch.today.confirmYes": "Áno, sedí",
+  "watch.share.button": "Zdieľať z iPhonu",
+  "watch.handoff.title": "Otvorte Factum v iPhone",
+  "watch.handoff.share": "Odtiaľ zdieľajte svoj deň.",
+  "watch.connect.headline": "Dnes sa vám niečo podarilo. Pozrite čo.",
+  "watch.connect.highlight": "Pozrite čo.",
+  "watch.connect.button": "Pripojiť Apple Zdravie",
+  "watch.connect.notNow": "Teraz nie",
+  "watch.connect.failed": "Zdravie je nedostupné. Skúste znova.",
+  "watch.go.title": "Bežte k ďalšiemu míľniku.",
+  "watch.go.run": "Začať beh",
+  "watch.go.walk": "Začať chôdzu",
+  "watch.go.spoken": "Hlasové odpočítavanie",
+  "watch.go.proCaption": "Súčasť Factum Pro",
+  "watch.pro.title": "Factum Pro",
+  "watch.pro.body": "Behy zo zápästia sú súčasťou Factum Pro. Predplaťte si v apke Factum v iPhone.",
+  "watch.pro.open": "Otvoriť v iPhone",
+  "watch.pro.restore": "Obnoviť nákupy",
+  "watch.pro.none": "Predplatné sa nenašlo.",
+  "watch.pro.unreachable": "App Store je nedostupný.",
+  "watch.run.next": "Ďalej: %1$@, %2$@",
+  "watch.run.to": "cieľ: %@",
+  "watch.run.countdownA11y": "%1$@ do cieľa: %2$@",
+  "watch.run.hit.run": "Zabehnuté: %@.",
+  "watch.run.hit.walk": "Odkráčané: %@.",
+  "watch.run.hit.wheelchair": "Zdolané: %@.",
+  "watch.run.paused": "Pozastavené",
+  "watch.run.pause": "Pauza",
+  "watch.run.resume": "Pokračovať",
+  "watch.run.holdToEnd": "Podržte: koniec",
+  "watch.run.end": "Ukončiť beh alebo chôdzu",
+  "watch.run.saving": "Ukladá sa",
+  "watch.run.paceKm": "%@ /km",
+  "watch.run.paceMi": "%@ /mi",
+  "watch.run.noGPS": "Bez GPS. Rátajú sa kroky.",
+  "watch.run.precise": "Presná poloha je vypnutá.",
+  "watch.run.notRecording": "Neukladá sa do Zdravia.",
+  "watch.summary.none.run": "Jeden beh.",
+  "watch.summary.none.walk": "Jedna chôdza.",
+  "watch.summary.one.run": "Jeden beh. Jeden míľnik.",
+  "watch.summary.feats.run": {
+    "plural": {
+      "one": "Jeden beh. %2$@ míľnik.",
+      "few": "Jeden beh. %2$@ míľniky.",
+      "other": "Jeden beh. %2$@ míľnikov."
+    }
+  },
+  "watch.summary.one.walk": "Jedna chôdza. Jeden míľnik.",
+  "watch.summary.feats.walk": {
+    "plural": {
+      "one": "Jedna chôdza. %2$@ míľnik.",
+      "few": "Jedna chôdza. %2$@ míľniky.",
+      "other": "Jedna chôdza. %2$@ míľnikov."
+    }
+  },
+  "watch.summary.stats": "%1$@, %2$@",
+  "watch.summary.done": "Hotovo",
+  "watch.complication.name": "Váš deň",
+  "watch.complication.description": "Dnešná vzdialenosť a čomu sa rovná.",
+  "watch.complication.today": "Dnes %@",
+  "watch.complication.noComparison": "Otvorte Factum: dnešné porovnanie.",
+  "watch.complication.open": "Otvorte Factum a pozrite si svoj deň.",
+  "watch.complication.pro": "Factum Pro tu ukáže váš deň."
+}

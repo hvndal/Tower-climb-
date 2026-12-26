@@ -1,0 +1,9 @@
+{
+ "onboarding.welcome.headline": "今日、すごいことをしました。\n何をしたか見よう。",
+ "onboarding.welcome.highlight": "何をしたか見よう。",
+ "onboarding.welcome.connect": "ヘルスケアに接続",
+ "onboarding.welcome.notnow": "今はしない",
+ "onboarding.connect.failed": "ヘルスケアを開けませんでした。もう一度お試しください。",
+ "onboarding.notifications.body": "通知は1日1回まで。夕方に、体を動かした日だけお届けします。ロック画面に数値は表示しません。",
+ "onboarding.continue": "続ける"
+}

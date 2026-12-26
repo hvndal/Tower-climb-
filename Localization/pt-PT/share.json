@@ -1,0 +1,126 @@
+{
+ "share.action.share": "Enviar",
+ "share.action.shareAll": "Enviar tudo",
+ "share.action.photo": "A minha foto",
+ "share.action.save": "Guardar",
+ "share.action.edit": "Editar",
+ "share.button.card": "Partilhar este cartão",
+ "share.all.save": "Guardar tudo na app Fotografias",
+ "share.cancel": "Cancelar",
+ "share.ok": "OK",
+ "share.save.done": {
+  "plural": {
+   "one": "Guardada na app Fotografias",
+   "many": "%lld imagens guardadas na app Fotografias",
+   "other": "%lld imagens guardadas na app Fotografias"
+  }
+ },
+ "share.save.denied.title": "O Factum não pode adicionar às Fotografias",
+ "share.save.denied.message": "Para guardar imagens, permite nas Definições que o Factum adicione fotografias.",
+ "share.save.openSettings": "Abrir Definições",
+ "share.save.failed": "Não foi possível guardar a imagem.",
+ "share.error.render": "Não foi possível criar a imagem.",
+ "share.edit.title": "O teu cartão",
+ "share.edit.format": "Formato",
+ "share.format.story": "História",
+ "share.format.post": "Publicação",
+ "share.format.sticker": "A minha foto",
+ "share.edit.name": "Mostrar o meu nome",
+ "share.edit.flights": "Mostrar lanços",
+ "share.edit.date": "Mostrar a data",
+ "share.edit.mark": "Marca Factum",
+ "share.edit.done": "OK",
+ "share.mark.hide": "Marca Factum visível. Toca duas vezes para ocultar.",
+ "share.mark.show": "Marca Factum oculta. Toca duas vezes para mostrar.",
+ "share.photo.title": "A minha foto",
+ "share.photo.change": "Mudar de foto",
+ "share.photo.hint": "Arrasta, amplia com dois dedos e roda o autocolante.",
+ "share.photo.failed": "Não foi possível abrir essa foto.",
+ "share.photo.sticker": "Autocolante",
+ "share.photo.move.up": "Mover para cima",
+ "share.photo.move.down": "Mover para baixo",
+ "share.photo.move.left": "Mover p/ esquerda",
+ "share.photo.move.right": "Mover p/ direita",
+ "share.photo.turn.left": "Rodar para a esquerda",
+ "share.photo.turn.right": "Rodar para a direita",
+ "share.image.example": "Dia de exemplo",
+ "share.image.number.today": "Percorri %@ hoje.",
+ "share.image.number.week": "Percorri %@ esta semana.",
+ "share.image.number.month": "Percorri %@ este mês.",
+ "share.image.number.past": "Percorri %@.",
+ "share.image.number.detail.foot": "A pé",
+ "share.image.number.detail.wheelchair": "Na minha cadeira de rodas",
+ "share.image.foot.today": "%@ a pé hoje",
+ "share.image.pushed.today": "%@ na cadeira hoje",
+ "share.image.foot.soFar": "%@ a pé até agora hoje",
+ "share.image.pushed.soFar": "%@ na cadeira até agora",
+ "share.image.foot.week": "%@ a pé esta semana",
+ "share.image.pushed.week": "%@ na cadeira esta semana",
+ "share.image.foot.month": "%@ a pé este mês",
+ "share.image.pushed.month": "%@ na cadeira este mês",
+ "share.image.foot.past": "%@ a pé",
+ "share.image.pushed.past": "%@ na cadeira",
+ "share.image.flights.today": {
+  "plural": {
+   "one": "%lld lanço de escadas hoje",
+   "many": "%lld lanços de escadas hoje",
+   "other": "%lld lanços de escadas hoje"
+  }
+ },
+ "share.image.flights.week": {
+  "plural": {
+   "one": "%lld lanço de escadas esta semana",
+   "many": "%lld lanços de escadas esta semana",
+   "other": "%lld lanços de escadas esta semana"
+  }
+ },
+ "share.image.flights.month": {
+  "plural": {
+   "one": "%lld lanço de escadas este mês",
+   "many": "%lld lanços de escadas este mês",
+   "other": "%lld lanços de escadas este mês"
+  }
+ },
+ "share.image.flights.past": {
+  "plural": {
+   "one": "%lld lanço de escadas",
+   "many": "%lld lanços de escadas",
+   "other": "%lld lanços de escadas"
+  }
+ },
+ "share.image.bestDay.one": "O peso maior ficou com %@.",
+ "share.image.bestDay.two": "O peso maior ficou com %1$@ e %2$@.",
+ "share.image.bestDay.detail.foot": "%@ a pé no meu melhor dia",
+ "share.image.bestDay.detail.wheelchair": "%@ na cadeira no meu melhor dia",
+ "share.image.about": "cerca de %@",
+ "share.image.start": "partida",
+ "share.image.stat.onFoot": "a pé",
+ "share.image.stat.pushed": "na cadeira",
+ "share.image.stat.bestDay": "melhor dia",
+ "share.image.stat.flights": {
+  "plural": {
+   "one": "lanço",
+   "many": "lanços",
+   "other": "lanços"
+  }
+ },
+ "share.image.stat.steps": {
+  "plural": {
+   "one": "passo",
+   "many": "passos",
+   "other": "passos"
+  }
+ },
+ "share.image.stat.pushes": {
+  "plural": {
+   "one": "impulso",
+   "many": "impulsos",
+   "other": "impulsos"
+  }
+ },
+ "share.edit.style": "Estilo",
+ "share.style.classic": "Clássico",
+ "share.style.plain": "Simples",
+ "share.style.lime": "Lima",
+ "share.style.pro": "Simples e Lima vêm com o Factum Pro."
+}

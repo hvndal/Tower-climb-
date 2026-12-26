@@ -1,0 +1,69 @@
+{
+ "paywall.headline": "Større bedrifter med Factum Pro.",
+ "paywall.feature.history": "Hele din samling, ikke kun 30 dage",
+ "paywall.feature.feats": "Din måned i et resumé",
+ "paywall.feature.target": "Vælg den bedrift, du løber efter",
+ "paywall.feature.spoken": "Oplæste nedtællinger, mens du løber",
+ "paywall.feature.watch": "Hele Apple Watch-appen og komplikationer",
+ "paywall.feature.widgets": "Alle widgets",
+ "paywall.feature.share": "Flere stilarter til delebilleder",
+ "paywall.free": "I dag, Din uge, live ture og de seneste 30 dage er stadig gratis.",
+ "paywall.plan.monthly": "Månedlig",
+ "paywall.plan.sixmonths": "6 måneder",
+ "paywall.plan.yearly": "Årlig",
+ "paywall.bestvalue": "Bedste værdi",
+ "paywall.price.monthly": "%@ om måneden",
+ "paywall.price.sixmonths": "%@ hver 6. måned",
+ "paywall.price.yearly": "%@ om året",
+ "paywall.permonth": "%@ om måneden",
+ "paywall.saving": "%@ billigere end månedlig",
+ "paywall.trial.days": {
+  "plural": {
+   "one": "%lld dag gratis",
+   "other": "%lld dage gratis"
+  }
+ },
+ "paywall.cta.trial": "Start gratis prøveperiode",
+ "paywall.cta.subscribe": "Abonner",
+ "paywall.terms.monthly": "%@ om måneden. Fornyes hver måned, indtil du opsiger.",
+ "paywall.terms.sixmonths": "%@ hver 6. måned. Fornyes, indtil du opsiger.",
+ "paywall.terms.yearly": "%@ om året. Fornyes hvert år, indtil du opsiger.",
+ "paywall.terms.monthly.trial": {
+  "plural": {
+   "one": "%1$lld dag gratis, derefter %2$@ om måneden. Fornyes hver måned, indtil du opsiger.",
+   "other": "%1$lld dage gratis, derefter %2$@ om måneden. Fornyes hver måned, indtil du opsiger."
+  }
+ },
+ "paywall.terms.sixmonths.trial": {
+  "plural": {
+   "one": "%1$lld dag gratis, derefter %2$@ hver 6. måned. Fornyes, indtil du opsiger.",
+   "other": "%1$lld dage gratis, derefter %2$@ hver 6. måned. Fornyes, indtil du opsiger."
+  }
+ },
+ "paywall.terms.yearly.trial": {
+  "plural": {
+   "one": "%1$lld dag gratis, derefter %2$@ om året. Fornyes hvert år, indtil du opsiger.",
+   "other": "%1$lld dage gratis, derefter %2$@ om året. Fornyes hvert år, indtil du opsiger."
+  }
+ },
+ "paywall.reminder": {
+  "plural": {
+   "one": "Vi minder dig om det %lld dag, før prøveperioden slutter.",
+   "other": "Vi minder dig om det %lld dage, før prøveperioden slutter."
+  }
+ },
+ "paywall.payment": "Betales via din Apple-konto. Opsig i Indstillinger mindst en dag før fornyelsen.",
+ "paywall.keep": "Hvis Pro ophører, slettes intet.",
+ "paywall.restore": "Gendan køb",
+ "paywall.terms.link": "Brugsvilkår",
+ "paywall.privacy.link": "Anonymitet",
+ "paywall.manage": "Administrer abonnement",
+ "paywall.active": "Du har Factum Pro.",
+ "paywall.unavailable": "App Store svarer ikke, så der er ingen priser at vise. Prøv igen, når du er online.",
+ "paywall.retry": "Prøv igen",
+ "paywall.pending": "Afventer godkendelse. Pro slås selv til, når købet er godkendt.",
+ "paywall.failed": "Købet gik ikke igennem. Prøv igen.",
+ "paywall.restore.done": "Factum Pro er tilbage.",
+ "paywall.restore.none": "Intet abonnement at gendanne på denne Apple-konto.",
+ "paywall.restore.failed": "Der var ikke forbindelse til App Store. Prøv igen senere."
+}

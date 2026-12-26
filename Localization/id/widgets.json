@@ -1,0 +1,22 @@
+{
+ "widget.today.name": "Hari Ini",
+ "widget.today.description": "Setara apa harimu.",
+ "widget.today.empty": "Buka Factum untuk melihat harimu.",
+ "widget.today.empty.short": "Buka Factum",
+ "widget.today.distance": "%@ hari ini",
+ "widget.today.under": "hari ini",
+ "widget.today.ready": "Harimu sudah siap.",
+ "widget.example": "Contoh hari",
+ "widget.locked": "Widget ini termasuk dalam Factum Pro.",
+ "widget.locked.short": "Factum Pro",
+ "widget.live.run": "Lari",
+ "widget.live.walk": "Jalan",
+ "widget.live.paused": "Dijeda",
+ "widget.live.togo": "%1$@ menuju %2$@",
+ "widget.live.next": "Berikutnya: %1$@, %2$@",
+ "widget.live.passed": {
+  "plural": {
+   "other": "%lld pencapaian terlewati"
+  }
+ }
+}

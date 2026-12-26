@@ -1,0 +1,110 @@
+{
+ "share.action.share": "Chia sẻ",
+ "share.action.shareAll": "Chia sẻ hết",
+ "share.action.photo": "Ảnh của tôi",
+ "share.action.save": "Lưu",
+ "share.action.edit": "Sửa",
+ "share.button.card": "Chia sẻ thẻ này",
+ "share.all.save": "Lưu tất cả vào Ảnh",
+ "share.cancel": "Hủy",
+ "share.ok": "OK",
+ "share.save.done": {
+  "plural": {
+   "other": "Đã lưu vào Ảnh"
+  }
+ },
+ "share.save.denied.title": "Factum không thể thêm vào Ảnh",
+ "share.save.denied.message": "Để lưu ảnh, hãy cho phép Factum thêm ảnh trong Cài đặt.",
+ "share.save.openSettings": "Mở Cài đặt",
+ "share.save.failed": "Không lưu được ảnh.",
+ "share.error.render": "Không tạo được ảnh.",
+ "share.edit.title": "Thẻ của bạn",
+ "share.edit.format": "Định dạng",
+ "share.format.story": "Tin",
+ "share.format.post": "Bài viết",
+ "share.format.sticker": "Ảnh của tôi",
+ "share.edit.name": "Hiện tên của tôi",
+ "share.edit.flights": "Hiện số tầng",
+ "share.edit.date": "Hiện ngày",
+ "share.edit.mark": "Logo Factum",
+ "share.edit.done": "Xong",
+ "share.mark.hide": "Logo Factum, đang hiện. Chạm hai lần để ẩn.",
+ "share.mark.show": "Logo Factum, đang ẩn. Chạm hai lần để hiện.",
+ "share.photo.title": "Ảnh của tôi",
+ "share.photo.change": "Đổi ảnh",
+ "share.photo.hint": "Kéo, chụm và xoay nhãn dán.",
+ "share.photo.failed": "Không mở được ảnh đó.",
+ "share.photo.sticker": "Nhãn dán",
+ "share.photo.move.up": "Chuyển lên",
+ "share.photo.move.down": "Chuyển xuống",
+ "share.photo.move.left": "Chuyển sang trái",
+ "share.photo.move.right": "Chuyển sang phải",
+ "share.photo.turn.left": "Xoay sang trái",
+ "share.photo.turn.right": "Xoay sang phải",
+ "share.image.example": "Ngày mẫu",
+ "share.image.number.today": "Hôm nay mình đã đi %@.",
+ "share.image.number.week": "Tuần này mình đã đi %@.",
+ "share.image.number.month": "Tháng này mình đã đi %@.",
+ "share.image.number.past": "Mình đã đi %@.",
+ "share.image.number.detail.foot": "Đi bằng chân",
+ "share.image.number.detail.wheelchair": "Trên xe lăn của mình",
+ "share.image.foot.today": "Hôm nay đi bằng chân %@",
+ "share.image.pushed.today": "Hôm nay lăn xe %@",
+ "share.image.foot.soFar": "Đến giờ đi bằng chân %@",
+ "share.image.pushed.soFar": "Đến giờ lăn xe %@",
+ "share.image.foot.week": "Tuần này đi bằng chân %@",
+ "share.image.pushed.week": "Tuần này lăn xe %@",
+ "share.image.foot.month": "Tháng này đi bằng chân %@",
+ "share.image.pushed.month": "Tháng này lăn xe %@",
+ "share.image.foot.past": "%@ đi bằng chân",
+ "share.image.pushed.past": "Lăn xe %@",
+ "share.image.flights.today": {
+  "plural": {
+   "other": "Hôm nay leo %lld tầng cầu thang"
+  }
+ },
+ "share.image.flights.week": {
+  "plural": {
+   "other": "Tuần này leo %lld tầng cầu thang"
+  }
+ },
+ "share.image.flights.month": {
+  "plural": {
+   "other": "Tháng này leo %lld tầng cầu thang"
+  }
+ },
+ "share.image.flights.past": {
+  "plural": {
+   "other": "%lld tầng cầu thang"
+  }
+ },
+ "share.image.bestDay.one": "%@ gánh phần nặng nhất.",
+ "share.image.bestDay.two": "%1$@ và %2$@ gánh phần nặng nhất.",
+ "share.image.bestDay.detail.foot": "%@ đi bằng chân vào ngày đỉnh nhất",
+ "share.image.bestDay.detail.wheelchair": "Lăn xe %@ vào ngày đỉnh nhất",
+ "share.image.about": "khoảng %@",
+ "share.image.start": "xuất phát",
+ "share.image.stat.onFoot": "đi bằng chân",
+ "share.image.stat.pushed": "lăn xe",
+ "share.image.stat.bestDay": "ngày đỉnh nhất",
+ "share.image.stat.flights": {
+  "plural": {
+   "other": "tầng"
+  }
+ },
+ "share.image.stat.steps": {
+  "plural": {
+   "other": "bước"
+  }
+ },
+ "share.image.stat.pushes": {
+  "plural": {
+   "other": "lượt đẩy"
+  }
+ },
+ "share.edit.style": "Kiểu",
+ "share.style.classic": "Cổ điển",
+ "share.style.plain": "Tối giản",
+ "share.style.lime": "Xanh chanh",
+ "share.style.pro": "Tối giản và Xanh chanh đi kèm Factum Pro."
+}

@@ -1,0 +1,14 @@
+{
+ "shortcut.today": [
+  "Što je danas iza mene u aplikaciji ${applicationName}"
+ ],
+ "shortcut.startRun": [
+  "Započni trčanje u aplikaciji ${applicationName}"
+ ],
+ "shortcut.showDay": [
+  "Pokaži moj dan u aplikaciji ${applicationName}"
+ ],
+ "shortcut.showWeek": [
+  "Pokaži moj tjedan u aplikaciji ${applicationName}"
+ ]
+}

@@ -1,0 +1,20 @@
+{
+ "notify.day.0": "Váš deň je hotový. Toto neuhádnete.",
+ "notify.day.1": "Dnešok niečo dal dokopy. Pozrite sa, čo.",
+ "notify.day.2": "K vášmu dňu máme porovnanie. Zrejme nečakané.",
+ "notify.day.3": "Priložili sme váš deň k svetu. Pozrite sa.",
+ "notify.day.4": "Váš deň je pripravený a odpoveď je zvláštna.",
+ "notify.day.5": "Dnešok má nové meradlo. Pozrite, aké.",
+ "notify.day.6": "Vo vašom dni čaká niečo nepravdepodobné.",
+ "notify.day.7": "Váš deň je odmeraný. Jednotka môže prekvapiť.",
+ "notify.week.0": "Váš týždeň je hotový. Toto neuhádnete.",
+ "notify.week.1": "Dni sa sčítali. Pozrite sa, čo z nich vyšlo.",
+ "notify.week.2": "Váš týždeň sme porovnali s niečím nečakaným.",
+ "notify.week.3": "Váš týždeň je hotový a má zvláštny rozmer.",
+ "notify.week.4": "Celý týždeň, jedno netypické meradlo. Pozrite.",
+ "notify.week.5": "Sčítali sme váš týždeň. Výsledok stojí za to.",
+ "notify.week.6": "Váš týždeň má vlastné porovnanie. Čudné.",
+ "notify.week.7": "Vo vašom týždni čaká niečo nepravdepodobné.",
+ "notify.trial.body": "Skúšobná doba Factum Pro sa o dva dni končí. Obnoví sa, ak ju nezrušíte.",
+ "system.spoken.countdown": "Cieľ: %2$@. Zostáva %1$@."
+}

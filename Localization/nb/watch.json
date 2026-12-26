@@ -1,0 +1,90 @@
+{
+ "watch.today.sofar": "Så langt i dag",
+ "watch.today.example": "Eksempeldag",
+ "watch.today.onFoot": "Til fots",
+ "watch.today.steps": {
+  "plural": {
+   "one": "%lld skritt",
+   "other": "%lld skritt"
+  }
+ },
+ "watch.today.pushes": {
+  "plural": {
+   "one": "%lld skyv",
+   "other": "%lld skyv"
+  }
+ },
+ "watch.today.flights": {
+  "plural": {
+   "one": "%lld etasje opp",
+   "other": "%lld etasjer opp"
+  }
+ },
+ "watch.today.a11y": "Du har beveget deg %@ i dag.",
+ "watch.today.noData.title": "Ingen bevegelsesdata i dag.",
+ "watch.today.noData.detail": "Helse-tilgang kan være av, eller klokken ble kanskje igjen.",
+ "watch.today.tooLittle": "Bare litt bevegelse ble registrert i dag.",
+ "watch.today.paused": "Oppsummeringer er på pause.",
+ "watch.today.confirm": "Den var stor. Stemmer %@?",
+ "watch.today.confirmYes": "Ja, det stemmer",
+ "watch.share.button": "Del fra iPhonen",
+ "watch.handoff.title": "Åpne Factum på iPhonen",
+ "watch.handoff.share": "Del dagen din derfra.",
+ "watch.connect.headline": "Du gjorde noe stort i dag. Se hva.",
+ "watch.connect.highlight": "Se hva.",
+ "watch.connect.button": "Koble til Apple Helse",
+ "watch.connect.notNow": "Ikke nå",
+ "watch.connect.failed": "Fikk ikke kontakt med Helse. Prøv igjen.",
+ "watch.go.title": "Løp til neste bragd.",
+ "watch.go.run": "Start løpetur",
+ "watch.go.walk": "Start gåtur",
+ "watch.go.spoken": "Muntlig nedtelling",
+ "watch.go.proCaption": "Følger med Factum Pro",
+ "watch.pro.title": "Factum Pro",
+ "watch.pro.body": "Turer fra håndleddet følger med Factum Pro. Abonner i Factum på iPhonen.",
+ "watch.pro.open": "Åpne på iPhone",
+ "watch.pro.restore": "Gjenopprett kjøp",
+ "watch.pro.none": "Fant ikke noe abonnement.",
+ "watch.pro.unreachable": "Fikk ikke kontakt med App Store.",
+ "watch.run.next": "Neste: %1$@, %2$@",
+ "watch.run.to": "til %@",
+ "watch.run.countdownA11y": "%1$@ til %2$@",
+ "watch.run.hit.run": "Nettopp løpt: %@.",
+ "watch.run.hit.walk": "Nettopp gått: %@.",
+ "watch.run.hit.wheelchair": "Nettopp unnagjort: %@.",
+ "watch.run.paused": "Satt på pause",
+ "watch.run.pause": "Pause",
+ "watch.run.resume": "Fortsett",
+ "watch.run.holdToEnd": "Hold for å stoppe",
+ "watch.run.end": "Avslutt tur",
+ "watch.run.saving": "Arkiverer",
+ "watch.run.paceKm": "%@ /km",
+ "watch.run.paceMi": "%@ /mi",
+ "watch.run.noGPS": "Ingen GPS. Teller skritt.",
+ "watch.run.precise": "Nøyaktig posisjon er av.",
+ "watch.run.notRecording": "Arkiveres ikke i Helse.",
+ "watch.summary.none.run": "Én løpetur.",
+ "watch.summary.none.walk": "Én gåtur.",
+ "watch.summary.one.run": "Én løpetur. Én bragd.",
+ "watch.summary.feats.run": {
+  "plural": {
+   "one": "Én løpetur. %2$@ bragd.",
+   "other": "Én løpetur. %2$@ bragder."
+  }
+ },
+ "watch.summary.one.walk": "Én gåtur. Én bragd.",
+ "watch.summary.feats.walk": {
+  "plural": {
+   "one": "Én gåtur. %2$@ bragd.",
+   "other": "Én gåtur. %2$@ bragder."
+  }
+ },
+ "watch.summary.stats": "%1$@, %2$@",
+ "watch.summary.done": "Ferdig",
+ "watch.complication.name": "Dagen din",
+ "watch.complication.description": "Dagens distanse og hva den tilsvarer.",
+ "watch.complication.today": "%@ i dag",
+ "watch.complication.noComparison": "Åpne Factum for dagens sammenligning.",
+ "watch.complication.open": "Åpne Factum og se dagen din.",
+ "watch.complication.pro": "Factum Pro viser dagen din her."
+}

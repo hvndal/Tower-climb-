@@ -1,0 +1,110 @@
+{
+ "share.action.share": "分享",
+ "share.action.shareAll": "全部分享",
+ "share.action.photo": "我的照片",
+ "share.action.save": "存储",
+ "share.action.edit": "编辑",
+ "share.button.card": "分享此卡片",
+ "share.all.save": "全部存入“照片”",
+ "share.cancel": "取消",
+ "share.ok": "好",
+ "share.save.done": {
+  "plural": {
+   "other": "已存入“照片”"
+  }
+ },
+ "share.save.denied.title": "Factum 无法添加到“照片”",
+ "share.save.denied.message": "要保存图片，请在“设置”中允许 Factum 添加照片。",
+ "share.save.openSettings": "打开“设置”",
+ "share.save.failed": "无法保存图片。",
+ "share.error.render": "无法生成图片。",
+ "share.edit.title": "你的卡片",
+ "share.edit.format": "格式",
+ "share.format.story": "快拍",
+ "share.format.post": "帖子",
+ "share.format.sticker": "我的照片",
+ "share.edit.name": "显示我的名字",
+ "share.edit.flights": "显示爬楼层数",
+ "share.edit.date": "显示日期",
+ "share.edit.mark": "Factum 标志",
+ "share.edit.done": "完成",
+ "share.mark.hide": "Factum 标志，已显示。轻点两下即可隐藏。",
+ "share.mark.show": "Factum 标志，已隐藏。轻点两下即可显示。",
+ "share.photo.title": "我的照片",
+ "share.photo.change": "更换照片",
+ "share.photo.hint": "拖动、双指缩放和旋转贴纸。",
+ "share.photo.failed": "无法打开该照片。",
+ "share.photo.sticker": "贴纸",
+ "share.photo.move.up": "上移",
+ "share.photo.move.down": "下移",
+ "share.photo.move.left": "左移",
+ "share.photo.move.right": "右移",
+ "share.photo.turn.left": "向左旋转",
+ "share.photo.turn.right": "向右旋转",
+ "share.image.example": "示例日",
+ "share.image.number.today": "我今天移动了 %@。",
+ "share.image.number.week": "我本周移动了 %@。",
+ "share.image.number.month": "我本月移动了 %@。",
+ "share.image.number.past": "我移动了 %@。",
+ "share.image.number.detail.foot": "步行与跑步",
+ "share.image.number.detail.wheelchair": "坐着轮椅完成",
+ "share.image.foot.today": "今天步行与跑步 %@",
+ "share.image.pushed.today": "今天推行 %@",
+ "share.image.foot.soFar": "今天至今步行与跑步 %@",
+ "share.image.pushed.soFar": "今天至今推行 %@",
+ "share.image.foot.week": "本周步行与跑步 %@",
+ "share.image.pushed.week": "本周推行 %@",
+ "share.image.foot.month": "本月步行与跑步 %@",
+ "share.image.pushed.month": "本月推行 %@",
+ "share.image.foot.past": "步行与跑步 %@",
+ "share.image.pushed.past": "推行 %@",
+ "share.image.flights.today": {
+  "plural": {
+   "other": "今天爬楼 %lld 层"
+  }
+ },
+ "share.image.flights.week": {
+  "plural": {
+   "other": "本周爬楼 %lld 层"
+  }
+ },
+ "share.image.flights.month": {
+  "plural": {
+   "other": "本月爬楼 %lld 层"
+  }
+ },
+ "share.image.flights.past": {
+  "plural": {
+   "other": "爬楼 %lld 层"
+  }
+ },
+ "share.image.bestDay.one": "%@扛起了大梁。",
+ "share.image.bestDay.two": "%1$@和%2$@扛起了大梁。",
+ "share.image.bestDay.detail.foot": "最佳一天步行与跑步 %@",
+ "share.image.bestDay.detail.wheelchair": "最佳一天推行 %@",
+ "share.image.about": "约 %@",
+ "share.image.start": "起点",
+ "share.image.stat.onFoot": "步行与跑步",
+ "share.image.stat.pushed": "推行",
+ "share.image.stat.bestDay": "最佳一天",
+ "share.image.stat.flights": {
+  "plural": {
+   "other": "爬楼层数"
+  }
+ },
+ "share.image.stat.steps": {
+  "plural": {
+   "other": "步"
+  }
+ },
+ "share.image.stat.pushes": {
+  "plural": {
+   "other": "次推动"
+  }
+ },
+ "share.edit.style": "样式",
+ "share.style.classic": "经典",
+ "share.style.plain": "纯色",
+ "share.style.lime": "青柠",
+ "share.style.pro": "“纯色”和“青柠”样式由 Factum Pro 提供。"
+}

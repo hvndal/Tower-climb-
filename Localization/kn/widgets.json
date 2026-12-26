@@ -1,0 +1,23 @@
+{
+ "widget.today.name": "ಇಂದು",
+ "widget.today.description": "ನಿಮ್ಮ ದಿನ ಯಾವುದಕ್ಕೆ ಸಮ.",
+ "widget.today.empty": "ನಿಮ್ಮ ದಿನ ನೋಡಲು Factum ತೆರೆಯಿರಿ.",
+ "widget.today.empty.short": "Factum ತೆರೆಯಿರಿ",
+ "widget.today.distance": "ಇಂದು %@",
+ "widget.today.under": "ಇಂದು",
+ "widget.today.ready": "ನಿಮ್ಮ ದಿನ ಸಿದ್ಧ.",
+ "widget.example": "ಉದಾಹರಣೆ ದಿನ",
+ "widget.locked": "ಈ ವಿಜೆಟ್ Factum Pro ಜೊತೆ ಬರುತ್ತದೆ.",
+ "widget.locked.short": "Factum Pro",
+ "widget.live.run": "ಓಟ",
+ "widget.live.walk": "ನಡಿಗೆ",
+ "widget.live.paused": "ವಿರಾಮದಲ್ಲಿದೆ",
+ "widget.live.togo": "%2$@: ಇನ್ನೂ %1$@",
+ "widget.live.next": "ಮುಂದೆ: %1$@, %2$@",
+ "widget.live.passed": {
+  "plural": {
+   "one": "%lld ಸಾಧನೆ ದಾಟಿದೆ",
+   "other": "%lld ಸಾಧನೆಗಳನ್ನು ದಾಟಿದೆ"
+  }
+ }
+}

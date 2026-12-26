@@ -1,0 +1,118 @@
+{
+ "share.action.share": "Jaa",
+ "share.action.shareAll": "Jaa kaikki",
+ "share.action.photo": "Oma kuva",
+ "share.action.save": "Tallenna",
+ "share.action.edit": "Muokkaa",
+ "share.button.card": "Jaa tämä kortti",
+ "share.all.save": "Tallenna kaikki Kuviin",
+ "share.cancel": "Kumoa",
+ "share.ok": "OK",
+ "share.save.done": {
+  "plural": {
+   "one": "Tallennettu Kuviin",
+   "other": "%lld kuvaa tallennettu Kuviin"
+  }
+ },
+ "share.save.denied.title": "Factum ei voi lisätä Kuviin",
+ "share.save.denied.message": "Jotta voit tallentaa kuvia, salli Asetuksissa, että Factum lisää kuvia.",
+ "share.save.openSettings": "Avaa Asetukset",
+ "share.save.failed": "Kuvaa ei voitu tallentaa.",
+ "share.error.render": "Kuvaa ei voitu luoda.",
+ "share.edit.title": "Korttisi",
+ "share.edit.format": "Muoto",
+ "share.format.story": "Tarina",
+ "share.format.post": "Julkaisu",
+ "share.format.sticker": "Oma kuva",
+ "share.edit.name": "Näytä nimeni",
+ "share.edit.flights": "Näytä kerrokset",
+ "share.edit.date": "Näytä päivämäärä",
+ "share.edit.mark": "Factum-merkki",
+ "share.edit.done": "Valmis",
+ "share.mark.hide": "Factum-merkki näkyy. Piilota kaksoisnapauttamalla.",
+ "share.mark.show": "Factum-merkki piilotettu. Näytä kaksoisnapauttamalla.",
+ "share.photo.title": "Oma kuva",
+ "share.photo.change": "Vaihda kuva",
+ "share.photo.hint": "Vedä, nipistä ja kierrä tarraa.",
+ "share.photo.failed": "Kuvaa ei voitu avata.",
+ "share.photo.sticker": "Tarra",
+ "share.photo.move.up": "Siirrä ylös",
+ "share.photo.move.down": "Siirrä alas",
+ "share.photo.move.left": "Siirrä vasemmalle",
+ "share.photo.move.right": "Siirrä oikealle",
+ "share.photo.turn.left": "Kierrä vasemmalle",
+ "share.photo.turn.right": "Kierrä oikealle",
+ "share.image.example": "Esimerkkipäivä",
+ "share.image.number.today": "Liikuin tänään %@.",
+ "share.image.number.week": "Liikuin tällä viikolla %@.",
+ "share.image.number.month": "Liikuin tässä kuussa %@.",
+ "share.image.number.past": "Liikuin %@.",
+ "share.image.number.detail.foot": "Jalan",
+ "share.image.number.detail.wheelchair": "Pyörätuolillani",
+ "share.image.foot.today": "%@ jalan tänään",
+ "share.image.pushed.today": "%@ kelattuna tänään",
+ "share.image.foot.soFar": "%@ jalan tänään tähän asti",
+ "share.image.pushed.soFar": "%@ kelattuna tänään tähän asti",
+ "share.image.foot.week": "%@ jalan tällä viikolla",
+ "share.image.pushed.week": "%@ kelattuna tällä viikolla",
+ "share.image.foot.month": "%@ jalan tässä kuussa",
+ "share.image.pushed.month": "%@ kelattuna tässä kuussa",
+ "share.image.foot.past": "%@ jalan",
+ "share.image.pushed.past": "%@ kelattuna",
+ "share.image.flights.today": {
+  "plural": {
+   "one": "%lld kerros portaita tänään",
+   "other": "%lld kerrosta portaita tänään"
+  }
+ },
+ "share.image.flights.week": {
+  "plural": {
+   "one": "%lld kerros tällä viikolla",
+   "other": "%lld kerrosta tällä viikolla"
+  }
+ },
+ "share.image.flights.month": {
+  "plural": {
+   "one": "%lld kerros tässä kuussa",
+   "other": "%lld kerrosta tässä kuussa"
+  }
+ },
+ "share.image.flights.past": {
+  "plural": {
+   "one": "%lld kerros portaita",
+   "other": "%lld kerrosta portaita"
+  }
+ },
+ "share.image.bestDay.one": "%@ teki raskaimman työn.",
+ "share.image.bestDay.two": "%1$@ ja %2$@ tekivät raskaimman työn.",
+ "share.image.bestDay.detail.foot": "%@ jalan parhaana päivänäni",
+ "share.image.bestDay.detail.wheelchair": "%@ kelattuna parhaana päivänäni",
+ "share.image.about": "noin %@",
+ "share.image.start": "lähtö",
+ "share.image.stat.onFoot": "jalan",
+ "share.image.stat.pushed": "kelattu",
+ "share.image.stat.bestDay": "paras päivä",
+ "share.image.stat.flights": {
+  "plural": {
+   "one": "kerros",
+   "other": "kerrosta"
+  }
+ },
+ "share.image.stat.steps": {
+  "plural": {
+   "one": "askel",
+   "other": "askelta"
+  }
+ },
+ "share.image.stat.pushes": {
+  "plural": {
+   "one": "työntö",
+   "other": "työntöä"
+  }
+ },
+ "share.edit.style": "Tyyli",
+ "share.style.classic": "Klassinen",
+ "share.style.plain": "Selkeä",
+ "share.style.lime": "Lime",
+ "share.style.pro": "Selkeä ja Lime kuuluvat Factum Pro -tilaukseen."
+}

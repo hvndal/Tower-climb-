@@ -1,0 +1,20 @@
+{
+ "collection.empty": "Bragdene dine samles her.",
+ "collection.filter": "Filter",
+ "collection.filter.all": "Alle",
+ "collection.settings": "Innstillinger",
+ "collection.kind.transport": "Transport",
+ "collection.kind.food": "Mat",
+ "collection.kind.science": "Vitenskap",
+ "collection.kind.deep": "Dyphavet",
+ "collection.kind.odd": "Kuriositeter",
+ "collection.date.week": "Uken fra %@",
+ "collection.date.run": "På en tur, %@",
+ "collection.older.note": "Eldre bragder ligger på din iPhone. Factum Pro viser dem alle.",
+ "collection.older.button": "Se Factum Pro",
+ "collection.truth.recorded": "Dokumentert fakta",
+ "collection.truth.disputed": "Omstridt: kildene spriker",
+ "collection.truth.legend": "Sagn",
+ "collection.detail.source": "Kilde: %@",
+ "collection.detail.run": "Passert på en tur på %@."
+}

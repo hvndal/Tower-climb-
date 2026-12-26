@@ -1,0 +1,1202 @@
+{
+ "football_pitch_lap": {
+  "exact": {
+   "you": "Anda mengelilingi padang bola sepak.",
+   "me": "Saya mengelilingi padang bola sepak."
+  },
+  "almost": {
+   "you": "Anda hampir mengelilingi padang bola sepak.",
+   "me": "Saya hampir mengelilingi padang bola sepak."
+  },
+  "multiple": {
+   "you": "Anda mengelilingi padang bola sepak {n} kali.",
+   "me": "Saya mengelilingi padang bola sepak {n} kali."
+  },
+  "almost_multiple": {
+   "you": "Anda hampir mengelilingi padang bola sepak {n} kali.",
+   "me": "Saya hampir mengelilingi padang bola sepak {n} kali."
+  },
+  "more": {
+   "you": "Anda mengelilingi padang bola sepak, malah lebih lagi.",
+   "me": "Saya mengelilingi padang bola sepak, malah lebih lagi."
+  },
+  "more_multiple": {
+   "you": "Anda mengelilingi padang bola sepak lebih daripada {n} kali.",
+   "me": "Saya mengelilingi padang bola sepak lebih daripada {n} kali."
+  },
+  "detail": "Saiz padang berbeza-beza mengikut peraturan, jadi padang anda mungkin lebih luas sedikit."
+ },
+ "charles_bridge_length": {
+  "exact": {
+   "you": "Anda menyeberangi Jambatan Charles di Prague.",
+   "me": "Saya menyeberangi Jambatan Charles di Prague."
+  },
+  "almost": {
+   "you": "Anda hampir menyeberangi Jambatan Charles di Prague.",
+   "me": "Saya hampir menyeberangi Jambatan Charles di Prague."
+  },
+  "multiple": {
+   "you": "Anda menyeberangi Jambatan Charles di Prague {n} kali.",
+   "me": "Saya menyeberangi Jambatan Charles di Prague {n} kali."
+  },
+  "almost_multiple": {
+   "you": "Anda hampir menyeberangi Jambatan Charles di Prague {n} kali.",
+   "me": "Saya hampir menyeberangi Jambatan Charles di Prague {n} kali."
+  },
+  "more": {
+   "you": "Anda menyeberangi Jambatan Charles di Prague, malah lebih lagi.",
+   "me": "Saya menyeberangi Jambatan Charles di Prague, malah lebih lagi."
+  },
+  "more_multiple": {
+   "you": "Anda menyeberangi Jambatan Charles di Prague lebih daripada {n} kali.",
+   "me": "Saya menyeberangi Jambatan Charles di Prague lebih daripada {n} kali."
+  },
+  "detail": "Kira-kira 1,693 kaki merentasi Sungai Vltava di Prague."
+ },
+ "stroget_length": {
+  "exact": {
+   "you": "Anda menyusuri sepanjang Strøget di Copenhagen.",
+   "me": "Saya menyusuri sepanjang Strøget di Copenhagen."
+  },
+  "almost": {
+   "you": "Anda hampir menyusuri sepanjang Strøget di Copenhagen.",
+   "me": "Saya hampir menyusuri sepanjang Strøget di Copenhagen."
+  },
+  "multiple": {
+   "you": "Anda menyusuri sepanjang Strøget di Copenhagen {n} kali.",
+   "me": "Saya menyusuri sepanjang Strøget di Copenhagen {n} kali."
+  },
+  "almost_multiple": {
+   "you": "Anda hampir menyusuri sepanjang Strøget di Copenhagen {n} kali.",
+   "me": "Saya hampir menyusuri sepanjang Strøget di Copenhagen {n} kali."
+  },
+  "more": {
+   "you": "Anda menyusuri sepanjang Strøget di Copenhagen, malah lebih lagi.",
+   "me": "Saya menyusuri sepanjang Strøget di Copenhagen, malah lebih lagi."
+  },
+  "more_multiple": {
+   "you": "Anda menyusuri sepanjang Strøget di Copenhagen lebih daripada {n} kali.",
+   "me": "Saya menyusuri sepanjang Strøget di Copenhagen lebih daripada {n} kali."
+  },
+  "detail": "Kira-kira 0.7 batu jalan membeli-belah di Copenhagen."
+ },
+ "brooklyn_bridge_length": {
+  "exact": {
+   "you": "Anda menyeberangi Jambatan Brooklyn.",
+   "me": "Saya menyeberangi Jambatan Brooklyn."
+  },
+  "almost": {
+   "you": "Anda hampir menyeberangi Jambatan Brooklyn.",
+   "me": "Saya hampir menyeberangi Jambatan Brooklyn."
+  },
+  "multiple": {
+   "you": "Anda menyeberangi Jambatan Brooklyn {n} kali.",
+   "me": "Saya menyeberangi Jambatan Brooklyn {n} kali."
+  },
+  "almost_multiple": {
+   "you": "Anda hampir menyeberangi Jambatan Brooklyn {n} kali.",
+   "me": "Saya hampir menyeberangi Jambatan Brooklyn {n} kali."
+  },
+  "more": {
+   "you": "Anda menyeberangi Jambatan Brooklyn, malah lebih lagi.",
+   "me": "Saya menyeberangi Jambatan Brooklyn, malah lebih lagi."
+  },
+  "more_multiple": {
+   "you": "Anda menyeberangi Jambatan Brooklyn lebih daripada {n} kali.",
+   "me": "Saya menyeberangi Jambatan Brooklyn lebih daripada {n} kali."
+  },
+  "detail": "Kira-kira 6,020 kaki, walaupun sesetengah ukuran dari Centre Street lebih pendek sedikit."
+ },
+ "central_park_loop": {
+  "exact": {
+   "you": "Anda melengkapkan satu pusingan Central Park.",
+   "me": "Saya melengkapkan satu pusingan Central Park."
+  },
+  "almost": {
+   "you": "Anda hampir melengkapkan satu pusingan Central Park.",
+   "me": "Saya hampir melengkapkan satu pusingan Central Park."
+  },
+  "multiple": {
+   "you": "Anda melengkapkan satu pusingan Central Park {n} kali.",
+   "me": "Saya melengkapkan satu pusingan Central Park {n} kali."
+  },
+  "almost_multiple": {
+   "you": "Anda hampir melengkapkan satu pusingan Central Park {n} kali.",
+   "me": "Saya hampir melengkapkan satu pusingan Central Park {n} kali."
+  },
+  "more": {
+   "you": "Anda melengkapkan satu pusingan Central Park, malah lebih lagi.",
+   "me": "Saya melengkapkan satu pusingan Central Park, malah lebih lagi."
+  },
+  "more_multiple": {
+   "you": "Anda melengkapkan satu pusingan Central Park lebih daripada {n} kali.",
+   "me": "Saya melengkapkan satu pusingan Central Park lebih daripada {n} kali."
+  },
+  "detail": "Laluan pusingan terpanjang di jalan dalam taman, bukan sempadan luar taman."
+ },
+ "manhattan_lap": {
+  "exact": {
+   "you": "Anda mengelilingi Manhattan.",
+   "me": "Saya mengelilingi Manhattan."
+  },
+  "almost": {
+   "you": "Anda hampir mengelilingi Manhattan.",
+   "me": "Saya hampir mengelilingi Manhattan."
+  },
+  "multiple": {
+   "you": "Anda mengelilingi Manhattan {n} kali.",
+   "me": "Saya mengelilingi Manhattan {n} kali."
+  },
+  "almost_multiple": {
+   "you": "Anda hampir mengelilingi Manhattan {n} kali.",
+   "me": "Saya hampir mengelilingi Manhattan {n} kali."
+  },
+  "more": {
+   "you": "Anda mengelilingi Manhattan, malah lebih lagi.",
+   "me": "Saya mengelilingi Manhattan, malah lebih lagi."
+  },
+  "more_multiple": {
+   "you": "Anda mengelilingi Manhattan lebih daripada {n} kali.",
+   "me": "Saya mengelilingi Manhattan lebih daripada {n} kali."
+  },
+  "detail": "The Great Saunter, acara jalan kaki tahunan yang menyusuri pantai sedekat mungkin."
+ },
+ "torre_latino_height": {
+  "exact": {
+   "you": "Anda mendaki setinggi Torre Latinoamericana di Mexico City.",
+   "me": "Saya mendaki setinggi Torre Latinoamericana di Mexico City."
+  },
+  "almost": {
+   "you": "Anda hampir mendaki setinggi Torre Latinoamericana di Mexico City.",
+   "me": "Saya hampir mendaki setinggi Torre Latinoamericana di Mexico City."
+  },
+  "multiple": {
+   "you": "Anda mendaki setinggi Torre Latinoamericana di Mexico City {n} kali.",
+   "me": "Saya mendaki setinggi Torre Latinoamericana di Mexico City {n} kali."
+  },
+  "almost_multiple": {
+   "you": "Anda hampir mendaki setinggi Torre Latinoamericana di Mexico City {n} kali.",
+   "me": "Saya hampir mendaki setinggi Torre Latinoamericana di Mexico City {n} kali."
+  },
+  "more": {
+   "you": "Anda mendaki setinggi Torre Latinoamericana di Mexico City, malah lebih lagi.",
+   "me": "Saya mendaki setinggi Torre Latinoamericana di Mexico City, malah lebih lagi."
+  },
+  "more_multiple": {
+   "you": "Anda mendaki setinggi Torre Latinoamericana di Mexico City lebih daripada {n} kali.",
+   "me": "Saya mendaki setinggi Torre Latinoamericana di Mexico City lebih daripada {n} kali."
+  },
+  "about": {
+   "you": "Anda mendaki kira-kira setinggi Torre Latinoamericana di Mexico City.",
+   "me": "Saya mendaki kira-kira setinggi Torre Latinoamericana di Mexico City."
+  },
+  "detail": "597 kaki jika termasuk antena."
+ },
+ "berlin_tv_tower_height": {
+  "exact": {
+   "you": "Anda mendaki setinggi Menara TV Berlin.",
+   "me": "Saya mendaki setinggi Menara TV Berlin."
+  },
+  "almost": {
+   "you": "Anda hampir mendaki setinggi Menara TV Berlin.",
+   "me": "Saya hampir mendaki setinggi Menara TV Berlin."
+  },
+  "multiple": {
+   "you": "Anda mendaki setinggi Menara TV Berlin {n} kali.",
+   "me": "Saya mendaki setinggi Menara TV Berlin {n} kali."
+  },
+  "almost_multiple": {
+   "you": "Anda hampir mendaki setinggi Menara TV Berlin {n} kali.",
+   "me": "Saya hampir mendaki setinggi Menara TV Berlin {n} kali."
+  },
+  "more": {
+   "you": "Anda mendaki setinggi Menara TV Berlin, malah lebih lagi.",
+   "me": "Saya mendaki setinggi Menara TV Berlin, malah lebih lagi."
+  },
+  "more_multiple": {
+   "you": "Anda mendaki setinggi Menara TV Berlin lebih daripada {n} kali.",
+   "me": "Saya mendaki setinggi Menara TV Berlin lebih daripada {n} kali."
+  },
+  "about": {
+   "you": "Anda mendaki kira-kira setinggi Menara TV Berlin.",
+   "me": "Saya mendaki kira-kira setinggi Menara TV Berlin."
+  },
+  "detail": "Termasuk antena. Dek pemerhatian berada pada 666 kaki."
+ },
+ "burj_khalifa_height": {
+  "exact": {
+   "you": "Anda mendaki setinggi Burj Khalifa.",
+   "me": "Saya mendaki setinggi Burj Khalifa."
+  },
+  "almost": {
+   "you": "Anda hampir mendaki setinggi Burj Khalifa.",
+   "me": "Saya hampir mendaki setinggi Burj Khalifa."
+  },
+  "multiple": {
+   "you": "Anda mendaki setinggi Burj Khalifa {n} kali.",
+   "me": "Saya mendaki setinggi Burj Khalifa {n} kali."
+  },
+  "almost_multiple": {
+   "you": "Anda hampir mendaki setinggi Burj Khalifa {n} kali.",
+   "me": "Saya hampir mendaki setinggi Burj Khalifa {n} kali."
+  },
+  "more": {
+   "you": "Anda mendaki setinggi Burj Khalifa, malah lebih lagi.",
+   "me": "Saya mendaki setinggi Burj Khalifa, malah lebih lagi."
+  },
+  "more_multiple": {
+   "you": "Anda mendaki setinggi Burj Khalifa lebih daripada {n} kali.",
+   "me": "Saya mendaki setinggi Burj Khalifa lebih daripada {n} kali."
+  },
+  "about": {
+   "you": "Anda mendaki kira-kira setinggi Burj Khalifa.",
+   "me": "Saya mendaki kira-kira setinggi Burj Khalifa."
+  },
+  "detail": "Kira-kira 2,720 kaki hingga ke hujung paling atas."
+ },
+ "cheetah_day": {
+  "exact": {
+   "you": "Anda menempuh jarak sejauh cheetah dalam sehari.",
+   "me": "Saya menempuh jarak sejauh cheetah dalam sehari."
+  },
+  "almost": {
+   "you": "Anda hampir menyaingi seekor cheetah. Untuk seharian, bukan pecutan.",
+   "me": "Saya hampir menyaingi seekor cheetah. Untuk seharian, bukan pecutan."
+  },
+  "multiple": {
+   "you": "Anda menempuh {n} hari perjalanan cheetah.",
+   "me": "Saya menempuh {n} hari perjalanan cheetah."
+  },
+  "almost_multiple": {
+   "you": "Anda hampir menempuh {n} hari perjalanan cheetah.",
+   "me": "Saya hampir menempuh {n} hari perjalanan cheetah."
+  },
+  "more": {
+   "you": "Anda menempuh jarak sejauh cheetah dalam sehari, malah lebih lagi.",
+   "me": "Saya menempuh jarak sejauh cheetah dalam sehari, malah lebih lagi."
+  },
+  "more_multiple": {
+   "you": "Anda menempuh lebih daripada {n} hari perjalanan cheetah.",
+   "me": "Saya menempuh lebih daripada {n} hari perjalanan cheetah."
+  },
+  "detail": "Kurang sedikit daripada 6.8 batu dari mula hingga akhir dalam satu kajian di Kalahari. Laluan sebenar lebih panjang."
+ },
+ "giraffe_height": {
+  "exact": {
+   "you": "Anda mendaki setinggi seekor zirafah yang tinggi.",
+   "me": "Saya mendaki setinggi seekor zirafah yang tinggi."
+  },
+  "almost": {
+   "you": "Anda hampir mendaki setinggi seekor zirafah yang tinggi.",
+   "me": "Saya hampir mendaki setinggi seekor zirafah yang tinggi."
+  },
+  "multiple": {
+   "you": "Anda mendaki {n} ekor zirafah tinggi yang disusun menegak.",
+   "me": "Saya mendaki {n} ekor zirafah tinggi yang disusun menegak."
+  },
+  "almost_multiple": {
+   "you": "Anda hampir mendaki {n} ekor zirafah tinggi yang disusun menegak.",
+   "me": "Saya hampir mendaki {n} ekor zirafah tinggi yang disusun menegak."
+  },
+  "more": {
+   "you": "Anda mendaki setinggi seekor zirafah yang tinggi, malah lebih lagi.",
+   "me": "Saya mendaki setinggi seekor zirafah yang tinggi, malah lebih lagi."
+  },
+  "more_multiple": {
+   "you": "Anda mendaki lebih daripada {n} ekor zirafah tinggi yang disusun menegak.",
+   "me": "Saya mendaki lebih daripada {n} ekor zirafah tinggi yang disusun menegak."
+  },
+  "about": {
+   "you": "Anda mendaki kira-kira setinggi seekor zirafah yang tinggi.",
+   "me": "Saya mendaki kira-kira setinggi seekor zirafah yang tinggi."
+  },
+  "detail": "Seekor jantan besar, pada ukuran tertinggi."
+ },
+ "iss_one_second": {
+  "exact": {
+   "you": "Anda pergi sejauh stesen angkasa terbang dalam satu saat.",
+   "me": "Saya pergi sejauh stesen angkasa terbang dalam satu saat."
+  },
+  "almost": {
+   "you": "Anda hampir pergi sejauh stesen angkasa terbang dalam satu saat.",
+   "me": "Saya hampir pergi sejauh stesen angkasa terbang dalam satu saat."
+  },
+  "multiple": {
+   "you": "Itu kira-kira {n} saat di atas stesen angkasa.",
+   "me": "Itu kira-kira {n} saat di atas stesen angkasa."
+  },
+  "more": {
+   "you": "Anda pergi sejauh stesen angkasa terbang dalam satu saat, malah lebih lagi.",
+   "me": "Saya pergi sejauh stesen angkasa terbang dalam satu saat, malah lebih lagi."
+  },
+  "detail": "Kelajuan stesen berubah sedikit mengikut ketinggian."
+ },
+ "curiosity_total": {
+  "exact": {
+   "you": "Anda menempuh jarak yang dipandu rover Curiosity dalam 14 tahun di Marikh.",
+   "me": "Saya menempuh jarak yang dipandu rover Curiosity dalam 14 tahun di Marikh."
+  },
+  "almost": {
+   "you": "Anda hampir menempuh jarak yang dipandu rover Curiosity dalam 14 tahun di Marikh.",
+   "me": "Saya hampir menempuh jarak yang dipandu rover Curiosity dalam 14 tahun di Marikh."
+  },
+  "multiple": {
+   "you": "Anda menempuh 14 tahun perjalanan Curiosity di Marikh {n} kali.",
+   "me": "Saya menempuh 14 tahun perjalanan Curiosity di Marikh {n} kali."
+  },
+  "almost_multiple": {
+   "you": "Anda hampir menempuh 14 tahun perjalanan Curiosity di Marikh {n} kali.",
+   "me": "Saya hampir menempuh 14 tahun perjalanan Curiosity di Marikh {n} kali."
+  },
+  "more": {
+   "you": "Anda menempuh jarak yang dipandu rover Curiosity dalam 14 tahun di Marikh, malah lebih lagi.",
+   "me": "Saya menempuh jarak yang dipandu rover Curiosity dalam 14 tahun di Marikh, malah lebih lagi."
+  },
+  "more_multiple": {
+   "you": "Anda menempuh 14 tahun perjalanan Curiosity di Marikh lebih daripada {n} kali.",
+   "me": "Saya menempuh 14 tahun perjalanan Curiosity di Marikh lebih daripada {n} kali."
+  },
+  "detail": "Masih memandu. Jumlah setakat Disember 2026."
+ },
+ "half_marathon": {
+  "exact": {
+   "you": "Anda menempuh separuh maraton.",
+   "me": "Saya menempuh separuh maraton."
+  },
+  "almost": {
+   "you": "Anda hampir menempuh separuh maraton.",
+   "me": "Saya hampir menempuh separuh maraton."
+  },
+  "multiple": {
+   "you": "Anda menempuh {n} separuh maraton.",
+   "me": "Saya menempuh {n} separuh maraton."
+  },
+  "almost_multiple": {
+   "you": "Anda hampir menempuh {n} separuh maraton.",
+   "me": "Saya hampir menempuh {n} separuh maraton."
+  },
+  "more": {
+   "you": "Anda menempuh separuh maraton, malah lebih lagi.",
+   "me": "Saya menempuh separuh maraton, malah lebih lagi."
+  },
+  "more_multiple": {
+   "you": "Anda menempuh lebih daripada {n} separuh maraton.",
+   "me": "Saya menempuh lebih daripada {n} separuh maraton."
+  },
+  "detail": "Jaraknya, walau bagaimana pun anda membahagikannya."
+ },
+ "midfielder_match": {
+  "exact": {
+   "you": "Anda menempuh satu perlawanan penuh pemain tengah.",
+   "me": "Saya menempuh satu perlawanan penuh pemain tengah."
+  },
+  "almost": {
+   "you": "Anda hampir menempuh satu perlawanan penuh pemain tengah.",
+   "me": "Saya hampir menempuh satu perlawanan penuh pemain tengah."
+  },
+  "multiple": {
+   "you": "Anda menempuh {n} perlawanan sebagai pemain tengah.",
+   "me": "Saya menempuh {n} perlawanan sebagai pemain tengah."
+  },
+  "almost_multiple": {
+   "you": "Anda hampir menempuh {n} perlawanan sebagai pemain tengah.",
+   "me": "Saya hampir menempuh {n} perlawanan sebagai pemain tengah."
+  },
+  "more": {
+   "you": "Anda menempuh satu perlawanan penuh pemain tengah, malah lebih lagi.",
+   "me": "Saya menempuh satu perlawanan penuh pemain tengah, malah lebih lagi."
+  },
+  "more_multiple": {
+   "you": "Anda menempuh lebih daripada {n} perlawanan sebagai pemain tengah.",
+   "me": "Saya menempuh lebih daripada {n} perlawanan sebagai pemain tengah."
+  },
+  "detail": "Purata liga profesional. Pemain pertahanan tengah menempuh kira-kira 5.7 batu."
+ },
+ "a380_height": {
+  "exact": {
+   "you": "Anda mendaki setinggi jet penumpang terbesar, dari roda hingga hujung ekor.",
+   "me": "Saya mendaki setinggi jet penumpang terbesar, dari roda hingga hujung ekor."
+  },
+  "almost": {
+   "you": "Anda hampir mendaki setinggi jet penumpang terbesar, dari roda hingga hujung ekor.",
+   "me": "Saya hampir mendaki setinggi jet penumpang terbesar, dari roda hingga hujung ekor."
+  },
+  "multiple": {
+   "you": "Anda mendaki setinggi jet penumpang terbesar {n} kali.",
+   "me": "Saya mendaki setinggi jet penumpang terbesar {n} kali."
+  },
+  "almost_multiple": {
+   "you": "Anda hampir mendaki setinggi jet penumpang terbesar {n} kali.",
+   "me": "Saya hampir mendaki setinggi jet penumpang terbesar {n} kali."
+  },
+  "more": {
+   "you": "Anda mendaki setinggi jet penumpang terbesar, dari roda hingga hujung ekor, malah lebih lagi.",
+   "me": "Saya mendaki setinggi jet penumpang terbesar, dari roda hingga hujung ekor, malah lebih lagi."
+  },
+  "more_multiple": {
+   "you": "Anda mendaki setinggi jet penumpang terbesar lebih daripada {n} kali.",
+   "me": "Saya mendaki setinggi jet penumpang terbesar lebih daripada {n} kali."
+  },
+  "detail": "Dari tanah hingga puncak sirip ekor."
+ },
+ "dead_sea_climb": {
+  "exact": {
+   "you": "Anda mendaki cukup tinggi untuk naik dari Laut Mati ke aras laut.",
+   "me": "Saya mendaki cukup tinggi untuk naik dari Laut Mati ke aras laut."
+  },
+  "almost": {
+   "you": "Anda hampir mendaki cukup tinggi untuk naik dari Laut Mati ke aras laut.",
+   "me": "Saya hampir mendaki cukup tinggi untuk naik dari Laut Mati ke aras laut."
+  },
+  "multiple": {
+   "you": "Anda mendaki cukup tinggi untuk naik dari Laut Mati ke aras laut {n} kali.",
+   "me": "Saya mendaki cukup tinggi untuk naik dari Laut Mati ke aras laut {n} kali."
+  },
+  "almost_multiple": {
+   "you": "Anda hampir mendaki cukup tinggi untuk naik dari Laut Mati ke aras laut {n} kali.",
+   "me": "Saya hampir mendaki cukup tinggi untuk naik dari Laut Mati ke aras laut {n} kali."
+  },
+  "more": {
+   "you": "Anda mendaki cukup tinggi untuk naik dari Laut Mati ke aras laut, malah lebih lagi.",
+   "me": "Saya mendaki cukup tinggi untuk naik dari Laut Mati ke aras laut, malah lebih lagi."
+  },
+  "more_multiple": {
+   "you": "Anda mendaki cukup tinggi untuk naik dari Laut Mati ke aras laut lebih daripada {n} kali.",
+   "me": "Saya mendaki cukup tinggi untuk naik dari Laut Mati ke aras laut lebih daripada {n} kali."
+  },
+  "detail": "Dari pantai kembali ke aras laut, setakat 2025. Tasik itu masih menyusut."
+ },
+ "bosphorus_narrowest": {
+  "exact": {
+   "you": "Anda berenang cukup jauh untuk pergi dari Asia ke Eropah.",
+   "me": "Saya berenang cukup jauh untuk pergi dari Asia ke Eropah."
+  },
+  "almost": {
+   "you": "Anda hampir berenang cukup jauh untuk pergi dari Asia ke Eropah.",
+   "me": "Saya hampir berenang cukup jauh untuk pergi dari Asia ke Eropah."
+  },
+  "multiple": {
+   "you": "Anda berenang cukup jauh untuk menyeberangi Bosphorus {n} kali.",
+   "me": "Saya berenang cukup jauh untuk menyeberangi Bosphorus {n} kali."
+  },
+  "almost_multiple": {
+   "you": "Anda hampir berenang cukup jauh untuk menyeberangi Bosphorus {n} kali.",
+   "me": "Saya hampir berenang cukup jauh untuk menyeberangi Bosphorus {n} kali."
+  },
+  "more": {
+   "you": "Anda berenang cukup jauh untuk pergi dari Asia ke Eropah, malah lebih lagi.",
+   "me": "Saya berenang cukup jauh untuk pergi dari Asia ke Eropah, malah lebih lagi."
+  },
+  "more_multiple": {
+   "you": "Anda berenang cukup jauh untuk menyeberangi Bosphorus lebih daripada {n} kali.",
+   "me": "Saya berenang cukup jauh untuk menyeberangi Bosphorus lebih daripada {n} kali."
+  },
+  "detail": "Pada bahagian paling sempit. Laluan perkapalan yang sibuk."
+ },
+ "monaco_lap": {
+  "exact": {
+   "you": "Anda mengayuh sejauh satu pusingan litar Monaco.",
+   "me": "Saya mengayuh sejauh satu pusingan litar Monaco."
+  },
+  "almost": {
+   "you": "Anda hampir mengayuh sejauh satu pusingan litar Monaco.",
+   "me": "Saya hampir mengayuh sejauh satu pusingan litar Monaco."
+  },
+  "multiple": {
+   "you": "Anda mengayuh sejauh {n} pusingan litar Monaco.",
+   "me": "Saya mengayuh sejauh {n} pusingan litar Monaco."
+  },
+  "almost_multiple": {
+   "you": "Anda hampir mengayuh sejauh {n} pusingan litar Monaco.",
+   "me": "Saya hampir mengayuh sejauh {n} pusingan litar Monaco."
+  },
+  "more": {
+   "you": "Anda mengayuh sejauh satu pusingan litar Monaco, malah lebih lagi.",
+   "me": "Saya mengayuh sejauh satu pusingan litar Monaco, malah lebih lagi."
+  },
+  "more_multiple": {
+   "you": "Anda mengayuh sejauh lebih daripada {n} pusingan litar Monaco.",
+   "me": "Saya mengayuh sejauh lebih daripada {n} pusingan litar Monaco."
+  },
+  "detail": "Susun atur Grand Prix semasa, digunakan sejak 2015."
+ },
+ "wheel_basketball_court": {
+  "exact": {
+   "you": "Anda mengayuh kerusi roda sepanjang gelanggang bola keranjang.",
+   "me": "Saya mengayuh kerusi roda sepanjang gelanggang bola keranjang."
+  },
+  "almost": {
+   "you": "Anda hampir mengayuh kerusi roda sepanjang gelanggang bola keranjang.",
+   "me": "Saya hampir mengayuh kerusi roda sepanjang gelanggang bola keranjang."
+  },
+  "multiple": {
+   "you": "Anda mengayuh kerusi roda sepanjang {n} gelanggang bola keranjang.",
+   "me": "Saya mengayuh kerusi roda sepanjang {n} gelanggang bola keranjang."
+  },
+  "almost_multiple": {
+   "you": "Anda hampir mengayuh kerusi roda sepanjang {n} gelanggang bola keranjang.",
+   "me": "Saya hampir mengayuh kerusi roda sepanjang {n} gelanggang bola keranjang."
+  },
+  "more": {
+   "you": "Anda mengayuh kerusi roda sepanjang gelanggang bola keranjang, malah lebih lagi.",
+   "me": "Saya mengayuh kerusi roda sepanjang gelanggang bola keranjang, malah lebih lagi."
+  },
+  "more_multiple": {
+   "you": "Anda mengayuh kerusi roda sepanjang lebih daripada {n} gelanggang bola keranjang.",
+   "me": "Saya mengayuh kerusi roda sepanjang lebih daripada {n} gelanggang bola keranjang."
+  },
+  "detail": "Kira-kira 94 kaki. Gelanggang antarabangsa panjangnya 92 kaki."
+ },
+ "wheel_marathon": {
+  "exact": {
+   "you": "Anda menempuh satu maraton dengan kerusi roda.",
+   "me": "Saya menempuh satu maraton dengan kerusi roda."
+  },
+  "almost": {
+   "you": "Anda hampir menempuh satu maraton dengan kerusi roda.",
+   "me": "Saya hampir menempuh satu maraton dengan kerusi roda."
+  },
+  "multiple": {
+   "you": "Anda menempuh {n} maraton dengan kerusi roda.",
+   "me": "Saya menempuh {n} maraton dengan kerusi roda."
+  },
+  "almost_multiple": {
+   "you": "Anda hampir menempuh {n} maraton dengan kerusi roda.",
+   "me": "Saya hampir menempuh {n} maraton dengan kerusi roda."
+  },
+  "more": {
+   "you": "Anda menempuh satu maraton dengan kerusi roda, malah lebih lagi.",
+   "me": "Saya menempuh satu maraton dengan kerusi roda, malah lebih lagi."
+  },
+  "more_multiple": {
+   "you": "Anda menempuh lebih daripada {n} maraton dengan kerusi roda.",
+   "me": "Saya menempuh lebih daripada {n} maraton dengan kerusi roda."
+  },
+  "detail": "Jarak maraton, walau bagaimana pun anda membahagikannya."
+ },
+ "zoo_elephant_week": {
+  "exact": {
+   "you": "Anda menempuh jarak sejauh gajah zoo dalam seminggu.",
+   "me": "Saya menempuh jarak sejauh gajah zoo dalam seminggu."
+  },
+  "almost": {
+   "you": "Anda hampir menempuh jarak sejauh gajah zoo dalam seminggu.",
+   "me": "Saya hampir menempuh jarak sejauh gajah zoo dalam seminggu."
+  },
+  "more": {
+   "you": "Anda menempuh jarak sejauh gajah zoo dalam seminggu, malah lebih lagi.",
+   "me": "Saya menempuh jarak sejauh gajah zoo dalam seminggu, malah lebih lagi."
+  },
+  "detail": "Tujuh hari seekor gajah zoo pada 3.3 batu sehari."
+ },
+ "jp_penguin_walk": {
+  "exact": {
+   "you": "Anda menempuh satu laluan perarakan penguin Zoo Asahiyama.",
+   "me": "Saya menempuh satu laluan perarakan penguin Zoo Asahiyama."
+  },
+  "almost": {
+   "you": "Anda hampir menempuh satu laluan perarakan penguin Zoo Asahiyama.",
+   "me": "Saya hampir menempuh satu laluan perarakan penguin Zoo Asahiyama."
+  },
+  "multiple": {
+   "you": "Anda menempuh sepanjang {n} laluan perarakan penguin Zoo Asahiyama.",
+   "me": "Saya menempuh sepanjang {n} laluan perarakan penguin Zoo Asahiyama."
+  },
+  "almost_multiple": {
+   "you": "Anda hampir menempuh sepanjang {n} laluan perarakan penguin Zoo Asahiyama.",
+   "me": "Saya hampir menempuh sepanjang {n} laluan perarakan penguin Zoo Asahiyama."
+  },
+  "more": {
+   "you": "Anda menempuh satu laluan perarakan penguin Zoo Asahiyama, malah lebih lagi.",
+   "me": "Saya menempuh satu laluan perarakan penguin Zoo Asahiyama, malah lebih lagi."
+  },
+  "more_multiple": {
+   "you": "Anda menempuh sepanjang lebih daripada {n} laluan perarakan penguin Zoo Asahiyama.",
+   "me": "Saya menempuh sepanjang lebih daripada {n} laluan perarakan penguin Zoo Asahiyama."
+  },
+  "detail": "Tiada siapa yang tergesa-gesa."
+ },
+ "goheung_gimbap": {
+  "exact": {
+   "you": "Anda menempuh sepanjang gimbap yang digulung oleh 1,535 orang.",
+   "me": "Saya menempuh sepanjang gimbap yang digulung oleh 1,535 orang."
+  },
+  "almost": {
+   "you": "Anda hampir menempuh sepanjang gimbap yang digulung oleh 1,535 orang.",
+   "me": "Saya hampir menempuh sepanjang gimbap yang digulung oleh 1,535 orang."
+  },
+  "multiple": {
+   "you": "Anda menempuh sepanjang {n} gimbap, setiap satunya digulung oleh 1,535 orang.",
+   "me": "Saya menempuh sepanjang {n} gimbap, setiap satunya digulung oleh 1,535 orang."
+  },
+  "almost_multiple": {
+   "you": "Anda hampir menempuh sepanjang {n} gimbap, setiap satunya digulung oleh 1,535 orang.",
+   "me": "Saya hampir menempuh sepanjang {n} gimbap, setiap satunya digulung oleh 1,535 orang."
+  },
+  "more": {
+   "you": "Anda menempuh sepanjang gimbap yang digulung oleh 1,535 orang, malah lebih lagi.",
+   "me": "Saya menempuh sepanjang gimbap yang digulung oleh 1,535 orang, malah lebih lagi."
+  },
+  "more_multiple": {
+   "you": "Anda menempuh sepanjang lebih daripada {n} gimbap, setiap satunya digulung oleh 1,535 orang.",
+   "me": "Saya menempuh sepanjang lebih daripada {n} gimbap, setiap satunya digulung oleh 1,535 orang."
+  },
+  "detail": "Ia benar-benar wujud: sepanjang 4,409 kaki, dibuat di Goheung, Korea, pada 2015, dengan 21,000 helai rumpai laut."
+ },
+ "maokong_gondola": {
+  "exact": {
+   "you": "Anda menempuh sepanjang Gondola Maokong.",
+   "me": "Saya menempuh sepanjang Gondola Maokong."
+  },
+  "almost": {
+   "you": "Anda hampir menempuh sepanjang Gondola Maokong.",
+   "me": "Saya hampir menempuh sepanjang Gondola Maokong."
+  },
+  "multiple": {
+   "you": "Anda menempuh sepanjang Gondola Maokong {n} kali.",
+   "me": "Saya menempuh sepanjang Gondola Maokong {n} kali."
+  },
+  "almost_multiple": {
+   "you": "Anda hampir menempuh sepanjang Gondola Maokong {n} kali.",
+   "me": "Saya hampir menempuh sepanjang Gondola Maokong {n} kali."
+  },
+  "more": {
+   "you": "Anda menempuh sepanjang Gondola Maokong, malah lebih lagi.",
+   "me": "Saya menempuh sepanjang Gondola Maokong, malah lebih lagi."
+  },
+  "more_multiple": {
+   "you": "Anda menempuh sepanjang Gondola Maokong lebih daripada {n} kali.",
+   "me": "Saya menempuh sepanjang Gondola Maokong lebih daripada {n} kali."
+  },
+  "detail": "Ia bergerak dari zoo ke kedai teh. Arah yang munasabah."
+ },
+ "wuppertal_schwebebahn": {
+  "exact": {
+   "you": "Anda menempuh seluruh laluan kereta api gantung Wuppertal.",
+   "me": "Saya menempuh seluruh laluan kereta api gantung Wuppertal."
+  },
+  "almost": {
+   "you": "Anda hampir menempuh seluruh laluan kereta api gantung Wuppertal.",
+   "me": "Saya hampir menempuh seluruh laluan kereta api gantung Wuppertal."
+  },
+  "multiple": {
+   "you": "Anda menempuh sepanjang kereta api gantung Wuppertal {n} kali.",
+   "me": "Saya menempuh sepanjang kereta api gantung Wuppertal {n} kali."
+  },
+  "almost_multiple": {
+   "you": "Anda hampir menempuh sepanjang kereta api gantung Wuppertal {n} kali.",
+   "me": "Saya hampir menempuh sepanjang kereta api gantung Wuppertal {n} kali."
+  },
+  "more": {
+   "you": "Anda menempuh seluruh laluan kereta api gantung Wuppertal, malah lebih lagi.",
+   "me": "Saya menempuh seluruh laluan kereta api gantung Wuppertal, malah lebih lagi."
+  },
+  "more_multiple": {
+   "you": "Anda menempuh sepanjang kereta api gantung Wuppertal lebih daripada {n} kali.",
+   "me": "Saya menempuh sepanjang kereta api gantung Wuppertal lebih daripada {n} kali."
+  },
+  "detail": "Tren tergantung di atas sungai hampir sepanjang jalan. Anda lebih kering daripada bunyinya."
+ },
+ "vaalserberg_height": {
+  "exact": {
+   "you": "Anda mendaki setinggi Vaalserberg, puncak tanah besar Belanda.",
+   "me": "Saya mendaki setinggi Vaalserberg, puncak tanah besar Belanda."
+  },
+  "almost": {
+   "you": "Anda hampir mendaki setinggi Vaalserberg, puncak tanah besar Belanda.",
+   "me": "Saya hampir mendaki setinggi Vaalserberg, puncak tanah besar Belanda."
+  },
+  "multiple": {
+   "you": "Anda mendaki setinggi Vaalserberg {n} kali.",
+   "me": "Saya mendaki setinggi Vaalserberg {n} kali."
+  },
+  "almost_multiple": {
+   "you": "Anda hampir mendaki setinggi Vaalserberg {n} kali.",
+   "me": "Saya hampir mendaki setinggi Vaalserberg {n} kali."
+  },
+  "more": {
+   "you": "Anda mendaki setinggi Vaalserberg, puncak tanah besar Belanda, malah lebih lagi.",
+   "me": "Saya mendaki setinggi Vaalserberg, puncak tanah besar Belanda, malah lebih lagi."
+  },
+  "more_multiple": {
+   "you": "Anda mendaki setinggi Vaalserberg lebih daripada {n} kali.",
+   "me": "Saya mendaki setinggi Vaalserberg lebih daripada {n} kali."
+  },
+  "about": {
+   "you": "Anda mendaki kira-kira setinggi Vaalserberg, puncak tanah besar Belanda.",
+   "me": "Saya mendaki kira-kira setinggi Vaalserberg, puncak tanah besar Belanda."
+  },
+  "detail": "1,058 kaki. Orang Belanda memanggilnya gunung, dan tiada siapa sampai hati membantah."
+ },
+ "avesta_dala_horse": {
+  "exact": {
+   "you": "Anda mendaki setinggi kuda Dala terbesar di dunia.",
+   "me": "Saya mendaki setinggi kuda Dala terbesar di dunia."
+  },
+  "almost": {
+   "you": "Anda hampir mendaki setinggi kuda Dala terbesar di dunia.",
+   "me": "Saya hampir mendaki setinggi kuda Dala terbesar di dunia."
+  },
+  "multiple": {
+   "you": "Anda mendaki setinggi {n} ekor kuda Dala gergasi yang disusun menegak.",
+   "me": "Saya mendaki setinggi {n} ekor kuda Dala gergasi yang disusun menegak."
+  },
+  "almost_multiple": {
+   "you": "Anda hampir mendaki setinggi {n} ekor kuda Dala gergasi yang disusun menegak.",
+   "me": "Saya hampir mendaki setinggi {n} ekor kuda Dala gergasi yang disusun menegak."
+  },
+  "more": {
+   "you": "Anda mendaki setinggi kuda Dala terbesar di dunia, malah lebih lagi.",
+   "me": "Saya mendaki setinggi kuda Dala terbesar di dunia, malah lebih lagi."
+  },
+  "more_multiple": {
+   "you": "Anda mendaki setinggi lebih daripada {n} ekor kuda Dala gergasi yang disusun menegak.",
+   "me": "Saya mendaki setinggi lebih daripada {n} ekor kuda Dala gergasi yang disusun menegak."
+  },
+  "about": {
+   "you": "Anda mendaki kira-kira setinggi kuda Dala terbesar di dunia.",
+   "me": "Saya mendaki kira-kira setinggi kuda Dala terbesar di dunia."
+  },
+  "detail": "Tinggi 43 kaki dan kira-kira 74 tan, kebanyakannya konkrit. Bukan yang dijual di lapangan terbang."
+ },
+ "vikersund_hill_record": {
+  "exact": {
+   "you": "Anda pergi sejauh lompatan ski terpanjang di Vikersund.",
+   "me": "Saya pergi sejauh lompatan ski terpanjang di Vikersund."
+  },
+  "almost": {
+   "you": "Anda pergi hampir sejauh lompatan ski terpanjang di Vikersund.",
+   "me": "Saya pergi hampir sejauh lompatan ski terpanjang di Vikersund."
+  },
+  "multiple": {
+   "you": "Anda menempuh lompatan ski terpanjang di Vikersund {n} kali.",
+   "me": "Saya menempuh lompatan ski terpanjang di Vikersund {n} kali."
+  },
+  "almost_multiple": {
+   "you": "Anda hampir menempuh lompatan ski terpanjang di Vikersund {n} kali.",
+   "me": "Saya hampir menempuh lompatan ski terpanjang di Vikersund {n} kali."
+  },
+  "more": {
+   "you": "Anda pergi sejauh lompatan ski terpanjang di Vikersund, malah lebih lagi.",
+   "me": "Saya pergi sejauh lompatan ski terpanjang di Vikersund, malah lebih lagi."
+  },
+  "more_multiple": {
+   "you": "Anda menempuh lompatan ski terpanjang di Vikersund lebih daripada {n} kali.",
+   "me": "Saya menempuh lompatan ski terpanjang di Vikersund lebih daripada {n} kali."
+  },
+  "detail": "832 kaki, kesemuanya di udara. Anda kekal berpijak di bumi."
+ },
+ "rundetaarn_spiral_ramp": {
+  "exact": {
+   "you": "Anda menempuh sepanjang tanjakan lingkar di Menara Bulat Copenhagen.",
+   "me": "Saya menempuh sepanjang tanjakan lingkar di Menara Bulat Copenhagen."
+  },
+  "almost": {
+   "you": "Anda hampir menempuh sepanjang tanjakan lingkar di Menara Bulat Copenhagen.",
+   "me": "Saya hampir menempuh sepanjang tanjakan lingkar di Menara Bulat Copenhagen."
+  },
+  "multiple": {
+   "you": "Anda menempuh sepanjang tanjakan lingkar di Menara Bulat Copenhagen {n} kali.",
+   "me": "Saya menempuh sepanjang tanjakan lingkar di Menara Bulat Copenhagen {n} kali."
+  },
+  "almost_multiple": {
+   "you": "Anda hampir menempuh sepanjang tanjakan lingkar di Menara Bulat Copenhagen {n} kali.",
+   "me": "Saya hampir menempuh sepanjang tanjakan lingkar di Menara Bulat Copenhagen {n} kali."
+  },
+  "more": {
+   "you": "Anda menempuh sepanjang tanjakan lingkar di Menara Bulat Copenhagen, malah lebih lagi.",
+   "me": "Saya menempuh sepanjang tanjakan lingkar di Menara Bulat Copenhagen, malah lebih lagi."
+  },
+  "more_multiple": {
+   "you": "Anda menempuh sepanjang tanjakan lingkar di Menara Bulat Copenhagen lebih daripada {n} kali.",
+   "me": "Saya menempuh sepanjang tanjakan lingkar di Menara Bulat Copenhagen lebih daripada {n} kali."
+  },
+  "detail": "Lebih tujuh pusingan untuk naik menara setinggi 115 kaki. Mereka tidak tergesa-gesa."
+ },
+ "wife_carrying_track": {
+  "exact": {
+   "you": "Anda menempuh sepanjang trek kejohanan dunia mendukung isteri.",
+   "me": "Saya menempuh sepanjang trek kejohanan dunia mendukung isteri."
+  },
+  "almost": {
+   "you": "Anda hampir menempuh sepanjang trek kejohanan dunia mendukung isteri.",
+   "me": "Saya hampir menempuh sepanjang trek kejohanan dunia mendukung isteri."
+  },
+  "multiple": {
+   "you": "Anda menempuh sepanjang trek kejohanan dunia mendukung isteri {n} kali.",
+   "me": "Saya menempuh sepanjang trek kejohanan dunia mendukung isteri {n} kali."
+  },
+  "almost_multiple": {
+   "you": "Anda hampir menempuh sepanjang trek kejohanan dunia mendukung isteri {n} kali.",
+   "me": "Saya hampir menempuh sepanjang trek kejohanan dunia mendukung isteri {n} kali."
+  },
+  "more": {
+   "you": "Anda menempuh sepanjang trek kejohanan dunia mendukung isteri, malah lebih lagi.",
+   "me": "Saya menempuh sepanjang trek kejohanan dunia mendukung isteri, malah lebih lagi."
+  },
+  "more_multiple": {
+   "you": "Anda menempuh sepanjang trek kejohanan dunia mendukung isteri lebih daripada {n} kali.",
+   "me": "Saya menempuh sepanjang trek kejohanan dunia mendukung isteri lebih daripada {n} kali."
+  },
+  "detail": "832 kaki dan sebuah kolam sedalam kira-kira 3 kaki, sambil membawa penumpang. Bagi anda, kedua-duanya pilihan."
+ },
+ "montmartre_funicular_climb": {
+  "exact": {
+   "you": "Anda mendaki setinggi funikular Montmartre.",
+   "me": "Saya mendaki setinggi funikular Montmartre."
+  },
+  "almost": {
+   "you": "Anda hampir mendaki setinggi funikular Montmartre.",
+   "me": "Saya hampir mendaki setinggi funikular Montmartre."
+  },
+  "multiple": {
+   "you": "Anda mendaki setinggi funikular Montmartre {n} kali.",
+   "me": "Saya mendaki setinggi funikular Montmartre {n} kali."
+  },
+  "almost_multiple": {
+   "you": "Anda hampir mendaki setinggi funikular Montmartre {n} kali.",
+   "me": "Saya hampir mendaki setinggi funikular Montmartre {n} kali."
+  },
+  "more": {
+   "you": "Anda mendaki setinggi funikular Montmartre, malah lebih lagi.",
+   "me": "Saya mendaki setinggi funikular Montmartre, malah lebih lagi."
+  },
+  "more_multiple": {
+   "you": "Anda mendaki setinggi funikular Montmartre lebih daripada {n} kali.",
+   "me": "Saya mendaki setinggi funikular Montmartre lebih daripada {n} kali."
+  },
+  "detail": "Funikular itu melakukannya kurang 90 saat, tetapi ia ada kabel."
+ },
+ "charlevoix_metro_depth": {
+  "exact": {
+   "you": "Anda mendaki cukup tinggi untuk keluar dari stesen metro paling dalam di Montréal.",
+   "me": "Saya mendaki cukup tinggi untuk keluar dari stesen metro paling dalam di Montréal."
+  },
+  "almost": {
+   "you": "Anda hampir mendaki cukup tinggi untuk keluar dari stesen metro paling dalam di Montréal.",
+   "me": "Saya hampir mendaki cukup tinggi untuk keluar dari stesen metro paling dalam di Montréal."
+  },
+  "multiple": {
+   "you": "Anda mendaki cukup tinggi untuk keluar dari stesen metro paling dalam di Montréal {n} kali.",
+   "me": "Saya mendaki cukup tinggi untuk keluar dari stesen metro paling dalam di Montréal {n} kali."
+  },
+  "almost_multiple": {
+   "you": "Anda hampir mendaki cukup tinggi untuk keluar dari stesen metro paling dalam di Montréal {n} kali.",
+   "me": "Saya hampir mendaki cukup tinggi untuk keluar dari stesen metro paling dalam di Montréal {n} kali."
+  },
+  "more": {
+   "you": "Anda mendaki cukup tinggi untuk keluar dari stesen metro paling dalam di Montréal, malah lebih lagi.",
+   "me": "Saya mendaki cukup tinggi untuk keluar dari stesen metro paling dalam di Montréal, malah lebih lagi."
+  },
+  "more_multiple": {
+   "you": "Anda mendaki cukup tinggi untuk keluar dari stesen metro paling dalam di Montréal lebih daripada {n} kali.",
+   "me": "Saya mendaki cukup tinggi untuk keluar dari stesen metro paling dalam di Montréal lebih daripada {n} kali."
+  },
+  "detail": "Platformnya bertindih satu di atas yang lain, jadi anda boleh terlepas dua tren sekali gus."
+ },
+ "santa_clara_island_swim": {
+  "exact": {
+   "you": "Anda berenang cukup jauh untuk sampai ke pulau kecil San Sebastián.",
+   "me": "Saya berenang cukup jauh untuk sampai ke pulau kecil San Sebastián."
+  },
+  "almost": {
+   "you": "Anda hampir berenang cukup jauh untuk sampai ke pulau kecil San Sebastián.",
+   "me": "Saya hampir berenang cukup jauh untuk sampai ke pulau kecil San Sebastián."
+  },
+  "multiple": {
+   "you": "Anda berenang sejauh jarak ke pulau kecil San Sebastián {n} kali.",
+   "me": "Saya berenang sejauh jarak ke pulau kecil San Sebastián {n} kali."
+  },
+  "almost_multiple": {
+   "you": "Anda hampir berenang sejauh jarak ke pulau kecil San Sebastián {n} kali.",
+   "me": "Saya hampir berenang sejauh jarak ke pulau kecil San Sebastián {n} kali."
+  },
+  "more": {
+   "you": "Anda berenang cukup jauh untuk sampai ke pulau kecil San Sebastián, malah lebih lagi.",
+   "me": "Saya berenang cukup jauh untuk sampai ke pulau kecil San Sebastián, malah lebih lagi."
+  },
+  "more_multiple": {
+   "you": "Anda berenang sejauh jarak ke pulau kecil San Sebastián lebih daripada {n} kali.",
+   "me": "Saya berenang sejauh jarak ke pulau kecil San Sebastián lebih daripada {n} kali."
+  },
+  "detail": "Pantai pulau itu kurang 100 kaki panjang, jadi simpankan tempat untuk seseorang."
+ },
+ "mexico_giant_torta": {
+  "exact": {
+   "you": "Anda menempuh sepanjang sandwic gergasi Mexico City.",
+   "me": "Saya menempuh sepanjang sandwic gergasi Mexico City."
+  },
+  "almost": {
+   "you": "Anda hampir menempuh sepanjang sandwic gergasi Mexico City.",
+   "me": "Saya hampir menempuh sepanjang sandwic gergasi Mexico City."
+  },
+  "multiple": {
+   "you": "Anda menempuh sepanjang sandwic gergasi Mexico City {n} kali.",
+   "me": "Saya menempuh sepanjang sandwic gergasi Mexico City {n} kali."
+  },
+  "almost_multiple": {
+   "you": "Anda hampir menempuh sepanjang sandwic gergasi Mexico City {n} kali.",
+   "me": "Saya hampir menempuh sepanjang sandwic gergasi Mexico City {n} kali."
+  },
+  "more": {
+   "you": "Anda menempuh sepanjang sandwic gergasi Mexico City, malah lebih lagi.",
+   "me": "Saya menempuh sepanjang sandwic gergasi Mexico City, malah lebih lagi."
+  },
+  "more_multiple": {
+   "you": "Anda menempuh sepanjang sandwic gergasi Mexico City lebih daripada {n} kali.",
+   "me": "Saya menempuh sepanjang sandwic gergasi Mexico City lebih daripada {n} kali."
+  },
+  "detail": "328 kaki dan kira-kira 1.7 tan, dibuat pada 2026. Napkin mungkin terlibat."
+ },
+ "sapucai_parade_length": {
+  "exact": {
+   "you": "Anda menempuh seluruh lebuh perarakan samba Rio.",
+   "me": "Saya menempuh seluruh lebuh perarakan samba Rio."
+  },
+  "almost": {
+   "you": "Anda hampir menempuh seluruh lebuh perarakan samba Rio.",
+   "me": "Saya hampir menempuh seluruh lebuh perarakan samba Rio."
+  },
+  "multiple": {
+   "you": "Anda menempuh seluruh lebuh perarakan samba Rio {n} kali.",
+   "me": "Saya menempuh seluruh lebuh perarakan samba Rio {n} kali."
+  },
+  "almost_multiple": {
+   "you": "Anda hampir menempuh seluruh lebuh perarakan samba Rio {n} kali.",
+   "me": "Saya hampir menempuh seluruh lebuh perarakan samba Rio {n} kali."
+  },
+  "more": {
+   "you": "Anda menempuh seluruh lebuh perarakan samba Rio, malah lebih lagi.",
+   "me": "Saya menempuh seluruh lebuh perarakan samba Rio, malah lebih lagi."
+  },
+  "more_multiple": {
+   "you": "Anda menempuh seluruh lebuh perarakan samba Rio lebih daripada {n} kali.",
+   "me": "Saya menempuh seluruh lebuh perarakan samba Rio lebih daripada {n} kali."
+  },
+  "detail": "Kira-kira 2,300 kaki lebuh. Bulu hiasan tidak wajib."
+ },
+ "nazare_record_wave": {
+  "exact": {
+   "you": "Anda mendaki setinggi ombak rekod yang diluncur di Nazaré.",
+   "me": "Saya mendaki setinggi ombak rekod yang diluncur di Nazaré."
+  },
+  "almost": {
+   "you": "Anda hampir mendaki setinggi ombak rekod yang diluncur di Nazaré.",
+   "me": "Saya hampir mendaki setinggi ombak rekod yang diluncur di Nazaré."
+  },
+  "multiple": {
+   "you": "Anda mendaki setinggi ombak rekod yang diluncur di Nazaré {n} kali.",
+   "me": "Saya mendaki setinggi ombak rekod yang diluncur di Nazaré {n} kali."
+  },
+  "almost_multiple": {
+   "you": "Anda hampir mendaki setinggi ombak rekod yang diluncur di Nazaré {n} kali.",
+   "me": "Saya hampir mendaki setinggi ombak rekod yang diluncur di Nazaré {n} kali."
+  },
+  "more": {
+   "you": "Anda mendaki setinggi ombak rekod yang diluncur di Nazaré, malah lebih lagi.",
+   "me": "Saya mendaki setinggi ombak rekod yang diluncur di Nazaré, malah lebih lagi."
+  },
+  "more_multiple": {
+   "you": "Anda mendaki setinggi ombak rekod yang diluncur di Nazaré lebih daripada {n} kali.",
+   "me": "Saya mendaki setinggi ombak rekod yang diluncur di Nazaré lebih daripada {n} kali."
+  },
+  "about": {
+   "you": "Anda mendaki kira-kira setinggi ombak rekod yang diluncur di Nazaré.",
+   "me": "Saya mendaki kira-kira setinggi ombak rekod yang diluncur di Nazaré."
+  },
+  "detail": "Rekod rasmi ialah 86 kaki, dicipta pada 2020. Tangga tidak bergerak, itu membantu."
+ },
+ "snail_race_course": {
+  "multiple": {
+   "you": "Anda menempuh laluan Kejohanan Lumba Siput Dunia kira-kira {n} kali.",
+   "me": "Saya menempuh laluan Kejohanan Lumba Siput Dunia kira-kira {n} kali."
+  },
+  "detail": "Panjangnya 13 inci. Rekodnya dua minit. Anda tidak perlukan daun salad pun."
+ },
+ "busselton_jetty_length": {
+  "exact": {
+   "you": "Anda menempuh sepanjang Jeti Busselton.",
+   "me": "Saya menempuh sepanjang Jeti Busselton."
+  },
+  "almost": {
+   "you": "Anda hampir menempuh sepanjang Jeti Busselton.",
+   "me": "Saya hampir menempuh sepanjang Jeti Busselton."
+  },
+  "multiple": {
+   "you": "Anda menempuh sepanjang Jeti Busselton {n} kali.",
+   "me": "Saya menempuh sepanjang Jeti Busselton {n} kali."
+  },
+  "almost_multiple": {
+   "you": "Anda hampir menempuh sepanjang Jeti Busselton {n} kali.",
+   "me": "Saya hampir menempuh sepanjang Jeti Busselton {n} kali."
+  },
+  "more": {
+   "you": "Anda menempuh sepanjang Jeti Busselton, malah lebih lagi.",
+   "me": "Saya menempuh sepanjang Jeti Busselton, malah lebih lagi."
+  },
+  "more_multiple": {
+   "you": "Anda menempuh sepanjang Jeti Busselton lebih daripada {n} kali.",
+   "me": "Saya menempuh sepanjang Jeti Busselton lebih daripada {n} kali."
+  },
+  "detail": "Teluk itu terlalu cetek untuk kapal, jadi mereka terus memanjangkan jeti selama kira-kira seabad."
+ },
+ "ice_resurfacer_trip": {
+  "exact": {
+   "you": "Anda menempuh jarak sejauh mesin pelicin ais dalam satu pusingan.",
+   "me": "Saya menempuh jarak sejauh mesin pelicin ais dalam satu pusingan."
+  },
+  "almost": {
+   "you": "Anda hampir menempuh jarak sejauh mesin pelicin ais dalam satu pusingan.",
+   "me": "Saya hampir menempuh jarak sejauh mesin pelicin ais dalam satu pusingan."
+  },
+  "multiple": {
+   "you": "Anda menempuh jarak sejauh mesin pelicin ais dalam {n} pusingan.",
+   "me": "Saya menempuh jarak sejauh mesin pelicin ais dalam {n} pusingan."
+  },
+  "almost_multiple": {
+   "you": "Anda hampir menempuh jarak sejauh mesin pelicin ais dalam {n} pusingan.",
+   "me": "Saya hampir menempuh jarak sejauh mesin pelicin ais dalam {n} pusingan."
+  },
+  "more": {
+   "you": "Anda menempuh jarak sejauh mesin pelicin ais dalam satu pusingan, malah lebih lagi.",
+   "me": "Saya menempuh jarak sejauh mesin pelicin ais dalam satu pusingan, malah lebih lagi."
+  },
+  "more_multiple": {
+   "you": "Anda menempuh jarak sejauh mesin pelicin ais dalam lebih daripada {n} pusingan.",
+   "me": "Saya menempuh jarak sejauh mesin pelicin ais dalam lebih daripada {n} pusingan."
+  },
+  "detail": "Ia bergerak kira-kira tiga suku batu setiap kali, dan entah bagaimana semua orang menonton."
+ },
+ "weather_balloon_peak": {
+  "exact": {
+   "you": "Tegak ke atas, anda berada di tempat belon cuaca biasanya pecah.",
+   "me": "Tegak ke atas, saya berada di tempat belon cuaca biasanya pecah."
+  },
+  "almost": {
+   "you": "Tegak ke atas, anda hampir berada di tempat belon cuaca biasanya pecah.",
+   "me": "Tegak ke atas, saya hampir berada di tempat belon cuaca biasanya pecah."
+  },
+  "detail": "Ketika itu belon sudah selebar panjang sebuah bas kecil. Anda bergerak ke sisi, itu bijak."
+ },
+ "noctilucent_clouds": {
+  "exact": {
+   "you": "Tegak ke atas, anda setinggi awan tertinggi di Bumi.",
+   "me": "Tegak ke atas, saya setinggi awan tertinggi di Bumi."
+  },
+  "almost": {
+   "you": "Tegak ke atas, anda hampir setinggi awan tertinggi di Bumi.",
+   "me": "Tegak ke atas, saya hampir setinggi awan tertinggi di Bumi."
+  },
+  "detail": "Muncul selepas matahari terbenam dan kebanyakannya pada musim panas, macam sesetengah saudara-mara."
+ },
+ "sunlight_zone_depth": {
+  "exact": {
+   "you": "Tegak ke bawah, anda berada di dasar zon laut yang disinari matahari.",
+   "me": "Tegak ke bawah, saya berada di dasar zon laut yang disinari matahari."
+  },
+  "almost": {
+   "you": "Tegak ke bawah, anda hampir berada di dasar zon laut yang disinari matahari.",
+   "me": "Tegak ke bawah, saya hampir berada di dasar zon laut yang disinari matahari."
+  },
+  "multiple": {
+   "you": "Tegak ke bawah, itu {n} kali ganda kedalaman seluruh zon laut yang disinari matahari.",
+   "me": "Tegak ke bawah, itu {n} kali ganda kedalaman seluruh zon laut yang disinari matahari."
+  },
+  "almost_multiple": {
+   "you": "Tegak ke bawah, itu hampir {n} kali ganda kedalaman seluruh zon laut yang disinari matahari.",
+   "me": "Tegak ke bawah, itu hampir {n} kali ganda kedalaman seluruh zon laut yang disinari matahari."
+  },
+  "more": {
+   "you": "Tegak ke bawah, anda di bawah zon laut yang disinari matahari.",
+   "me": "Tegak ke bawah, saya di bawah zon laut yang disinari matahari."
+  },
+  "more_multiple": {
+   "you": "Tegak ke bawah, itu lebih daripada {n} kali ganda kedalaman seluruh zon laut yang disinari matahari.",
+   "me": "Tegak ke bawah, itu lebih daripada {n} kali ganda kedalaman seluruh zon laut yang disinari matahari."
+  },
+  "detail": "Di bawah 660 kaki terlalu malap untuk tumbuhan. Bawa buku dan lampu suluh."
+ },
+ "deepest_borehole": {
+  "exact": {
+   "you": "Tegak ke bawah, anda berada di dasar lubang paling dalam yang pernah digerudi.",
+   "me": "Tegak ke bawah, saya berada di dasar lubang paling dalam yang pernah digerudi."
+  },
+  "almost": {
+   "you": "Tegak ke bawah, anda hampir berada di dasar lubang paling dalam yang pernah digerudi.",
+   "me": "Tegak ke bawah, saya hampir berada di dasar lubang paling dalam yang pernah digerudi."
+  },
+  "multiple": {
+   "you": "Tegak ke bawah, itu {n} kali ganda kedalaman lubang paling dalam yang pernah digerudi.",
+   "me": "Tegak ke bawah, itu {n} kali ganda kedalaman lubang paling dalam yang pernah digerudi."
+  },
+  "almost_multiple": {
+   "you": "Tegak ke bawah, itu hampir {n} kali ganda kedalaman lubang paling dalam yang pernah digerudi.",
+   "me": "Tegak ke bawah, itu hampir {n} kali ganda kedalaman lubang paling dalam yang pernah digerudi."
+  },
+  "more": {
+   "you": "Tegak ke bawah, anda lebih dalam daripada lubang paling dalam yang pernah digerudi.",
+   "me": "Tegak ke bawah, saya lebih dalam daripada lubang paling dalam yang pernah digerudi."
+  },
+  "more_multiple": {
+   "you": "Tegak ke bawah, itu lebih daripada {n} kali ganda kedalaman lubang paling dalam yang pernah digerudi.",
+   "me": "Tegak ke bawah, itu lebih daripada {n} kali ganda kedalaman lubang paling dalam yang pernah digerudi."
+  },
+  "detail": "Penggerudian bermula pada 1970 dan sampai ke situ pada 1989. Anda lebih pantas."
+ },
+ "dna_in_one_cell": {
+  "multiple": {
+   "you": "Anda menempuh sepanjang semua DNA dalam {n} sel anda, jika dihuraikan.",
+   "me": "Saya menempuh sepanjang semua DNA dalam {n} sel saya, jika dihuraikan."
+  },
+  "detail": "Kira-kira 6.5 kaki bagi setiap sel, dan anda ada bertrilion sel. Tak perlu tergesa."
+ },
+ "earth_orbit_one_second": {
+  "exact": {
+   "you": "Anda menempuh jarak yang dilalui Bumi mengelilingi Matahari dalam satu saat.",
+   "me": "Saya menempuh jarak yang dilalui Bumi mengelilingi Matahari dalam satu saat."
+  },
+  "almost": {
+   "you": "Anda hampir menempuh jarak yang dilalui Bumi mengelilingi Matahari dalam satu saat.",
+   "me": "Saya hampir menempuh jarak yang dilalui Bumi mengelilingi Matahari dalam satu saat."
+  },
+  "multiple": {
+   "you": "Anda menempuh jarak yang dilalui Bumi mengelilingi Matahari dalam {n} saat.",
+   "me": "Saya menempuh jarak yang dilalui Bumi mengelilingi Matahari dalam {n} saat."
+  },
+  "almost_multiple": {
+   "you": "Anda hampir menempuh jarak yang dilalui Bumi mengelilingi Matahari dalam {n} saat.",
+   "me": "Saya hampir menempuh jarak yang dilalui Bumi mengelilingi Matahari dalam {n} saat."
+  },
+  "more": {
+   "you": "Anda menempuh jarak yang dilalui Bumi mengelilingi Matahari dalam satu saat, malah lebih lagi.",
+   "me": "Saya menempuh jarak yang dilalui Bumi mengelilingi Matahari dalam satu saat, malah lebih lagi."
+  },
+  "more_multiple": {
+   "you": "Anda menempuh jarak yang dilalui Bumi mengelilingi Matahari dalam lebih daripada {n} saat.",
+   "me": "Saya menempuh jarak yang dilalui Bumi mengelilingi Matahari dalam lebih daripada {n} saat."
+  },
+  "detail": "Anda turut berada di atasnya ketika itu, jadi secara teknikal anda buat kedua-duanya."
+ },
+ "neutron_star_width": {
+  "exact": {
+   "you": "Anda menempuh selebar sebuah bintang neutron.",
+   "me": "Saya menempuh selebar sebuah bintang neutron."
+  },
+  "almost": {
+   "you": "Anda hampir menempuh selebar sebuah bintang neutron.",
+   "me": "Saya hampir menempuh selebar sebuah bintang neutron."
+  },
+  "detail": "Jisim sebuah matahari dalam ruang sebesar bandar. Cari tempat letak kereta memang azab."
+ },
+ "space_tenth": {
+  "exact": {
+   "you": "Tegak ke atas, anda sudah satu persepuluh jalan ke angkasa.",
+   "me": "Tegak ke atas, saya sudah satu persepuluh jalan ke angkasa."
+  },
+  "almost": {
+   "you": "Tegak ke atas, anda hampir satu persepuluh jalan ke angkasa.",
+   "me": "Tegak ke atas, saya hampir satu persepuluh jalan ke angkasa."
+  },
+  "detail": "Angkasa bermula kira-kira 62 batu ke atas. Lebih dekat daripada yang disangka."
+ }
+}

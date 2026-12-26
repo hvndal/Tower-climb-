@@ -1,0 +1,20 @@
+{
+  "collection.empty": "आपकी उपलब्धियाँ यहाँ जमा होंगी।",
+  "collection.filter": "फ़िल्टर",
+  "collection.filter.all": "सभी",
+  "collection.settings": "सेटिंग्ज़",
+  "collection.kind.transport": "परिवहन",
+  "collection.kind.food": "खाना",
+  "collection.kind.science": "विज्ञान",
+  "collection.kind.deep": "गहरा समुद्र",
+  "collection.kind.odd": "अनोखी बातें",
+  "collection.date.week": "%@ से शुरू हफ़्ता",
+  "collection.date.run": "दौड़/सैर में, %@",
+  "collection.older.note": "पुरानी उपलब्धियाँ आपके iPhone पर सुरक्षित हैं। Factum Pro सब दिखाता है।",
+  "collection.older.button": "Factum Pro देखें",
+  "collection.truth.recorded": "दर्ज तथ्य",
+  "collection.truth.disputed": "विवादित: स्रोत अलग-अलग",
+  "collection.truth.legend": "दंतकथा",
+  "collection.detail.source": "स्रोत: %@",
+  "collection.detail.run": "%@ की दौड़/सैर में पार किया।"
+}

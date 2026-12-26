@@ -1,0 +1,20 @@
+{
+ "notify.day.0": "Günün hazır. Bunu tahmin edemezsin.",
+ "notify.day.1": "Bugün bir şeye denk geldi. Gel, ne olduğunu gör.",
+ "notify.day.2": "Gününün bir karşılığı var. Beklediğin olmayabilir.",
+ "notify.day.3": "Gününü dünyayla yan yana koyduk. Bir bak.",
+ "notify.day.4": "Günün hazır, cevabı da hayli ilginç.",
+ "notify.day.5": "Bugünün yeni bir ölçüsü var. Neymiş, gör.",
+ "notify.day.6": "Günün özetinde akla gelmedik bir şey bekliyor.",
+ "notify.day.7": "Günün ölçüldü. Birimi seni şaşırtabilir.",
+ "notify.week.0": "Haftan hazır. Bunu tahmin edemezsin.",
+ "notify.week.1": "Günlerin birikti. Gel, neye dönüştüğünü gör.",
+ "notify.week.2": "Haftan beklenmedik bir şeyle kıyaslandı.",
+ "notify.week.3": "Haftan hazır, boyutu da epey ilginç.",
+ "notify.week.4": "Koca bir hafta, akla gelmedik bir ölçü. Bak bakalım.",
+ "notify.week.5": "Haftanı topladık. Sonuç bakmaya değer.",
+ "notify.week.6": "Haftanın kendine has bir karşılığı var. Tuhaf bir şey.",
+ "notify.week.7": "Haftanın özetinde akla gelmedik bir şey bekliyor.",
+ "notify.trial.body": "Factum Pro ücretsiz denemen iki gün sonra biter. İptal etmezsen yenilenir.",
+ "system.spoken.countdown": "Sıradaki: %2$@. %1$@ kaldı."
+}

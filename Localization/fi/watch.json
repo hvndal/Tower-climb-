@@ -1,0 +1,90 @@
+{
+  "watch.today.sofar": "Tänään tähän asti",
+  "watch.today.example": "Esimerkkipäivä",
+  "watch.today.onFoot": "Jalan",
+  "watch.today.steps": {
+    "plural": {
+      "one": "%lld askel",
+      "other": "%lld askelta"
+    }
+  },
+  "watch.today.pushes": {
+    "plural": {
+      "one": "%lld työntö",
+      "other": "%lld työntöä"
+    }
+  },
+  "watch.today.flights": {
+    "plural": {
+      "one": "%lld kerros portaita",
+      "other": "%lld kerrosta portaita"
+    }
+  },
+  "watch.today.a11y": "Liikuit tänään %@.",
+  "watch.today.noData.title": "Tänään ei liiketietoja.",
+  "watch.today.noData.detail": "Käyttöoikeus Terveyteen voi puuttua, tai kello ei ollut mukana.",
+  "watch.today.tooLittle": "Tänään kirjautui vain vähän liikettä.",
+  "watch.today.paused": "Koosteet on keskeytetty.",
+  "watch.today.confirm": "Iso lukema. Onko %@ oikein?",
+  "watch.today.confirmYes": "Kyllä, oikein",
+  "watch.share.button": "Jaa iPhonestasi",
+  "watch.handoff.title": "Avaa Factum iPhonessa",
+  "watch.handoff.share": "Jaa päiväsi sieltä.",
+  "watch.connect.headline": "Teit tänään jotain hienoa. Katso mitä.",
+  "watch.connect.highlight": "Katso mitä.",
+  "watch.connect.button": "Yhdistä Terveys",
+  "watch.connect.notNow": "Ei nyt",
+  "watch.connect.failed": "Terveyteen ei saatu yhteyttä. Yritä uudelleen.",
+  "watch.go.title": "Juokse seuraavaan.",
+  "watch.go.run": "Aloita juoksu",
+  "watch.go.walk": "Aloita kävely",
+  "watch.go.spoken": "Puheilmoitukset",
+  "watch.go.proCaption": "Sisältyy Factum Prohon",
+  "watch.pro.title": "Factum Pro",
+  "watch.pro.body": "Juoksut ranteesta kuuluvat Factum Pro -tilaukseen. Tilaa iPhonen Factumissa.",
+  "watch.pro.open": "Avaa iPhonessa",
+  "watch.pro.restore": "Palauta ostot",
+  "watch.pro.none": "Tilausta ei löytynyt.",
+  "watch.pro.unreachable": "App Storeen ei saatu yhteyttä.",
+  "watch.run.next": "Seuraavaksi: %1$@, %2$@",
+  "watch.run.to": "kohde: %@",
+  "watch.run.countdownA11y": "%2$@: %1$@ jäljellä",
+  "watch.run.hit.run": "Juuri juoksit: %@.",
+  "watch.run.hit.walk": "Juuri kävelit: %@.",
+  "watch.run.hit.wheelchair": "Juuri kuljit: %@.",
+  "watch.run.paused": "Tauolla",
+  "watch.run.pause": "Tauko",
+  "watch.run.resume": "Jatka",
+  "watch.run.holdToEnd": "Pidä ja lopeta",
+  "watch.run.end": "Lopeta juoksu tai kävely",
+  "watch.run.saving": "Tallennetaan",
+  "watch.run.paceKm": "%@ /km",
+  "watch.run.paceMi": "%@ /mi",
+  "watch.run.noGPS": "Ei GPS:ää. Askelten mukaan.",
+  "watch.run.precise": "Tarkka sijainti on pois.",
+  "watch.run.notRecording": "Ei tallennu Terveyteen.",
+  "watch.summary.none.run": "Yksi juoksu.",
+  "watch.summary.none.walk": "Yksi kävely.",
+  "watch.summary.one.run": "Yksi juoksu. Yksi saavutus.",
+  "watch.summary.feats.run": {
+    "plural": {
+      "one": "Yksi juoksu. %2$@ saavutus.",
+      "other": "Yksi juoksu. %2$@ saavutusta."
+    }
+  },
+  "watch.summary.one.walk": "Yksi kävely. Yksi saavutus.",
+  "watch.summary.feats.walk": {
+    "plural": {
+      "one": "Yksi kävely. %2$@ saavutus.",
+      "other": "Yksi kävely. %2$@ saavutusta."
+    }
+  },
+  "watch.summary.stats": "%1$@, %2$@",
+  "watch.summary.done": "Valmis",
+  "watch.complication.name": "Päiväsi",
+  "watch.complication.description": "Päivän matka ja mitä se vastaa.",
+  "watch.complication.today": "%@ tänään",
+  "watch.complication.noComparison": "Avaa Factum ja katso päivän vertailu.",
+  "watch.complication.open": "Avaa Factum ja katso päiväsi.",
+  "watch.complication.pro": "Factum Pro näyttää päiväsi tässä."
+}

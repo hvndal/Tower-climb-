@@ -1,0 +1,69 @@
+{
+ "paywall.headline": "Factum Pro ସହ ବଡ଼ ବଡ଼ କୀର୍ତ୍ତି।",
+ "paywall.feature.history": "କେବଳ 30 ଦିନ ନୁହେଁ, ଆପଣଙ୍କ ପୂରା ସଂଗ୍ରହ",
+ "paywall.feature.feats": "ଆପଣଙ୍କ ମାସର ସାରାଂଶ",
+ "paywall.feature.target": "ଯେଉଁ କୀର୍ତ୍ତି ଆଡ଼କୁ ଦୌଡ଼ିବେ, ତାହା ବାଛନ୍ତୁ",
+ "paywall.feature.spoken": "ଦୌଡ଼ିବା ସମୟରେ କଥିତ କାଉଣ୍ଟଡାଉନ୍",
+ "paywall.feature.watch": "ସମ୍ପୂର୍ଣ୍ଣ Apple Watch ଆପ୍ ଓ କମ୍ପ୍ଲିକେସନ୍",
+ "paywall.feature.widgets": "ସବୁ ୱିଜେଟ୍",
+ "paywall.feature.share": "ସେୟାର୍ ଛବି ପାଇଁ ଅଧିକ ଶୈଳୀ",
+ "paywall.free": "ଆଜି, ଆପଣଙ୍କ ସପ୍ତାହ, ଲାଇଭ୍ ଦୌଡ଼ ଓ ଗତ 30 ଦିନ ମାଗଣା ରହିବ।",
+ "paywall.plan.monthly": "ମାସିକ",
+ "paywall.plan.sixmonths": "6 ମାସ",
+ "paywall.plan.yearly": "ବାର୍ଷିକ",
+ "paywall.bestvalue": "ସର୍ବୋତ୍ତମ ମୂଲ୍ୟ",
+ "paywall.price.monthly": "ମାସକୁ %@",
+ "paywall.price.sixmonths": "ପ୍ରତି 6 ମାସରେ %@",
+ "paywall.price.yearly": "ବର୍ଷକୁ %@",
+ "paywall.permonth": "ମାସକୁ %@",
+ "paywall.saving": "ମାସିକ ଅପେକ୍ଷା %@ କମ୍",
+ "paywall.trial.days": {
+  "plural": {
+   "one": "%lld ଦିନ ମାଗଣା",
+   "other": "%lld ଦିନ ମାଗଣା"
+  }
+ },
+ "paywall.cta.trial": "ମାଗଣା ଟ୍ରାଏଲ୍ ଆରମ୍ଭ",
+ "paywall.cta.subscribe": "ସବସ୍କ୍ରାଇବ୍ କରନ୍ତୁ",
+ "paywall.terms.monthly": "ମାସକୁ %@। ବାତିଲ ନକରିବା ଯାଏ ପ୍ରତି ମାସରେ ନବୀକରଣ ହୁଏ।",
+ "paywall.terms.sixmonths": "ପ୍ରତି 6 ମାସରେ %@। ବାତିଲ ନକରିବା ଯାଏ ନବୀକରଣ ହୁଏ।",
+ "paywall.terms.yearly": "ବର୍ଷକୁ %@। ବାତିଲ ନକରିବା ଯାଏ ପ୍ରତି ବର୍ଷ ନବୀକରଣ ହୁଏ।",
+ "paywall.terms.monthly.trial": {
+  "plural": {
+   "one": "%1$lld ଦିନ ମାଗଣା, ତା'ପରେ ମାସକୁ %2$@। ବାତିଲ ନକରିବା ଯାଏ ପ୍ରତି ମାସରେ ନବୀକରଣ ହୁଏ।",
+   "other": "%1$lld ଦିନ ମାଗଣା, ତା'ପରେ ମାସକୁ %2$@। ବାତିଲ ନକରିବା ଯାଏ ପ୍ରତି ମାସରେ ନବୀକରଣ ହୁଏ।"
+  }
+ },
+ "paywall.terms.sixmonths.trial": {
+  "plural": {
+   "one": "%1$lld ଦିନ ମାଗଣା, ତା'ପରେ ପ୍ରତି 6 ମାସରେ %2$@। ବାତିଲ ନକରିବା ଯାଏ ନବୀକରଣ ହୁଏ।",
+   "other": "%1$lld ଦିନ ମାଗଣା, ତା'ପରେ ପ୍ରତି 6 ମାସରେ %2$@। ବାତିଲ ନକରିବା ଯାଏ ନବୀକରଣ ହୁଏ।"
+  }
+ },
+ "paywall.terms.yearly.trial": {
+  "plural": {
+   "one": "%1$lld ଦିନ ମାଗଣା, ତା'ପରେ ବର୍ଷକୁ %2$@। ବାତିଲ ନକରିବା ଯାଏ ପ୍ରତି ବର୍ଷ ନବୀକରଣ ହୁଏ।",
+   "other": "%1$lld ଦିନ ମାଗଣା, ତା'ପରେ ବର୍ଷକୁ %2$@। ବାତିଲ ନକରିବା ଯାଏ ପ୍ରତି ବର୍ଷ ନବୀକରଣ ହୁଏ।"
+  }
+ },
+ "paywall.reminder": {
+  "plural": {
+   "one": "ଟ୍ରାଏଲ୍ ଶେଷ ହେବାର %lld ଦିନ ପୂର୍ବରୁ ଆମେ ଆପଣଙ୍କୁ ମନେ ପକାଇବୁ।",
+   "other": "ଟ୍ରାଏଲ୍ ଶେଷ ହେବାର %lld ଦିନ ପୂର୍ବରୁ ଆମେ ଆପଣଙ୍କୁ ମନେ ପକାଇବୁ।"
+  }
+ },
+ "paywall.payment": "ଆପଣଙ୍କ Apple ଆକାଉଣ୍ଟ ଜରିଆରେ ପଇଠ ହୁଏ। ନବୀକରଣର ଅତିକମ୍‌ରେ ଦିନେ ପୂର୍ବରୁ ସେଟିଂସ୍‌ରେ ବାତିଲ କରନ୍ତୁ।",
+ "paywall.keep": "Pro ଶେଷ ହେଲେ କିଛି ଡିଲିଟ୍ ହୁଏ ନାହିଁ।",
+ "paywall.restore": "କିଣାକିଣି ପୁନଃସ୍ଥାପନ",
+ "paywall.terms.link": "ବ୍ୟବହାର ସର୍ତ୍ତାବଳୀ",
+ "paywall.privacy.link": "ଗୋପନୀୟତା",
+ "paywall.manage": "ସବସ୍କ୍ରିପସନ୍ ପରିଚାଳନା",
+ "paywall.active": "ଆପଣଙ୍କ ପାଖରେ Factum Pro ଅଛି।",
+ "paywall.unavailable": "App Store ଉତ୍ତର ଦେଉନାହିଁ, ତେଣୁ ଦେଖାଇବାକୁ କୌଣସି ମୂଲ୍ୟ ନାହିଁ। ଅନ୍‌ଲାଇନ୍ ହେଲେ ପୁଣି ଚେଷ୍ଟା କରନ୍ତୁ।",
+ "paywall.retry": "ପୁଣି ଚେଷ୍ଟା କରନ୍ତୁ",
+ "paywall.pending": "ଅନୁମୋଦନ ଅପେକ୍ଷାରେ। ଅନୁମୋଦନ ହେଲେ Pro ନିଜେ ଚାଲୁ ହେବ।",
+ "paywall.failed": "କିଣା ସମ୍ପୂର୍ଣ୍ଣ ହେଲା ନାହିଁ। ଦୟାକରି ପୁଣି ଚେଷ୍ଟା କରନ୍ତୁ।",
+ "paywall.restore.done": "Factum Pro ଫେରି ଆସିଲା।",
+ "paywall.restore.none": "ଏହି Apple ଆକାଉଣ୍ଟରେ ପୁନଃସ୍ଥାପନ ପାଇଁ କୌଣସି ସବସ୍କ୍ରିପସନ୍ ନାହିଁ।",
+ "paywall.restore.failed": "App Store ସହ ସଂଯୋଗ ହୋଇପାରିଲା ନାହିଁ। ପରେ ପୁଣି ଚେଷ୍ଟା କରନ୍ତୁ।"
+}

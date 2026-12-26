@@ -1,0 +1,79 @@
+{
+ "paywall.headline": "Większe wyczyny z Factum Pro.",
+ "paywall.feature.history": "Cała Kolekcja, nie tylko 30 dni",
+ "paywall.feature.feats": "Podsumowanie miesiąca",
+ "paywall.feature.target": "Wybór wyczynu, do którego biegniesz",
+ "paywall.feature.spoken": "Odliczanie głosowe w biegu",
+ "paywall.feature.watch": "Pełna apka na Apple Watch i komplikacje",
+ "paywall.feature.widgets": "Wszystkie widżety",
+ "paywall.feature.share": "Więcej stylów udostępnianych obrazków",
+ "paywall.free": "Dziś, Twój tydzień, biegi na żywo i ostatnie 30 dni zostają za darmo.",
+ "paywall.plan.monthly": "Miesięczny",
+ "paywall.plan.sixmonths": "6 miesięcy",
+ "paywall.plan.yearly": "Roczny",
+ "paywall.bestvalue": "Najkorzystniej",
+ "paywall.price.monthly": "%@ miesięcznie",
+ "paywall.price.sixmonths": "%@ co 6 miesięcy",
+ "paywall.price.yearly": "%@ rocznie",
+ "paywall.permonth": "%@ miesięcznie",
+ "paywall.saving": "%@ taniej niż co miesiąc",
+ "paywall.trial.days": {
+  "plural": {
+   "one": "%lld dzień za darmo",
+   "few": "%lld dni za darmo",
+   "many": "%lld dni za darmo",
+   "other": "%lld dnia za darmo"
+  }
+ },
+ "paywall.cta.trial": "Zacznij okres próbny",
+ "paywall.cta.subscribe": "Subskrybuj",
+ "paywall.terms.monthly": "%@ miesięcznie. Odnawia się co miesiąc, dopóki nie anulujesz.",
+ "paywall.terms.sixmonths": "%@ co 6 miesięcy. Odnawia się, dopóki nie anulujesz.",
+ "paywall.terms.yearly": "%@ rocznie. Odnawia się co rok, dopóki nie anulujesz.",
+ "paywall.terms.monthly.trial": {
+  "plural": {
+   "one": "%1$lld dzień za darmo, potem %2$@ miesięcznie. Odnawia się co miesiąc, dopóki nie anulujesz.",
+   "few": "%1$lld dni za darmo, potem %2$@ miesięcznie. Odnawia się co miesiąc, dopóki nie anulujesz.",
+   "many": "%1$lld dni za darmo, potem %2$@ miesięcznie. Odnawia się co miesiąc, dopóki nie anulujesz.",
+   "other": "%1$lld dnia za darmo, potem %2$@ miesięcznie. Odnawia się co miesiąc, dopóki nie anulujesz."
+  }
+ },
+ "paywall.terms.sixmonths.trial": {
+  "plural": {
+   "one": "%1$lld dzień za darmo, potem %2$@ co 6 miesięcy. Odnawia się, dopóki nie anulujesz.",
+   "few": "%1$lld dni za darmo, potem %2$@ co 6 miesięcy. Odnawia się, dopóki nie anulujesz.",
+   "many": "%1$lld dni za darmo, potem %2$@ co 6 miesięcy. Odnawia się, dopóki nie anulujesz.",
+   "other": "%1$lld dnia za darmo, potem %2$@ co 6 miesięcy. Odnawia się, dopóki nie anulujesz."
+  }
+ },
+ "paywall.terms.yearly.trial": {
+  "plural": {
+   "one": "%1$lld dzień za darmo, potem %2$@ rocznie. Odnawia się co rok, dopóki nie anulujesz.",
+   "few": "%1$lld dni za darmo, potem %2$@ rocznie. Odnawia się co rok, dopóki nie anulujesz.",
+   "many": "%1$lld dni za darmo, potem %2$@ rocznie. Odnawia się co rok, dopóki nie anulujesz.",
+   "other": "%1$lld dnia za darmo, potem %2$@ rocznie. Odnawia się co rok, dopóki nie anulujesz."
+  }
+ },
+ "paywall.reminder": {
+  "plural": {
+   "one": "Przypomnimy %lld dzień przed końcem okresu próbnego.",
+   "few": "Przypomnimy %lld dni przed końcem okresu próbnego.",
+   "many": "Przypomnimy %lld dni przed końcem okresu próbnego.",
+   "other": "Przypomnimy %lld dnia przed końcem okresu próbnego."
+  }
+ },
+ "paywall.payment": "Płatność przez konto Apple. Anuluj w Ustawieniach co najmniej dzień przed odnowieniem.",
+ "paywall.keep": "Po zakończeniu Pro nic nie znika.",
+ "paywall.restore": "Przywróć zakupy",
+ "paywall.terms.link": "Warunki użytkowania",
+ "paywall.privacy.link": "Prywatność",
+ "paywall.manage": "Zarządzaj subskrypcją",
+ "paywall.active": "Masz Factum Pro.",
+ "paywall.unavailable": "App Store nie odpowiada, więc nie ma cen do pokazania. Spróbuj ponownie po połączeniu z internetem.",
+ "paywall.retry": "Spróbuj ponownie",
+ "paywall.pending": "Czeka na zatwierdzenie. Pro włączy się samo, gdy zakup zostanie zatwierdzony.",
+ "paywall.failed": "Zakup się nie powiódł. Spróbuj ponownie.",
+ "paywall.restore.done": "Factum Pro wróciło.",
+ "paywall.restore.none": "Brak subskrypcji do przywrócenia na tym koncie Apple.",
+ "paywall.restore.failed": "Nie udało się połączyć z App Store. Spróbuj później."
+}

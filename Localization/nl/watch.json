@@ -1,0 +1,90 @@
+{
+ "watch.today.sofar": "Tot nu toe vandaag",
+ "watch.today.example": "Voorbeelddag",
+ "watch.today.onFoot": "Te voet",
+ "watch.today.steps": {
+  "plural": {
+   "one": "%lld stap",
+   "other": "%lld stappen"
+  }
+ },
+ "watch.today.pushes": {
+  "plural": {
+   "one": "%lld duwslag",
+   "other": "%lld duwslagen"
+  }
+ },
+ "watch.today.flights": {
+  "plural": {
+   "one": "%lld verdieping",
+   "other": "%lld verdiepingen"
+  }
+ },
+ "watch.today.a11y": "Je hebt vandaag %@ afgelegd.",
+ "watch.today.noData.title": "Vandaag geen bewegingsgegevens.",
+ "watch.today.noData.detail": "Toegang tot Gezondheid staat misschien uit, of je watch bleef achter.",
+ "watch.today.tooLittle": "Vandaag is maar weinig beweging geregistreerd.",
+ "watch.today.paused": "Terugblikken gepauzeerd.",
+ "watch.today.confirm": "Dat is een flinke. Klopt %@?",
+ "watch.today.confirmYes": "Ja, dat klopt",
+ "watch.share.button": "Deel via je iPhone",
+ "watch.handoff.title": "Open Factum op je iPhone",
+ "watch.handoff.share": "Deel je dag van daaruit.",
+ "watch.connect.headline": "Je deed vandaag iets moois. Kijk wat.",
+ "watch.connect.highlight": "Kijk wat.",
+ "watch.connect.button": "Koppel Apple Gezondheid",
+ "watch.connect.notNow": "Niet nu",
+ "watch.connect.failed": "Gezondheid niet bereikbaar. Probeer opnieuw.",
+ "watch.go.title": "Loop naar de volgende mijlpaal.",
+ "watch.go.run": "Start run",
+ "watch.go.walk": "Start wandeling",
+ "watch.go.spoken": "Gesproken aftellen",
+ "watch.go.proCaption": "Zit in Factum Pro",
+ "watch.pro.title": "Factum Pro",
+ "watch.pro.body": "Runs vanaf je pols horen bij Factum Pro. Abonneer in Factum op je iPhone.",
+ "watch.pro.open": "Open op iPhone",
+ "watch.pro.restore": "Herstel aankopen",
+ "watch.pro.none": "Geen abonnement gevonden.",
+ "watch.pro.unreachable": "De App Store was niet bereikbaar.",
+ "watch.run.next": "Volgende: %1$@, %2$@",
+ "watch.run.to": "tot %@",
+ "watch.run.countdownA11y": "%1$@ tot %2$@",
+ "watch.run.hit.run": "Net gehaald: %@.",
+ "watch.run.hit.walk": "Zojuist gehaald: %@.",
+ "watch.run.hit.wheelchair": "Binnen: %@.",
+ "watch.run.paused": "Gepauzeerd",
+ "watch.run.pause": "Pauzeer",
+ "watch.run.resume": "Hervat",
+ "watch.run.holdToEnd": "Houd vast: stop",
+ "watch.run.end": "Stop run of wandeling",
+ "watch.run.saving": "Bewaren",
+ "watch.run.paceKm": "%@ /km",
+ "watch.run.paceMi": "%@ /mi",
+ "watch.run.noGPS": "Geen gps. We tellen stappen.",
+ "watch.run.precise": "Exacte locatie staat uit.",
+ "watch.run.notRecording": "Niet bewaard in Gezondheid.",
+ "watch.summary.none.run": "Eén run.",
+ "watch.summary.none.walk": "Eén wandeling.",
+ "watch.summary.one.run": "Eén run. Eén mijlpaal.",
+ "watch.summary.feats.run": {
+  "plural": {
+   "one": "Eén run. %2$@ mijlpaal.",
+   "other": "Eén run. %2$@ mijlpalen."
+  }
+ },
+ "watch.summary.one.walk": "Eén wandeling. Eén mijlpaal.",
+ "watch.summary.feats.walk": {
+  "plural": {
+   "one": "Eén wandeling. %2$@ mijlpaal.",
+   "other": "Eén wandeling. %2$@ mijlpalen."
+  }
+ },
+ "watch.summary.stats": "%1$@, %2$@",
+ "watch.summary.done": "Gereed",
+ "watch.complication.name": "Je dag",
+ "watch.complication.description": "De afstand van vandaag en waarmee je die vergelijkt.",
+ "watch.complication.today": "%@ vandaag",
+ "watch.complication.noComparison": "Open Factum voor de vergelijking.",
+ "watch.complication.open": "Open Factum om je dag te zien.",
+ "watch.complication.pro": "Factum Pro toont hier je dag."
+}

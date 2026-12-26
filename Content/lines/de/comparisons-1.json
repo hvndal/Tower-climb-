@@ -1,0 +1,1210 @@
+{
+ "tower_bridge_length": {
+  "exact": {
+   "you": "Du hast die Tower Bridge überquert.",
+   "me": "Ich habe die Tower Bridge überquert."
+  },
+  "almost": {
+   "you": "Du hast fast die Tower Bridge überquert.",
+   "me": "Ich habe fast die Tower Bridge überquert."
+  },
+  "multiple": {
+   "you": "Du hast die Tower Bridge {n}mal überquert.",
+   "me": "Ich habe die Tower Bridge {n}mal überquert."
+  },
+  "almost_multiple": {
+   "you": "Du hast die Tower Bridge fast {n}mal überquert.",
+   "me": "Ich habe die Tower Bridge fast {n}mal überquert."
+  },
+  "more": {
+   "you": "Du hast die Tower Bridge überquert und noch etwas mehr.",
+   "me": "Ich habe die Tower Bridge überquert und noch etwas mehr."
+  },
+  "more_multiple": {
+   "you": "Du hast die Tower Bridge mehr als {n}mal überquert.",
+   "me": "Ich habe die Tower Bridge mehr als {n}mal überquert."
+  },
+  "detail": "Etwa 942 Fuß, ohne die Zufahrtsstraßen."
+ },
+ "eiffel_base_lap": {
+  "exact": {
+   "you": "Du hast den Fuß des Eiffelturms umrundet.",
+   "me": "Ich habe den Fuß des Eiffelturms umrundet."
+  },
+  "almost": {
+   "you": "Du hast fast den Fuß des Eiffelturms umrundet.",
+   "me": "Ich habe fast den Fuß des Eiffelturms umrundet."
+  },
+  "multiple": {
+   "you": "Du hast den Fuß des Eiffelturms {n}mal umrundet.",
+   "me": "Ich habe den Fuß des Eiffelturms {n}mal umrundet."
+  },
+  "almost_multiple": {
+   "you": "Du hast den Fuß des Eiffelturms fast {n}mal umrundet.",
+   "me": "Ich habe den Fuß des Eiffelturms fast {n}mal umrundet."
+  },
+  "more": {
+   "you": "Du hast den Fuß des Eiffelturms umrundet und noch etwas mehr.",
+   "me": "Ich habe den Fuß des Eiffelturms umrundet und noch etwas mehr."
+  },
+  "more_multiple": {
+   "you": "Du hast den Fuß des Eiffelturms mehr als {n}mal umrundet.",
+   "me": "Ich habe den Fuß des Eiffelturms mehr als {n}mal umrundet."
+  },
+  "detail": "Das Quadrat zwischen den vier Beinen, nicht der längere Weg um den Sicherheitszaun."
+ },
+ "great_pyramid_lap": {
+  "exact": {
+   "you": "Du hast die Große Pyramide umrundet.",
+   "me": "Ich habe die Große Pyramide umrundet."
+  },
+  "almost": {
+   "you": "Du hast fast die Große Pyramide umrundet.",
+   "me": "Ich habe fast die Große Pyramide umrundet."
+  },
+  "multiple": {
+   "you": "Du hast die Große Pyramide {n}mal umrundet.",
+   "me": "Ich habe die Große Pyramide {n}mal umrundet."
+  },
+  "almost_multiple": {
+   "you": "Du hast die Große Pyramide fast {n}mal umrundet.",
+   "me": "Ich habe die Große Pyramide fast {n}mal umrundet."
+  },
+  "more": {
+   "you": "Du hast die Große Pyramide umrundet und noch etwas mehr.",
+   "me": "Ich habe die Große Pyramide umrundet und noch etwas mehr."
+  },
+  "more_multiple": {
+   "you": "Du hast die Große Pyramide mehr als {n}mal umrundet.",
+   "me": "Ich habe die Große Pyramide mehr als {n}mal umrundet."
+  },
+  "detail": "Einmal um die ursprüngliche Grundfläche, zu ebener Erde."
+ },
+ "unter_den_linden_length": {
+  "exact": {
+   "you": "Du hast den Boulevard Unter den Linden in Berlin abgelaufen.",
+   "me": "Ich habe den Boulevard Unter den Linden in Berlin abgelaufen."
+  },
+  "almost": {
+   "you": "Du hast fast den Boulevard Unter den Linden in Berlin abgelaufen.",
+   "me": "Ich habe fast den Boulevard Unter den Linden in Berlin abgelaufen."
+  },
+  "multiple": {
+   "you": "Du hast den Boulevard Unter den Linden in Berlin {n}mal abgelaufen.",
+   "me": "Ich habe den Boulevard Unter den Linden in Berlin {n}mal abgelaufen."
+  },
+  "almost_multiple": {
+   "you": "Du hast den Boulevard Unter den Linden in Berlin fast {n}mal abgelaufen.",
+   "me": "Ich habe den Boulevard Unter den Linden in Berlin fast {n}mal abgelaufen."
+  },
+  "more": {
+   "you": "Du hast den Boulevard Unter den Linden in Berlin abgelaufen und noch etwas mehr.",
+   "me": "Ich habe den Boulevard Unter den Linden in Berlin abgelaufen und noch etwas mehr."
+  },
+  "more_multiple": {
+   "you": "Du hast den Boulevard Unter den Linden in Berlin mehr als {n}mal abgelaufen.",
+   "me": "Ich habe den Boulevard Unter den Linden in Berlin mehr als {n}mal abgelaufen."
+  },
+  "detail": "Nur der Boulevard, nicht die längere Achse, die nach Westen weiterführt."
+ },
+ "oresund_bridge_length": {
+  "exact": {
+   "you": "Du hast die Öresundbrücke überquert.",
+   "me": "Ich habe die Öresundbrücke überquert."
+  },
+  "almost": {
+   "you": "Du hast fast die Öresundbrücke überquert.",
+   "me": "Ich habe fast die Öresundbrücke überquert."
+  },
+  "multiple": {
+   "you": "Du hast die Öresundbrücke {n}mal überquert.",
+   "me": "Ich habe die Öresundbrücke {n}mal überquert."
+  },
+  "almost_multiple": {
+   "you": "Du hast die Öresundbrücke fast {n}mal überquert.",
+   "me": "Ich habe die Öresundbrücke fast {n}mal überquert."
+  },
+  "more": {
+   "you": "Du hast die Öresundbrücke überquert und noch etwas mehr.",
+   "me": "Ich habe die Öresundbrücke überquert und noch etwas mehr."
+  },
+  "more_multiple": {
+   "you": "Du hast die Öresundbrücke mehr als {n}mal überquert.",
+   "me": "Ich habe die Öresundbrücke mehr als {n}mal überquert."
+  },
+  "detail": "Sie führt von Schweden zur Insel Peberholm. Oben die Straße, unten die Schiene."
+ },
+ "afsluitdijk_length": {
+  "exact": {
+   "you": "Du hast den Afsluitdijk, den großen niederländischen Abschlussdeich, überquert.",
+   "me": "Ich habe den Afsluitdijk, den großen niederländischen Abschlussdeich, überquert."
+  },
+  "almost": {
+   "you": "Du hast fast den Afsluitdijk, den großen niederländischen Abschlussdeich, überquert.",
+   "me": "Ich habe fast den Afsluitdijk, den großen niederländischen Abschlussdeich, überquert."
+  },
+  "multiple": {
+   "you": "Du hast den Afsluitdijk {n}mal überquert.",
+   "me": "Ich habe den Afsluitdijk {n}mal überquert."
+  },
+  "almost_multiple": {
+   "you": "Du hast den Afsluitdijk fast {n}mal überquert.",
+   "me": "Ich habe den Afsluitdijk fast {n}mal überquert."
+  },
+  "more": {
+   "you": "Du hast den Afsluitdijk, den großen niederländischen Abschlussdeich, überquert und noch etwas mehr.",
+   "me": "Ich habe den Afsluitdijk, den großen niederländischen Abschlussdeich, überquert und noch etwas mehr."
+  },
+  "more_multiple": {
+   "you": "Du hast den Afsluitdijk mehr als {n}mal überquert.",
+   "me": "Ich habe den Afsluitdijk mehr als {n}mal überquert."
+  },
+  "detail": "Etwa 19,9 Meilen Deich und Straße, Wasser auf beiden Seiten."
+ },
+ "pisa_height": {
+  "exact": {
+   "you": "Du hast die Höhe des Schiefen Turms von Pisa erklommen.",
+   "me": "Ich habe die Höhe des Schiefen Turms von Pisa erklommen."
+  },
+  "almost": {
+   "you": "Du hast fast die Höhe des Schiefen Turms von Pisa erklommen.",
+   "me": "Ich habe fast die Höhe des Schiefen Turms von Pisa erklommen."
+  },
+  "multiple": {
+   "you": "Du hast die Höhe des Schiefen Turms von Pisa {n}mal erklommen.",
+   "me": "Ich habe die Höhe des Schiefen Turms von Pisa {n}mal erklommen."
+  },
+  "almost_multiple": {
+   "you": "Du hast die Höhe des Schiefen Turms von Pisa fast {n}mal erklommen.",
+   "me": "Ich habe die Höhe des Schiefen Turms von Pisa fast {n}mal erklommen."
+  },
+  "more": {
+   "you": "Du hast die Höhe des Schiefen Turms von Pisa erklommen und noch etwas mehr.",
+   "me": "Ich habe die Höhe des Schiefen Turms von Pisa erklommen und noch etwas mehr."
+  },
+  "more_multiple": {
+   "you": "Du hast die Höhe des Schiefen Turms von Pisa mehr als {n}mal erklommen.",
+   "me": "Ich habe die Höhe des Schiefen Turms von Pisa mehr als {n}mal erklommen."
+  },
+  "about": {
+   "you": "Du hast etwa die Höhe des Schiefen Turms von Pisa erklommen.",
+   "me": "Ich habe etwa die Höhe des Schiefen Turms von Pisa erklommen."
+  },
+  "detail": "Drinnen sind es 294 oder 296 Stufen, je nachdem, wer zählt."
+ },
+ "tokyo_tower_height": {
+  "exact": {
+   "you": "Du hast die Höhe des Tokyo Tower erklommen.",
+   "me": "Ich habe die Höhe des Tokyo Tower erklommen."
+  },
+  "almost": {
+   "you": "Du hast fast die Höhe des Tokyo Tower erklommen.",
+   "me": "Ich habe fast die Höhe des Tokyo Tower erklommen."
+  },
+  "multiple": {
+   "you": "Du hast die Höhe des Tokyo Tower {n}mal erklommen.",
+   "me": "Ich habe die Höhe des Tokyo Tower {n}mal erklommen."
+  },
+  "almost_multiple": {
+   "you": "Du hast die Höhe des Tokyo Tower fast {n}mal erklommen.",
+   "me": "Ich habe die Höhe des Tokyo Tower fast {n}mal erklommen."
+  },
+  "more": {
+   "you": "Du hast die Höhe des Tokyo Tower erklommen und noch etwas mehr.",
+   "me": "Ich habe die Höhe des Tokyo Tower erklommen und noch etwas mehr."
+  },
+  "more_multiple": {
+   "you": "Du hast die Höhe des Tokyo Tower mehr als {n}mal erklommen.",
+   "me": "Ich habe die Höhe des Tokyo Tower mehr als {n}mal erklommen."
+  },
+  "about": {
+   "you": "Du hast etwa die Höhe des Tokyo Tower erklommen.",
+   "me": "Ich habe etwa die Höhe des Tokyo Tower erklommen."
+  },
+  "detail": "Bis zur Spitze der Antenne."
+ },
+ "preikestolen_height": {
+  "exact": {
+   "you": "Du hast die Höhe des Preikestolen in Norwegen erklommen.",
+   "me": "Ich habe die Höhe des Preikestolen in Norwegen erklommen."
+  },
+  "almost": {
+   "you": "Du hast fast die Höhe des Preikestolen in Norwegen erklommen.",
+   "me": "Ich habe fast die Höhe des Preikestolen in Norwegen erklommen."
+  },
+  "multiple": {
+   "you": "Du hast die Höhe des Preikestolen in Norwegen {n}mal erklommen.",
+   "me": "Ich habe die Höhe des Preikestolen in Norwegen {n}mal erklommen."
+  },
+  "almost_multiple": {
+   "you": "Du hast die Höhe des Preikestolen in Norwegen fast {n}mal erklommen.",
+   "me": "Ich habe die Höhe des Preikestolen in Norwegen fast {n}mal erklommen."
+  },
+  "more": {
+   "you": "Du hast die Höhe des Preikestolen in Norwegen erklommen und noch etwas mehr.",
+   "me": "Ich habe die Höhe des Preikestolen in Norwegen erklommen und noch etwas mehr."
+  },
+  "more_multiple": {
+   "you": "Du hast die Höhe des Preikestolen in Norwegen mehr als {n}mal erklommen.",
+   "me": "Ich habe die Höhe des Preikestolen in Norwegen mehr als {n}mal erklommen."
+  },
+  "about": {
+   "you": "Du hast etwa die Höhe des Preikestolen in Norwegen erklommen.",
+   "me": "Ich habe etwa die Höhe des Preikestolen in Norwegen erklommen."
+  },
+  "detail": "Gemeint ist die Klippe über dem Fjord. Der Wanderweg beginnt weiter oben."
+ },
+ "zoo_elephant_day": {
+  "exact": {
+   "you": "Du bist so weit gelaufen, wie ein Zooelefant an einem Tag läuft.",
+   "me": "Ich bin so weit gelaufen, wie ein Zooelefant an einem Tag läuft."
+  },
+  "almost": {
+   "you": "Du bist fast so weit gelaufen, wie ein Zooelefant an einem Tag läuft.",
+   "me": "Ich bin fast so weit gelaufen, wie ein Zooelefant an einem Tag läuft."
+  },
+  "multiple": {
+   "you": "Du hast {n} Zooelefanten-Tage geschafft.",
+   "me": "Ich habe {n} Zooelefanten-Tage geschafft."
+  },
+  "almost_multiple": {
+   "you": "Du hast fast {n} Zooelefanten-Tage geschafft.",
+   "me": "Ich habe fast {n} Zooelefanten-Tage geschafft."
+  },
+  "more": {
+   "you": "Du bist so weit gelaufen, wie ein Zooelefant an einem Tag läuft, und noch etwas mehr.",
+   "me": "Ich bin so weit gelaufen, wie ein Zooelefant an einem Tag läuft, und noch etwas mehr."
+  },
+  "more_multiple": {
+   "you": "Du hast mehr als {n} Zooelefanten-Tage geschafft.",
+   "me": "Ich habe mehr als {n} Zooelefanten-Tage geschafft."
+  },
+  "detail": "Das gilt für einen Zooelefanten. Bei wilden schwankt es stark."
+ },
+ "red_kangaroo_leap": {
+  "multiple": {
+   "you": "Das sind {n} Sprünge eines Roten Riesenkängurus.",
+   "me": "Das sind {n} Sprünge eines Roten Riesenkängurus."
+  },
+  "detail": "Ein großes Männchen schafft 26 Fuß mit einem Satz."
+ },
+ "moon_golf_shot": {
+  "exact": {
+   "you": "Du hast die Weite des längsten Golfschlags auf dem Mond geschafft.",
+   "me": "Ich habe die Weite des längsten Golfschlags auf dem Mond geschafft."
+  },
+  "almost": {
+   "you": "Du hast fast die Weite des längsten Golfschlags auf dem Mond geschafft.",
+   "me": "Ich habe fast die Weite des längsten Golfschlags auf dem Mond geschafft."
+  },
+  "multiple": {
+   "you": "Du hast die Weite des längsten Golfschlags auf dem Mond {n}mal geschafft.",
+   "me": "Ich habe die Weite des längsten Golfschlags auf dem Mond {n}mal geschafft."
+  },
+  "almost_multiple": {
+   "you": "Du hast die Weite des längsten Golfschlags auf dem Mond fast {n}mal geschafft.",
+   "me": "Ich habe die Weite des längsten Golfschlags auf dem Mond fast {n}mal geschafft."
+  },
+  "more": {
+   "you": "Du hast die Weite des längsten Golfschlags auf dem Mond geschafft und noch etwas mehr.",
+   "me": "Ich habe die Weite des längsten Golfschlags auf dem Mond geschafft und noch etwas mehr."
+  },
+  "more_multiple": {
+   "you": "Du hast die Weite des längsten Golfschlags auf dem Mond mehr als {n}mal geschafft.",
+   "me": "Ich habe die Weite des längsten Golfschlags auf dem Mond mehr als {n}mal geschafft."
+  },
+  "detail": "Von Apollo 14 im Jahr 1971, später anhand der Bilder geschätzt."
+ },
+ "apollo17_rover": {
+  "exact": {
+   "you": "Du hast jede Meile zurückgelegt, die Apollo 17 auf dem Mond gefahren ist.",
+   "me": "Ich habe jede Meile zurückgelegt, die Apollo 17 auf dem Mond gefahren ist."
+  },
+  "almost": {
+   "you": "Du hast fast jede Meile zurückgelegt, die Apollo 17 auf dem Mond gefahren ist.",
+   "me": "Ich habe fast jede Meile zurückgelegt, die Apollo 17 auf dem Mond gefahren ist."
+  },
+  "multiple": {
+   "you": "Du hast alle Mondfahrten von Apollo 17 {n}mal zurückgelegt.",
+   "me": "Ich habe alle Mondfahrten von Apollo 17 {n}mal zurückgelegt."
+  },
+  "almost_multiple": {
+   "you": "Du hast alle Mondfahrten von Apollo 17 fast {n}mal zurückgelegt.",
+   "me": "Ich habe alle Mondfahrten von Apollo 17 fast {n}mal zurückgelegt."
+  },
+  "more": {
+   "you": "Du hast jede Meile zurückgelegt, die Apollo 17 auf dem Mond gefahren ist, und noch etwas mehr.",
+   "me": "Ich habe jede Meile zurückgelegt, die Apollo 17 auf dem Mond gefahren ist, und noch etwas mehr."
+  },
+  "more_multiple": {
+   "you": "Du hast alle Mondfahrten von Apollo 17 mehr als {n}mal zurückgelegt.",
+   "me": "Ich habe alle Mondfahrten von Apollo 17 mehr als {n}mal zurückgelegt."
+  },
+  "detail": "Drei Tage Fahrt zusammengerechnet."
+ },
+ "curiosity_climb": {
+  "exact": {
+   "you": "Du hast erklommen, wofür der Rover Curiosity auf dem Mars 14 Jahre gebraucht hat.",
+   "me": "Ich habe erklommen, wofür der Rover Curiosity auf dem Mars 14 Jahre gebraucht hat."
+  },
+  "almost": {
+   "you": "Du hast fast erklommen, wofür der Rover Curiosity auf dem Mars 14 Jahre gebraucht hat.",
+   "me": "Ich habe fast erklommen, wofür der Rover Curiosity auf dem Mars 14 Jahre gebraucht hat."
+  },
+  "multiple": {
+   "you": "Du hast {n}mal erklommen, was der Rover Curiosity auf dem Mars hochgeklettert ist.",
+   "me": "Ich habe {n}mal erklommen, was der Rover Curiosity auf dem Mars hochgeklettert ist."
+  },
+  "almost_multiple": {
+   "you": "Du hast fast {n}mal erklommen, was der Rover Curiosity auf dem Mars hochgeklettert ist.",
+   "me": "Ich habe fast {n}mal erklommen, was der Rover Curiosity auf dem Mars hochgeklettert ist."
+  },
+  "more": {
+   "you": "Du hast erklommen, wofür der Rover Curiosity auf dem Mars 14 Jahre gebraucht hat, und noch etwas mehr.",
+   "me": "Ich habe erklommen, wofür der Rover Curiosity auf dem Mars 14 Jahre gebraucht hat, und noch etwas mehr."
+  },
+  "more_multiple": {
+   "you": "Du hast mehr als {n}mal erklommen, was der Rover Curiosity auf dem Mars hochgeklettert ist.",
+   "me": "Ich habe mehr als {n}mal erklommen, was der Rover Curiosity auf dem Mars hochgeklettert ist."
+  },
+  "detail": "Gewonnene Höhe, Stand August 2026. Vielleicht ist er seitdem höher gekommen."
+ },
+ "mail_round": {
+  "exact": {
+   "you": "Du hast den Arbeitstag einer Postzustellkraft erlaufen.",
+   "me": "Ich habe den Arbeitstag einer Postzustellkraft erlaufen."
+  },
+  "almost": {
+   "you": "Du hast fast den Arbeitstag einer Postzustellkraft erlaufen.",
+   "me": "Ich habe fast den Arbeitstag einer Postzustellkraft erlaufen."
+  },
+  "multiple": {
+   "you": "Du hast {n} Zustelltouren erlaufen.",
+   "me": "Ich habe {n} Zustelltouren erlaufen."
+  },
+  "almost_multiple": {
+   "you": "Du hast fast {n} Zustelltouren erlaufen.",
+   "me": "Ich habe fast {n} Zustelltouren erlaufen."
+  },
+  "more": {
+   "you": "Du hast den Arbeitstag einer Postzustellkraft erlaufen und noch etwas mehr.",
+   "me": "Ich habe den Arbeitstag einer Postzustellkraft erlaufen und noch etwas mehr."
+  },
+  "more_multiple": {
+   "you": "Du hast mehr als {n} Zustelltouren erlaufen.",
+   "me": "Ich habe mehr als {n} Zustelltouren erlaufen."
+  },
+  "detail": "Aus einer kleinen US-Studie mit Schrittzählern von 2007, aus Schritten geschätzt."
+ },
+ "channel_width": {
+  "exact": {
+   "you": "Du hast die Strecke von England nach Frankreich geschafft.",
+   "me": "Ich habe die Strecke von England nach Frankreich geschafft."
+  },
+  "almost": {
+   "you": "Du hast fast die Strecke von England nach Frankreich geschafft.",
+   "me": "Ich habe fast die Strecke von England nach Frankreich geschafft."
+  },
+  "multiple": {
+   "you": "Du hast die Breite des Ärmelkanals {n}mal geschafft.",
+   "me": "Ich habe die Breite des Ärmelkanals {n}mal geschafft."
+  },
+  "almost_multiple": {
+   "you": "Du hast die Breite des Ärmelkanals fast {n}mal geschafft.",
+   "me": "Ich habe die Breite des Ärmelkanals fast {n}mal geschafft."
+  },
+  "more": {
+   "you": "Du hast die Strecke von England nach Frankreich geschafft und noch etwas mehr.",
+   "me": "Ich habe die Strecke von England nach Frankreich geschafft und noch etwas mehr."
+  },
+  "more_multiple": {
+   "you": "Du hast die Breite des Ärmelkanals mehr als {n}mal geschafft.",
+   "me": "Ich habe die Breite des Ärmelkanals mehr als {n}mal geschafft."
+  },
+  "detail": "An der schmalsten Stelle."
+ },
+ "great_blue_hole": {
+  "exact": {
+   "you": "Du hast die Tiefe des Great Blue Hole erklommen.",
+   "me": "Ich habe die Tiefe des Great Blue Hole erklommen."
+  },
+  "almost": {
+   "you": "Du hast fast die Tiefe des Great Blue Hole erklommen.",
+   "me": "Ich habe fast die Tiefe des Great Blue Hole erklommen."
+  },
+  "multiple": {
+   "you": "Du hast die Tiefe des Great Blue Hole {n}mal erklommen.",
+   "me": "Ich habe die Tiefe des Great Blue Hole {n}mal erklommen."
+  },
+  "almost_multiple": {
+   "you": "Du hast die Tiefe des Great Blue Hole fast {n}mal erklommen.",
+   "me": "Ich habe die Tiefe des Great Blue Hole fast {n}mal erklommen."
+  },
+  "more": {
+   "you": "Du hast die Tiefe des Great Blue Hole erklommen und noch etwas mehr.",
+   "me": "Ich habe die Tiefe des Great Blue Hole erklommen und noch etwas mehr."
+  },
+  "more_multiple": {
+   "you": "Du hast die Tiefe des Great Blue Hole mehr als {n}mal erklommen.",
+   "me": "Ich habe die Tiefe des Great Blue Hole mehr als {n}mal erklommen."
+  },
+  "detail": "Seine Tiefe, hier als Höhe gezählt."
+ },
+ "blue_whale_swim": {
+  "multiple": {
+   "you": "Du bist die Länge des längsten je gemessenen Blauwals {n}mal geschwommen.",
+   "me": "Ich bin die Länge des längsten je gemessenen Blauwals {n}mal geschwommen."
+  },
+  "detail": "Der längste, den die Forschung je gemessen hat. Die meisten sind kürzer."
+ },
+ "full_triathlon_swim": {
+  "exact": {
+   "you": "Du bist die Schwimmstrecke eines Triathlons über die Langdistanz geschwommen.",
+   "me": "Ich bin die Schwimmstrecke eines Triathlons über die Langdistanz geschwommen."
+  },
+  "almost": {
+   "you": "Du bist fast die Schwimmstrecke eines Triathlons über die Langdistanz geschwommen.",
+   "me": "Ich bin fast die Schwimmstrecke eines Triathlons über die Langdistanz geschwommen."
+  },
+  "multiple": {
+   "you": "Du bist {n} Schwimmstrecken der Triathlon-Langdistanz geschwommen.",
+   "me": "Ich bin {n} Schwimmstrecken der Triathlon-Langdistanz geschwommen."
+  },
+  "almost_multiple": {
+   "you": "Du bist fast {n} Schwimmstrecken der Triathlon-Langdistanz geschwommen.",
+   "me": "Ich bin fast {n} Schwimmstrecken der Triathlon-Langdistanz geschwommen."
+  },
+  "more": {
+   "you": "Du bist die Schwimmstrecke eines Triathlons über die Langdistanz geschwommen und noch etwas mehr.",
+   "me": "Ich bin die Schwimmstrecke eines Triathlons über die Langdistanz geschwommen und noch etwas mehr."
+  },
+  "more_multiple": {
+   "you": "Du bist mehr als {n} Schwimmstrecken der Triathlon-Langdistanz geschwommen.",
+   "me": "Ich bin mehr als {n} Schwimmstrecken der Triathlon-Langdistanz geschwommen."
+  },
+  "detail": "Der Schwimmteil eines Triathlons über die Langdistanz."
+ },
+ "alpe_dhuez_ride": {
+  "exact": {
+   "you": "Du bist die Straße hinauf nach Alpe d’Huez geradelt.",
+   "me": "Ich bin die Straße hinauf nach Alpe d’Huez geradelt."
+  },
+  "almost": {
+   "you": "Du bist fast die Straße hinauf nach Alpe d’Huez geradelt.",
+   "me": "Ich bin fast die Straße hinauf nach Alpe d’Huez geradelt."
+  },
+  "multiple": {
+   "you": "Du bist die Straße hinauf nach Alpe d’Huez {n}mal geradelt.",
+   "me": "Ich bin die Straße hinauf nach Alpe d’Huez {n}mal geradelt."
+  },
+  "almost_multiple": {
+   "you": "Du bist die Straße hinauf nach Alpe d’Huez fast {n}mal geradelt.",
+   "me": "Ich bin die Straße hinauf nach Alpe d’Huez fast {n}mal geradelt."
+  },
+  "more": {
+   "you": "Du bist die Straße hinauf nach Alpe d’Huez geradelt und noch etwas mehr.",
+   "me": "Ich bin die Straße hinauf nach Alpe d’Huez geradelt und noch etwas mehr."
+  },
+  "more_multiple": {
+   "you": "Du bist die Straße hinauf nach Alpe d’Huez mehr als {n}mal geradelt.",
+   "me": "Ich bin die Straße hinauf nach Alpe d’Huez mehr als {n}mal geradelt."
+  },
+  "detail": "Nur die Straßenlänge, ohne die Höhenmeter."
+ },
+ "wheel_basketball_game": {
+  "exact": {
+   "you": "Du bist so weit gerollt wie jemand in einem ganzen internationalen Spiel im Rollstuhlbasketball.",
+   "me": "Ich bin so weit gerollt wie jemand in einem ganzen internationalen Spiel im Rollstuhlbasketball."
+  },
+  "almost": {
+   "you": "Du bist fast so weit gerollt wie jemand in einem ganzen internationalen Spiel im Rollstuhlbasketball.",
+   "me": "Ich bin fast so weit gerollt wie jemand in einem ganzen internationalen Spiel im Rollstuhlbasketball."
+  },
+  "multiple": {
+   "you": "Du bist so weit gerollt wie jemand in {n} ganzen Spielen im Rollstuhlbasketball.",
+   "me": "Ich bin so weit gerollt wie jemand in {n} ganzen Spielen im Rollstuhlbasketball."
+  },
+  "almost_multiple": {
+   "you": "Du bist so weit gerollt wie jemand in fast {n} ganzen Spielen im Rollstuhlbasketball.",
+   "me": "Ich bin so weit gerollt wie jemand in fast {n} ganzen Spielen im Rollstuhlbasketball."
+  },
+  "more": {
+   "you": "Du bist so weit gerollt wie jemand in einem ganzen internationalen Spiel im Rollstuhlbasketball und noch etwas mehr.",
+   "me": "Ich bin so weit gerollt wie jemand in einem ganzen internationalen Spiel im Rollstuhlbasketball und noch etwas mehr."
+  },
+  "more_multiple": {
+   "you": "Du bist so weit gerollt wie jemand in mehr als {n} ganzen Spielen im Rollstuhlbasketball.",
+   "me": "Ich bin so weit gerollt wie jemand in mehr als {n} ganzen Spielen im Rollstuhlbasketball."
+  },
+  "detail": "Aus einem vermessenen Spiel."
+ },
+ "apollo11_whole_walk": {
+  "exact": {
+   "you": "Du hast den ganzen Mondspaziergang von Apollo 11 geschafft.",
+   "me": "Ich habe den ganzen Mondspaziergang von Apollo 11 geschafft."
+  },
+  "almost": {
+   "you": "Du hast fast den ganzen Mondspaziergang von Apollo 11 geschafft.",
+   "me": "Ich habe fast den ganzen Mondspaziergang von Apollo 11 geschafft."
+  },
+  "multiple": {
+   "you": "Du hast den ganzen Mondspaziergang von Apollo 11 {n}mal geschafft.",
+   "me": "Ich habe den ganzen Mondspaziergang von Apollo 11 {n}mal geschafft."
+  },
+  "almost_multiple": {
+   "you": "Du hast den ganzen Mondspaziergang von Apollo 11 fast {n}mal geschafft.",
+   "me": "Ich habe den ganzen Mondspaziergang von Apollo 11 fast {n}mal geschafft."
+  },
+  "more": {
+   "you": "Du hast den ganzen Mondspaziergang von Apollo 11 geschafft und noch etwas mehr.",
+   "me": "Ich habe den ganzen Mondspaziergang von Apollo 11 geschafft und noch etwas mehr."
+  },
+  "more_multiple": {
+   "you": "Du hast den ganzen Mondspaziergang von Apollo 11 mehr als {n}mal geschafft.",
+   "me": "Ich habe den ganzen Mondspaziergang von Apollo 11 mehr als {n}mal geschafft."
+  },
+  "detail": "Etwa 0,6 Meilen: alles, was die Crew auf dem Mond gelaufen ist."
+ },
+ "jp_shibayama_railway": {
+  "exact": {
+   "you": "Du hast die ganze Strecke eines Bahnunternehmens geschafft. Die Shibayama-Bahn ist 1,4 Meilen lang.",
+   "me": "Ich habe die ganze Strecke eines Bahnunternehmens geschafft. Die Shibayama-Bahn ist 1,4 Meilen lang."
+  },
+  "almost": {
+   "you": "Du hast fast die ganze Strecke eines Bahnunternehmens geschafft. Die Shibayama-Bahn ist 1,4 Meilen lang.",
+   "me": "Ich habe fast die ganze Strecke eines Bahnunternehmens geschafft. Die Shibayama-Bahn ist 1,4 Meilen lang."
+  },
+  "multiple": {
+   "you": "Du hast die Länge der ganzen Shibayama-Bahn {n}mal geschafft.",
+   "me": "Ich habe die Länge der ganzen Shibayama-Bahn {n}mal geschafft."
+  },
+  "almost_multiple": {
+   "you": "Du hast die Länge der ganzen Shibayama-Bahn fast {n}mal geschafft.",
+   "me": "Ich habe die Länge der ganzen Shibayama-Bahn fast {n}mal geschafft."
+  },
+  "more": {
+   "you": "Du hast mehr als die ganze Strecke eines Bahnunternehmens geschafft. Die Shibayama-Bahn ist 1,4 Meilen lang.",
+   "me": "Ich habe mehr als die ganze Strecke eines Bahnunternehmens geschafft. Die Shibayama-Bahn ist 1,4 Meilen lang."
+  },
+  "more_multiple": {
+   "you": "Du hast die Länge der ganzen Shibayama-Bahn mehr als {n}mal geschafft.",
+   "me": "Ich habe die Länge der ganzen Shibayama-Bahn mehr als {n}mal geschafft."
+  },
+  "detail": "Sie nennt sich stolz Japans kürzeste Eisenbahn."
+ },
+ "banpo_rainbow_fountain": {
+  "exact": {
+   "you": "Du hast die volle Länge von Seouls Regenbogen-Brückenbrunnen geschafft, beide Seiten zusammen.",
+   "me": "Ich habe die volle Länge von Seouls Regenbogen-Brückenbrunnen geschafft, beide Seiten zusammen."
+  },
+  "almost": {
+   "you": "Du hast fast die volle Länge von Seouls Regenbogen-Brückenbrunnen geschafft, beide Seiten zusammen.",
+   "me": "Ich habe fast die volle Länge von Seouls Regenbogen-Brückenbrunnen geschafft, beide Seiten zusammen."
+  },
+  "multiple": {
+   "you": "Du hast die volle Länge von Seouls Regenbogen-Brückenbrunnen {n}mal geschafft, beide Seiten inklusive.",
+   "me": "Ich habe die volle Länge von Seouls Regenbogen-Brückenbrunnen {n}mal geschafft, beide Seiten inklusive."
+  },
+  "almost_multiple": {
+   "you": "Du hast die volle Länge von Seouls Regenbogen-Brückenbrunnen fast {n}mal geschafft, beide Seiten inklusive.",
+   "me": "Ich habe die volle Länge von Seouls Regenbogen-Brückenbrunnen fast {n}mal geschafft, beide Seiten inklusive."
+  },
+  "more": {
+   "you": "Du hast die volle Länge von Seouls Regenbogen-Brückenbrunnen geschafft, beide Seiten zusammen, und noch etwas mehr.",
+   "me": "Ich habe die volle Länge von Seouls Regenbogen-Brückenbrunnen geschafft, beide Seiten zusammen, und noch etwas mehr."
+  },
+  "more_multiple": {
+   "you": "Du hast die volle Länge von Seouls Regenbogen-Brückenbrunnen mehr als {n}mal geschafft, beide Seiten inklusive.",
+   "me": "Ich habe die volle Länge von Seouls Regenbogen-Brückenbrunnen mehr als {n}mal geschafft, beide Seiten inklusive."
+  },
+  "detail": "Eine Brücke, die den Fluss gießt. 380 Düsen, mit Musik."
+ },
+ "sun_moon_lake_swim": {
+  "exact": {
+   "you": "Du bist die Strecke der Querung des Sonne-Mond-Sees geschwommen.",
+   "me": "Ich bin die Strecke der Querung des Sonne-Mond-Sees geschwommen."
+  },
+  "almost": {
+   "you": "Du bist fast die Strecke der Querung des Sonne-Mond-Sees geschwommen.",
+   "me": "Ich bin fast die Strecke der Querung des Sonne-Mond-Sees geschwommen."
+  },
+  "multiple": {
+   "you": "Du bist die Strecke der Querung des Sonne-Mond-Sees {n}mal geschwommen.",
+   "me": "Ich bin die Strecke der Querung des Sonne-Mond-Sees {n}mal geschwommen."
+  },
+  "almost_multiple": {
+   "you": "Du bist die Strecke der Querung des Sonne-Mond-Sees fast {n}mal geschwommen.",
+   "me": "Ich bin die Strecke der Querung des Sonne-Mond-Sees fast {n}mal geschwommen."
+  },
+  "more": {
+   "you": "Du bist die Strecke der Querung des Sonne-Mond-Sees geschwommen und noch etwas mehr.",
+   "me": "Ich bin die Strecke der Querung des Sonne-Mond-Sees geschwommen und noch etwas mehr."
+  },
+  "more_multiple": {
+   "you": "Du bist die Strecke der Querung des Sonne-Mond-Sees mehr als {n}mal geschwommen.",
+   "me": "Ich bin die Strecke der Querung des Sonne-Mond-Sees mehr als {n}mal geschwommen."
+  },
+  "detail": "Beim Original gibt es alle 164 Fuß schwimmende Plattformen mit Snacks. Du hattest vielleicht weniger."
+ },
+ "miniatur_wunderland_track": {
+  "exact": {
+   "me": "Ich habe so viel Strecke geschafft, wie im Miniatur Wunderland in Hamburg an Gleisen liegt."
+  },
+  "almost": {
+   "me": "Ich habe fast so viel Strecke geschafft, wie im Miniatur Wunderland in Hamburg an Gleisen liegt."
+  },
+  "multiple": {
+   "me": "Ich habe die Länge aller Gleise im Miniatur Wunderland in Hamburg {n}mal geschafft."
+  },
+  "almost_multiple": {
+   "you": "Du hast die Länge aller Gleise im Miniatur Wunderland in Hamburg fast {n}mal geschafft.",
+   "me": "Ich habe die Länge aller Gleise im Miniatur Wunderland in Hamburg fast {n}mal geschafft."
+  },
+  "more": {
+   "you": "Du hast so viel Strecke geschafft, wie im Miniatur Wunderland in Hamburg an Gleisen liegt, und noch etwas mehr.",
+   "me": "Ich habe so viel Strecke geschafft, wie im Miniatur Wunderland in Hamburg an Gleisen liegt, und noch etwas mehr."
+  },
+  "more_multiple": {
+   "you": "Du hast die Länge aller Gleise im Miniatur Wunderland in Hamburg mehr als {n}mal geschafft.",
+   "me": "Ich habe die Länge aller Gleise im Miniatur Wunderland in Hamburg mehr als {n}mal geschafft."
+  },
+  "detail": "45 kleine Züge haben dort nur eine Aufgabe: die Schienen putzen."
+ },
+ "zuidplaspolder_to_sea_level": {
+  "exact": {
+   "you": "Du bist hoch genug gestiegen, um vom tiefsten Punkt der Niederlande auf Meereshöhe zu kommen.",
+   "me": "Ich bin hoch genug gestiegen, um vom tiefsten Punkt der Niederlande auf Meereshöhe zu kommen."
+  },
+  "almost": {
+   "you": "Du bist fast hoch genug gestiegen, um vom tiefsten Punkt der Niederlande auf Meereshöhe zu kommen.",
+   "me": "Ich bin fast hoch genug gestiegen, um vom tiefsten Punkt der Niederlande auf Meereshöhe zu kommen."
+  },
+  "multiple": {
+   "you": "Du bist {n}mal hoch genug gestiegen, um vom tiefsten Punkt der Niederlande auf Meereshöhe zu kommen.",
+   "me": "Ich bin {n}mal hoch genug gestiegen, um vom tiefsten Punkt der Niederlande auf Meereshöhe zu kommen."
+  },
+  "almost_multiple": {
+   "you": "Du bist fast {n}mal hoch genug gestiegen, um vom tiefsten Punkt der Niederlande auf Meereshöhe zu kommen.",
+   "me": "Ich bin fast {n}mal hoch genug gestiegen, um vom tiefsten Punkt der Niederlande auf Meereshöhe zu kommen."
+  },
+  "more": {
+   "you": "Du bist hoch genug gestiegen, um vom tiefsten Punkt der Niederlande auf Meereshöhe zu kommen, und noch etwas mehr.",
+   "me": "Ich bin hoch genug gestiegen, um vom tiefsten Punkt der Niederlande auf Meereshöhe zu kommen, und noch etwas mehr."
+  },
+  "more_multiple": {
+   "you": "Du bist mehr als {n}mal hoch genug gestiegen, um vom tiefsten Punkt der Niederlande auf Meereshöhe zu kommen.",
+   "me": "Ich bin mehr als {n}mal hoch genug gestiegen, um vom tiefsten Punkt der Niederlande auf Meereshöhe zu kommen."
+  },
+  "detail": "Etwas mehr als zwei Stockwerke Treppen, und du wärst auf Höhe des Meeres."
+ },
+ "vansbrosimningen": {
+  "exact": {
+   "you": "Du bist die Strecke der Vansbrosimningen geschwommen, des großen Flussschwimmens in Schweden.",
+   "me": "Ich bin die Strecke der Vansbrosimningen geschwommen, des großen Flussschwimmens in Schweden."
+  },
+  "almost": {
+   "you": "Du bist fast die Strecke der Vansbrosimningen geschwommen, des großen Flussschwimmens in Schweden.",
+   "me": "Ich bin fast die Strecke der Vansbrosimningen geschwommen, des großen Flussschwimmens in Schweden."
+  },
+  "multiple": {
+   "you": "Du bist die Strecke von Schwedens großem Flussschwimmen {n}mal geschwommen.",
+   "me": "Ich bin die Strecke von Schwedens großem Flussschwimmen {n}mal geschwommen."
+  },
+  "almost_multiple": {
+   "you": "Du bist die Strecke von Schwedens großem Flussschwimmen fast {n}mal geschwommen.",
+   "me": "Ich bin die Strecke von Schwedens großem Flussschwimmen fast {n}mal geschwommen."
+  },
+  "more": {
+   "you": "Du bist die Strecke der Vansbrosimningen geschwommen, des großen Flussschwimmens in Schweden, und noch etwas mehr.",
+   "me": "Ich bin die Strecke der Vansbrosimningen geschwommen, des großen Flussschwimmens in Schweden, und noch etwas mehr."
+  },
+  "more_multiple": {
+   "you": "Du bist die Strecke von Schwedens großem Flussschwimmen mehr als {n}mal geschwommen.",
+   "me": "Ich bin die Strecke von Schwedens großem Flussschwimmen mehr als {n}mal geschwommen."
+  },
+  "detail": "Im Original etwa 1,2 Meilen mit der Strömung, dann 0,6 dagegen. Vermutlich wegen der Balance."
+ },
+ "norwegian_mil": {
+  "exact": {
+   "you": "Du hast eine norwegische Meile geschafft.",
+   "me": "Ich habe eine norwegische Meile geschafft."
+  },
+  "almost": {
+   "you": "Du hast fast eine norwegische Meile geschafft.",
+   "me": "Ich habe fast eine norwegische Meile geschafft."
+  },
+  "multiple": {
+   "you": "Du hast {n} norwegische Meilen geschafft.",
+   "me": "Ich habe {n} norwegische Meilen geschafft."
+  },
+  "almost_multiple": {
+   "you": "Du hast fast {n} norwegische Meilen geschafft.",
+   "me": "Ich habe fast {n} norwegische Meilen geschafft."
+  },
+  "more": {
+   "you": "Du hast eine norwegische Meile geschafft und noch etwas mehr.",
+   "me": "Ich habe eine norwegische Meile geschafft und noch etwas mehr."
+  },
+  "more_multiple": {
+   "you": "Du hast mehr als {n} norwegische Meilen geschafft.",
+   "me": "Ich habe mehr als {n} norwegische Meilen geschafft."
+  },
+  "detail": "Das sind 6,2 Meilen. Wenn jemand aus Norwegen „nur eine Meile“ sagt, frag lieber nach."
+ },
+ "himmelbjerget_height": {
+  "exact": {
+   "you": "Du hast die Höhe von Dänemarks Himmelsberg erklommen.",
+   "me": "Ich habe die Höhe von Dänemarks Himmelsberg erklommen."
+  },
+  "almost": {
+   "you": "Du hast fast die Höhe von Dänemarks Himmelsberg erklommen.",
+   "me": "Ich habe fast die Höhe von Dänemarks Himmelsberg erklommen."
+  },
+  "multiple": {
+   "you": "Du hast die Höhe von Dänemarks Himmelsberg {n}mal erklommen.",
+   "me": "Ich habe die Höhe von Dänemarks Himmelsberg {n}mal erklommen."
+  },
+  "almost_multiple": {
+   "you": "Du hast die Höhe von Dänemarks Himmelsberg fast {n}mal erklommen.",
+   "me": "Ich habe die Höhe von Dänemarks Himmelsberg fast {n}mal erklommen."
+  },
+  "more": {
+   "you": "Du hast die Höhe von Dänemarks Himmelsberg erklommen und noch etwas mehr.",
+   "me": "Ich habe die Höhe von Dänemarks Himmelsberg erklommen und noch etwas mehr."
+  },
+  "more_multiple": {
+   "you": "Du hast die Höhe von Dänemarks Himmelsberg mehr als {n}mal erklommen.",
+   "me": "Ich habe die Höhe von Dänemarks Himmelsberg mehr als {n}mal erklommen."
+  },
+  "about": {
+   "you": "Du hast etwa die Höhe von Dänemarks Himmelsberg erklommen.",
+   "me": "Ich habe etwa die Höhe von Dänemarks Himmelsberg erklommen."
+  },
+  "detail": "482 Fuß über dem Meer. In Dänemark ist das der Himmel."
+ },
+ "poronkusema": {
+  "exact": {
+   "you": "Du hast ein Poronkusema geschafft: so weit kommt ein Rentier zwischen zwei Pinkelpausen.",
+   "me": "Ich habe ein Poronkusema geschafft: so weit kommt ein Rentier zwischen zwei Pinkelpausen."
+  },
+  "almost": {
+   "you": "Du hast fast ein Poronkusema geschafft: so weit kommt ein Rentier zwischen zwei Pinkelpausen.",
+   "me": "Ich habe fast ein Poronkusema geschafft: so weit kommt ein Rentier zwischen zwei Pinkelpausen."
+  },
+  "multiple": {
+   "you": "Du hast {n} Poronkusema geschafft. Eines ist die Strecke, die ein Rentier zwischen zwei Pinkelpausen schafft.",
+   "me": "Ich habe {n} Poronkusema geschafft. Eines ist die Strecke, die ein Rentier zwischen zwei Pinkelpausen schafft."
+  },
+  "almost_multiple": {
+   "you": "Du hast fast {n} Poronkusema geschafft. Eines ist die Strecke, die ein Rentier zwischen zwei Pinkelpausen schafft.",
+   "me": "Ich habe fast {n} Poronkusema geschafft. Eines ist die Strecke, die ein Rentier zwischen zwei Pinkelpausen schafft."
+  },
+  "more": {
+   "you": "Du hast mehr als ein Poronkusema geschafft: so weit kommt ein Rentier zwischen zwei Pinkelpausen.",
+   "me": "Ich habe mehr als ein Poronkusema geschafft: so weit kommt ein Rentier zwischen zwei Pinkelpausen."
+  },
+  "more_multiple": {
+   "you": "Du hast mehr als {n} Poronkusema geschafft. Eines ist die Strecke, die ein Rentier zwischen zwei Pinkelpausen schafft.",
+   "me": "Ich habe mehr als {n} Poronkusema geschafft. Eines ist die Strecke, die ein Rentier zwischen zwei Pinkelpausen schafft."
+  },
+  "detail": "Ein echtes altes finnisches Maß: höchstens etwa 4,7 Meilen, bei schlechtem Schnee weniger. Für diese App wurde kein Rentier befragt."
+ },
+ "longest_baguette": {
+  "exact": {
+   "you": "Du hast die ganze Länge des längsten Baguettes der Welt geschafft.",
+   "me": "Ich habe die ganze Länge des längsten Baguettes der Welt geschafft."
+  },
+  "almost": {
+   "you": "Du hast fast die ganze Länge des längsten Baguettes der Welt geschafft.",
+   "me": "Ich habe fast die ganze Länge des längsten Baguettes der Welt geschafft."
+  },
+  "multiple": {
+   "you": "Du hast das längste Baguette der Welt {n}mal in voller Länge geschafft.",
+   "me": "Ich habe das längste Baguette der Welt {n}mal in voller Länge geschafft."
+  },
+  "almost_multiple": {
+   "you": "Du hast das längste Baguette der Welt fast {n}mal in voller Länge geschafft.",
+   "me": "Ich habe das längste Baguette der Welt fast {n}mal in voller Länge geschafft."
+  },
+  "more": {
+   "you": "Du hast die ganze Länge des längsten Baguettes der Welt geschafft und noch etwas mehr.",
+   "me": "Ich habe die ganze Länge des längsten Baguettes der Welt geschafft und noch etwas mehr."
+  },
+  "more_multiple": {
+   "you": "Du hast das längste Baguette der Welt mehr als {n}mal in voller Länge geschafft.",
+   "me": "Ich habe das längste Baguette der Welt mehr als {n}mal in voller Länge geschafft."
+  },
+  "detail": "461 Fuß, 2024 in Suresnes gebacken. Es passt in keinen Fahrradkorb."
+ },
+ "montreal_circuit_lap": {
+  "exact": {
+   "you": "Du hast die Distanz einer ganzen Runde auf der Grand-Prix-Strecke von Montréal mit dem Rad geschafft.",
+   "me": "Ich habe die Distanz einer ganzen Runde auf der Grand-Prix-Strecke von Montréal mit dem Rad geschafft."
+  },
+  "almost": {
+   "you": "Du hast fast die Distanz einer ganzen Runde auf der Grand-Prix-Strecke von Montréal mit dem Rad geschafft.",
+   "me": "Ich habe fast die Distanz einer ganzen Runde auf der Grand-Prix-Strecke von Montréal mit dem Rad geschafft."
+  },
+  "multiple": {
+   "you": "Du hast die Distanz von {n} Runden auf der Grand-Prix-Strecke von Montréal mit dem Rad geschafft.",
+   "me": "Ich habe die Distanz von {n} Runden auf der Grand-Prix-Strecke von Montréal mit dem Rad geschafft."
+  },
+  "almost_multiple": {
+   "you": "Du hast die Distanz von fast {n} Runden auf der Grand-Prix-Strecke von Montréal mit dem Rad geschafft.",
+   "me": "Ich habe die Distanz von fast {n} Runden auf der Grand-Prix-Strecke von Montréal mit dem Rad geschafft."
+  },
+  "more": {
+   "you": "Du hast die Distanz einer ganzen Runde auf der Grand-Prix-Strecke von Montréal mit dem Rad geschafft und noch etwas mehr.",
+   "me": "Ich habe die Distanz einer ganzen Runde auf der Grand-Prix-Strecke von Montréal mit dem Rad geschafft und noch etwas mehr."
+  },
+  "more_multiple": {
+   "you": "Du hast die Distanz von mehr als {n} Runden auf der Grand-Prix-Strecke von Montréal mit dem Rad geschafft.",
+   "me": "Ich habe die Distanz von mehr als {n} Runden auf der Grand-Prix-Strecke von Montréal mit dem Rad geschafft."
+  },
+  "detail": "Außerhalb der Rennzeit sind Räder dort willkommen. Niemand wechselt dir in zwei Sekunden die Reifen."
+ },
+ "stelvio_ride": {
+  "exact": {
+   "you": "Du bist so weit geradelt wie die Auffahrt zum Stilfser Joch.",
+   "me": "Ich bin so weit geradelt wie die Auffahrt zum Stilfser Joch."
+  },
+  "almost": {
+   "you": "Du bist fast so weit geradelt wie die Auffahrt zum Stilfser Joch.",
+   "me": "Ich bin fast so weit geradelt wie die Auffahrt zum Stilfser Joch."
+  },
+  "multiple": {
+   "you": "Du bist die Länge der Auffahrt zum Stilfser Joch {n}mal geradelt.",
+   "me": "Ich bin die Länge der Auffahrt zum Stilfser Joch {n}mal geradelt."
+  },
+  "almost_multiple": {
+   "you": "Du bist die Länge der Auffahrt zum Stilfser Joch fast {n}mal geradelt.",
+   "me": "Ich bin die Länge der Auffahrt zum Stilfser Joch fast {n}mal geradelt."
+  },
+  "more": {
+   "you": "Du bist so weit geradelt wie die Auffahrt zum Stilfser Joch und noch etwas mehr.",
+   "me": "Ich bin so weit geradelt wie die Auffahrt zum Stilfser Joch und noch etwas mehr."
+  },
+  "more_multiple": {
+   "you": "Du bist die Länge der Auffahrt zum Stilfser Joch mehr als {n}mal geradelt.",
+   "me": "Ich bin die Länge der Auffahrt zum Stilfser Joch mehr als {n}mal geradelt."
+  },
+  "detail": "Das Original hat 48 nummerierte Kehren, falls dir die Zählung oder die Hoffnung abhandenkommt."
+ },
+ "iberian_lynx_day": {
+  "exact": {
+   "you": "Du hast so viel Strecke geschafft wie ein Pardelluchs an einem durchschnittlichen Tag.",
+   "me": "Ich habe so viel Strecke geschafft wie ein Pardelluchs an einem durchschnittlichen Tag."
+  },
+  "almost": {
+   "you": "Du hast fast so viel Strecke geschafft wie ein Pardelluchs an einem durchschnittlichen Tag.",
+   "me": "Ich habe fast so viel Strecke geschafft wie ein Pardelluchs an einem durchschnittlichen Tag."
+  },
+  "multiple": {
+   "you": "Du hast so viel Strecke geschafft wie ein Pardelluchs in {n} Tagen.",
+   "me": "Ich habe so viel Strecke geschafft wie ein Pardelluchs in {n} Tagen."
+  },
+  "almost_multiple": {
+   "you": "Du hast so viel Strecke geschafft wie ein Pardelluchs in fast {n} Tagen.",
+   "me": "Ich habe so viel Strecke geschafft wie ein Pardelluchs in fast {n} Tagen."
+  },
+  "more": {
+   "you": "Du hast so viel Strecke geschafft wie ein Pardelluchs an einem durchschnittlichen Tag und noch etwas mehr.",
+   "me": "Ich habe so viel Strecke geschafft wie ein Pardelluchs an einem durchschnittlichen Tag und noch etwas mehr."
+  },
+  "more_multiple": {
+   "you": "Du hast so viel Strecke geschafft wie ein Pardelluchs in mehr als {n} Tagen.",
+   "me": "Ich habe so viel Strecke geschafft wie ein Pardelluchs in mehr als {n} Tagen."
+  },
+  "detail": "Der Luchs sucht dabei Kaninchen. Du hattest wahrscheinlich andere Gründe."
+ },
+ "angel_independencia_height": {
+  "exact": {
+   "you": "Du hast die Höhe des Unabhängigkeitsengels in Mexiko-Stadt erklommen.",
+   "me": "Ich habe die Höhe des Unabhängigkeitsengels in Mexiko-Stadt erklommen."
+  },
+  "almost": {
+   "you": "Du hast fast die Höhe des Unabhängigkeitsengels in Mexiko-Stadt erklommen.",
+   "me": "Ich habe fast die Höhe des Unabhängigkeitsengels in Mexiko-Stadt erklommen."
+  },
+  "multiple": {
+   "you": "Du hast die Höhe des Unabhängigkeitsengels in Mexiko-Stadt {n}mal erklommen.",
+   "me": "Ich habe die Höhe des Unabhängigkeitsengels in Mexiko-Stadt {n}mal erklommen."
+  },
+  "almost_multiple": {
+   "you": "Du hast die Höhe des Unabhängigkeitsengels in Mexiko-Stadt fast {n}mal erklommen.",
+   "me": "Ich habe die Höhe des Unabhängigkeitsengels in Mexiko-Stadt fast {n}mal erklommen."
+  },
+  "more": {
+   "you": "Du hast die Höhe des Unabhängigkeitsengels in Mexiko-Stadt erklommen und noch etwas mehr.",
+   "me": "Ich habe die Höhe des Unabhängigkeitsengels in Mexiko-Stadt erklommen und noch etwas mehr."
+  },
+  "more_multiple": {
+   "you": "Du hast die Höhe des Unabhängigkeitsengels in Mexiko-Stadt mehr als {n}mal erklommen.",
+   "me": "Ich habe die Höhe des Unabhängigkeitsengels in Mexiko-Stadt mehr als {n}mal erklommen."
+  },
+  "about": {
+   "you": "Du hast etwa die Höhe des Unabhängigkeitsengels in Mexiko-Stadt erklommen.",
+   "me": "Ich habe etwa die Höhe des Unabhängigkeitsengels in Mexiko-Stadt erklommen."
+  },
+  "detail": "Streng genommen ist der Engel eine geflügelte Siegesgöttin. Niemand bringt es übers Herz, das der Stadt zu sagen."
+ },
+ "sao_silvestre_race": {
+  "exact": {
+   "you": "Du hast die Distanz des Silvesterlaufs von São Paulo geschafft.",
+   "me": "Ich habe die Distanz des Silvesterlaufs von São Paulo geschafft."
+  },
+  "almost": {
+   "you": "Du hast fast die Distanz des Silvesterlaufs von São Paulo geschafft.",
+   "me": "Ich habe fast die Distanz des Silvesterlaufs von São Paulo geschafft."
+  },
+  "multiple": {
+   "you": "Du hast die Distanz des Silvesterlaufs von São Paulo {n}mal geschafft.",
+   "me": "Ich habe die Distanz des Silvesterlaufs von São Paulo {n}mal geschafft."
+  },
+  "almost_multiple": {
+   "you": "Du hast die Distanz des Silvesterlaufs von São Paulo fast {n}mal geschafft.",
+   "me": "Ich habe die Distanz des Silvesterlaufs von São Paulo fast {n}mal geschafft."
+  },
+  "more": {
+   "you": "Du hast die Distanz des Silvesterlaufs von São Paulo geschafft und noch etwas mehr.",
+   "me": "Ich habe die Distanz des Silvesterlaufs von São Paulo geschafft und noch etwas mehr."
+  },
+  "more_multiple": {
+   "you": "Du hast die Distanz des Silvesterlaufs von São Paulo mehr als {n}mal geschafft.",
+   "me": "Ich habe die Distanz des Silvesterlaufs von São Paulo mehr als {n}mal geschafft."
+  },
+  "detail": "Kurz vor Schluss geht es die Brigadeiro hinauf, weil jemandem der Dezember zu leicht war."
+ },
+ "ecopista_do_dao_ride": {
+  "exact": {
+   "you": "Du bist die ganze Länge des Bahnradwegs am Dão in Portugal geradelt.",
+   "me": "Ich bin die ganze Länge des Bahnradwegs am Dão in Portugal geradelt."
+  },
+  "almost": {
+   "you": "Du bist fast die ganze Länge des Bahnradwegs am Dão in Portugal geradelt.",
+   "me": "Ich bin fast die ganze Länge des Bahnradwegs am Dão in Portugal geradelt."
+  },
+  "multiple": {
+   "you": "Du bist die ganze Länge des Bahnradwegs am Dão in Portugal {n}mal geradelt.",
+   "me": "Ich bin die ganze Länge des Bahnradwegs am Dão in Portugal {n}mal geradelt."
+  },
+  "almost_multiple": {
+   "you": "Du bist die ganze Länge des Bahnradwegs am Dão in Portugal fast {n}mal geradelt.",
+   "me": "Ich bin die ganze Länge des Bahnradwegs am Dão in Portugal fast {n}mal geradelt."
+  },
+  "more": {
+   "you": "Du bist die ganze Länge des Bahnradwegs am Dão in Portugal geradelt und noch etwas mehr.",
+   "me": "Ich bin die ganze Länge des Bahnradwegs am Dão in Portugal geradelt und noch etwas mehr."
+  },
+  "more_multiple": {
+   "you": "Du bist die ganze Länge des Bahnradwegs am Dão in Portugal mehr als {n}mal geradelt.",
+   "me": "Ich bin die ganze Länge des Bahnradwegs am Dão in Portugal mehr als {n}mal geradelt."
+  },
+  "detail": "Früher eine Eisenbahn. Die Züge sind weg, die Aussicht nicht."
+ },
+ "wombat_night": {
+  "exact": {
+   "you": "Du hast so viel Strecke geschafft wie ein Wombat in einer großen Ausgehnacht.",
+   "me": "Ich habe so viel Strecke geschafft wie ein Wombat in einer großen Ausgehnacht."
+  },
+  "almost": {
+   "you": "Du hast fast so viel Strecke geschafft wie ein Wombat in einer großen Ausgehnacht.",
+   "me": "Ich habe fast so viel Strecke geschafft wie ein Wombat in einer großen Ausgehnacht."
+  },
+  "multiple": {
+   "you": "Du hast so viel Strecke geschafft wie ein Wombat in {n} großen Ausgehnächten.",
+   "me": "Ich habe so viel Strecke geschafft wie ein Wombat in {n} großen Ausgehnächten."
+  },
+  "almost_multiple": {
+   "you": "Du hast so viel Strecke geschafft wie ein Wombat in fast {n} großen Ausgehnächten.",
+   "me": "Ich habe so viel Strecke geschafft wie ein Wombat in fast {n} großen Ausgehnächten."
+  },
+  "more": {
+   "you": "Du hast so viel Strecke geschafft wie ein Wombat in einer großen Ausgehnacht und noch etwas mehr.",
+   "me": "Ich habe so viel Strecke geschafft wie ein Wombat in einer großen Ausgehnacht und noch etwas mehr."
+  },
+  "more_multiple": {
+   "you": "Du hast so viel Strecke geschafft wie ein Wombat in mehr als {n} großen Ausgehnächten.",
+   "me": "Ich habe so viel Strecke geschafft wie ein Wombat in mehr als {n} großen Ausgehnächten."
+  },
+  "detail": "Bis zu 2 Meilen, meist beim Grasfressen im Dunkeln. Ganz ohne Wertung."
+ },
+ "duquesne_incline_climb": {
+  "exact": {
+   "you": "Du bist so hoch gestiegen wie die Duquesne Incline in Pittsburgh.",
+   "me": "Ich bin so hoch gestiegen wie die Duquesne Incline in Pittsburgh."
+  },
+  "almost": {
+   "you": "Du bist fast so hoch gestiegen wie die Duquesne Incline in Pittsburgh.",
+   "me": "Ich bin fast so hoch gestiegen wie die Duquesne Incline in Pittsburgh."
+  },
+  "multiple": {
+   "you": "Du hast den Aufstieg der Duquesne Incline in Pittsburgh {n}mal geschafft.",
+   "me": "Ich habe den Aufstieg der Duquesne Incline in Pittsburgh {n}mal geschafft."
+  },
+  "almost_multiple": {
+   "you": "Du hast den Aufstieg der Duquesne Incline in Pittsburgh fast {n}mal geschafft.",
+   "me": "Ich habe den Aufstieg der Duquesne Incline in Pittsburgh fast {n}mal geschafft."
+  },
+  "more": {
+   "you": "Du bist so hoch gestiegen wie die Duquesne Incline in Pittsburgh und noch etwas mehr.",
+   "me": "Ich bin so hoch gestiegen wie die Duquesne Incline in Pittsburgh und noch etwas mehr."
+  },
+  "more_multiple": {
+   "you": "Du hast den Aufstieg der Duquesne Incline in Pittsburgh mehr als {n}mal geschafft.",
+   "me": "Ich habe den Aufstieg der Duquesne Incline in Pittsburgh mehr als {n}mal geschafft."
+  },
+  "detail": "Sie wurde 1877 eröffnet und fährt noch immer dieselben 400 Fuß rauf und runter. Die Aussicht scheint ihr zu gefallen."
+ },
+ "highest_parachute_jump": {
+  "exact": {
+   "you": "Senkrecht nach oben wärst du dort, wo der höchste Fallschirmsprung begann.",
+   "me": "Senkrecht nach oben wäre ich dort, wo der höchste Fallschirmsprung begann."
+  },
+  "almost": {
+   "you": "Senkrecht nach oben wärst du fast dort, wo der höchste Fallschirmsprung begann.",
+   "me": "Senkrecht nach oben wäre ich fast dort, wo der höchste Fallschirmsprung begann."
+  },
+  "multiple": {
+   "you": "Senkrecht nach oben ist das {n}mal der höchste Fallschirmsprung.",
+   "me": "Senkrecht nach oben ist das {n}mal der höchste Fallschirmsprung."
+  },
+  "almost_multiple": {
+   "you": "Senkrecht nach oben ist das fast {n}mal der höchste Fallschirmsprung.",
+   "me": "Senkrecht nach oben ist das fast {n}mal der höchste Fallschirmsprung."
+  },
+  "more": {
+   "you": "Senkrecht nach oben wärst du höher als dort, wo der höchste Fallschirmsprung begann.",
+   "me": "Senkrecht nach oben wäre ich höher als dort, wo der höchste Fallschirmsprung begann."
+  },
+  "more_multiple": {
+   "you": "Senkrecht nach oben ist das mehr als {n}mal der höchste Fallschirmsprung.",
+   "me": "Senkrecht nach oben ist das mehr als {n}mal der höchste Fallschirmsprung."
+  },
+  "detail": "Ein Ballon brauchte zweieinhalb Stunden bis dort hinauf."
+ },
+ "cirrus_clouds": {
+  "exact": {
+   "you": "Senkrecht nach oben wärst du auf Höhe der zarten Federwolken.",
+   "me": "Senkrecht nach oben wäre ich auf Höhe der zarten Federwolken."
+  },
+  "almost": {
+   "you": "Senkrecht nach oben wärst du fast auf Höhe der zarten Federwolken.",
+   "me": "Senkrecht nach oben wäre ich fast auf Höhe der zarten Federwolken."
+  },
+  "detail": "Zirruswolken bestehen ganz aus Eiskristallen. Sehr hübsch, nimm einen Pulli mit."
+ },
+ "olympus_mons_height": {
+  "exact": {
+   "you": "Auf dem Mars senkrecht nach oben wärst du auf Höhe des Gipfels seines höchsten Vulkans.",
+   "me": "Auf dem Mars senkrecht nach oben wäre ich auf Höhe des Gipfels seines höchsten Vulkans."
+  },
+  "almost": {
+   "you": "Auf dem Mars senkrecht nach oben wärst du fast auf Höhe des Gipfels seines höchsten Vulkans.",
+   "me": "Auf dem Mars senkrecht nach oben wäre ich fast auf Höhe des Gipfels seines höchsten Vulkans."
+  },
+  "multiple": {
+   "you": "Auf dem Mars senkrecht nach oben ist das {n}mal so hoch wie sein höchster Vulkan.",
+   "me": "Auf dem Mars senkrecht nach oben ist das {n}mal so hoch wie sein höchster Vulkan."
+  },
+  "almost_multiple": {
+   "you": "Auf dem Mars senkrecht nach oben ist das fast {n}mal so hoch wie sein höchster Vulkan.",
+   "me": "Auf dem Mars senkrecht nach oben ist das fast {n}mal so hoch wie sein höchster Vulkan."
+  },
+  "more_multiple": {
+   "you": "Auf dem Mars senkrecht nach oben ist das mehr als {n}mal so hoch wie sein höchster Vulkan.",
+   "me": "Auf dem Mars senkrecht nach oben ist das mehr als {n}mal so hoch wie sein höchster Vulkan."
+  },
+  "detail": "Olympus Mons ist etwa zweieinhalb Everests hoch. Der Mars mag es nicht dezent."
+ },
+ "challenger_deep": {
+  "exact": {
+   "you": "Senkrecht nach unten wärst du am tiefsten Punkt des Ozeans.",
+   "me": "Senkrecht nach unten wäre ich am tiefsten Punkt des Ozeans."
+  },
+  "almost": {
+   "you": "Senkrecht nach unten wärst du fast am tiefsten Punkt des Ozeans.",
+   "me": "Senkrecht nach unten wäre ich fast am tiefsten Punkt des Ozeans."
+  },
+  "multiple": {
+   "you": "Senkrecht nach unten ist das {n}mal der tiefste Punkt des Ozeans.",
+   "me": "Senkrecht nach unten ist das {n}mal der tiefste Punkt des Ozeans."
+  },
+  "almost_multiple": {
+   "you": "Senkrecht nach unten ist das fast {n}mal der tiefste Punkt des Ozeans.",
+   "me": "Senkrecht nach unten ist das fast {n}mal der tiefste Punkt des Ozeans."
+  },
+  "more": {
+   "you": "Senkrecht nach unten wärst du tiefer als der tiefste Punkt des Ozeans.",
+   "me": "Senkrecht nach unten wäre ich tiefer als der tiefste Punkt des Ozeans."
+  },
+  "more_multiple": {
+   "you": "Senkrecht nach unten ist das mehr als {n}mal der tiefste Punkt des Ozeans.",
+   "me": "Senkrecht nach unten ist das mehr als {n}mal der tiefste Punkt des Ozeans."
+  },
+  "detail": "Er heißt Challengertief. Geräumig, dunkel, kein Handyempfang."
+ },
+ "spaghetti_end_to_end": {
+  "multiple": {
+   "you": "Das sind etwa {n} ungekochte Spaghetti, aneinandergelegt.",
+   "me": "Das sind etwa {n} ungekochte Spaghetti, aneinandergelegt."
+  },
+  "detail": "Je 10 Zoll, und keine wurde durchgebrochen. Wir sind ja keine Unmenschen."
+ },
+ "earth_spin_one_second": {
+  "multiple": {
+   "you": "Am Äquator dreht sich die Erde in etwa {n} Sekunden so weit.",
+   "me": "Am Äquator dreht sich die Erde in etwa {n} Sekunden so weit."
+  },
+  "detail": "Sie übt seit 4,5 Milliarden Jahren."
+ },
+ "phobos_length": {
+  "exact": {
+   "you": "Du hast die ganze Länge eines Marsmonds zurückgelegt.",
+   "me": "Ich habe die ganze Länge eines Marsmonds zurückgelegt."
+  },
+  "almost": {
+   "you": "Du hast fast die ganze Länge eines Marsmonds zurückgelegt.",
+   "me": "Ich habe fast die ganze Länge eines Marsmonds zurückgelegt."
+  },
+  "multiple": {
+   "you": "Du hast die ganze Länge eines Marsmonds {n}mal zurückgelegt.",
+   "me": "Ich habe die ganze Länge eines Marsmonds {n}mal zurückgelegt."
+  },
+  "almost_multiple": {
+   "you": "Du hast die ganze Länge eines Marsmonds fast {n}mal zurückgelegt.",
+   "me": "Ich habe die ganze Länge eines Marsmonds fast {n}mal zurückgelegt."
+  },
+  "more": {
+   "you": "Du hast die ganze Länge eines Marsmonds zurückgelegt und noch etwas mehr.",
+   "me": "Ich habe die ganze Länge eines Marsmonds zurückgelegt und noch etwas mehr."
+  },
+  "more_multiple": {
+   "you": "Du hast die ganze Länge eines Marsmonds mehr als {n}mal zurückgelegt.",
+   "me": "Ich habe die ganze Länge eines Marsmonds mehr als {n}mal zurückgelegt."
+  },
+  "detail": "Phobos ist 17 Meilen lang und wie eine Kartoffel geformt. Das Wort stammt von der NASA, nicht von uns."
+ },
+ "space_three_quarters": {
+  "exact": {
+   "you": "Senkrecht nach oben hättest du drei Viertel des Wegs ins All geschafft.",
+   "me": "Senkrecht nach oben hätte ich drei Viertel des Wegs ins All geschafft."
+  },
+  "almost": {
+   "you": "Senkrecht nach oben hättest du fast drei Viertel des Wegs ins All geschafft.",
+   "me": "Senkrecht nach oben hätte ich fast drei Viertel des Wegs ins All geschafft."
+  },
+  "detail": "Der Weltraum beginnt etwa 62 Meilen über uns. Der Himmel ist von hier aus fast schwarz."
+ },
+ "space_half": {
+  "exact": {
+   "you": "Senkrecht nach oben hättest du die Hälfte des Wegs ins All geschafft.",
+   "me": "Senkrecht nach oben hätte ich die Hälfte des Wegs ins All geschafft."
+  },
+  "almost": {
+   "you": "Senkrecht nach oben hättest du fast die Hälfte des Wegs ins All geschafft.",
+   "me": "Senkrecht nach oben hätte ich fast die Hälfte des Wegs ins All geschafft."
+  },
+  "detail": "Der Weltraum beginnt etwa 62 Meilen über uns. Wetter und Vögel hast du hinter dir gelassen."
+ }
+}

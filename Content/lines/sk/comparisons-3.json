@@ -1,0 +1,1376 @@
+{
+  "miniatur_wunderland_track": {
+    "exact": {
+      "you": "Prešli ste toľko, koľko je koľajníc v obrovskom modeli železnice v Hamburgu.",
+      "me": "Mám za sebou toľko, koľko je koľajníc v obrovskom modeli železnice v Hamburgu."
+    },
+    "almost": {
+      "you": "Takmer ste prešli toľko, koľko je koľajníc v obrovskom modeli železnice v Hamburgu.",
+      "me": "Mám skoro za sebou toľko, koľko je koľajníc v obrovskom modeli železnice v Hamburgu."
+    },
+    "multiple": {
+      "you": "Prešli ste toľko, koľko je koľajníc v obrovskom modeli železnice v Hamburgu {n}-krát.",
+      "me": "Mám za sebou toľko, koľko je koľajníc v obrovskom modeli železnice v Hamburgu {n}-krát."
+    },
+    "almost_multiple": {
+      "you": "Takmer ste prešli toľko, koľko je koľajníc v obrovskom modeli železnice v Hamburgu {n}-krát.",
+      "me": "Mám skoro za sebou toľko, koľko je koľajníc v obrovskom modeli železnice v Hamburgu {n}-krát."
+    },
+    "more": {
+      "you": "Prešli ste toľko, koľko je koľajníc v obrovskom modeli železnice v Hamburgu, a ešte kus.",
+      "me": "Mám za sebou toľko, koľko je koľajníc v obrovskom modeli železnice v Hamburgu, a ešte kus."
+    },
+    "more_multiple": {
+      "you": "Prešli ste toľko, koľko je koľajníc v obrovskom modeli železnice v Hamburgu viac než {n}-krát.",
+      "me": "Mám za sebou toľko, koľko je koľajníc v obrovskom modeli železnice v Hamburgu viac než {n}-krát."
+    },
+    "detail": "Má 45 malých vlakov, ktorých jedinou úlohou je čistiť koľaje."
+  },
+  "wuppertal_schwebebahn": {
+    "exact": {
+      "you": "Prešli ste celú dĺžku visutej železnice vo Wuppertali.",
+      "me": "Mám za sebou celú dĺžku visutej železnice vo Wuppertali."
+    },
+    "almost": {
+      "you": "Takmer ste prešli celú dĺžku visutej železnice vo Wuppertali.",
+      "me": "Mám skoro za sebou celú dĺžku visutej železnice vo Wuppertali."
+    },
+    "multiple": {
+      "you": "Prešli ste celú dĺžku visutej železnice vo Wuppertali {n}-krát.",
+      "me": "Mám za sebou celú dĺžku visutej železnice vo Wuppertali {n}-krát."
+    },
+    "almost_multiple": {
+      "you": "Takmer ste prešli celú dĺžku visutej železnice vo Wuppertali {n}-krát.",
+      "me": "Mám skoro za sebou celú dĺžku visutej železnice vo Wuppertali {n}-krát."
+    },
+    "more": {
+      "you": "Prešli ste celú dĺžku visutej železnice vo Wuppertali, a ešte kus.",
+      "me": "Mám za sebou celú dĺžku visutej železnice vo Wuppertali, a ešte kus."
+    },
+    "more_multiple": {
+      "you": "Prešli ste celú dĺžku visutej železnice vo Wuppertali viac než {n}-krát.",
+      "me": "Mám za sebou celú dĺžku visutej železnice vo Wuppertali viac než {n}-krát."
+    },
+    "detail": "Vlaky visia väčšinu cesty nad riekou. Ostali ste suchší, než to znie."
+  },
+  "wiener_riesenrad_height": {
+    "exact": {
+      "you": "Vystúpali ste do výšky viedenského obrieho kolesa.",
+      "me": "Mám za sebou výstup do výšky viedenského obrieho kolesa."
+    },
+    "almost": {
+      "you": "Takmer ste vystúpali do výšky viedenského obrieho kolesa.",
+      "me": "Mám skoro za sebou výstup do výšky viedenského obrieho kolesa."
+    },
+    "multiple": {
+      "you": "Vystúpali ste do výšky viedenského obrieho kolesa {n}-krát.",
+      "me": "Mám za sebou výstup do výšky viedenského obrieho kolesa {n}-krát."
+    },
+    "almost_multiple": {
+      "you": "Takmer ste vystúpali do výšky viedenského obrieho kolesa {n}-krát.",
+      "me": "Mám skoro za sebou výstup do výšky viedenského obrieho kolesa {n}-krát."
+    },
+    "more": {
+      "you": "Vystúpali ste do výšky viedenského obrieho kolesa, a ešte kus.",
+      "me": "Mám za sebou výstup do výšky viedenského obrieho kolesa, a ešte kus."
+    },
+    "more_multiple": {
+      "you": "Vystúpali ste do výšky viedenského obrieho kolesa viac než {n}-krát.",
+      "me": "Mám za sebou výstup do výšky viedenského obrieho kolesa viac než {n}-krát."
+    },
+    "about": {
+      "you": "Vystúpali ste asi do výšky viedenského obrieho kolesa.",
+      "me": "Mám vystúpanú asi výšku viedenského obrieho kolesa."
+    },
+    "detail": "Koleso sa prvýkrát roztočilo v roku 1897 a stojí na tom istom mieste."
+  },
+  "jet_deau_geneva": {
+    "exact": {
+      "you": "Vystúpali ste tak vysoko ako ženevská fontána Jet d'Eau.",
+      "me": "Mám za sebou rovnaký výstup ako ženevská fontána Jet d'Eau."
+    },
+    "almost": {
+      "you": "Takmer ste vystúpali tak vysoko ako ženevská fontána Jet d'Eau.",
+      "me": "Mám skoro za sebou rovnaký výstup ako ženevská fontána Jet d'Eau."
+    },
+    "multiple": {
+      "you": "Vystúpali ste tak vysoko ako ženevská fontána Jet d'Eau {n}-krát.",
+      "me": "Mám za sebou rovnaký výstup ako ženevská fontána Jet d'Eau {n}-krát."
+    },
+    "almost_multiple": {
+      "you": "Takmer ste vystúpali tak vysoko ako ženevská fontána Jet d'Eau {n}-krát.",
+      "me": "Mám skoro za sebou rovnaký výstup ako ženevská fontána Jet d'Eau {n}-krát."
+    },
+    "more": {
+      "you": "Vystúpali ste tak vysoko ako ženevská fontána Jet d'Eau, a ešte kus.",
+      "me": "Mám za sebou rovnaký výstup ako ženevská fontána Jet d'Eau, a ešte kus."
+    },
+    "more_multiple": {
+      "you": "Vystúpali ste tak vysoko ako ženevská fontána Jet d'Eau viac než {n}-krát.",
+      "me": "Mám za sebou rovnaký výstup ako ženevská fontána Jet d'Eau viac než {n}-krát."
+    },
+    "detail": "Voda vyrazí rýchlosťou 124 míľ za hodinu a potom padá späť. Vy ste boli rozumnejší."
+  },
+  "zuidplaspolder_to_sea_level": {
+    "exact": {
+      "you": "Máte za sebou taký výstup, že by stačil z najnižšieho bodu Holandska na úroveň mora.",
+      "me": "Mám za sebou taký výstup, že by stačil z najnižšieho bodu Holandska na úroveň mora."
+    },
+    "almost": {
+      "you": "Máte takmer za sebou taký výstup, že by stačil z najnižšieho bodu Holandska na úroveň mora.",
+      "me": "Mám skoro za sebou taký výstup, že by stačil z najnižšieho bodu Holandska na úroveň mora."
+    },
+    "multiple": {
+      "you": "Máte za sebou taký výstup, že by stačil z najnižšieho bodu Holandska na úroveň mora {n}-krát.",
+      "me": "Mám za sebou taký výstup, že by stačil z najnižšieho bodu Holandska na úroveň mora {n}-krát."
+    },
+    "almost_multiple": {
+      "you": "Máte takmer za sebou taký výstup, že by stačil z najnižšieho bodu Holandska na úroveň mora {n}-krát.",
+      "me": "Mám skoro za sebou taký výstup, že by stačil z najnižšieho bodu Holandska na úroveň mora {n}-krát."
+    },
+    "more": {
+      "you": "Máte za sebou taký výstup, že by stačil z najnižšieho bodu Holandska na úroveň mora, a ešte kus.",
+      "me": "Mám za sebou taký výstup, že by stačil z najnižšieho bodu Holandska na úroveň mora, a ešte kus."
+    },
+    "more_multiple": {
+      "you": "Máte za sebou taký výstup, že by stačil z najnižšieho bodu Holandska na úroveň mora viac než {n}-krát.",
+      "me": "Mám za sebou taký výstup, že by stačil z najnižšieho bodu Holandska na úroveň mora viac než {n}-krát."
+    },
+    "detail": "O čosi viac než dve poschodia a ste na úrovni mora."
+  },
+  "vaalserberg_height": {
+    "exact": {
+      "you": "Vystúpali ste do výšky vrchu Vaalserberg, najvyššieho bodu európskeho Holandska.",
+      "me": "Mám za sebou výstup do výšky vrchu Vaalserberg, najvyššieho bodu európskeho Holandska."
+    },
+    "almost": {
+      "you": "Takmer ste vystúpali do výšky vrchu Vaalserberg, najvyššieho bodu európskeho Holandska.",
+      "me": "Mám skoro za sebou výstup do výšky vrchu Vaalserberg, najvyššieho bodu európskeho Holandska."
+    },
+    "multiple": {
+      "you": "Vystúpali ste do výšky vrchu Vaalserberg, najvyššieho bodu európskeho Holandska {n}-krát.",
+      "me": "Mám za sebou výstup do výšky vrchu Vaalserberg, najvyššieho bodu európskeho Holandska {n}-krát."
+    },
+    "almost_multiple": {
+      "you": "Takmer ste vystúpali do výšky vrchu Vaalserberg, najvyššieho bodu európskeho Holandska {n}-krát.",
+      "me": "Mám skoro za sebou výstup do výšky vrchu Vaalserberg, najvyššieho bodu európskeho Holandska {n}-krát."
+    },
+    "more": {
+      "you": "Vystúpali ste do výšky vrchu Vaalserberg, najvyššieho bodu európskeho Holandska, a ešte kus.",
+      "me": "Mám za sebou výstup do výšky vrchu Vaalserberg, najvyššieho bodu európskeho Holandska, a ešte kus."
+    },
+    "more_multiple": {
+      "you": "Vystúpali ste do výšky vrchu Vaalserberg, najvyššieho bodu európskeho Holandska viac než {n}-krát.",
+      "me": "Mám za sebou výstup do výšky vrchu Vaalserberg, najvyššieho bodu európskeho Holandska viac než {n}-krát."
+    },
+    "about": {
+      "you": "Vystúpali ste asi do výšky vrchu Vaalserberg, najvyššieho bodu európskeho Holandska.",
+      "me": "Mám vystúpanú asi výšku vrchu Vaalserberg, najvyššieho bodu európskeho Holandska."
+    },
+    "detail": "1 058 stôp. Holanďania mu hovoria hora a nikto nemá srdce im to vyvracať."
+  },
+  "nescio_bridge": {
+    "exact": {
+      "you": "Odjazdili ste toľko, že by to stačilo na prejazd amsterdamského mosta Nescio aj s rampami.",
+      "me": "Na bicykli mám za sebou toľko, že by to stačilo na prejazd amsterdamského mosta Nescio aj s rampami."
+    },
+    "almost": {
+      "you": "Takmer ste odjazdili toľko, že by to stačilo na prejazd amsterdamského mosta Nescio aj s rampami.",
+      "me": "Na bicykli mám skoro za sebou toľko, že by to stačilo na prejazd amsterdamského mosta Nescio aj s rampami."
+    },
+    "multiple": {
+      "you": "Odjazdili ste toľko, že by to stačilo na prejazd amsterdamského mosta Nescio aj s rampami {n}-krát.",
+      "me": "Na bicykli mám za sebou toľko, že by to stačilo na prejazd amsterdamského mosta Nescio aj s rampami {n}-krát."
+    },
+    "almost_multiple": {
+      "you": "Takmer ste odjazdili toľko, že by to stačilo na prejazd amsterdamského mosta Nescio aj s rampami {n}-krát.",
+      "me": "Na bicykli mám skoro za sebou toľko, že by to stačilo na prejazd amsterdamského mosta Nescio aj s rampami {n}-krát."
+    },
+    "more": {
+      "you": "Odjazdili ste toľko, že by to stačilo na prejazd amsterdamského mosta Nescio aj s rampami, a ešte kus.",
+      "me": "Na bicykli mám za sebou toľko, že by to stačilo na prejazd amsterdamského mosta Nescio aj s rampami, a ešte kus."
+    },
+    "more_multiple": {
+      "you": "Odjazdili ste toľko, že by to stačilo na prejazd amsterdamského mosta Nescio aj s rampami viac než {n}-krát.",
+      "me": "Na bicykli mám za sebou toľko, že by to stačilo na prejazd amsterdamského mosta Nescio aj s rampami viac než {n}-krát."
+    },
+    "detail": "Autá nesmú. „Nescio“ je po latinsky „neviem“, no most niekam naozaj vedie."
+  },
+  "de_noord_windmill": {
+    "exact": {
+      "you": "Vystúpali ste do výšky jedného z najvyšších tradičných veterných mlynov na svete.",
+      "me": "Mám za sebou výstup do výšky jedného z najvyšších tradičných veterných mlynov na svete."
+    },
+    "almost": {
+      "you": "Takmer ste vystúpali do výšky jedného z najvyšších tradičných veterných mlynov na svete.",
+      "me": "Mám skoro za sebou výstup do výšky jedného z najvyšších tradičných veterných mlynov na svete."
+    },
+    "multiple": {
+      "you": "Vystúpali ste do výšky jedného z najvyšších tradičných veterných mlynov na svete {n}-krát.",
+      "me": "Mám za sebou výstup do výšky jedného z najvyšších tradičných veterných mlynov na svete {n}-krát."
+    },
+    "almost_multiple": {
+      "you": "Takmer ste vystúpali do výšky jedného z najvyšších tradičných veterných mlynov na svete {n}-krát.",
+      "me": "Mám skoro za sebou výstup do výšky jedného z najvyšších tradičných veterných mlynov na svete {n}-krát."
+    },
+    "more": {
+      "you": "Vystúpali ste do výšky jedného z najvyšších tradičných veterných mlynov na svete, a ešte kus.",
+      "me": "Mám za sebou výstup do výšky jedného z najvyšších tradičných veterných mlynov na svete, a ešte kus."
+    },
+    "more_multiple": {
+      "you": "Vystúpali ste do výšky jedného z najvyšších tradičných veterných mlynov na svete viac než {n}-krát.",
+      "me": "Mám za sebou výstup do výšky jedného z najvyšších tradičných veterných mlynov na svete viac než {n}-krát."
+    },
+    "about": {
+      "you": "Vystúpali ste asi do výšky jedného z najvyšších tradičných veterných mlynov na svete.",
+      "me": "Mám vystúpanú asi výšku jedného z najvyšších tradičných veterných mlynov na svete."
+    },
+    "detail": "De Noord v Schiedame. Potrebuje vietor. Vy ste to zvládli aj bez neho."
+  },
+  "vansbrosimningen": {
+    "exact": {
+      "you": "Preplávali ste vzdialenosť švédskych riečnych pretekov Vansbrosimningen.",
+      "me": "Plávaním mám za sebou vzdialenosť švédskych riečnych pretekov Vansbrosimningen."
+    },
+    "almost": {
+      "you": "Takmer ste preplávali vzdialenosť švédskych riečnych pretekov Vansbrosimningen.",
+      "me": "Plávaním mám skoro za sebou vzdialenosť švédskych riečnych pretekov Vansbrosimningen."
+    },
+    "multiple": {
+      "you": "Preplávali ste vzdialenosť švédskych riečnych pretekov Vansbrosimningen {n}-krát.",
+      "me": "Plávaním mám za sebou vzdialenosť švédskych riečnych pretekov Vansbrosimningen {n}-krát."
+    },
+    "almost_multiple": {
+      "you": "Takmer ste preplávali vzdialenosť švédskych riečnych pretekov Vansbrosimningen {n}-krát.",
+      "me": "Plávaním mám skoro za sebou vzdialenosť švédskych riečnych pretekov Vansbrosimningen {n}-krát."
+    },
+    "more": {
+      "you": "Preplávali ste vzdialenosť švédskych riečnych pretekov Vansbrosimningen, a ešte kus.",
+      "me": "Plávaním mám za sebou vzdialenosť švédskych riečnych pretekov Vansbrosimningen, a ešte kus."
+    },
+    "more_multiple": {
+      "you": "Preplávali ste vzdialenosť švédskych riečnych pretekov Vansbrosimningen viac než {n}-krát.",
+      "me": "Plávaním mám za sebou vzdialenosť švédskych riečnych pretekov Vansbrosimningen viac než {n}-krát."
+    },
+    "detail": "Skutočné majú asi 1,2 míle po prúde a potom 0,6 proti nemu. Zrejme pre rovnováhu."
+  },
+  "avesta_dala_horse": {
+    "exact": {
+      "you": "Vystúpali ste do výšky najväčšieho dalarnského koníka na svete.",
+      "me": "Mám za sebou výstup do výšky najväčšieho dalarnského koníka na svete."
+    },
+    "almost": {
+      "you": "Takmer ste vystúpali do výšky najväčšieho dalarnského koníka na svete.",
+      "me": "Mám skoro za sebou výstup do výšky najväčšieho dalarnského koníka na svete."
+    },
+    "multiple": {
+      "you": "Vystúpali ste do výšky najväčšieho dalarnského koníka na svete {n}-krát.",
+      "me": "Mám za sebou výstup do výšky najväčšieho dalarnského koníka na svete {n}-krát."
+    },
+    "almost_multiple": {
+      "you": "Takmer ste vystúpali do výšky najväčšieho dalarnského koníka na svete {n}-krát.",
+      "me": "Mám skoro za sebou výstup do výšky najväčšieho dalarnského koníka na svete {n}-krát."
+    },
+    "more": {
+      "you": "Vystúpali ste do výšky najväčšieho dalarnského koníka na svete, a ešte kus.",
+      "me": "Mám za sebou výstup do výšky najväčšieho dalarnského koníka na svete, a ešte kus."
+    },
+    "more_multiple": {
+      "you": "Vystúpali ste do výšky najväčšieho dalarnského koníka na svete viac než {n}-krát.",
+      "me": "Mám za sebou výstup do výšky najväčšieho dalarnského koníka na svete viac než {n}-krát."
+    },
+    "about": {
+      "you": "Vystúpali ste asi do výšky najväčšieho dalarnského koníka na svete.",
+      "me": "Mám vystúpanú asi výšku najväčšieho dalarnského koníka na svete."
+    },
+    "detail": "Vysoký 43 stôp, váži asi 74 ton a je prevažne z betónu. Nie ten, čo predávajú na letisku."
+  },
+  "turning_torso_height": {
+    "exact": {
+      "you": "Vystúpali ste do výšky mrakodrapu Turning Torso v Malmö.",
+      "me": "Mám za sebou výstup do výšky mrakodrapu Turning Torso v Malmö."
+    },
+    "almost": {
+      "you": "Takmer ste vystúpali do výšky mrakodrapu Turning Torso v Malmö.",
+      "me": "Mám skoro za sebou výstup do výšky mrakodrapu Turning Torso v Malmö."
+    },
+    "multiple": {
+      "you": "Vystúpali ste do výšky mrakodrapu Turning Torso v Malmö {n}-krát.",
+      "me": "Mám za sebou výstup do výšky mrakodrapu Turning Torso v Malmö {n}-krát."
+    },
+    "almost_multiple": {
+      "you": "Takmer ste vystúpali do výšky mrakodrapu Turning Torso v Malmö {n}-krát.",
+      "me": "Mám skoro za sebou výstup do výšky mrakodrapu Turning Torso v Malmö {n}-krát."
+    },
+    "more": {
+      "you": "Vystúpali ste do výšky mrakodrapu Turning Torso v Malmö, a ešte kus.",
+      "me": "Mám za sebou výstup do výšky mrakodrapu Turning Torso v Malmö, a ešte kus."
+    },
+    "more_multiple": {
+      "you": "Vystúpali ste do výšky mrakodrapu Turning Torso v Malmö viac než {n}-krát.",
+      "me": "Mám za sebou výstup do výšky mrakodrapu Turning Torso v Malmö viac než {n}-krát."
+    },
+    "about": {
+      "you": "Vystúpali ste asi do výšky mrakodrapu Turning Torso v Malmö.",
+      "me": "Mám vystúpanú asi výšku mrakodrapu Turning Torso v Malmö."
+    },
+    "detail": "Budova sa cestou hore pootočí o celú štvrtinu. Vy ste len stúpali."
+  },
+  "vasaloppet_first_soup": {
+    "exact": {
+      "you": "Prešli ste cestu po prvú čučoriedkovú polievku na Vasaloppete.",
+      "me": "Mám za sebou cestu po prvú čučoriedkovú polievku na Vasaloppete."
+    },
+    "almost": {
+      "you": "Takmer ste prešli cestu po prvú čučoriedkovú polievku na Vasaloppete.",
+      "me": "Mám skoro za sebou cestu po prvú čučoriedkovú polievku na Vasaloppete."
+    },
+    "multiple": {
+      "you": "Prešli ste cestu po prvú čučoriedkovú polievku na Vasaloppete {n}-krát.",
+      "me": "Mám za sebou cestu po prvú čučoriedkovú polievku na Vasaloppete {n}-krát."
+    },
+    "almost_multiple": {
+      "you": "Takmer ste prešli cestu po prvú čučoriedkovú polievku na Vasaloppete {n}-krát.",
+      "me": "Mám skoro za sebou cestu po prvú čučoriedkovú polievku na Vasaloppete {n}-krát."
+    },
+    "more": {
+      "you": "Prešli ste cestu po prvú čučoriedkovú polievku na Vasaloppete, a ešte kus.",
+      "me": "Mám za sebou cestu po prvú čučoriedkovú polievku na Vasaloppete, a ešte kus."
+    },
+    "more_multiple": {
+      "you": "Prešli ste cestu po prvú čučoriedkovú polievku na Vasaloppete viac než {n}-krát.",
+      "me": "Mám za sebou cestu po prvú čučoriedkovú polievku na Vasaloppete viac než {n}-krát."
+    },
+    "detail": "Po 15 míľach. Kontrola pred ňou polievku nemá, čo pôsobí neláskavo."
+  },
+  "norwegian_mil": {
+    "exact": {
+      "you": "Prešli ste jednu nórsku míľu.",
+      "me": "Mám za sebou jednu nórsku míľu."
+    },
+    "almost": {
+      "you": "Takmer ste prešli jednu nórsku míľu.",
+      "me": "Mám skoro za sebou jednu nórsku míľu."
+    },
+    "multiple": {
+      "you": "Prešli ste jednu nórsku míľu {n}-krát.",
+      "me": "Mám za sebou jednu nórsku míľu {n}-krát."
+    },
+    "almost_multiple": {
+      "you": "Takmer ste prešli jednu nórsku míľu {n}-krát.",
+      "me": "Mám skoro za sebou jednu nórsku míľu {n}-krát."
+    },
+    "more": {
+      "you": "Prešli ste jednu nórsku míľu, a ešte kus.",
+      "me": "Mám za sebou jednu nórsku míľu, a ešte kus."
+    },
+    "more_multiple": {
+      "you": "Prešli ste jednu nórsku míľu viac než {n}-krát.",
+      "me": "Mám za sebou jednu nórsku míľu viac než {n}-krát."
+    },
+    "detail": "To je 6,2 míle. Keď Nór povie „len míľu odtiaľto“, vypytujte sa."
+  },
+  "vikersund_hill_record": {
+    "exact": {
+      "you": "Prešli ste vzdialenosť najdlhšieho skoku na lyžiach vo Vikersunde.",
+      "me": "Mám za sebou vzdialenosť najdlhšieho skoku na lyžiach vo Vikersunde."
+    },
+    "almost": {
+      "you": "Takmer ste prešli vzdialenosť najdlhšieho skoku na lyžiach vo Vikersunde.",
+      "me": "Mám skoro za sebou vzdialenosť najdlhšieho skoku na lyžiach vo Vikersunde."
+    },
+    "multiple": {
+      "you": "Prešli ste vzdialenosť najdlhšieho skoku na lyžiach vo Vikersunde {n}-krát.",
+      "me": "Mám za sebou vzdialenosť najdlhšieho skoku na lyžiach vo Vikersunde {n}-krát."
+    },
+    "almost_multiple": {
+      "you": "Takmer ste prešli vzdialenosť najdlhšieho skoku na lyžiach vo Vikersunde {n}-krát.",
+      "me": "Mám skoro za sebou vzdialenosť najdlhšieho skoku na lyžiach vo Vikersunde {n}-krát."
+    },
+    "more": {
+      "you": "Prešli ste vzdialenosť najdlhšieho skoku na lyžiach vo Vikersunde, a ešte kus.",
+      "me": "Mám za sebou vzdialenosť najdlhšieho skoku na lyžiach vo Vikersunde, a ešte kus."
+    },
+    "more_multiple": {
+      "you": "Prešli ste vzdialenosť najdlhšieho skoku na lyžiach vo Vikersunde viac než {n}-krát.",
+      "me": "Mám za sebou vzdialenosť najdlhšieho skoku na lyžiach vo Vikersunde viac než {n}-krát."
+    },
+    "detail": "832 stôp, celé vo vzduchu. Vy ste zem zapojili."
+  },
+  "floyen_climb": {
+    "exact": {
+      "you": "Vystúpali ste tak vysoko ako vrchol bergenskej pozemnej lanovky.",
+      "me": "Mám za sebou rovnaký výstup ako vrchol bergenskej pozemnej lanovky."
+    },
+    "almost": {
+      "you": "Takmer ste vystúpali tak vysoko ako vrchol bergenskej pozemnej lanovky.",
+      "me": "Mám skoro za sebou rovnaký výstup ako vrchol bergenskej pozemnej lanovky."
+    },
+    "multiple": {
+      "you": "Vystúpali ste tak vysoko ako vrchol bergenskej pozemnej lanovky {n}-krát.",
+      "me": "Mám za sebou rovnaký výstup ako vrchol bergenskej pozemnej lanovky {n}-krát."
+    },
+    "almost_multiple": {
+      "you": "Takmer ste vystúpali tak vysoko ako vrchol bergenskej pozemnej lanovky {n}-krát.",
+      "me": "Mám skoro za sebou rovnaký výstup ako vrchol bergenskej pozemnej lanovky {n}-krát."
+    },
+    "more": {
+      "you": "Vystúpali ste tak vysoko ako vrchol bergenskej pozemnej lanovky, a ešte kus.",
+      "me": "Mám za sebou rovnaký výstup ako vrchol bergenskej pozemnej lanovky, a ešte kus."
+    },
+    "more_multiple": {
+      "you": "Vystúpali ste tak vysoko ako vrchol bergenskej pozemnej lanovky viac než {n}-krát.",
+      "me": "Mám za sebou rovnaký výstup ako vrchol bergenskej pozemnej lanovky viac než {n}-krát."
+    },
+    "detail": "Hore sú kozy. Ten výhľad už videli."
+  },
+  "atlantic_ocean_road": {
+    "exact": {
+      "you": "Odjazdili ste celú nórsku Atlantickú cestu.",
+      "me": "Na bicykli mám za sebou celú nórsku Atlantickú cestu."
+    },
+    "almost": {
+      "you": "Takmer ste odjazdili celú nórsku Atlantickú cestu.",
+      "me": "Na bicykli mám skoro za sebou celú nórsku Atlantickú cestu."
+    },
+    "multiple": {
+      "you": "Odjazdili ste celú nórsku Atlantickú cestu {n}-krát.",
+      "me": "Na bicykli mám za sebou celú nórsku Atlantickú cestu {n}-krát."
+    },
+    "almost_multiple": {
+      "you": "Takmer ste odjazdili celú nórsku Atlantickú cestu {n}-krát.",
+      "me": "Na bicykli mám skoro za sebou celú nórsku Atlantickú cestu {n}-krát."
+    },
+    "more": {
+      "you": "Odjazdili ste celú nórsku Atlantickú cestu, a ešte kus.",
+      "me": "Na bicykli mám za sebou celú nórsku Atlantickú cestu, a ešte kus."
+    },
+    "more_multiple": {
+      "you": "Odjazdili ste celú nórsku Atlantickú cestu viac než {n}-krát.",
+      "me": "Na bicykli mám za sebou celú nórsku Atlantickú cestu viac než {n}-krát."
+    },
+    "detail": "More stálo v ceste, tak postavili osem mostov."
+  },
+  "himmelbjerget_height": {
+    "exact": {
+      "you": "Vystúpali ste do výšky dánskej Nebeskej hory.",
+      "me": "Mám za sebou výstup do výšky dánskej Nebeskej hory."
+    },
+    "almost": {
+      "you": "Takmer ste vystúpali do výšky dánskej Nebeskej hory.",
+      "me": "Mám skoro za sebou výstup do výšky dánskej Nebeskej hory."
+    },
+    "multiple": {
+      "you": "Vystúpali ste do výšky dánskej Nebeskej hory {n}-krát.",
+      "me": "Mám za sebou výstup do výšky dánskej Nebeskej hory {n}-krát."
+    },
+    "almost_multiple": {
+      "you": "Takmer ste vystúpali do výšky dánskej Nebeskej hory {n}-krát.",
+      "me": "Mám skoro za sebou výstup do výšky dánskej Nebeskej hory {n}-krát."
+    },
+    "more": {
+      "you": "Vystúpali ste do výšky dánskej Nebeskej hory, a ešte kus.",
+      "me": "Mám za sebou výstup do výšky dánskej Nebeskej hory, a ešte kus."
+    },
+    "more_multiple": {
+      "you": "Vystúpali ste do výšky dánskej Nebeskej hory viac než {n}-krát.",
+      "me": "Mám za sebou výstup do výšky dánskej Nebeskej hory viac než {n}-krát."
+    },
+    "about": {
+      "you": "Vystúpali ste asi do výšky dánskej Nebeskej hory.",
+      "me": "Mám vystúpanú asi výšku dánskej Nebeskej hory."
+    },
+    "detail": "482 stôp nad morom. V Dánsku je to nebo."
+  },
+  "rundetaarn_spiral_ramp": {
+    "exact": {
+      "you": "Prešli ste dĺžku špirálovej rampy v kodanskej Okrúhlej veži.",
+      "me": "Mám za sebou dĺžku špirálovej rampy v kodanskej Okrúhlej veži."
+    },
+    "almost": {
+      "you": "Takmer ste prešli dĺžku špirálovej rampy v kodanskej Okrúhlej veži.",
+      "me": "Mám skoro za sebou dĺžku špirálovej rampy v kodanskej Okrúhlej veži."
+    },
+    "multiple": {
+      "you": "Prešli ste dĺžku špirálovej rampy v kodanskej Okrúhlej veži {n}-krát.",
+      "me": "Mám za sebou dĺžku špirálovej rampy v kodanskej Okrúhlej veži {n}-krát."
+    },
+    "almost_multiple": {
+      "you": "Takmer ste prešli dĺžku špirálovej rampy v kodanskej Okrúhlej veži {n}-krát.",
+      "me": "Mám skoro za sebou dĺžku špirálovej rampy v kodanskej Okrúhlej veži {n}-krát."
+    },
+    "more": {
+      "you": "Prešli ste dĺžku špirálovej rampy v kodanskej Okrúhlej veži, a ešte kus.",
+      "me": "Mám za sebou dĺžku špirálovej rampy v kodanskej Okrúhlej veži, a ešte kus."
+    },
+    "more_multiple": {
+      "you": "Prešli ste dĺžku špirálovej rampy v kodanskej Okrúhlej veži viac než {n}-krát.",
+      "me": "Mám za sebou dĺžku špirálovej rampy v kodanskej Okrúhlej veži viac než {n}-krát."
+    },
+    "detail": "Vyše sedem závitov na 115-stopovú vežu. Neponáhľali sa."
+  },
+  "little_mermaid_stack": {
+    "multiple": {
+      "you": {
+        "plural": {
+          "one": "Vystúpali ste do výšky {n} Malej morskej víly na sebe.",
+          "few": "Vystúpali ste do výšky {n} Malých morských víl na sebe.",
+          "other": "Vystúpali ste do výšky {n} Malých morských víl na sebe."
+        }
+      },
+      "me": {
+        "plural": {
+          "one": "Mám za sebou výstup do výšky {n} Malej morskej víly na sebe.",
+          "few": "Mám za sebou výstup do výšky {n} Malých morských víl na sebe.",
+          "other": "Mám za sebou výstup do výšky {n} Malých morských víl na sebe."
+        }
+      }
+    },
+    "detail": "Ľudia kvôli nej cestujú cez oceány a potom hľadajú zvyšok."
+  },
+  "christiansborg_swim": {
+    "exact": {
+      "you": "Preplávali ste toľko, že by to stačilo na okruh okolo dánskeho parlamentu.",
+      "me": "Plávaním mám za sebou toľko, že by to stačilo na okruh okolo dánskeho parlamentu."
+    },
+    "almost": {
+      "you": "Takmer ste preplávali toľko, že by to stačilo na okruh okolo dánskeho parlamentu.",
+      "me": "Plávaním mám skoro za sebou toľko, že by to stačilo na okruh okolo dánskeho parlamentu."
+    },
+    "multiple": {
+      "you": "Preplávali ste toľko, že by to stačilo na okruh okolo dánskeho parlamentu {n}-krát.",
+      "me": "Plávaním mám za sebou toľko, že by to stačilo na okruh okolo dánskeho parlamentu {n}-krát."
+    },
+    "almost_multiple": {
+      "you": "Takmer ste preplávali toľko, že by to stačilo na okruh okolo dánskeho parlamentu {n}-krát.",
+      "me": "Plávaním mám skoro za sebou toľko, že by to stačilo na okruh okolo dánskeho parlamentu {n}-krát."
+    },
+    "more": {
+      "you": "Preplávali ste toľko, že by to stačilo na okruh okolo dánskeho parlamentu, a ešte kus.",
+      "me": "Plávaním mám za sebou toľko, že by to stačilo na okruh okolo dánskeho parlamentu, a ešte kus."
+    },
+    "more_multiple": {
+      "you": "Preplávali ste toľko, že by to stačilo na okruh okolo dánskeho parlamentu viac než {n}-krát.",
+      "me": "Plávaním mám za sebou toľko, že by to stačilo na okruh okolo dánskeho parlamentu viac než {n}-krát."
+    },
+    "detail": "Na presne toto sa konajú oficiálne preteky. Parlament ostáva suchý."
+  },
+  "poronkusema": {
+    "exact": {
+      "you": "Prešli ste jednu poronkusemu: toľko prejde sob medzi dvoma prestávkami na cikanie.",
+      "me": "Mám za sebou jednu poronkusemu: toľko prejde sob medzi dvoma prestávkami na cikanie."
+    },
+    "almost": {
+      "you": "Takmer ste prešli jednu poronkusemu: toľko prejde sob medzi dvoma prestávkami na cikanie.",
+      "me": "Mám skoro za sebou jednu poronkusemu: toľko prejde sob medzi dvoma prestávkami na cikanie."
+    },
+    "multiple": {
+      "you": "Prešli ste jednu poronkusemu: toľko prejde sob medzi dvoma prestávkami na cikanie {n}-krát.",
+      "me": "Mám za sebou jednu poronkusemu: toľko prejde sob medzi dvoma prestávkami na cikanie {n}-krát."
+    },
+    "almost_multiple": {
+      "you": "Takmer ste prešli jednu poronkusemu: toľko prejde sob medzi dvoma prestávkami na cikanie {n}-krát.",
+      "me": "Mám skoro za sebou jednu poronkusemu: toľko prejde sob medzi dvoma prestávkami na cikanie {n}-krát."
+    },
+    "more": {
+      "you": "Prešli ste jednu poronkusemu: toľko prejde sob medzi dvoma prestávkami na cikanie, a ešte kus.",
+      "me": "Mám za sebou jednu poronkusemu: toľko prejde sob medzi dvoma prestávkami na cikanie, a ešte kus."
+    },
+    "more_multiple": {
+      "you": "Prešli ste jednu poronkusemu: toľko prejde sob medzi dvoma prestávkami na cikanie viac než {n}-krát.",
+      "me": "Mám za sebou jednu poronkusemu: toľko prejde sob medzi dvoma prestávkami na cikanie viac než {n}-krát."
+    },
+    "detail": "Skutočná stará fínska miera: najviac asi 4,7 míle, v hlbokom snehu menej. Pre túto apku sa žiadneho soba nepýtali."
+  },
+  "wife_carrying_track": {
+    "exact": {
+      "you": "Prešli ste trať majstrovstiev sveta v nosení manželiek.",
+      "me": "Mám za sebou trať majstrovstiev sveta v nosení manželiek."
+    },
+    "almost": {
+      "you": "Takmer ste prešli trať majstrovstiev sveta v nosení manželiek.",
+      "me": "Mám skoro za sebou trať majstrovstiev sveta v nosení manželiek."
+    },
+    "multiple": {
+      "you": "Prešli ste trať majstrovstiev sveta v nosení manželiek {n}-krát.",
+      "me": "Mám za sebou trať majstrovstiev sveta v nosení manželiek {n}-krát."
+    },
+    "almost_multiple": {
+      "you": "Takmer ste prešli trať majstrovstiev sveta v nosení manželiek {n}-krát.",
+      "me": "Mám skoro za sebou trať majstrovstiev sveta v nosení manželiek {n}-krát."
+    },
+    "more": {
+      "you": "Prešli ste trať majstrovstiev sveta v nosení manželiek, a ešte kus.",
+      "me": "Mám za sebou trať majstrovstiev sveta v nosení manželiek, a ešte kus."
+    },
+    "more_multiple": {
+      "you": "Prešli ste trať majstrovstiev sveta v nosení manželiek viac než {n}-krát.",
+      "me": "Mám za sebou trať majstrovstiev sveta v nosení manželiek viac než {n}-krát."
+    },
+    "detail": "832 stôp a bazén hlboký asi 3 stopy, s pasažierom. Pre vás bolo oboje dobrovoľné."
+  },
+  "helsinki_stadium_tower": {
+    "exact": {
+      "you": "Vystúpali ste do výšky veže Olympijského štadióna v Helsinkách.",
+      "me": "Mám za sebou výstup do výšky veže Olympijského štadióna v Helsinkách."
+    },
+    "almost": {
+      "you": "Takmer ste vystúpali do výšky veže Olympijského štadióna v Helsinkách.",
+      "me": "Mám skoro za sebou výstup do výšky veže Olympijského štadióna v Helsinkách."
+    },
+    "multiple": {
+      "you": "Vystúpali ste do výšky veže Olympijského štadióna v Helsinkách {n}-krát.",
+      "me": "Mám za sebou výstup do výšky veže Olympijského štadióna v Helsinkách {n}-krát."
+    },
+    "almost_multiple": {
+      "you": "Takmer ste vystúpali do výšky veže Olympijského štadióna v Helsinkách {n}-krát.",
+      "me": "Mám skoro za sebou výstup do výšky veže Olympijského štadióna v Helsinkách {n}-krát."
+    },
+    "more": {
+      "you": "Vystúpali ste do výšky veže Olympijského štadióna v Helsinkách, a ešte kus.",
+      "me": "Mám za sebou výstup do výšky veže Olympijského štadióna v Helsinkách, a ešte kus."
+    },
+    "more_multiple": {
+      "you": "Vystúpali ste do výšky veže Olympijského štadióna v Helsinkách viac než {n}-krát.",
+      "me": "Mám za sebou výstup do výšky veže Olympijského štadióna v Helsinkách viac než {n}-krát."
+    },
+    "about": {
+      "you": "Vystúpali ste asi do výšky veže Olympijského štadióna v Helsinkách.",
+      "me": "Mám vystúpanú asi výšku veže Olympijského štadióna v Helsinkách."
+    },
+    "detail": "239 stôp: toľko meral víťazný hod oštepom mužov na olympiáde 1932. Fíni berú oštep vážne."
+  },
+  "phone_throw_record": {
+    "exact": {
+      "you": "Prešli ste vzdialenosť svetového rekordu v hode mobilom.",
+      "me": "Mám za sebou vzdialenosť svetového rekordu v hode mobilom."
+    },
+    "almost": {
+      "you": "Takmer ste prešli vzdialenosť svetového rekordu v hode mobilom.",
+      "me": "Mám skoro za sebou vzdialenosť svetového rekordu v hode mobilom."
+    },
+    "multiple": {
+      "you": "Prešli ste vzdialenosť svetového rekordu v hode mobilom {n}-krát.",
+      "me": "Mám za sebou vzdialenosť svetového rekordu v hode mobilom {n}-krát."
+    },
+    "almost_multiple": {
+      "you": "Takmer ste prešli vzdialenosť svetového rekordu v hode mobilom {n}-krát.",
+      "me": "Mám skoro za sebou vzdialenosť svetového rekordu v hode mobilom {n}-krát."
+    },
+    "more": {
+      "you": "Prešli ste vzdialenosť svetového rekordu v hode mobilom, a ešte kus.",
+      "me": "Mám za sebou vzdialenosť svetového rekordu v hode mobilom, a ešte kus."
+    },
+    "more_multiple": {
+      "you": "Prešli ste vzdialenosť svetového rekordu v hode mobilom viac než {n}-krát.",
+      "me": "Mám za sebou vzdialenosť svetového rekordu v hode mobilom viac než {n}-krát."
+    },
+    "detail": "362 stôp. Tento šport vznikol vo Fínsku v roku 2000. Ten svoj si držte."
+  },
+  "longest_baguette": {
+    "exact": {
+      "you": "Prešli ste celú dĺžku najdlhšej bagety sveta.",
+      "me": "Mám za sebou celú dĺžku najdlhšej bagety sveta."
+    },
+    "almost": {
+      "you": "Takmer ste prešli celú dĺžku najdlhšej bagety sveta.",
+      "me": "Mám skoro za sebou celú dĺžku najdlhšej bagety sveta."
+    },
+    "multiple": {
+      "you": "Prešli ste celú dĺžku najdlhšej bagety sveta {n}-krát.",
+      "me": "Mám za sebou celú dĺžku najdlhšej bagety sveta {n}-krát."
+    },
+    "almost_multiple": {
+      "you": "Takmer ste prešli celú dĺžku najdlhšej bagety sveta {n}-krát.",
+      "me": "Mám skoro za sebou celú dĺžku najdlhšej bagety sveta {n}-krát."
+    },
+    "more": {
+      "you": "Prešli ste celú dĺžku najdlhšej bagety sveta, a ešte kus.",
+      "me": "Mám za sebou celú dĺžku najdlhšej bagety sveta, a ešte kus."
+    },
+    "more_multiple": {
+      "you": "Prešli ste celú dĺžku najdlhšej bagety sveta viac než {n}-krát.",
+      "me": "Mám za sebou celú dĺžku najdlhšej bagety sveta viac než {n}-krát."
+    },
+    "detail": "461 stôp, upečená v Suresnes v roku 2024. Do košíka na bicykli sa nezmestí."
+  },
+  "montmartre_funicular_climb": {
+    "exact": {
+      "you": "Vystúpali ste tak vysoko ako lanovka na Montmartre.",
+      "me": "Mám za sebou rovnaký výstup ako lanovka na Montmartre."
+    },
+    "almost": {
+      "you": "Takmer ste vystúpali tak vysoko ako lanovka na Montmartre.",
+      "me": "Mám skoro za sebou rovnaký výstup ako lanovka na Montmartre."
+    },
+    "multiple": {
+      "you": "Vystúpali ste tak vysoko ako lanovka na Montmartre {n}-krát.",
+      "me": "Mám za sebou rovnaký výstup ako lanovka na Montmartre {n}-krát."
+    },
+    "almost_multiple": {
+      "you": "Takmer ste vystúpali tak vysoko ako lanovka na Montmartre {n}-krát.",
+      "me": "Mám skoro za sebou rovnaký výstup ako lanovka na Montmartre {n}-krát."
+    },
+    "more": {
+      "you": "Vystúpali ste tak vysoko ako lanovka na Montmartre, a ešte kus.",
+      "me": "Mám za sebou rovnaký výstup ako lanovka na Montmartre, a ešte kus."
+    },
+    "more_multiple": {
+      "you": "Vystúpali ste tak vysoko ako lanovka na Montmartre viac než {n}-krát.",
+      "me": "Mám za sebou rovnaký výstup ako lanovka na Montmartre viac než {n}-krát."
+    },
+    "detail": "Lanovka to zvládne pod 90 sekúnd, ale má lano."
+  },
+  "montmorency_falls_height": {
+    "exact": {
+      "you": "Vystúpali ste do výšky vodopádu Montmorency.",
+      "me": "Mám za sebou výstup do výšky vodopádu Montmorency."
+    },
+    "almost": {
+      "you": "Takmer ste vystúpali do výšky vodopádu Montmorency.",
+      "me": "Mám skoro za sebou výstup do výšky vodopádu Montmorency."
+    },
+    "multiple": {
+      "you": "Vystúpali ste do výšky vodopádu Montmorency {n}-krát.",
+      "me": "Mám za sebou výstup do výšky vodopádu Montmorency {n}-krát."
+    },
+    "almost_multiple": {
+      "you": "Takmer ste vystúpali do výšky vodopádu Montmorency {n}-krát.",
+      "me": "Mám skoro za sebou výstup do výšky vodopádu Montmorency {n}-krát."
+    },
+    "more": {
+      "you": "Vystúpali ste do výšky vodopádu Montmorency, a ešte kus.",
+      "me": "Mám za sebou výstup do výšky vodopádu Montmorency, a ešte kus."
+    },
+    "more_multiple": {
+      "you": "Vystúpali ste do výšky vodopádu Montmorency viac než {n}-krát.",
+      "me": "Mám za sebou výstup do výšky vodopádu Montmorency viac než {n}-krát."
+    },
+    "about": {
+      "you": "Vystúpali ste asi do výšky vodopádu Montmorency.",
+      "me": "Mám vystúpanú asi výšku vodopádu Montmorency."
+    },
+    "detail": "Vyšší než Niagara a vôbec sa tým nechváli."
+  },
+  "montreal_reso_length": {
+    "exact": {
+      "you": "Prešli ste celú dĺžku montrealského podzemného mesta.",
+      "me": "Mám za sebou celú dĺžku montrealského podzemného mesta."
+    },
+    "almost": {
+      "you": "Takmer ste prešli celú dĺžku montrealského podzemného mesta.",
+      "me": "Mám skoro za sebou celú dĺžku montrealského podzemného mesta."
+    },
+    "multiple": {
+      "you": "Prešli ste celú dĺžku montrealského podzemného mesta {n}-krát.",
+      "me": "Mám za sebou celú dĺžku montrealského podzemného mesta {n}-krát."
+    },
+    "almost_multiple": {
+      "you": "Takmer ste prešli celú dĺžku montrealského podzemného mesta {n}-krát.",
+      "me": "Mám skoro za sebou celú dĺžku montrealského podzemného mesta {n}-krát."
+    },
+    "more": {
+      "you": "Prešli ste celú dĺžku montrealského podzemného mesta, a ešte kus.",
+      "me": "Mám za sebou celú dĺžku montrealského podzemného mesta, a ešte kus."
+    },
+    "more_multiple": {
+      "you": "Prešli ste celú dĺžku montrealského podzemného mesta viac než {n}-krát.",
+      "me": "Mám za sebou celú dĺžku montrealského podzemného mesta viac než {n}-krát."
+    },
+    "detail": "Asi 20 míľ tunelov od ľudí, ktorí už zažili február."
+  },
+  "montreal_circuit_lap": {
+    "exact": {
+      "you": "Odjazdili ste celý okruh trate Veľkej ceny v Montreale.",
+      "me": "Na bicykli mám za sebou celý okruh trate Veľkej ceny v Montreale."
+    },
+    "almost": {
+      "you": "Takmer ste odjazdili celý okruh trate Veľkej ceny v Montreale.",
+      "me": "Na bicykli mám skoro za sebou celý okruh trate Veľkej ceny v Montreale."
+    },
+    "multiple": {
+      "you": "Odjazdili ste celý okruh trate Veľkej ceny v Montreale {n}-krát.",
+      "me": "Na bicykli mám za sebou celý okruh trate Veľkej ceny v Montreale {n}-krát."
+    },
+    "almost_multiple": {
+      "you": "Takmer ste odjazdili celý okruh trate Veľkej ceny v Montreale {n}-krát.",
+      "me": "Na bicykli mám skoro za sebou celý okruh trate Veľkej ceny v Montreale {n}-krát."
+    },
+    "more": {
+      "you": "Odjazdili ste celý okruh trate Veľkej ceny v Montreale, a ešte kus.",
+      "me": "Na bicykli mám za sebou celý okruh trate Veľkej ceny v Montreale, a ešte kus."
+    },
+    "more_multiple": {
+      "you": "Odjazdili ste celý okruh trate Veľkej ceny v Montreale viac než {n}-krát.",
+      "me": "Na bicykli mám za sebou celý okruh trate Veľkej ceny v Montreale viac než {n}-krát."
+    },
+    "detail": "Mimo sezóny sú tam bicykle vítané. Pneumatiky vám za dve sekundy nikto nevymení."
+  },
+  "charlevoix_metro_depth": {
+    "exact": {
+      "you": "Máte za sebou taký výstup, že by stačil na výstup z najhlbšej stanice montrealského metra.",
+      "me": "Mám za sebou taký výstup, že by stačil na výstup z najhlbšej stanice montrealského metra."
+    },
+    "almost": {
+      "you": "Máte takmer za sebou taký výstup, že by stačil na výstup z najhlbšej stanice montrealského metra.",
+      "me": "Mám skoro za sebou taký výstup, že by stačil na výstup z najhlbšej stanice montrealského metra."
+    },
+    "multiple": {
+      "you": "Máte za sebou taký výstup, že by stačil na výstup z najhlbšej stanice montrealského metra {n}-krát.",
+      "me": "Mám za sebou taký výstup, že by stačil na výstup z najhlbšej stanice montrealského metra {n}-krát."
+    },
+    "almost_multiple": {
+      "you": "Máte takmer za sebou taký výstup, že by stačil na výstup z najhlbšej stanice montrealského metra {n}-krát.",
+      "me": "Mám skoro za sebou taký výstup, že by stačil na výstup z najhlbšej stanice montrealského metra {n}-krát."
+    },
+    "more": {
+      "you": "Máte za sebou taký výstup, že by stačil na výstup z najhlbšej stanice montrealského metra, a ešte kus.",
+      "me": "Mám za sebou taký výstup, že by stačil na výstup z najhlbšej stanice montrealského metra, a ešte kus."
+    },
+    "more_multiple": {
+      "you": "Máte za sebou taký výstup, že by stačil na výstup z najhlbšej stanice montrealského metra viac než {n}-krát.",
+      "me": "Mám za sebou taký výstup, že by stačil na výstup z najhlbšej stanice montrealského metra viac než {n}-krát."
+    },
+    "detail": "Nástupištia sú nad sebou, takže zmeškáte dva vlaky naraz."
+  },
+  "naples_longest_pizza": {
+    "exact": {
+      "you": "Prešli ste neapolskú pizzu dlhú vyše míle od konca po koniec.",
+      "me": "Mám za sebou neapolskú pizzu dlhú vyše míle od konca po koniec."
+    },
+    "almost": {
+      "you": "Takmer ste prešli neapolskú pizzu dlhú vyše míle od konca po koniec.",
+      "me": "Mám skoro za sebou neapolskú pizzu dlhú vyše míle od konca po koniec."
+    },
+    "multiple": {
+      "you": "Prešli ste neapolskú pizzu dlhú vyše míle od konca po koniec {n}-krát.",
+      "me": "Mám za sebou neapolskú pizzu dlhú vyše míle od konca po koniec {n}-krát."
+    },
+    "almost_multiple": {
+      "you": "Takmer ste prešli neapolskú pizzu dlhú vyše míle od konca po koniec {n}-krát.",
+      "me": "Mám skoro za sebou neapolskú pizzu dlhú vyše míle od konca po koniec {n}-krát."
+    },
+    "more": {
+      "you": "Prešli ste neapolskú pizzu dlhú vyše míle od konca po koniec, a ešte kus.",
+      "me": "Mám za sebou neapolskú pizzu dlhú vyše míle od konca po koniec, a ešte kus."
+    },
+    "more_multiple": {
+      "you": "Prešli ste neapolskú pizzu dlhú vyše míle od konca po koniec viac než {n}-krát.",
+      "me": "Mám za sebou neapolskú pizzu dlhú vyše míle od konca po koniec viac než {n}-krát."
+    },
+    "detail": "V roku 2016 ju na nábreží upieklo 250 kuchárov. Kalifornia neskôr urobila o 253 stôp dlhšiu. Neapol sa ku kôrke nevyjadril."
+  },
+  "venetian_gondola_length": {
+    "multiple": {
+      "you": {
+        "plural": {
+          "one": "Prešli ste dĺžku {n} benátskej gondoly zaparkovanej jedna za druhou.",
+          "few": "Prešli ste dĺžku {n} benátskych gondol zaparkovaných jedna za druhou.",
+          "other": "Prešli ste dĺžku {n} benátskych gondol zaparkovaných jedna za druhou."
+        }
+      },
+      "me": {
+        "plural": {
+          "one": "Mám za sebou dĺžku {n} benátskej gondoly zaparkovanej jedna za druhou.",
+          "few": "Mám za sebou dĺžku {n} benátskych gondol zaparkovaných jedna za druhou.",
+          "other": "Mám za sebou dĺžku {n} benátskych gondol zaparkovaných jedna za druhou."
+        }
+      }
+    },
+    "detail": "Každá je asi z 280 kusov dreva. Vaša bola bez spevu."
+  },
+  "stelvio_ride": {
+    "exact": {
+      "you": "Odjazdili ste toľko ako stúpanie na priesmyk Stelvio.",
+      "me": "Na bicykli mám za sebou toľko ako stúpanie na priesmyk Stelvio."
+    },
+    "almost": {
+      "you": "Takmer ste odjazdili toľko ako stúpanie na priesmyk Stelvio.",
+      "me": "Na bicykli mám skoro za sebou toľko ako stúpanie na priesmyk Stelvio."
+    },
+    "multiple": {
+      "you": "Odjazdili ste toľko ako stúpanie na priesmyk Stelvio {n}-krát.",
+      "me": "Na bicykli mám za sebou toľko ako stúpanie na priesmyk Stelvio {n}-krát."
+    },
+    "almost_multiple": {
+      "you": "Takmer ste odjazdili toľko ako stúpanie na priesmyk Stelvio {n}-krát.",
+      "me": "Na bicykli mám skoro za sebou toľko ako stúpanie na priesmyk Stelvio {n}-krát."
+    },
+    "more": {
+      "you": "Odjazdili ste toľko ako stúpanie na priesmyk Stelvio, a ešte kus.",
+      "me": "Na bicykli mám za sebou toľko ako stúpanie na priesmyk Stelvio, a ešte kus."
+    },
+    "more_multiple": {
+      "you": "Odjazdili ste toľko ako stúpanie na priesmyk Stelvio viac než {n}-krát.",
+      "me": "Na bicykli mám za sebou toľko ako stúpanie na priesmyk Stelvio viac než {n}-krát."
+    },
+    "detail": "Skutočné má 48 očíslovaných serpentín, ak by ste stratili prehľad alebo nádej."
+  },
+  "santa_clara_island_swim": {
+    "exact": {
+      "you": "Preplávali ste toľko, že by to stačilo na ostrovček pri San Sebastiáne.",
+      "me": "Plávaním mám za sebou toľko, že by to stačilo na ostrovček pri San Sebastiáne."
+    },
+    "almost": {
+      "you": "Takmer ste preplávali toľko, že by to stačilo na ostrovček pri San Sebastiáne.",
+      "me": "Plávaním mám skoro za sebou toľko, že by to stačilo na ostrovček pri San Sebastiáne."
+    },
+    "multiple": {
+      "you": "Preplávali ste toľko, že by to stačilo na ostrovček pri San Sebastiáne {n}-krát.",
+      "me": "Plávaním mám za sebou toľko, že by to stačilo na ostrovček pri San Sebastiáne {n}-krát."
+    },
+    "almost_multiple": {
+      "you": "Takmer ste preplávali toľko, že by to stačilo na ostrovček pri San Sebastiáne {n}-krát.",
+      "me": "Plávaním mám skoro za sebou toľko, že by to stačilo na ostrovček pri San Sebastiáne {n}-krát."
+    },
+    "more": {
+      "you": "Preplávali ste toľko, že by to stačilo na ostrovček pri San Sebastiáne, a ešte kus.",
+      "me": "Plávaním mám za sebou toľko, že by to stačilo na ostrovček pri San Sebastiáne, a ešte kus."
+    },
+    "more_multiple": {
+      "you": "Preplávali ste toľko, že by to stačilo na ostrovček pri San Sebastiáne viac než {n}-krát.",
+      "me": "Plávaním mám za sebou toľko, že by to stačilo na ostrovček pri San Sebastiáne viac než {n}-krát."
+    },
+    "detail": "Pláž na ostrove má pod 100 stôp, tak niekomu podržte miesto."
+  },
+  "vizcaya_bridge_length": {
+    "exact": {
+      "you": "Prešli ste celé rozpätie prepravného mosta pri Bilbau.",
+      "me": "Mám za sebou celé rozpätie prepravného mosta pri Bilbau."
+    },
+    "almost": {
+      "you": "Takmer ste prešli celé rozpätie prepravného mosta pri Bilbau.",
+      "me": "Mám skoro za sebou celé rozpätie prepravného mosta pri Bilbau."
+    },
+    "multiple": {
+      "you": "Prešli ste celé rozpätie prepravného mosta pri Bilbau {n}-krát.",
+      "me": "Mám za sebou celé rozpätie prepravného mosta pri Bilbau {n}-krát."
+    },
+    "almost_multiple": {
+      "you": "Takmer ste prešli celé rozpätie prepravného mosta pri Bilbau {n}-krát.",
+      "me": "Mám skoro za sebou celé rozpätie prepravného mosta pri Bilbau {n}-krát."
+    },
+    "more": {
+      "you": "Prešli ste celé rozpätie prepravného mosta pri Bilbau, a ešte kus.",
+      "me": "Mám za sebou celé rozpätie prepravného mosta pri Bilbau, a ešte kus."
+    },
+    "more_multiple": {
+      "you": "Prešli ste celé rozpätie prepravného mosta pri Bilbau viac než {n}-krát.",
+      "me": "Mám za sebou celé rozpätie prepravného mosta pri Bilbau viac než {n}-krát."
+    },
+    "detail": "Od roku 1893 prevážajú ľudí v kabíne zavesenej na lanách. Most, ktorý si myslí, že je aj loď."
+  },
+  "segovia_aqueduct_height": {
+    "exact": {
+      "you": "Vystúpali ste do výšky rímskeho akvaduktu v Segovii.",
+      "me": "Mám za sebou výstup do výšky rímskeho akvaduktu v Segovii."
+    },
+    "almost": {
+      "you": "Takmer ste vystúpali do výšky rímskeho akvaduktu v Segovii.",
+      "me": "Mám skoro za sebou výstup do výšky rímskeho akvaduktu v Segovii."
+    },
+    "multiple": {
+      "you": "Vystúpali ste do výšky rímskeho akvaduktu v Segovii {n}-krát.",
+      "me": "Mám za sebou výstup do výšky rímskeho akvaduktu v Segovii {n}-krát."
+    },
+    "almost_multiple": {
+      "you": "Takmer ste vystúpali do výšky rímskeho akvaduktu v Segovii {n}-krát.",
+      "me": "Mám skoro za sebou výstup do výšky rímskeho akvaduktu v Segovii {n}-krát."
+    },
+    "more": {
+      "you": "Vystúpali ste do výšky rímskeho akvaduktu v Segovii, a ešte kus.",
+      "me": "Mám za sebou výstup do výšky rímskeho akvaduktu v Segovii, a ešte kus."
+    },
+    "more_multiple": {
+      "you": "Vystúpali ste do výšky rímskeho akvaduktu v Segovii viac než {n}-krát.",
+      "me": "Mám za sebou výstup do výšky rímskeho akvaduktu v Segovii viac než {n}-krát."
+    },
+    "about": {
+      "you": "Vystúpali ste asi do výšky rímskeho akvaduktu v Segovii.",
+      "me": "Mám vystúpanú asi výšku rímskeho akvaduktu v Segovii."
+    },
+    "detail": "Oblúky držia úplne bez malty. Skladací nábytok, uč sa."
+  },
+  "iberian_lynx_day": {
+    "exact": {
+      "you": "Prešli ste priemerný deň rysa pyrenejského.",
+      "me": "Mám za sebou priemerný deň rysa pyrenejského."
+    },
+    "almost": {
+      "you": "Takmer ste prešli priemerný deň rysa pyrenejského.",
+      "me": "Mám skoro za sebou priemerný deň rysa pyrenejského."
+    },
+    "multiple": {
+      "you": "Prešli ste priemerný deň rysa pyrenejského {n}-krát.",
+      "me": "Mám za sebou priemerný deň rysa pyrenejského {n}-krát."
+    },
+    "almost_multiple": {
+      "you": "Takmer ste prešli priemerný deň rysa pyrenejského {n}-krát.",
+      "me": "Mám skoro za sebou priemerný deň rysa pyrenejského {n}-krát."
+    },
+    "more": {
+      "you": "Prešli ste priemerný deň rysa pyrenejského, a ešte kus.",
+      "me": "Mám za sebou priemerný deň rysa pyrenejského, a ešte kus."
+    },
+    "more_multiple": {
+      "you": "Prešli ste priemerný deň rysa pyrenejského viac než {n}-krát.",
+      "me": "Mám za sebou priemerný deň rysa pyrenejského viac než {n}-krát."
+    },
+    "detail": "Rys pri tom hľadá králiky. Vy ste mali asi iné dôvody."
+  },
+  "mexico_giant_torta": {
+    "exact": {
+      "you": "Prešli ste dĺžku obrovského sendviča z Ciudad de México.",
+      "me": "Mám za sebou dĺžku obrovského sendviča z Ciudad de México."
+    },
+    "almost": {
+      "you": "Takmer ste prešli dĺžku obrovského sendviča z Ciudad de México.",
+      "me": "Mám skoro za sebou dĺžku obrovského sendviča z Ciudad de México."
+    },
+    "multiple": {
+      "you": "Prešli ste dĺžku obrovského sendviča z Ciudad de México {n}-krát.",
+      "me": "Mám za sebou dĺžku obrovského sendviča z Ciudad de México {n}-krát."
+    },
+    "almost_multiple": {
+      "you": "Takmer ste prešli dĺžku obrovského sendviča z Ciudad de México {n}-krát.",
+      "me": "Mám skoro za sebou dĺžku obrovského sendviča z Ciudad de México {n}-krát."
+    },
+    "more": {
+      "you": "Prešli ste dĺžku obrovského sendviča z Ciudad de México, a ešte kus.",
+      "me": "Mám za sebou dĺžku obrovského sendviča z Ciudad de México, a ešte kus."
+    },
+    "more_multiple": {
+      "you": "Prešli ste dĺžku obrovského sendviča z Ciudad de México viac než {n}-krát.",
+      "me": "Mám za sebou dĺžku obrovského sendviča z Ciudad de México viac než {n}-krát."
+    },
+    "detail": "328 stôp a asi 1,7 tony, vyrobený v roku 2026. Obrúsok pri tom zrejme bol."
+  },
+  "cablebus_line2_length": {
+    "exact": {
+      "you": "Prešli ste dĺžku celej lanovkovej linky naprieč Ciudad de México.",
+      "me": "Mám za sebou dĺžku celej lanovkovej linky naprieč Ciudad de México."
+    },
+    "almost": {
+      "you": "Takmer ste prešli dĺžku celej lanovkovej linky naprieč Ciudad de México.",
+      "me": "Mám skoro za sebou dĺžku celej lanovkovej linky naprieč Ciudad de México."
+    },
+    "multiple": {
+      "you": "Prešli ste dĺžku celej lanovkovej linky naprieč Ciudad de México {n}-krát.",
+      "me": "Mám za sebou dĺžku celej lanovkovej linky naprieč Ciudad de México {n}-krát."
+    },
+    "almost_multiple": {
+      "you": "Takmer ste prešli dĺžku celej lanovkovej linky naprieč Ciudad de México {n}-krát.",
+      "me": "Mám skoro za sebou dĺžku celej lanovkovej linky naprieč Ciudad de México {n}-krát."
+    },
+    "more": {
+      "you": "Prešli ste dĺžku celej lanovkovej linky naprieč Ciudad de México, a ešte kus.",
+      "me": "Mám za sebou dĺžku celej lanovkovej linky naprieč Ciudad de México, a ešte kus."
+    },
+    "more_multiple": {
+      "you": "Prešli ste dĺžku celej lanovkovej linky naprieč Ciudad de México viac než {n}-krát.",
+      "me": "Mám za sebou dĺžku celej lanovkovej linky naprieč Ciudad de México viac než {n}-krát."
+    },
+    "detail": "Sedem staníc a 305 kabín, všetky nad dopravou. Vy nie."
+  },
+  "monarch_butterfly_day": {
+    "exact": {
+      "you": "Prešli ste denný let sťahovavého motýľa monarchu.",
+      "me": "Mám za sebou denný let sťahovavého motýľa monarchu."
+    },
+    "almost": {
+      "you": "Takmer ste prešli denný let sťahovavého motýľa monarchu.",
+      "me": "Mám skoro za sebou denný let sťahovavého motýľa monarchu."
+    },
+    "multiple": {
+      "you": "Prešli ste denný let sťahovavého motýľa monarchu {n}-krát.",
+      "me": "Mám za sebou denný let sťahovavého motýľa monarchu {n}-krát."
+    },
+    "almost_multiple": {
+      "you": "Takmer ste prešli denný let sťahovavého motýľa monarchu {n}-krát.",
+      "me": "Mám skoro za sebou denný let sťahovavého motýľa monarchu {n}-krát."
+    },
+    "more": {
+      "you": "Prešli ste denný let sťahovavého motýľa monarchu, a ešte kus.",
+      "me": "Mám za sebou denný let sťahovavého motýľa monarchu, a ešte kus."
+    },
+    "more_multiple": {
+      "you": "Prešli ste denný let sťahovavého motýľa monarchu viac než {n}-krát.",
+      "me": "Mám za sebou denný let sťahovavého motýľa monarchu viac než {n}-krát."
+    },
+    "detail": "Za deň zvládne 50 až 100 míľ, na nektáre a bez batožiny."
+  },
+  "angel_independencia_height": {
+    "exact": {
+      "you": "Vystúpali ste do výšky Anjela nezávislosti v Ciudad de México.",
+      "me": "Mám za sebou výstup do výšky Anjela nezávislosti v Ciudad de México."
+    },
+    "almost": {
+      "you": "Takmer ste vystúpali do výšky Anjela nezávislosti v Ciudad de México.",
+      "me": "Mám skoro za sebou výstup do výšky Anjela nezávislosti v Ciudad de México."
+    },
+    "multiple": {
+      "you": "Vystúpali ste do výšky Anjela nezávislosti v Ciudad de México {n}-krát.",
+      "me": "Mám za sebou výstup do výšky Anjela nezávislosti v Ciudad de México {n}-krát."
+    },
+    "almost_multiple": {
+      "you": "Takmer ste vystúpali do výšky Anjela nezávislosti v Ciudad de México {n}-krát.",
+      "me": "Mám skoro za sebou výstup do výšky Anjela nezávislosti v Ciudad de México {n}-krát."
+    },
+    "more": {
+      "you": "Vystúpali ste do výšky Anjela nezávislosti v Ciudad de México, a ešte kus.",
+      "me": "Mám za sebou výstup do výšky Anjela nezávislosti v Ciudad de México, a ešte kus."
+    },
+    "more_multiple": {
+      "you": "Vystúpali ste do výšky Anjela nezávislosti v Ciudad de México viac než {n}-krát.",
+      "me": "Mám za sebou výstup do výšky Anjela nezávislosti v Ciudad de México viac než {n}-krát."
+    },
+    "about": {
+      "you": "Vystúpali ste asi do výšky Anjela nezávislosti v Ciudad de México.",
+      "me": "Mám vystúpanú asi výšku Anjela nezávislosti v Ciudad de México."
+    },
+    "detail": "Presne vzaté je Anjel okrídlená Viktória. Nikto nemá srdce povedať to mestu."
+  },
+  "sapucai_parade_length": {
+    "exact": {
+      "you": "Prešli ste celú dĺžku sambovej triedy v Riu.",
+      "me": "Mám za sebou celú dĺžku sambovej triedy v Riu."
+    },
+    "almost": {
+      "you": "Takmer ste prešli celú dĺžku sambovej triedy v Riu.",
+      "me": "Mám skoro za sebou celú dĺžku sambovej triedy v Riu."
+    },
+    "multiple": {
+      "you": "Prešli ste celú dĺžku sambovej triedy v Riu {n}-krát.",
+      "me": "Mám za sebou celú dĺžku sambovej triedy v Riu {n}-krát."
+    },
+    "almost_multiple": {
+      "you": "Takmer ste prešli celú dĺžku sambovej triedy v Riu {n}-krát.",
+      "me": "Mám skoro za sebou celú dĺžku sambovej triedy v Riu {n}-krát."
+    },
+    "more": {
+      "you": "Prešli ste celú dĺžku sambovej triedy v Riu, a ešte kus.",
+      "me": "Mám za sebou celú dĺžku sambovej triedy v Riu, a ešte kus."
+    },
+    "more_multiple": {
+      "you": "Prešli ste celú dĺžku sambovej triedy v Riu viac než {n}-krát.",
+      "me": "Mám za sebou celú dĺžku sambovej triedy v Riu viac než {n}-krát."
+    },
+    "detail": "Asi 2 300 stôp triedy. Perie je dobrovoľné."
+  },
+  "elevador_lacerda_height": {
+    "exact": {
+      "you": "Vystúpali ste do výšky veľkého verejného výťahu v Salvadore.",
+      "me": "Mám za sebou výstup do výšky veľkého verejného výťahu v Salvadore."
+    },
+    "almost": {
+      "you": "Takmer ste vystúpali do výšky veľkého verejného výťahu v Salvadore.",
+      "me": "Mám skoro za sebou výstup do výšky veľkého verejného výťahu v Salvadore."
+    },
+    "multiple": {
+      "you": "Vystúpali ste do výšky veľkého verejného výťahu v Salvadore {n}-krát.",
+      "me": "Mám za sebou výstup do výšky veľkého verejného výťahu v Salvadore {n}-krát."
+    },
+    "almost_multiple": {
+      "you": "Takmer ste vystúpali do výšky veľkého verejného výťahu v Salvadore {n}-krát.",
+      "me": "Mám skoro za sebou výstup do výšky veľkého verejného výťahu v Salvadore {n}-krát."
+    },
+    "more": {
+      "you": "Vystúpali ste do výšky veľkého verejného výťahu v Salvadore, a ešte kus.",
+      "me": "Mám za sebou výstup do výšky veľkého verejného výťahu v Salvadore, a ešte kus."
+    },
+    "more_multiple": {
+      "you": "Vystúpali ste do výšky veľkého verejného výťahu v Salvadore viac než {n}-krát.",
+      "me": "Mám za sebou výstup do výšky veľkého verejného výťahu v Salvadore viac než {n}-krát."
+    },
+    "about": {
+      "you": "Vystúpali ste asi do výšky veľkého verejného výťahu v Salvadore.",
+      "me": "Mám vystúpanú asi výšku veľkého verejného výťahu v Salvadore."
+    },
+    "detail": "Jazda trvá asi 30 sekúnd, rad nerátame."
+  },
+  "avenida_paulista_length": {
+    "exact": {
+      "you": "Prešli ste celú Avenida Paulista v São Paule.",
+      "me": "Mám za sebou celú Avenida Paulista v São Paule."
+    },
+    "almost": {
+      "you": "Takmer ste prešli celú Avenida Paulista v São Paule.",
+      "me": "Mám skoro za sebou celú Avenida Paulista v São Paule."
+    },
+    "multiple": {
+      "you": "Prešli ste celú Avenida Paulista v São Paule {n}-krát.",
+      "me": "Mám za sebou celú Avenida Paulista v São Paule {n}-krát."
+    },
+    "almost_multiple": {
+      "you": "Takmer ste prešli celú Avenida Paulista v São Paule {n}-krát.",
+      "me": "Mám skoro za sebou celú Avenida Paulista v São Paule {n}-krát."
+    },
+    "more": {
+      "you": "Prešli ste celú Avenida Paulista v São Paule, a ešte kus.",
+      "me": "Mám za sebou celú Avenida Paulista v São Paule, a ešte kus."
+    },
+    "more_multiple": {
+      "you": "Prešli ste celú Avenida Paulista v São Paule viac než {n}-krát.",
+      "me": "Mám za sebou celú Avenida Paulista v São Paule viac než {n}-krát."
+    },
+    "detail": "Otvorili ju v roku 1891. V nedeľu je zavretá pre autá, čo všetkým zlepší náladu."
+  },
+  "sao_silvestre_race": {
+    "exact": {
+      "you": "Prešli ste vzdialenosť silvestrovského behu v São Paule.",
+      "me": "Mám za sebou vzdialenosť silvestrovského behu v São Paule."
+    },
+    "almost": {
+      "you": "Takmer ste prešli vzdialenosť silvestrovského behu v São Paule.",
+      "me": "Mám skoro za sebou vzdialenosť silvestrovského behu v São Paule."
+    },
+    "multiple": {
+      "you": "Prešli ste vzdialenosť silvestrovského behu v São Paule {n}-krát.",
+      "me": "Mám za sebou vzdialenosť silvestrovského behu v São Paule {n}-krát."
+    },
+    "almost_multiple": {
+      "you": "Takmer ste prešli vzdialenosť silvestrovského behu v São Paule {n}-krát.",
+      "me": "Mám skoro za sebou vzdialenosť silvestrovského behu v São Paule {n}-krát."
+    },
+    "more": {
+      "you": "Prešli ste vzdialenosť silvestrovského behu v São Paule, a ešte kus.",
+      "me": "Mám za sebou vzdialenosť silvestrovského behu v São Paule, a ešte kus."
+    },
+    "more_multiple": {
+      "you": "Prešli ste vzdialenosť silvestrovského behu v São Paule viac než {n}-krát.",
+      "me": "Mám za sebou vzdialenosť silvestrovského behu v São Paule viac než {n}-krát."
+    },
+    "detail": "Ku koncu stúpa po Brigadeiro, lebo niekomu sa december zdal priľahký."
+  },
+  "nazare_record_wave": {
+    "exact": {
+      "you": "Vystúpali ste do výšky rekordnej vlny, ktorú zdolali surferi v Nazaré.",
+      "me": "Mám za sebou výstup do výšky rekordnej vlny, ktorú zdolali surferi v Nazaré."
+    },
+    "almost": {
+      "you": "Takmer ste vystúpali do výšky rekordnej vlny, ktorú zdolali surferi v Nazaré.",
+      "me": "Mám skoro za sebou výstup do výšky rekordnej vlny, ktorú zdolali surferi v Nazaré."
+    },
+    "multiple": {
+      "you": "Vystúpali ste do výšky rekordnej vlny, ktorú zdolali surferi v Nazaré {n}-krát.",
+      "me": "Mám za sebou výstup do výšky rekordnej vlny, ktorú zdolali surferi v Nazaré {n}-krát."
+    },
+    "almost_multiple": {
+      "you": "Takmer ste vystúpali do výšky rekordnej vlny, ktorú zdolali surferi v Nazaré {n}-krát.",
+      "me": "Mám skoro za sebou výstup do výšky rekordnej vlny, ktorú zdolali surferi v Nazaré {n}-krát."
+    },
+    "more": {
+      "you": "Vystúpali ste do výšky rekordnej vlny, ktorú zdolali surferi v Nazaré, a ešte kus.",
+      "me": "Mám za sebou výstup do výšky rekordnej vlny, ktorú zdolali surferi v Nazaré, a ešte kus."
+    },
+    "more_multiple": {
+      "you": "Vystúpali ste do výšky rekordnej vlny, ktorú zdolali surferi v Nazaré viac než {n}-krát.",
+      "me": "Mám za sebou výstup do výšky rekordnej vlny, ktorú zdolali surferi v Nazaré viac než {n}-krát."
+    },
+    "about": {
+      "you": "Vystúpali ste asi do výšky rekordnej vlny, ktorú zdolali surferi v Nazaré.",
+      "me": "Mám vystúpanú asi výšku rekordnej vlny, ktorú zdolali surferi v Nazaré."
+    },
+    "detail": "Oficiálny rekord je 86 stôp z roku 2020. Schody sa nehýbu, čo pomáha."
+  },
+  "arouca_516_bridge": {
+    "exact": {
+      "you": "Prešli ste dĺžku obrovského visutého mosta v portugalskej Arouce.",
+      "me": "Mám za sebou dĺžku obrovského visutého mosta v portugalskej Arouce."
+    },
+    "almost": {
+      "you": "Takmer ste prešli dĺžku obrovského visutého mosta v portugalskej Arouce.",
+      "me": "Mám skoro za sebou dĺžku obrovského visutého mosta v portugalskej Arouce."
+    },
+    "multiple": {
+      "you": "Prešli ste dĺžku obrovského visutého mosta v portugalskej Arouce {n}-krát.",
+      "me": "Mám za sebou dĺžku obrovského visutého mosta v portugalskej Arouce {n}-krát."
+    },
+    "almost_multiple": {
+      "you": "Takmer ste prešli dĺžku obrovského visutého mosta v portugalskej Arouce {n}-krát.",
+      "me": "Mám skoro za sebou dĺžku obrovského visutého mosta v portugalskej Arouce {n}-krát."
+    },
+    "more": {
+      "you": "Prešli ste dĺžku obrovského visutého mosta v portugalskej Arouce, a ešte kus.",
+      "me": "Mám za sebou dĺžku obrovského visutého mosta v portugalskej Arouce, a ešte kus."
+    },
+    "more_multiple": {
+      "you": "Prešli ste dĺžku obrovského visutého mosta v portugalskej Arouce viac než {n}-krát.",
+      "me": "Mám za sebou dĺžku obrovského visutého mosta v portugalskej Arouce viac než {n}-krát."
+    },
+    "detail": "Visí 574 stôp nad riekou. Volá sa 516, lebo má 516 metrov. Praktickí ľudia."
+  },
+  "transpraia_beach_train": {
+    "exact": {
+      "you": "Prešli ste celú trať plážového vláčika pri Lisabone.",
+      "me": "Mám za sebou celú trať plážového vláčika pri Lisabone."
+    },
+    "almost": {
+      "you": "Takmer ste prešli celú trať plážového vláčika pri Lisabone.",
+      "me": "Mám skoro za sebou celú trať plážového vláčika pri Lisabone."
+    },
+    "multiple": {
+      "you": "Prešli ste celú trať plážového vláčika pri Lisabone {n}-krát.",
+      "me": "Mám za sebou celú trať plážového vláčika pri Lisabone {n}-krát."
+    },
+    "almost_multiple": {
+      "you": "Takmer ste prešli celú trať plážového vláčika pri Lisabone {n}-krát.",
+      "me": "Mám skoro za sebou celú trať plážového vláčika pri Lisabone {n}-krát."
+    },
+    "more": {
+      "you": "Prešli ste celú trať plážového vláčika pri Lisabone, a ešte kus.",
+      "me": "Mám za sebou celú trať plážového vláčika pri Lisabone, a ešte kus."
+    },
+    "more_multiple": {
+      "you": "Prešli ste celú trať plážového vláčika pri Lisabone viac než {n}-krát.",
+      "me": "Mám za sebou celú trať plážového vláčika pri Lisabone viac než {n}-krát."
+    },
+    "detail": "Asi 60 rokov vozil ľudí na pláž, v roku 2020 skončil. Vy ste cestovný poriadok dodržali."
+  },
+  "ecopista_do_dao_ride": {
+    "exact": {
+      "you": "Odjazdili ste dĺžku portugalskej cyklotrasy Dão po bývalej železnici.",
+      "me": "Na bicykli mám za sebou dĺžku portugalskej cyklotrasy Dão po bývalej železnici."
+    },
+    "almost": {
+      "you": "Takmer ste odjazdili dĺžku portugalskej cyklotrasy Dão po bývalej železnici.",
+      "me": "Na bicykli mám skoro za sebou dĺžku portugalskej cyklotrasy Dão po bývalej železnici."
+    },
+    "multiple": {
+      "you": "Odjazdili ste dĺžku portugalskej cyklotrasy Dão po bývalej železnici {n}-krát.",
+      "me": "Na bicykli mám za sebou dĺžku portugalskej cyklotrasy Dão po bývalej železnici {n}-krát."
+    },
+    "almost_multiple": {
+      "you": "Takmer ste odjazdili dĺžku portugalskej cyklotrasy Dão po bývalej železnici {n}-krát.",
+      "me": "Na bicykli mám skoro za sebou dĺžku portugalskej cyklotrasy Dão po bývalej železnici {n}-krát."
+    },
+    "more": {
+      "you": "Odjazdili ste dĺžku portugalskej cyklotrasy Dão po bývalej železnici, a ešte kus.",
+      "me": "Na bicykli mám za sebou dĺžku portugalskej cyklotrasy Dão po bývalej železnici, a ešte kus."
+    },
+    "more_multiple": {
+      "you": "Odjazdili ste dĺžku portugalskej cyklotrasy Dão po bývalej železnici viac než {n}-krát.",
+      "me": "Na bicykli mám za sebou dĺžku portugalskej cyklotrasy Dão po bývalej železnici viac než {n}-krát."
+    },
+    "detail": "Kedysi tadiaľ viedla železnica. Vlaky skončili, výhľad nie."
+  },
+  "snail_race_course": {
+    "multiple": {
+      "you": {
+        "plural": {
+          "one": "Prešli ste trať majstrovstiev sveta v pretekoch slimákov asi {n}-krát.",
+          "few": "Prešli ste trať majstrovstiev sveta v pretekoch slimákov asi {n}-krát.",
+          "other": "Prešli ste trať majstrovstiev sveta v pretekoch slimákov asi {n}-krát."
+        }
+      },
+      "me": {
+        "plural": {
+          "one": "Mám za sebou trať slimačích majstrovstiev sveta asi {n}-krát.",
+          "few": "Mám za sebou trať slimačích majstrovstiev sveta asi {n}-krát.",
+          "other": "Mám za sebou trať slimačích majstrovstiev sveta asi {n}-krát."
+        }
+      }
+    },
+    "detail": "Má 13 palcov. Rekord sú dve minúty. Ani ste nepotrebovali šalát."
+  }
+}

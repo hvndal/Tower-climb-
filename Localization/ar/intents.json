@@ -1,0 +1,14 @@
+{
+ "intent.today.title": "ماذا فعلت اليوم؟",
+ "intent.today.description": "يخبرك بالمسافة التي تحركتها اليوم وما تعادله.",
+ "intent.startRun.title": "بدء جري",
+ "intent.startRun.description": "يفتح Factum على شاشة الجري.",
+ "intent.showDay.title": "عرض يومي",
+ "intent.showDay.description": "يفتح Factum على ملخص يومك.",
+ "intent.showWeek.title": "عرض أسبوعي",
+ "intent.showWeek.description": "يفتح Factum على ملخص أسبوعك.",
+ "intent.today.nothing": "لا يوجد شيء مسجل لليوم بعد.",
+ "intent.today.example": "ما زال Factum يعرض يومًا تجريبيًا. اربط تطبيق صحتي من داخل التطبيق لترى يومك.",
+ "intent.today.distance": "تحركت %@ اليوم.",
+ "intent.today.sentence": "تحركت %1$@ اليوم. %2$@"
+}

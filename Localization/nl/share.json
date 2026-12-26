@@ -1,0 +1,118 @@
+{
+ "share.action.share": "Deel",
+ "share.action.shareAll": "Deel alles",
+ "share.action.photo": "Mijn foto",
+ "share.action.save": "Bewaar",
+ "share.action.edit": "Wijzig",
+ "share.button.card": "Deel deze kaart",
+ "share.all.save": "Bewaar alles in Foto’s",
+ "share.cancel": "Annuleer",
+ "share.ok": "OK",
+ "share.save.done": {
+  "plural": {
+   "one": "Bewaard in Foto’s",
+   "other": "%lld afbeeldingen bewaard in Foto’s"
+  }
+ },
+ "share.save.denied.title": "Factum mag niet toevoegen aan Foto’s",
+ "share.save.denied.message": "Geef Factum in Instellingen toegang om foto’s toe te voegen.",
+ "share.save.openSettings": "Open Instellingen",
+ "share.save.failed": "De afbeelding kon niet worden bewaard.",
+ "share.error.render": "De afbeelding kon niet worden gemaakt.",
+ "share.edit.title": "Je kaart",
+ "share.edit.format": "Formaat",
+ "share.format.story": "Verhaal",
+ "share.format.post": "Bericht",
+ "share.format.sticker": "Mijn foto",
+ "share.edit.name": "Toon mijn naam",
+ "share.edit.flights": "Toon verdiepingen",
+ "share.edit.date": "Toon de datum",
+ "share.edit.mark": "Factum-logo",
+ "share.edit.done": "Gereed",
+ "share.mark.hide": "Factum-logo, zichtbaar. Tik tweemaal om te verbergen.",
+ "share.mark.show": "Factum-logo, verborgen. Tik tweemaal om te tonen.",
+ "share.photo.title": "Mijn foto",
+ "share.photo.change": "Andere foto",
+ "share.photo.hint": "Sleep, knijp en draai de sticker.",
+ "share.photo.failed": "Die foto kon niet worden geopend.",
+ "share.photo.sticker": "Sticker",
+ "share.photo.move.up": "Omhoog",
+ "share.photo.move.down": "Omlaag",
+ "share.photo.move.left": "Naar links",
+ "share.photo.move.right": "Naar rechts",
+ "share.photo.turn.left": "Draai linksom",
+ "share.photo.turn.right": "Draai rechtsom",
+ "share.image.example": "Voorbeelddag",
+ "share.image.number.today": "Ik heb vandaag %@ afgelegd.",
+ "share.image.number.week": "Ik heb deze week %@ afgelegd.",
+ "share.image.number.month": "Ik heb deze maand %@ afgelegd.",
+ "share.image.number.past": "Ik heb %@ afgelegd.",
+ "share.image.number.detail.foot": "Te voet",
+ "share.image.number.detail.wheelchair": "In mijn rolstoel",
+ "share.image.foot.today": "%@ te voet vandaag",
+ "share.image.pushed.today": "%@ geduwd vandaag",
+ "share.image.foot.soFar": "%@ te voet tot nu toe",
+ "share.image.pushed.soFar": "%@ geduwd tot nu toe",
+ "share.image.foot.week": "%@ te voet deze week",
+ "share.image.pushed.week": "%@ geduwd deze week",
+ "share.image.foot.month": "%@ te voet deze maand",
+ "share.image.pushed.month": "%@ geduwd deze maand",
+ "share.image.foot.past": "%@ te voet",
+ "share.image.pushed.past": "%@ geduwd",
+ "share.image.flights.today": {
+  "plural": {
+   "one": "%lld verdieping vandaag",
+   "other": "%lld verdiepingen vandaag"
+  }
+ },
+ "share.image.flights.week": {
+  "plural": {
+   "one": "%lld verdieping deze week",
+   "other": "%lld verdiepingen deze week"
+  }
+ },
+ "share.image.flights.month": {
+  "plural": {
+   "one": "%lld verdieping deze maand",
+   "other": "%lld verdiepingen deze maand"
+  }
+ },
+ "share.image.flights.past": {
+  "plural": {
+   "one": "%lld verdieping",
+   "other": "%lld verdiepingen"
+  }
+ },
+ "share.image.bestDay.one": "%@ deed het zware werk.",
+ "share.image.bestDay.two": "%1$@ en %2$@ deden het zware werk.",
+ "share.image.bestDay.detail.foot": "%@ te voet op mijn beste dag",
+ "share.image.bestDay.detail.wheelchair": "%@ geduwd op mijn beste dag",
+ "share.image.about": "circa %@",
+ "share.image.start": "start",
+ "share.image.stat.onFoot": "te voet",
+ "share.image.stat.pushed": "geduwd",
+ "share.image.stat.bestDay": "beste dag",
+ "share.image.stat.flights": {
+  "plural": {
+   "one": "verdieping",
+   "other": "verdiepingen"
+  }
+ },
+ "share.image.stat.steps": {
+  "plural": {
+   "one": "stap",
+   "other": "stappen"
+  }
+ },
+ "share.image.stat.pushes": {
+  "plural": {
+   "one": "duwslag",
+   "other": "duwslagen"
+  }
+ },
+ "share.edit.style": "Stijl",
+ "share.style.classic": "Klassiek",
+ "share.style.plain": "Sober",
+ "share.style.lime": "Limoen",
+ "share.style.pro": "Sober en Limoen horen bij Factum Pro."
+}

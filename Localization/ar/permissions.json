@@ -1,0 +1,8 @@
+{
+ "CFBundleDisplayName": "Factum",
+ "NSHealthShareUsageDescription": "يقرأ Factum خطواتك والمسافة والطوابق التي صعدتها ليُظهر ما يعادله يومك. تبقى بيانات صحتك على جهازك.",
+ "NSHealthUpdateUsageDescription": "يحفظ Factum جولات الجري والمشي مع مساراتها في تطبيق صحتي.",
+ "NSLocationWhenInUseUsageDescription": "يستخدم Factum موقعك فقط أثناء جري أو مشي تبدؤه، لقياس المسافة ورسم مسارك.",
+ "NSMotionUsageDescription": "يعدّ Factum خطواتك لتقدير المسافة عندما لا يتوفر GPS.",
+ "NSPhotoLibraryAddUsageDescription": "يحفظ Factum صورة في مكتبة صورك عند النقر على «حفظ»."
+}

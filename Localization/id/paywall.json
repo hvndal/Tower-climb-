@@ -1,0 +1,64 @@
+{
+ "paywall.headline": "Pencapaian lebih besar, Factum Pro.",
+ "paywall.feature.history": "Seluruh Koleksimu, bukan cuma 30 hari",
+ "paywall.feature.feats": "Rangkuman bulanmu",
+ "paywall.feature.target": "Pilih pencapaian yang kamu kejar",
+ "paywall.feature.spoken": "Hitung mundur suara saat lari",
+ "paywall.feature.watch": "App Apple Watch lengkap dan komplikasi",
+ "paywall.feature.widgets": "Semua widget",
+ "paywall.feature.share": "Lebih banyak gaya gambar berbagi",
+ "paywall.free": "Hari Ini, Minggumu, lari langsung, dan 30 hari terakhir tetap gratis.",
+ "paywall.plan.monthly": "Bulanan",
+ "paywall.plan.sixmonths": "6 bulan",
+ "paywall.plan.yearly": "Tahunan",
+ "paywall.bestvalue": "Paling hemat",
+ "paywall.price.monthly": "%@ per bulan",
+ "paywall.price.sixmonths": "%@ per 6 bulan",
+ "paywall.price.yearly": "%@ per tahun",
+ "paywall.permonth": "%@ per bulan",
+ "paywall.saving": "%@ lebih hemat",
+ "paywall.trial.days": {
+  "plural": {
+   "other": "%lld hari gratis"
+  }
+ },
+ "paywall.cta.trial": "Mulai uji coba gratis",
+ "paywall.cta.subscribe": "Berlangganan",
+ "paywall.terms.monthly": "%@ per bulan. Diperpanjang tiap bulan sampai kamu batalkan.",
+ "paywall.terms.sixmonths": "%@ per 6 bulan. Diperpanjang sampai kamu batalkan.",
+ "paywall.terms.yearly": "%@ per tahun. Diperpanjang tiap tahun sampai kamu batalkan.",
+ "paywall.terms.monthly.trial": {
+  "plural": {
+   "other": "%1$lld hari gratis, lalu %2$@ per bulan. Diperpanjang tiap bulan sampai kamu batalkan."
+  }
+ },
+ "paywall.terms.sixmonths.trial": {
+  "plural": {
+   "other": "%1$lld hari gratis, lalu %2$@ per 6 bulan. Diperpanjang sampai kamu batalkan."
+  }
+ },
+ "paywall.terms.yearly.trial": {
+  "plural": {
+   "other": "%1$lld hari gratis, lalu %2$@ per tahun. Diperpanjang tiap tahun sampai kamu batalkan."
+  }
+ },
+ "paywall.reminder": {
+  "plural": {
+   "other": "Kami mengingatkanmu %lld hari sebelum uji coba berakhir."
+  }
+ },
+ "paywall.payment": "Dibayar lewat Akun Apple-mu. Batalkan di Pengaturan setidaknya sehari sebelum diperpanjang.",
+ "paywall.keep": "Kalau Pro berakhir, tidak ada yang dihapus.",
+ "paywall.restore": "Pulihkan pembelian",
+ "paywall.terms.link": "Ketentuan pakai",
+ "paywall.privacy.link": "Privasi",
+ "paywall.manage": "Kelola langganan",
+ "paywall.active": "Kamu punya Factum Pro.",
+ "paywall.unavailable": "App Store tidak merespons, jadi harga belum bisa ditampilkan. Coba lagi saat kamu online.",
+ "paywall.retry": "Coba lagi",
+ "paywall.pending": "Menunggu persetujuan. Pro aktif sendiri setelah disetujui.",
+ "paywall.failed": "Pembelian tidak berhasil. Silakan coba lagi.",
+ "paywall.restore.done": "Factum Pro sudah kembali.",
+ "paywall.restore.none": "Tidak ada langganan untuk dipulihkan di Akun Apple ini.",
+ "paywall.restore.failed": "App Store tidak bisa dihubungi. Coba lagi nanti."
+}

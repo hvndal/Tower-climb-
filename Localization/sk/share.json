@@ -1,0 +1,126 @@
+{
+ "share.action.share": "Zdieľať",
+ "share.action.shareAll": "Všetko",
+ "share.action.photo": "Moja fotka",
+ "share.action.save": "Uložiť",
+ "share.action.edit": "Upraviť",
+ "share.button.card": "Zdieľať túto kartu",
+ "share.all.save": "Uložiť všetko do Fotiek",
+ "share.cancel": "Zrušiť",
+ "share.ok": "OK",
+ "share.save.done": {
+  "plural": {
+   "one": "Uložené do Fotiek",
+   "few": "Do Fotiek sa uložili %lld obrázky",
+   "other": "Do Fotiek sa uložilo %lld obrázkov"
+  }
+ },
+ "share.save.denied.title": "Factum nemôže pridávať do Fotiek",
+ "share.save.denied.message": "Ak chcete ukladať obrázky, v Nastaveniach povoľte apke Factum pridávať fotky.",
+ "share.save.openSettings": "Otvoriť Nastavenia",
+ "share.save.failed": "Obrázok sa nepodarilo uložiť.",
+ "share.error.render": "Obrázok sa nepodarilo vytvoriť.",
+ "share.edit.title": "Vaša karta",
+ "share.edit.format": "Formát",
+ "share.format.story": "Príbeh",
+ "share.format.post": "Príspevok",
+ "share.format.sticker": "Moja fotka",
+ "share.edit.name": "Zobraziť moje meno",
+ "share.edit.flights": "Zobraziť poschodia",
+ "share.edit.date": "Zobraziť dátum",
+ "share.edit.mark": "Značka Factum",
+ "share.edit.done": "Hotovo",
+ "share.mark.hide": "Značka Factum, zobrazená. Dvojitým ťuknutím skryjete.",
+ "share.mark.show": "Značka Factum, skrytá. Dvojitým ťuknutím zobrazíte.",
+ "share.photo.title": "Moja fotka",
+ "share.photo.change": "Zmeniť fotku",
+ "share.photo.hint": "Posúvajte, zväčšujte a otáčajte nálepku.",
+ "share.photo.failed": "Fotku sa nepodarilo otvoriť.",
+ "share.photo.sticker": "Nálepka",
+ "share.photo.move.up": "Posunúť nahor",
+ "share.photo.move.down": "Posunúť nadol",
+ "share.photo.move.left": "Posunúť doľava",
+ "share.photo.move.right": "Posunúť doprava",
+ "share.photo.turn.left": "Otočiť doľava",
+ "share.photo.turn.right": "Otočiť doprava",
+ "share.image.example": "Ukážkový deň",
+ "share.image.number.today": "Dnes mám za sebou %@.",
+ "share.image.number.week": "Tento týždeň mám za sebou %@.",
+ "share.image.number.month": "Tento mesiac mám za sebou %@.",
+ "share.image.number.past": "Za mnou %@.",
+ "share.image.number.detail.foot": "Pešo",
+ "share.image.number.detail.wheelchair": "Na mojom vozíku",
+ "share.image.foot.today": "Dnes %@ pešo",
+ "share.image.pushed.today": "Dnes %@ na vozíku",
+ "share.image.foot.soFar": "Dnes zatiaľ %@ pešo",
+ "share.image.pushed.soFar": "Dnes zatiaľ %@ na vozíku",
+ "share.image.foot.week": "Tento týždeň %@ pešo",
+ "share.image.pushed.week": "Tento týždeň %@ na vozíku",
+ "share.image.foot.month": "Tento mesiac %@ pešo",
+ "share.image.pushed.month": "Tento mesiac %@ na vozíku",
+ "share.image.foot.past": "%@ pešo",
+ "share.image.pushed.past": "%@ na vozíku",
+ "share.image.flights.today": {
+  "plural": {
+   "one": "Dnes %lld poschodie po schodoch",
+   "few": "Dnes %lld poschodia po schodoch",
+   "other": "Dnes %lld poschodí po schodoch"
+  }
+ },
+ "share.image.flights.week": {
+  "plural": {
+   "one": "%lld poschodie za týždeň",
+   "few": "%lld poschodia za týždeň",
+   "other": "%lld poschodí za týždeň"
+  }
+ },
+ "share.image.flights.month": {
+  "plural": {
+   "one": "%lld poschodie za mesiac",
+   "few": "%lld poschodia za mesiac",
+   "other": "%lld poschodí za mesiac"
+  }
+ },
+ "share.image.flights.past": {
+  "plural": {
+   "one": "%lld poschodie po schodoch",
+   "few": "%lld poschodia po schodoch",
+   "other": "%lld poschodí po schodoch"
+  }
+ },
+ "share.image.bestDay.one": "Ťahúň týždňa: %@.",
+ "share.image.bestDay.two": "Ťahúne týždňa: %1$@ a %2$@.",
+ "share.image.bestDay.detail.foot": "%@ pešo v mojom top dni",
+ "share.image.bestDay.detail.wheelchair": "%@ na vozíku v mojom top dni",
+ "share.image.about": "asi %@",
+ "share.image.start": "štart",
+ "share.image.stat.onFoot": "pešo",
+ "share.image.stat.pushed": "na vozíku",
+ "share.image.stat.bestDay": "top deň",
+ "share.image.stat.flights": {
+  "plural": {
+   "one": "poschodie",
+   "few": "poschodia",
+   "other": "poschodí"
+  }
+ },
+ "share.image.stat.steps": {
+  "plural": {
+   "one": "krok",
+   "few": "kroky",
+   "other": "krokov"
+  }
+ },
+ "share.image.stat.pushes": {
+  "plural": {
+   "one": "záber",
+   "few": "zábery",
+   "other": "záberov"
+  }
+ },
+ "share.edit.style": "Štýl",
+ "share.style.classic": "Klasický",
+ "share.style.plain": "Čistý",
+ "share.style.lime": "Limetka",
+ "share.style.pro": "Štýly Čistý a Limetka sú súčasťou Factum Pro."
+}

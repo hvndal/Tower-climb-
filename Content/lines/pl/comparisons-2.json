@@ -1,0 +1,1648 @@
+{
+ "football_pitch_lap": {
+  "exact": {
+   "you": "Okrążenie boiska piłkarskiego za tobą.",
+   "me": "Okrążenie boiska piłkarskiego za mną."
+  },
+  "almost": {
+   "you": "Okrążenie boiska piłkarskiego prawie za tobą.",
+   "me": "Okrążenie boiska piłkarskiego prawie za mną."
+  },
+  "multiple": {
+   "you": "Okrążenie boiska piłkarskiego: {n} razy za tobą.",
+   "me": "Okrążenie boiska piłkarskiego: {n} razy za mną."
+  },
+  "almost_multiple": {
+   "you": "Okrążenie boiska piłkarskiego: prawie {n} razy za tobą.",
+   "me": "Okrążenie boiska piłkarskiego: prawie {n} razy za mną."
+  },
+  "more": {
+   "you": "Okrążenie boiska piłkarskiego za tobą, i to z nawiązką.",
+   "me": "Okrążenie boiska piłkarskiego za mną, i to z nawiązką."
+  },
+  "more_multiple": {
+   "you": "Okrążenie boiska piłkarskiego: ponad {n} razy za tobą.",
+   "me": "Okrążenie boiska piłkarskiego: ponad {n} razy za mną."
+  },
+  "detail": "Wymiary boisk mieszczą się w widełkach, więc twoje może być trochę większe."
+ },
+ "eiffel_base_lap": {
+  "exact": {
+   "you": "Okrążenie podstawy wieży Eiffla za tobą.",
+   "me": "Okrążenie podstawy wieży Eiffla za mną."
+  },
+  "almost": {
+   "you": "Okrążenie podstawy wieży Eiffla prawie za tobą.",
+   "me": "Okrążenie podstawy wieży Eiffla prawie za mną."
+  },
+  "multiple": {
+   "you": "Okrążenie podstawy wieży Eiffla: {n} razy za tobą.",
+   "me": "Okrążenie podstawy wieży Eiffla: {n} razy za mną."
+  },
+  "almost_multiple": {
+   "you": "Okrążenie podstawy wieży Eiffla: prawie {n} razy za tobą.",
+   "me": "Okrążenie podstawy wieży Eiffla: prawie {n} razy za mną."
+  },
+  "more": {
+   "you": "Okrążenie podstawy wieży Eiffla za tobą, i to z nawiązką.",
+   "me": "Okrążenie podstawy wieży Eiffla za mną, i to z nawiązką."
+  },
+  "more_multiple": {
+   "you": "Okrążenie podstawy wieży Eiffla: ponad {n} razy za tobą.",
+   "me": "Okrążenie podstawy wieży Eiffla: ponad {n} razy za mną."
+  },
+  "detail": "Kwadrat wyznaczony przez cztery nogi, nie dłuższy spacer wokół ogrodzenia."
+ },
+ "erasmus_bridge_length": {
+  "exact": {
+   "you": "Most Erazma w Rotterdamie za tobą.",
+   "me": "Most Erazma w Rotterdamie za mną."
+  },
+  "almost": {
+   "you": "Most Erazma w Rotterdamie prawie za tobą.",
+   "me": "Most Erazma w Rotterdamie prawie za mną."
+  },
+  "multiple": {
+   "you": "Most Erazma w Rotterdamie: {n} razy za tobą.",
+   "me": "Most Erazma w Rotterdamie: {n} razy za mną."
+  },
+  "almost_multiple": {
+   "you": "Most Erazma w Rotterdamie: prawie {n} razy za tobą.",
+   "me": "Most Erazma w Rotterdamie: prawie {n} razy za mną."
+  },
+  "more": {
+   "you": "Most Erazma w Rotterdamie za tobą, i to z nawiązką.",
+   "me": "Most Erazma w Rotterdamie za mną, i to z nawiązką."
+  },
+  "more_multiple": {
+   "you": "Most Erazma w Rotterdamie: ponad {n} razy za tobą.",
+   "me": "Most Erazma w Rotterdamie: ponad {n} razy za mną."
+  },
+  "detail": "Cały most. Samo główne przęsło ma 935 stóp."
+ },
+ "sydney_harbour_bridge_length": {
+  "exact": {
+   "you": "Most Sydney Harbour Bridge za tobą.",
+   "me": "Most Sydney Harbour Bridge za mną."
+  },
+  "almost": {
+   "you": "Most Sydney Harbour Bridge prawie za tobą.",
+   "me": "Most Sydney Harbour Bridge prawie za mną."
+  },
+  "multiple": {
+   "you": "Most Sydney Harbour Bridge: {n} razy za tobą.",
+   "me": "Most Sydney Harbour Bridge: {n} razy za mną."
+  },
+  "almost_multiple": {
+   "you": "Most Sydney Harbour Bridge: prawie {n} razy za tobą.",
+   "me": "Most Sydney Harbour Bridge: prawie {n} razy za mną."
+  },
+  "more": {
+   "you": "Most Sydney Harbour Bridge za tobą, i to z nawiązką.",
+   "me": "Most Sydney Harbour Bridge za mną, i to z nawiązką."
+  },
+  "more_multiple": {
+   "you": "Most Sydney Harbour Bridge: ponad {n} razy za tobą.",
+   "me": "Most Sydney Harbour Bridge: ponad {n} razy za mną."
+  },
+  "detail": "To cały most. Sam łuk ma rozpiętość 1654 stóp."
+ },
+ "brooklyn_bridge_length": {
+  "exact": {
+   "you": "Most Brookliński za tobą.",
+   "me": "Most Brookliński za mną."
+  },
+  "almost": {
+   "you": "Most Brookliński prawie za tobą.",
+   "me": "Most Brookliński prawie za mną."
+  },
+  "multiple": {
+   "you": "Most Brookliński: {n} razy za tobą.",
+   "me": "Most Brookliński: {n} razy za mną."
+  },
+  "almost_multiple": {
+   "you": "Most Brookliński: prawie {n} razy za tobą.",
+   "me": "Most Brookliński: prawie {n} razy za mną."
+  },
+  "more": {
+   "you": "Most Brookliński za tobą, i to z nawiązką.",
+   "me": "Most Brookliński za mną, i to z nawiązką."
+  },
+  "more_multiple": {
+   "you": "Most Brookliński: ponad {n} razy za tobą.",
+   "me": "Most Brookliński: ponad {n} razy za mną."
+  },
+  "detail": "Około 6020 stóp, choć pomiary od Centre Street wychodzą nieco krótsze."
+ },
+ "oresund_bridge_length": {
+  "exact": {
+   "you": "Most nad Sundem za tobą.",
+   "me": "Most nad Sundem za mną."
+  },
+  "almost": {
+   "you": "Most nad Sundem prawie za tobą.",
+   "me": "Most nad Sundem prawie za mną."
+  },
+  "multiple": {
+   "you": "Most nad Sundem: {n} razy za tobą.",
+   "me": "Most nad Sundem: {n} razy za mną."
+  },
+  "almost_multiple": {
+   "you": "Most nad Sundem: prawie {n} razy za tobą.",
+   "me": "Most nad Sundem: prawie {n} razy za mną."
+  },
+  "more": {
+   "you": "Most nad Sundem za tobą, i to z nawiązką.",
+   "me": "Most nad Sundem za mną, i to z nawiązką."
+  },
+  "more_multiple": {
+   "you": "Most nad Sundem: ponad {n} razy za tobą.",
+   "me": "Most nad Sundem: ponad {n} razy za mną."
+  },
+  "detail": "Biegnie ze Szwecji na wyspę Peberholm. Droga na jednym pokładzie, tory na drugim."
+ },
+ "seoul_city_wall_lap": {
+  "exact": {
+   "you": "Okrążenie starego muru Seulu za tobą.",
+   "me": "Okrążenie starego muru Seulu za mną."
+  },
+  "almost": {
+   "you": "Okrążenie starego muru Seulu prawie za tobą.",
+   "me": "Okrążenie starego muru Seulu prawie za mną."
+  },
+  "multiple": {
+   "you": "Okrążenie starego muru Seulu: {n} razy za tobą.",
+   "me": "Okrążenie starego muru Seulu: {n} razy za mną."
+  },
+  "almost_multiple": {
+   "you": "Okrążenie starego muru Seulu: prawie {n} razy za tobą.",
+   "me": "Okrążenie starego muru Seulu: prawie {n} razy za mną."
+  },
+  "more": {
+   "you": "Okrążenie starego muru Seulu za tobą, i to z nawiązką.",
+   "me": "Okrążenie starego muru Seulu za mną, i to z nawiązką."
+  },
+  "more_multiple": {
+   "you": "Okrążenie starego muru Seulu: ponad {n} razy za tobą.",
+   "me": "Okrążenie starego muru Seulu: ponad {n} razy za mną."
+  },
+  "detail": "Pierwotny mur. Około 9 mil zachowano lub odbudowano."
+ },
+ "brandenburg_gate_height": {
+  "exact": {
+   "you": "Wysokość Bramy Brandenburskiej za tobą.",
+   "me": "Wysokość Bramy Brandenburskiej za mną."
+  },
+  "almost": {
+   "you": "Wysokość Bramy Brandenburskiej prawie za tobą.",
+   "me": "Wysokość Bramy Brandenburskiej prawie za mną."
+  },
+  "multiple": {
+   "you": "Wysokość Bramy Brandenburskiej: {n} razy za tobą.",
+   "me": "Wysokość Bramy Brandenburskiej: {n} razy za mną."
+  },
+  "almost_multiple": {
+   "you": "Wysokość Bramy Brandenburskiej: prawie {n} razy za tobą.",
+   "me": "Wysokość Bramy Brandenburskiej: prawie {n} razy za mną."
+  },
+  "more": {
+   "you": "Wysokość Bramy Brandenburskiej za tobą, i to z nawiązką.",
+   "me": "Wysokość Bramy Brandenburskiej za mną, i to z nawiązką."
+  },
+  "more_multiple": {
+   "you": "Wysokość Bramy Brandenburskiej: ponad {n} razy za tobą.",
+   "me": "Wysokość Bramy Brandenburskiej: ponad {n} razy za mną."
+  },
+  "about": {
+   "you": "Wysokość Bramy Brandenburskiej mniej więcej za tobą.",
+   "me": "Wysokość Bramy Brandenburskiej mniej więcej za mną."
+  },
+  "detail": "Około 85 stóp do szczytu. Sama wysokość."
+ },
+ "torre_latino_height": {
+  "exact": {
+   "you": "Wysokość Torre Latinoamericana w Meksyku za tobą.",
+   "me": "Wysokość Torre Latinoamericana w Meksyku za mną."
+  },
+  "almost": {
+   "you": "Wysokość Torre Latinoamericana w Meksyku prawie za tobą.",
+   "me": "Wysokość Torre Latinoamericana w Meksyku prawie za mną."
+  },
+  "multiple": {
+   "you": "Wysokość Torre Latinoamericana w Meksyku: {n} razy za tobą.",
+   "me": "Wysokość Torre Latinoamericana w Meksyku: {n} razy za mną."
+  },
+  "almost_multiple": {
+   "you": "Wysokość Torre Latinoamericana w Meksyku: prawie {n} razy za tobą.",
+   "me": "Wysokość Torre Latinoamericana w Meksyku: prawie {n} razy za mną."
+  },
+  "more": {
+   "you": "Wysokość Torre Latinoamericana w Meksyku za tobą, i to z nawiązką.",
+   "me": "Wysokość Torre Latinoamericana w Meksyku za mną, i to z nawiązką."
+  },
+  "more_multiple": {
+   "you": "Wysokość Torre Latinoamericana w Meksyku: ponad {n} razy za tobą.",
+   "me": "Wysokość Torre Latinoamericana w Meksyku: ponad {n} razy za mną."
+  },
+  "about": {
+   "you": "Wysokość Torre Latinoamericana w Meksyku mniej więcej za tobą.",
+   "me": "Wysokość Torre Latinoamericana w Meksyku mniej więcej za mną."
+  },
+  "detail": "597 stóp, jeśli doliczyć antenę."
+ },
+ "tokyo_tower_height": {
+  "exact": {
+   "you": "Wysokość Tokyo Tower za tobą.",
+   "me": "Wysokość Tokyo Tower za mną."
+  },
+  "almost": {
+   "you": "Wysokość Tokyo Tower prawie za tobą.",
+   "me": "Wysokość Tokyo Tower prawie za mną."
+  },
+  "multiple": {
+   "you": "Wysokość Tokyo Tower: {n} razy za tobą.",
+   "me": "Wysokość Tokyo Tower: {n} razy za mną."
+  },
+  "almost_multiple": {
+   "you": "Wysokość Tokyo Tower: prawie {n} razy za tobą.",
+   "me": "Wysokość Tokyo Tower: prawie {n} razy za mną."
+  },
+  "more": {
+   "you": "Wysokość Tokyo Tower za tobą, i to z nawiązką.",
+   "me": "Wysokość Tokyo Tower za mną, i to z nawiązką."
+  },
+  "more_multiple": {
+   "you": "Wysokość Tokyo Tower: ponad {n} razy za tobą.",
+   "me": "Wysokość Tokyo Tower: ponad {n} razy za mną."
+  },
+  "about": {
+   "you": "Wysokość Tokyo Tower mniej więcej za tobą.",
+   "me": "Wysokość Tokyo Tower mniej więcej za mną."
+  },
+  "detail": "Do samego czubka anteny."
+ },
+ "taipei_101_height": {
+  "exact": {
+   "you": "Wysokość Taipei 101 za tobą.",
+   "me": "Wysokość Taipei 101 za mną."
+  },
+  "almost": {
+   "you": "Wysokość Taipei 101 prawie za tobą.",
+   "me": "Wysokość Taipei 101 prawie za mną."
+  },
+  "multiple": {
+   "you": "Wysokość Taipei 101: {n} razy za tobą.",
+   "me": "Wysokość Taipei 101: {n} razy za mną."
+  },
+  "almost_multiple": {
+   "you": "Wysokość Taipei 101: prawie {n} razy za tobą.",
+   "me": "Wysokość Taipei 101: prawie {n} razy za mną."
+  },
+  "more": {
+   "you": "Wysokość Taipei 101 za tobą, i to z nawiązką.",
+   "me": "Wysokość Taipei 101 za mną, i to z nawiązką."
+  },
+  "more_multiple": {
+   "you": "Wysokość Taipei 101: ponad {n} razy za tobą.",
+   "me": "Wysokość Taipei 101: ponad {n} razy za mną."
+  },
+  "about": {
+   "you": "Wysokość Taipei 101 mniej więcej za tobą.",
+   "me": "Wysokość Taipei 101 mniej więcej za mną."
+  },
+  "detail": "Razem z iglicą. Dach jest na wysokości 1474 stóp."
+ },
+ "sloth_day": {
+  "multiple": {
+   "you": "W jednym twoim dniu: {n} dni leniwca.",
+   "me": "W jednym moim dniu: {n} dni leniwca."
+  },
+  "detail": "Leniwiec grzywiasty w Brazylii, przez całą dobę. Bez żadnego pośpiechu."
+ },
+ "cheetah_day": {
+  "exact": {
+   "you": "Dzień geparda z Kalahari za tobą.",
+   "me": "Dzień geparda z Kalahari za mną."
+  },
+  "almost": {
+   "you": "Dzień geparda z Kalahari prawie za tobą.",
+   "me": "Dzień geparda z Kalahari prawie za mną."
+  },
+  "multiple": {
+   "you": "Dzień geparda z Kalahari: {n} razy za tobą.",
+   "me": "Dzień geparda z Kalahari: {n} razy za mną."
+  },
+  "almost_multiple": {
+   "you": "Dzień geparda z Kalahari: prawie {n} razy za tobą.",
+   "me": "Dzień geparda z Kalahari: prawie {n} razy za mną."
+  },
+  "more": {
+   "you": "Dzień geparda z Kalahari za tobą, i to z nawiązką.",
+   "me": "Dzień geparda z Kalahari za mną, i to z nawiązką."
+  },
+  "more_multiple": {
+   "you": "Dzień geparda z Kalahari: ponad {n} razy za tobą.",
+   "me": "Dzień geparda z Kalahari: ponad {n} razy za mną."
+  },
+  "detail": "Niecałe 6,8 mili od startu do mety w jednym badaniu z Kalahari. Prawdziwa trasa była dłuższa."
+ },
+ "red_kangaroo_leap": {
+  "multiple": {
+   "you": {
+    "plural": {
+     "one": "To {n} skoków kangura rudego.",
+     "few": "To {n} skoki kangura rudego.",
+     "many": "To {n} skoków kangura rudego.",
+     "other": "To {n} skoki kangura rudego."
+    }
+   },
+   "me": {
+    "plural": {
+     "one": "To {n} skoków kangura rudego.",
+     "few": "To {n} skoki kangura rudego.",
+     "many": "To {n} skoków kangura rudego.",
+     "other": "To {n} skoki kangura rudego."
+    }
+   }
+  },
+  "detail": "Duży samiec potrafi przeskoczyć 26 stóp za jednym zamachem."
+ },
+ "moonwalk_apollo11": {
+  "exact": {
+   "you": "Najdalsza wyprawa od lądownika przy pierwszym lądowaniu na Księżycu za tobą.",
+   "me": "Najdalsza wyprawa od lądownika przy pierwszym lądowaniu na Księżycu za mną."
+  },
+  "almost": {
+   "you": "Najdalsza wyprawa od lądownika przy pierwszym lądowaniu na Księżycu prawie za tobą.",
+   "me": "Najdalsza wyprawa od lądownika przy pierwszym lądowaniu na Księżycu prawie za mną."
+  },
+  "multiple": {
+   "you": "Najdalsza wyprawa od lądownika przy pierwszym lądowaniu na Księżycu: {n} razy za tobą.",
+   "me": "Najdalsza wyprawa od lądownika przy pierwszym lądowaniu na Księżycu: {n} razy za mną."
+  },
+  "almost_multiple": {
+   "you": "Najdalsza wyprawa od lądownika przy pierwszym lądowaniu na Księżycu: prawie {n} razy za tobą.",
+   "me": "Najdalsza wyprawa od lądownika przy pierwszym lądowaniu na Księżycu: prawie {n} razy za mną."
+  },
+  "more": {
+   "you": "Najdalsza wyprawa od lądownika przy pierwszym lądowaniu na Księżycu za tobą, i to z nawiązką.",
+   "me": "Najdalsza wyprawa od lądownika przy pierwszym lądowaniu na Księżycu za mną, i to z nawiązką."
+  },
+  "more_multiple": {
+   "you": "Najdalsza wyprawa od lądownika przy pierwszym lądowaniu na Księżycu: ponad {n} razy za tobą.",
+   "me": "Najdalsza wyprawa od lądownika przy pierwszym lądowaniu na Księżycu: ponad {n} razy za mną."
+  },
+  "detail": "Najdalej od lądownika, na ile oddalił się któryś z astronautów, w jedną stronę."
+ },
+ "spirit_rover_total": {
+  "exact": {
+   "you": "Cała trasa łazika Spirit na Marsie za tobą.",
+   "me": "Cała trasa łazika Spirit na Marsie za mną."
+  },
+  "almost": {
+   "you": "Cała trasa łazika Spirit na Marsie prawie za tobą.",
+   "me": "Cała trasa łazika Spirit na Marsie prawie za mną."
+  },
+  "multiple": {
+   "you": "Cała trasa łazika Spirit na Marsie: {n} razy za tobą.",
+   "me": "Cała trasa łazika Spirit na Marsie: {n} razy za mną."
+  },
+  "almost_multiple": {
+   "you": "Cała trasa łazika Spirit na Marsie: prawie {n} razy za tobą.",
+   "me": "Cała trasa łazika Spirit na Marsie: prawie {n} razy za mną."
+  },
+  "more": {
+   "you": "Cała trasa łazika Spirit na Marsie za tobą, i to z nawiązką.",
+   "me": "Cała trasa łazika Spirit na Marsie za mną, i to z nawiązką."
+  },
+  "more_multiple": {
+   "you": "Cała trasa łazika Spirit na Marsie: ponad {n} razy za tobą.",
+   "me": "Cała trasa łazika Spirit na Marsie: ponad {n} razy za mną."
+  },
+  "detail": "Wynik końcowy. Spirit potrzebował na to około sześciu lat."
+ },
+ "curiosity_total": {
+  "exact": {
+   "you": "14 lat jazdy łazika Curiosity po Marsie za tobą.",
+   "me": "14 lat jazdy łazika Curiosity po Marsie za mną."
+  },
+  "almost": {
+   "you": "14 lat jazdy łazika Curiosity po Marsie prawie za tobą.",
+   "me": "14 lat jazdy łazika Curiosity po Marsie prawie za mną."
+  },
+  "multiple": {
+   "you": "14 lat jazdy łazika Curiosity po Marsie: {n} razy za tobą.",
+   "me": "14 lat jazdy łazika Curiosity po Marsie: {n} razy za mną."
+  },
+  "almost_multiple": {
+   "you": "14 lat jazdy łazika Curiosity po Marsie: prawie {n} razy za tobą.",
+   "me": "14 lat jazdy łazika Curiosity po Marsie: prawie {n} razy za mną."
+  },
+  "more": {
+   "you": "14 lat jazdy łazika Curiosity po Marsie za tobą, i to z nawiązką.",
+   "me": "14 lat jazdy łazika Curiosity po Marsie za mną, i to z nawiązką."
+  },
+  "more_multiple": {
+   "you": "14 lat jazdy łazika Curiosity po Marsie: ponad {n} razy za tobą.",
+   "me": "14 lat jazdy łazika Curiosity po Marsie: ponad {n} razy za mną."
+  },
+  "detail": "Wciąż jedzie. Stan na grudzień 2026."
+ },
+ "curiosity_climb": {
+  "exact": {
+   "you": "Wysokość zdobyta przez łazik Curiosity na Marsie za tobą.",
+   "me": "Wysokość zdobyta przez łazik Curiosity na Marsie za mną."
+  },
+  "almost": {
+   "you": "Wysokość zdobyta przez łazik Curiosity na Marsie prawie za tobą.",
+   "me": "Wysokość zdobyta przez łazik Curiosity na Marsie prawie za mną."
+  },
+  "multiple": {
+   "you": "Wysokość zdobyta przez łazik Curiosity na Marsie: {n} razy za tobą.",
+   "me": "Wysokość zdobyta przez łazik Curiosity na Marsie: {n} razy za mną."
+  },
+  "almost_multiple": {
+   "you": "Wysokość zdobyta przez łazik Curiosity na Marsie: prawie {n} razy za tobą.",
+   "me": "Wysokość zdobyta przez łazik Curiosity na Marsie: prawie {n} razy za mną."
+  },
+  "more": {
+   "you": "Wysokość zdobyta przez łazik Curiosity na Marsie za tobą, i to z nawiązką.",
+   "me": "Wysokość zdobyta przez łazik Curiosity na Marsie za mną, i to z nawiązką."
+  },
+  "more_multiple": {
+   "you": "Wysokość zdobyta przez łazik Curiosity na Marsie: ponad {n} razy za tobą.",
+   "me": "Wysokość zdobyta przez łazik Curiosity na Marsie: ponad {n} razy za mną."
+  },
+  "detail": "Przewyższenie na sierpień 2026. Od tamtej pory mogło urosnąć."
+ },
+ "comrades_up": {
+  "exact": {
+   "you": "Dystans ultramaratonu Comrades za tobą.",
+   "me": "Dystans ultramaratonu Comrades za mną."
+  },
+  "almost": {
+   "you": "Dystans ultramaratonu Comrades prawie za tobą.",
+   "me": "Dystans ultramaratonu Comrades prawie za mną."
+  },
+  "multiple": {
+   "you": "Dystans ultramaratonu Comrades: {n} razy za tobą.",
+   "me": "Dystans ultramaratonu Comrades: {n} razy za mną."
+  },
+  "almost_multiple": {
+   "you": "Dystans ultramaratonu Comrades: prawie {n} razy za tobą.",
+   "me": "Dystans ultramaratonu Comrades: prawie {n} razy za mną."
+  },
+  "more": {
+   "you": "Dystans ultramaratonu Comrades za tobą, i to z nawiązką.",
+   "me": "Dystans ultramaratonu Comrades za mną, i to z nawiązką."
+  },
+  "more_multiple": {
+   "you": "Dystans ultramaratonu Comrades: ponad {n} razy za tobą.",
+   "me": "Dystans ultramaratonu Comrades: ponad {n} razy za mną."
+  },
+  "detail": "Bieg w górę z 2026 roku, z Durbanu do Pietermaritzburga. Trasa zmienia się co roku."
+ },
+ "tennis_match": {
+  "exact": {
+   "you": "Dystans jednego tenisisty w meczu wielkoszlemowym mężczyzn za tobą.",
+   "me": "Dystans jednego tenisisty w meczu wielkoszlemowym mężczyzn za mną."
+  },
+  "almost": {
+   "you": "Dystans jednego tenisisty w meczu wielkoszlemowym mężczyzn prawie za tobą.",
+   "me": "Dystans jednego tenisisty w meczu wielkoszlemowym mężczyzn prawie za mną."
+  },
+  "multiple": {
+   "you": "Dystans jednego tenisisty w meczu wielkoszlemowym mężczyzn: {n} razy za tobą.",
+   "me": "Dystans jednego tenisisty w meczu wielkoszlemowym mężczyzn: {n} razy za mną."
+  },
+  "almost_multiple": {
+   "you": "Dystans jednego tenisisty w meczu wielkoszlemowym mężczyzn: prawie {n} razy za tobą.",
+   "me": "Dystans jednego tenisisty w meczu wielkoszlemowym mężczyzn: prawie {n} razy za mną."
+  },
+  "more": {
+   "you": "Dystans jednego tenisisty w meczu wielkoszlemowym mężczyzn za tobą, i to z nawiązką.",
+   "me": "Dystans jednego tenisisty w meczu wielkoszlemowym mężczyzn za mną, i to z nawiązką."
+  },
+  "more_multiple": {
+   "you": "Dystans jednego tenisisty w meczu wielkoszlemowym mężczyzn: ponad {n} razy za tobą.",
+   "me": "Dystans jednego tenisisty w meczu wielkoszlemowym mężczyzn: ponad {n} razy za mną."
+  },
+  "detail": "Na zawodnika w meczach pierwszego tygodnia mężczyzn. Mecze kobiet są krótsze."
+ },
+ "a380_height": {
+  "exact": {
+   "you": "Wysokość największego samolotu pasażerskiego, od kół po czubek ogona za tobą.",
+   "me": "Wysokość największego samolotu pasażerskiego, od kół po czubek ogona za mną."
+  },
+  "almost": {
+   "you": "Wysokość największego samolotu pasażerskiego, od kół po czubek ogona prawie za tobą.",
+   "me": "Wysokość największego samolotu pasażerskiego, od kół po czubek ogona prawie za mną."
+  },
+  "multiple": {
+   "you": "Wysokość największego samolotu pasażerskiego, od kół po czubek ogona: {n} razy za tobą.",
+   "me": "Wysokość największego samolotu pasażerskiego, od kół po czubek ogona: {n} razy za mną."
+  },
+  "almost_multiple": {
+   "you": "Wysokość największego samolotu pasażerskiego, od kół po czubek ogona: prawie {n} razy za tobą.",
+   "me": "Wysokość największego samolotu pasażerskiego, od kół po czubek ogona: prawie {n} razy za mną."
+  },
+  "more": {
+   "you": "Wysokość największego samolotu pasażerskiego, od kół po czubek ogona za tobą, i to z nawiązką.",
+   "me": "Wysokość największego samolotu pasażerskiego, od kół po czubek ogona za mną, i to z nawiązką."
+  },
+  "more_multiple": {
+   "you": "Wysokość największego samolotu pasażerskiego, od kół po czubek ogona: ponad {n} razy za tobą.",
+   "me": "Wysokość największego samolotu pasażerskiego, od kół po czubek ogona: ponad {n} razy za mną."
+  },
+  "detail": "Od ziemi do czubka statecznika."
+ },
+ "great_blue_hole": {
+  "exact": {
+   "you": "Głębokość Wielkiej Błękitnej Dziury w Belize, w górę za tobą.",
+   "me": "Głębokość Wielkiej Błękitnej Dziury w Belize, w górę za mną."
+  },
+  "almost": {
+   "you": "Głębokość Wielkiej Błękitnej Dziury w Belize, w górę prawie za tobą.",
+   "me": "Głębokość Wielkiej Błękitnej Dziury w Belize, w górę prawie za mną."
+  },
+  "multiple": {
+   "you": "Głębokość Wielkiej Błękitnej Dziury w Belize, w górę: {n} razy za tobą.",
+   "me": "Głębokość Wielkiej Błękitnej Dziury w Belize, w górę: {n} razy za mną."
+  },
+  "almost_multiple": {
+   "you": "Głębokość Wielkiej Błękitnej Dziury w Belize, w górę: prawie {n} razy za tobą.",
+   "me": "Głębokość Wielkiej Błękitnej Dziury w Belize, w górę: prawie {n} razy za mną."
+  },
+  "more": {
+   "you": "Głębokość Wielkiej Błękitnej Dziury w Belize, w górę za tobą, i to z nawiązką.",
+   "me": "Głębokość Wielkiej Błękitnej Dziury w Belize, w górę za mną, i to z nawiązką."
+  },
+  "more_multiple": {
+   "you": "Głębokość Wielkiej Błękitnej Dziury w Belize, w górę: ponad {n} razy za tobą.",
+   "me": "Głębokość Wielkiej Błękitnej Dziury w Belize, w górę: ponad {n} razy za mną."
+  },
+  "detail": "Jej głębokość, liczona tu jako wysokość."
+ },
+ "pool_length": {
+  "exact": {
+   "you": "Jedna długość basenu olimpijskiego wpław za tobą.",
+   "me": "Jedna długość basenu olimpijskiego wpław za mną."
+  },
+  "almost": {
+   "you": "Jedna długość basenu olimpijskiego wpław prawie za tobą.",
+   "me": "Jedna długość basenu olimpijskiego wpław prawie za mną."
+  },
+  "multiple": {
+   "you": "Jedna długość basenu olimpijskiego wpław: {n} razy za tobą.",
+   "me": "Jedna długość basenu olimpijskiego wpław: {n} razy za mną."
+  },
+  "almost_multiple": {
+   "you": "Jedna długość basenu olimpijskiego wpław: prawie {n} razy za tobą.",
+   "me": "Jedna długość basenu olimpijskiego wpław: prawie {n} razy za mną."
+  },
+  "more": {
+   "you": "Jedna długość basenu olimpijskiego wpław za tobą, i to z nawiązką.",
+   "me": "Jedna długość basenu olimpijskiego wpław za mną, i to z nawiązką."
+  },
+  "more_multiple": {
+   "you": "Jedna długość basenu olimpijskiego wpław: ponad {n} razy za tobą.",
+   "me": "Jedna długość basenu olimpijskiego wpław: ponad {n} razy za mną."
+  },
+  "detail": "W jedną stronę, bez powrotu."
+ },
+ "dardanelles_narrowest": {
+  "exact": {
+   "you": "Przeprawa wpław przez Dardanele za tobą.",
+   "me": "Przeprawa wpław przez Dardanele za mną."
+  },
+  "almost": {
+   "you": "Przeprawa wpław przez Dardanele prawie za tobą.",
+   "me": "Przeprawa wpław przez Dardanele prawie za mną."
+  },
+  "multiple": {
+   "you": "Przeprawa wpław przez Dardanele: {n} razy za tobą.",
+   "me": "Przeprawa wpław przez Dardanele: {n} razy za mną."
+  },
+  "almost_multiple": {
+   "you": "Przeprawa wpław przez Dardanele: prawie {n} razy za tobą.",
+   "me": "Przeprawa wpław przez Dardanele: prawie {n} razy za mną."
+  },
+  "more": {
+   "you": "Przeprawa wpław przez Dardanele za tobą, i to z nawiązką.",
+   "me": "Przeprawa wpław przez Dardanele za mną, i to z nawiązką."
+  },
+  "more_multiple": {
+   "you": "Przeprawa wpław przez Dardanele: ponad {n} razy za tobą.",
+   "me": "Przeprawa wpław przez Dardanele: ponad {n} razy za mną."
+  },
+  "detail": "W najwęższym miejscu. Prawdziwe przeprawy są dłuższe przez prąd."
+ },
+ "monaco_lap": {
+  "exact": {
+   "you": "Okrążenie Monako na rowerze za tobą.",
+   "me": "Okrążenie Monako na rowerze za mną."
+  },
+  "almost": {
+   "you": "Okrążenie Monako na rowerze prawie za tobą.",
+   "me": "Okrążenie Monako na rowerze prawie za mną."
+  },
+  "multiple": {
+   "you": "Okrążenie Monako na rowerze: {n} razy za tobą.",
+   "me": "Okrążenie Monako na rowerze: {n} razy za mną."
+  },
+  "almost_multiple": {
+   "you": "Okrążenie Monako na rowerze: prawie {n} razy za tobą.",
+   "me": "Okrążenie Monako na rowerze: prawie {n} razy za mną."
+  },
+  "more": {
+   "you": "Okrążenie Monako na rowerze za tobą, i to z nawiązką.",
+   "me": "Okrążenie Monako na rowerze za mną, i to z nawiązką."
+  },
+  "more_multiple": {
+   "you": "Okrążenie Monako na rowerze: ponad {n} razy za tobą.",
+   "me": "Okrążenie Monako na rowerze: ponad {n} razy za mną."
+  },
+  "detail": "Obecna pętla Grand Prix, używana od 2015 roku."
+ },
+ "alpe_dhuez_ride": {
+  "exact": {
+   "you": "Droga na Alpe d’Huez na rowerze za tobą.",
+   "me": "Droga na Alpe d’Huez na rowerze za mną."
+  },
+  "almost": {
+   "you": "Droga na Alpe d’Huez na rowerze prawie za tobą.",
+   "me": "Droga na Alpe d’Huez na rowerze prawie za mną."
+  },
+  "multiple": {
+   "you": "Droga na Alpe d’Huez na rowerze: {n} razy za tobą.",
+   "me": "Droga na Alpe d’Huez na rowerze: {n} razy za mną."
+  },
+  "almost_multiple": {
+   "you": "Droga na Alpe d’Huez na rowerze: prawie {n} razy za tobą.",
+   "me": "Droga na Alpe d’Huez na rowerze: prawie {n} razy za mną."
+  },
+  "more": {
+   "you": "Droga na Alpe d’Huez na rowerze za tobą, i to z nawiązką.",
+   "me": "Droga na Alpe d’Huez na rowerze za mną, i to z nawiązką."
+  },
+  "more_multiple": {
+   "you": "Droga na Alpe d’Huez na rowerze: ponad {n} razy za tobą.",
+   "me": "Droga na Alpe d’Huez na rowerze: ponad {n} razy za mną."
+  },
+  "detail": "Sama długość drogi, bez liczenia podjazdu."
+ },
+ "wheel_pitch_lap": {
+  "exact": {
+   "you": "Okrążenie boiska piłkarskiego na wózku za tobą.",
+   "me": "Okrążenie boiska piłkarskiego na wózku za mną."
+  },
+  "almost": {
+   "you": "Okrążenie boiska piłkarskiego na wózku prawie za tobą.",
+   "me": "Okrążenie boiska piłkarskiego na wózku prawie za mną."
+  },
+  "multiple": {
+   "you": "Okrążenie boiska piłkarskiego na wózku: {n} razy za tobą.",
+   "me": "Okrążenie boiska piłkarskiego na wózku: {n} razy za mną."
+  },
+  "almost_multiple": {
+   "you": "Okrążenie boiska piłkarskiego na wózku: prawie {n} razy za tobą.",
+   "me": "Okrążenie boiska piłkarskiego na wózku: prawie {n} razy za mną."
+  },
+  "more": {
+   "you": "Okrążenie boiska piłkarskiego na wózku za tobą, i to z nawiązką.",
+   "me": "Okrążenie boiska piłkarskiego na wózku za mną, i to z nawiązką."
+  },
+  "more_multiple": {
+   "you": "Okrążenie boiska piłkarskiego na wózku: ponad {n} razy za tobą.",
+   "me": "Okrążenie boiska piłkarskiego na wózku: ponad {n} razy za mną."
+  },
+  "detail": "Po liniach boiska o zalecanych wymiarach. Inne się różnią."
+ },
+ "colosseum_height": {
+  "exact": {
+   "you": "Wysokość Koloseum za tobą.",
+   "me": "Wysokość Koloseum za mną."
+  },
+  "almost": {
+   "you": "Wysokość Koloseum prawie za tobą.",
+   "me": "Wysokość Koloseum prawie za mną."
+  },
+  "multiple": {
+   "you": "Wysokość Koloseum: {n} razy za tobą.",
+   "me": "Wysokość Koloseum: {n} razy za mną."
+  },
+  "almost_multiple": {
+   "you": "Wysokość Koloseum: prawie {n} razy za tobą.",
+   "me": "Wysokość Koloseum: prawie {n} razy za mną."
+  },
+  "more": {
+   "you": "Wysokość Koloseum za tobą, i to z nawiązką.",
+   "me": "Wysokość Koloseum za mną, i to z nawiązką."
+  },
+  "more_multiple": {
+   "you": "Wysokość Koloseum: ponad {n} razy za tobą.",
+   "me": "Wysokość Koloseum: ponad {n} razy za mną."
+  },
+  "about": {
+   "you": "Wysokość Koloseum mniej więcej za tobą.",
+   "me": "Wysokość Koloseum mniej więcej za mną."
+  },
+  "detail": "Publikacje podają 158, 159 lub 164 stopy."
+ },
+ "zoo_elephant_week": {
+  "exact": {
+   "you": "Tydzień słonia z zoo za tobą.",
+   "me": "Tydzień słonia z zoo za mną."
+  },
+  "almost": {
+   "you": "Tydzień słonia z zoo prawie za tobą.",
+   "me": "Tydzień słonia z zoo prawie za mną."
+  },
+  "more": {
+   "you": "Tydzień słonia z zoo za tobą, i to z nawiązką.",
+   "me": "Tydzień słonia z zoo za mną, i to z nawiązką."
+  },
+  "detail": "Siedem dni słonia z zoo po 3,3 mili dziennie."
+ },
+ "jp_shibayama_railway": {
+  "exact": {
+   "you": "Cała linia kolejowa Shibayama, czyli 1,4 mili za tobą.",
+   "me": "Cała linia kolejowa Shibayama, czyli 1,4 mili za mną."
+  },
+  "almost": {
+   "you": "Cała linia kolejowa Shibayama, czyli 1,4 mili prawie za tobą.",
+   "me": "Cała linia kolejowa Shibayama, czyli 1,4 mili prawie za mną."
+  },
+  "multiple": {
+   "you": "Cała linia kolejowa Shibayama, czyli 1,4 mili: {n} razy za tobą.",
+   "me": "Cała linia kolejowa Shibayama, czyli 1,4 mili: {n} razy za mną."
+  },
+  "almost_multiple": {
+   "you": "Cała linia kolejowa Shibayama, czyli 1,4 mili: prawie {n} razy za tobą.",
+   "me": "Cała linia kolejowa Shibayama, czyli 1,4 mili: prawie {n} razy za mną."
+  },
+  "more": {
+   "you": "Cała linia kolejowa Shibayama, czyli 1,4 mili za tobą, i to z nawiązką.",
+   "me": "Cała linia kolejowa Shibayama, czyli 1,4 mili za mną, i to z nawiązką."
+  },
+  "more_multiple": {
+   "you": "Cała linia kolejowa Shibayama, czyli 1,4 mili: ponad {n} razy za tobą.",
+   "me": "Cała linia kolejowa Shibayama, czyli 1,4 mili: ponad {n} razy za mną."
+  },
+  "detail": "Z dumą nazywa się najkrótszą koleją w Japonii."
+ },
+ "seoul_line_2_loop": {
+  "exact": {
+   "you": "Cała pętla linii 2 metra w Seulu za tobą.",
+   "me": "Cała pętla linii 2 metra w Seulu za mną."
+  },
+  "almost": {
+   "you": "Cała pętla linii 2 metra w Seulu prawie za tobą.",
+   "me": "Cała pętla linii 2 metra w Seulu prawie za mną."
+  },
+  "multiple": {
+   "you": "Cała pętla linii 2 metra w Seulu: {n} razy za tobą.",
+   "me": "Cała pętla linii 2 metra w Seulu: {n} razy za mną."
+  },
+  "almost_multiple": {
+   "you": "Cała pętla linii 2 metra w Seulu: prawie {n} razy za tobą.",
+   "me": "Cała pętla linii 2 metra w Seulu: prawie {n} razy za mną."
+  },
+  "more": {
+   "you": "Cała pętla linii 2 metra w Seulu za tobą, i to z nawiązką.",
+   "me": "Cała pętla linii 2 metra w Seulu za mną, i to z nawiązką."
+  },
+  "more_multiple": {
+   "you": "Cała pętla linii 2 metra w Seulu: ponad {n} razy za tobą.",
+   "me": "Cała pętla linii 2 metra w Seulu: ponad {n} razy za mną."
+  },
+  "detail": "To pętla, więc kończy się dokładnie tam, gdzie zaczyna. Zapytaj kogoś, kto w niej zasnął."
+ },
+ "han_river_swim": {
+  "exact": {
+   "you": "Przeprawa wpław przez rzekę Han za tobą.",
+   "me": "Przeprawa wpław przez rzekę Han za mną."
+  },
+  "almost": {
+   "you": "Przeprawa wpław przez rzekę Han prawie za tobą.",
+   "me": "Przeprawa wpław przez rzekę Han prawie za mną."
+  },
+  "multiple": {
+   "you": "Przeprawa wpław przez rzekę Han: {n} razy za tobą.",
+   "me": "Przeprawa wpław przez rzekę Han: {n} razy za mną."
+  },
+  "almost_multiple": {
+   "you": "Przeprawa wpław przez rzekę Han: prawie {n} razy za tobą.",
+   "me": "Przeprawa wpław przez rzekę Han: prawie {n} razy za mną."
+  },
+  "more": {
+   "you": "Przeprawa wpław przez rzekę Han za tobą, i to z nawiązką.",
+   "me": "Przeprawa wpław przez rzekę Han za mną, i to z nawiązką."
+  },
+  "more_multiple": {
+   "you": "Przeprawa wpław przez rzekę Han: ponad {n} razy za tobą.",
+   "me": "Przeprawa wpław przez rzekę Han: ponad {n} razy za mną."
+  },
+  "detail": "Na letniej, nadzorowanej imprezie w Seulu dozwolone są dmuchane koła. I tak się liczy."
+ },
+ "maokong_gondola": {
+  "exact": {
+   "you": "Cała kolejka linowa Maokong za tobą.",
+   "me": "Cała kolejka linowa Maokong za mną."
+  },
+  "almost": {
+   "you": "Cała kolejka linowa Maokong prawie za tobą.",
+   "me": "Cała kolejka linowa Maokong prawie za mną."
+  },
+  "multiple": {
+   "you": "Cała kolejka linowa Maokong: {n} razy za tobą.",
+   "me": "Cała kolejka linowa Maokong: {n} razy za mną."
+  },
+  "almost_multiple": {
+   "you": "Cała kolejka linowa Maokong: prawie {n} razy za tobą.",
+   "me": "Cała kolejka linowa Maokong: prawie {n} razy za mną."
+  },
+  "more": {
+   "you": "Cała kolejka linowa Maokong za tobą, i to z nawiązką.",
+   "me": "Cała kolejka linowa Maokong za mną, i to z nawiązką."
+  },
+  "more_multiple": {
+   "you": "Cała kolejka linowa Maokong: ponad {n} razy za tobą.",
+   "me": "Cała kolejka linowa Maokong: ponad {n} razy za mną."
+  },
+  "detail": "Jedzie z zoo do herbaciarni. Rozsądny kierunek."
+ },
+ "miniatur_wunderland_track": {
+  "exact": {
+   "you": "Wszystkie tory wielkiej makiety kolejowej w Hamburgu za tobą.",
+   "me": "Wszystkie tory wielkiej makiety kolejowej w Hamburgu za mną."
+  },
+  "almost": {
+   "you": "Wszystkie tory wielkiej makiety kolejowej w Hamburgu prawie za tobą.",
+   "me": "Wszystkie tory wielkiej makiety kolejowej w Hamburgu prawie za mną."
+  },
+  "multiple": {
+   "you": "Wszystkie tory wielkiej makiety kolejowej w Hamburgu: {n} razy za tobą.",
+   "me": "Wszystkie tory wielkiej makiety kolejowej w Hamburgu: {n} razy za mną."
+  },
+  "almost_multiple": {
+   "you": "Wszystkie tory wielkiej makiety kolejowej w Hamburgu: prawie {n} razy za tobą.",
+   "me": "Wszystkie tory wielkiej makiety kolejowej w Hamburgu: prawie {n} razy za mną."
+  },
+  "more": {
+   "you": "Wszystkie tory wielkiej makiety kolejowej w Hamburgu za tobą, i to z nawiązką.",
+   "me": "Wszystkie tory wielkiej makiety kolejowej w Hamburgu za mną, i to z nawiązką."
+  },
+  "more_multiple": {
+   "you": "Wszystkie tory wielkiej makiety kolejowej w Hamburgu: ponad {n} razy za tobą.",
+   "me": "Wszystkie tory wielkiej makiety kolejowej w Hamburgu: ponad {n} razy za mną."
+  },
+  "detail": "Jeździ tam 45 małych pociągów, które tylko czyszczą szyny."
+ },
+ "jet_deau_geneva": {
+  "exact": {
+   "you": "Wysokość fontanny Jet d’Eau w Genewie za tobą.",
+   "me": "Wysokość fontanny Jet d’Eau w Genewie za mną."
+  },
+  "almost": {
+   "you": "Wysokość fontanny Jet d’Eau w Genewie prawie za tobą.",
+   "me": "Wysokość fontanny Jet d’Eau w Genewie prawie za mną."
+  },
+  "multiple": {
+   "you": "Wysokość fontanny Jet d’Eau w Genewie: {n} razy za tobą.",
+   "me": "Wysokość fontanny Jet d’Eau w Genewie: {n} razy za mną."
+  },
+  "almost_multiple": {
+   "you": "Wysokość fontanny Jet d’Eau w Genewie: prawie {n} razy za tobą.",
+   "me": "Wysokość fontanny Jet d’Eau w Genewie: prawie {n} razy za mną."
+  },
+  "more": {
+   "you": "Wysokość fontanny Jet d’Eau w Genewie za tobą, i to z nawiązką.",
+   "me": "Wysokość fontanny Jet d’Eau w Genewie za mną, i to z nawiązką."
+  },
+  "more_multiple": {
+   "you": "Wysokość fontanny Jet d’Eau w Genewie: ponad {n} razy za tobą.",
+   "me": "Wysokość fontanny Jet d’Eau w Genewie: ponad {n} razy za mną."
+  },
+  "detail": "Woda startuje z prędkością 124 mil na godzinę, a potem spada. U ciebie rozsądniej."
+ },
+ "nescio_bridge": {
+  "exact": {
+   "you": "Przejazd przez most Nescio w Amsterdamie za tobą.",
+   "me": "Przejazd przez most Nescio w Amsterdamie za mną."
+  },
+  "almost": {
+   "you": "Przejazd przez most Nescio w Amsterdamie prawie za tobą.",
+   "me": "Przejazd przez most Nescio w Amsterdamie prawie za mną."
+  },
+  "multiple": {
+   "you": "Przejazd przez most Nescio w Amsterdamie: {n} razy za tobą.",
+   "me": "Przejazd przez most Nescio w Amsterdamie: {n} razy za mną."
+  },
+  "almost_multiple": {
+   "you": "Przejazd przez most Nescio w Amsterdamie: prawie {n} razy za tobą.",
+   "me": "Przejazd przez most Nescio w Amsterdamie: prawie {n} razy za mną."
+  },
+  "more": {
+   "you": "Przejazd przez most Nescio w Amsterdamie za tobą, i to z nawiązką.",
+   "me": "Przejazd przez most Nescio w Amsterdamie za mną, i to z nawiązką."
+  },
+  "more_multiple": {
+   "you": "Przejazd przez most Nescio w Amsterdamie: ponad {n} razy za tobą.",
+   "me": "Przejazd przez most Nescio w Amsterdamie: ponad {n} razy za mną."
+  },
+  "detail": "Bez aut. „Nescio” to po łacinie „nie wiem”, ale most jednak dokądś prowadzi."
+ },
+ "avesta_dala_horse": {
+  "exact": {
+   "you": "Wysokość największego na świecie konika z Dalarny za tobą.",
+   "me": "Wysokość największego na świecie konika z Dalarny za mną."
+  },
+  "almost": {
+   "you": "Wysokość największego na świecie konika z Dalarny prawie za tobą.",
+   "me": "Wysokość największego na świecie konika z Dalarny prawie za mną."
+  },
+  "multiple": {
+   "you": "Wysokość największego na świecie konika z Dalarny: {n} razy za tobą.",
+   "me": "Wysokość największego na świecie konika z Dalarny: {n} razy za mną."
+  },
+  "almost_multiple": {
+   "you": "Wysokość największego na świecie konika z Dalarny: prawie {n} razy za tobą.",
+   "me": "Wysokość największego na świecie konika z Dalarny: prawie {n} razy za mną."
+  },
+  "more": {
+   "you": "Wysokość największego na świecie konika z Dalarny za tobą, i to z nawiązką.",
+   "me": "Wysokość największego na świecie konika z Dalarny za mną, i to z nawiązką."
+  },
+  "more_multiple": {
+   "you": "Wysokość największego na świecie konika z Dalarny: ponad {n} razy za tobą.",
+   "me": "Wysokość największego na świecie konika z Dalarny: ponad {n} razy za mną."
+  },
+  "about": {
+   "you": "Wysokość największego na świecie konika z Dalarny mniej więcej za tobą.",
+   "me": "Wysokość największego na świecie konika z Dalarny mniej więcej za mną."
+  },
+  "detail": "43 stopy i około 74 tony, głównie beton. To nie ten z lotniska."
+ },
+ "norwegian_mil": {
+  "exact": {
+   "you": "Norweska mila za tobą.",
+   "me": "Norweska mila za mną."
+  },
+  "almost": {
+   "you": "Norweska mila prawie za tobą.",
+   "me": "Norweska mila prawie za mną."
+  },
+  "multiple": {
+   "you": "Norweska mila: {n} razy za tobą.",
+   "me": "Norweska mila: {n} razy za mną."
+  },
+  "almost_multiple": {
+   "you": "Norweska mila: prawie {n} razy za tobą.",
+   "me": "Norweska mila: prawie {n} razy za mną."
+  },
+  "more": {
+   "you": "Norweska mila za tobą, i to z nawiązką.",
+   "me": "Norweska mila za mną, i to z nawiązką."
+  },
+  "more_multiple": {
+   "you": "Norweska mila: ponad {n} razy za tobą.",
+   "me": "Norweska mila: ponad {n} razy za mną."
+  },
+  "detail": "To 6,2 mili. Gdy Norweg mówi „tylko mila stąd”, lepiej dopytać."
+ },
+ "atlantic_ocean_road": {
+  "exact": {
+   "you": "Cała norweska Droga Atlantycka na rowerze za tobą.",
+   "me": "Cała norweska Droga Atlantycka na rowerze za mną."
+  },
+  "almost": {
+   "you": "Cała norweska Droga Atlantycka na rowerze prawie za tobą.",
+   "me": "Cała norweska Droga Atlantycka na rowerze prawie za mną."
+  },
+  "multiple": {
+   "you": "Cała norweska Droga Atlantycka na rowerze: {n} razy za tobą.",
+   "me": "Cała norweska Droga Atlantycka na rowerze: {n} razy za mną."
+  },
+  "almost_multiple": {
+   "you": "Cała norweska Droga Atlantycka na rowerze: prawie {n} razy za tobą.",
+   "me": "Cała norweska Droga Atlantycka na rowerze: prawie {n} razy za mną."
+  },
+  "more": {
+   "you": "Cała norweska Droga Atlantycka na rowerze za tobą, i to z nawiązką.",
+   "me": "Cała norweska Droga Atlantycka na rowerze za mną, i to z nawiązką."
+  },
+  "more_multiple": {
+   "you": "Cała norweska Droga Atlantycka na rowerze: ponad {n} razy za tobą.",
+   "me": "Cała norweska Droga Atlantycka na rowerze: ponad {n} razy za mną."
+  },
+  "detail": "Morze stało na drodze, więc zbudowali osiem mostów."
+ },
+ "little_mermaid_stack": {
+  "multiple": {
+   "you": "Wysokość Małej Syrenki: {n} razy za tobą.",
+   "me": "Wysokość Małej Syrenki: {n} razy za mną."
+  },
+  "detail": "Ludzie lecą przez oceany, żeby ją zobaczyć, a potem szukają reszty."
+ },
+ "wife_carrying_track": {
+  "exact": {
+   "you": "Trasa mistrzostw świata w noszeniu żon za tobą.",
+   "me": "Trasa mistrzostw świata w noszeniu żon za mną."
+  },
+  "almost": {
+   "you": "Trasa mistrzostw świata w noszeniu żon prawie za tobą.",
+   "me": "Trasa mistrzostw świata w noszeniu żon prawie za mną."
+  },
+  "multiple": {
+   "you": "Trasa mistrzostw świata w noszeniu żon: {n} razy za tobą.",
+   "me": "Trasa mistrzostw świata w noszeniu żon: {n} razy za mną."
+  },
+  "almost_multiple": {
+   "you": "Trasa mistrzostw świata w noszeniu żon: prawie {n} razy za tobą.",
+   "me": "Trasa mistrzostw świata w noszeniu żon: prawie {n} razy za mną."
+  },
+  "more": {
+   "you": "Trasa mistrzostw świata w noszeniu żon za tobą, i to z nawiązką.",
+   "me": "Trasa mistrzostw świata w noszeniu żon za mną, i to z nawiązką."
+  },
+  "more_multiple": {
+   "you": "Trasa mistrzostw świata w noszeniu żon: ponad {n} razy za tobą.",
+   "me": "Trasa mistrzostw świata w noszeniu żon: ponad {n} razy za mną."
+  },
+  "detail": "832 stopy i basen głęboki na około 3 stóp, z pasażerem. U ciebie jedno i drugie było opcjonalne."
+ },
+ "longest_baguette": {
+  "exact": {
+   "you": "Cała najdłuższa bagietka świata za tobą.",
+   "me": "Cała najdłuższa bagietka świata za mną."
+  },
+  "almost": {
+   "you": "Cała najdłuższa bagietka świata prawie za tobą.",
+   "me": "Cała najdłuższa bagietka świata prawie za mną."
+  },
+  "multiple": {
+   "you": "Cała najdłuższa bagietka świata: {n} razy za tobą.",
+   "me": "Cała najdłuższa bagietka świata: {n} razy za mną."
+  },
+  "almost_multiple": {
+   "you": "Cała najdłuższa bagietka świata: prawie {n} razy za tobą.",
+   "me": "Cała najdłuższa bagietka świata: prawie {n} razy za mną."
+  },
+  "more": {
+   "you": "Cała najdłuższa bagietka świata za tobą, i to z nawiązką.",
+   "me": "Cała najdłuższa bagietka świata za mną, i to z nawiązką."
+  },
+  "more_multiple": {
+   "you": "Cała najdłuższa bagietka świata: ponad {n} razy za tobą.",
+   "me": "Cała najdłuższa bagietka świata: ponad {n} razy za mną."
+  },
+  "detail": "461 stóp, upieczona w Suresnes w 2024 roku. Nie mieści się w koszyku rowerowym."
+ },
+ "montreal_reso_length": {
+  "exact": {
+   "you": "Całe podziemne miasto w Montrealu za tobą.",
+   "me": "Całe podziemne miasto w Montrealu za mną."
+  },
+  "almost": {
+   "you": "Całe podziemne miasto w Montrealu prawie za tobą.",
+   "me": "Całe podziemne miasto w Montrealu prawie za mną."
+  },
+  "multiple": {
+   "you": "Całe podziemne miasto w Montrealu: {n} razy za tobą.",
+   "me": "Całe podziemne miasto w Montrealu: {n} razy za mną."
+  },
+  "almost_multiple": {
+   "you": "Całe podziemne miasto w Montrealu: prawie {n} razy za tobą.",
+   "me": "Całe podziemne miasto w Montrealu: prawie {n} razy za mną."
+  },
+  "more": {
+   "you": "Całe podziemne miasto w Montrealu za tobą, i to z nawiązką.",
+   "me": "Całe podziemne miasto w Montrealu za mną, i to z nawiązką."
+  },
+  "more_multiple": {
+   "you": "Całe podziemne miasto w Montrealu: ponad {n} razy za tobą.",
+   "me": "Całe podziemne miasto w Montrealu: ponad {n} razy za mną."
+  },
+  "detail": "Około 20 mil tuneli, zbudowanych przez ludzi, którzy znają luty."
+ },
+ "naples_longest_pizza": {
+  "exact": {
+   "you": "Cała milowa pizza z Neapolu za tobą.",
+   "me": "Cała milowa pizza z Neapolu za mną."
+  },
+  "almost": {
+   "you": "Cała milowa pizza z Neapolu prawie za tobą.",
+   "me": "Cała milowa pizza z Neapolu prawie za mną."
+  },
+  "multiple": {
+   "you": "Cała milowa pizza z Neapolu: {n} razy za tobą.",
+   "me": "Cała milowa pizza z Neapolu: {n} razy za mną."
+  },
+  "almost_multiple": {
+   "you": "Cała milowa pizza z Neapolu: prawie {n} razy za tobą.",
+   "me": "Cała milowa pizza z Neapolu: prawie {n} razy za mną."
+  },
+  "more": {
+   "you": "Cała milowa pizza z Neapolu za tobą, i to z nawiązką.",
+   "me": "Cała milowa pizza z Neapolu za mną, i to z nawiązką."
+  },
+  "more_multiple": {
+   "you": "Cała milowa pizza z Neapolu: ponad {n} razy za tobą.",
+   "me": "Cała milowa pizza z Neapolu: ponad {n} razy za mną."
+  },
+  "detail": "250 kucharzy zrobiło ją na nadmorskim bulwarze w 2016 roku. Kalifornia upiekła potem dłuższą o 253 stopy. Neapol nie skomentował ciasta."
+ },
+ "santa_clara_island_swim": {
+  "exact": {
+   "you": "Dystans wpław do wysepki Santa Clara w San Sebastián za tobą.",
+   "me": "Dystans wpław do wysepki Santa Clara w San Sebastián za mną."
+  },
+  "almost": {
+   "you": "Dystans wpław do wysepki Santa Clara w San Sebastián prawie za tobą.",
+   "me": "Dystans wpław do wysepki Santa Clara w San Sebastián prawie za mną."
+  },
+  "multiple": {
+   "you": "Dystans wpław do wysepki Santa Clara w San Sebastián: {n} razy za tobą.",
+   "me": "Dystans wpław do wysepki Santa Clara w San Sebastián: {n} razy za mną."
+  },
+  "almost_multiple": {
+   "you": "Dystans wpław do wysepki Santa Clara w San Sebastián: prawie {n} razy za tobą.",
+   "me": "Dystans wpław do wysepki Santa Clara w San Sebastián: prawie {n} razy za mną."
+  },
+  "more": {
+   "you": "Dystans wpław do wysepki Santa Clara w San Sebastián za tobą, i to z nawiązką.",
+   "me": "Dystans wpław do wysepki Santa Clara w San Sebastián za mną, i to z nawiązką."
+  },
+  "more_multiple": {
+   "you": "Dystans wpław do wysepki Santa Clara w San Sebastián: ponad {n} razy za tobą.",
+   "me": "Dystans wpław do wysepki Santa Clara w San Sebastián: ponad {n} razy za mną."
+  },
+  "detail": "Plaża na wyspie ma niecałe 100 stóp, więc lepiej komuś zająć miejsce."
+ },
+ "iberian_lynx_day": {
+  "exact": {
+   "you": "Przeciętny dzień rysia iberyjskiego za tobą.",
+   "me": "Przeciętny dzień rysia iberyjskiego za mną."
+  },
+  "almost": {
+   "you": "Przeciętny dzień rysia iberyjskiego prawie za tobą.",
+   "me": "Przeciętny dzień rysia iberyjskiego prawie za mną."
+  },
+  "multiple": {
+   "you": "Przeciętny dzień rysia iberyjskiego: {n} razy za tobą.",
+   "me": "Przeciętny dzień rysia iberyjskiego: {n} razy za mną."
+  },
+  "almost_multiple": {
+   "you": "Przeciętny dzień rysia iberyjskiego: prawie {n} razy za tobą.",
+   "me": "Przeciętny dzień rysia iberyjskiego: prawie {n} razy za mną."
+  },
+  "more": {
+   "you": "Przeciętny dzień rysia iberyjskiego za tobą, i to z nawiązką.",
+   "me": "Przeciętny dzień rysia iberyjskiego za mną, i to z nawiązką."
+  },
+  "more_multiple": {
+   "you": "Przeciętny dzień rysia iberyjskiego: ponad {n} razy za tobą.",
+   "me": "Przeciętny dzień rysia iberyjskiego: ponad {n} razy za mną."
+  },
+  "detail": "Ryś chodzi tyle w poszukiwaniu królików. U ciebie powody były pewnie inne."
+ },
+ "monarch_butterfly_day": {
+  "exact": {
+   "you": "Dzień wędrującego motyla monarcha za tobą.",
+   "me": "Dzień wędrującego motyla monarcha za mną."
+  },
+  "almost": {
+   "you": "Dzień wędrującego motyla monarcha prawie za tobą.",
+   "me": "Dzień wędrującego motyla monarcha prawie za mną."
+  },
+  "multiple": {
+   "you": "Dzień wędrującego motyla monarcha: {n} razy za tobą.",
+   "me": "Dzień wędrującego motyla monarcha: {n} razy za mną."
+  },
+  "almost_multiple": {
+   "you": "Dzień wędrującego motyla monarcha: prawie {n} razy za tobą.",
+   "me": "Dzień wędrującego motyla monarcha: prawie {n} razy za mną."
+  },
+  "more": {
+   "you": "Dzień wędrującego motyla monarcha za tobą, i to z nawiązką.",
+   "me": "Dzień wędrującego motyla monarcha za mną, i to z nawiązką."
+  },
+  "more_multiple": {
+   "you": "Dzień wędrującego motyla monarcha: ponad {n} razy za tobą.",
+   "me": "Dzień wędrującego motyla monarcha: ponad {n} razy za mną."
+  },
+  "detail": "Potrafi przelecieć od 50 do 100 mil dziennie, na nektarze i bez bagażu."
+ },
+ "elevador_lacerda_height": {
+  "exact": {
+   "you": "Wysokość wielkiej miejskiej windy w Salvadorze za tobą.",
+   "me": "Wysokość wielkiej miejskiej windy w Salvadorze za mną."
+  },
+  "almost": {
+   "you": "Wysokość wielkiej miejskiej windy w Salvadorze prawie za tobą.",
+   "me": "Wysokość wielkiej miejskiej windy w Salvadorze prawie za mną."
+  },
+  "multiple": {
+   "you": "Wysokość wielkiej miejskiej windy w Salvadorze: {n} razy za tobą.",
+   "me": "Wysokość wielkiej miejskiej windy w Salvadorze: {n} razy za mną."
+  },
+  "almost_multiple": {
+   "you": "Wysokość wielkiej miejskiej windy w Salvadorze: prawie {n} razy za tobą.",
+   "me": "Wysokość wielkiej miejskiej windy w Salvadorze: prawie {n} razy za mną."
+  },
+  "more": {
+   "you": "Wysokość wielkiej miejskiej windy w Salvadorze za tobą, i to z nawiązką.",
+   "me": "Wysokość wielkiej miejskiej windy w Salvadorze za mną, i to z nawiązką."
+  },
+  "more_multiple": {
+   "you": "Wysokość wielkiej miejskiej windy w Salvadorze: ponad {n} razy za tobą.",
+   "me": "Wysokość wielkiej miejskiej windy w Salvadorze: ponad {n} razy za mną."
+  },
+  "about": {
+   "you": "Wysokość wielkiej miejskiej windy w Salvadorze mniej więcej za tobą.",
+   "me": "Wysokość wielkiej miejskiej windy w Salvadorze mniej więcej za mną."
+  },
+  "detail": "Przejazd trwa około 30 sekund, nie licząc kolejki."
+ },
+ "nazare_record_wave": {
+  "exact": {
+   "you": "Wysokość rekordowej fali przesurfowanej w Nazaré za tobą.",
+   "me": "Wysokość rekordowej fali przesurfowanej w Nazaré za mną."
+  },
+  "almost": {
+   "you": "Wysokość rekordowej fali przesurfowanej w Nazaré prawie za tobą.",
+   "me": "Wysokość rekordowej fali przesurfowanej w Nazaré prawie za mną."
+  },
+  "multiple": {
+   "you": "Wysokość rekordowej fali przesurfowanej w Nazaré: {n} razy za tobą.",
+   "me": "Wysokość rekordowej fali przesurfowanej w Nazaré: {n} razy za mną."
+  },
+  "almost_multiple": {
+   "you": "Wysokość rekordowej fali przesurfowanej w Nazaré: prawie {n} razy za tobą.",
+   "me": "Wysokość rekordowej fali przesurfowanej w Nazaré: prawie {n} razy za mną."
+  },
+  "more": {
+   "you": "Wysokość rekordowej fali przesurfowanej w Nazaré za tobą, i to z nawiązką.",
+   "me": "Wysokość rekordowej fali przesurfowanej w Nazaré za mną, i to z nawiązką."
+  },
+  "more_multiple": {
+   "you": "Wysokość rekordowej fali przesurfowanej w Nazaré: ponad {n} razy za tobą.",
+   "me": "Wysokość rekordowej fali przesurfowanej w Nazaré: ponad {n} razy za mną."
+  },
+  "about": {
+   "you": "Wysokość rekordowej fali przesurfowanej w Nazaré mniej więcej za tobą.",
+   "me": "Wysokość rekordowej fali przesurfowanej w Nazaré mniej więcej za mną."
+  },
+  "detail": "Oficjalny rekord to 86 stóp z 2020 roku. Schody stoją w miejscu, to pomaga."
+ },
+ "ecopista_do_dao_ride": {
+  "exact": {
+   "you": "Szlak rowerowy po dawnej linii kolejowej Dão za tobą.",
+   "me": "Szlak rowerowy po dawnej linii kolejowej Dão za mną."
+  },
+  "almost": {
+   "you": "Szlak rowerowy po dawnej linii kolejowej Dão prawie za tobą.",
+   "me": "Szlak rowerowy po dawnej linii kolejowej Dão prawie za mną."
+  },
+  "multiple": {
+   "you": "Szlak rowerowy po dawnej linii kolejowej Dão: {n} razy za tobą.",
+   "me": "Szlak rowerowy po dawnej linii kolejowej Dão: {n} razy za mną."
+  },
+  "almost_multiple": {
+   "you": "Szlak rowerowy po dawnej linii kolejowej Dão: prawie {n} razy za tobą.",
+   "me": "Szlak rowerowy po dawnej linii kolejowej Dão: prawie {n} razy za mną."
+  },
+  "more": {
+   "you": "Szlak rowerowy po dawnej linii kolejowej Dão za tobą, i to z nawiązką.",
+   "me": "Szlak rowerowy po dawnej linii kolejowej Dão za mną, i to z nawiązką."
+  },
+  "more_multiple": {
+   "you": "Szlak rowerowy po dawnej linii kolejowej Dão: ponad {n} razy za tobą.",
+   "me": "Szlak rowerowy po dawnej linii kolejowej Dão: ponad {n} razy za mną."
+  },
+  "detail": "Kiedyś jeździły tędy pociągi. Pociągi zniknęły, widok został."
+ },
+ "falkirk_wheel_lift": {
+  "exact": {
+   "you": "Wysokość, o jaką Falkirk Wheel podnosi łódź za tobą.",
+   "me": "Wysokość, o jaką Falkirk Wheel podnosi łódź za mną."
+  },
+  "almost": {
+   "you": "Wysokość, o jaką Falkirk Wheel podnosi łódź prawie za tobą.",
+   "me": "Wysokość, o jaką Falkirk Wheel podnosi łódź prawie za mną."
+  },
+  "multiple": {
+   "you": "Wysokość, o jaką Falkirk Wheel podnosi łódź: {n} razy za tobą.",
+   "me": "Wysokość, o jaką Falkirk Wheel podnosi łódź: {n} razy za mną."
+  },
+  "almost_multiple": {
+   "you": "Wysokość, o jaką Falkirk Wheel podnosi łódź: prawie {n} razy za tobą.",
+   "me": "Wysokość, o jaką Falkirk Wheel podnosi łódź: prawie {n} razy za mną."
+  },
+  "more": {
+   "you": "Wysokość, o jaką Falkirk Wheel podnosi łódź za tobą, i to z nawiązką.",
+   "me": "Wysokość, o jaką Falkirk Wheel podnosi łódź za mną, i to z nawiązką."
+  },
+  "more_multiple": {
+   "you": "Wysokość, o jaką Falkirk Wheel podnosi łódź: ponad {n} razy za tobą.",
+   "me": "Wysokość, o jaką Falkirk Wheel podnosi łódź: ponad {n} razy za mną."
+  },
+  "detail": "Szkocja zbudowała obrotową windę dla łodzi. Dawniej trzeba było 11 śluz i termosu z herbatą."
+ },
+ "big_merino_height": {
+  "exact": {
+   "you": "Wysokość gigantycznej betonowej owcy z Australii za tobą.",
+   "me": "Wysokość gigantycznej betonowej owcy z Australii za mną."
+  },
+  "almost": {
+   "you": "Wysokość gigantycznej betonowej owcy z Australii prawie za tobą.",
+   "me": "Wysokość gigantycznej betonowej owcy z Australii prawie za mną."
+  },
+  "multiple": {
+   "you": "Wysokość gigantycznej betonowej owcy z Australii: {n} razy za tobą.",
+   "me": "Wysokość gigantycznej betonowej owcy z Australii: {n} razy za mną."
+  },
+  "almost_multiple": {
+   "you": "Wysokość gigantycznej betonowej owcy z Australii: prawie {n} razy za tobą.",
+   "me": "Wysokość gigantycznej betonowej owcy z Australii: prawie {n} razy za mną."
+  },
+  "more": {
+   "you": "Wysokość gigantycznej betonowej owcy z Australii za tobą, i to z nawiązką.",
+   "me": "Wysokość gigantycznej betonowej owcy z Australii za mną, i to z nawiązką."
+  },
+  "more_multiple": {
+   "you": "Wysokość gigantycznej betonowej owcy z Australii: ponad {n} razy za tobą.",
+   "me": "Wysokość gigantycznej betonowej owcy z Australii: ponad {n} razy za mną."
+  },
+  "about": {
+   "you": "Wysokość gigantycznej betonowej owcy z Australii mniej więcej za tobą.",
+   "me": "Wysokość gigantycznej betonowej owcy z Australii mniej więcej za mną."
+  },
+  "detail": "Big Merino w Goulburn waży 107 ton. Nie próbuj strzyc."
+ },
+ "ice_resurfacer_trip": {
+  "exact": {
+   "you": "Jeden objazd maszyny do czyszczenia lodu za tobą.",
+   "me": "Jeden objazd maszyny do czyszczenia lodu za mną."
+  },
+  "almost": {
+   "you": "Jeden objazd maszyny do czyszczenia lodu prawie za tobą.",
+   "me": "Jeden objazd maszyny do czyszczenia lodu prawie za mną."
+  },
+  "multiple": {
+   "you": "Jeden objazd maszyny do czyszczenia lodu: {n} razy za tobą.",
+   "me": "Jeden objazd maszyny do czyszczenia lodu: {n} razy za mną."
+  },
+  "almost_multiple": {
+   "you": "Jeden objazd maszyny do czyszczenia lodu: prawie {n} razy za tobą.",
+   "me": "Jeden objazd maszyny do czyszczenia lodu: prawie {n} razy za mną."
+  },
+  "more": {
+   "you": "Jeden objazd maszyny do czyszczenia lodu za tobą, i to z nawiązką.",
+   "me": "Jeden objazd maszyny do czyszczenia lodu za mną, i to z nawiązką."
+  },
+  "more_multiple": {
+   "you": "Jeden objazd maszyny do czyszczenia lodu: ponad {n} razy za tobą.",
+   "me": "Jeden objazd maszyny do czyszczenia lodu: ponad {n} razy za mną."
+  },
+  "detail": "Za każdym razem robi około trzech czwartych mili i jakimś cudem wszyscy patrzą."
+ },
+ "highest_parachute_jump": {
+  "exact": {
+   "you": "Prosto w górę to start najwyższego skoku ze spadochronem.",
+   "me": "U mnie prosto w górę to start najwyższego skoku ze spadochronem."
+  },
+  "almost": {
+   "you": "Prosto w górę to prawie start najwyższego skoku ze spadochronem.",
+   "me": "U mnie prosto w górę to prawie start najwyższego skoku ze spadochronem."
+  },
+  "multiple": {
+   "you": "Prosto w górę: najwyższy skok ze spadochronem razy {n}.",
+   "me": "Prosto w górę: najwyższy skok ze spadochronem razy {n}."
+  },
+  "almost_multiple": {
+   "you": "Prosto w górę: prawie {n} razy najwyższy skok ze spadochronem.",
+   "me": "Prosto w górę: prawie {n} razy najwyższy skok ze spadochronem."
+  },
+  "more": {
+   "you": "Prosto w górę to wyżej niż start najwyższego skoku ze spadochronem.",
+   "me": "U mnie prosto w górę to wyżej niż start najwyższego skoku ze spadochronem."
+  },
+  "more_multiple": {
+   "you": "Prosto w górę: ponad {n} razy najwyższy skok ze spadochronem.",
+   "me": "Prosto w górę: ponad {n} razy najwyższy skok ze spadochronem."
+  },
+  "detail": "Balon potrzebował dwóch i pół godziny, żeby się tam wznieść."
+ },
+ "everest_height_as_distance": {
+  "exact": {
+   "you": "Postawiony pionowo, twój dystans ma wysokość Mount Everestu.",
+   "me": "Postawiony pionowo, mój dystans ma wysokość Mount Everestu."
+  },
+  "almost": {
+   "you": "Postawiony pionowo, twój dystans ma prawie wysokość Mount Everestu.",
+   "me": "Postawiony pionowo, mój dystans ma prawie wysokość Mount Everestu."
+  },
+  "multiple": {
+   "you": "Postawiony pionowo, twój dystans to Mount Everest razy {n}.",
+   "me": "Postawiony pionowo, mój dystans to Mount Everest razy {n}."
+  },
+  "almost_multiple": {
+   "you": "Postawiony pionowo, twój dystans to prawie {n} razy Mount Everest.",
+   "me": "Postawiony pionowo, mój dystans to prawie {n} razy Mount Everest."
+  },
+  "more": {
+   "you": "Postawiony pionowo, twój dystans jest wyższy niż Mount Everest.",
+   "me": "Postawiony pionowo, mój dystans jest wyższy niż Mount Everest."
+  },
+  "more_multiple": {
+   "you": "Postawiony pionowo, twój dystans to ponad {n} razy Mount Everest.",
+   "me": "Postawiony pionowo, mój dystans to ponad {n} razy Mount Everest."
+  },
+  "detail": "29 032 stopy nad poziomem morza, według uzgodnień Nepalu i Chin z 2020 roku."
+ },
+ "tropopause_equator": {
+  "exact": {
+   "you": "Prosto w górę z równika prawie cała pogoda zostaje w dole.",
+   "me": "U mnie prosto w górę z równika prawie cała pogoda zostaje w dole."
+  },
+  "almost": {
+   "you": "Prosto w górę z równika niewiele brakuje, by prawie cała pogoda została w dole.",
+   "me": "U mnie prosto w górę z równika niewiele brakuje, by prawie cała pogoda została w dole."
+  },
+  "detail": "Prawie cała pogoda dzieje się poniżej tej linii. Parasol opcjonalny."
+ },
+ "sunlight_zone_depth": {
+  "exact": {
+   "you": "Prosto w dół to dno nasłonecznionej strefy morza.",
+   "me": "U mnie prosto w dół to dno nasłonecznionej strefy morza."
+  },
+  "almost": {
+   "you": "Prosto w dół to prawie dno nasłonecznionej strefy morza.",
+   "me": "U mnie prosto w dół to prawie dno nasłonecznionej strefy morza."
+  },
+  "multiple": {
+   "you": "Prosto w dół: cała nasłoneczniona strefa morza razy {n}.",
+   "me": "Prosto w dół: cała nasłoneczniona strefa morza razy {n}."
+  },
+  "almost_multiple": {
+   "you": "Prosto w dół: prawie {n} razy cała nasłoneczniona strefa morza.",
+   "me": "Prosto w dół: prawie {n} razy cała nasłoneczniona strefa morza."
+  },
+  "more": {
+   "you": "Prosto w dół to poniżej nasłonecznionej strefy morza.",
+   "me": "U mnie prosto w dół to poniżej nasłonecznionej strefy morza."
+  },
+  "more_multiple": {
+   "you": "Prosto w dół: ponad {n} razy cała nasłoneczniona strefa morza.",
+   "me": "Prosto w dół: ponad {n} razy cała nasłoneczniona strefa morza."
+  },
+  "detail": "Poniżej 660 stóp jest za ciemno dla roślin. Weź książkę i latarkę."
+ },
+ "challenger_deep": {
+  "exact": {
+   "you": "Prosto w dół to najgłębszy punkt oceanu.",
+   "me": "U mnie prosto w dół to najgłębszy punkt oceanu."
+  },
+  "almost": {
+   "you": "Prosto w dół to prawie najgłębszy punkt oceanu.",
+   "me": "U mnie prosto w dół to prawie najgłębszy punkt oceanu."
+  },
+  "multiple": {
+   "you": "Prosto w dół: najgłębszy punkt oceanu razy {n}.",
+   "me": "Prosto w dół: najgłębszy punkt oceanu razy {n}."
+  },
+  "almost_multiple": {
+   "you": "Prosto w dół: prawie {n} razy najgłębszy punkt oceanu.",
+   "me": "Prosto w dół: prawie {n} razy najgłębszy punkt oceanu."
+  },
+  "more": {
+   "you": "Prosto w dół to głębiej niż najgłębszy punkt oceanu.",
+   "me": "U mnie prosto w dół to głębiej niż najgłębszy punkt oceanu."
+  },
+  "more_multiple": {
+   "you": "Prosto w dół: ponad {n} razy najgłębszy punkt oceanu.",
+   "me": "Prosto w dół: ponad {n} razy najgłębszy punkt oceanu."
+  },
+  "detail": "Nazywa się Głębia Challengera. Przestronnie, ciemno, bez zasięgu."
+ },
+ "shortest_legal_bananas": {
+  "multiple": {
+   "you": {
+    "plural": {
+     "one": "To około {n} najkrótszych bananów dopuszczanych zwykle w Europie, ułożonych jeden za drugim.",
+     "few": "To około {n} najkrótsze banany dopuszczane zwykle w Europie, ułożone jeden za drugim.",
+     "many": "To około {n} najkrótszych bananów dopuszczanych zwykle w Europie, ułożonych jeden za drugim.",
+     "other": "To około {n} najkrótsze banany dopuszczane zwykle w Europie, ułożone jeden za drugim."
+    }
+   },
+   "me": {
+    "plural": {
+     "one": "To około {n} najkrótszych bananów dopuszczanych zwykle w Europie, ułożonych jeden za drugim.",
+     "few": "To około {n} najkrótsze banany dopuszczane zwykle w Europie, ułożone jeden za drugim.",
+     "many": "To około {n} najkrótszych bananów dopuszczanych zwykle w Europie, ułożonych jeden za drugim.",
+     "other": "To około {n} najkrótsze banany dopuszczane zwykle w Europie, ułożone jeden za drugim."
+    }
+   }
+  },
+  "detail": "Po 5,5 cala. Tak, są przepisy o bananach."
+ },
+ "light_microsecond": {
+  "multiple": {
+   "you": {
+    "plural": {
+     "one": "Światło potrzebuje na to około {n} milionowych części sekundy.",
+     "few": "Światło potrzebuje na to około {n} milionowe części sekundy.",
+     "many": "Światło potrzebuje na to około {n} milionowych części sekundy.",
+     "other": "Światło potrzebuje na to około {n} milionowe części sekundy."
+    }
+   },
+   "me": {
+    "plural": {
+     "one": "Światło potrzebuje na to około {n} milionowych części sekundy.",
+     "few": "Światło potrzebuje na to około {n} milionowe części sekundy.",
+     "many": "Światło potrzebuje na to około {n} milionowych części sekundy.",
+     "other": "Światło potrzebuje na to około {n} milionowe części sekundy."
+    }
+   }
+  },
+  "detail": "Uczciwie mówiąc, światło nigdy nie staje, żeby popatrzeć na psa."
+ },
+ "earth_orbit_one_second": {
+  "exact": {
+   "you": "Sekunda drogi Ziemi wokół Słońca za tobą.",
+   "me": "Sekunda drogi Ziemi wokół Słońca za mną."
+  },
+  "almost": {
+   "you": "Sekunda drogi Ziemi wokół Słońca prawie za tobą.",
+   "me": "Sekunda drogi Ziemi wokół Słońca prawie za mną."
+  },
+  "multiple": {
+   "you": "Sekunda drogi Ziemi wokół Słońca: {n} razy za tobą.",
+   "me": "Sekunda drogi Ziemi wokół Słońca: {n} razy za mną."
+  },
+  "almost_multiple": {
+   "you": "Sekunda drogi Ziemi wokół Słońca: prawie {n} razy za tobą.",
+   "me": "Sekunda drogi Ziemi wokół Słońca: prawie {n} razy za mną."
+  },
+  "more": {
+   "you": "Sekunda drogi Ziemi wokół Słońca za tobą, i to z nawiązką.",
+   "me": "Sekunda drogi Ziemi wokół Słońca za mną, i to z nawiązką."
+  },
+  "more_multiple": {
+   "you": "Sekunda drogi Ziemi wokół Słońca: ponad {n} razy za tobą.",
+   "me": "Sekunda drogi Ziemi wokół Słońca: ponad {n} razy za mną."
+  },
+  "detail": "Cały ten czas siedzisz na pokładzie, więc technicznie masz jedno i drugie."
+ },
+ "phobos_length": {
+  "exact": {
+   "you": "Długość jednego z księżyców Marsa za tobą.",
+   "me": "Długość jednego z księżyców Marsa za mną."
+  },
+  "almost": {
+   "you": "Długość jednego z księżyców Marsa prawie za tobą.",
+   "me": "Długość jednego z księżyców Marsa prawie za mną."
+  },
+  "multiple": {
+   "you": "Długość jednego z księżyców Marsa: {n} razy za tobą.",
+   "me": "Długość jednego z księżyców Marsa: {n} razy za mną."
+  },
+  "almost_multiple": {
+   "you": "Długość jednego z księżyców Marsa: prawie {n} razy za tobą.",
+   "me": "Długość jednego z księżyców Marsa: prawie {n} razy za mną."
+  },
+  "more": {
+   "you": "Długość jednego z księżyców Marsa za tobą, i to z nawiązką.",
+   "me": "Długość jednego z księżyców Marsa za mną, i to z nawiązką."
+  },
+  "more_multiple": {
+   "you": "Długość jednego z księżyców Marsa: ponad {n} razy za tobą.",
+   "me": "Długość jednego z księżyców Marsa: ponad {n} razy za mną."
+  },
+  "detail": "Fobos ma 17 mil długości i kształt ziemniaka. To słowo NASA, nie nasze."
+ },
+ "space_fifth": {
+  "exact": {
+   "you": "Prosto w górę to jedna piąta drogi w kosmos.",
+   "me": "U mnie prosto w górę to jedna piąta drogi w kosmos."
+  },
+  "almost": {
+   "you": "Prosto w górę to prawie jedna piąta drogi w kosmos.",
+   "me": "U mnie prosto w górę to prawie jedna piąta drogi w kosmos."
+  },
+  "detail": "Kosmos zaczyna się około 62 mil w górę. Bliżej niż na większość weekendowych wyjazdów."
+ },
+ "space_quarter": {
+  "exact": {
+   "you": "Prosto w górę to jedna czwarta drogi w kosmos.",
+   "me": "U mnie prosto w górę to jedna czwarta drogi w kosmos."
+  },
+  "almost": {
+   "you": "Prosto w górę to prawie jedna czwarta drogi w kosmos.",
+   "me": "U mnie prosto w górę to prawie jedna czwarta drogi w kosmos."
+  },
+  "detail": "Kosmos zaczyna się około 62 mil w górę. Na razie bez korków."
+ }
+}

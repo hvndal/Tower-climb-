@@ -1,0 +1,118 @@
+{
+ "share.action.share": "Αποστολή",
+ "share.action.shareAll": "Όλες",
+ "share.action.photo": "Φωτό μου",
+ "share.action.save": "Αποθήκευση",
+ "share.action.edit": "Αλλαγή",
+ "share.button.card": "Κοινοποίηση κάρτας",
+ "share.all.save": "Αποθήκευση όλων στις Φωτογραφίες",
+ "share.cancel": "Άκυρο",
+ "share.ok": "OK",
+ "share.save.done": {
+  "plural": {
+   "one": "Αποθηκεύτηκε στις Φωτογραφίες",
+   "other": "Αποθηκεύτηκαν %lld εικόνες στις Φωτογραφίες"
+  }
+ },
+ "share.save.denied.title": "Δεν επιτρέπεται προσθήκη στις Φωτογραφίες",
+ "share.save.denied.message": "Για αποθήκευση, επίτρεψε στο Factum να προσθέτει φωτογραφίες από τις Ρυθμίσεις.",
+ "share.save.openSettings": "Άνοιγμα Ρυθμίσεων",
+ "share.save.failed": "Η εικόνα δεν αποθηκεύτηκε.",
+ "share.error.render": "Η εικόνα δεν δημιουργήθηκε.",
+ "share.edit.title": "Η κάρτα σου",
+ "share.edit.format": "Μορφή",
+ "share.format.story": "Story",
+ "share.format.post": "Ανάρτηση",
+ "share.format.sticker": "Φωτό μου",
+ "share.edit.name": "Εμφάνιση ονόματος",
+ "share.edit.flights": "Εμφάνιση ορόφων",
+ "share.edit.date": "Εμφάνιση ημερομηνίας",
+ "share.edit.mark": "Σήμα Factum",
+ "share.edit.done": "Τέλος",
+ "share.mark.hide": "Σήμα Factum, εμφανές. Διπλό πάτημα για απόκρυψη.",
+ "share.mark.show": "Σήμα Factum, κρυφό. Διπλό πάτημα για εμφάνιση.",
+ "share.photo.title": "Η φωτό μου",
+ "share.photo.change": "Αλλαγή φωτογραφίας",
+ "share.photo.hint": "Σύρε, τσίμπησε και στρίψε το αυτοκόλλητο.",
+ "share.photo.failed": "Η φωτογραφία δεν άνοιξε.",
+ "share.photo.sticker": "Αυτοκόλλητο",
+ "share.photo.move.up": "Μετακίνηση πάνω",
+ "share.photo.move.down": "Μετακίνηση κάτω",
+ "share.photo.move.left": "Μετακίνηση αριστερά",
+ "share.photo.move.right": "Μετακίνηση δεξιά",
+ "share.photo.turn.left": "Περιστροφή αριστερά",
+ "share.photo.turn.right": "Περιστροφή δεξιά",
+ "share.image.example": "Ημέρα-παράδειγμα",
+ "share.image.number.today": "Κινήθηκα %@ σήμερα.",
+ "share.image.number.week": "Κινήθηκα %@ αυτή την εβδομάδα.",
+ "share.image.number.month": "Κινήθηκα %@ αυτόν τον μήνα.",
+ "share.image.number.past": "Κινήθηκα %@.",
+ "share.image.number.detail.foot": "Με τα πόδια",
+ "share.image.number.detail.wheelchair": "Με το αμαξίδιό μου",
+ "share.image.foot.today": "%@ με τα πόδια σήμερα",
+ "share.image.pushed.today": "%@ με αμαξίδιο σήμερα",
+ "share.image.foot.soFar": "%@ με τα πόδια ως τώρα",
+ "share.image.pushed.soFar": "%@ με αμαξίδιο ως τώρα",
+ "share.image.foot.week": "%@ με τα πόδια αυτή την εβδομάδα",
+ "share.image.pushed.week": "%@ με αμαξίδιο αυτή την εβδομάδα",
+ "share.image.foot.month": "%@ με τα πόδια αυτόν τον μήνα",
+ "share.image.pushed.month": "%@ με αμαξίδιο αυτόν τον μήνα",
+ "share.image.foot.past": "%@ με τα πόδια",
+ "share.image.pushed.past": "%@ με αμαξίδιο",
+ "share.image.flights.today": {
+  "plural": {
+   "one": "%lld όροφος σήμερα",
+   "other": "%lld όροφοι σήμερα"
+  }
+ },
+ "share.image.flights.week": {
+  "plural": {
+   "one": "%lld όροφος αυτή την εβδομάδα",
+   "other": "%lld όροφοι αυτή την εβδομάδα"
+  }
+ },
+ "share.image.flights.month": {
+  "plural": {
+   "one": "%lld όροφος αυτόν τον μήνα",
+   "other": "%lld όροφοι αυτόν τον μήνα"
+  }
+ },
+ "share.image.flights.past": {
+  "plural": {
+   "one": "%lld όροφος",
+   "other": "%lld όροφοι"
+  }
+ },
+ "share.image.bestDay.one": "%@: σήκωσε το βάρος.",
+ "share.image.bestDay.two": "%1$@ και %2$@ σήκωσαν το βάρος.",
+ "share.image.bestDay.detail.foot": "%@ με τα πόδια την καλύτερη μέρα μου",
+ "share.image.bestDay.detail.wheelchair": "%@ με αμαξίδιο την καλύτερη μέρα μου",
+ "share.image.about": "περίπου %@",
+ "share.image.start": "αρχή",
+ "share.image.stat.onFoot": "με τα πόδια",
+ "share.image.stat.pushed": "με αμαξίδιο",
+ "share.image.stat.bestDay": "καλύτερη",
+ "share.image.stat.flights": {
+  "plural": {
+   "one": "όροφος",
+   "other": "όροφοι"
+  }
+ },
+ "share.image.stat.steps": {
+  "plural": {
+   "one": "βήμα",
+   "other": "βήματα"
+  }
+ },
+ "share.image.stat.pushes": {
+  "plural": {
+   "one": "ώθηση",
+   "other": "ωθήσεις"
+  }
+ },
+ "share.edit.style": "Στιλ",
+ "share.style.classic": "Κλασικό",
+ "share.style.plain": "Απλό",
+ "share.style.lime": "Λάιμ",
+ "share.style.pro": "Τα «Απλό» και «Λάιμ» ανήκουν στο Factum Pro."
+}
