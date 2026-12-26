@@ -41,7 +41,6 @@ Things only you can do. Tick them as you go.
 
 ### Legal and photos
 - [ ] Check the licence or permission for every photo (`Content/PHOTO-LIST.md`).
-- [ ] The elephant cutout is an Adobe Stock asset whose licence bans standalone distribution, and this repository is public. Remove or replace it, or make the repository private.
 - [ ] Get `Content/needs-legal-review.json` reviewed.
 - [ ] Check `Content/CONTENT-GAPS.md` for facts still to confirm.
 - [ ] Finish the retouch of the teal runner photo.
