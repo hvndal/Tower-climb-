@@ -1,4 +1,5 @@
 #if os(iOS) || os(watchOS)
+import CoreGraphics // CGPoint in a public default argument.
 import FactumCore
 import SwiftUI
 

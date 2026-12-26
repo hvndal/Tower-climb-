@@ -1,5 +1,8 @@
 import FactumCore
 import Foundation
+#if canImport(CoreGraphics)
+import CoreGraphics // CGFloat, CGPoint and friends on Apple platforms; Foundation has them on Linux.
+#endif
 
 /// Where a photo lands in its container. Photos are never mirrored, so all of this is in
 /// left-to-right coordinates.

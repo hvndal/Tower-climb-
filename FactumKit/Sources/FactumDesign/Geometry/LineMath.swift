@@ -1,4 +1,7 @@
 import Foundation
+#if canImport(CoreGraphics)
+import CoreGraphics // CGFloat, CGPoint and friends on Apple platforms; Foundation has them on Linux.
+#endif
 
 /// Geometry of the flat drawings. `mirrored` flips progress for right-to-left languages.
 public enum LineMath {

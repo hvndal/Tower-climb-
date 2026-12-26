@@ -1,4 +1,7 @@
 import Foundation
+#if canImport(CoreGraphics)
+import CoreGraphics // CGFloat, CGPoint and friends on Apple platforms; Foundation has them on Linux.
+#endif
 
 /// Lap rings around a building. Whole laps are closed rings; the newest is drawn brighter and
 /// only to its true fraction. Rings start at the front and run the same way in every language.

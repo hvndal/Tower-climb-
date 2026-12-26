@@ -1,4 +1,7 @@
 import Foundation
+#if canImport(CoreGraphics)
+import CoreGraphics // CGFloat, CGPoint and friends on Apple platforms; Foundation has them on Linux.
+#endif
 
 /// The hour columns (Colosseum arches) and day bars (bars of light).
 public enum ChartMath {

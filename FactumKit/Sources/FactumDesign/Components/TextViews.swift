@@ -38,7 +38,8 @@ public struct LimeHeadline: View {
 /// The short line under a headline, in SF Pro.
 public struct DetailText: View {
     private let text: String
-    @ScaledMetric(relativeTo: .body) private var size: CGFloat
+    // The initializer supplies the value and the text style: the wrapper takes no arguments here.
+    @ScaledMetric private var size: CGFloat
     @FactumEffects private var effects
 
     public init(_ text: String, size: CGFloat = 18) {

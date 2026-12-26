@@ -1,4 +1,7 @@
 import Foundation
+#if canImport(CoreGraphics)
+import CoreGraphics // CGFloat, CGPoint and friends on Apple platforms; Foundation has them on Linux.
+#endif
 
 /// Ring and foreground mask for one landmark photo, in normalized image coordinates, stored as
 /// JSON named `<photoID>.geometry.json` (next to the photo, or in this module's resources).
