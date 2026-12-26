@@ -1,14 +1,142 @@
 {
   "today.example.label": {
     "en": "Example day",
-    "comment": "Small label above made up sample data, shown when the person has not allowed Health access yet. Says clearly it is not their data. Max about 24 characters."
+    "comment": "Small label above made up sample data on the Today screen, shown when the person has not connected Apple Health. Says clearly it is not their data. A 'Connect Apple Health' button sits next to it. Max about 24 characters."
   },
-  "today.example.headline": {
-    "en": "You almost circled the Colosseum ten times.",
-    "comment": "Big headline on the example day. The person walked 5.2 km, which is nearly ten laps around the outside of the Colosseum in Rome. Playful, warm, speaks to the person as 'you'. Max about 60 characters."
+  "today.example.connect": {
+    "en": "Connect Apple Health",
+    "comment": "Small glass button on the Today screen next to the 'Example day' label. Opens the system Health permission sheet so the person sees their own numbers. 'Apple Health' is Apple's app name: use Apple's name for it in your language. Max about 26 characters."
+  },
+  "today.loading": {
+    "en": "Reading your day",
+    "comment": "Placeholder text on the Today screen for a moment while data loads; it is drawn blurred as a skeleton, so only its length matters visually. Max about 30 characters."
   },
   "today.empty": {
-    "en": "Nothing to show yet. Your day will appear here.",
-    "comment": "Today screen when Health has no data. Calm, never reads as failure. Max about 70 characters."
+    "en": "No movement data for %@. Health access may be off, or your phone may have stayed behind.",
+    "comment": "Calm empty state on the Today screen (large headline type) and in an alert, when Apple Health returned nothing for today. %@ is the weekday name, such as 'Thursday'. Never suggest the person did not move, and never accuse them of refusing access. Max about 100 characters."
+  },
+  "today.toolittle": {
+    "en": "Only a little movement was recorded on %@.",
+    "comment": "Calm message on the Today screen (large headline type) and in an alert, when under 100 metres was recorded today. %@ is the weekday name, such as 'Thursday'. Never reads as failure. Max about 60 characters."
+  },
+  "today.paused": {
+    "en": "Recaps are paused. Turn them back on in Settings.",
+    "comment": "Today screen, under the day's distance, and in an alert, when the person switched on 'Pause recaps' (for example while resting or injured). No judgement, no countdown, do not ask why. A button to Settings sits below. Max about 60 characters."
+  },
+  "today.settings": {
+    "en": "Settings",
+    "comment": "Button that opens the app's settings: a gear icon in the Today screen's top bar (this text is read by VoiceOver) and a button under the paused message. Use the iOS word for Settings. Max about 16 characters."
+  },
+  "today.confirm.title": {
+    "en": "That’s a big one. Is %@ right?",
+    "comment": "Shown on the Today screen and in an alert when Health reports more than 150 km on foot in one day, which looks like a mistake. %@ is a distance already formatted with its unit, such as '5.2 km' or '3.2 mi'. Light, not accusing. Max about 45 characters."
+  },
+  "today.confirm.yes": {
+    "en": "Yes, that’s right",
+    "comment": "Button confirming that the very large distance is correct, so the app can compare it. Under the question 'That's a big one. Is 160 km right?'. Max about 24 characters."
+  },
+  "today.confirm.no": {
+    "en": "Not now",
+    "comment": "Cancel button in the alert asking whether a very large distance is correct. Closes it without comparing. Max about 16 characters."
+  },
+  "today.notice.ok": {
+    "en": "OK",
+    "comment": "Button that closes a short information alert on the Today screen. Use the standard iOS wording."
+  },
+  "today.reveal.skip": {
+    "en": "Skip ahead",
+    "comment": "Read by VoiceOver only: while the reveal animation plays on the Today screen, the whole screen is a button that jumps to the next step. Max about 20 characters."
+  },
+  "today.day.button": {
+    "en": "Your day",
+    "comment": "Text button in the Today screen's top bar; opens the full screen daily recap, a story of a few cards. 'Your day' is the recap's name in the app, so use the same name everywhere. Also the title of an alert about it. Next to it is 'Your week'. Max about 14 characters."
+  },
+  "today.week.button": {
+    "en": "Your week",
+    "comment": "Text button in the Today screen's top bar; opens the full screen weekly recap. 'Your week' is the recap's name in the app. Next to it is 'Your day'. Max about 14 characters."
+  },
+  "today.month.button": {
+    "en": "Your month",
+    "comment": "Name of the monthly recap (a full screen story of a few cards), for Factum Pro. Read by VoiceOver for the calendar icon button in the Today screen's top bar, and the title of an alert about it. Use the same pattern as 'Your day' and 'Your week'. Max about 14 characters."
+  },
+  "today.week.empty": {
+    "en": "No movement data for this week yet. Health access may be off, or your phone may have stayed behind.",
+    "comment": "Alert after tapping 'Your week' when Apple Health returned nothing for this week. Calm; never suggest the person did not move. Max about 110 characters."
+  },
+  "today.week.toolittle": {
+    "en": "Only a little movement has been recorded this week.",
+    "comment": "Alert after tapping 'Your week' when under 100 metres was recorded this week. Never reads as failure. Max about 70 characters."
+  },
+  "today.week.notenough": {
+    "en": "Your first week needs three days of movement. It will be ready soon.",
+    "comment": "Alert after tapping 'Your week' in the person's very first week, when fewer than 3 days have data. Warm, no pressure. Max about 80 characters."
+  },
+  "today.month.empty": {
+    "en": "No movement data for this month yet. Health access may be off, or your phone may have stayed behind.",
+    "comment": "Alert after tapping the 'Your month' button when Apple Health returned nothing for this month. Calm; never suggest the person did not move. Max about 110 characters."
+  },
+  "today.month.toolittle": {
+    "en": "Only a little movement has been recorded this month.",
+    "comment": "Alert after tapping 'Your month' when under 100 metres was recorded this month. Never reads as failure. Max about 70 characters."
+  },
+  "today.month.notenough": {
+    "en": "Your month needs a few more days of movement. It will be ready soon.",
+    "comment": "Alert after tapping 'Your month' when too few days have data for a monthly recap. Warm, no pressure. Max about 80 characters."
+  },
+  "today.rest.foot": {
+    "en": "%@ on foot today.",
+    "comment": "Small line under the big comparison headline on the Today screen, for example under 'You almost circled the Colosseum ten times.'. %@ is a distance already formatted with its unit, such as '5.2 km' or '3.2 mi'. 'On foot' means walking and running. Max about 40 characters."
+  },
+  "today.rest.foot.sofar": {
+    "en": "%@ on foot so far today.",
+    "comment": "Small line under the big comparison headline on the Today screen, before the evening while the day is still going. %@ is a distance already formatted with its unit, such as '5.2 km' or '3.2 mi'. Max about 45 characters."
+  },
+  "today.rest.foot.day": {
+    "en": "%1$@ on foot on %2$@.",
+    "comment": "Small line under the big comparison headline on first launch, when today is still empty and the best recent day is shown. %1$@ is a distance already formatted with its unit, such as '5.2 km' or '3.2 mi'. %2$@ is a weekday name such as 'Saturday'. Max about 45 characters."
+  },
+  "today.rest.moved": {
+    "en": "%@ today.",
+    "comment": "Small line under the big comparison headline on the Today screen, for wheelchair users (so no 'on foot'). %@ is a distance already formatted with its unit, such as '5.2 km' or '3.2 mi'. Max about 30 characters."
+  },
+  "today.rest.moved.sofar": {
+    "en": "%@ so far today.",
+    "comment": "Same line for wheelchair users before the evening, while the day is still going. %@ is a distance already formatted with its unit, such as '5.2 km' or '3.2 mi'. Max about 40 characters."
+  },
+  "today.rest.moved.day": {
+    "en": "%1$@ on %2$@.",
+    "comment": "Same line for wheelchair users on first launch, when the best recent day is shown. %1$@ is a distance already formatted with its unit, such as '5.2 km' or '3.2 mi'. %2$@ is a weekday name such as 'Saturday'. Max about 40 characters."
+  },
+  "today.story.title": {
+    "en": "The story",
+    "comment": "Heading below the fold of the Today screen (swipe up): a sentence or two about today's landmark, its source and how certain the figure is. Max about 24 characters."
+  },
+  "today.story.asof": {
+    "en": "Figures from %@.",
+    "comment": "Small line in the Today story section for figures that can change (records, heights). %@ is the date the figure was checked, such as 'August 2026' or '2025'. Max about 40 characters."
+  },
+  "today.story.source": {
+    "en": "Source: %@",
+    "comment": "Link in the Today story section that opens the web page the landmark's figure comes from. %@ is the web site's host name, such as 'en.wikipedia.org'. Max about 40 characters."
+  },
+  "today.story.openday": {
+    "en": "See your day",
+    "comment": "Glass button at the end of the Today story section; opens the full daily recap called 'Your day'. Max about 24 characters."
+  },
+  "today.truth.recorded": {
+    "en": "Recorded",
+    "comment": "Truth label in the Today story section: the figure is a documented, agreed fact. One of three labels: Recorded, Disputed, Legend. Max about 16 characters."
+  },
+  "today.truth.disputed": {
+    "en": "Disputed",
+    "comment": "Truth label in the Today story section: sources disagree about the figure. One of three labels: Recorded, Disputed, Legend. Max about 16 characters."
+  },
+  "today.truth.legend": {
+    "en": "Legend",
+    "comment": "Truth label in the Today story section: a story that is told but cannot be proven. One of three labels: Recorded, Disputed, Legend. Max about 16 characters."
+  },
+  "today.notifications.title": {
+    "en": "Your day, in the evening",
+    "comment": "Title of an alert shown on the Today screen after the person's first own reveal, if notifications were never asked about. The message under it explains the one daily notification, and its only button, 'Continue', brings up the system permission prompt. Max about 30 characters."
   }
 }

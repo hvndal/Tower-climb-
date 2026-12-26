@@ -30,6 +30,7 @@ let package = Package(
         .testTarget(name: "FactumRunTests", dependencies: ["FactumRun", "FactumCore"]),
         .testTarget(name: "FactumContentTests", dependencies: ["FactumContent", "FactumCore"]),
         .testTarget(name: "FactumDesignTests", dependencies: ["FactumDesign", "FactumCore"]),
+        .testTarget(name: "FactumSystemTests", dependencies: ["FactumSystem", "FactumCore", "FactumRun", "FactumContent"]),
     ],
     swiftLanguageModes: [.v6]
 )

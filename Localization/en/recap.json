@@ -1,0 +1,746 @@
+{
+  "recap.a11y.close": {
+    "en": "Close",
+    "comment": "VoiceOver name of the round X button at the top of a recap story. Verb. Max 20 characters."
+  },
+  "recap.a11y.next": {
+    "en": "Next card",
+    "comment": "VoiceOver action on a recap story card: show the next card. Max 30 characters."
+  },
+  "recap.a11y.previous": {
+    "en": "Previous card",
+    "comment": "VoiceOver action on a recap story card: go back one card. Max 30 characters."
+  },
+  "recap.a11y.position": {
+    "en": "Card %1$lld of %2$lld",
+    "comment": "VoiceOver label of the thin progress line on top of a recap story. %1$lld is the card on screen, %2$lld the number of cards. Max 40 characters."
+  },
+  "recap.bridge.1": {
+    "en": "For comparison",
+    "comment": "Small header at the top left of card 2 of a recap (the comparison card), one of six that rotate day by day; the big headline under it says which real place or thing the person's distance matches. Meaning: the plain version. Warm, dry, sentence case, no full stop. Max 24 characters."
+  },
+  "recap.bridge.2": {
+    "en": "To put that in view",
+    "comment": "Small header at the top left of card 2 of a recap (the comparison card), one of six that rotate day by day; the big headline under it says which real place or thing the person's distance matches. Meaning: as in: to picture it. Warm, dry, sentence case, no full stop. Max 24 characters."
+  },
+  "recap.bridge.3": {
+    "en": "In other words",
+    "comment": "Small header at the top left of card 2 of a recap (the comparison card), one of six that rotate day by day; the big headline under it says which real place or thing the person's distance matches. Meaning: another way of saying your number. Warm, dry, sentence case, no full stop. Max 24 characters."
+  },
+  "recap.bridge.4": {
+    "en": "For scale",
+    "comment": "Small header at the top left of card 2 of a recap (the comparison card), one of six that rotate day by day; the big headline under it says which real place or thing the person's distance matches. Meaning: like a scale bar next to a drawing. Warm, dry, sentence case, no full stop. Max 24 characters."
+  },
+  "recap.bridge.5": {
+    "en": "Or, put differently",
+    "comment": "Small header at the top left of card 2 of a recap (the comparison card), one of six that rotate day by day; the big headline under it says which real place or thing the person's distance matches. Meaning: dry and light. Warm, dry, sentence case, no full stop. Max 24 characters."
+  },
+  "recap.bridge.6": {
+    "en": "Side by side",
+    "comment": "Small header at the top left of card 2 of a recap (the comparison card), one of six that rotate day by day; the big headline under it says which real place or thing the person's distance matches. Meaning: your number next to a real place. Warm, dry, sentence case, no full stop. Max 24 characters."
+  },
+  "recap.header.hours": {
+    "en": "Your day, as a Colosseum",
+    "comment": "Small header at the top left of the recap card with 24 columns drawn as Colosseum arches, one per hour of the day. Playful. Max 30 characters."
+  },
+  "recap.header.twist": {
+    "en": "And then",
+    "comment": "Small header of the recap card after the comparison, about stairs climbed: a little surprise, as in 'and on top of that'. Max 20 characters."
+  },
+  "recap.header.best": {
+    "en": "Day by day",
+    "comment": "Small header of the weekly recap card with seven bars, one per day. Max 20 characters."
+  },
+  "recap.header.climb": {
+    "en": "Straight up",
+    "comment": "Small header of the weekly or monthly recap card about height climbed on stairs. Max 20 characters."
+  },
+  "recap.header.type": {
+    "en": "Your type",
+    "comment": "Small header of the recap card that says when in the day the person mostly moves ('You're a last-light mover'). Max 20 characters."
+  },
+  "recap.header.odd": {
+    "en": "Nobody asked, but",
+    "comment": "Small header of the weekly recap card with a silly extra comparison (an elephant, a snail). Dry humour. Max 24 characters."
+  },
+  "recap.header.ride": {
+    "en": "On the bike",
+    "comment": "Small header of the recap card comparing a bicycle ride. Max 20 characters."
+  },
+  "recap.header.swim": {
+    "en": "In the water",
+    "comment": "Small header of the recap card comparing a swim. Max 20 characters."
+  },
+  "recap.opener.day.today.named.1": {
+    "en": "%1$@,\nyou moved %2$@ today.",
+    "comment": "Recap story (full screen, one idea per card, film style photo behind; progress line and close button on top). Card 1 'Your number': the sentence is drawn large, and the distance placeholder is set huge on its own line between the words before and after it (it may be at the start or the end). Keep it short: about 50 characters without the name. Warm and dry, never praise or judge the amount. Never say walked, steps or climbed (wheelchair users see it too). %1$@ is the person's first name, %2$@ the distance with unit, such as '5.2 km'. A line break after the name is welcome. Variant 1 of 8 for today; each should be worded differently."
+  },
+  "recap.opener.day.today.named.2": {
+    "en": "%1$@,\nyour day came to %2$@.",
+    "comment": "Recap story (full screen, one idea per card, film style photo behind; progress line and close button on top). Card 1 'Your number': the sentence is drawn large, and the distance placeholder is set huge on its own line between the words before and after it (it may be at the start or the end). Keep it short: about 50 characters without the name. Warm and dry, never praise or judge the amount. Never say walked, steps or climbed (wheelchair users see it too). %1$@ is the person's first name, %2$@ the distance with unit, such as '5.2 km'. A line break after the name is welcome. Variant 2 of 8 for today; each should be worded differently."
+  },
+  "recap.opener.day.today.named.3": {
+    "en": "%1$@,\ntoday added up to %2$@.",
+    "comment": "Recap story (full screen, one idea per card, film style photo behind; progress line and close button on top). Card 1 'Your number': the sentence is drawn large, and the distance placeholder is set huge on its own line between the words before and after it (it may be at the start or the end). Keep it short: about 50 characters without the name. Warm and dry, never praise or judge the amount. Never say walked, steps or climbed (wheelchair users see it too). %1$@ is the person's first name, %2$@ the distance with unit, such as '5.2 km'. A line break after the name is welcome. Variant 3 of 8 for today; each should be worded differently."
+  },
+  "recap.opener.day.today.named.4": {
+    "en": "Today's total, %1$@:\n%2$@.",
+    "comment": "Recap story (full screen, one idea per card, film style photo behind; progress line and close button on top). Card 1 'Your number': the sentence is drawn large, and the distance placeholder is set huge on its own line between the words before and after it (it may be at the start or the end). Keep it short: about 50 characters without the name. Warm and dry, never praise or judge the amount. Never say walked, steps or climbed (wheelchair users see it too). %1$@ is the person's first name, %2$@ the distance with unit, such as '5.2 km'. A line break after the name is welcome. Variant 4 of 8 for today; each should be worded differently."
+  },
+  "recap.opener.day.today.named.5": {
+    "en": "%2$@ today.\nAll yours, %1$@.",
+    "comment": "Recap story (full screen, one idea per card, film style photo behind; progress line and close button on top). Card 1 'Your number': the sentence is drawn large, and the distance placeholder is set huge on its own line between the words before and after it (it may be at the start or the end). Keep it short: about 50 characters without the name. Warm and dry, never praise or judge the amount. Never say walked, steps or climbed (wheelchair users see it too). %1$@ is the person's first name, %2$@ the distance with unit, such as '5.2 km'. A line break after the name is welcome. Variant 5 of 8 for today; each should be worded differently."
+  },
+  "recap.opener.day.today.named.6": {
+    "en": "%1$@,\nyou covered %2$@ today.",
+    "comment": "Recap story (full screen, one idea per card, film style photo behind; progress line and close button on top). Card 1 'Your number': the sentence is drawn large, and the distance placeholder is set huge on its own line between the words before and after it (it may be at the start or the end). Keep it short: about 50 characters without the name. Warm and dry, never praise or judge the amount. Never say walked, steps or climbed (wheelchair users see it too). %1$@ is the person's first name, %2$@ the distance with unit, such as '5.2 km'. A line break after the name is welcome. Variant 6 of 8 for today; each should be worded differently."
+  },
+  "recap.opener.day.today.named.7": {
+    "en": "%1$@,\nyou put %2$@ behind you today.",
+    "comment": "Recap story (full screen, one idea per card, film style photo behind; progress line and close button on top). Card 1 'Your number': the sentence is drawn large, and the distance placeholder is set huge on its own line between the words before and after it (it may be at the start or the end). Keep it short: about 50 characters without the name. Warm and dry, never praise or judge the amount. Never say walked, steps or climbed (wheelchair users see it too). %1$@ is the person's first name, %2$@ the distance with unit, such as '5.2 km'. A line break after the name is welcome. Variant 7 of 8 for today; each should be worded differently."
+  },
+  "recap.opener.day.today.named.8": {
+    "en": "%2$@.\nThat's your day, %1$@.",
+    "comment": "Recap story (full screen, one idea per card, film style photo behind; progress line and close button on top). Card 1 'Your number': the sentence is drawn large, and the distance placeholder is set huge on its own line between the words before and after it (it may be at the start or the end). Keep it short: about 50 characters without the name. Warm and dry, never praise or judge the amount. Never say walked, steps or climbed (wheelchair users see it too). %1$@ is the person's first name, %2$@ the distance with unit, such as '5.2 km'. A line break after the name is welcome. Variant 8 of 8 for today; each should be worded differently."
+  },
+  "recap.opener.day.today.anon.1": {
+    "en": "You moved\n%@ today.",
+    "comment": "Recap story (full screen, one idea per card, film style photo behind; progress line and close button on top). Card 1 'Your number': the sentence is drawn large, and the distance placeholder is set huge on its own line between the words before and after it (it may be at the start or the end). Keep it short: about 50 characters without the name. Warm and dry, never praise or judge the amount. Never say walked, steps or climbed (wheelchair users see it too). %@ is the distance with unit, such as '5.2 km'. Used when no name is set; write a natural sentence without one. Variant 1 of 8 for today; each should be worded differently."
+  },
+  "recap.opener.day.today.anon.2": {
+    "en": "Your day came to\n%@.",
+    "comment": "Recap story (full screen, one idea per card, film style photo behind; progress line and close button on top). Card 1 'Your number': the sentence is drawn large, and the distance placeholder is set huge on its own line between the words before and after it (it may be at the start or the end). Keep it short: about 50 characters without the name. Warm and dry, never praise or judge the amount. Never say walked, steps or climbed (wheelchair users see it too). %@ is the distance with unit, such as '5.2 km'. Used when no name is set; write a natural sentence without one. Variant 2 of 8 for today; each should be worded differently."
+  },
+  "recap.opener.day.today.anon.3": {
+    "en": "Today added up to\n%@.",
+    "comment": "Recap story (full screen, one idea per card, film style photo behind; progress line and close button on top). Card 1 'Your number': the sentence is drawn large, and the distance placeholder is set huge on its own line between the words before and after it (it may be at the start or the end). Keep it short: about 50 characters without the name. Warm and dry, never praise or judge the amount. Never say walked, steps or climbed (wheelchair users see it too). %@ is the distance with unit, such as '5.2 km'. Used when no name is set; write a natural sentence without one. Variant 3 of 8 for today; each should be worded differently."
+  },
+  "recap.opener.day.today.anon.4": {
+    "en": "Today's total:\n%@.",
+    "comment": "Recap story (full screen, one idea per card, film style photo behind; progress line and close button on top). Card 1 'Your number': the sentence is drawn large, and the distance placeholder is set huge on its own line between the words before and after it (it may be at the start or the end). Keep it short: about 50 characters without the name. Warm and dry, never praise or judge the amount. Never say walked, steps or climbed (wheelchair users see it too). %@ is the distance with unit, such as '5.2 km'. Used when no name is set; write a natural sentence without one. Variant 4 of 8 for today; each should be worded differently."
+  },
+  "recap.opener.day.today.anon.5": {
+    "en": "%@ today.\nAll yours.",
+    "comment": "Recap story (full screen, one idea per card, film style photo behind; progress line and close button on top). Card 1 'Your number': the sentence is drawn large, and the distance placeholder is set huge on its own line between the words before and after it (it may be at the start or the end). Keep it short: about 50 characters without the name. Warm and dry, never praise or judge the amount. Never say walked, steps or climbed (wheelchair users see it too). %@ is the distance with unit, such as '5.2 km'. Used when no name is set; write a natural sentence without one. Variant 5 of 8 for today; each should be worded differently."
+  },
+  "recap.opener.day.today.anon.6": {
+    "en": "You covered\n%@ today.",
+    "comment": "Recap story (full screen, one idea per card, film style photo behind; progress line and close button on top). Card 1 'Your number': the sentence is drawn large, and the distance placeholder is set huge on its own line between the words before and after it (it may be at the start or the end). Keep it short: about 50 characters without the name. Warm and dry, never praise or judge the amount. Never say walked, steps or climbed (wheelchair users see it too). %@ is the distance with unit, such as '5.2 km'. Used when no name is set; write a natural sentence without one. Variant 6 of 8 for today; each should be worded differently."
+  },
+  "recap.opener.day.today.anon.7": {
+    "en": "You put\n%@ behind you today.",
+    "comment": "Recap story (full screen, one idea per card, film style photo behind; progress line and close button on top). Card 1 'Your number': the sentence is drawn large, and the distance placeholder is set huge on its own line between the words before and after it (it may be at the start or the end). Keep it short: about 50 characters without the name. Warm and dry, never praise or judge the amount. Never say walked, steps or climbed (wheelchair users see it too). %@ is the distance with unit, such as '5.2 km'. Used when no name is set; write a natural sentence without one. Variant 7 of 8 for today; each should be worded differently."
+  },
+  "recap.opener.day.today.anon.8": {
+    "en": "%@.\nThat's your day.",
+    "comment": "Recap story (full screen, one idea per card, film style photo behind; progress line and close button on top). Card 1 'Your number': the sentence is drawn large, and the distance placeholder is set huge on its own line between the words before and after it (it may be at the start or the end). Keep it short: about 50 characters without the name. Warm and dry, never praise or judge the amount. Never say walked, steps or climbed (wheelchair users see it too). %@ is the distance with unit, such as '5.2 km'. Used when no name is set; write a natural sentence without one. Variant 8 of 8 for today; each should be worded differently."
+  },
+  "recap.opener.day.sofar.named.1": {
+    "en": "%1$@,\nyou've moved %2$@ so far today.",
+    "comment": "Recap story (full screen, one idea per card, film style photo behind; progress line and close button on top). Card 1 'Your number': the sentence is drawn large, and the distance placeholder is set huge on its own line between the words before and after it (it may be at the start or the end). Keep it short: about 50 characters without the name. Warm and dry, never praise or judge the amount. Never say walked, steps or climbed (wheelchair users see it too). %1$@ is the person's first name, %2$@ the distance with unit, such as '5.2 km'. A line break after the name is welcome. Shown during the day, before the evening: the day is not over."
+  },
+  "recap.opener.day.sofar.anon.1": {
+    "en": "You've moved\n%@ so far today.",
+    "comment": "Recap story (full screen, one idea per card, film style photo behind; progress line and close button on top). Card 1 'Your number': the sentence is drawn large, and the distance placeholder is set huge on its own line between the words before and after it (it may be at the start or the end). Keep it short: about 50 characters without the name. Warm and dry, never praise or judge the amount. Never say walked, steps or climbed (wheelchair users see it too). %@ is the distance with unit, such as '5.2 km'. Used when no name is set; write a natural sentence without one. Shown during the day, before the evening: the day is not over."
+  },
+  "recap.opener.day.sofar.named.2": {
+    "en": "%1$@,\nso far today: %2$@.",
+    "comment": "Recap story (full screen, one idea per card, film style photo behind; progress line and close button on top). Card 1 'Your number': the sentence is drawn large, and the distance placeholder is set huge on its own line between the words before and after it (it may be at the start or the end). Keep it short: about 50 characters without the name. Warm and dry, never praise or judge the amount. Never say walked, steps or climbed (wheelchair users see it too). %1$@ is the person's first name, %2$@ the distance with unit, such as '5.2 km'. A line break after the name is welcome. Shown during the day, before the evening: the day is not over."
+  },
+  "recap.opener.day.sofar.anon.2": {
+    "en": "So far today:\n%@.",
+    "comment": "Recap story (full screen, one idea per card, film style photo behind; progress line and close button on top). Card 1 'Your number': the sentence is drawn large, and the distance placeholder is set huge on its own line between the words before and after it (it may be at the start or the end). Keep it short: about 50 characters without the name. Warm and dry, never praise or judge the amount. Never say walked, steps or climbed (wheelchair users see it too). %@ is the distance with unit, such as '5.2 km'. Used when no name is set; write a natural sentence without one. Shown during the day, before the evening: the day is not over."
+  },
+  "recap.opener.day.yesterday.named.1": {
+    "en": "%1$@,\nyou moved %2$@ yesterday.",
+    "comment": "Recap story (full screen, one idea per card, film style photo behind; progress line and close button on top). Card 1 'Your number': the sentence is drawn large, and the distance placeholder is set huge on its own line between the words before and after it (it may be at the start or the end). Keep it short: about 50 characters without the name. Warm and dry, never praise or judge the amount. Never say walked, steps or climbed (wheelchair users see it too). %1$@ is the person's first name, %2$@ the distance with unit, such as '5.2 km'. A line break after the name is welcome. The recap is about yesterday."
+  },
+  "recap.opener.day.yesterday.anon.1": {
+    "en": "You moved\n%@ yesterday.",
+    "comment": "Recap story (full screen, one idea per card, film style photo behind; progress line and close button on top). Card 1 'Your number': the sentence is drawn large, and the distance placeholder is set huge on its own line between the words before and after it (it may be at the start or the end). Keep it short: about 50 characters without the name. Warm and dry, never praise or judge the amount. Never say walked, steps or climbed (wheelchair users see it too). %@ is the distance with unit, such as '5.2 km'. Used when no name is set; write a natural sentence without one. The recap is about yesterday."
+  },
+  "recap.opener.day.yesterday.named.2": {
+    "en": "%1$@,\nyesterday came to %2$@.",
+    "comment": "Recap story (full screen, one idea per card, film style photo behind; progress line and close button on top). Card 1 'Your number': the sentence is drawn large, and the distance placeholder is set huge on its own line between the words before and after it (it may be at the start or the end). Keep it short: about 50 characters without the name. Warm and dry, never praise or judge the amount. Never say walked, steps or climbed (wheelchair users see it too). %1$@ is the person's first name, %2$@ the distance with unit, such as '5.2 km'. A line break after the name is welcome. The recap is about yesterday."
+  },
+  "recap.opener.day.yesterday.anon.2": {
+    "en": "Yesterday came to\n%@.",
+    "comment": "Recap story (full screen, one idea per card, film style photo behind; progress line and close button on top). Card 1 'Your number': the sentence is drawn large, and the distance placeholder is set huge on its own line between the words before and after it (it may be at the start or the end). Keep it short: about 50 characters without the name. Warm and dry, never praise or judge the amount. Never say walked, steps or climbed (wheelchair users see it too). %@ is the distance with unit, such as '5.2 km'. Used when no name is set; write a natural sentence without one. The recap is about yesterday."
+  },
+  "recap.opener.day.earlier.named.1": {
+    "en": "%1$@,\nyou moved %2$@ on %3$@.",
+    "comment": "Recap story (full screen, one idea per card, film style photo behind; progress line and close button on top). Card 1 'Your number': the sentence is drawn large, and the distance placeholder is set huge on its own line between the words before and after it (it may be at the start or the end). Keep it short: about 50 characters without the name. Warm and dry, never praise or judge the amount. Never say walked, steps or climbed (wheelchair users see it too). An older day. %1$@ is the first name, %2$@ the distance with unit, %3$@ the weekday such as 'Tuesday'."
+  },
+  "recap.opener.day.earlier.anon.1": {
+    "en": "You moved %1$@\non %2$@.",
+    "comment": "Recap story (full screen, one idea per card, film style photo behind; progress line and close button on top). Card 1 'Your number': the sentence is drawn large, and the distance placeholder is set huge on its own line between the words before and after it (it may be at the start or the end). Keep it short: about 50 characters without the name. Warm and dry, never praise or judge the amount. Never say walked, steps or climbed (wheelchair users see it too). An older day, no name set. %1$@ is the distance with unit, %2$@ the weekday such as 'Tuesday'."
+  },
+  "recap.opener.week.done.named.1": {
+    "en": "%1$@, your week was %2$@",
+    "comment": "Recap story (full screen, one idea per card, film style photo behind; progress line and close button on top). Card 1 'Your number': the sentence is drawn large, and the distance placeholder is set huge on its own line between the words before and after it (it may be at the start or the end). Keep it short: about 50 characters without the name. Warm and dry, never praise or judge the amount. Never say walked, steps or climbed (wheelchair users see it too). %1$@ is the person's first name, %2$@ the distance with unit, such as '5.2 km'. A line break after the name is welcome. This is the weekly recap. The week is over."
+  },
+  "recap.opener.week.done.anon.1": {
+    "en": "Your week was %@",
+    "comment": "Recap story (full screen, one idea per card, film style photo behind; progress line and close button on top). Card 1 'Your number': the sentence is drawn large, and the distance placeholder is set huge on its own line between the words before and after it (it may be at the start or the end). Keep it short: about 50 characters without the name. Warm and dry, never praise or judge the amount. Never say walked, steps or climbed (wheelchair users see it too). %@ is the distance with unit, such as '5.2 km'. Used when no name is set; write a natural sentence without one. This is the weekly recap. The week is over."
+  },
+  "recap.opener.week.done.named.2": {
+    "en": "%1$@,\nthat week came to %2$@.",
+    "comment": "Recap story (full screen, one idea per card, film style photo behind; progress line and close button on top). Card 1 'Your number': the sentence is drawn large, and the distance placeholder is set huge on its own line between the words before and after it (it may be at the start or the end). Keep it short: about 50 characters without the name. Warm and dry, never praise or judge the amount. Never say walked, steps or climbed (wheelchair users see it too). %1$@ is the person's first name, %2$@ the distance with unit, such as '5.2 km'. A line break after the name is welcome. This is the weekly recap. The week is over."
+  },
+  "recap.opener.week.done.anon.2": {
+    "en": "That week came to\n%@.",
+    "comment": "Recap story (full screen, one idea per card, film style photo behind; progress line and close button on top). Card 1 'Your number': the sentence is drawn large, and the distance placeholder is set huge on its own line between the words before and after it (it may be at the start or the end). Keep it short: about 50 characters without the name. Warm and dry, never praise or judge the amount. Never say walked, steps or climbed (wheelchair users see it too). %@ is the distance with unit, such as '5.2 km'. Used when no name is set; write a natural sentence without one. This is the weekly recap. The week is over."
+  },
+  "recap.opener.week.sofar.named.1": {
+    "en": "%1$@, your week so far: %2$@",
+    "comment": "Recap story (full screen, one idea per card, film style photo behind; progress line and close button on top). Card 1 'Your number': the sentence is drawn large, and the distance placeholder is set huge on its own line between the words before and after it (it may be at the start or the end). Keep it short: about 50 characters without the name. Warm and dry, never praise or judge the amount. Never say walked, steps or climbed (wheelchair users see it too). %1$@ is the person's first name, %2$@ the distance with unit, such as '5.2 km'. A line break after the name is welcome. This is the weekly recap. The week is still running."
+  },
+  "recap.opener.week.sofar.anon.1": {
+    "en": "Your week so far:\n%@",
+    "comment": "Recap story (full screen, one idea per card, film style photo behind; progress line and close button on top). Card 1 'Your number': the sentence is drawn large, and the distance placeholder is set huge on its own line between the words before and after it (it may be at the start or the end). Keep it short: about 50 characters without the name. Warm and dry, never praise or judge the amount. Never say walked, steps or climbed (wheelchair users see it too). %@ is the distance with unit, such as '5.2 km'. Used when no name is set; write a natural sentence without one. This is the weekly recap. The week is still running."
+  },
+  "recap.opener.month.done.named.1": {
+    "en": "%1$@, your month was %2$@",
+    "comment": "Recap story (full screen, one idea per card, film style photo behind; progress line and close button on top). Card 1 'Your number': the sentence is drawn large, and the distance placeholder is set huge on its own line between the words before and after it (it may be at the start or the end). Keep it short: about 50 characters without the name. Warm and dry, never praise or judge the amount. Never say walked, steps or climbed (wheelchair users see it too). %1$@ is the person's first name, %2$@ the distance with unit, such as '5.2 km'. A line break after the name is welcome. This is the monthly recap, and the month is over."
+  },
+  "recap.opener.month.done.anon.1": {
+    "en": "Your month was\n%@",
+    "comment": "Recap story (full screen, one idea per card, film style photo behind; progress line and close button on top). Card 1 'Your number': the sentence is drawn large, and the distance placeholder is set huge on its own line between the words before and after it (it may be at the start or the end). Keep it short: about 50 characters without the name. Warm and dry, never praise or judge the amount. Never say walked, steps or climbed (wheelchair users see it too). %@ is the distance with unit, such as '5.2 km'. Used when no name is set; write a natural sentence without one. This is the monthly recap, and the month is over."
+  },
+  "recap.opener.month.sofar.named.1": {
+    "en": "%1$@, your month so far: %2$@",
+    "comment": "Recap story (full screen, one idea per card, film style photo behind; progress line and close button on top). Card 1 'Your number': the sentence is drawn large, and the distance placeholder is set huge on its own line between the words before and after it (it may be at the start or the end). Keep it short: about 50 characters without the name. Warm and dry, never praise or judge the amount. Never say walked, steps or climbed (wheelchair users see it too). %1$@ is the person's first name, %2$@ the distance with unit, such as '5.2 km'. A line break after the name is welcome. This is the monthly recap, and the month is still running."
+  },
+  "recap.opener.month.sofar.anon.1": {
+    "en": "Your month so far:\n%@",
+    "comment": "Recap story (full screen, one idea per card, film style photo behind; progress line and close button on top). Card 1 'Your number': the sentence is drawn large, and the distance placeholder is set huge on its own line between the words before and after it (it may be at the start or the end). Keep it short: about 50 characters without the name. Warm and dry, never praise or judge the amount. Never say walked, steps or climbed (wheelchair users see it too). %@ is the distance with unit, such as '5.2 km'. Used when no name is set; write a natural sentence without one. This is the monthly recap, and the month is still running."
+  },
+  "recap.opener.week.first": {
+    "en": "Your first %2$@ days:\n%3$@ on foot.",
+    "comment": "Recap story (full screen, one idea per card, film style photo behind; progress line and close button on top). Card 1 'Your number': the sentence is drawn large, and the distance placeholder is set huge on its own line between the words before and after it (it may be at the start or the end). Keep it short: about 50 characters without the name. Warm and dry, never praise or judge the amount. Never say walked, steps or climbed (wheelchair users see it too). The person's very first weekly recap, with fewer than seven days of data. %1$lld is the number of days (not shown, only picks the form), %2$@ the same number as text, %3$@ the distance with unit (drawn huge).",
+    "plural": {
+      "arg": 1,
+      "selectorOnly": true,
+      "one": "Your first %2$@ day:\n%3$@ on foot.",
+      "other": "Your first %2$@ days:\n%3$@ on foot."
+    }
+  },
+  "recap.opener.week.first.wheels": {
+    "en": "Your first %2$@ days:\n%3$@.",
+    "comment": "Recap story (full screen, one idea per card, film style photo behind; progress line and close button on top). Card 1 'Your number': the sentence is drawn large, and the distance placeholder is set huge on its own line between the words before and after it (it may be at the start or the end). Keep it short: about 50 characters without the name. Warm and dry, never praise or judge the amount. Never say walked, steps or climbed (wheelchair users see it too). Wheelchair version of the first weekly recap: never say on foot. %1$lld is the number of days (only picks the form), %2$@ the same number as text, %3$@ the distance with unit (drawn huge).",
+    "plural": {
+      "arg": 1,
+      "selectorOnly": true,
+      "one": "Your first %2$@ day:\n%3$@.",
+      "other": "Your first %2$@ days:\n%3$@."
+    }
+  },
+  "recap.number.both": {
+    "en": "On foot. %2$@ steps and %3$@ flights of stairs.",
+    "comment": "Recap story (full screen, one idea per card, film style photo behind; progress line and close button on top). Card 1, small line under the huge distance. Plain facts, sentence case. Max 80 characters. %1$lld is the number of flights of stairs (not shown, only picks the form), %2$@ the step count such as '6,840', %3$@ the flight count such as '16'. 'On foot' means walked or run, not cycled. If the steps word would need its own plural form, write it as a label, such as 'Steps: %2$@'.",
+    "plural": {
+      "arg": 1,
+      "selectorOnly": true,
+      "one": "On foot. %2$@ steps and %3$@ flight of stairs.",
+      "other": "On foot. %2$@ steps and %3$@ flights of stairs."
+    }
+  },
+  "recap.number.steps": {
+    "en": "On foot. %2$@ steps.",
+    "comment": "Recap story (full screen, one idea per card, film style photo behind; progress line and close button on top). Card 1, small line under the huge distance. Plain facts, sentence case. Max 80 characters. %1$lld is the step count (only picks the form), %2$@ the same count as text.",
+    "plural": {
+      "arg": 1,
+      "selectorOnly": true,
+      "one": "On foot. %2$@ step.",
+      "other": "On foot. %2$@ steps."
+    }
+  },
+  "recap.number.flights": {
+    "en": "On foot. %2$@ flights of stairs.",
+    "comment": "Recap story (full screen, one idea per card, film style photo behind; progress line and close button on top). Card 1, small line under the huge distance. Plain facts, sentence case. Max 80 characters. %1$lld is the number of flights of stairs climbed (only picks the form), %2$@ the same number as text.",
+    "plural": {
+      "arg": 1,
+      "selectorOnly": true,
+      "one": "On foot. %2$@ flight of stairs.",
+      "other": "On foot. %2$@ flights of stairs."
+    }
+  },
+  "recap.number.foot": {
+    "en": "On foot.",
+    "comment": "Recap story (full screen, one idea per card, film style photo behind; progress line and close button on top). Card 1, small line under the huge distance. Plain facts, sentence case. Max 80 characters. Walked or run, not cycled. No placeholders."
+  },
+  "recap.number.pushes": {
+    "en": "%2$@ pushes.",
+    "comment": "Recap story (full screen, one idea per card, film style photo behind; progress line and close button on top). Card 1, small line under the huge distance. Plain facts, sentence case. Max 80 characters. Wheelchair user: pushes of the wheels. %1$lld only picks the form, %2$@ is the count as text.",
+    "plural": {
+      "arg": 1,
+      "selectorOnly": true,
+      "one": "%2$@ push.",
+      "other": "%2$@ pushes."
+    }
+  },
+  "recap.number.wheels": {
+    "en": "Wheelchair distance.",
+    "comment": "Recap story (full screen, one idea per card, film style photo behind; progress line and close button on top). Card 1, small line under the huge distance. Plain facts, sentence case. Max 80 characters. Wheelchair user with no push count. No placeholders."
+  },
+  "recap.number.week.both": {
+    "en": "On foot. %2$@ steps and %3$@ flights, in seven days.",
+    "comment": "Recap story (full screen, one idea per card, film style photo behind; progress line and close button on top). Card 1, small line under the huge distance. Plain facts, sentence case. Max 80 characters. Finished week. %1$lld is the number of flights of stairs (only picks the form), %2$@ the step count as text, %3$@ the flight count as text.",
+    "plural": {
+      "arg": 1,
+      "selectorOnly": true,
+      "one": "On foot. %2$@ steps and %3$@ flight, in seven days.",
+      "other": "On foot. %2$@ steps and %3$@ flights, in seven days."
+    }
+  },
+  "recap.number.week.steps": {
+    "en": "On foot. %2$@ steps, in seven days.",
+    "comment": "Recap story (full screen, one idea per card, film style photo behind; progress line and close button on top). Card 1, small line under the huge distance. Plain facts, sentence case. Max 80 characters. Finished week. %1$lld only picks the form, %2$@ is the step count as text.",
+    "plural": {
+      "arg": 1,
+      "selectorOnly": true,
+      "one": "On foot. %2$@ step, in seven days.",
+      "other": "On foot. %2$@ steps, in seven days."
+    }
+  },
+  "recap.number.week.pushes": {
+    "en": "%2$@ pushes, in seven days.",
+    "comment": "Recap story (full screen, one idea per card, film style photo behind; progress line and close button on top). Card 1, small line under the huge distance. Plain facts, sentence case. Max 80 characters. Finished week, wheelchair user. %1$lld only picks the form, %2$@ is the push count as text.",
+    "plural": {
+      "arg": 1,
+      "selectorOnly": true,
+      "one": "%2$@ push, in seven days.",
+      "other": "%2$@ pushes, in seven days."
+    }
+  },
+  "recap.laps.almost": {
+    "en": "%2$@ full laps, and well into the next one.",
+    "comment": "Recap story (full screen, one idea per card, film style photo behind; progress line and close button on top). Card 2, small line under 'You almost circled ... N times', while lime rings are traced around the building. %1$lld is the number of complete laps (only picks the form), %2$@ that number as a word or digits, such as 'nine'. The next lap is at least half done. Max 60 characters.",
+    "plural": {
+      "arg": 1,
+      "selectorOnly": true,
+      "one": "%2$@ full lap, and well into the next one.",
+      "other": "%2$@ full laps, and well into the next one."
+    }
+  },
+  "recap.towards.percent": {
+    "en": "%@ of the way there.",
+    "comment": "Recap story (full screen, one idea per card, film style photo behind; progress line and close button on top). Small line under an 'almost' headline, such as a marathon, with a line along a route stopping short. %@ is a percentage such as '91%'. Cheerful, never a failure. Max 40 characters."
+  },
+  "recap.towards.start": {
+    "en": "start",
+    "comment": "Tiny label at the start of the line along a route on a recap card (the other end shows the distance). Lower case. Max 10 characters."
+  },
+  "recap.as_of": {
+    "en": "Figures as of %@.",
+    "comment": "Recap story (full screen, one idea per card, film style photo behind; progress line and close button on top). Tiny line under the detail when a published figure can change. %@ is a month and year, or a year. Max 40 characters."
+  },
+  "recap.mark.jets": {
+    "en": "passenger jets",
+    "comment": "Tiny label beside a tick on the tall vertical line of a recap card: the height where passenger jets fly. Lower case, a noun. Max 24 characters."
+  },
+  "recap.mark.balloons": {
+    "en": "weather balloons",
+    "comment": "Tiny label beside a tick on the tall vertical line of a recap card: the height where weather balloons burst. Lower case, a noun. Max 24 characters."
+  },
+  "recap.mark.space": {
+    "en": "space",
+    "comment": "Tiny label beside a tick on the tall vertical line of a recap card: where space begins, 100 km up. Lower case, a noun. Max 24 characters."
+  },
+  "recap.mark.whale": {
+    "en": "deepest whale dive",
+    "comment": "Tiny label beside a tick on the tall vertical line of a recap card: the depth of the deepest recorded whale dive. Lower case, a noun. Max 24 characters."
+  },
+  "recap.mark.ocean": {
+    "en": "average ocean depth",
+    "comment": "Tiny label beside a tick on the tall vertical line of a recap card: the average depth of the sea. Lower case, a noun. Max 24 characters."
+  },
+  "recap.climb.about_height": {
+    "en": "about %@",
+    "comment": "Label at the top of the lime line that rises beside a tower or building on a recap card: the height the person climbed on stairs. Always say 'about'. %@ is a height with unit such as '48 m'. Max 16 characters."
+  },
+  "recap.hour.headline": {
+    "en": "You came alive at %@.",
+    "comment": "Recap story (full screen, one idea per card, film style photo behind; progress line and close button on top). Big headline of the 'busiest hour' card: a quarter or more of the day happened in this hour. %@ is a clock hour in the system format, such as '6 PM'. Warm. Max 40 characters."
+  },
+  "recap.hour.lime": {
+    "en": "at %@",
+    "comment": "The part of recap.hour.headline drawn in the accent colour. It must appear exactly like this inside that sentence. %@ is the hour."
+  },
+  "recap.hour.detail": {
+    "en": "%@ in one hour.",
+    "comment": "Recap story (full screen, one idea per card, film style photo behind; progress line and close button on top). Small line on the 'busiest hour' card. %@ is a distance with unit such as '2 km'. Max 60 characters."
+  },
+  "recap.hour.almost": {
+    "en": "%2$@ in one hour. On its own, almost %3$@ laps.",
+    "comment": "Recap story (full screen, one idea per card, film style photo behind; progress line and close button on top). Small line on the 'busiest hour' card. That hour alone nearly went this many times round the landmark of the previous card. %1$lld is the lap count (only picks the form), %2$@ the distance with unit, %3$@ the lap count as a word or digits, such as 'four'. Max 80 characters.",
+    "plural": {
+      "arg": 1,
+      "selectorOnly": true,
+      "one": "%2$@ in one hour. On its own, almost %3$@ lap.",
+      "other": "%2$@ in one hour. On its own, almost %3$@ laps."
+    }
+  },
+  "recap.hour.times": {
+    "en": "%2$@ in one hour. On its own, %3$@ laps.",
+    "comment": "Recap story (full screen, one idea per card, film style photo behind; progress line and close button on top). Small line on the 'busiest hour' card. That hour alone went this many times round the landmark of the previous card. %1$lld only picks the form, %2$@ the distance with unit, %3$@ the lap count as a word or digits. Max 80 characters.",
+    "plural": {
+      "arg": 1,
+      "selectorOnly": true,
+      "one": "%2$@ in one hour. On its own, %3$@ lap.",
+      "other": "%2$@ in one hour. On its own, %3$@ laps."
+    }
+  },
+  "recap.hour.more": {
+    "en": "%2$@ in one hour. On its own, more than %3$@ laps.",
+    "comment": "Recap story (full screen, one idea per card, film style photo behind; progress line and close button on top). Small line on the 'busiest hour' card. That hour alone went more than this many times round the landmark. %1$lld only picks the form, %2$@ the distance with unit, %3$@ the lap count as a word or digits. Max 80 characters.",
+    "plural": {
+      "arg": 1,
+      "selectorOnly": true,
+      "one": "%2$@ in one hour. On its own, more than %3$@ lap.",
+      "other": "%2$@ in one hour. On its own, more than %3$@ laps."
+    }
+  },
+  "recap.climb.detail": {
+    "en": "%2$@ flights of stairs, about %3$@.",
+    "comment": "Recap story (full screen, one idea per card, film style photo behind; progress line and close button on top). Card about stairs climbed, with a lime line rising beside a building. Small line. %1$lld is the flight count (only picks the form), %2$@ the same count as text, %3$@ the height with unit, such as '48 m'. Max 60 characters.",
+    "plural": {
+      "arg": 1,
+      "selectorOnly": true,
+      "one": "%2$@ flight of stairs, about %3$@.",
+      "other": "%2$@ flights of stairs, about %3$@."
+    }
+  },
+  "recap.climb.topped.golden_gate_tower_height": {
+    "en": "You topped the Golden Gate.",
+    "comment": "Recap story (full screen, one idea per card, film style photo behind; progress line and close button on top). Card about stairs climbed, with a lime line rising beside a building. Big headline: the person climbed higher than the towers of the Golden Gate Bridge in San Francisco. Write it the way a local friend would. Max 40 characters."
+  },
+  "recap.climb.topped.golden_gate_tower_height.lime": {
+    "en": "topped the Golden Gate.",
+    "comment": "The part of recap.climb.topped.golden_gate_tower_height drawn in the accent colour; it must appear exactly inside that sentence."
+  },
+  "recap.climb.topped.golden_gate_tower_height.detail": {
+    "en": "%2$@ flights, about %3$@. Its towers stand %4$@.",
+    "comment": "Recap story (full screen, one idea per card, film style photo behind; progress line and close button on top). Card about stairs climbed, with a lime line rising beside a building. Small line under 'You topped the Golden Gate'. %1$lld only picks the form, %2$@ the flight count as text, %3$@ the person's height with unit, %4$@ the towers' height with unit. Max 80 characters.",
+    "plural": {
+      "arg": 1,
+      "selectorOnly": true,
+      "one": "%2$@ flight, about %3$@. Its towers stand %4$@.",
+      "other": "%2$@ flights, about %3$@. Its towers stand %4$@."
+    }
+  },
+  "recap.climb.topped.tokyo_tower_height": {
+    "en": "You topped Tokyo Tower.",
+    "comment": "Recap story (full screen, one idea per card, film style photo behind; progress line and close button on top). Card about stairs climbed, with a lime line rising beside a building. Big headline: the person climbed higher than Tokyo Tower. Max 40 characters."
+  },
+  "recap.climb.topped.tokyo_tower_height.lime": {
+    "en": "topped Tokyo Tower.",
+    "comment": "The part of recap.climb.topped.tokyo_tower_height drawn in the accent colour; it must appear exactly inside that sentence."
+  },
+  "recap.climb.topped.tokyo_tower_height.detail": {
+    "en": "%2$@ flights, about %3$@. The tower stands %4$@.",
+    "comment": "Recap story (full screen, one idea per card, film style photo behind; progress line and close button on top). Card about stairs climbed, with a lime line rising beside a building. Small line under 'You topped Tokyo Tower'. %1$lld only picks the form, %2$@ the flight count as text, %3$@ the person's height with unit, %4$@ the tower's height with unit. Max 80 characters.",
+    "plural": {
+      "arg": 1,
+      "selectorOnly": true,
+      "one": "%2$@ flight, about %3$@. The tower stands %4$@.",
+      "other": "%2$@ flights, about %3$@. The tower stands %4$@."
+    }
+  },
+  "recap.twist.colosseum.about": {
+    "en": "You also climbed about its full height.",
+    "comment": "Recap story (full screen, one idea per card, film style photo behind; progress line and close button on top). Card about stairs climbed, with a lime line rising beside a building. Big headline on the card right after the Colosseum laps card; 'its' is the Colosseum, shown again from below. The height is about the same. Max 45 characters."
+  },
+  "recap.twist.colosseum.about.lime": {
+    "en": "about its full height.",
+    "comment": "The part of recap.twist.colosseum.about drawn in the accent colour; it must appear exactly inside that sentence."
+  },
+  "recap.twist.colosseum.full": {
+    "en": "You also climbed its full height.",
+    "comment": "Recap story (full screen, one idea per card, film style photo behind; progress line and close button on top). Card about stairs climbed, with a lime line rising beside a building. Big headline on the card right after the Colosseum laps card; 'its' is the Colosseum. The person climbed at least its height. Max 45 characters."
+  },
+  "recap.twist.colosseum.full.lime": {
+    "en": "its full height.",
+    "comment": "The part of recap.twist.colosseum.full drawn in the accent colour; it must appear exactly inside that sentence."
+  },
+  "recap.best.one": {
+    "en": "%@ did the heavy lifting.",
+    "comment": "Recap story (full screen, one idea per card, film style photo behind; progress line and close button on top). Weekly recap card with seven bars, one per day, the longest one lime. Big headline naming the day with the most distance. %@ is a weekday such as 'Saturday'; it is drawn in the accent colour. Light-hearted: that day did most of the work. Max 45 characters."
+  },
+  "recap.best.two": {
+    "en": "%1$@ and %2$@ did the heavy lifting.",
+    "comment": "Recap story (full screen, one idea per card, film style photo behind; progress line and close button on top). Weekly recap card with seven bars, one per day, the longest one lime. Big headline when two days are almost equal. %1$@ and %2$@ are weekdays; the words from the first to the second day are drawn in the accent colour. Max 55 characters."
+  },
+  "recap.best.detail": {
+    "en": "%1$@. %2$@ of your week in one day.",
+    "comment": "Recap story (full screen, one idea per card, film style photo behind; progress line and close button on top). Weekly recap card with seven bars, one per day, the longest one lime. Small line. %1$@ is that day's distance with unit, %2$@ a percentage such as '25%'. Max 60 characters."
+  },
+  "recap.best.detail.two": {
+    "en": "About %@ each.",
+    "comment": "Recap story (full screen, one idea per card, film style photo behind; progress line and close button on top). Weekly recap card with seven bars, one per day, the longest one lime. Small line under two day names. %@ is a distance with unit. Max 40 characters."
+  },
+  "recap.type.lastLight.headline": {
+    "en": "You're a last-light mover.",
+    "comment": "Recap story (full screen, one idea per card, film style photo behind; progress line and close button on top). 'Your type' card: it says only when the person moves, never how well, and never guesses why. Big headline, a friendly nickname for an evening person: half or more after 5 pm. Max 40 characters."
+  },
+  "recap.type.lastLight.lime": {
+    "en": "last-light mover.",
+    "comment": "The part of recap.type.lastLight.headline drawn in the accent colour; it must appear exactly inside that sentence."
+  },
+  "recap.type.lastLight.detail": {
+    "en": "%@ of your distance came after 5 pm. The day was winding down. You weren't.",
+    "comment": "Recap story (full screen, one idea per card, film style photo behind; progress line and close button on top). 'Your type' card: it says only when the person moves, never how well, and never guesses why. Small line. %@ is a percentage such as '61%'. Write clock times the local way. Max 90 characters."
+  },
+  "recap.type.firstLight.headline": {
+    "en": "You're a first-light mover.",
+    "comment": "Recap story (full screen, one idea per card, film style photo behind; progress line and close button on top). 'Your type' card: it says only when the person moves, never how well, and never guesses why. Big headline, a friendly nickname for an morning person: half or more before 10 am. Max 40 characters."
+  },
+  "recap.type.firstLight.lime": {
+    "en": "first-light mover.",
+    "comment": "The part of recap.type.firstLight.headline drawn in the accent colour; it must appear exactly inside that sentence."
+  },
+  "recap.type.firstLight.detail": {
+    "en": "%@ of your distance came before 10 am. The day was barely up. You were.",
+    "comment": "Recap story (full screen, one idea per card, film style photo behind; progress line and close button on top). 'Your type' card: it says only when the person moves, never how well, and never guesses why. Small line. %@ is a percentage such as '61%'. Write clock times the local way. Max 90 characters."
+  },
+  "recap.type.lunchBreak.headline": {
+    "en": "You're a lunch-break mover.",
+    "comment": "Recap story (full screen, one idea per card, film style photo behind; progress line and close button on top). 'Your type' card: it says only when the person moves, never how well, and never guesses why. Big headline, a friendly nickname for an a good share around lunch time. Max 40 characters."
+  },
+  "recap.type.lunchBreak.lime": {
+    "en": "lunch-break mover.",
+    "comment": "The part of recap.type.lunchBreak.headline drawn in the accent colour; it must appear exactly inside that sentence."
+  },
+  "recap.type.lunchBreak.detail": {
+    "en": "%@ of your distance came between 11 am and 2 pm.",
+    "comment": "Recap story (full screen, one idea per card, film style photo behind; progress line and close button on top). 'Your type' card: it says only when the person moves, never how well, and never guesses why. Small line. %@ is a percentage such as '61%'. Write clock times the local way. Max 90 characters."
+  },
+  "recap.type.weekend.headline": {
+    "en": "You're a weekend mover.",
+    "comment": "Recap story (full screen, one idea per card, film style photo behind; progress line and close button on top). 'Your type' card: it says only when the person moves, never how well, and never guesses why. Big headline, a friendly nickname for an half or more on the weekend. Max 40 characters."
+  },
+  "recap.type.weekend.lime": {
+    "en": "weekend mover.",
+    "comment": "The part of recap.type.weekend.headline drawn in the accent colour; it must appear exactly inside that sentence."
+  },
+  "recap.type.weekend.detail": {
+    "en": "%@ of your distance came on the weekend.",
+    "comment": "Recap story (full screen, one idea per card, film style photo behind; progress line and close button on top). 'Your type' card: it says only when the person moves, never how well, and never guesses why. Small line. %@ is a percentage such as '61%'. Write clock times the local way. Max 90 characters."
+  },
+  "recap.odd.elephant": {
+    "en": "You outwalked an elephant.",
+    "comment": "Recap story (full screen, one idea per card, film style photo behind; progress line and close button on top). Weekly card with a photo of an elephant: the person went further than a zoo elephant does in a day or week. Playful. Max 40 characters."
+  },
+  "recap.odd.elephant.lime": {
+    "en": "outwalked an elephant.",
+    "comment": "The part of recap.odd.elephant drawn in the accent colour; it must appear exactly inside that sentence."
+  },
+  "recap.odd.elephant.wheels": {
+    "en": "You out-travelled an elephant.",
+    "comment": "Recap story (full screen, one idea per card, film style photo behind; progress line and close button on top). Wheelchair version of recap.odd.elephant: never say walked. Max 40 characters."
+  },
+  "recap.odd.elephant.wheels.lime": {
+    "en": "out-travelled an elephant.",
+    "comment": "The part of recap.odd.elephant.wheels drawn in the accent colour; it must appear exactly inside that sentence."
+  },
+  "recap.odd.elephant.day": {
+    "en": "By %1$@. A zoo elephant averages %2$@ a day.",
+    "comment": "Recap story (full screen, one idea per card, film style photo behind; progress line and close button on top). Small line under the elephant headline. %1$@ is how much further the person went, %2$@ the zoo elephant's average distance per day, both with units. Max 80 characters."
+  },
+  "recap.odd.elephant.week": {
+    "en": "By %1$@. A zoo elephant averages %2$@ a week.",
+    "comment": "Recap story (full screen, one idea per card, film style photo behind; progress line and close button on top). Small line under the elephant headline. %1$@ is how much further the person went, %2$@ the zoo elephant's average distance per week, both with units. Max 80 characters."
+  },
+  "recap.activity.ride": {
+    "en": "You rode %@.",
+    "comment": "Recap story (full screen, one idea per card, film style photo behind; progress line and close button on top). Small line on the extra card comparing a bicycle ride. %@ is the distance ridden with unit. Max 40 characters."
+  },
+  "recap.activity.swim": {
+    "en": "You swam %@.",
+    "comment": "Recap story (full screen, one idea per card, film style photo behind; progress line and close button on top). Small line on the extra card comparing a swim. %@ is the distance swum with unit. Max 40 characters."
+  },
+  "recap.share.moved": {
+    "en": "I moved %@.",
+    "comment": "Recap story (full screen, one idea per card, film style photo behind; progress line and close button on top). Last card, the picture the person may share, so it is in the first person and must make sense to someone who has never heard of the app. Big headline when there is no comparison. %@ is a distance with unit. Max 40 characters."
+  },
+  "recap.share.foot.today": {
+    "en": "%@ on foot today",
+    "comment": "Recap story (full screen, one idea per card, film style photo behind; progress line and close button on top). Last card, the picture the person may share, so it is in the first person and must make sense to someone who has never heard of the app. Small line under the headline. %@ is a distance with unit. Max 40 characters."
+  },
+  "recap.share.foot.yesterday": {
+    "en": "%@ on foot yesterday",
+    "comment": "Recap story (full screen, one idea per card, film style photo behind; progress line and close button on top). Last card, the picture the person may share, so it is in the first person and must make sense to someone who has never heard of the app. Small line under the headline. %@ is a distance with unit. Max 40 characters."
+  },
+  "recap.share.foot.day": {
+    "en": "%1$@ on foot on %2$@",
+    "comment": "Recap story (full screen, one idea per card, film style photo behind; progress line and close button on top). Last card, the picture the person may share, so it is in the first person and must make sense to someone who has never heard of the app. Small line. %1$@ is a distance with unit, %2$@ a weekday. Max 40 characters."
+  },
+  "recap.share.foot.month": {
+    "en": "%@ on foot this month",
+    "comment": "Recap story (full screen, one idea per card, film style photo behind; progress line and close button on top). Last card, the picture the person may share, so it is in the first person and must make sense to someone who has never heard of the app. Small line of the monthly recap while the month runs. %@ is a distance with unit. Max 40 characters."
+  },
+  "recap.share.foot.past": {
+    "en": "%@ on foot",
+    "comment": "Recap story (full screen, one idea per card, film style photo behind; progress line and close button on top). Last card, the picture the person may share, so it is in the first person and must make sense to someone who has never heard of the app. Small line of a finished monthly recap. %@ is a distance with unit. Max 30 characters."
+  },
+  "recap.share.wheels.today": {
+    "en": "%@ today",
+    "comment": "Recap story (full screen, one idea per card, film style photo behind; progress line and close button on top). Last card, the picture the person may share, so it is in the first person and must make sense to someone who has never heard of the app. Wheelchair version of the small line: never say on foot. %@ is a distance with unit. Max 30 characters."
+  },
+  "recap.share.wheels.yesterday": {
+    "en": "%@ yesterday",
+    "comment": "Recap story (full screen, one idea per card, film style photo behind; progress line and close button on top). Last card, the picture the person may share, so it is in the first person and must make sense to someone who has never heard of the app. Wheelchair version. %@ is a distance with unit. Max 30 characters."
+  },
+  "recap.share.wheels.day": {
+    "en": "%1$@ on %2$@",
+    "comment": "Recap story (full screen, one idea per card, film style photo behind; progress line and close button on top). Last card, the picture the person may share, so it is in the first person and must make sense to someone who has never heard of the app. Wheelchair version. %1$@ is a distance with unit, %2$@ a weekday. Max 30 characters."
+  },
+  "recap.share.wheels.month": {
+    "en": "%@ this month",
+    "comment": "Recap story (full screen, one idea per card, film style photo behind; progress line and close button on top). Last card, the picture the person may share, so it is in the first person and must make sense to someone who has never heard of the app. Wheelchair version, month still running. %@ is a distance with unit. Max 30 characters."
+  },
+  "recap.share.wheels.past": {
+    "en": "%@ by wheelchair",
+    "comment": "Recap story (full screen, one idea per card, film style photo behind; progress line and close button on top). Last card, the picture the person may share, so it is in the first person and must make sense to someone who has never heard of the app. Wheelchair version, finished month. %@ is a distance with unit. Max 30 characters."
+  },
+  "recap.share.total.foot": {
+    "en": "on foot",
+    "comment": "Recap story (full screen, one idea per card, film style photo behind; progress line and close button on top). Last card, the picture the person may share, so it is in the first person and must make sense to someone who has never heard of the app. Label under one of three small numbers on the weekly card. Lower case. Max 12 characters. Under the week's distance walked or run."
+  },
+  "recap.share.total.distance": {
+    "en": "distance",
+    "comment": "Recap story (full screen, one idea per card, film style photo behind; progress line and close button on top). Last card, the picture the person may share, so it is in the first person and must make sense to someone who has never heard of the app. Label under one of three small numbers on the weekly card. Lower case. Max 12 characters. Under the week's wheelchair distance."
+  },
+  "recap.share.total.flights": {
+    "en": "flights",
+    "comment": "Recap story (full screen, one idea per card, film style photo behind; progress line and close button on top). Last card, the picture the person may share, so it is in the first person and must make sense to someone who has never heard of the app. Label under one of three small numbers on the weekly card. Lower case. Max 12 characters. Under the number of flights of stairs. %1$lld is not shown; it only picks the form.",
+    "plural": {
+      "arg": 1,
+      "selectorOnly": true,
+      "one": "flight",
+      "other": "flights"
+    }
+  },
+  "recap.share.total.pushes": {
+    "en": "pushes",
+    "comment": "Recap story (full screen, one idea per card, film style photo behind; progress line and close button on top). Last card, the picture the person may share, so it is in the first person and must make sense to someone who has never heard of the app. Label under one of three small numbers on the weekly card. Lower case. Max 12 characters. Under the number of wheelchair pushes. %1$lld is not shown; it only picks the form.",
+    "plural": {
+      "arg": 1,
+      "selectorOnly": true,
+      "one": "push",
+      "other": "pushes"
+    }
+  },
+  "recap.share.total.bestday": {
+    "en": "best day",
+    "comment": "Recap story (full screen, one idea per card, film style photo behind; progress line and close button on top). Last card, the picture the person may share, so it is in the first person and must make sense to someone who has never heard of the app. Label under one of three small numbers on the weekly card. Lower case. Max 12 characters. Under the short name of the weekday with the most distance, such as 'Sat'."
+  },
+  "recap.share.mark.hide": {
+    "en": "Hide the Factum mark",
+    "comment": "VoiceOver hint on the small Factum logo of the last recap card: tapping removes the logo from the shared picture. Max 40 characters."
+  },
+  "recap.share.mark.show": {
+    "en": "Show the Factum mark",
+    "comment": "VoiceOver hint and name of the faint Factum logo on the last recap card after it was hidden: tapping puts it back. Max 40 characters."
+  },
+  "recap.name.title": {
+    "en": "What should we call you?",
+    "comment": "Asked once, on a calm screen before the first recap. Big headline above a text field. Friendly. Max 40 characters."
+  },
+  "recap.name.field": {
+    "en": "First name",
+    "comment": "Asked once, on a calm screen before the first recap. Placeholder inside the text field. Max 20 characters."
+  },
+  "recap.name.detail": {
+    "en": "First name only. It stays on your own devices.",
+    "comment": "Asked once, on a calm screen before the first recap. Small privacy line under the headline. Max 70 characters."
+  },
+  "recap.name.continue": {
+    "en": "Continue",
+    "comment": "Asked once, on a calm screen before the first recap. Main button that saves the name. Max 20 characters."
+  },
+  "recap.name.skip": {
+    "en": "Skip",
+    "comment": "Asked once, on a calm screen before the first recap. Second button: show the recap without a name. Max 20 characters."
+  },
+  "recap.confirm.title": {
+    "en": "That's a big one. Is %@ right?",
+    "comment": "Shown over card 1 when Health reports an unusually huge distance (over 150 km in a day). %@ is the distance with unit. Friendly, no doubt about the person. Max 60 characters."
+  },
+  "recap.confirm.yes": {
+    "en": "Yes, that's right",
+    "comment": "Main button under recap.confirm.title: continue with the comparison. Max 30 characters."
+  },
+  "recap.confirm.no": {
+    "en": "Not right",
+    "comment": "Second button under recap.confirm.title: close the recap without a comparison. Max 30 characters."
+  },
+  "recap.updated": {
+    "en": "Updated",
+    "comment": "Small button at the top of a saved recap when more data arrived later (for example from the watch): tap to see the recalculated version. Max 20 characters."
+  },
+  "recap.lime.colosseum_lap": {
+    "en": "Colosseum",
+    "comment": "Not shown by itself. The name of this place or thing exactly as it appears inside the sentences cmp.colosseum_lap.* in your language. The app colours those sentences from these words to the end. If your sentences use different forms of the name, give the part that they share. Max 30 characters."
+  },
+  "recap.lime.colosseum_height": {
+    "en": "Colosseum",
+    "comment": "Not shown by itself. The name of this place or thing exactly as it appears inside the sentences cmp.colosseum_height.* in your language. The app colours those sentences from these words to the end. If your sentences use different forms of the name, give the part that they share. Max 30 characters."
+  },
+  "recap.lime.golden_gate_length": {
+    "en": "Golden Gate Bridge",
+    "comment": "Not shown by itself. The name of this place or thing exactly as it appears inside the sentences cmp.golden_gate_length.* in your language. The app colours those sentences from these words to the end. If your sentences use different forms of the name, give the part that they share. Max 30 characters."
+  },
+  "recap.lime.golden_gate_tower_height": {
+    "en": "Golden Gate Bridge",
+    "comment": "Not shown by itself. The name of this place or thing exactly as it appears inside the sentences cmp.golden_gate_tower_height.* in your language. The app colours those sentences from these words to the end. If your sentences use different forms of the name, give the part that they share. Max 30 characters."
+  },
+  "recap.lime.tokyo_tower_height": {
+    "en": "Tokyo Tower",
+    "comment": "Not shown by itself. The name of this place or thing exactly as it appears inside the sentences cmp.tokyo_tower_height.* in your language. The app colours those sentences from these words to the end. If your sentences use different forms of the name, give the part that they share. Max 30 characters."
+  },
+  "recap.lime.marathon": {
+    "en": "marathon",
+    "comment": "Not shown by itself. The name of this place or thing exactly as it appears inside the sentences cmp.marathon.* in your language. The app colours those sentences from these words to the end. If your sentences use different forms of the name, give the part that they share. Max 30 characters."
+  },
+  "recap.lime.zoo_elephant_day": {
+    "en": "zoo elephant",
+    "comment": "Not shown by itself. The name of this place or thing exactly as it appears inside the sentences cmp.zoo_elephant_day.* in your language. The app colours those sentences from these words to the end. If your sentences use different forms of the name, give the part that they share. Max 30 characters."
+  },
+  "recap.lime.zoo_elephant_week": {
+    "en": "zoo elephant",
+    "comment": "Not shown by itself. The name of this place or thing exactly as it appears inside the sentences cmp.zoo_elephant_week.* in your language. The app colours those sentences from these words to the end. If your sentences use different forms of the name, give the part that they share. Max 30 characters."
+  },
+  "recap.lime.jp_yamanote_loop": {
+    "en": "Yamanote Line",
+    "comment": "Not shown by itself. The name of this place or thing exactly as it appears inside the sentences cmp.jp_yamanote_loop.* in your language. The app colours those sentences from these words to the end. If your sentences use different forms of the name, give the part that they share. Max 30 characters."
+  },
+  "recap.lime.han_river_swim": {
+    "en": "Han River",
+    "comment": "Not shown by itself. The name of this place or thing exactly as it appears inside the sentences cmp.han_river_swim.* in your language. The app colours those sentences from these words to the end. If your sentences use different forms of the name, give the part that they share. Max 30 characters."
+  },
+  "recap.lime.garden_snail_day": {
+    "en": "big days out",
+    "comment": "Not shown by itself. The name of this place or thing exactly as it appears inside the sentences cmp.garden_snail_day.* in your language. The app colours those sentences from these words to the end. If your sentences use different forms of the name, give the part that they share. Max 30 characters."
+  },
+  "recap.lime.space_karman_line": {
+    "en": "in space",
+    "comment": "Not shown by itself. The name of this place or thing exactly as it appears inside the sentences cmp.space_karman_line.* in your language. The app colours those sentences from these words to the end. If your sentences use different forms of the name, give the part that they share. Max 30 characters."
+  },
+  "recap.lime.jet_cruise_altitude": {
+    "en": "passenger jets",
+    "comment": "Not shown by itself. The name of this place or thing exactly as it appears inside the sentences cmp.jet_cruise_altitude.* in your language. The app colours those sentences from these words to the end. If your sentences use different forms of the name, give the part that they share. Max 30 characters."
+  },
+  "recap.lime.deepest_whale_dive": {
+    "en": "as deep as any whale",
+    "comment": "Not shown by itself. The name of this place or thing exactly as it appears inside the sentences cmp.deepest_whale_dive.* in your language. The app colours those sentences from these words to the end. If your sentences use different forms of the name, give the part that they share. Max 30 characters."
+  },
+  "recap.lime.average_ocean_depth": {
+    "en": "average depth",
+    "comment": "Not shown by itself. The name of this place or thing exactly as it appears inside the sentences cmp.average_ocean_depth.* in your language. The app colours those sentences from these words to the end. If your sentences use different forms of the name, give the part that they share. Max 30 characters."
+  },
+  "recap.lime.challenger_deep": {
+    "en": "deepest point",
+    "comment": "Not shown by itself. The name of this place or thing exactly as it appears inside the sentences cmp.challenger_deep.* in your language. The app colours those sentences from these words to the end. If your sentences use different forms of the name, give the part that they share. Max 30 characters."
+  }
+}

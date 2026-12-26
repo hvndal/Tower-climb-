@@ -97,7 +97,10 @@ targets:
     platform: iOS
     sources:
       - Widgets
-      - Shared/Code
+      # App/ holds the app model, which needs modules the extensions do not link.
+      - path: Shared/Code
+        excludes:
+          - "App/**"
       - Shared/Intents
       - Shared/Resources
       - Shared/Photos
@@ -188,7 +191,10 @@ targets:
     platform: watchOS
     sources:
       - WatchWidgets
-      - Shared/Code
+      # App/ holds the app model, which needs modules the extensions do not link.
+      - path: Shared/Code
+        excludes:
+          - "App/**"
       - Shared/Resources
     settings:
       base:
@@ -221,8 +227,12 @@ targets:
     platform: iOS
     sources:
       - AppTests
-      # StoreKitTest loads this from the test bundle.
+      # StoreKitTest loads these from the test bundle: US, Japanese and Brazilian prices.
       - path: Config/Factum.storekit
+        buildPhase: resources
+      - path: Config/Factum-JPN.storekit
+        buildPhase: resources
+      - path: Config/Factum-BRA.storekit
         buildPhase: resources
     settings:
       base:
@@ -234,6 +244,8 @@ targets:
         product: FactumCore
       - package: FactumKit
         product: FactumContent
+      - package: FactumKit
+        product: FactumSystem
 
   FactumUITests:
     type: bundle.ui-testing

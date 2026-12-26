@@ -3,6 +3,8 @@ import AppIntents
 /// Siri phrases. Each first phrase is the key in `Localization/en/shortcuts.json`; keep the two
 /// lists identical so translations are picked up.
 struct FactumShortcuts: AppShortcutsProvider {
+    static let shortcutTileColor = ShortcutTileColor.lime
+
     static var appShortcuts: [AppShortcut] {
         AppShortcut(
             intent: WhatDidIDoTodayIntent(),

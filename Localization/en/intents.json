@@ -1,26 +1,50 @@
 {
   "intent.today.title": {
     "en": "What did I do today?",
-    "comment": "Name of a Siri / Shortcuts action that reads out today's distance. Max about 30 characters."
+    "comment": "Name of a Siri / Shortcuts action that answers with today's distance and comparison. Shown in the Shortcuts app and Spotlight. No placeholders. Max about 30 characters."
+  },
+  "intent.today.description": {
+    "en": "Tells you how far you moved today and what that adds up to.",
+    "comment": "Description of the 'What did I do today?' action in the Shortcuts app. Speaks to the person. Never say walked or steps: it can be wheelchair distance. No placeholders. Max about 90 characters."
   },
   "intent.startRun.title": {
     "en": "Start a run",
-    "comment": "Name of a Siri / Shortcuts action that opens the app to start a run. Max about 30 characters."
+    "comment": "Name of a Siri / Shortcuts action that opens the app to start a run. A verb phrase. No placeholders. Max about 30 characters."
+  },
+  "intent.startRun.description": {
+    "en": "Opens Factum on the run screen.",
+    "comment": "Description of the 'Start a run' action in the Shortcuts app. Factum is the app name; do not translate it. No placeholders. Max about 80 characters."
   },
   "intent.showDay.title": {
     "en": "Show my day",
-    "comment": "Name of a Siri / Shortcuts action that opens today's recap. Max about 30 characters."
+    "comment": "Name of a Siri / Shortcuts action that opens today's recap, called 'Your day' in the app. A verb phrase. No placeholders. Max about 30 characters."
+  },
+  "intent.showDay.description": {
+    "en": "Opens Factum on your day.",
+    "comment": "Description of the 'Show my day' action in the Shortcuts app. 'Your day' is the daily recap. Factum is the app name; do not translate it. No placeholders. Max about 80 characters."
   },
   "intent.showWeek.title": {
     "en": "Show my week",
-    "comment": "Name of a Siri / Shortcuts action that opens this week's recap. Max about 30 characters."
+    "comment": "Name of a Siri / Shortcuts action that opens this week's recap, called 'Your week' in the app. A verb phrase. No placeholders. Max about 30 characters."
+  },
+  "intent.showWeek.description": {
+    "en": "Opens Factum on your week.",
+    "comment": "Description of the 'Show my week' action in the Shortcuts app. 'Your week' is the weekly recap. Factum is the app name; do not translate it. No placeholders. Max about 80 characters."
   },
   "intent.today.nothing": {
     "en": "There's nothing recorded for today yet.",
-    "comment": "Siri answer when there is no distance today. Friendly, spoken aloud. Max about 70 characters."
+    "comment": "Siri answer to 'What did I do today' when the app has no distance for today. Friendly, spoken aloud, never sounds like a failure. No placeholders. Max about 70 characters."
+  },
+  "intent.today.example": {
+    "en": "Factum is still showing an example day. Connect Apple Health in the app to see yours.",
+    "comment": "Siri answer to 'What did I do today' when the person has not connected Apple Health, so the app only holds made up sample data. Spoken aloud. Factum is the app name; do not translate it. Apple Health: use Apple's own name for the Health app in your language. No placeholders. Max about 110 characters."
   },
   "intent.today.distance": {
     "en": "You've moved %@ today.",
-    "comment": "Siri answer, spoken aloud. %@ is a distance already formatted with its unit, for example '5.2 kilometers' or '3.2 miles'. Max about 60 characters."
+    "comment": "Siri answer, spoken aloud, when there is a distance but no comparison sentence yet. %@ is a distance already formatted with its unit written in full, for example '5.2 kilometres' or '3.2 miles'. Say moved, never walked: it can be wheelchair distance. Max about 60 characters."
+  },
+  "intent.today.sentence": {
+    "en": "You've moved %1$@ today. %2$@",
+    "comment": "Siri answer, spoken aloud and shown as text. %1$@ is a distance with its unit written in full ('5.2 kilometres'). %2$@ is a complete sentence already translated, with its own full stop, for example 'You almost circled the Colosseum ten times.'. Only translate the first sentence and keep %2$@ on its own. In languages written without spaces between sentences, leave out the space. Say moved, never walked. Max about 45 characters besides the placeholders."
   }
 }

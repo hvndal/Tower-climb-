@@ -1,0 +1,74 @@
+{
+  "notify.day.0": {
+    "en": "Your day is in. You won't guess this one.",
+    "comment": "Body of a local notification on iPhone and Apple Watch (one of 8 day lines that rotate; this is line 1). Sent once in the evening, at the time the person chose, only when they moved that day. It announces the daily recap, called \"Your day\" in the app. Never reveal or hint at the comparison, and use no numbers about the person: it shows on the Lock Screen. Dry, warm, no exclamation marks, no pressure or guilt. Write 8 different lines in your language rather than translating word for word. No placeholders. Max about 70 characters."
+  },
+  "notify.day.1": {
+    "en": "Today added up to something. Come and see what.",
+    "comment": "Body of a local notification on iPhone and Apple Watch (one of 8 day lines that rotate; this is line 2). Sent once in the evening, at the time the person chose, only when they moved that day. It announces the daily recap, called \"Your day\" in the app. Never reveal or hint at the comparison, and use no numbers about the person: it shows on the Lock Screen. Dry, warm, no exclamation marks, no pressure or guilt. Write 8 different lines in your language rather than translating word for word. No placeholders. Max about 70 characters."
+  },
+  "notify.day.2": {
+    "en": "Your day has a comparison. Probably not the one you expect.",
+    "comment": "Body of a local notification on iPhone and Apple Watch (one of 8 day lines that rotate; this is line 3). Sent once in the evening, at the time the person chose, only when they moved that day. It announces the daily recap, called \"Your day\" in the app. Never reveal or hint at the comparison, and use no numbers about the person: it shows on the Lock Screen. Dry, warm, no exclamation marks, no pressure or guilt. Write 8 different lines in your language rather than translating word for word. No placeholders. Max about 70 characters."
+  },
+  "notify.day.3": {
+    "en": "We held your day up against the world. Have a look.",
+    "comment": "Body of a local notification on iPhone and Apple Watch (one of 8 day lines that rotate; this is line 4). Sent once in the evening, at the time the person chose, only when they moved that day. It announces the daily recap, called \"Your day\" in the app. Never reveal or hint at the comparison, and use no numbers about the person: it shows on the Lock Screen. Dry, warm, no exclamation marks, no pressure or guilt. Write 8 different lines in your language rather than translating word for word. No placeholders. Max about 70 characters."
+  },
+  "notify.day.4": {
+    "en": "Your day is ready, and the answer is a curious one.",
+    "comment": "Body of a local notification on iPhone and Apple Watch (one of 8 day lines that rotate; this is line 5). Sent once in the evening, at the time the person chose, only when they moved that day. It announces the daily recap, called \"Your day\" in the app. Never reveal or hint at the comparison, and use no numbers about the person: it shows on the Lock Screen. Dry, warm, no exclamation marks, no pressure or guilt. Write 8 different lines in your language rather than translating word for word. No placeholders. Max about 70 characters."
+  },
+  "notify.day.5": {
+    "en": "Today has a new yardstick. See what it is.",
+    "comment": "Body of a local notification on iPhone and Apple Watch (one of 8 day lines that rotate; this is line 6). Sent once in the evening, at the time the person chose, only when they moved that day. It announces the daily recap, called \"Your day\" in the app. Never reveal or hint at the comparison, and use no numbers about the person: it shows on the Lock Screen. Dry, warm, no exclamation marks, no pressure or guilt. Write 8 different lines in your language rather than translating word for word. No placeholders. Max about 70 characters."
+  },
+  "notify.day.6": {
+    "en": "Something unlikely is waiting in Your day.",
+    "comment": "Body of a local notification on iPhone and Apple Watch (one of 8 day lines that rotate; this is line 7). Sent once in the evening, at the time the person chose, only when they moved that day. It announces the daily recap, called \"Your day\" in the app. Never reveal or hint at the comparison, and use no numbers about the person: it shows on the Lock Screen. Dry, warm, no exclamation marks, no pressure or guilt. Write 8 different lines in your language rather than translating word for word. No placeholders. Max about 70 characters."
+  },
+  "notify.day.7": {
+    "en": "Your day has been measured. The unit may surprise you.",
+    "comment": "Body of a local notification on iPhone and Apple Watch (one of 8 day lines that rotate; this is line 8). Sent once in the evening, at the time the person chose, only when they moved that day. It announces the daily recap, called \"Your day\" in the app. Never reveal or hint at the comparison, and use no numbers about the person: it shows on the Lock Screen. Dry, warm, no exclamation marks, no pressure or guilt. Write 8 different lines in your language rather than translating word for word. No placeholders. Max about 70 characters."
+  },
+  "notify.week.0": {
+    "en": "Your week is in. You won't guess this one.",
+    "comment": "Body of a local notification on iPhone and Apple Watch (one of 8 week lines that rotate; this is line 1). Sent once, on the evening of the last day of the person's week, at the time they chose. It announces the weekly recap, called \"Your week\" in the app. Never reveal or hint at the comparison, and use no numbers about the person: it shows on the Lock Screen. Dry, warm, no exclamation marks, no pressure or guilt. Write 8 different lines in your language rather than translating word for word. No placeholders. Max about 70 characters."
+  },
+  "notify.week.1": {
+    "en": "Your days are adding up. Come and see what they make.",
+    "comment": "Body of a local notification on iPhone and Apple Watch (one of 8 week lines that rotate; this is line 2). Sent once, on the evening of the last day of the person's week, at the time they chose. It announces the weekly recap, called \"Your week\" in the app. Never reveal or hint at the comparison, and use no numbers about the person: it shows on the Lock Screen. Dry, warm, no exclamation marks, no pressure or guilt. Write 8 different lines in your language rather than translating word for word. No placeholders. Max about 70 characters."
+  },
+  "notify.week.2": {
+    "en": "Your week has been held against something unexpected.",
+    "comment": "Body of a local notification on iPhone and Apple Watch (one of 8 week lines that rotate; this is line 3). Sent once, on the evening of the last day of the person's week, at the time they chose. It announces the weekly recap, called \"Your week\" in the app. Never reveal or hint at the comparison, and use no numbers about the person: it shows on the Lock Screen. Dry, warm, no exclamation marks, no pressure or guilt. Write 8 different lines in your language rather than translating word for word. No placeholders. Max about 70 characters."
+  },
+  "notify.week.3": {
+    "en": "Your week is ready, and it has a curious size.",
+    "comment": "Body of a local notification on iPhone and Apple Watch (one of 8 week lines that rotate; this is line 4). Sent once, on the evening of the last day of the person's week, at the time they chose. It announces the weekly recap, called \"Your week\" in the app. Never reveal or hint at the comparison, and use no numbers about the person: it shows on the Lock Screen. Dry, warm, no exclamation marks, no pressure or guilt. Write 8 different lines in your language rather than translating word for word. No placeholders. Max about 70 characters."
+  },
+  "notify.week.4": {
+    "en": "A whole week, one unlikely yardstick. Have a look.",
+    "comment": "Body of a local notification on iPhone and Apple Watch (one of 8 week lines that rotate; this is line 5). Sent once, on the evening of the last day of the person's week, at the time they chose. It announces the weekly recap, called \"Your week\" in the app. Never reveal or hint at the comparison, and use no numbers about the person: it shows on the Lock Screen. Dry, warm, no exclamation marks, no pressure or guilt. Write 8 different lines in your language rather than translating word for word. No placeholders. Max about 70 characters."
+  },
+  "notify.week.5": {
+    "en": "We added up your week. The result is worth a look.",
+    "comment": "Body of a local notification on iPhone and Apple Watch (one of 8 week lines that rotate; this is line 6). Sent once, on the evening of the last day of the person's week, at the time they chose. It announces the weekly recap, called \"Your week\" in the app. Never reveal or hint at the comparison, and use no numbers about the person: it shows on the Lock Screen. Dry, warm, no exclamation marks, no pressure or guilt. Write 8 different lines in your language rather than translating word for word. No placeholders. Max about 70 characters."
+  },
+  "notify.week.6": {
+    "en": "Your week has a comparison of its own. A strange one.",
+    "comment": "Body of a local notification on iPhone and Apple Watch (one of 8 week lines that rotate; this is line 7). Sent once, on the evening of the last day of the person's week, at the time they chose. It announces the weekly recap, called \"Your week\" in the app. Never reveal or hint at the comparison, and use no numbers about the person: it shows on the Lock Screen. Dry, warm, no exclamation marks, no pressure or guilt. Write 8 different lines in your language rather than translating word for word. No placeholders. Max about 70 characters."
+  },
+  "notify.week.7": {
+    "en": "Something unlikely is waiting in Your week.",
+    "comment": "Body of a local notification on iPhone and Apple Watch (one of 8 week lines that rotate; this is line 8). Sent once, on the evening of the last day of the person's week, at the time they chose. It announces the weekly recap, called \"Your week\" in the app. Never reveal or hint at the comparison, and use no numbers about the person: it shows on the Lock Screen. Dry, warm, no exclamation marks, no pressure or guilt. Write 8 different lines in your language rather than translating word for word. No placeholders. Max about 70 characters."
+  },
+  "notify.trial.body": {
+    "en": "Your free Factum Pro trial ends in two days. It renews unless you cancel.",
+    "comment": "Body of a local notification sent two days before the free trial of the yearly subscription ends. Factum Pro is the product name; do not translate it. Plain and factual, no persuasion, no exclamation marks. No placeholders. Max about 90 characters."
+  },
+  "system.spoken.countdown": {
+    "en": "%1$@ to %2$@.",
+    "comment": "Spoken aloud by the phone or watch during a run when the runner is near the next landmark, for example \"240 metres to the Golden Gate Bridge.\" %1$@ is a distance with its unit written in full (\"240 metres\", \"800 feet\"). %2$@ is the landmark's name as translated in the feat name strings, including any article (\"the Golden Gate Bridge\"). If your language needs a case ending on the name, rephrase so the name stays unchanged, such as \"Next: %2$@. %1$@ to go.\" Short, calm, max about 60 characters."
+  }
+}

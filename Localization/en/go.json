@@ -1,6 +1,290 @@
 {
   "go.start": {
     "en": "Start",
-    "comment": "Large button that starts recording a run or walk. A verb. Max about 16 characters."
+    "comment": "Go tab, start screen: the large lime button at the bottom that starts recording a run or walk. A verb. Above it are a Run/Walk switch and a target button. Max about 16 characters."
+  },
+  "go.activity.label": {
+    "en": "Activity",
+    "comment": "Go tab, start screen: read by VoiceOver for the two part switch that chooses Run or Walk. Not shown on screen. A noun. Max about 20 characters."
+  },
+  "go.activity.run": {
+    "en": "Run",
+    "comment": "Go tab, start screen: first half of a two part switch above the Start button. Means a running workout. A noun. Max about 14 characters."
+  },
+  "go.activity.walk": {
+    "en": "Walk",
+    "comment": "Go tab, start screen: second half of a two part switch above the Start button. Means a walking workout. A noun. Max about 14 characters."
+  },
+  "go.activity.run.wheel": {
+    "en": "Run pace",
+    "comment": "Go tab, start screen, shown to wheelchair users instead of 'Run': a faster wheelchair workout. Use the term Apple uses for Wheelchair Run Pace, without the word wheelchair. Max about 16 characters."
+  },
+  "go.activity.walk.wheel": {
+    "en": "Walk pace",
+    "comment": "Go tab, start screen, shown to wheelchair users instead of 'Walk': an easier wheelchair workout. Use the term Apple uses for Wheelchair Walk Pace, without the word wheelchair. Max about 16 characters."
+  },
+  "go.start.headline.justGo": {
+    "en": "Just go.",
+    "comment": "Go tab, start screen: the big headline over a photo of a runner when no target is chosen. Means 'no plan needed, simply start'. Warm and dry, no exclamation mark. Max about 20 characters."
+  },
+  "go.start.headline.target": {
+    "en": "Go for %@.",
+    "comment": "Go tab, start screen: the big headline when the person has chosen a target feat for this run. %@ is the feat's name including any article, such as 'the Golden Gate Bridge' (the feat name strings). 'Go for' means aim for, try to reach it. Keep the name unchanged; rephrase ('Today's goal: %@.') if your grammar needs a case ending. Max about 40 characters plus the name."
+  },
+  "go.start.detail": {
+    "en": "Real places and feats pass by as you move.",
+    "comment": "Go tab, start screen: small line under the headline 'Just go.'. Explains that during the run you keep reaching distances that match real landmarks and feats. Calm, plain. Max about 60 characters."
+  },
+  "go.start.detail.target": {
+    "en": "%@ from the start. Other feats on the way count too.",
+    "comment": "Go tab, start screen: small line under the headline when a target feat is chosen. %@ is the target's distance with its unit, such as '2.7 km'. Means: the target is that far from where you start, and feats passed before it are collected as well. Max about 70 characters."
+  },
+  "go.location.denied": {
+    "en": "Location is off, so there is no map. Distance comes from your steps.",
+    "comment": "Go tab, start screen: shown above the controls when the person has not allowed location. The run still works. Never accuse or nag. 'Steps' here is what the motion sensor counts; for wheelchair users it is also shown, so a neutral word for movement is fine. Max about 90 characters."
+  },
+  "go.location.openSettings": {
+    "en": "Open Settings",
+    "comment": "Go tab: underlined button under the 'Location is off' note; opens this app's page in the iPhone Settings app. Also read by VoiceOver as a hint. 'Settings' is the name of Apple's app in your language. Max about 24 characters."
+  },
+  "go.target.button.justGo": {
+    "en": "Just go",
+    "comment": "Go tab, start screen: label of the glass button that opens the list of target feats, while none is chosen. Also the first row of that list. Means 'no target'. Same wording as the headline, without a full stop. Max about 18 characters."
+  },
+  "go.target.button.hint": {
+    "en": "Choose a target feat.",
+    "comment": "Go tab, start screen: VoiceOver hint for the target button. 'Feat' is a real world achievement or landmark measured in distance, such as the length of a bridge. Max about 50 characters."
+  },
+  "go.target.locked": {
+    "en": "Choosing a target feat is part of Factum Pro.",
+    "comment": "Go tab, start screen: short note shown when someone without the subscription taps the target button. Factum Pro is the product name; do not translate it. Plain, no sales talk. Max about 70 characters."
+  },
+  "go.target.title": {
+    "en": "Target feat",
+    "comment": "Title of the sheet that lists feats a run can aim for, opened from the Go tab. Max about 24 characters."
+  },
+  "go.target.search": {
+    "en": "Search feats",
+    "comment": "Placeholder in the search field of the target feat sheet. Max about 24 characters."
+  },
+  "go.target.justGo.detail": {
+    "en": "A different set of feats every time.",
+    "comment": "Small grey line under the 'Just go' row in the target feat sheet: without a target, each run meets a new series of feats. Max about 50 characters."
+  },
+  "go.target.done": {
+    "en": "Done",
+    "comment": "Button in the top bar of the target feat sheet that closes it. Use the word iPhone uses for Done. Max about 12 characters."
+  },
+  "go.spoken.label": {
+    "en": "Spoken countdown",
+    "comment": "Go tab, start screen: VoiceOver name of the round speaker button that turns spoken distance announcements on or off. Max about 30 characters."
+  },
+  "go.spoken.on": {
+    "en": "On",
+    "comment": "VoiceOver value of the spoken countdown button when it is switched on. Max about 10 characters."
+  },
+  "go.spoken.off": {
+    "en": "Off",
+    "comment": "VoiceOver value of the spoken countdown button when it is switched off. Max about 10 characters."
+  },
+  "go.spoken.locked": {
+    "en": "Spoken countdowns are part of Factum Pro.",
+    "comment": "Go tab, start screen: short note shown when someone without the subscription taps the speaker button. 'Spoken countdown' means the phone says how far it is to the next landmark. Factum Pro is the product name; do not translate it. Max about 70 characters."
+  },
+  "go.spoken.noVoice": {
+    "en": "This iPhone has no voice for your language, so countdowns stay on screen.",
+    "comment": "Go tab, start screen: shown instead of switching spoken countdowns on when the device has no speech voice for the app's language. Max about 100 characters."
+  },
+  "go.paused": {
+    "en": "Paused",
+    "comment": "Live run screen: small line above the huge distance while the run is paused. Also shown in the small run bar on other tabs. Describes the run. Max about 20 characters."
+  },
+  "go.next": {
+    "en": "Next: %1$@, %2$@",
+    "comment": "Live run screen: small line under the huge distance, and in the run bar on other tabs. %1$@ is the next feat's name including any article (feat name strings), %2$@ is how far away it is, such as '660 m' or '1.2 km'. Example: 'Next: York's city walls, 660 m'. Keep it short; the name may wrap."
+  },
+  "go.soClose.to": {
+    "en": "to %@",
+    "comment": "Live run screen, last 300 metres before a feat: headline directly under a huge countdown number such as '240 m', so it reads '240 m / to the Golden Gate Bridge'. %@ is the feat's name including any article (feat name strings); it is drawn in the accent colour. Order your words so the line reads well under the number (for example '%@まで'). If your grammar needs a case ending on the name, use a form such as 'until: %@'. Max about 20 characters plus the name."
+  },
+  "go.accessory.soClose": {
+    "en": "%1$@ to %2$@",
+    "comment": "Small run bar shown on other tabs during a run, in the last 300 metres before a feat. %1$@ is the distance left such as '240 m', %2$@ is the feat's name including any article. One line, no full stop."
+  },
+  "go.accessory.open": {
+    "en": "Shows the run.",
+    "comment": "VoiceOver hint on the small run bar shown on other tabs: tapping it goes back to the live run screen. Max about 40 characters."
+  },
+  "go.chain.done": {
+    "en": "That was the last one. The rest is yours.",
+    "comment": "Live run screen: small line under the huge distance once every feat planned for this run has been reached and the person keeps going. 'The rest is yours' means the remaining distance is just for them. Warm and dry, no praise hype. Max about 60 characters."
+  },
+  "go.hit.run": {
+    "en": "You just ran %@.",
+    "comment": "Live run screen: the big headline for four seconds when the distance run reaches a feat, over the feat's photo. %@ is the feat's name including any article (feat name strings), drawn in the accent colour, for example 'You just ran the Golden Gate Bridge.' Also announced by VoiceOver. Means you covered that distance just now. Write it the way a friend would say it; if your grammar would change the name, rephrase (such as 'Done: %@.'). Keep the full stop with the name."
+  },
+  "go.hit.walk": {
+    "en": "You just walked %@.",
+    "comment": "Same as go.hit.run, for a walk: the big headline when the distance walked reaches a feat. %@ is the feat's name including any article, for example 'You just walked the Champs-Élysées.'"
+  },
+  "go.hit.wheel": {
+    "en": "You just covered %@.",
+    "comment": "Same as go.hit.run, for wheelchair users on a run or walk: the big headline when the distance reaches a feat. %@ is the feat's name including any article. Use a verb that fits a wheelchair ('covered' or 'rolled'), never 'ran', 'walked' or 'stepped'."
+  },
+  "go.pause": {
+    "en": "Pause",
+    "comment": "Live run screen: white button at the right of the bottom bar that pauses the run. Also a VoiceOver name. A verb. Max about 10 characters."
+  },
+  "go.resume": {
+    "en": "Resume",
+    "comment": "Live run screen while paused: white button that continues the run. Also a VoiceOver name. A verb. Max about 12 characters."
+  },
+  "go.saving": {
+    "en": "Saving",
+    "comment": "Live run screen: shown in the bottom bar for a moment after the run ends, while it is being saved. Max about 20 characters."
+  },
+  "go.end.hold": {
+    "en": "Hold to end",
+    "comment": "Live run screen while paused: button that must be pressed and held for about a second to finish the run. The text tells the person to hold. Max about 16 characters."
+  },
+  "go.end.label.run": {
+    "en": "End run",
+    "comment": "VoiceOver name of the hold to end button during a run. Max about 24 characters."
+  },
+  "go.end.label.walk": {
+    "en": "End walk",
+    "comment": "VoiceOver name of the hold to end button during a walk. Max about 24 characters."
+  },
+  "go.end.confirm.run": {
+    "en": "End this run?",
+    "comment": "Title of a confirmation shown to VoiceOver users when they activate the end button during a run. Buttons below: 'End' and 'Keep going'. Max about 40 characters."
+  },
+  "go.end.confirm.walk": {
+    "en": "End this walk?",
+    "comment": "Title of a confirmation shown to VoiceOver users when they activate the end button during a walk. Buttons below: 'End' and 'Keep going'. Max about 40 characters."
+  },
+  "go.end.confirm.action": {
+    "en": "End",
+    "comment": "Button in the confirmation 'End this run?': finishes and saves the run. A verb. Max about 12 characters."
+  },
+  "go.discard": {
+    "en": "Discard",
+    "comment": "Live run screen while paused: VoiceOver name of the round trash button, and the red button in its confirmation. Throws the run away without saving. A verb. Max about 16 characters."
+  },
+  "go.discard.title": {
+    "en": "Discard this run?",
+    "comment": "Title of the confirmation before throwing away a run or walk in progress. 'Run' covers walks too; use a neutral word such as 'workout' if your language can. Max about 40 characters."
+  },
+  "go.discard.message": {
+    "en": "Nothing of it will be saved.",
+    "comment": "Text under 'Discard this run?'. Means neither the app nor Apple Health keeps it. Max about 60 characters."
+  },
+  "go.discard.keep": {
+    "en": "Keep going",
+    "comment": "Cancel button of the 'Discard this run?' and 'End this run?' confirmations: closes them and the run carries on. Max about 20 characters."
+  },
+  "go.live.minimize": {
+    "en": "Back to Today",
+    "comment": "Live run screen: VoiceOver name of the round button with a down arrow at the top. Leaves the run running and shows the Today tab. 'Today' is the tab's name (see tab.today). Max about 30 characters."
+  },
+  "go.live.map.show": {
+    "en": "Show map",
+    "comment": "Live run screen: VoiceOver name of the round button that shows the route so far on a map instead of the photo. Max about 24 characters."
+  },
+  "go.live.map.hide": {
+    "en": "Hide map",
+    "comment": "Live run screen: VoiceOver name of the round button that hides the map and shows the photo again. Max about 24 characters."
+  },
+  "go.live.precise": {
+    "en": "Precise location is off. Counting from your steps.",
+    "comment": "Live run screen: notice at the top when iPhone's Precise Location setting is off for the app, so distance is estimated by the motion sensor. Use Apple's name for Precise Location. Tapping it opens Settings. Max about 70 characters."
+  },
+  "go.live.noGPS": {
+    "en": "No GPS signal. Counting from your steps.",
+    "comment": "Live run screen: notice at the top while GPS gives nothing usable (indoors, tunnel), so distance is estimated by the motion sensor. Max about 60 characters."
+  },
+  "go.live.locationOff": {
+    "en": "Location is off. Counting from your steps.",
+    "comment": "Live run screen: notice at the top when location is not allowed, so distance is estimated by the motion sensor and there is no map. Tapping it opens Settings. Max about 60 characters."
+  },
+  "go.live.notSaved": {
+    "en": "This one will not be saved to Health.",
+    "comment": "Live run screen: notice at the top when the workout cannot be written to Apple Health (for example it is not allowed). 'Health' is Apple's Health app; use its name in your language. 'This one' means this run or walk. Max about 60 characters."
+  },
+  "go.bar.distance": {
+    "en": "Distance",
+    "comment": "Live run screen: VoiceOver name of the distance in the bottom bar; the value follows it. Max about 20 characters."
+  },
+  "go.bar.time": {
+    "en": "Time",
+    "comment": "Live run screen: VoiceOver name of the moving time in the bottom bar; the value follows it. Max about 20 characters."
+  },
+  "go.bar.pace": {
+    "en": "Pace",
+    "comment": "Live run screen: VoiceOver name of the pace (time per kilometre or mile) in the bottom bar; the value follows it. Max about 20 characters."
+  },
+  "go.pace.km": {
+    "en": "%@ /km",
+    "comment": "Live run screen, bottom bar: pace per kilometre. %@ is a time such as '6:00'. Use your usual short running notation. Max about 10 characters."
+  },
+  "go.pace.mile": {
+    "en": "%@ /mi",
+    "comment": "Live run screen, bottom bar: pace per mile. %@ is a time such as '9:39'. Use your usual short running notation. Max about 10 characters."
+  },
+  "go.pace.none": {
+    "en": "–:––",
+    "comment": "Live run screen, bottom bar: placeholder for the pace in the first metres, before there is one. Dashes, not words. Usually unchanged."
+  },
+  "go.summary.headline.single.run": {
+    "en": "One run. One feat.",
+    "comment": "Finish screen headline after a run that reached exactly one feat, over a map of the route and on the share picture. Warm and dry, no exclamation mark. Max about 30 characters."
+  },
+  "go.summary.headline.run": {
+    "en": "One run. %2$@ feats.",
+    "comment": "Finish screen headline after a run that reached two or more feats, over a map of the route and on the share picture, such as 'One run. Five feats.'. %1$lld is the number of feats and is used only to pick the plural form; %2$@ is that number as words or digits (a word up to ten in many languages; a word that starts a sentence is capitalised automatically). If your language writes a counter, write it after %2$@. The form 'one' is never used for exactly one feat (that has its own string); it matters only in languages where it also covers 21, 31 and so on. Max about 30 characters.",
+    "plural": {
+      "arg": 1,
+      "selectorOnly": true,
+      "one": "One run. %2$@ feat.",
+      "other": "One run. %2$@ feats."
+    }
+  },
+  "go.summary.headline.single.walk": {
+    "en": "One walk. One feat.",
+    "comment": "Finish screen headline after a walk that reached exactly one feat, over a map of the route and on the share picture. Warm and dry, no exclamation mark. Max about 30 characters."
+  },
+  "go.summary.headline.walk": {
+    "en": "One walk. %2$@ feats.",
+    "comment": "Finish screen headline after a walk that reached two or more feats, over a map of the route and on the share picture, such as 'One walk. Five feats.'. %1$lld is the number of feats and is used only to pick the plural form; %2$@ is that number as words or digits (a word up to ten in many languages; a word that starts a sentence is capitalised automatically). If your language writes a counter, write it after %2$@. The form 'one' is never used for exactly one feat (that has its own string); it matters only in languages where it also covers 21, 31 and so on. Max about 30 characters.",
+    "plural": {
+      "arg": 1,
+      "selectorOnly": true,
+      "one": "One walk. %2$@ feat.",
+      "other": "One walk. %2$@ feats."
+    }
+  },
+  "go.summary.headline.none.run": {
+    "en": "One run.",
+    "comment": "Finish screen headline after a run that reached no feat. Just states it happened; never mention what was missed and never make it sound like failure. Max about 20 characters."
+  },
+  "go.summary.headline.none.walk": {
+    "en": "One walk.",
+    "comment": "Finish screen headline after a walk that reached no feat. Just states it happened; never mention what was missed and never make it sound like failure. Max about 20 characters."
+  },
+  "go.summary.detail": {
+    "en": "%1$@, %2$@",
+    "comment": "Finish screen and share picture: small line under the headline. %1$@ is the distance such as '5.3 km', %2$@ is the moving time such as '31:48'. Change only the separator or order if your language needs it."
+  },
+  "go.summary.done": {
+    "en": "Done",
+    "comment": "Finish screen: glass button that closes the summary and returns to the Go start screen. Use the word iPhone uses for Done. Max about 12 characters."
+  },
+  "go.summary.share": {
+    "en": "Share",
+    "comment": "Finish screen: lime button that opens the system share sheet with a picture of the result (no route or location). A verb. Max about 14 characters."
+  },
+  "go.summary.share.preview": {
+    "en": "My feats on Factum",
+    "comment": "Title shown in the system share sheet above the picture of a finished run. Factum is the app name; do not translate it. Max about 40 characters."
   }
 }

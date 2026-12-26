@@ -2,5 +2,73 @@
   "collection.empty": {
     "en": "Your feats will collect here.",
     "comment": "Empty Collection screen. A 'feat' is a real world distance or height the person matched, such as a bridge's length. Max about 50 characters."
+  },
+  "collection.filter": {
+    "en": "Filter",
+    "comment": "Collection screen, toolbar button (icon only, read by VoiceOver) that opens a menu to show one kind of feat only; also the title of that menu's choice list. A noun or verb. Max about 16 characters."
+  },
+  "collection.filter.all": {
+    "en": "All",
+    "comment": "Collection screen, first choice in the filter menu: show every kind. The other choices are kind names such as Places, History, Animals. Max about 14 characters."
+  },
+  "collection.settings": {
+    "en": "Settings",
+    "comment": "Collection screen, toolbar button with a gear icon that opens Settings; read by VoiceOver. A noun. Max about 16 characters."
+  },
+  "collection.kind.transport": {
+    "en": "Transport",
+    "comment": "Collection filter menu: the name of one kind of feat, comparisons with trains, ferries, jets and other ways of travelling. Shown in a list next to Places, History, Races, Animals, Space. A plural noun or short noun. Max about 16 characters."
+  },
+  "collection.kind.food": {
+    "en": "Food",
+    "comment": "Collection filter menu: the name of one kind of feat, comparisons with food, such as pizzas laid in a row. Shown in a list next to Places, History, Races, Animals, Space. A plural noun or short noun. Max about 16 characters."
+  },
+  "collection.kind.science": {
+    "en": "Science",
+    "comment": "Collection filter menu: the name of one kind of feat, comparisons from science and physics. Shown in a list next to Places, History, Races, Animals, Space. A plural noun or short noun. Max about 16 characters."
+  },
+  "collection.kind.deep": {
+    "en": "Deep sea",
+    "comment": "Collection filter menu: the name of one kind of feat, comparisons with ocean depths and diving animals. Shown in a list next to Places, History, Races, Animals, Space. A plural noun or short noun. Max about 16 characters."
+  },
+  "collection.kind.odd": {
+    "en": "Oddities",
+    "comment": "Collection filter menu: the name of one kind of feat, playful, unusual comparisons that fit no other group. Shown in a list next to Places, History, Races, Animals, Space. A plural noun or short noun. Max about 16 characters."
+  },
+  "collection.date.week": {
+    "en": "Week of %@",
+    "comment": "Collection screen (second tab): a scrolling list of large photo frames, one for each real world landmark or feat the person has matched by walking, running or climbing, newest first. The small date line under a frame when the match was for a whole week. %@ is the first day of that week, already formatted with day, month and year by the system, for example '21 December 2026'. Max about 34 characters after substitution."
+  },
+  "collection.date.run": {
+    "en": "On a run, %@",
+    "comment": "Collection screen (second tab): a scrolling list of large photo frames, one for each real world landmark or feat the person has matched by walking, running or climbing, newest first. The small date line under a frame for a landmark passed during a run or walk the person started. %@ is that day, already formatted by the system, for example '22 December 2026'. Also used for walks, so a neutral word for an outing is fine. Max about 34 characters after substitution."
+  },
+  "collection.older.note": {
+    "en": "Older ones are kept on your iPhone. Factum Pro shows all of them.",
+    "comment": "Quiet note at the bottom of the Collection list on the free plan, when entries older than 30 days are hidden. 'Ones' means older feats in the Collection. Nothing is deleted. 'Factum Pro' is the product name, do not translate. Calm, no pressure. Max about 90 characters."
+  },
+  "collection.older.button": {
+    "en": "See Factum Pro",
+    "comment": "Button under the note about older Collection entries; opens the subscription screen. 'Factum Pro' is the product name, do not translate. Max about 24 characters."
+  },
+  "collection.truth.recorded": {
+    "en": "Recorded fact",
+    "comment": "Full screen view of one Collection item, a small label above the source link: how certain the story behind it is. This one means the figure is documented. The other labels are 'Disputed' and 'Legend'. Max about 24 characters."
+  },
+  "collection.truth.disputed": {
+    "en": "Disputed: sources differ",
+    "comment": "Full screen view of one Collection item, small label: historians or sources disagree about this story or figure. Max about 30 characters."
+  },
+  "collection.truth.legend": {
+    "en": "Legend",
+    "comment": "Full screen view of one Collection item, small label: the story is a legend, not history (for example the runner from Marathon to Athens). A noun. Max about 20 characters."
+  },
+  "collection.detail.source": {
+    "en": "Source: %@",
+    "comment": "Full screen view of one Collection item, a link at the bottom that opens the web page the figure comes from. %@ is the website's domain, such as 'goldengate.org'; do not change it. Max about 40 characters."
+  },
+  "collection.detail.run": {
+    "en": "Passed on a run of %@.",
+    "comment": "Full screen view of a Collection item that was passed during a run or walk: a line saying how long that whole outing was. %@ is the distance with its unit, for example '5.4 km' or '3.3 mi'. Also used for walks and wheelchair pushes, so a neutral word for an outing is fine. Short, factual. Max about 40 characters."
   }
 }

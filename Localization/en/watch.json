@@ -1,6 +1,281 @@
 {
-  "watch.placeholder": {
-    "en": "Your day, in feats.",
-    "comment": "Apple Watch first screen subtitle. A 'feat' is a real world distance matched by walking. Very short screen: max about 30 characters."
+ "watch.today.sofar": {
+  "en": "So far today",
+  "comment": "Apple Watch screen (about 30 characters fit on a line). Small label above the big distance on the first card: the day is not over. Plain, warm. Max about 22 characters."
+ },
+ "watch.today.example": {
+  "en": "Example day",
+  "comment": "Apple Watch screen (about 30 characters fit on a line). Small label on the first and second card and on the large watch face complication when the numbers are made up, because Health is not connected. Max about 20 characters."
+ },
+ "watch.today.onFoot": {
+  "en": "On foot",
+  "comment": "Apple Watch screen (about 30 characters fit on a line). First small line under the big distance, so the number is not mistaken for cycling or swimming. Never shown to wheelchair users. Max about 25 characters."
+ },
+ "watch.today.steps": {
+  "en": "%lld steps",
+  "comment": "Apple Watch screen (about 30 characters fit on a line). Small line under the big distance on the first card. %lld is the number of steps today. Max about 25 characters.",
+  "plural": {
+   "arg": 1,
+   "one": "%lld step",
+   "other": "%lld steps"
   }
+ },
+ "watch.today.pushes": {
+  "en": "%lld pushes",
+  "comment": "Apple Watch screen (about 30 characters fit on a line). Small line under the big distance on the first card, for wheelchair users. %lld is the number of wheelchair pushes today. Never use a word for steps. Max about 25 characters.",
+  "plural": {
+   "arg": 1,
+   "one": "%lld push",
+   "other": "%lld pushes"
+  }
+ },
+ "watch.today.flights": {
+  "en": "%lld flights of stairs",
+  "comment": "Apple Watch screen (about 30 characters fit on a line). Small line under the step count on the first card. %lld is the number of flights of stairs climbed today. Max about 28 characters.",
+  "plural": {
+   "arg": 1,
+   "one": "%lld flight of stairs",
+   "other": "%lld flights of stairs"
+  }
+ },
+ "watch.today.a11y": {
+  "en": "You moved %@ today.",
+  "comment": "VoiceOver reads this for the big number on the first card of the Apple Watch. %@ is the distance with its unit, such as 5.2 km. 'Moved' is chosen because it also fits wheelchair users. One whole sentence."
+ },
+ "watch.today.noData.title": {
+  "en": "No movement data today.",
+  "comment": "Apple Watch first card headline when Health has nothing for today. Never say or imply that the person did not move. Calm, no exclamation mark. Max about 40 characters."
+ },
+ "watch.today.noData.detail": {
+  "en": "Health access may be off, or your watch may have stayed behind.",
+  "comment": "Apple Watch first card, small text under 'No movement data today.'. Gentle, no blame: the app cannot know which it is. Max about 80 characters."
+ },
+ "watch.today.tooLittle": {
+  "en": "Only a little movement was recorded today.",
+  "comment": "Apple Watch first card, small text under the distance on a day with less than 100 metres. Never sounds like a failure. Max about 60 characters."
+ },
+ "watch.today.paused": {
+  "en": "Recaps are paused.",
+  "comment": "Apple Watch first card, small text under the distance when the person turned on 'Pause recaps' on the iPhone. No reason asked, no pressure. Max about 40 characters."
+ },
+ "watch.today.confirm": {
+  "en": "That’s a big one. Is %@ right?",
+  "comment": "Apple Watch first card headline when the day's distance looks impossible (over 150 km on foot). %@ is that distance with its unit, such as 160 km. Friendly, dry. A button 'Yes, that’s right' is below. Max about 45 characters."
+ },
+ "watch.today.confirmYes": {
+  "en": "Yes, that’s right",
+  "comment": "Apple Watch button under 'That’s a big one. Is 160 km right?'. Max about 20 characters."
+ },
+ "watch.share.button": {
+  "en": "Share from your iPhone",
+  "comment": "VoiceOver name of the small share button (a system share icon) at the top of the Apple Watch cards. Tapping it hands the day to the iPhone, where the picture is made. Max about 30 characters."
+ },
+ "watch.handoff.title": {
+  "en": "Open Factum on your iPhone",
+  "comment": "Apple Watch message after tapping share, or 'Open on iPhone' on the Factum Pro screen: the watch cannot open the phone app by itself. Also the system title of the activity handed over to the iPhone. Factum is the app name, do not translate it. Max about 35 characters."
+ },
+ "watch.handoff.share": {
+  "en": "Share your day from there.",
+  "comment": "Apple Watch small text under 'Open Factum on your iPhone' after tapping the share button. 'There' is the iPhone. Max about 40 characters."
+ },
+ "watch.connect.headline": {
+  "en": "You did something great today. See what.",
+  "comment": "Apple Watch first screen before Health is connected: the large headline. Warm, short, two sentences. The second sentence is highlighted in lime and must be repeated exactly in watch.connect.highlight. Max about 45 characters."
+ },
+ "watch.connect.highlight": {
+  "en": "See what.",
+  "comment": "The part of watch.connect.headline drawn in lime on the Apple Watch. Must be an exact part of that sentence in your language."
+ },
+ "watch.connect.button": {
+  "en": "Connect Apple Health",
+  "comment": "Apple Watch lime button that shows the system's Health permission sheet. 'Apple Health' is the name of Apple's app: use Apple's name for it in your language. Max about 24 characters."
+ },
+ "watch.connect.notNow": {
+  "en": "Not now",
+  "comment": "Apple Watch secondary button under 'Connect Apple Health'. Opens the app with a clearly labelled example day. Max about 16 characters."
+ },
+ "watch.connect.failed": {
+  "en": "Health could not be reached. Try again.",
+  "comment": "Apple Watch small text under 'Connect Apple Health' when the request to Health failed. 'Health' is Apple's app. Max about 50 characters."
+ },
+ "watch.go.title": {
+  "en": "Run to the next feat.",
+  "comment": "Apple Watch Go screen headline, above the buttons 'Start run' and 'Start walk'. A 'feat' is a real world distance, such as a famous bridge, that you pass as you run. Max about 30 characters."
+ },
+ "watch.go.run": {
+  "en": "Start run",
+  "comment": "Apple Watch lime button on the Go screen: starts an outdoor running workout with GPS. Max about 16 characters."
+ },
+ "watch.go.walk": {
+  "en": "Start walk",
+  "comment": "Apple Watch secondary button on the Go screen: starts an outdoor walking workout with GPS. Max about 16 characters."
+ },
+ "watch.go.spoken": {
+  "en": "Spoken countdown",
+  "comment": "Apple Watch switch on the Go screen: when on, the watch says aloud '300 metres to the Golden Gate Bridge' near each landmark. Max about 20 characters."
+ },
+ "watch.go.proCaption": {
+  "en": "Included in Factum Pro",
+  "comment": "Apple Watch small text under the Go buttons for someone without the subscription. Factum Pro is the product name, do not translate it. Plain, no sales talk. Max about 30 characters."
+ },
+ "watch.pro.title": {
+  "en": "Factum Pro",
+  "comment": "Apple Watch title of the screen explaining the subscription. Factum Pro is the product name: do not translate it."
+ },
+ "watch.pro.body": {
+  "en": "Runs from your wrist come with Factum Pro. Subscribe in Factum on your iPhone.",
+  "comment": "Apple Watch screen shown when someone without the subscription taps 'Start run'. Nothing is bought on the watch. Factum and Factum Pro are names, do not translate them. Plain and calm, no urgency. Max about 90 characters."
+ },
+ "watch.pro.open": {
+  "en": "Open on iPhone",
+  "comment": "Apple Watch lime button on the Factum Pro screen: offers to continue in the iPhone app. Max about 18 characters."
+ },
+ "watch.pro.restore": {
+  "en": "Restore Purchases",
+  "comment": "Apple Watch button on the Factum Pro screen: checks the App Store for a subscription already bought. Use Apple's usual wording. Max about 22 characters."
+ },
+ "watch.pro.none": {
+  "en": "No subscription found.",
+  "comment": "Apple Watch small text after 'Restore Purchases' when there is no active subscription. Max about 35 characters."
+ },
+ "watch.pro.unreachable": {
+  "en": "The App Store could not be reached.",
+  "comment": "Apple Watch small text after 'Restore Purchases' when the App Store did not answer. Max about 45 characters."
+ },
+ "watch.run.next": {
+  "en": "Next: %1$@, %2$@",
+  "comment": "Apple Watch during a run, small line under the big number. %1$@ is the next landmark's name as translated in the feat names, including any article ('the Golden Gate Bridge'). %2$@ is the distance left with its unit ('1.2 km'). Keep the name unchanged: rephrase if your language would need a case ending. Short."
+ },
+ "watch.run.to": {
+  "en": "to %@",
+  "comment": "Apple Watch during a run, directly under a large countdown such as '240 m', so together they read '240 m to the Golden Gate Bridge'. %@ is the landmark's name as translated in the feat names (highlighted in lime). If your language cannot say this without changing the name, use a form like 'Next: %@'. Max two short lines."
+ },
+ "watch.run.countdownA11y": {
+  "en": "%1$@ to %2$@",
+  "comment": "VoiceOver reads this for the countdown on the Apple Watch during a run. %1$@ is the distance left with its unit in full ('240 metres'). %2$@ is the landmark's name as in the feat names, including any article."
+ },
+ "watch.run.hit.run": {
+  "en": "You just ran %@.",
+  "comment": "Apple Watch headline for about four seconds when a runner reaches a landmark's distance. %@ is the landmark's name as translated in the feat names, such as 'the Golden Gate Bridge' or 'a zoo elephant’s average day' (highlighted in lime). Keep the name unchanged. One whole sentence, dry and warm, no exclamation mark."
+ },
+ "watch.run.hit.walk": {
+  "en": "You just walked %@.",
+  "comment": "Same as watch.run.hit.run, during a walk. %@ is the landmark's name as translated in the feat names. One whole sentence, no exclamation mark."
+ },
+ "watch.run.hit.wheelchair": {
+  "en": "You just covered %@.",
+  "comment": "Same as watch.run.hit.run, for wheelchair users: never a word for running on foot, walking or steps. %@ is the landmark's name as translated in the feat names. One whole sentence, no exclamation mark."
+ },
+ "watch.run.paused": {
+  "en": "Paused",
+  "comment": "Apple Watch during a run, shown in place of the progress line while the run is paused. Max about 16 characters."
+ },
+ "watch.run.pause": {
+  "en": "Pause",
+  "comment": "Apple Watch run controls: large button that pauses the workout. Max about 14 characters."
+ },
+ "watch.run.resume": {
+  "en": "Resume",
+  "comment": "Apple Watch run controls: large button that continues a paused workout. Max about 14 characters."
+ },
+ "watch.run.holdToEnd": {
+  "en": "Hold to end",
+  "comment": "Apple Watch run controls: button that ends the workout when held down for one second. Max about 18 characters."
+ },
+ "watch.run.end": {
+  "en": "End run or walk",
+  "comment": "VoiceOver name of the 'Hold to end' button on the Apple Watch (VoiceOver users activate it normally, without holding). Max about 30 characters."
+ },
+ "watch.run.saving": {
+  "en": "Saving",
+  "comment": "Apple Watch, shown with a spinner for a moment after a run ends while the workout is saved. Max about 16 characters."
+ },
+ "watch.run.paceKm": {
+  "en": "%@ /km",
+  "comment": "Apple Watch pace during a run. %@ is minutes and seconds, such as 6:00. '/km' means per kilometre. Max about 12 characters."
+ },
+ "watch.run.paceMi": {
+  "en": "%@ /mi",
+  "comment": "Apple Watch pace during a run. %@ is minutes and seconds, such as 9:39. '/mi' means per mile. Max about 12 characters."
+ },
+ "watch.run.noGPS": {
+  "en": "No GPS. Counting steps.",
+  "comment": "Apple Watch small warning during a run without location permission: distance comes from motion sensors. For wheelchair users too, so prefer a neutral word if 'steps' is wrong in your language. Max about 30 characters."
+ },
+ "watch.run.precise": {
+  "en": "Precise Location is off.",
+  "comment": "Apple Watch small warning during a run. 'Precise Location' is the name of Apple's setting: use Apple's wording. Max about 35 characters."
+ },
+ "watch.run.notRecording": {
+  "en": "Not saving to Health.",
+  "comment": "Apple Watch small warning during a run when the workout could not be started in Apple's Health app. Max about 30 characters."
+ },
+ "watch.summary.none.run": {
+  "en": "One run.",
+  "comment": "Apple Watch headline at the end of a run in which no landmark was reached. Never mention what was missed. Max about 20 characters."
+ },
+ "watch.summary.none.walk": {
+  "en": "One walk.",
+  "comment": "Apple Watch headline at the end of a walk in which no landmark was reached. Never mention what was missed. Max about 20 characters."
+ },
+ "watch.summary.one.run": {
+  "en": "One run. One feat.",
+  "comment": "Apple Watch headline at the end of a run in which exactly one landmark was reached. A 'feat' is a landmark distance that was passed. Two short sentences, no exclamation mark."
+ },
+ "watch.summary.feats.run": {
+  "en": "One run. %2$@ feats.",
+  "comment": "Apple Watch headline at the end of a run with two or more landmarks reached (one has its own line). %1$lld is that number (it only picks the grammatical form, for languages where 21 takes the singular). %2$@ is the number as a word or digits, such as 'Five'; it starts a sentence in English and the app capitalises it. A 'feat' is a landmark distance that was passed. Two short sentences.",
+  "plural": {
+   "arg": 1,
+   "selectorOnly": true,
+   "one": "One run. %2$@ feat.",
+   "other": "One run. %2$@ feats."
+  }
+ },
+ "watch.summary.one.walk": {
+  "en": "One walk. One feat.",
+  "comment": "Apple Watch headline at the end of a walk in which exactly one landmark was reached. A 'feat' is a landmark distance that was passed. Two short sentences, no exclamation mark."
+ },
+ "watch.summary.feats.walk": {
+  "en": "One walk. %2$@ feats.",
+  "comment": "Apple Watch headline at the end of a walk with two or more landmarks reached (one has its own line). %1$lld is that number (it only picks the grammatical form, for languages where 21 takes the singular). %2$@ is the number as a word or digits, such as 'Five'; it starts a sentence in English and the app capitalises it. A 'feat' is a landmark distance that was passed. Two short sentences.",
+  "plural": {
+   "arg": 1,
+   "selectorOnly": true,
+   "one": "One walk. %2$@ feat.",
+   "other": "One walk. %2$@ feats."
+  }
+ },
+ "watch.summary.stats": {
+  "en": "%1$@, %2$@",
+  "comment": "Apple Watch small line under the end-of-run headline. %1$@ is the distance ('5.3 km'), %2$@ is the moving time ('31:48'). Only punctuation and order to translate."
+ },
+ "watch.summary.done": {
+  "en": "Done",
+  "comment": "Apple Watch lime button that closes the end-of-run screen. Max about 14 characters."
+ },
+ "watch.complication.name": {
+  "en": "Your day",
+  "comment": "Name of the Factum complication in the Apple Watch face and Smart Stack galleries. 'Your day' is what the daily recap is called everywhere in the app. Max about 20 characters."
+ },
+ "watch.complication.description": {
+  "en": "Today’s distance and what it compares to.",
+  "comment": "One line under 'Your day' in the Apple Watch complication gallery. Max about 60 characters."
+ },
+ "watch.complication.today": {
+  "en": "%@ today",
+  "comment": "Apple Watch complication, very small: one line on the watch face, also read by VoiceOver. %@ is the distance with its unit ('5.2 km'). Max about 16 characters."
+ },
+ "watch.complication.noComparison": {
+  "en": "Open Factum for today’s comparison.",
+  "comment": "Large Apple Watch complication or Smart Stack card when today's distance is known but the comparison has not been drawn yet. Do not hint at what it will be. Factum is the app name. Max about 45 characters."
+ },
+ "watch.complication.open": {
+  "en": "Open Factum to see your day.",
+  "comment": "Large Apple Watch complication or Smart Stack card when there is nothing for today yet. Factum is the app name, do not translate it. Max about 40 characters."
+ },
+ "watch.complication.pro": {
+  "en": "Factum Pro shows your day here.",
+  "comment": "Large Apple Watch complication or Smart Stack card for someone without the subscription. Factum Pro is the product name. Plain, no sales talk. Max about 40 characters."
+ }
 }

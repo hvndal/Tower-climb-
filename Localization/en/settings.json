@@ -1,0 +1,234 @@
+{
+  "settings.title": {
+    "en": "Settings",
+    "comment": "Settings screen (a standard iOS grouped form, opened from the Collection screen). Title at the top of the screen. A noun. Max about 16 characters."
+  },
+  "settings.ok": {
+    "en": "OK",
+    "comment": "Settings screen (a standard iOS grouped form, opened from the Collection screen). Button that closes the small alert after 'Restore purchases'. Max about 8 characters."
+  },
+  "settings.pro.name": {
+    "en": "Factum Pro",
+    "comment": "Settings screen (a standard iOS grouped form, opened from the Collection screen). Row that opens the subscription screen, and the small trailing label on a locked option. 'Factum Pro' is the product name, do not translate."
+  },
+  "settings.pro.active": {
+    "en": "Factum Pro is on",
+    "comment": "Settings screen (a standard iOS grouped form, opened from the Collection screen). Row with a checkmark shown to subscribers, at the top. 'Factum Pro' is the product name, do not translate. Max about 30 characters."
+  },
+  "settings.section.general": {
+    "en": "General",
+    "comment": "Settings screen (a standard iOS grouped form, opened from the Collection screen). Section header above units, wheelchair mode and name. Max about 20 characters."
+  },
+  "settings.units": {
+    "en": "Distance units",
+    "comment": "Settings screen (a standard iOS grouped form, opened from the Collection screen). Row label with a picker: kilometres or miles. Max about 24 characters."
+  },
+  "settings.units.automatic": {
+    "en": "Automatic",
+    "comment": "Settings screen (a standard iOS grouped form, opened from the Collection screen). Choice in the distance units picker: follow the iPhone's region. Max about 14 characters."
+  },
+  "settings.units.metric": {
+    "en": "Kilometres",
+    "comment": "Settings screen (a standard iOS grouped form, opened from the Collection screen). Choice in the distance units picker. Plural noun. Max about 14 characters."
+  },
+  "settings.units.imperial": {
+    "en": "Miles",
+    "comment": "Settings screen (a standard iOS grouped form, opened from the Collection screen). Choice in the distance units picker. Plural noun. Max about 14 characters."
+  },
+  "settings.wheelchair": {
+    "en": "Wheelchair mode",
+    "comment": "Settings screen (a standard iOS grouped form, opened from the Collection screen). Row label with a picker. In wheelchair mode the app counts pushes and wheelchair distance and never says 'steps' or 'walked'. Max about 24 characters."
+  },
+  "settings.wheelchair.health": {
+    "en": "As in Health",
+    "comment": "Settings screen (a standard iOS grouped form, opened from the Collection screen). Choice in the wheelchair mode picker: follow what the Apple Health app says about the person. 'Health' is Apple's Health app; use its name in this language. Max about 18 characters."
+  },
+  "settings.wheelchair.on": {
+    "en": "On",
+    "comment": "Settings screen (a standard iOS grouped form, opened from the Collection screen). Choice in the wheelchair mode picker. Max about 10 characters."
+  },
+  "settings.wheelchair.off": {
+    "en": "Off",
+    "comment": "Settings screen (a standard iOS grouped form, opened from the Collection screen). Choice in the wheelchair mode picker. Max about 10 characters."
+  },
+  "settings.name": {
+    "en": "First name",
+    "comment": "Settings screen (a standard iOS grouped form, opened from the Collection screen). Row label next to a text field for the person's first name, used in their daily recap ('Alex, you moved 5 km'). Max about 20 characters."
+  },
+  "settings.name.placeholder": {
+    "en": "Optional",
+    "comment": "Settings screen (a standard iOS grouped form, opened from the Collection screen). Placeholder in the empty first name text field. Max about 14 characters."
+  },
+  "settings.name.footer": {
+    "en": "Only used in your own recaps. It stays on this iPhone.",
+    "comment": "Settings screen (a standard iOS grouped form, opened from the Collection screen). Small note under the general section, about the first name field. Calm, plain. Max about 80 characters."
+  },
+  "settings.section.recaps": {
+    "en": "Recaps",
+    "comment": "Settings screen (a standard iOS grouped form, opened from the Collection screen). Section header. A recap is the short story of your day or week, called 'Your day' and 'Your week'. Max about 20 characters."
+  },
+  "settings.recaps.pause": {
+    "en": "Pause recaps",
+    "comment": "Settings screen (a standard iOS grouped form, opened from the Collection screen). Switch: stop making daily and weekly recaps, for example while resting or injured. No reason is asked. Max about 30 characters."
+  },
+  "settings.recaps.mark": {
+    "en": "Factum mark on shares",
+    "comment": "Settings screen (a standard iOS grouped form, opened from the Collection screen). Switch: whether shared pictures carry the small Factum logo and name. 'Factum' is the app name, do not translate. Max about 34 characters."
+  },
+  "settings.recaps.footer": {
+    "en": "While paused, Today shows your numbers only. Nothing is lost.",
+    "comment": "Settings screen (a standard iOS grouped form, opened from the Collection screen). Small note under the recap switches. 'Today' is the name of the first tab. Warm, plain, no hint that pausing is bad. Max about 90 characters."
+  },
+  "settings.section.notifications": {
+    "en": "Notification",
+    "comment": "Settings screen (a standard iOS grouped form, opened from the Collection screen). Section header above the daily notification switch and time. Singular: there is at most one a day. Max about 20 characters."
+  },
+  "settings.notifications.toggle": {
+    "en": "Daily recap",
+    "comment": "Settings screen (a standard iOS grouped form, opened from the Collection screen). Switch that turns the one daily notification on or off. Max about 26 characters."
+  },
+  "settings.notifications.time": {
+    "en": "Time",
+    "comment": "Settings screen (a standard iOS grouped form, opened from the Collection screen). Row with a time picker: when the daily notification arrives. Max about 16 characters."
+  },
+  "settings.notifications.hide": {
+    "en": "Hide numbers when locked",
+    "comment": "Settings screen (a standard iOS grouped form, opened from the Collection screen). Switch: notifications and Lock Screen widgets show no distances or counts. 'Locked' means the iPhone's Lock Screen. Max about 34 characters."
+  },
+  "settings.notifications.denied": {
+    "en": "Notifications are off for Factum in iOS Settings.",
+    "comment": "Settings screen (a standard iOS grouped form, opened from the Collection screen). Note shown when the person has not allowed notifications; a button below opens the system Settings app. 'Factum' is the app name. No blame. Max about 70 characters."
+  },
+  "settings.notifications.footer": {
+    "en": "At most one a day, and only when there is something to show.",
+    "comment": "Settings screen (a standard iOS grouped form, opened from the Collection screen). Small note under the notification switches. 'One' means one notification. Max about 80 characters."
+  },
+  "settings.section.runs": {
+    "en": "Runs and walks",
+    "comment": "Settings screen (a standard iOS grouped form, opened from the Collection screen). Section header for options about runs and walks started in the Go tab. Max about 24 characters."
+  },
+  "settings.runs.spoken": {
+    "en": "Spoken countdowns",
+    "comment": "Settings screen (a standard iOS grouped form, opened from the Collection screen). Switch: a voice says how far it is to the next landmark while running, over music. Max about 28 characters."
+  },
+  "settings.runs.kinds": {
+    "en": "Kinds of feats",
+    "comment": "Settings screen (a standard iOS grouped form, opened from the Collection screen). Row that opens a list of switches for the kinds of landmarks a run may pass (places, history, animals and so on). Also the title of that list. Max about 26 characters."
+  },
+  "settings.runs.footer": {
+    "en": "The kinds that can come up as you run or walk.",
+    "comment": "Settings screen (a standard iOS grouped form, opened from the Collection screen). Small note under the runs section and under the list of kinds. 'Kinds' of real world landmarks passed during a run. Max about 70 characters."
+  },
+  "settings.section.access": {
+    "en": "Health and location",
+    "comment": "Settings screen (a standard iOS grouped form, opened from the Collection screen). Section header for the two system permissions. 'Health' is Apple's Health app; use its name in this language. Max about 30 characters."
+  },
+  "settings.health": {
+    "en": "Apple Health",
+    "comment": "Settings screen (a standard iOS grouped form, opened from the Collection screen). Row label for the connection to Apple's Health app; use Apple's name for it in this language."
+  },
+  "settings.health.asked": {
+    "en": "Set up",
+    "comment": "Settings screen (a standard iOS grouped form, opened from the Collection screen). Trailing status on the Apple Health row: the permission sheet has been shown. The app cannot know whether access was allowed, so this must not say 'allowed' or 'connected fully'. Max about 16 characters."
+  },
+  "settings.health.connect": {
+    "en": "Connect Apple Health",
+    "comment": "Settings screen (a standard iOS grouped form, opened from the Collection screen). Button that shows the system permission sheet for Apple Health. Use Apple's name for the Health app. Max about 30 characters."
+  },
+  "settings.health.how": {
+    "en": "To change what Factum can read, open the Health app, tap your picture, then Apps and choose Factum.",
+    "comment": "Settings screen (a standard iOS grouped form, opened from the Collection screen). Small help text under the Apple Health row. It describes the path inside Apple's Health app: profile picture at the top, then 'Apps' under Privacy, then this app. Use the same words the Health app uses in this language. 'Factum' is the app name. Max about 140 characters."
+  },
+  "settings.location": {
+    "en": "Location",
+    "comment": "Settings screen (a standard iOS grouped form, opened from the Collection screen). Row label for location permission status. A noun. Max about 20 characters."
+  },
+  "settings.location.notasked": {
+    "en": "Asked when you tap Go",
+    "comment": "Settings screen (a standard iOS grouped form, opened from the Collection screen). Status on the Location row before the permission was ever asked. 'Go' is the name of the third tab, which starts a run; use the same word as that tab. Max about 28 characters."
+  },
+  "settings.location.off": {
+    "en": "Off",
+    "comment": "Settings screen (a standard iOS grouped form, opened from the Collection screen). Status on the Location row: the person has not allowed location. Max about 12 characters."
+  },
+  "settings.location.on": {
+    "en": "While you run",
+    "comment": "Settings screen (a standard iOS grouped form, opened from the Collection screen). Status on the Location row: location is used only during a run or walk. Max about 24 characters."
+  },
+  "settings.location.footer": {
+    "en": "Location is used only during a run or walk you start. Without it, runs still count your distance, without a map.",
+    "comment": "Settings screen (a standard iOS grouped form, opened from the Collection screen). Small note under the Health and location section. Max about 140 characters."
+  },
+  "settings.open.system": {
+    "en": "Open iOS Settings",
+    "comment": "Settings screen (a standard iOS grouped form, opened from the Collection screen). Button that opens this app's page in the iPhone's Settings app. 'iOS Settings' means Apple's Settings app. Max about 30 characters."
+  },
+  "settings.section.about": {
+    "en": "About",
+    "comment": "Settings screen (a standard iOS grouped form, opened from the Collection screen). Section header above sources, privacy and terms. Max about 20 characters."
+  },
+  "settings.sources": {
+    "en": "Photos and sources",
+    "comment": "Settings screen (a standard iOS grouped form, opened from the Collection screen). Row that opens a page listing where the photos and facts come from. Also the title of that page. Max about 30 characters."
+  },
+  "settings.privacy": {
+    "en": "Privacy",
+    "comment": "Settings screen (a standard iOS grouped form, opened from the Collection screen). Row that opens the privacy page, and the title of that page. Max about 20 characters."
+  },
+  "settings.delete": {
+    "en": "Delete all my data",
+    "comment": "Settings screen (a standard iOS grouped form, opened from the Collection screen). Red button at the bottom that erases everything the app keeps. Max about 30 characters."
+  },
+  "settings.delete.title": {
+    "en": "Delete everything Factum keeps?",
+    "comment": "Settings screen (a standard iOS grouped form, opened from the Collection screen). Title of the confirmation before erasing all data. 'Factum' is the app name. Max about 40 characters."
+  },
+  "settings.delete.confirm": {
+    "en": "Delete everything",
+    "comment": "Settings screen (a standard iOS grouped form, opened from the Collection screen). Red button that confirms erasing all data. Max about 24 characters."
+  },
+  "settings.delete.message": {
+    "en": "Your Collection, recaps, runs and settings on this iPhone are removed. This cannot be undone.",
+    "comment": "Settings screen (a standard iOS grouped form, opened from the Collection screen). Text of the confirmation before erasing all data. 'Collection' is the name of the second tab. Plain and exact. Max about 120 characters."
+  },
+  "settings.delete.footer": {
+    "en": "Workouts saved in Apple Health stay there. Delete them in the Health app.",
+    "comment": "Settings screen (a standard iOS grouped form, opened from the Collection screen). Small note under the delete button. Use Apple's names for Apple Health and the Health app. Max about 90 characters."
+  },
+  "settings.sources.photos": {
+    "en": "Photos",
+    "comment": "Settings screen (a standard iOS grouped form, opened from the Collection screen). Header on the sources page above the list of photo licences. Max about 16 characters."
+  },
+  "settings.sources.facts": {
+    "en": "Facts",
+    "comment": "Settings screen (a standard iOS grouped form, opened from the Collection screen). Header on the sources page above the list of websites the figures come from. Max about 16 characters."
+  },
+  "settings.sources.footer": {
+    "en": "Every item in your Collection links to the exact page its figure comes from.",
+    "comment": "Settings screen (a standard iOS grouped form, opened from the Collection screen). Note under the list of websites. 'Collection' is the name of the second tab. Max about 90 characters."
+  },
+  "settings.privacy.device": {
+    "en": "Factum has no accounts, no server, no ads and no tracking. Your data stays on your devices.",
+    "comment": "Privacy page (opened from Settings and from the subscription screen), a short list of plain statements. First statement. 'Factum' is the app name. Max about 120 characters."
+  },
+  "settings.privacy.health": {
+    "en": "Health data is read to work out your comparisons. It is never sent anywhere, and never put into iCloud.",
+    "comment": "Privacy page (opened from Settings and from the subscription screen), a short list of plain statements. About Apple Health data. Use Apple's name for Health. Max about 120 characters."
+  },
+  "settings.privacy.location": {
+    "en": "Location is used only while a run or walk you started is running. Routes are saved in Apple Health and on this iPhone.",
+    "comment": "Privacy page (opened from Settings and from the subscription screen), a short list of plain statements. About location. Use Apple's name for Health. Max about 140 characters."
+  },
+  "settings.privacy.sharing": {
+    "en": "Nothing is shared until you share it. Shared pictures hold only what you can see on them, never a route or your location.",
+    "comment": "Privacy page (opened from Settings and from the subscription screen), a short list of plain statements. About share pictures. Max about 140 characters."
+  },
+  "settings.privacy.purchases": {
+    "en": "Purchases are handled by Apple. Factum does not learn who you are.",
+    "comment": "Privacy page (opened from Settings and from the subscription screen), a short list of plain statements. About subscriptions. 'Factum' and 'Apple' are names. Max about 90 characters."
+  },
+  "settings.privacy.delete": {
+    "en": "You can delete everything Factum keeps in Settings, under Delete all my data.",
+    "comment": "Privacy page (opened from Settings and from the subscription screen), a short list of plain statements. Last statement; 'Delete all my data' is the button's label on the Settings screen, keep it matching. Max about 110 characters."
+  }
+}

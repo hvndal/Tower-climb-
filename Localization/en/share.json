@@ -1,0 +1,350 @@
+{
+  "share.action.share": {
+    "en": "Share",
+    "comment": "Glass bar at the bottom of the last recap card, over a photo. Five round buttons with a one word label under each: Share, Share all, My photo, Save, Edit. This is the main lime button. It opens the iOS share sheet with one finished picture. Verb. Max 10 characters. Plain."
+  },
+  "share.action.shareAll": {
+    "en": "Share all",
+    "comment": "Glass bar at the bottom of the last recap card, over a photo. Five round buttons with a one word label under each: Share, Share all, My photo, Save, Edit. This one opens the iOS share sheet with one picture for every card of the recap. Max 11 characters. Plain."
+  },
+  "share.action.photo": {
+    "en": "My photo",
+    "comment": "Glass bar at the bottom of the last recap card, over a photo. Five round buttons with a one word label under each: Share, Share all, My photo, Save, Edit. Puts the Factum sticker on a photo the person picks. 'My' is the person. Max 11 characters. Plain."
+  },
+  "share.action.save": {
+    "en": "Save",
+    "comment": "Glass bar at the bottom of the last recap card, over a photo. Five round buttons with a one word label under each: Share, Share all, My photo, Save, Edit. Saves the picture to the Photos app. Verb. Max 10 characters. Plain."
+  },
+  "share.action.edit": {
+    "en": "Edit",
+    "comment": "Glass bar at the bottom of the last recap card, over a photo. Five round buttons with a one word label under each: Share, Share all, My photo, Save, Edit. Opens a sheet to change the picture before sharing. Verb. Max 10 characters. Plain."
+  },
+  "share.button.card": {
+    "en": "Share this card",
+    "comment": "VoiceOver name of the small round share button (an arrow icon) next to the close button on a recap story card. Opens the share sheet with a picture of that card. Max 40 characters. Plain."
+  },
+  "share.all.save": {
+    "en": "Save all to Photos",
+    "comment": "Item of the menu that appears on a long press of the 'Share all' button on the last recap card (also a VoiceOver action there): saves one picture per recap card to the Photos app. 'Photos' is Apple's app name; use its local name. Max 34 characters. Plain."
+  },
+  "share.cancel": {
+    "en": "Cancel",
+    "comment": "Cancel button of the alert 'Factum cannot add to Photos'. Max 12 characters. Use the iOS wording for Cancel."
+  },
+  "share.ok": {
+    "en": "OK",
+    "comment": "The only button of a small information alert on the sharing screens. Max 8 characters. Use the iOS wording for OK."
+  },
+  "share.save.done": {
+    "en": "Saved to Photos",
+    "comment": "Title of a short alert after pictures were saved to the Photos app. %lld is how many were saved and only picks the plural form; it need not appear for one. 'Photos' is Apple's app name. Max 40 characters. Calm, no exclamation mark.",
+    "plural": {
+      "arg": 1,
+      "selectorOnly": true,
+      "one": "Saved to Photos",
+      "other": "Saved %lld pictures to Photos"
+    }
+  },
+  "share.save.denied.title": {
+    "en": "Factum cannot add to Photos",
+    "comment": "Title of an alert shown when the person has not allowed Factum to add pictures to the Photos app. 'Factum' is the app name, never translated. Max 45 characters. Plain, not blaming."
+  },
+  "share.save.denied.message": {
+    "en": "To save pictures, allow Factum to add photos in Settings.",
+    "comment": "Body of the alert titled 'Factum cannot add to Photos'. Buttons below: 'Open Settings' and Cancel. 'Settings' is the iOS app. Max 120 characters. Helpful, not blaming."
+  },
+  "share.save.openSettings": {
+    "en": "Open Settings",
+    "comment": "Button in the 'Factum cannot add to Photos' alert. Opens the iOS Settings app. Max 22 characters. Use the iOS wording."
+  },
+  "share.save.failed": {
+    "en": "The picture could not be saved.",
+    "comment": "Title of a short alert when saving to the Photos app failed. One button: OK. Max 50 characters. Calm, plain."
+  },
+  "share.error.render": {
+    "en": "The picture could not be made.",
+    "comment": "Title of a short alert when the app could not create the picture to share. One button: OK. Max 50 characters. Calm, plain."
+  },
+  "share.edit.title": {
+    "en": "Your card",
+    "comment": "Sheet 'Your card', opened from the last recap card to change the picture before sharing. A preview of the picture is at the top, controls below. This is the sheet's title. 'Card' is the picture about to be shared. Max 24 characters."
+  },
+  "share.edit.format": {
+    "en": "Format",
+    "comment": "Sheet 'Your card', opened from the last recap card to change the picture before sharing. A preview of the picture is at the top, controls below. Heading of a three-part segmented control: Story, Post, My photo. Max 16 characters."
+  },
+  "share.format.story": {
+    "en": "Story",
+    "comment": "Sheet 'Your card', opened from the last recap card to change the picture before sharing. A preview of the picture is at the top, controls below. Segment: a tall 9:16 picture for stories and short video apps. Use the word social apps use for a story. Max 10 characters."
+  },
+  "share.format.post": {
+    "en": "Post",
+    "comment": "Sheet 'Your card', opened from the last recap card to change the picture before sharing. A preview of the picture is at the top, controls below. Segment: a 4:5 picture for a feed post. Use the word social apps use for a post. Max 10 characters."
+  },
+  "share.format.sticker": {
+    "en": "My photo",
+    "comment": "Sheet 'Your card', opened from the last recap card to change the picture before sharing. A preview of the picture is at the top, controls below. Segment: the Factum sticker on the person's own photo. Max 11 characters."
+  },
+  "share.edit.name": {
+    "en": "Show my name",
+    "comment": "Sheet 'Your card', opened from the last recap card to change the picture before sharing. A preview of the picture is at the top, controls below. Switch: whether the person's first name appears on the picture. Max 30 characters."
+  },
+  "share.edit.flights": {
+    "en": "Show flights",
+    "comment": "Sheet 'Your card', opened from the last recap card to change the picture before sharing. A preview of the picture is at the top, controls below. Switch: whether the number of flights of stairs climbed appears on the picture. 'Flights' means flights of stairs. Max 30 characters."
+  },
+  "share.edit.date": {
+    "en": "Show the date",
+    "comment": "Sheet 'Your card', opened from the last recap card to change the picture before sharing. A preview of the picture is at the top, controls below. Switch: whether the date of the day or week appears on the picture. Max 30 characters."
+  },
+  "share.edit.mark": {
+    "en": "Factum mark",
+    "comment": "Sheet 'Your card', opened from the last recap card to change the picture before sharing. A preview of the picture is at the top, controls below. Switch: whether the small Factum logo and name appear on the picture. 'Factum' is the app name, never translated. Max 30 characters."
+  },
+  "share.edit.done": {
+    "en": "Done",
+    "comment": "Sheet 'Your card', opened from the last recap card to change the picture before sharing. A preview of the picture is at the top, controls below. Button that closes the sheet. Max 10 characters. Use the iOS wording for Done."
+  },
+  "share.mark.hide": {
+    "en": "Factum mark, shown. Double tap to hide.",
+    "comment": "VoiceOver label of the Factum logo on the picture preview when it is on. Tapping it removes the logo from the picture. 'Factum' is the app name. Max 60 characters."
+  },
+  "share.mark.show": {
+    "en": "Factum mark, hidden. Double tap to show.",
+    "comment": "VoiceOver label of the empty, dashed place on the picture preview where the Factum logo was. Tapping it puts the logo back. 'Factum' is the app name. Max 60 characters."
+  },
+  "share.photo.title": {
+    "en": "My photo",
+    "comment": "Screen 'My photo': the person's own photo fills it, with a small dark sticker on top (a sentence such as 'I almost circled the Colosseum ten times.') that can be moved, resized and turned. Screen title. Max 20 characters."
+  },
+  "share.photo.change": {
+    "en": "Change photo",
+    "comment": "Screen 'My photo': the person's own photo fills it, with a small dark sticker on top (a sentence such as 'I almost circled the Colosseum ten times.') that can be moved, resized and turned. Button to pick a different photo. Max 24 characters."
+  },
+  "share.photo.hint": {
+    "en": "Drag, pinch and turn the sticker.",
+    "comment": "Screen 'My photo': the person's own photo fills it, with a small dark sticker on top (a sentence such as 'I almost circled the Colosseum ten times.') that can be moved, resized and turned. One line of help under the picture: move with one finger, resize by pinching, rotate with two fingers. Max 60 characters. Friendly, short."
+  },
+  "share.photo.failed": {
+    "en": "That photo could not be opened.",
+    "comment": "Screen 'My photo': the person's own photo fills it, with a small dark sticker on top (a sentence such as 'I almost circled the Colosseum ten times.') that can be moved, resized and turned. Title of a short alert when the chosen photo could not be loaded. One button: OK. Max 50 characters. Calm."
+  },
+  "share.photo.sticker": {
+    "en": "Sticker",
+    "comment": "Screen 'My photo': the person's own photo fills it, with a small dark sticker on top (a sentence such as 'I almost circled the Colosseum ten times.') that can be moved, resized and turned. VoiceOver name of the movable sticker itself. Swiping up or down makes it bigger or smaller; named actions move and turn it. Max 20 characters."
+  },
+  "share.photo.move.up": {
+    "en": "Move up",
+    "comment": "Screen 'My photo': the person's own photo fills it, with a small dark sticker on top (a sentence such as 'I almost circled the Colosseum ten times.') that can be moved, resized and turned. VoiceOver action that moves the sticker a little towards the top. Max 20 characters."
+  },
+  "share.photo.move.down": {
+    "en": "Move down",
+    "comment": "Screen 'My photo': the person's own photo fills it, with a small dark sticker on top (a sentence such as 'I almost circled the Colosseum ten times.') that can be moved, resized and turned. VoiceOver action that moves the sticker a little towards the bottom. Max 20 characters."
+  },
+  "share.photo.move.left": {
+    "en": "Move left",
+    "comment": "Screen 'My photo': the person's own photo fills it, with a small dark sticker on top (a sentence such as 'I almost circled the Colosseum ten times.') that can be moved, resized and turned. VoiceOver action that moves the sticker a little to the left of the screen (a physical direction, not reading order). Max 20 characters."
+  },
+  "share.photo.move.right": {
+    "en": "Move right",
+    "comment": "Screen 'My photo': the person's own photo fills it, with a small dark sticker on top (a sentence such as 'I almost circled the Colosseum ten times.') that can be moved, resized and turned. VoiceOver action that moves the sticker a little to the right of the screen (a physical direction, not reading order). Max 20 characters."
+  },
+  "share.photo.turn.left": {
+    "en": "Turn left",
+    "comment": "Screen 'My photo': the person's own photo fills it, with a small dark sticker on top (a sentence such as 'I almost circled the Colosseum ten times.') that can be moved, resized and turned. VoiceOver action that rotates the sticker a little anticlockwise. Max 24 characters."
+  },
+  "share.photo.turn.right": {
+    "en": "Turn right",
+    "comment": "Screen 'My photo': the person's own photo fills it, with a small dark sticker on top (a sentence such as 'I almost circled the Colosseum ten times.') that can be moved, resized and turned. VoiceOver action that rotates the sticker a little clockwise. Max 24 characters."
+  },
+  "share.image.example": {
+    "en": "Example day",
+    "comment": "Text drawn on the picture that the person shares with friends, who may never have heard of Factum. Small line at the top when the numbers are made up sample data and not the person's own. Max 24 characters. Plain."
+  },
+  "share.image.number.today": {
+    "en": "I moved %@ today.",
+    "comment": "Text drawn on the picture that the person shares with friends, who may never have heard of Factum. Big headline, first person. %@ is a distance with its unit, such as '5.2 km' or '3.2 mi'; it is drawn in lime, so keep it as one piece. 'Moved' covers walking, running and wheelchair pushing; never use a verb that means walked. Max 40 characters."
+  },
+  "share.image.number.week": {
+    "en": "I moved %@ this week.",
+    "comment": "Text drawn on the picture that the person shares with friends, who may never have heard of Factum. Big headline, first person, for a week. %@ is a distance with its unit, such as '38.4 km', drawn in lime. 'Moved' covers walking, running and wheelchair pushing; never use a verb that means walked. Max 44 characters."
+  },
+  "share.image.number.month": {
+    "en": "I moved %@ this month.",
+    "comment": "Text drawn on the picture that the person shares with friends, who may never have heard of Factum. Big headline, first person, for a month. %@ is a distance with its unit, drawn in lime. 'Moved' covers walking, running and wheelchair pushing; never use a verb that means walked. Max 45 characters."
+  },
+  "share.image.number.past": {
+    "en": "I moved %@.",
+    "comment": "Text drawn on the picture that the person shares with friends, who may never have heard of Factum. Big headline, first person, for a day or week that is over; the date is written in a small line above it. %@ is a distance with its unit, drawn in lime. 'Moved' covers walking, running and wheelchair pushing. Max 36 characters."
+  },
+  "share.image.number.detail.foot": {
+    "en": "On foot",
+    "comment": "Text drawn on the picture that the person shares with friends, who may never have heard of Factum. Small line under the headline 'I moved 5.2 km today.': the distance was walked or run, not cycled. Under it are small totals such as steps and flights. Max 24 characters."
+  },
+  "share.image.number.detail.wheelchair": {
+    "en": "In my wheelchair",
+    "comment": "Text drawn on the picture that the person shares with friends, who may never have heard of Factum. Small line under the headline 'I moved 5.2 km today.' for a wheelchair user: the distance was covered in their wheelchair. Under it is the number of pushes. Never a word about walking or steps. Max 28 characters."
+  },
+  "share.image.foot.today": {
+    "en": "%@ on foot today",
+    "comment": "Text drawn on the picture that the person shares with friends, who may never have heard of Factum. Small line under a comparison headline such as 'I almost circled the Colosseum ten times.', for today. %@ is a distance with its unit, such as '5.2 km'. 'On foot' means walked or run. The Factum logo may sit on the same line, so max 34 characters."
+  },
+  "share.image.pushed.today": {
+    "en": "%@ pushed today",
+    "comment": "Text drawn on the picture that the person shares with friends, who may never have heard of Factum. Small line under a comparison headline, for a wheelchair user, for today. %@ is a distance with its unit, such as '5.2 km'. 'Pushed' means covered by pushing a wheelchair; never walked. The Factum logo may sit on the same line, so max 34 characters."
+  },
+  "share.image.foot.soFar": {
+    "en": "%@ on foot so far today",
+    "comment": "Text drawn on the picture that the person shares with friends, who may never have heard of Factum. Small line under a comparison headline such as 'I almost circled the Colosseum ten times.', while the day is not over yet. %@ is a distance with its unit, such as '5.2 km'. 'On foot' means walked or run. The Factum logo may sit on the same line, so max 34 characters."
+  },
+  "share.image.pushed.soFar": {
+    "en": "%@ pushed so far today",
+    "comment": "Text drawn on the picture that the person shares with friends, who may never have heard of Factum. Small line under a comparison headline, for a wheelchair user, while the day is not over yet. %@ is a distance with its unit, such as '5.2 km'. 'Pushed' means covered by pushing a wheelchair; never walked. The Factum logo may sit on the same line, so max 34 characters."
+  },
+  "share.image.foot.week": {
+    "en": "%@ on foot this week",
+    "comment": "Text drawn on the picture that the person shares with friends, who may never have heard of Factum. Small line under a comparison headline such as 'I almost circled the Colosseum ten times.', for this week. %@ is a distance with its unit, such as '5.2 km'. 'On foot' means walked or run. The Factum logo may sit on the same line, so max 34 characters."
+  },
+  "share.image.pushed.week": {
+    "en": "%@ pushed this week",
+    "comment": "Text drawn on the picture that the person shares with friends, who may never have heard of Factum. Small line under a comparison headline, for a wheelchair user, for this week. %@ is a distance with its unit, such as '5.2 km'. 'Pushed' means covered by pushing a wheelchair; never walked. The Factum logo may sit on the same line, so max 34 characters."
+  },
+  "share.image.foot.month": {
+    "en": "%@ on foot this month",
+    "comment": "Text drawn on the picture that the person shares with friends, who may never have heard of Factum. Small line under a comparison headline such as 'I almost circled the Colosseum ten times.', for this month. %@ is a distance with its unit, such as '5.2 km'. 'On foot' means walked or run. The Factum logo may sit on the same line, so max 34 characters."
+  },
+  "share.image.pushed.month": {
+    "en": "%@ pushed this month",
+    "comment": "Text drawn on the picture that the person shares with friends, who may never have heard of Factum. Small line under a comparison headline, for a wheelchair user, for this month. %@ is a distance with its unit, such as '5.2 km'. 'Pushed' means covered by pushing a wheelchair; never walked. The Factum logo may sit on the same line, so max 34 characters."
+  },
+  "share.image.foot.past": {
+    "en": "%@ on foot",
+    "comment": "Text drawn on the picture that the person shares with friends, who may never have heard of Factum. Small line under a comparison headline for a day or week that is over (the date is written above). %@ is a distance with its unit. 'On foot' means walked or run. Max 28 characters."
+  },
+  "share.image.pushed.past": {
+    "en": "%@ pushed",
+    "comment": "Text drawn on the picture that the person shares with friends, who may never have heard of Factum. Small line under a comparison headline for a wheelchair user, for a day or week that is over (the date is written above). %@ is a distance with its unit. 'Pushed' means covered by pushing a wheelchair. Max 28 characters."
+  },
+  "share.image.flights.today": {
+    "en": "%lld flights of stairs today",
+    "comment": "Text drawn on the picture that the person shares with friends, who may never have heard of Factum. Small line under a comparison about height, such as 'I climbed about the height of the Colosseum.': the flights of stairs climbed today. %lld is the number of flights (always 1 or more). Max 34 characters.",
+    "plural": {
+      "arg": 1,
+      "one": "%lld flight of stairs today",
+      "other": "%lld flights of stairs today"
+    }
+  },
+  "share.image.flights.week": {
+    "en": "%lld flights of stairs this week",
+    "comment": "Text drawn on the picture that the person shares with friends, who may never have heard of Factum. Small line under a comparison about height, such as 'I climbed about the height of the Colosseum.': the flights of stairs climbed this week. %lld is the number of flights (always 1 or more). Max 34 characters.",
+    "plural": {
+      "arg": 1,
+      "one": "%lld flight of stairs this week",
+      "other": "%lld flights of stairs this week"
+    }
+  },
+  "share.image.flights.month": {
+    "en": "%lld flights of stairs this month",
+    "comment": "Text drawn on the picture that the person shares with friends, who may never have heard of Factum. Small line under a comparison about height, such as 'I climbed about the height of the Colosseum.': the flights of stairs climbed this month. %lld is the number of flights (always 1 or more). Max 34 characters.",
+    "plural": {
+      "arg": 1,
+      "one": "%lld flight of stairs this month",
+      "other": "%lld flights of stairs this month"
+    }
+  },
+  "share.image.flights.past": {
+    "en": "%lld flights of stairs",
+    "comment": "Text drawn on the picture that the person shares with friends, who may never have heard of Factum. Small line under a comparison about height, such as 'I climbed about the height of the Colosseum.': the flights of stairs climbed in a period that is over (the date is written above). %lld is the number of flights (always 1 or more). Max 34 characters.",
+    "plural": {
+      "arg": 1,
+      "one": "%lld flight of stairs",
+      "other": "%lld flights of stairs"
+    }
+  },
+  "share.image.bestDay.one": {
+    "en": "%@ did the heavy lifting.",
+    "comment": "Text drawn on the picture that the person shares with friends, who may never have heard of Factum. Big headline about the busiest day of the week. %@ is a weekday name such as 'Saturday', drawn in lime. It means that day contributed the most distance. Dry and playful, never boastful. If the weekday needs a different grammatical case in your language, rewrite so it stands alone. Max 44 characters."
+  },
+  "share.image.bestDay.two": {
+    "en": "%1$@ and %2$@ did the heavy lifting.",
+    "comment": "Text drawn on the picture that the person shares with friends, who may never have heard of Factum. Big headline when two days of the week were about equal and the busiest. %1$@ and %2$@ are weekday names such as 'Saturday' and 'Sunday'; the first is drawn in lime. Same tone as the one day headline. Max 60 characters."
+  },
+  "share.image.bestDay.detail.foot": {
+    "en": "%@ on foot on my best day",
+    "comment": "Text drawn on the picture that the person shares with friends, who may never have heard of Factum. Small line under '%@ did the heavy lifting.'. %@ is that day's distance with its unit, such as '9.6 km', walked or run. Max 40 characters."
+  },
+  "share.image.bestDay.detail.wheelchair": {
+    "en": "%@ pushed on my best day",
+    "comment": "Text drawn on the picture that the person shares with friends, who may never have heard of Factum. Small line under the busiest day headline, for a wheelchair user. %@ is that day's distance with its unit, covered by pushing. Max 40 characters."
+  },
+  "share.image.about": {
+    "en": "about %@",
+    "comment": "Text drawn on the picture that the person shares with friends, who may never have heard of Factum. Small label at the top of a lime line that shows how high the person climbed, beside a photo. %@ is a height with its unit, such as '48 m' or '157 ft'. It is an estimate, so keep the word for 'about'. Max 18 characters."
+  },
+  "share.image.start": {
+    "en": "start",
+    "comment": "Text drawn on the picture that the person shares with friends, who may never have heard of Factum. Tiny label at the beginning of a lime progress line along a race route; the other end shows the full distance, such as '42.2 km'. Lower case in English. Max 12 characters."
+  },
+  "share.image.stat.onFoot": {
+    "en": "on foot",
+    "comment": "Text drawn on the picture that the person shares with friends, who may never have heard of Factum. Tiny label under a big total such as '38.4 km' in a row of two or three totals. Means walked or run. Lower case in English. Max 12 characters."
+  },
+  "share.image.stat.pushed": {
+    "en": "pushed",
+    "comment": "Text drawn on the picture that the person shares with friends, who may never have heard of Factum. Tiny label under a big distance total for a wheelchair user, such as '38.4 km'. Means covered by pushing a wheelchair. Lower case in English. Max 12 characters."
+  },
+  "share.image.stat.bestDay": {
+    "en": "best day",
+    "comment": "Text drawn on the picture that the person shares with friends, who may never have heard of Factum. Tiny label under a short weekday name such as 'Sat' in a row of totals: the day with the most distance. Lower case in English. Max 12 characters."
+  },
+  "share.image.stat.flights": {
+    "en": "flights",
+    "comment": "Text drawn on the picture that the person shares with friends, who may never have heard of Factum. Tiny label under a big number: flights of stairs climbed. The number is drawn separately above; %lld is that number and only picks the plural form, so do not write it. Lower case in English. Max 12 characters.",
+    "plural": {
+      "arg": 1,
+      "selectorOnly": true,
+      "one": "flight",
+      "other": "flights"
+    }
+  },
+  "share.image.stat.steps": {
+    "en": "steps",
+    "comment": "Text drawn on the picture that the person shares with friends, who may never have heard of Factum. Tiny label under a big number: steps. The number is drawn separately above; %lld is that number and only picks the plural form, so do not write it. Lower case in English. Max 12 characters.",
+    "plural": {
+      "arg": 1,
+      "selectorOnly": true,
+      "one": "step",
+      "other": "steps"
+    }
+  },
+  "share.image.stat.pushes": {
+    "en": "pushes",
+    "comment": "Text drawn on the picture that the person shares with friends, who may never have heard of Factum. Tiny label under a big number: wheelchair pushes. The number is drawn separately above; %lld is that number and only picks the plural form, so do not write it. Lower case in English. Max 12 characters.",
+    "plural": {
+      "arg": 1,
+      "selectorOnly": true,
+      "one": "push",
+      "other": "pushes"
+    }
+  },
+  "share.edit.style": {
+    "en": "Style",
+    "comment": "Three-part segmented control that changes how the shared picture looks, in the sheet 'Your card' and on the 'My photo' screen: Classic, Plain, Lime. This is the control's name, read by VoiceOver; it is not shown. Max 16 characters."
+  },
+  "share.style.classic": {
+    "en": "Classic",
+    "comment": "Three-part segmented control that changes how the shared picture looks, in the sheet 'Your card' and on the 'My photo' screen: Classic, Plain, Lime. Segment: the normal look, with a photo behind white and lime words. Free. Max 10 characters."
+  },
+  "share.style.plain": {
+    "en": "Plain",
+    "comment": "Three-part segmented control that changes how the shared picture looks, in the sheet 'Your card' and on the 'My photo' screen: Classic, Plain, Lime. Segment: no photo behind the words, or a sticker without its dark tile. Needs Factum Pro. Max 10 characters."
+  },
+  "share.style.lime": {
+    "en": "Lime",
+    "comment": "Three-part segmented control that changes how the shared picture looks, in the sheet 'Your card' and on the 'My photo' screen: Classic, Plain, Lime. Segment: a bright lime green background with dark words. The word for the colour lime (yellow green). Needs Factum Pro. Max 10 characters."
+  },
+  "share.style.pro": {
+    "en": "Plain and Lime come with Factum Pro.",
+    "comment": "Three-part segmented control that changes how the shared picture looks, in the sheet 'Your card' and on the 'My photo' screen: Classic, Plain, Lime. One line under the control, shown to people without the paid plan. Use the same words as the segments 'Plain' and 'Lime'. 'Factum Pro' is the product name, never translated. Max 60 characters. Matter of fact, no selling."
+  }
+}

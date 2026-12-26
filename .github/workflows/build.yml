@@ -12,7 +12,7 @@ concurrency:
 jobs:
   build:
     runs-on: xcode-27
-    timeout-minutes: 90
+    timeout-minutes: 150
     steps:
       - uses: actions/checkout@v7
 
@@ -36,6 +36,7 @@ jobs:
         run: |
           status=0
           python3 scripts/build_strings.py > build/logs/strings.log 2>&1 || status=$?
+          python3 scripts/ci.py words >> build/logs/strings.log 2>&1 || status=$?
           cat build/logs/strings.log
           exit $status
 
@@ -84,7 +85,7 @@ jobs:
         id: simulator
         if: ${{ !cancelled() && steps.generate.outcome == 'success' }}
         run: |
-          UDID=$(python3 scripts/ci.py simulator "iPhone 17")
+          UDID=$(python3 scripts/ci.py simulator large)
           echo "udid=$UDID" >> "$GITHUB_OUTPUT"
           xcrun simctl bootstatus "$UDID" -b > build/logs/simulator.log 2>&1
           tail -n 5 build/logs/simulator.log
@@ -101,24 +102,54 @@ jobs:
           tail -n 25 build/logs/test-build.log
           exit $status
 
-      - name: App and UI tests
+      # Unit tests and every screenshot at default and largest text. The language screenshots wait
+      # for the small iPhone.
+      - name: App and UI tests, large iPhone
         if: ${{ !cancelled() && steps.build_tests.outcome == 'success' }}
         run: |
           status=0
           xcodebuild test-without-building -project Factum.xcodeproj -scheme Factum \
             -destination "platform=iOS Simulator,id=${{ steps.simulator.outputs.udid }}" \
             -parallel-testing-enabled NO \
-            -derivedDataPath build/dd -resultBundlePath build/Factum.xcresult > build/logs/app-tests.log 2>&1 || status=$?
+            -test-timeouts-enabled YES -default-test-execution-time-allowance 600 \
+            -skip-testing:FactumUITests/LanguageScreenshotTests \
+            -derivedDataPath build/dd -resultBundlePath build/Factum-large.xcresult > build/logs/app-tests.log 2>&1 || status=$?
           tail -n 40 build/logs/app-tests.log
           exit $status
+
+      - name: UI tests, small iPhone
+        if: ${{ !cancelled() && steps.build_tests.outcome == 'success' }}
+        run: |
+          status=0
+          xcrun simctl shutdown "${{ steps.simulator.outputs.udid }}" || true
+          UDID=$(python3 scripts/ci.py simulator small)
+          xcrun simctl bootstatus "$UDID" -b > build/logs/simulator-small.log 2>&1
+          xcodebuild test-without-building -project Factum.xcodeproj -scheme Factum \
+            -destination "platform=iOS Simulator,id=$UDID" \
+            -parallel-testing-enabled NO \
+            -test-timeouts-enabled YES -default-test-execution-time-allowance 900 \
+            -only-testing:FactumUITests \
+            -derivedDataPath build/dd -resultBundlePath build/Factum-small.xcresult > build/logs/ui-tests-small.log 2>&1 || status=$?
+          xcrun simctl shutdown "$UDID" || true
+          tail -n 40 build/logs/ui-tests-small.log
+          exit $status
+
+      # Best effort: there are no watch UI tests, only a picture of the app in demo mode.
+      - name: Watch screenshot
+        if: ${{ !cancelled() && steps.generate.outcome == 'success' }}
+        continue-on-error: true
+        timeout-minutes: 10
+        run: python3 scripts/ci.py watch build/dd-watch/Build/Products build/screenshots/watch > build/logs/watch-screenshot.log 2>&1
 
       - name: Export screenshots
         if: ${{ !cancelled() }}
         run: |
-          if [ -d build/Factum.xcresult ]; then
-            xcrun xcresulttool export attachments --path build/Factum.xcresult --output-path build/screenshots
-            python3 scripts/ci.py screenshots build/screenshots
-          fi
+          for size in large small; do
+            if [ -d "build/Factum-$size.xcresult" ]; then
+              xcrun xcresulttool export attachments --path "build/Factum-$size.xcresult" --output-path "build/screenshots/$size"
+              python3 scripts/ci.py screenshots "build/screenshots/$size"
+            fi
+          done
 
       - name: Error summary
         if: ${{ always() }}
@@ -152,5 +183,6 @@ jobs:
           name: logs
           path: |
             build/logs
-            build/Factum.xcresult
+            build/Factum-large.xcresult
+            build/Factum-small.xcresult
           if-no-files-found: warn

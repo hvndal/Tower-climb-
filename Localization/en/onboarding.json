@@ -1,0 +1,30 @@
+{
+  "onboarding.welcome.headline": {
+    "en": "You did something great today.\nSee what.",
+    "comment": "Welcome screen on first launch: large heavy headline over a photo of a runner, bottom left, under it the buttons 'Connect Apple Health' and 'Not now'. 'Factum' logo at the top. The last short sentence is drawn in lime. Keep the line break before it. Warm and dry, no exclamation marks. Max about 55 characters."
+  },
+  "onboarding.welcome.highlight": {
+    "en": "See what.",
+    "comment": "Not shown separately: the part of the welcome headline drawn in lime. Must be copied exactly from the end of your translation of onboarding.welcome.headline, the same characters and punctuation."
+  },
+  "onboarding.welcome.connect": {
+    "en": "Connect Apple Health",
+    "comment": "Main lime button on the welcome screen; opens the system Health permission sheet. 'Apple Health' is Apple's app name: use Apple's name for it in your language. Max about 30 characters."
+  },
+  "onboarding.welcome.notnow": {
+    "en": "Not now",
+    "comment": "Second, glass button on the welcome screen under 'Connect Apple Health'. Opens the app with a clearly labelled example day instead. Max about 20 characters."
+  },
+  "onboarding.connect.failed": {
+    "en": "Apple Health didn’t open. Try again.",
+    "comment": "Small line above the buttons on the welcome screen if the Health permission request itself failed (not when the person declines). Max about 60 characters."
+  },
+  "onboarding.notifications.body": {
+    "en": "One notification a day at most, in the evening, and only when you’ve moved. No numbers on your Lock Screen.",
+    "comment": "Shown once, after the person's first reveal, above the 'Continue' button that brings up the system notification permission prompt. Explains what notifications they would get. Plain and honest. Max about 120 characters. The same text is also the message of an alert on the Today screen."
+  },
+  "onboarding.continue": {
+    "en": "Continue",
+    "comment": "Lime button after the first reveal. If notifications have not been asked about, it brings up the system prompt, then opens the app. Max about 16 characters. Also the only button of the same question when it appears as an alert on the Today screen."
+  }
+}

@@ -13,7 +13,8 @@ FactumKit/Sources/
 App/               iPhone app. Features/<name>/, Intents/, AppIcon.icon, Resources/ (generated)
 Watch/             watch app          WatchWidgets/  complications
 Widgets/           iPhone widgets and Live Activity
-Shared/Code/       compiled into app, watch and both widget extensions (must be extension safe)
+Shared/Code/App/   the app model: app and watch only
+Shared/Code/Extension/  also compiled into both widget extensions (must be extension safe)
 Shared/Intents/    app and iPhone widgets
 Shared/Resources/  fonts, asset catalog, privacy manifest, Localizable.xcstrings (generated)
 Localization/<lang>/<area>.json
@@ -65,8 +66,8 @@ All in `FactumCore`; the doc comments are the specification.
 - Fakes: `ExampleData`, `ExampleCatalog`, `FakeHealthDataSource`, `UnavailableHealthDataSource`,
   `SimulatedLocationSource`, `SimulatedRoute`, `InMemoryFactumStore`, `FakeEntitlementSource`.
 
-`Shared/Code/AppEnvironment.swift` picks the implementations. Today only demo mode has data: the
-non demo branches use "unavailable" fakes until the system adapter role wires in the real ones.
+`Shared/Code/App/AppServices.swift` picks the implementations: the `FactumSystem` adapters, or
+fakes for `-factum.demo` and `-factum.simulatedRun`. Screens use only `AppModel`, below.
 
 ### Content JSON
 
@@ -122,6 +123,128 @@ Key `cmp.<id>.<form>.<voice>` (`ComparisonKeys`). With a count above one:
 
 Code passes `[.int(count), .string(countPhrase)]`. The count phrase follows the brief's rules
 ("twice", words up to ten in English, digits in Japanese, and so on).
+
+## App model
+
+`Shared/Code/App/AppModel.swift`. One `@MainActor @Observable` object in the environment:
+`@Environment(AppModel.self) private var model` (`AppEnvironment` is a typealias for it).
+Read its properties, change things with its methods. Every `async` method loads the model first if
+needed. Screens never touch HealthKit, the store or StoreKit themselves.
+
+In app, watch and widgets `ComparisonResult` means ours (`Shared/Code/Extension/Names.swift`);
+elsewhere write `FactumCore.ComparisonResult`, because Foundation has one too.
+
+### State
+
+```swift
+var isReady: Bool                  // false until settings and entitlement are loaded
+var isExample: Bool                // show the "Example day" label
+var today: DayStamp;  var calendar: CalendarContext
+var settings: UserSettings         // change with updateSettings
+var usesWheelchair: Bool           // say "moved" and "pushed", never "steps"
+var todayState: TodayState         // .loading .noData .tooLittle(s) .paused(s) .confirm(recap, s, metres:) .ready(recap, s)
+                                   // .snapshot, .recap, .comparison
+var revealPending: Bool            // play the reveal, then call markRevealed()
+var healthAccessRequestNeeded: Bool
+var notificationPermission: NotificationPermission
+var collection: [CollectionEntry]; var lockedCollectionCount: Int; var runs: [RunRecord]
+var entitlement: Entitlement;  var isPro: Bool;  var offers: [ProOffer]
+var pendingAction: SharedStore.PendingAction?
+let run: RunController;  let catalog: any ContentCatalog;  let photos: PhotoManifest?
+```
+
+### Lifecycle, Health, Today
+
+```swift
+func sceneChanged(active: Bool) async     // the root view calls this on every scene phase change
+func refresh() async
+func connectHealth() async -> Bool        // system sheet; leaves the example day
+func showExampleDay() async               // "Not now"
+func completeOnboarding() async
+func loadToday() async                    // Today's .task and pull to refresh
+func markRevealed() async                 // after the reveal or a tap to skip it
+func firstRevealDay() async -> DayStamp?  // today, else the best of the last 7 days
+func snapshot(for period: ActivityPeriod) async -> ActivitySnapshot?
+func consumePendingAction() -> SharedStore.PendingAction?   // notification tap, intent
+```
+
+### Recaps and Collection
+
+```swift
+func recap(_ type: RecapType, containing day: DayStamp) async -> RecapOutcome
+// .recap(Recap, hasUpdate:) .unavailable(RecapAvailability) .needsConfirmation(Recap, metres:)
+// .paused .locked(ProFeature);  outcome.recap
+func confirmBigNumber(_ type: RecapType, containing day: DayStamp) async -> RecapOutcome
+func updatedRecap(_ stored: Recap) async -> Recap?
+func pastRecaps() async -> [Recap]
+static func period(_ type: RecapType, containing: DayStamp, calendar: CalendarContext) -> ActivityPeriod
+func markRecapOpened(_ recap: Recap) async                  // the story was opened
+func markSeen(_ card: RecapCardKind, in recap: Recap) async // each card as it appears
+func markSeen(_ result: ComparisonResult, in recap: Recap) async  // ride or swim comparison
+func sentence(for result: ComparisonResult, voice: LineVoice = .you) -> String?  // .me on shares
+func featMatch(_ window: PeriodKind) async -> (feat: Feat, verdict: Verdict)?   // .month, .year (Pro)
+func markSeen(_ feat: Feat, window: PeriodKind) async
+func reloadCollection() async
+func item(_ id: String) -> CatalogItem?                     // .comparison or .feat, .photoID
+```
+
+Recaps are provisional until their period ends, then stored once. A card is drawn from the deck
+only by `loadToday` and `recap`, never in the background. `-factum.demo` deals the Colosseum.
+
+### Run
+
+```swift
+func startRun(activity: RunActivity, targetFeatID: String? = nil) async   // target needs Pro
+func runChain(activity: RunActivity, targetFeatID: String? = nil) async -> [ChainLink]  // preview
+
+// model.run (RunController, FactumSystem)
+var state: RunState?;  var route: [RoutePoint];  var finished: RunRecord?;  var isActive: Bool
+var locationAuthorization: LocationAuthorization;  var isPreciseLocationOff: Bool
+var isWorkoutRecording: Bool;  var eventCount: Int;  var lastEvent: RunEvent?   // haptics
+func pause() async;  func resume() async
+func end() async -> RunRecord?            // stops location, saves workout, run and Collection
+func discard() async;  func dismissSummary()
+```
+
+`RunSummary(record:)` (FactumRun) makes the finish screen's pins. The model handles spoken
+countdowns, the Live Activity and crash recovery; the screen handles haptics and animation.
+
+### Settings, notifications, Pro
+
+```swift
+func updateSettings(_ change: (inout UserSettings) -> Void) async
+var featKinds: [String]                   // for settings.excludedKinds
+func deleteAllData() async
+func requestNotificationPermission() async -> Bool          // after the first reveal
+var location: any LocationSource          // await model.location.authorization()
+func isAllowed(_ feature: ProFeature) -> Bool;  func isAllowed(window: PeriodKind) -> Bool
+func isVisible(_ day: DayStamp) -> Bool
+func shouldShowPaywall(_ trigger: PaywallTrigger) -> Bool
+func loadOffers() async                   // fills offers: displayPrice, monthlyDisplayPrice, savingPercent, trialDays
+func purchase(_ plan: ProPlan, using action: PurchaseAction) async -> PurchaseOutcome   // iOS
+func purchase(_ plan: ProPlan) async -> PurchaseOutcome                                 // watchOS
+func restorePurchases() async -> Bool
+```
+
+### Extension safe (widgets, complications, intents too)
+
+```swift
+TodayContent.load(shared: SharedStore = SharedStore()) // .summary (nil: empty state) .headline .distance
+FactumFormat.distance(_ metres:, units:)  .countdown(_:units:spoken:)  .height(_:units:)
+FactumFormat.count(_:)  .duration(_ seconds:)  .pace(secondsPerKilometre:units:) -> String?
+FactumFormat.usesMiles(_ units:)
+```
+
+The app reloads widget timelines whenever the stored `TodaySummary` changes.
+
+### Behaviour to know
+
+- Health and recap data stay on the device: the SwiftData folder is excluded from backup, CloudKit
+  is off, and run routes are files in that folder. The small `TodaySummary` in the app group
+  defaults cannot be excluded from backup.
+- The iPhone sends the Watch its settings and today's recap (`SyncPayload`); Collection and runs are
+  not synced. The Watch schedules no notifications (the iPhone's are mirrored).
+- Time zone travel is noticed only on days the app ran.
 
 ## Launch arguments
 

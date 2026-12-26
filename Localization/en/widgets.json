@@ -1,14 +1,71 @@
 {
   "widget.today.name": {
     "en": "Today",
-    "comment": "Name of the home screen widget in the system widget gallery. Max about 20 characters."
+    "comment": "Name of the Factum widget in the iPhone and Apple Watch widget gallery, where people pick which widget to add. It shows the current day: how far the person moved and one sentence comparing it with a real landmark. A noun. No placeholders. Max about 20 characters."
   },
   "widget.today.description": {
     "en": "What your day adds up to.",
-    "comment": "One line description under the widget name in the widget gallery. Max about 60 characters."
+    "comment": "One line under the widget name in the widget gallery (iPhone and Apple Watch). Warm and dry, no exclamation mark. No placeholders. Max about 60 characters."
   },
   "widget.today.empty": {
     "en": "Open Factum to see your day.",
-    "comment": "Inside the small widget before there is any data. Factum is the app name; do not translate it. Max about 40 characters."
+    "comment": "Inside the small or medium Home Screen widget and the rectangular Lock Screen widget when the app has nothing stored for today yet. The only other thing on the widget is the runner logo. Factum is the app name; do not translate it. Calm, never sounds like a failure. No placeholders. Max about 40 characters."
+  },
+  "widget.today.empty.short": {
+    "en": "Open Factum",
+    "comment": "The one line Lock Screen widget above the clock when there is nothing for today yet. Factum is the app name; do not translate it. An instruction to open the app. No placeholders. Max about 18 characters."
+  },
+  "widget.today.distance": {
+    "en": "%@ today",
+    "comment": "Widgets: how far the person moved today. On the Home Screen widget it is a small lime line directly above the big comparison sentence ('You almost circled the Colosseum ten times.'); it also stands alone on Lock Screen widgets. %@ is a distance with its short unit, for example '5.2 km' or '3.2 mi'. Never say walked or steps: it can be wheelchair distance. Max about 18 characters."
+  },
+  "widget.today.under": {
+    "en": "today",
+    "comment": "Home Screen widget: a small word under a very large distance such as '5.2 km', shown when there is no comparison sentence yet. Lower case if your language allows. No placeholders. Max about 14 characters."
+  },
+  "widget.today.ready": {
+    "en": "Your day is ready.",
+    "comment": "Lock Screen widgets when numbers are hidden for privacy: says there is something to see without giving any figure or hint. 'Your day' is also the name of the daily recap. No placeholders. Calm, no exclamation mark. Max about 28 characters."
+  },
+  "widget.example": {
+    "en": "Example day",
+    "comment": "Small label on the Home Screen widget above made up sample data, shown before the person has connected Apple Health. Says clearly that it is not their data. Same meaning as the label on the app's Today screen. No placeholders. Max about 20 characters."
+  },
+  "widget.locked": {
+    "en": "This widget comes with Factum Pro.",
+    "comment": "Inside a medium Home Screen or rectangular Lock Screen widget when the person does not have the paid subscription, under a small lock icon. Also read by VoiceOver on the round Lock Screen widget. Factum Pro is the subscription name; do not translate it. Plain, no pressure. No placeholders. Max about 45 characters."
+  },
+  "widget.locked.short": {
+    "en": "Factum Pro",
+    "comment": "The one line Lock Screen widget above the clock, next to a lock icon, when this widget needs the subscription. The subscription name; do not translate it. No placeholders. Max about 18 characters."
+  },
+  "widget.live.run": {
+    "en": "Run",
+    "comment": "Title of the Live Activity on the Lock Screen while a run is being recorded, next to the app's small icon and a running timer. A noun: this is a run. No placeholders. Max about 14 characters."
+  },
+  "widget.live.walk": {
+    "en": "Walk",
+    "comment": "Title of the Live Activity on the Lock Screen while a walk is being recorded, next to the app's small icon and a running timer. A noun: this is a walk. No placeholders. Max about 14 characters."
+  },
+  "widget.live.paused": {
+    "en": "Paused",
+    "comment": "Title of the Live Activity on the Lock Screen while the run or walk is paused, instead of Run or Walk, next to the frozen timer. No placeholders. Max about 14 characters."
+  },
+  "widget.live.togo": {
+    "en": "%1$@ to %2$@",
+    "comment": "Live Activity and Dynamic Island in the last 300 metres before a landmark, large text. The distance is how far the runner still has to go. %1$@ is that distance with its unit, for example '240 m' or '790 ft'. %2$@ is the landmark's name as translated in the feat name strings, including any article ('the Golden Gate Bridge'); it is drawn in lime, so keep it unchanged. If your language needs a case ending on the name, rephrase, for example 'Next: %2$@, %1$@'. Max about 40 characters plus the name."
+  },
+  "widget.live.next": {
+    "en": "Next: %1$@, %2$@",
+    "comment": "Live Activity and Dynamic Island while running, under the distance covered and the timer: the next landmark on this run and how far away it is. %1$@ is the landmark's name from the feat name strings, including any article ('the Golden Gate Bridge'), drawn in lime. %2$@ is the distance still to go, for example '1.2 km'. Max about 25 characters plus the name."
+  },
+  "widget.live.passed": {
+    "en": "%lld feats passed",
+    "comment": "Live Activity when the runner has passed every landmark on this run, under the distance and timer. %lld is how many. A 'feat' is one of the landmark distances of a run; use the same word as the run screen. Positive, no exclamation mark. Max about 30 characters.",
+    "plural": {
+      "arg": 1,
+      "one": "%lld feat passed",
+      "other": "%lld feats passed"
+    }
   }
 }

@@ -1,0 +1,195 @@
+{
+  "paywall.headline": {
+    "en": "Bigger feats with Factum Pro.",
+    "comment": "Subscription screen (paywall) for Factum Pro, shown over a dark runner photo with a lime button. 'Factum Pro' is the product name, do not translate. The large headline at the top. Keep 'Factum Pro' exactly as written: it is drawn in lime. A feat is a real world distance or height the person matched. Short, dry, no exclamation mark. Max about 36 characters."
+  },
+  "paywall.feature.history": {
+    "en": "Your whole Collection, not just 30 days",
+    "comment": "Subscription screen (paywall) for Factum Pro, shown over a dark runner photo with a lime button. 'Factum Pro' is the product name, do not translate. One line of the list of what Pro adds, next to a small icon. The free plan shows the last 30 days of the Collection (the second tab). Max about 48 characters."
+  },
+  "paywall.feature.feats": {
+    "en": "Your month, recapped",
+    "comment": "Subscription screen (paywall) for Factum Pro, shown over a dark runner photo with a lime button. 'Factum Pro' is the product name, do not translate. One line of the list of what Pro adds, next to a small calendar icon. The monthly recap story, called 'Your month' in the app; day and week recaps are free and must not be mentioned. Max about 40 characters."
+  },
+  "paywall.feature.target": {
+    "en": "Pick the feat you run towards",
+    "comment": "Subscription screen (paywall) for Factum Pro, shown over a dark runner photo with a lime button. 'Factum Pro' is the product name, do not translate. One line of the list of what Pro adds, next to a small icon. Before a run or walk the person can choose which landmark to aim for. Max about 44 characters."
+  },
+  "paywall.feature.spoken": {
+    "en": "Spoken countdowns while you run",
+    "comment": "Subscription screen (paywall) for Factum Pro, shown over a dark runner photo with a lime button. 'Factum Pro' is the product name, do not translate. One line of the list of what Pro adds, next to a small icon. A voice says how far is left to the next landmark. Max about 44 characters."
+  },
+  "paywall.feature.watch": {
+    "en": "The full Apple Watch app and complications",
+    "comment": "Subscription screen (paywall) for Factum Pro, shown over a dark runner photo with a lime button. 'Factum Pro' is the product name, do not translate. One line of the list of what Pro adds, next to a small icon. 'Complications' are the small widgets on the watch face; use Apple's word. Max about 48 characters."
+  },
+  "paywall.feature.widgets": {
+    "en": "Every widget",
+    "comment": "Subscription screen (paywall) for Factum Pro, shown over a dark runner photo with a lime button. 'Factum Pro' is the product name, do not translate. One line of the list of what Pro adds, next to a small icon. All the Home Screen and Lock Screen widgets. Max about 30 characters."
+  },
+  "paywall.feature.share": {
+    "en": "More styles for share pictures",
+    "comment": "Subscription screen (paywall) for Factum Pro. 'Factum Pro' is the product name, do not translate. One line of the list of what Pro adds, next to a small icon. Extra looks for the pictures people share: one without the photo, one on lime green. Max about 44 characters."
+  },
+  "paywall.free": {
+    "en": "Today, Your week, live runs and the last 30 days stay free.",
+    "comment": "Subscription screen (paywall) for Factum Pro, shown over a dark runner photo with a lime button. 'Factum Pro' is the product name, do not translate. Small line under the list: what costs nothing. 'Today' is the first tab; 'Your week' is the weekly recap story, keep the name used for it elsewhere. Max about 90 characters."
+  },
+  "paywall.plan.monthly": {
+    "en": "Monthly",
+    "comment": "Subscription screen (paywall) for Factum Pro, shown over a dark runner photo with a lime button. 'Factum Pro' is the product name, do not translate. Name of the one month plan, on a selectable card. Max about 18 characters."
+  },
+  "paywall.plan.sixmonths": {
+    "en": "6 months",
+    "comment": "Subscription screen (paywall) for Factum Pro, shown over a dark runner photo with a lime button. 'Factum Pro' is the product name, do not translate. Name of the six month plan, on a selectable card. Max about 18 characters."
+  },
+  "paywall.plan.yearly": {
+    "en": "Yearly",
+    "comment": "Subscription screen (paywall) for Factum Pro, shown over a dark runner photo with a lime button. 'Factum Pro' is the product name, do not translate. Name of the one year plan, on a selectable card; preselected. Max about 18 characters."
+  },
+  "paywall.bestvalue": {
+    "en": "Best value",
+    "comment": "Subscription screen (paywall) for Factum Pro, shown over a dark runner photo with a lime button. 'Factum Pro' is the product name, do not translate. Small white tag on the yearly plan card. Max about 16 characters."
+  },
+  "paywall.price.monthly": {
+    "en": "%@ a month",
+    "comment": "Subscription screen (paywall) for Factum Pro, shown over a dark runner photo with a lime button. 'Factum Pro' is the product name, do not translate. The full price of the monthly plan, large, on its card. %@ is the price with currency from the App Store, such as '$5.99'. Max about 24 characters after substitution."
+  },
+  "paywall.price.sixmonths": {
+    "en": "%@ every 6 months",
+    "comment": "Subscription screen (paywall) for Factum Pro, shown over a dark runner photo with a lime button. 'Factum Pro' is the product name, do not translate. The full price charged for the six month plan, large, on its card. %@ is the price with currency from the App Store, such as '$19.99'. Max about 28 characters after substitution."
+  },
+  "paywall.price.yearly": {
+    "en": "%@ a year",
+    "comment": "Subscription screen (paywall) for Factum Pro, shown over a dark runner photo with a lime button. 'Factum Pro' is the product name, do not translate. The full price charged for the yearly plan, large, on its card. %@ is the price with currency from the App Store, such as '$29.99'. Max about 24 characters after substitution."
+  },
+  "paywall.permonth": {
+    "en": "%@ a month",
+    "comment": "Subscription screen (paywall) for Factum Pro, shown over a dark runner photo with a lime button. 'Factum Pro' is the product name, do not translate. Small line under the full price on the six month and yearly cards: what that comes to per month. %@ is a price with currency, such as '$2.50'. Smaller than the full price. Max about 22 characters."
+  },
+  "paywall.saving": {
+    "en": "%@ less than monthly",
+    "comment": "Subscription screen (paywall) for Factum Pro, shown over a dark runner photo with a lime button. 'Factum Pro' is the product name, do not translate. Small line on the six month and yearly cards. %@ is a percentage already formatted by the system with its sign, such as '58%'; put it where your language wants it. Compares the price per month with the monthly plan. Never use the word discount. Max about 30 characters."
+  },
+  "paywall.trial.days": {
+    "en": "%lld days free",
+    "comment": "Subscription screen (paywall) for Factum Pro, shown over a dark runner photo with a lime button. 'Factum Pro' is the product name, do not translate. Small line on a plan card that starts with a free trial. %lld is the number of days, usually 7. Max about 22 characters.",
+    "plural": {
+      "arg": 1,
+      "one": "%lld day free",
+      "other": "%lld days free"
+    }
+  },
+  "paywall.cta.trial": {
+    "en": "Start free trial",
+    "comment": "Subscription screen (paywall) for Factum Pro, shown over a dark runner photo with a lime button. 'Factum Pro' is the product name, do not translate. The lime button when the selected plan has a free trial. Max about 24 characters."
+  },
+  "paywall.cta.subscribe": {
+    "en": "Subscribe",
+    "comment": "Subscription screen (paywall) for Factum Pro, shown over a dark runner photo with a lime button. 'Factum Pro' is the product name, do not translate. The lime button when the selected plan has no free trial. A verb. Max about 24 characters."
+  },
+  "paywall.terms.monthly": {
+    "en": "%@ a month. Renews every month until you cancel.",
+    "comment": "Subscription screen (paywall) for Factum Pro, shown over a dark runner photo with a lime button. 'Factum Pro' is the product name, do not translate. Small print under the button for the monthly plan. %@ is the price with currency. Legal and plain. Max about 90 characters."
+  },
+  "paywall.terms.sixmonths": {
+    "en": "%@ every 6 months. Renews until you cancel.",
+    "comment": "Subscription screen (paywall) for Factum Pro, shown over a dark runner photo with a lime button. 'Factum Pro' is the product name, do not translate. Small print under the button for the six month plan. %@ is the price with currency. Legal and plain. Max about 90 characters."
+  },
+  "paywall.terms.yearly": {
+    "en": "%@ a year. Renews every year until you cancel.",
+    "comment": "Subscription screen (paywall) for Factum Pro, shown over a dark runner photo with a lime button. 'Factum Pro' is the product name, do not translate. Small print under the button for the yearly plan. %@ is the price with currency. Legal and plain. Max about 90 characters."
+  },
+  "paywall.terms.monthly.trial": {
+    "en": "%1$lld days free, then %2$@ a month. Renews every month until you cancel.",
+    "comment": "Subscription screen (paywall) for Factum Pro, shown over a dark runner photo with a lime button. 'Factum Pro' is the product name, do not translate. Small print under the button: price and renewal for the selected plan, stated plainly. Used when the monthly plan starts with a free trial. %1$lld is the number of free days, %2$@ is the price with currency charged after them. Legal and plain. Max about 100 characters.",
+    "plural": {
+      "arg": 1,
+      "one": "%1$lld day free, then %2$@ a month. Renews every month until you cancel.",
+      "other": "%1$lld days free, then %2$@ a month. Renews every month until you cancel."
+    }
+  },
+  "paywall.terms.sixmonths.trial": {
+    "en": "%1$lld days free, then %2$@ every 6 months. Renews until you cancel.",
+    "comment": "Subscription screen (paywall) for Factum Pro, shown over a dark runner photo with a lime button. 'Factum Pro' is the product name, do not translate. Small print under the button: price and renewal for the selected plan, stated plainly. Used when the six month plan starts with a free trial. %1$lld is the number of free days, %2$@ is the price with currency charged after them. Legal and plain. Max about 100 characters.",
+    "plural": {
+      "arg": 1,
+      "one": "%1$lld day free, then %2$@ every 6 months. Renews until you cancel.",
+      "other": "%1$lld days free, then %2$@ every 6 months. Renews until you cancel."
+    }
+  },
+  "paywall.terms.yearly.trial": {
+    "en": "%1$lld days free, then %2$@ a year. Renews every year until you cancel.",
+    "comment": "Subscription screen (paywall) for Factum Pro, shown over a dark runner photo with a lime button. 'Factum Pro' is the product name, do not translate. Small print under the button: price and renewal for the selected plan, stated plainly. Used when the yearly plan starts with a free trial. %1$lld is the number of free days, %2$@ is the price with currency charged after them. Legal and plain. Max about 100 characters.",
+    "plural": {
+      "arg": 1,
+      "one": "%1$lld day free, then %2$@ a year. Renews every year until you cancel.",
+      "other": "%1$lld days free, then %2$@ a year. Renews every year until you cancel."
+    }
+  },
+  "paywall.reminder": {
+    "en": "We remind you %lld days before the trial ends.",
+    "comment": "Subscription screen (paywall) for Factum Pro, shown over a dark runner photo with a lime button. 'Factum Pro' is the product name, do not translate. Small print under the button: price and renewal for the selected plan, stated plainly. A promise shown only when notifications are allowed. %lld is the number of days, usually 2. 'We' is the app. Max about 70 characters.",
+    "plural": {
+      "arg": 1,
+      "one": "We remind you %lld day before the trial ends.",
+      "other": "We remind you %lld days before the trial ends."
+    }
+  },
+  "paywall.payment": {
+    "en": "Paid through your Apple Account. Cancel in Settings at least a day before it renews.",
+    "comment": "Subscription screen (paywall) for Factum Pro, shown over a dark runner photo with a lime button. 'Factum Pro' is the product name, do not translate. Small print under the button: who takes the payment and how to stop it. 'Apple Account' is Apple's name for the account; 'Settings' is the iPhone's Settings app. 'It' is the subscription. Legal and plain. Max about 120 characters."
+  },
+  "paywall.keep": {
+    "en": "If Pro ends, nothing is deleted.",
+    "comment": "Subscription screen (paywall) for Factum Pro, shown over a dark runner photo with a lime button. 'Factum Pro' is the product name, do not translate. Small reassuring line above the links. 'Pro' means Factum Pro. No guilt, plain fact. Max about 50 characters."
+  },
+  "paywall.restore": {
+    "en": "Restore purchases",
+    "comment": "Subscription screen (paywall) for Factum Pro, shown over a dark runner photo with a lime button. 'Factum Pro' is the product name, do not translate. Text link on the subscription screen and button in Settings: get back a subscription bought before. Max about 26 characters."
+  },
+  "paywall.terms.link": {
+    "en": "Terms of use",
+    "comment": "Subscription screen (paywall) for Factum Pro, shown over a dark runner photo with a lime button. 'Factum Pro' is the product name, do not translate. Link to the licence terms, on the subscription screen and in Settings. Max about 20 characters."
+  },
+  "paywall.privacy.link": {
+    "en": "Privacy",
+    "comment": "Subscription screen (paywall) for Factum Pro, shown over a dark runner photo with a lime button. 'Factum Pro' is the product name, do not translate. Link to the privacy page, on the subscription screen. Max about 16 characters."
+  },
+  "paywall.manage": {
+    "en": "Manage subscription",
+    "comment": "Subscription screen (paywall) for Factum Pro, shown over a dark runner photo with a lime button. 'Factum Pro' is the product name, do not translate. Text link and button that open Apple's own page for changing or cancelling subscriptions; also used in Settings. Max about 28 characters."
+  },
+  "paywall.active": {
+    "en": "You have Factum Pro.",
+    "comment": "Subscription screen (paywall) for Factum Pro, shown over a dark runner photo with a lime button. 'Factum Pro' is the product name, do not translate. Shown instead of the plans to someone who already subscribes, above the 'Manage subscription' button. Max about 30 characters."
+  },
+  "paywall.unavailable": {
+    "en": "The App Store is not answering, so there are no prices to show. Try again when you are online.",
+    "comment": "Subscription screen (paywall) for Factum Pro, shown over a dark runner photo with a lime button. 'Factum Pro' is the product name, do not translate. Shown instead of the plans when prices cannot be loaded, for example offline. A 'Try again' button follows. Calm. Max about 120 characters."
+  },
+  "paywall.retry": {
+    "en": "Try again",
+    "comment": "Subscription screen (paywall) for Factum Pro, shown over a dark runner photo with a lime button. 'Factum Pro' is the product name, do not translate. Button that reloads the prices. Max about 20 characters."
+  },
+  "paywall.pending": {
+    "en": "Waiting for approval. Pro turns on by itself once it is approved.",
+    "comment": "Subscription screen (paywall) for Factum Pro, shown over a dark runner photo with a lime button. 'Factum Pro' is the product name, do not translate. Message after a purchase that needs someone else to approve it (Ask to Buy). 'Pro' means Factum Pro. Max about 100 characters."
+  },
+  "paywall.failed": {
+    "en": "The purchase did not go through. Please try again.",
+    "comment": "Subscription screen (paywall) for Factum Pro, shown over a dark runner photo with a lime button. 'Factum Pro' is the product name, do not translate. Message after a purchase error. Plain, no blame, no exclamation mark. Max about 70 characters."
+  },
+  "paywall.restore.done": {
+    "en": "Factum Pro is back.",
+    "comment": "Subscription screen (paywall) for Factum Pro, shown over a dark runner photo with a lime button. 'Factum Pro' is the product name, do not translate. Message after restoring purchases found a subscription. Max about 30 characters."
+  },
+  "paywall.restore.none": {
+    "en": "No subscription to restore on this Apple Account.",
+    "comment": "Subscription screen (paywall) for Factum Pro, shown over a dark runner photo with a lime button. 'Factum Pro' is the product name, do not translate. Message after restoring purchases found nothing. 'Apple Account' is Apple's name for the account. Max about 60 characters."
+  },
+  "paywall.restore.failed": {
+    "en": "The App Store could not be reached. Try again later.",
+    "comment": "Subscription screen (paywall) for Factum Pro, shown over a dark runner photo with a lime button. 'Factum Pro' is the product name, do not translate. Message when restoring purchases failed, for example offline. Max about 70 characters."
+  }
+}
