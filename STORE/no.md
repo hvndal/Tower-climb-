@@ -1,0 +1,43 @@
+# no — Norwegian
+
+**NEEDS NATIVE REVIEW**
+
+Do not publish until the app itself ships this language (today the app's screens are in English only).
+
+Shown in: Norway
+
+## Name
+Factum: Skritteller og løping
+
+## Subtitle
+Gåtur, trapper, GPS
+
+## Keywords
+skritt,jogge,distanse,etasjer,maraton,kilometer,rute,fottur,pedometer,trening,kart,monument
+
+## Promotional text
+Du har gjort noe stort i dag. Se hvilken virkelig bragd skrittene, løpeturen eller trappene dine tilsvarer.
+
+## Description
+Du har gjort noe stort i dag. Factum forteller hva.
+
+Skritt, løpeturer, gåturer og trapper blir virkelige bragder: gå 16 etasjer, og du har gjort et Colosseum.
+
+I DAG: med din tillatelse leser Factum skritt, distanse og etasjer fra Apple Helse. Ingenting å starte, og hver fakta har kilde.
+
+GÅ: start en løpetur eller gåtur med GPS og tell ned til neste bragd. Etterpå ser du ruten på kartet.
+
+UKEN OG SAMLINGEN: en ukesoppsummering, bragdene dine og bilder du kan dele.
+
+GRATIS: dagens bragd, GPS-turer med nedtelling og rute, uken din, 30 dager i Samlingen og én widget.
+
+FACTUM PRO (abonnement med automatisk fornyelse: måned, 6 måneder eller år): hele historikken, måned og år, mål, muntlig nedtelling, hele Apple Watch-appen med komplikasjoner, alle widgeter og flere stiler. Avslutt i Innstillinger.
+
+PRIVAT: ingen konto, ingen reklame, ingen sporing. Dataene blir på enhetene dine.
+
+## Screenshot headlines
+1. Skrittene dine blir en ekte bragd
+2. Løping med GPS og nedtelling
+3. Hver trapp fyller Samlingen din
+
+Shots: 1 = the real Today screen; 2 = a live GPS run on Go; 3 = Collection.

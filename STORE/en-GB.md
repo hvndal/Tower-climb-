@@ -1,0 +1,41 @@
+# en-GB — English (U.K.)
+
+Terms of Use and Privacy links must be added to the description or the App Store Connect fields before submission.
+
+Shown in: UK, India, South Africa; also the default in Norway, Denmark, Finland, Belgium
+
+## Name
+Factum: Step Counter & Run
+
+## Subtitle
+Walking Pedometer & GPS Route
+
+## Keywords
+tracker,jogging,distance,mile,stair,landmark,marathon,hike,stroll,floor,climb,ramble,sair,daur
+
+## Promotional text
+You did something great today. See which real feat your walk, run or stairs match, right down to the last flight.
+
+## Description
+You did something great today. Factum tells you what.
+
+It turns your steps, runs, walks and stairs into real-world feats: climb 16 flights and you did a Colosseum.
+
+TODAY: with your permission, Factum reads steps, distance and flights climbed from Apple Health. Nothing to start, and every fact shows its source.
+
+GO: start a GPS run or walk and count down to the next feat while you move. Your route appears on a map at the end.
+
+YOUR WEEK AND COLLECTION: a weekly recap, a record of the feats you matched, and pictures you can share.
+
+FREE: today's feat, GPS runs and walks with countdown and route, your week, the last 30 days of your Collection and one Home Screen widget.
+
+FACTUM PRO (auto-renewing subscription: monthly, 6 months or yearly): your full history, month and year feats, target feats, spoken countdowns, the full Apple Watch app with complications, all widgets and extra share styles. It renews until you cancel in Settings.
+
+PRIVATE: no account, no adverts, no tracking. Health data stays on your devices. Wheelchair mode counts pushes.
+
+## Screenshot headlines
+1. Your step count, matched to a real feat
+2. GPS runs that count down to landmarks
+3. Stairs and strolls build your Collection
+
+Shots: 1 = the real Today screen; 2 = a live GPS run on Go; 3 = Collection.

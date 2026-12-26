@@ -1,0 +1,41 @@
+# en-CA — English (Canada)
+
+Terms of Use and Privacy links must be added to the description or the App Store Connect fields before submission.
+
+Shown in: Canada
+
+## Name
+Factum: Pedometer & Run GPS
+
+## Subtitle
+Walk & Stair Step Counter
+
+## Keywords
+tracker,kilometre,distance,jogging,hike,marathon,trail,landmark,route,floor,climb,sair,daur
+
+## Promotional text
+You did something great today. See which real feat your kilometres, run or stairs add up to.
+
+## Description
+You did something great today. Factum tells you what.
+
+Your steps, kilometres and flights of stairs become real-world feats: climb 16 flights and you did a Colosseum.
+
+TODAY: with your permission, Factum reads steps, distance and flights climbed from Apple Health. No buttons to press, and each fact shows its source.
+
+GO: start a GPS run or walk and count down to the next feat. See your route on a map when you stop.
+
+YOUR WEEK AND COLLECTION: get a weekly recap, keep the feats you matched and share them as pictures.
+
+FREE: today's feat, GPS runs and walks with countdown and route, your week, the last 30 days of your Collection and one Home Screen widget.
+
+FACTUM PRO (auto-renewing subscription: monthly, 6 months or yearly): full history, month and year feats, target feats, spoken countdowns, the full Apple Watch app with complications, all widgets and more share styles. Renews until you cancel in Settings.
+
+PRIVATE: no account, no ads, no tracking. Health data stays on your devices. Wheelchair mode counts pushes.
+
+## Screenshot headlines
+1. Every step counted toward a real feat
+2. Run with GPS and count down to landmarks
+3. Stairs and trails fill your Collection
+
+Shots: 1 = the real Today screen; 2 = a live GPS run on Go; 3 = Collection.
