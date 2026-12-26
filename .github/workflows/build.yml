@@ -1,0 +1,17 @@
+name: build
+on:
+  push:
+    branches: ['claude/**']
+permissions:
+  contents: read
+jobs:
+  smoke:
+    runs-on: xcode-27
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          xcodebuild -version
+          swift --version
+          xcrun simctl list devices available | head -40
+          which xcodegen || echo "no xcodegen preinstalled"
