@@ -37,10 +37,12 @@ enum FactumFormat {
             : measure(value.rounded(.up), UnitLength.meters, fraction: 0, locale: locale, spoken: spoken)
     }
 
-    /// A height: "48 m" or "159 ft".
+    /// A height: "48 m" or "159 ft". By itself only the US gets feet: the UK drives in miles and
+    /// measures buildings in metres.
     static func height(_ metres: Double, units: UnitsPreference = .automatic, locale: Locale = .current) -> String {
         let value = max(0, metres)
-        return usesMiles(units, locale: locale)
+        let usesFeet = units == .imperial || (units == .automatic && locale.measurementSystem == .us)
+        return usesFeet
             ? measure(value / 0.3048, UnitLength.feet, fraction: 0, locale: locale)
             : measure(value, UnitLength.meters, fraction: 0, locale: locale)
     }
