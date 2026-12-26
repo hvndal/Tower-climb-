@@ -1,0 +1,35 @@
+<!doctype html><meta charset=utf-8><style>
+@font-face{font-family:Ar;src:url(fonts/archivo-latin-wdth-normal.woff2);font-weight:100 900;font-stretch:62% 125%}
+*{box-sizing:border-box;margin:0}body{width:1500px;height:1010px;background:#ECECF2;position:relative;font-family:Ar;-webkit-font-smoothing:antialiased}
+.lab{position:absolute;left:68px;font-weight:750;font-size:36px;font-stretch:115%;color:#0B0B10}
+.ph{position:absolute;width:413px;height:872px;border-radius:66px;background:#050507;padding:10px}
+.s{position:relative;width:393px;height:852px;border-radius:56px;overflow:hidden;color:#0B0B10;isolation:isolate}
+.s>*{position:absolute}.w{color:#fff}
+.isl{left:134px;top:11px;width:125px;height:36px;border-radius:20px;background:#000;z-index:9}
+.u{left:28px;top:78px;font-weight:650;font-size:20px}
+.n{left:0;width:393px;text-align:center;font-weight:900;line-height:.8;letter-spacing:-.05em;white-space:nowrap}
+.h{left:28px;right:20px;top:606px;font-weight:850;font-size:42px;line-height:1;font-stretch:116%;letter-spacing:-.025em;text-wrap:balance}
+.f{left:28px;right:40px;top:704px;font-weight:550;font-size:17px;line-height:1.3}
+.bar{left:20px;right:20px;bottom:22px;height:64px;border-radius:32px;display:flex;align-items:center;justify-content:space-between;padding:0 6px 0 24px;font-weight:650;font-size:16px;background:linear-gradient(180deg,rgba(255,255,255,.42),rgba(255,255,255,.2));backdrop-filter:blur(16px) saturate(1.6);box-shadow:inset 0 1px 0 rgba(255,255,255,.75),inset 0 -1px 0 rgba(255,255,255,.25),0 8px 24px rgba(0,0,0,.12)}
+.bar.d{background:linear-gradient(180deg,rgba(255,255,255,.24),rgba(255,255,255,.1));box-shadow:inset 0 1px 0 rgba(255,255,255,.45),0 8px 24px rgba(0,0,0,.25)}
+.go{height:52px;width:88px;border-radius:26px;display:flex;align-items:center;justify-content:center;font-weight:850;font-size:19px;background:#0B0B10;color:#fff}
+.bg{inset:0;background-size:cover}
+.logo{left:28px;top:74px;font-weight:900;font-size:30px;font-stretch:122%;letter-spacing:-.03em}
+.big{left:28px;right:20px;bottom:206px;font-weight:880;font-size:45px;line-height:.98;font-stretch:112%;letter-spacing:-.03em}
+.b1,.b2{left:24px;right:24px;height:60px;border-radius:30px;display:flex;align-items:center;justify-content:center;font-weight:750;font-size:18px}
+.b1{bottom:102px}.b2{bottom:30px;color:#fff;background:linear-gradient(180deg,rgba(255,255,255,.24),rgba(255,255,255,.1));backdrop-filter:blur(16px) saturate(1.6);box-shadow:inset 0 1px 0 rgba(255,255,255,.45)}.num{left:10px;font-weight:900;font-size:250px;line-height:.8;font-stretch:100%;letter-spacing:-.05em}
+.sm{left:28px;font-weight:600;font-size:19px;color:rgba(255,255,255,.82)}
+.bar{bottom:30px}.go{background:#C6FF3D;color:#0B0B10}.pl{left:28px;right:28px;height:6px;border-radius:3px;background:rgba(255,255,255,.22)}.pl i{display:block;height:6px;border-radius:3px;background:#C6FF3D}
+.live{bottom:30px;left:20px;right:20px}.pz{background:#fff!important}</style><body><script>const run=`<div class=bg style="background-image:url(ph/41244776.jpg);background-position:50% 50%;inset:40px 0 -40px;filter:saturate(1.35) contrast(1.1) brightness(.92)"></div><div class=bg style="background:linear-gradient(180deg,#07343a 0,#07343a 5%,rgba(5,14,20,.1) 24%,transparent 34%,rgba(5,14,20,.9) 66%,#050E14 86%)"></div>`;
+const gg=`<div class=bg style="background-image:url(ph/15883235.jpg);background-size:auto 100%;background-position:23% 0;inset:0 0 130px;filter:saturate(1.05) contrast(1.12) brightness(1.05)"></div><div class=bg style="background:linear-gradient(200deg,#5fb3b8,#9fc9c4 60%);mix-blend-mode:multiply;opacity:.75"></div><div class=bg style="background:linear-gradient(180deg,rgba(5,14,20,.4),transparent 24%,transparent 40%,rgba(5,14,20,.94) 70%,#050E14 84%)"></div>`;
+const bar=(a,b,c)=>`<div class="bar d live"><span>${a}</span><span>${b}</span><span class="go pz">${c}</span></div>`;
+const st=[...Array(15)].map((_,i)=>`<path d="M-40,${i*52-60} C120,${i*52-20} 260,${i*52-90} 440,${i*52-30}"/>`).join('')+[...Array(10)].map((_,i)=>`<path d="M${i*52-40},-20 C${i*52-10},220 ${i*52-70},420 ${i*52},640"/>`).join('');
+const R='M70,470 C40,400 60,330 110,300 C170,262 120,200 170,160 C225,118 300,130 318,190 C334,250 262,270 268,330 C274,390 344,396 330,470';
+const pin=(x,y,t,l,d=14)=>d===0?pin(x,y,'',l,1)+`<text x=${x} y=${y-20} text-anchor=middle fill="#fff" font-family=Ar font-size=15 font-weight=700 stroke="#0a2026" stroke-width=5 paint-order=stroke>${t}</text>`:`<circle cx=${x} cy=${y} r=${l?9:6.5} fill="${l?'#C6FF3D':'#fff'}" stroke="#050E14" stroke-width=3 /><text x=${x+d} y=${y+5} text-anchor=${d<0?'end':'start'} fill="#fff" font-family=Ar font-size=15 font-weight=700 stroke="#0a2026" stroke-width=5 paint-order=stroke>${t}</text>`;
+const map=`<svg viewBox="0 0 393 852" style="left:0;top:0;width:393px;height:852px"><rect width=393 height=852 fill="#0a2026"/><g fill=none stroke="#17363d" stroke-width=7>${st}</g><path d="M-10,60 C110,110 190,20 400,96 L400,-10 L-10,-10Z" fill="#061519"/><path id=rt d="${R}" fill=none stroke="#fff" stroke-width=6 stroke-linecap=round /><g id=pins></g></svg><div class=bg style="background:linear-gradient(180deg,rgba(5,14,20,.3),transparent 20%,transparent 54%,#050E14 72%)"></div>`;
+const O=[['1. So close',run+`<div class=num style="top:416px;font-size:158px;left:20px">240<span style="font-size:52px;letter-spacing:-.02em;margin-left:12px">m</span></div><div class=big style="bottom:150px;font-size:34px;line-height:1.04">to the <span style="color:#C6FF3D">Golden<br>Gate Bridge</span></div><div class=pl style="bottom:122px"><i style="width:91%"></i></div>`+bar('2.5 km','6:00 /km','Pause')],
+['2. Hit',gg+`<div class=big style="bottom:172px;font-size:46px">You just ran<br>the <span style="color:#C6FF3D">Golden<br>Gate Bridge.</span></div><div class=sm style="bottom:124px">Next: York’s city walls, 660 m</div>`+bar('2.7 km','6:00 /km','Pause')],
+['3. Your run, in feats',map+`<div class=big style="bottom:158px;font-size:42px">One run.<br>Five feats.</div><div class=sm style="bottom:122px">5.3 km, 31:48</div><div class="bar d live"><span>Today</span><span>Collection</span><span class=go>Share</span></div>`]];
+document.body.insertAdjacentHTML('beforeend',O.map((o,i)=>`<div class=lab style="top:36px;left:${68+i*483}px;font-size:28px">${o[0]}</div><div class=ph style="left:${60+i*483}px;top:92px"><div class="s w" style="background:#050E14">${o[1]}<div class=isl></div></div></div>`).join(''));
+const rt=document.getElementById('rt'),L=rt.getTotalLength();document.getElementById('pins').innerHTML=[[1,'Apollo 11 moonwalk',14],[1.91,'Champs-Élysées',-14],[2.737,'Golden Gate',0],[3.4,'York walls',-16],[5.3,'Elephant’s day',-16]].map(([k,t,d])=>{const p=rt.getPointAtLength(L*k/5.3);return pin(p.x,p.y,t,k==5.3,d)}).join('');
+window.ready=document.fonts.load('900 40px Ar');</script>

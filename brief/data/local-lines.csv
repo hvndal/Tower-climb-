@@ -1,0 +1,91 @@
+comparison_id,language,line_exact,line_almost,line_multiple,detail
+tokyo_tower_height,ja,東京タワー1本分の高さを上りました。,東京タワー1本分の高さまで、あと少しでした。,東京タワー{n}本分の高さを上りました。,タワーの高さは333mです。
+jp_yamanote_loop,ja,山手線一周分、移動しました。,あと少しで、山手線一周分でした。,山手線{n}周分、移動しました。,電車で寝過ごすと、一周およそ64分です。
+jp_nippori_gap,ja,日暮里から西日暮里まで、一駅分移動しました。,あと少しで、日暮里から西日暮里まで一駅分でした。,日暮里から西日暮里まで、{n}回分の距離を移動しました。,山手線でいちばん短い一駅です。ホームから隣の駅のホームが見えます。
+jp_shinkansen_second,ja,,,東海道新幹線が約{n}秒で走る距離を、移動しました。,あちらは時速285km。景色をゆっくり見たい方には、こちらの速度がおすすめです。
+jp_tenjinbashisuji,ja,天神橋筋商店街を、端から端まで移動した距離です。,あと少しで、天神橋筋商店街の端から端まででした。,天神橋筋商店街{n}本分、移動しました。,日本記録認定協会が認定した「日本最長のアーケード商店街」です。コロッケの誘惑は、距離に含まれていません。
+jp_shibuya_scramble,ja,,,渋谷スクランブル交差点の、いちばん長い横断歩道を{n}回渡った距離です。,"青信号1回で1,000人以上が行き交う交差点です。今回は、誰ともぶつかっていません。"
+jp_sumo_ring,ja,,,土俵{n}周分、移動しました。,相手が見当たらなかったので、不戦勝とします。
+jp_koshien_centre,ja,甲子園のホームベースからセンターのフェンスまでと、同じ距離を移動しました。,あと少しで、甲子園のホームベースからセンターのフェンスまでの距離でした。,甲子園のホームベースからセンターのフェンスまで、{n}回分の距離を移動しました。,甲子園の土は、含まれていません。
+jp_dobuchi_strait,ja,,,世界一狭い海峡を{n}回横断した距離です。,幅は9.93m。現地で渡れば、町役場が横断証明書を100円で発行してくれます。
+jp_kanmon_tunnel,ja,本州から九州まで、海底トンネルで渡った距離です。,海底トンネルで本州から九州へ渡る距離まで、あと少しでした。,本州と九州の間を、海底トンネルで{n}回渡った距離です。,関門トンネルの人道は780m。真ん中あたりに、県境の線があります。
+jp_route_174,ja,国道を一本、端から端まで移動した距離です。,国道一本分の距離まで、あと少しでした。,国道174号を{n}回、端から端まで移動した距離です。,神戸の国道174号、全長187.1m。日本一短い国道です。
+jp_stair_road_339,ja,青森の「階段国道」を上り切った高さです。,青森の「階段国道」を上り切る高さまで、あと少しでした。,青森の「階段国道」を{n}回上った高さです。,国道339号の階段区間、362段。国道ですが、ここだけは車が通れません。
+jp_horai_bridge,ja,ギネスにも載った長い木の橋、静岡・島田の蓬莱橋を渡り切った距離です。,静岡・島田の蓬莱橋を渡り切る距離まで、あと少しでした。,静岡・島田の蓬莱橋を{n}回渡った距離です。,長さ897.4mで「厄なし」。長い木なので「長生き」だそうです。
+jp_shibayama_railway,ja,とある鉄道会社の全線と、同じ距離を移動しました。,あと少しで、とある鉄道会社の全線と同じ距離でした。,芝山鉄道の全線{n}回分の距離を、移動しました。,千葉の芝山鉄道、2.2km。「日本一短い鉄道」を名乗っています。
+jp_penguin_walk,ja,旭山動物園の「ペンギンの散歩」1回分、移動しました。,あと少しで、旭山動物園の「ペンギンの散歩」1回分でした。,旭山動物園の「ペンギンの散歩」{n}回分、移動しました。,あわてるペンギンは、いません。
+jp_nagashi_somen,ja,世界一長い流しそうめんの、上流から下流までと同じ距離を移動しました。,あと少しで、世界一長い流しそうめんと同じ距離でした。,世界一長い流しそうめん{n}回分の距離を、移動しました。,高知県仁淀川町の記録です。箸は、用意していません。
+jp_toilet_roll,ja,,,トイレットペーパー{n}ロール分、移動しました。,60m巻きのシングルで計算しています。ダブル派の方は、ご容赦ください。
+jp_cup_noodles,ja,,,カップ麺を{n}個積んだ高さを上りました。,1個10.7cmで計算。お湯を注ぐ個数が増えるほど、最初の1個がのびていきます。
+jp_puchicalator,ja,,,世界一短いエスカレーター{n}基分の高さを上りました。,ギネスブック91年版に載った、川崎の「プチカレーター」。5段、83.4cm。乗ったと思ったら、もう着いています。
+jp_roppongi_depth,ja,日本一深い地下鉄駅、六本木のホームから地上までと同じ高さを上りました。,あと少しで、六本木駅のホームから地上までと同じ高さでした。,六本木駅のホームから地上まで、{n}回分の高さを上りました。,大江戸線の深いほうのホームは、地下42.3m。待ち合わせに遅れる理由としては十分です。
+jp_doai_station,ja,「日本一のモグラ駅」土合駅の、地底ホームから地上までと同じ高さを上りました。,あと少しで、「日本一のモグラ駅」のホームから地上までと同じ高さでした。,「日本一のモグラ駅」土合駅のホームから地上まで、{n}回分の高さを上りました。,階段は486段。改札までが、もう小旅行です。
+jp_keiyo_transfer,ja,東京駅の北の端から、京葉線ホームまでの距離を移動しました。,あと少しで、東京駅の北の端から京葉線ホームまでの距離でした。,東京駅の北の端から京葉線ホームまで、{n}回分の距離を移動しました。,同じ「東京駅」のはずですが、約600mあります。
+jp_kinko_bay_swim,ja,桜島から磯海水浴場まで、錦江湾横断と同じ距離を泳ぎました。,あと少しで、錦江湾横断と同じ距離でした。,錦江湾横断{n}回分の距離を泳ぎました。,地元の小学生が、伝統行事として安全要員つきで泳ぐ距離です。鹿児島、おそるべし。
+jp_shimanami_ride,ja,しまなみ海道、尾道から今治までと同じ距離を、自転車で走りました。,あと少しで、しまなみ海道の尾道から今治までと同じ距離でした。,しまなみ海道{n}回分の距離を、自転車で走りました。,約70km。本州から四国まで、島づたいに行けてしまいます。
+jp_kawaguchiko_ride,ja,河口湖の湖岸一周分の距離を、自転車で走りました。,あと少しで、河口湖の湖岸一周分の距離でした。,河口湖の湖岸{n}周分の距離を、自転車で走りました。,富士山が見えるかどうかは、お天気しだいです。
+jp_tenpozan,ja,山ひとつ分の高さを上りました。大阪の天保山、標高4.53mです。,大阪の天保山、その山頂の高さまで、あと少しでした。,大阪の天保山に{n}回登頂した高さです。,日本でも指折りの低い山です。酸素ボンベは要りません。
+seoul_line_2_loop,ko,서울 지하철 2호선 한 바퀴 거리를 채웠어요.,서울 지하철 2호선 한 바퀴 거리를 거의 다 채웠어요.,서울 지하철 2호선 {n}바퀴 거리를 채웠어요.,
+lotte_world_tower_height,ko,롯데월드타워 높이만큼 올랐어요. 엘리베이터는 못 보셨나 봐요.,거의 롯데월드타워 높이만큼 올랐어요.,롯데월드타워를 {n}번 오른 높이예요.,
+namsan_cable_car,ko,남산 케이블카 거리만큼 갔어요. 표도 안 끊고요.,거의 남산 케이블카 거리만큼 갔어요.,남산 케이블카를 {n}번 탄 거리만큼 갔어요.,
+banpo_rainbow_fountain,ko,반포대교 달빛무지개분수 길이만큼 갔어요. 양쪽 다 합쳐서요.,거의 반포대교 달빛무지개분수 길이만큼 갔어요. 양쪽 다 합쳐서요.,반포대교 달빛무지개분수 양쪽 길이의 {n}배만큼 갔어요.,
+goheung_gimbap,ko,"1,344m짜리 김밥 한 줄 길이만큼 갔어요.","거의 1,344m짜리 김밥 한 줄 길이만큼 갔어요.","1,344m짜리 김밥 {n}줄 길이만큼 갔어요.",
+han_river_swim,ko,한강을 헤엄쳐 건널 만큼 수영했어요.,한강을 거의 다 건널 만큼 수영했어요.,한강을 {n}번 건널 만큼 수영했어요.,
+seongsan_ilchulbong_height,ko,성산일출봉 높이만큼 올랐어요.,거의 성산일출봉 높이만큼 올랐어요.,성산일출봉을 {n}번 오른 높이예요.,
+raohe_night_market,zh-Hant-TW,這距離，夠你把饒河街夜市從頭逛到尾了。,再多一點點，就夠你把饒河街夜市從頭逛到尾了。,這距離，夠你把饒河街夜市從頭到尾逛 {n} 遍。,
+sun_moon_lake_swim,zh-Hant-TW,你游完一趟日月潭泳渡的距離了。,你差一點就游完一趟日月潭泳渡的距離。,你游了 {n} 趟日月潭泳渡的距離。,
+maokong_gondola,zh-Hant-TW,整條貓空纜車的距離，你自己搞定了。,整條貓空纜車的距離，你差一點就搞定了。,貓空纜車全程的距離，你搞定了 {n} 趟。,
+mid_levels_escalator_climb,zh-Hant-HK,中環去半山條扶手電梯有幾高，你就上咗幾高。,中環去半山條扶手電梯咁高，你爭少少就上到。,中環去半山條扶手電梯咁高，你上咗 {n} 次。,
+hong_kong_tram_line,zh-Hant-HK,由筲箕灣到堅尼地城，成條電車線嘅距離，你搞掂晒。,由筲箕灣到堅尼地城，成條電車線嘅距離，你爭少少就搞掂。,由筲箕灣到堅尼地城，成條電車線嘅距離，你搞掂咗 {n} 次。,
+miniatur_wunderland_track,de,"Du hast so viele Meter geschafft, wie im Miniatur Wunderland an Gleisen liegen. In Lebensgröße.","Du hast fast so viele Meter geschafft, wie im Miniatur Wunderland an Gleisen liegen.","Du hast {n}-mal so viele Meter geschafft, wie im Miniatur Wunderland an Gleisen liegen.",
+wuppertal_schwebebahn,de,Du hast die ganze Schwebebahn-Strecke in Wuppertal geschafft. Ganz ohne Schweben.,Du hast fast die ganze Schwebebahn-Strecke in Wuppertal geschafft.,Du hast die Schwebebahn-Strecke in Wuppertal {n}-mal geschafft.,
+wiener_riesenrad_height,de,Du hast die Höhe vom Wiener Riesenrad geschafft. Ganz ohne Waggon.,Du hast fast die Höhe vom Wiener Riesenrad geschafft.,Du hast die Höhe vom Wiener Riesenrad {n}-mal geschafft.,
+jet_deau_geneva,fr,Tu as grimpé aussi haut que le Jet d'eau de Genève. Et tu es encore au sec.,Tu as grimpé presque aussi haut que le Jet d'eau de Genève.,Tu as grimpé {n} fois la hauteur du Jet d'eau de Genève.,
+zuidplaspolder_to_sea_level,nl,Je bent hoog genoeg geklommen om vanaf het laagste punt van Nederland op zeeniveau uit te komen.,Je bent bijna hoog genoeg geklommen om vanaf het laagste punt van Nederland op zeeniveau uit te komen.,Je bent hoog genoeg geklommen om {n} keer van het laagste punt van Nederland naar zeeniveau te gaan.,
+vaalserberg_height,nl,"Je hebt de hoogte van de Vaalserberg geklommen. Gerekend vanaf zeeniveau, dat wel.",Je hebt bijna de hoogte van de Vaalserberg geklommen.,Je hebt {n} keer de hoogte van de Vaalserberg geklommen.,
+nescio_bridge,nl,Je hebt ver genoeg gefietst voor de hele Nesciobrug.,Je hebt bijna ver genoeg gefietst voor de hele Nesciobrug.,Je hebt ver genoeg gefietst om {n} keer de Nesciobrug over te gaan.,
+de_noord_windmill,nl,Je bent zo hoog geklommen als molen De Noord in Schiedam. Daar kwam geen zuchtje wind aan te pas.,Je bent bijna zo hoog geklommen als molen De Noord in Schiedam.,Je bent {n} keer zo hoog geklommen als molen De Noord in Schiedam.,
+vansbrosimningen,sv,Du har simmat en hel Vansbrosimning.,Du har nästan simmat en hel Vansbrosimning.,Du har simmat {n} hela Vansbrosimningar.,
+avesta_dala_horse,sv,"Du har klättrat lika högt som dalahästen i Avesta. Den stora, alltså.",Du har klättrat nästan lika högt som den stora dalahästen i Avesta.,Du har klättrat lika högt som {n} stora Avestahästar staplade på varandra.,
+turning_torso_height,sv,Du har klättrat lika högt som Turning Torso. Utan att snurra till det.,Du har klättrat nästan lika högt som Turning Torso.,Du har klättrat lika högt som Turning Torso {n} gånger om.,
+vasaloppet_first_soup,sv,Du har kommit lika långt som till första blåbärssoppan i Vasaloppet.,Du har kommit nästan lika långt som till första blåbärssoppan i Vasaloppet.,"Du har kommit lika långt som till första blåbärssoppan i Vasaloppet, {n} gånger om.",
+norwegian_mil,nb,Du har lagt en hel mil bak deg.,Du har lagt nesten en hel mil bak deg.,Du har lagt {n} mil bak deg.,
+vikersund_hill_record,nb,Du kom like langt som bakkerekorden i Vikersund. Med bedre bakkekontakt.,Du kom nesten like langt som bakkerekorden i Vikersund.,Du har tilbakelagt bakkerekorden i Vikersund {n} ganger.,
+floyen_climb,nb,Du har tatt alle høydemeterne fra havnivå til Fløyen. Banen gikk visst uten deg.,Du har tatt nesten alle høydemeterne fra havnivå til Fløyen.,Du har tatt høydemeterne fra havnivå til Fløyen {n} ganger.,
+atlantic_ocean_road,nb,"Du har syklet like langt som hele Atlanterhavsveien, med åtte bruer og det hele.",Du har syklet nesten like langt som hele Atlanterhavsveien.,Du har syklet like langt som Atlanterhavsveien {n} ganger.,
+himmelbjerget_height,da,Du har klatret lige så højt som Himmelbjerget. Husk at trække vejret.,Du har klatret næsten lige så højt som Himmelbjerget.,Du har klatret Himmelbjergets højde {n} gange.,
+rundetaarn_spiral_ramp,da,"Du er kommet lige så langt, som sneglegangen i Rundetaarn er lang.","Du er kommet næsten lige så langt, som sneglegangen i Rundetaarn er lang.",Du er kommet lige så langt som {n} ture gennem sneglegangen i Rundetaarn.,
+little_mermaid_stack,da,,,Du har klatret lige så højt som {n} små havfruer oven på hinanden.,
+christiansborg_swim,da,"Du har svømmet, hvad der svarer til en tur rundt om Christiansborg.","Du har næsten svømmet, hvad der svarer til en tur rundt om Christiansborg.","Du har svømmet, hvad der svarer til {n} ture rundt om Christiansborg.",
+poronkusema,fi,Taitoit kokonaisen poronkuseman.,Taitoit melkein kokonaisen poronkuseman.,Taitoit {n} poronkusemaa.,
+wife_carrying_track,fi,Taitoit eukonkannon MM-radan mitan. Eukko ei ollut pakollinen.,Taitoit melkein eukonkannon MM-radan mitan.,Taitoit eukonkannon MM-radan mitan {n} kertaa.,
+helsinki_stadium_tower,fi,Kipusit Stadionin tornin verran.,Kipusit melkein Stadionin tornin verran.,Kipusit Stadionin tornin verran {n} kertaa.,
+phone_throw_record,fi,Pääsit kännykänheiton maailmanennätyksen verran eteenpäin.,Pääsit melkein kännykänheiton maailmanennätyksen verran eteenpäin.,Pääsit eteenpäin {n} kännykänheiton maailmanennätyksen verran.,
+longest_baguette,fr-FR,"Tu as parcouru la plus longue baguette du monde, d'un croûton à l'autre.",Tu as presque atteint l'autre croûton de la plus longue baguette du monde.,"Tu as parcouru {n} fois la plus longue baguette du monde, croûtons compris.",
+hall_of_mirrors_length,fr-FR,,,"Tu as parcouru {n} fois la longueur de la galerie des Glaces, à Versailles. Ton reflet demande une pause.",
+montmartre_funicular_climb,fr-FR,Tu as grimpé autant que le funiculaire de Montmartre. Sans ticket.,Tu as presque grimpé autant que le funiculaire de Montmartre.,Tu as grimpé {n} fois le dénivelé du funiculaire de Montmartre. Sans ticket.,
+dune_du_pilat_height,fr-FR,"Tu as grimpé l'équivalent de la dune du Pilat, sans sable dans les chaussures.",Tu as presque grimpé l'équivalent de la dune du Pilat.,Tu as grimpé {n} fois l'équivalent de la dune du Pilat. Zéro grain de sable.,
+montmorency_falls_height,fr-CA,"Tu as monté la hauteur de la chute Montmorency. À sec, en plus.",Tu as presque monté la hauteur de la chute Montmorency.,"Tu as monté {n} fois la hauteur de la chute Montmorency. À sec, en plus.",
+montreal_reso_length,fr-CA,Tu as fait l'équivalent du Montréal souterrain au complet. Pas besoin de tuque.,Tu as presque fait l'équivalent du Montréal souterrain au complet.,Tu as fait {n} fois l'équivalent du Montréal souterrain au complet. Ta tuque s'ennuie.,
+montreal_circuit_lap,fr-CA,"Tu as fait l'équivalent d'un tour complet du circuit du Grand Prix de Montréal. À vélo, comme du monde.",Tu as presque fait l'équivalent d'un tour complet du circuit du Grand Prix de Montréal.,Tu as fait l'équivalent de {n} tours du circuit du Grand Prix de Montréal. Zéro arrêt aux puits.,
+charlevoix_metro_depth,fr-CA,"Tu as monté de quoi sortir de Charlevoix, la station de métro la plus creuse de Montréal.","Tu as presque monté de quoi sortir de Charlevoix, la station la plus creuse de Montréal.","Tu as monté de quoi sortir {n} fois du métro Charlevoix, le plus creux de Montréal.",
+naples_longest_pizza,it-IT,"Hai percorso tutta la pizza da record di Napoli. Solo in lunghezza, purtroppo.",Hai percorso quasi tutta la pizza da record di Napoli. Il resto era cornicione.,Hai percorso {n} volte la pizza da record di Napoli. Il cornicione non finiva più.,
+venetian_gondola_length,it-IT,,,"Hai percorso la lunghezza di {n} gondole in fila. Un ingorgo, ma elegante.",
+rimini_beach_length,it-IT,"Hai percorso la lunghezza della spiaggia di Rimini, ombrellone per ombrellone.",Hai quasi percorso la lunghezza della spiaggia di Rimini.,Hai percorso {n} volte la lunghezza della spiaggia di Rimini. I bagnini ormai ti salutano.,
+stelvio_ride,it-IT,Hai pedalato quanto la salita dello Stelvio. I 48 tornanti te li abboniamo.,Hai pedalato quasi quanto la salita dello Stelvio.,Hai pedalato quanto {n} salite dello Stelvio. I tornanti te li abboniamo.,
+santa_clara_island_swim,es-ES,Has nadado lo que hay de Ondarreta a la isla de Santa Clara.,Casi has nadado lo que hay de Ondarreta a la isla de Santa Clara.,Has nadado {n} veces lo que hay de Ondarreta a la isla de Santa Clara. Te van a empadronar.,
+vizcaya_bridge_length,es-ES,"Has hecho la distancia del Puente Colgante, de Portugalete a Las Arenas.","Casi has hecho la distancia del Puente Colgante, de Portugalete a Las Arenas.",Has hecho {n} veces la distancia del Puente Colgante. Hazte el abono.,
+segovia_aqueduct_height,es-ES,"Has subido la altura del acueducto de Segovia, piedra a piedra.",Casi has subido la altura del acueducto de Segovia.,Has subido {n} veces la altura del acueducto de Segovia. Los romanos tomarían nota.,
+iberian_lynx_day,es-ES,Has hecho los mismos kilómetros que un lince ibérico en un día. Sin cazar ni un conejo.,Casi has hecho los mismos kilómetros que un lince ibérico en un día.,Has hecho los kilómetros de un lince ibérico en {n} días. Y sin perseguir ni un conejo.,
+mexico_giant_torta,es-MX,Recorriste completita la torta gigante de la Venustiano Carranza.,Ya casi llegabas al final de la torta gigante de la Venustiano Carranza.,"Recorriste {n} veces la torta gigante de la Venustiano Carranza. Con todo, sin cebolla.",
+cablebus_line2_length,es-MX,"Te aventaste la Línea 2 del Cablebús completa, pero a ras de suelo.",Casi te avientas la Línea 2 del Cablebús completa.,Te aventaste {n} veces la Línea 2 del Cablebús. Y sin hacer fila.,
+monarch_butterfly_day,es-MX,"Recorriste lo que una mariposa monarca en un día de viaje. Ella fue volando, eso sí.",Casi recorres lo que una mariposa monarca en un día de viaje.,Recorriste {n} días de viaje de una mariposa monarca. Saludos a Michoacán.,
+angel_independencia_height,es-MX,Subiste lo que mide el Ángel de la Independencia. Ahora sí hay motivo para ir a festejar.,Casi subes lo que mide el Ángel de la Independencia.,Subiste {n} veces lo que mide el Ángel de la Independencia. Festeja donde siempre.,
+sapucai_parade_length,pt-BR,Você percorreu uma Sapucaí inteira. Faltou só a fantasia.,Você quase percorreu uma Sapucaí inteira.,Você percorreu {n} Sapucaís inteiras. Nota dez em evolução.,
+elevador_lacerda_height,pt-BR,Você subiu a altura do Elevador Lacerda. E sem fila.,Você quase subiu a altura do Elevador Lacerda.,Você subiu {n} vezes a altura do Elevador Lacerda. O elevador ficou sem graça.,
+avenida_paulista_length,pt-BR,"Você fez uma Paulista inteira, de ponta a ponta. E sem procurar vaga.","Você quase fez uma Paulista inteira, de ponta a ponta.",Você fez {n} Paulistas inteiras. Já dá para dar informação na rua.,
+sao_silvestre_race,pt-BR,"Você fez uma São Silvestre inteira. Com ou sem a subida da Brigadeiro, tá valendo.",Você quase fez uma São Silvestre inteira.,Você fez {n} São Silvestres. E o ano só tem uma.,
+nazare_record_wave,pt-PT,Subiste a altura da onda recorde da Nazaré. E nem molhaste os pés.,Quase subiste a altura da onda recorde da Nazaré.,Subiste {n} vezes a altura da onda recorde da Nazaré. Sem fato e sem susto.,
+arouca_516_bridge,pt-PT,Fizeste o comprimento todo da ponte suspensa de Arouca. Podes largar o corrimão.,Quase fizeste o comprimento todo da ponte suspensa de Arouca. Agora também não vais voltar para trás.,Fizeste {n} vezes o comprimento da ponte suspensa de Arouca. O corrimão já te conhece.,
+transpraia_beach_train,pt-PT,"Fizeste a distância toda do comboio da Caparica, até à Fonte da Telha.",Quase fizeste a distância toda do comboio da Caparica. O comboio também já não a faz.,Fizeste {n} vezes a linha do comboio da Caparica. Alguém tinha de manter o serviço.,
+ecopista_do_dao_ride,pt-PT,"Pedalaste o equivalente à Ecopista do Dão inteira, de Santa Comba Dão a Viseu.",Quase pedalaste o equivalente à Ecopista do Dão inteira. Já se via Viseu.,"Pedalaste {n} vezes a extensão da Ecopista do Dão. Na linha antiga, a isto chamava-se horário.",

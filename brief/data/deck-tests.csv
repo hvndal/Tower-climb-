@@ -1,0 +1,266 @@
+run,region,wheelchair,window,seed,day_or_week_number,metres,drawn_deck,card_2,verdict,count,flights,climb_card,odd_card,card_2_sentence
+days,JP,no,day,7,1,6420,odd,cd_spiral_track,more than N,1,10,jp_cup_noodles,,"You covered the whole spiral track of a CD, unwound, and then some."
+days,JP,no,day,7,2,5947,sport,ice_resurfacer_trip,almost N,5,3,jp_puchicalator,,You almost covered as much ground as an ice resurfacer does in five trips out.
+days,JP,no,day,7,3,2991,home,jp_nippori_gap,almost N,6,17,colosseum_height,,You almost covered the distance from Nippori to Nishi-Nippori six times.
+days,JP,no,day,7,4,3170,home,jp_dobuchi_strait,N times,319,21,horseshoe_falls,,You covered the width of the narrowest strait in the world 319 times.
+days,JP,no,day,7,5,4170,deep,deepest_whale_dive,more than N,1,4,little_mermaid_stack,,"Straight down, you'd be deeper than any whale has been recorded."
+days,JP,no,day,7,6,4028,science,dna_in_one_cell,N times,1936,13,de_noord_windmill,,"You covered the length of all the DNA in 1,936 of your cells, unspooled."
+days,JP,no,day,7,7,6260,transport,jp_keiyo_transfer,N times,10,11,big_merino_height,,You covered the distance from the north end of Tokyo Station to the Keiyo Line platforms ten times.
+days,JP,no,day,7,8,8213,creatures,iberian_lynx_day,N times,1,19,jp_roppongi_depth,,You covered as much ground as an Iberian lynx does in an average day.
+days,JP,no,day,7,9,4270,places,sydney_harbour_bridge_length,almost N,4,24,jp_stair_road_339,,You almost crossed the Sydney Harbour Bridge four times.
+days,JP,no,day,7,10,2695,food,shortest_legal_bananas,N times,19250,10,nazare_record_wave,,"That's about 19,000 of the shortest bananas European rules normally allow, laid end to end."
+days,JP,no,day,7,11,3295,space,apollo11_whole_walk,more than N,3,25,helsinki_stadium_tower,,You covered the whole Apollo 11 moonwalk more than three times.
+days,JP,no,day,7,12,6697,home,jp_sumo_ring,N times,468,11,a380_height,,You covered the distance around a sumo ring 468 times.
+days,JP,no,day,7,13,5923,transport,venetian_gondola_length,N times,538,14,jp_tenpozan,,"You covered the length of 538 Venetian gondolas, parked nose to tail."
+days,JP,no,day,7,14,3829,home,jp_kanmon_tunnel,almost N,5,25,pisa_height,,"You almost covered the distance between Honshu and Kyushu, through the tunnel under the sea, five times."
+days,JP,no,day,7,15,7165,sport,tennis_match,almost N,3,1,jp_cup_noodles,,You almost covered as much ground as one player in three men's Grand Slam tennis matches.
+days,JP,no,day,7,16,4133,places,running_track_lap,N times,10,7,zuidplaspolder_to_sea_level,,You lapped a running track ten times.
+days,JP,no,day,7,17,5441,space,cirrus_clouds,almost N,1,3,jp_puchicalator,,"Straight up, you'd almost be level with the high, wispy clouds."
+days,JP,no,day,7,18,11552,deep,deepest_borehole,almost N,1,21,charlevoix_metro_depth,,"Straight down, you'd almost be at the bottom of the deepest hole ever drilled."
+days,JP,no,day,7,19,3702,odd,jp_toilet_roll,N times,61,10,brandenburg_gate_height,,"You covered the length of 61 toilet rolls, fully unrolled."
+days,JP,no,day,7,20,6603,food,goheung_gimbap,almost N,5,3,little_mermaid_stack,,"You almost covered the length of five gimbaps, each rolled by 1,535 people."
+days,JP,no,day,7,21,7202,science,jp_shinkansen_second,N times,90,2,giraffe_height,,You went as far as a Tokaido bullet train does in about 90 seconds.
+days,JP,no,day,7,22,4478,creatures,jp_penguin_walk,almost N,9,14,avesta_dala_horse,,You almost covered the length of nine Asahiyama Zoo penguin walks.
+days,JP,no,day,7,23,3495,odd,snail_race_course,N times,10590,1,jp_cup_noodles,,"You covered the length of the World Snail Racing course about 11,000 times."
+days,JP,no,day,7,24,8923,home,jp_nagashi_somen,more than N,2,9,panama_lift,,You covered the length of the world's longest flowing-noodle slide more than twice.
+days,JP,no,day,7,25,8469,creatures,garden_snail_day,N times,338,17,santa_justa_height,,You covered 338 big days out for a garden snail.
+days,JP,no,day,7,26,8078,food,neapolitan_pizzas,N times,23080,19,angel_independencia_height,,"That's about 23,000 Neapolitan pizzas, laid edge to edge."
+days,JP,no,day,7,27,6347,science,sound_one_second,N times,18,22,wiener_riesenrad_height,,Sound would need about 18 seconds to cover that.
+days,JP,no,day,7,28,5401,transport,jp_shibayama_railway,more than N,2,12,segovia_aqueduct_height,,You covered the length of the whole Shibayama Railway more than twice.
+days,JP,no,day,7,29,7896,places,golden_gate_length,almost N,3,23,colosseum_height,,You almost crossed the Golden Gate Bridge three times.
+days,JP,no,day,7,30,4454,science,earth_spin_one_second,N times,9,9,nazare_record_wave,,"At the equator, the Earth spins that far in about nine seconds."
+days,JP,no,day,7,31,3013,odd,wife_carrying_track,almost N,12,7,big_merino_height,,You almost covered the length of the wife-carrying world championship track 12 times.
+days,JP,no,day,7,32,4355,sport,ice_resurfacer_trip,almost N,4,10,a380_height,,You almost covered as much ground as an ice resurfacer does in four trips out.
+days,JP,no,day,7,33,4003,home,jp_nippori_gap,N times,8,8,jp_tenpozan,,You covered the distance from Nippori to Nishi-Nippori eight times.
+days,JP,no,day,7,34,3099,home,jp_dobuchi_strait,N times,312,25,elevador_lacerda_height,,You covered the width of the narrowest strait in the world 312 times.
+days,JP,no,day,7,35,3298,deep,deepest_whale_dive,more than N,1,21,horseshoe_falls,,"Straight down, you'd be deeper than any whale has been recorded."
+days,JP,no,day,7,36,7750,space,spirit_rover_total,N times,1,19,jp_roppongi_depth,,You covered everything the Spirit rover drove on Mars.
+days,JP,no,day,7,37,4345,transport,jp_keiyo_transfer,N times,7,14,falkirk_wheel_lift,,You covered the distance from the north end of Tokyo Station to the Keiyo Line platforms seven times.
+days,JP,no,day,7,38,2371,creatures,red_kangaroo_leap,N times,296,1,jp_puchicalator,,That's 296 red kangaroo leaps.
+days,JP,no,day,7,39,4214,food,spaghetti_end_to_end,N times,16856,8,little_mermaid_stack,,"That's about 17,000 strands of dry spaghetti, laid end to end."
+days,JP,no,day,7,40,3932,places,football_pitch_lap,N times,11,1,jp_cup_noodles,,You lapped a football pitch 11 times.
+days,JP,no,day,7,41,6229,science,dna_in_one_cell,N times,2994,,,,"You covered the length of all the DNA in 2,994 of your cells, unspooled."
+days,JP,no,day,7,42,3087,home,jp_sumo_ring,N times,216,24,montmartre_funicular_climb,,You covered the distance around a sumo ring 216 times.
+days,JP,no,day,7,43,4595,space,apollo11_whole_walk,almost N,5,22,pisa_height,,You almost covered the whole Apollo 11 moonwalk five times.
+days,JP,no,day,7,44,5879,food,naples_longest_pizza,more than N,3,3,zuidplaspolder_to_sea_level,,You covered Naples' mile-long pizza more than three times.
+days,JP,no,day,7,45,6530,sport,tennis_match,almost N,3,22,charlevoix_metro_depth,,You almost covered as much ground as one player in three men's Grand Slam tennis matches.
+days,US,no,day,7,1,6420,odd,snail_race_course,N times,19454,10,little_mermaid_stack,,"You covered the length of the World Snail Racing course about 19,000 times."
+days,US,no,day,7,2,5947,sport,tennis_match,more than N,2,3,zuidplaspolder_to_sea_level,,You covered as much ground as one player in more than two men's Grand Slam tennis matches.
+days,US,no,day,7,3,2991,home,wright_fourth_flight,N times,11,17,montmartre_funicular_climb,,You covered the Wright Flyer's longest flight 11 times.
+days,US,no,day,7,4,3170,home,golden_gate_length,more than N,1,21,horseshoe_falls,,"You crossed the Golden Gate Bridge, and then some."
+days,US,no,day,7,5,4170,deep,deepest_whale_dive,more than N,1,4,giraffe_height,,"Straight down, you'd be deeper than any whale has been recorded."
+days,US,no,day,7,6,4028,science,light_microsecond,N times,13,13,de_noord_windmill,,Light would need about 13 millionths of a second to cover that.
+days,US,no,day,7,7,6260,transport,papa_westray_flight,more than N,2,11,big_merino_height,,You covered the distance of the world's shortest scheduled flight more than twice.
+days,US,no,day,7,8,8213,creatures,iberian_lynx_day,N times,1,19,nazare_record_wave,,You covered as much ground as an Iberian lynx does in an average day.
+days,US,no,day,7,9,4270,places,sydney_harbour_bridge_length,almost N,4,24,elevador_lacerda_height,,You almost crossed the Sydney Harbour Bridge four times.
+days,US,no,day,7,10,2695,food,shortest_legal_bananas,N times,19250,10,cloud_gate_height,,"That's about 19,000 of the shortest bananas European rules normally allow, laid end to end."
+days,US,no,day,7,11,3295,space,apollo11_whole_walk,more than N,3,25,falkirk_wheel_lift,,You covered the whole Apollo 11 moonwalk more than three times.
+days,US,no,day,7,12,6697,home,brooklyn_bridge_length,almost N,4,11,panama_lift,,You almost crossed the Brooklyn Bridge four times.
+days,US,no,day,7,13,5923,transport,venetian_gondola_length,N times,538,14,avesta_dala_horse,,"You covered the length of 538 Venetian gondolas, parked nose to tail."
+days,US,no,day,7,14,3829,sport,ice_resurfacer_trip,more than N,3,25,helsinki_stadium_tower,,You covered as much ground as an ice resurfacer does in more than three trips out.
+days,US,no,day,7,15,7165,space,spirit_rover_total,almost N,1,1,little_mermaid_stack,,You almost matched everything the Spirit rover drove on Mars.
+days,US,no,day,7,16,4133,places,eiffel_base_lap,N times,8,7,zuidplaspolder_to_sea_level,,You circled the base of the Eiffel Tower eight times.
+days,US,no,day,7,17,5441,odd,cd_spiral_track,N times,1,3,,,"You covered the whole spiral track of a CD, unwound."
+days,US,no,day,7,18,11552,home,central_park_loop,more than N,1,21,pisa_height,,"You lapped Central Park, and then some."
+days,US,no,day,7,19,3702,deep,average_ocean_depth,N times,1,10,a380_height,,"Straight down, you'd be on the floor of the average ocean."
+days,US,no,day,7,20,6603,food,goheung_gimbap,almost N,5,3,,,"You almost covered the length of five gimbaps, each rolled by 1,535 people."
+days,US,no,day,7,21,7202,science,dna_in_one_cell,N times,3462,2,giraffe_height,,"You covered the length of all the DNA in 3,462 of your cells, unspooled."
+days,US,no,day,7,22,4478,creatures,jp_penguin_walk,almost N,9,14,charlevoix_metro_depth,,You almost covered the length of nine Asahiyama Zoo penguin walks.
+days,US,no,day,7,23,3495,food,naples_longest_pizza,almost N,2,1,little_mermaid_stack,,You almost covered Naples' mile-long pizza twice.
+days,US,no,day,7,24,8923,creatures,poronkusema,more than N,1,9,brandenburg_gate_height,,You covered more than one poronkusema: how far a reindeer goes between pee stops.
+days,US,no,day,7,25,8469,science,iss_one_second,more than N,1,17,colosseum_height,,"You went as far as the space station flies in one second, and then some."
+days,US,no,day,7,26,8078,transport,jp_shibayama_railway,almost N,4,19,santa_justa_height,,You almost covered the length of the whole Shibayama Railway four times.
+days,US,no,day,7,27,6347,places,arouca_516_bridge,N times,12,22,angel_independencia_height,,You covered the length of Portugal's giant suspension bridge at Arouca 12 times.
+days,US,no,day,7,28,5401,space,cirrus_clouds,almost N,1,12,segovia_aqueduct_height,,"Straight up, you'd almost be level with the high, wispy clouds."
+days,US,no,day,7,29,7896,science,sound_one_second,N times,22,23,hollywood_sign_height,,Sound would need about 22 seconds to cover that.
+days,US,no,day,7,30,4454,creatures,red_kangaroo_leap,N times,556,9,nazare_record_wave,,That's 556 red kangaroo leaps.
+days,US,no,day,7,31,3013,odd,wife_carrying_track,almost N,12,7,big_merino_height,,You almost covered the length of the wife-carrying world championship track 12 times.
+days,US,no,day,7,32,4355,sport,tennis_match,almost N,2,10,cloud_gate_height,,You almost covered as much ground as one player in two men's Grand Slam tennis matches.
+days,US,no,day,7,33,4003,food,neapolitan_pizzas,N times,11437,8,giraffe_height,,"That's about 11,000 Neapolitan pizzas, laid edge to edge."
+days,US,no,day,7,34,3099,home,golden_gate_length,more than N,1,25,wiener_riesenrad_height,,"You crossed the Golden Gate Bridge, and then some."
+days,US,no,day,7,35,3298,deep,deepest_whale_dive,more than N,1,21,horseshoe_falls,,"Straight down, you'd be deeper than any whale has been recorded."
+days,US,no,day,7,36,7750,places,erasmus_bridge_length,almost N,10,19,panama_lift,,You almost crossed Rotterdam's Erasmus Bridge ten times.
+days,US,no,day,7,37,4345,science,light_microsecond,N times,14,14,de_noord_windmill,,Light would need about 14 millionths of a second to cover that.
+days,US,no,day,7,38,2371,home,wright_fourth_flight,N times,9,1,little_mermaid_stack,,You covered the Wright Flyer's longest flight nine times.
+days,US,no,day,7,39,4214,food,spaghetti_end_to_end,N times,16856,8,cloud_gate_height,,"That's about 17,000 strands of dry spaghetti, laid end to end."
+days,US,no,day,7,40,3932,creatures,wombat_night,more than N,1,1,,,"You covered as much ground as a wombat on a big night out, and then some."
+days,US,no,day,7,41,6229,space,apollo11_whole_walk,N times,6,,,,You covered the whole Apollo 11 moonwalk six times.
+days,US,no,day,7,42,3087,sport,vikersund_hill_record,N times,12,24,montmartre_funicular_climb,,You covered the longest ski jump at Vikersund 12 times.
+days,US,no,day,7,43,4595,odd,snail_race_course,N times,13924,22,avesta_dala_horse,,"You covered the length of the World Snail Racing course about 14,000 times."
+days,US,no,day,7,44,5879,places,la_rambla_length,almost N,5,3,zuidplaspolder_to_sea_level,,You almost covered the length of La Rambla in Barcelona five times.
+days,US,no,day,7,45,6530,transport,venetian_gondola_length,N times,593,22,pisa_height,,"You covered the length of 593 Venetian gondolas, parked nose to tail."
+days,DE,no,day,42,1,4634,space,apollo11_whole_walk,almost N,5,13,montmartre_funicular_climb,,You almost covered the whole Apollo 11 moonwalk five times.
+days,DE,no,day,42,2,9672,creatures,zoo_elephant_day,almost N,2,20,little_mermaid_stack,,You almost walked two zoo elephant days.
+days,DE,no,day,42,3,5388,science,light_microsecond,N times,17,25,pisa_height,,Light would need about 17 millionths of a second to cover that.
+days,DE,no,day,42,4,3790,transport,venetian_gondola_length,N times,344,21,horseshoe_falls,,"You covered the length of 344 Venetian gondolas, parked nose to tail."
+days,DE,no,day,42,5,7239,home,unter_den_linden_length,almost N,5,,,,You almost covered the length of Berlin's Unter den Linden five times.
+days,DE,no,day,42,6,3496,odd,snail_race_course,N times,10593,14,de_noord_windmill,,"You covered the length of the World Snail Racing course about 11,000 times."
+days,DE,no,day,42,7,11848,deep,deepest_borehole,almost N,1,2,giraffe_height,,"Straight down, you'd almost be at the bottom of the deepest hole ever drilled."
+days,DE,no,day,42,8,4982,food,shortest_legal_bananas,N times,35585,18,avesta_dala_horse,,"That's about 36,000 of the shortest bananas European rules normally allow, laid end to end."
+days,DE,no,day,42,9,9382,places,brooklyn_bridge_length,N times,5,24,charlevoix_metro_depth,,You crossed the Brooklyn Bridge five times.
+days,DE,no,day,42,10,10741,sport,midfielder_match,N times,1,9,nazare_record_wave,,You covered a midfielder's full match.
+days,DE,no,day,42,11,12949,home,wuppertal_schwebebahn,almost N,1,8,little_mermaid_stack,,You almost covered the whole length of the Wuppertal suspension railway.
+days,DE,no,day,42,12,15077,sport,ice_resurfacer_trip,N times,12,7,big_merino_height,,You covered as much ground as an ice resurfacer does in 12 trips out.
+days,DE,no,day,42,13,4696,places,banpo_rainbow_fountain,N times,4,16,santa_justa_height,,"You covered the full length of Seoul's rainbow bridge fountain four times, both sides included."
+days,DE,no,day,42,14,10637,odd,cd_spiral_track,almost N,2,20,colosseum_height,,"You almost covered the whole spiral track of two CDs, unwound."
+days,DE,no,day,42,15,10579,transport,jp_shibayama_railway,almost N,5,17,a380_height,,You almost covered the length of the whole Shibayama Railway five times.
+days,DE,no,day,42,16,6664,space,cirrus_clouds,N times,1,25,elevador_lacerda_height,,"Straight up, you'd be level with the high, wispy clouds."
+days,DE,no,day,42,17,4333,food,naples_longest_pizza,more than N,2,13,segovia_aqueduct_height,,You covered Naples' mile-long pizza more than twice.
+days,DE,no,day,42,18,3848,deep,average_ocean_depth,N times,1,19,angel_independencia_height,,"Straight down, you'd be on the floor of the average ocean."
+days,DE,no,day,42,19,3834,creatures,jp_penguin_walk,almost N,8,12,zuidplaspolder_to_sea_level,,You almost covered the length of eight Asahiyama Zoo penguin walks.
+days,DE,no,day,42,20,6660,science,earth_spin_one_second,N times,14,1,little_mermaid_stack,,"At the equator, the Earth spins that far in about 14 seconds."
+days,DE,no,day,42,21,5072,creatures,cat_day,more than N,2,3,,,You did more than two days of house cat roaming.
+days,DE,no,day,42,22,7501,food,jp_nagashi_somen,almost N,2,9,brandenburg_gate_height,,You almost covered the length of the world's longest flowing-noodle slide twice.
+days,DE,no,day,42,23,2380,odd,wife_carrying_track,N times,9,15,falkirk_wheel_lift,,You covered the length of the wife-carrying world championship track nine times.
+days,DE,no,day,42,24,3862,science,dna_in_one_cell,N times,1856,22,wiener_riesenrad_height,,"You covered the length of all the DNA in 1,856 of your cells, unspooled."
+days,DE,no,day,42,25,6503,sport,tennis_match,almost N,3,22,pisa_height,,You almost covered as much ground as one player in three men's Grand Slam tennis matches.
+days,DE,no,day,42,26,4761,places,eiffel_base_lap,almost N,10,20,panama_lift,,You almost circled the base of the Eiffel Tower ten times.
+days,DE,no,day,42,27,8481,space,spirit_rover_total,more than N,1,20,horseshoe_falls,,"You covered everything the Spirit rover drove on Mars, and then some."
+days,DE,no,day,42,28,6872,deep,deepest_whale_dive,more than N,2,22,avesta_dala_horse,,"Straight down, that's the deepest whale dive on record more than twice over."
+days,DE,no,day,42,29,9916,transport,papa_westray_flight,almost N,4,4,giraffe_height,,You almost covered the distance of the world's shortest scheduled flight four times.
+days,DE,no,day,42,30,4560,food,neapolitan_pizzas,N times,13028,3,zuidplaspolder_to_sea_level,,"That's about 13,000 Neapolitan pizzas, laid edge to edge."
+days,DE,no,day,42,31,6063,science,sound_one_second,N times,17,18,nazare_record_wave,,Sound would need about 17 seconds to cover that.
+days,DE,no,day,42,32,10367,transport,cablebus_line2_length,almost N,1,7,big_merino_height,,You almost covered the length of a whole cable car line across Mexico City.
+days,DE,no,day,42,33,5203,places,great_pyramid_lap,almost N,6,10,charlevoix_metro_depth,,You almost circled the Great Pyramid six times.
+days,DE,no,day,42,34,2683,creatures,red_kangaroo_leap,N times,335,25,helsinki_stadium_tower,,That's 335 red kangaroo leaps.
+days,DE,no,day,42,35,8218,home,unter_den_linden_length,almost N,6,10,a380_height,,You almost covered the length of Berlin's Unter den Linden six times.
+days,DE,no,day,42,36,3433,space,apollo11_whole_walk,more than N,3,19,santa_justa_height,,You covered the whole Apollo 11 moonwalk more than three times.
+days,DE,no,day,42,37,7576,odd,snail_race_course,N times,22957,20,colosseum_height,,"You covered the length of the World Snail Racing course about 23,000 times."
+days,DE,no,day,42,38,3576,science,light_microsecond,N times,11,22,segovia_aqueduct_height,,Light would need about 11 millionths of a second to cover that.
+days,DE,no,day,42,39,3480,places,arouca_516_bridge,almost N,7,14,montmartre_funicular_climb,,You almost covered the length of Portugal's giant suspension bridge at Arouca seven times.
+days,DE,no,day,42,40,2773,sport,vikersund_hill_record,almost N,11,21,angel_independencia_height,,You almost covered the longest ski jump at Vikersund 11 times.
+days,DE,no,day,42,41,8247,food,goheung_gimbap,N times,6,19,little_mermaid_stack,,"You covered the length of six gimbaps, each rolled by 1,535 people."
+days,DE,no,day,42,42,5713,transport,venetian_gondola_length,N times,519,12,de_noord_windmill,,"You covered the length of 519 Venetian gondolas, parked nose to tail."
+days,DE,no,day,42,43,3819,creatures,sloth_day,N times,159,19,brandenburg_gate_height,,You covered 159 sloth days in one of yours.
+days,DE,no,day,42,44,6264,odd,cd_spiral_track,more than N,1,11,panama_lift,,"You covered the whole spiral track of a CD, unwound, and then some."
+days,DE,no,day,42,45,8609,space,everest_height_as_distance,almost N,1,24,elevador_lacerda_height,,"Stood on end, your distance is almost as tall as Mount Everest."
+days,BR,no,day,1,1,5676,science,sound_one_second,N times,16,24,montmartre_funicular_climb,,Sound would need about 16 seconds to cover that.
+days,BR,no,day,1,2,9575,deep,deepest_whale_dive,more than N,3,25,horseshoe_falls,,"Straight down, that's the deepest whale dive on record more than three times over."
+days,BR,no,day,1,3,8747,food,naples_longest_pizza,almost N,5,16,little_mermaid_stack,,You almost covered Naples' mile-long pizza five times.
+days,BR,no,day,1,4,4957,sport,tennis_match,N times,2,15,falkirk_wheel_lift,,You covered as much ground as one player in two men's Grand Slam tennis matches.
+days,BR,no,day,1,5,9521,places,brooklyn_bridge_length,N times,5,13,charlevoix_metro_depth,,You crossed the Brooklyn Bridge five times.
+days,BR,no,day,1,6,4010,transport,venetian_gondola_length,N times,364,15,de_noord_windmill,,"You covered the length of 364 Venetian gondolas, parked nose to tail."
+days,BR,no,day,1,7,5225,space,apollo11_whole_walk,N times,5,11,nazare_record_wave,,You covered the whole Apollo 11 moonwalk five times.
+days,BR,no,day,1,8,4446,odd,snail_race_course,N times,13472,1,,,"You covered the length of the World Snail Racing course about 13,000 times."
+days,BR,no,day,1,9,3924,creatures,red_kangaroo_leap,N times,490,16,big_merino_height,,That's 490 red kangaroo leaps.
+days,BR,no,day,1,10,9881,home,copacabana_length,more than N,2,5,zuidplaspolder_to_sea_level,,You covered the length of Copacabana Beach more than twice.
+days,BR,no,day,1,11,6476,sport,ice_resurfacer_trip,more than N,5,21,giraffe_height,,You covered as much ground as an ice resurfacer does in more than five trips out.
+days,BR,no,day,1,12,3792,science,light_microsecond,N times,12,11,a380_height,,Light would need about 12 millionths of a second to cover that.
+days,BR,no,day,1,13,9922,odd,cd_spiral_track,almost N,2,10,panama_lift,,"You almost covered the whole spiral track of two CDs, unwound."
+days,BR,no,day,1,14,9839,transport,jp_shibayama_railway,more than N,4,15,santa_justa_height,,You covered the length of the whole Shibayama Railway more than four times.
+days,BR,no,day,1,15,11745,space,highest_bird_flight,N times,1,16,colosseum_height,,"Straight up, you'd be level with the highest bird ever recorded."
+days,BR,no,day,1,16,4050,creatures,jp_penguin_walk,N times,8,3,little_mermaid_stack,,You covered the length of eight Asahiyama Zoo penguin walks.
+days,BR,no,day,1,17,5763,home,avenida_paulista_length,more than N,2,11,brandenburg_gate_height,,You covered the length of São Paulo's Avenida Paulista more than twice.
+days,BR,no,day,1,18,3666,food,spaghetti_end_to_end,N times,14664,15,montmartre_funicular_climb,,"That's about 15,000 strands of dry spaghetti, laid end to end."
+days,BR,no,day,1,19,8232,places,golden_gate_length,N times,3,12,segovia_aqueduct_height,,You crossed the Golden Gate Bridge three times.
+days,BR,no,day,1,20,3387,deep,average_ocean_depth,almost N,1,1,,,"Straight down, you'd almost be on the floor of the average ocean."
+days,BR,no,day,1,21,8950,transport,papa_westray_flight,more than N,3,3,zuidplaspolder_to_sea_level,,You covered the distance of the world's shortest scheduled flight more than three times.
+days,BR,no,day,1,22,4861,places,la_rambla_length,N times,4,16,falkirk_wheel_lift,,You covered the length of La Rambla in Barcelona four times.
+days,BR,no,day,1,23,5868,space,cirrus_clouds,almost N,1,4,giraffe_height,,"Straight up, you'd almost be level with the high, wispy clouds."
+days,BR,no,day,1,24,5853,science,earth_spin_one_second,N times,12,15,de_noord_windmill,,"At the equator, the Earth spins that far in about 12 seconds."
+days,BR,no,day,1,25,5666,creatures,sloth_day,N times,236,25,elevador_lacerda_height,,You covered 236 sloth days in one of yours.
+days,BR,no,day,1,26,5206,food,jp_nagashi_somen,more than N,1,6,avesta_dala_horse,,"You covered the length of the world's longest flowing-noodle slide, and then some."
+days,BR,no,day,1,27,6247,creatures,garden_snail_day,N times,249,,,,You covered 249 big days out for a garden snail.
+days,BR,no,day,1,28,8720,space,spirit_rover_total,more than N,1,,,,"You covered everything the Spirit rover drove on Mars, and then some."
+days,BR,no,day,1,29,8007,science,dna_in_one_cell,N times,3849,14,charlevoix_metro_depth,,"You covered the length of all the DNA in 3,849 of your cells, unspooled."
+days,BR,no,day,1,30,7035,places,busselton_jetty_length,almost N,4,19,angel_independencia_height,,You almost covered the length of Busselton Jetty four times.
+days,BR,no,day,1,31,6333,food,shortest_legal_bananas,N times,45235,1,little_mermaid_stack,,"That's about 45,000 of the shortest bananas European rules normally allow, laid end to end."
+days,BR,no,day,1,32,3952,deep,deepest_whale_dive,more than N,1,22,wiener_riesenrad_height,,"Straight down, you'd be deeper than any whale has been recorded."
+days,BR,no,day,1,33,9070,places,sydney_harbour_bridge_length,almost N,8,12,nazare_record_wave,,You almost crossed the Sydney Harbour Bridge eight times.
+days,BR,no,day,1,34,6167,science,sound_one_second,N times,17,20,horseshoe_falls,,Sound would need about 17 seconds to cover that.
+days,BR,no,day,1,35,6081,creatures,wombat_night,N times,2,1,,,You covered as much ground as a wombat does in two big nights out.
+days,BR,no,day,1,36,5747,transport,venetian_gondola_length,N times,522,24,helsinki_stadium_tower,,"You covered the length of 522 Venetian gondolas, parked nose to tail."
+days,BR,no,day,1,37,4876,space,apollo11_whole_walk,almost N,5,13,montmartre_funicular_climb,,You almost covered the whole Apollo 11 moonwalk five times.
+days,BR,no,day,1,38,6146,odd,snail_race_course,N times,18624,2,giraffe_height,,"You covered the length of the World Snail Racing course about 19,000 times."
+days,BR,no,day,1,39,6631,food,goheung_gimbap,almost N,5,3,zuidplaspolder_to_sea_level,,"You almost covered the length of five gimbaps, each rolled by 1,535 people."
+days,BR,no,day,1,40,3262,sport,tennis_match,more than N,1,21,big_merino_height,,"You covered as much ground as one player in a men's Grand Slam tennis match, and then some."
+days,BR,no,day,1,41,1874,deep,sunlight_zone_depth,N times,9,9,a380_height,,"Straight down, that's the sea's whole sunlit zone, nine times over."
+days,BR,no,day,1,42,6542,food,neapolitan_pizzas,N times,18691,14,falkirk_wheel_lift,,"That's about 19,000 Neapolitan pizzas, laid edge to edge."
+days,BR,no,day,1,43,7298,odd,cd_spiral_track,more than N,1,7,little_mermaid_stack,,"You covered the whole spiral track of a CD, unwound, and then some."
+days,BR,no,day,1,44,2697,transport,jp_shibayama_railway,more than N,1,18,panama_lift,,You covered more than an entire railway company's line. The Shibayama Railway is 2.2 km long.
+days,BR,no,day,1,45,5062,home,copacabana_length,more than N,1,25,pisa_height,,"You covered the length of Copacabana Beach, and then some."
+weeks,JP,no,week,3,1,29817,transport,cablebus_line2_length,almost N,3,101,himmelbjerget_height,red_kangaroo_leap,You almost covered the length of Mexico City's longest cable car line three times.
+weeks,JP,no,week,3,2,39370,deep,average_ocean_depth,almost N,11,57,horseshoe_falls,sound_one_second,"Straight down, that's almost the average ocean 11 times over."
+weeks,JP,no,week,3,3,30070,space,phobos_length,more than N,1,45,duquesne_incline_climb,light_microsecond,"You covered the full length of one of Mars's moons, and then some."
+weeks,JP,no,week,3,4,53412,science,earth_spin_one_second,N times,114,91,turning_torso_height,vasaloppet_first_soup,"At the equator, the Earth spins that far in about 114 seconds."
+weeks,JP,no,week,3,5,40066,creatures,zoo_elephant_week,more than N,1,83,great_blue_hole,montreal_reso_length,"You covered as much ground as a zoo elephant does in a week, and then some."
+weeks,JP,no,week,3,6,67081,odd,mail_round,almost N,6,113,torre_latino_height,earth_orbit_one_second,You almost walked six mail rounds.
+weeks,JP,no,week,3,7,38322,food,jp_nagashi_somen,N times,9,110,golden_gate_tower_height,highest_bird_flight,You covered the length of the world's longest flowing-noodle slide nine times.
+weeks,JP,no,week,3,8,40536,places,channel_width,more than N,1,105,n_seoul_tower_height,ingenuity_total,"You covered the distance from England to France, and then some."
+weeks,JP,no,week,3,9,53060,sport,marathon,more than N,1,53,colosseum_height,red_kangaroo_leap,"You covered a marathon, and then some."
+weeks,JP,no,week,3,10,32107,home,imperial_palace_lap,more than N,6,79,helsinki_stadium_tower,neapolitan_pizzas,You circled Tokyo's Imperial Palace more than six times.
+weeks,JP,no,week,3,11,55064,transport,venetian_gondola_length,N times,5005,102,jet_deau_geneva,highest_parachute_jump,"You covered the length of 5,005 Venetian gondolas, parked nose to tail."
+weeks,JP,no,week,3,12,26455,deep,average_ocean_depth,N times,7,51,jp_stair_road_339,earth_spin_one_second,"Straight down, that's the average ocean seven times over."
+weeks,JP,no,week,3,13,21672,places,oresund_bridge_length,almost N,3,54,mid_levels_escalator_climb,snail_race_course,You almost crossed the Øresund Bridge three times.
+weeks,JP,no,week,3,14,27470,sport,tennis_match,N times,11,107,eiffel_top_floor,sound_one_second,You covered as much ground as one player in 11 men's Grand Slam tennis matches.
+weeks,JP,no,week,3,15,59616,odd,montreal_reso_length,almost N,2,34,elevador_lacerda_height,phobos_length,You almost covered the full length of Montréal's underground city twice.
+weeks,JP,no,week,3,16,40489,home,jp_nagashi_somen,almost N,10,112,himmelbjerget_height,earth_orbit_one_second,You almost covered the length of the world's longest flowing-noodle slide ten times.
+weeks,JP,no,week,3,17,36573,space,apollo17_rover,N times,1,108,floyen_climb,red_kangaroo_leap,You covered every kilometre Apollo 17 drove on the Moon.
+weeks,JP,no,week,3,18,29268,creatures,zoo_elephant_day,almost N,6,104,n_seoul_tower_height,light_microsecond,You almost walked six zoo elephant days.
+weeks,JP,no,week,3,19,61578,deep,challenger_deep,almost N,6,74,turning_torso_height,perseverance_total,"Straight down, that's almost the deepest point in the ocean six times over."
+weeks,JP,no,week,3,20,41063,creatures,poronkusema,more than N,5,64,torre_latino_height,ingenuity_total,You covered more than five poronkusemas. One is how far a reindeer goes between pee stops.
+weeks,US,no,week,18446744073709551615,1,29817,sport,sao_silvestre_race,almost N,2,101,himmelbjerget_height,red_kangaroo_leap,You almost covered the distance of São Paulo's New Year's Eve race twice.
+weeks,US,no,week,18446744073709551615,2,39370,odd,montreal_reso_length,more than N,1,57,horseshoe_falls,sound_one_second,"You covered the full length of Montréal's underground city, and then some."
+weeks,US,no,week,18446744073709551615,3,30070,science,light_microsecond,N times,100,45,duquesne_incline_climb,weather_balloon_peak,Light would need about 100 millionths of a second to cover that.
+weeks,US,no,week,18446744073709551615,4,53412,food,vasaloppet_first_soup,more than N,2,91,turning_torso_height,highest_parachute_jump,You went far enough for the first blueberry soup in Vasaloppet more than twice.
+weeks,US,no,week,18446744073709551615,5,40066,space,olympus_mons_height,almost N,2,83,great_blue_hole,earth_spin_one_second,"Straight up on Mars, that's almost as high as its tallest volcano, twice over."
+weeks,US,no,week,18446744073709551615,6,67081,creatures,poronkusema,almost N,9,113,torre_latino_height,perseverance_total,You almost covered nine poronkusemas. One is how far a reindeer goes between pee stops.
+weeks,US,no,week,18446744073709551615,7,38322,transport,venetian_gondola_length,N times,3483,110,golden_gate_tower_height,earth_orbit_one_second,"You covered the length of 3,483 Venetian gondolas, parked nose to tail."
+weeks,US,no,week,18446744073709551615,8,40536,home,central_park_loop,N times,4,105,n_seoul_tower_height,apollo17_rover,You lapped Central Park four times.
+weeks,US,no,week,18446744073709551615,9,53060,deep,challenger_deep,almost N,5,53,colosseum_height,red_kangaroo_leap,"Straight down, that's almost the deepest point in the ocean five times over."
+weeks,US,no,week,18446744073709551615,10,32107,home,golden_gate_length,almost N,12,79,golden_gate_tower_height,neapolitan_pizzas,You almost crossed the Golden Gate Bridge 12 times.
+weeks,US,no,week,18446744073709551615,11,55064,odd,miniatur_wunderland_track,more than N,3,102,jet_deau_geneva,zoo_elephant_week,You covered the length of all the track in Hamburg's giant model railway more than three times.
+weeks,US,no,week,18446744073709551615,12,26455,space,neutron_star_width,N times,1,51,helsinki_stadium_tower,vasaloppet_first_soup,You covered the width of an entire neutron star.
+weeks,US,no,week,18446744073709551615,13,21672,deep,average_ocean_depth,almost N,6,54,mid_levels_escalator_climb,snail_race_course,"Straight down, that's almost the average ocean six times over."
+weeks,US,no,week,18446744073709551615,14,27470,places,wuppertal_schwebebahn,N times,2,107,eiffel_top_floor,sound_one_second,You covered the length of the Wuppertal suspension railway twice.
+weeks,US,no,week,18446744073709551615,15,59616,science,light_microsecond,N times,198,34,montmorency_falls_height,emperor_penguin_trek,Light would need about 198 millionths of a second to cover that.
+weeks,US,no,week,18446744073709551615,16,40489,creatures,cheetah_day,almost N,4,112,himmelbjerget_height,earth_orbit_one_second,You almost covered four cheetah days.
+weeks,US,no,week,18446744073709551615,17,36573,sport,sao_silvestre_race,more than N,2,108,floyen_climb,red_kangaroo_leap,You covered the distance of São Paulo's New Year's Eve race more than twice.
+weeks,US,no,week,18446744073709551615,18,29268,home,golden_gate_length,almost N,11,104,golden_gate_tower_height,earth_spin_one_second,You almost crossed the Golden Gate Bridge 11 times.
+weeks,US,no,week,18446744073709551615,19,61578,home,revere_ride,almost N,3,74,turning_torso_height,perseverance_total,You almost covered Paul Revere's ride to Lexington three times.
+weeks,US,no,week,18446744073709551615,20,41063,transport,jp_yamanote_loop,more than N,1,64,torre_latino_height,deepest_borehole,"You covered the length of one full loop of Tokyo's Yamanote Line, and then some."
+wheelchair days,GB,yes,day,5,1,2428,places,rundetaarn_spiral_ramp,almost N,12,,,,You almost covered the length of the spiral ramp in Copenhagen's Round Tower 12 times.
+wheelchair days,GB,yes,day,5,2,4323,home,routemaster_line,N times,515,,,,"That's 515 double-deckers, nose to tail."
+wheelchair days,GB,yes,day,5,3,4771,science,dna_in_one_cell,N times,2293,,,,"You covered the length of all the DNA in 2,293 of your cells, unspooled."
+wheelchair days,GB,yes,day,5,4,5524,space,cirrus_clouds,almost N,1,,,,"Straight up, you'd almost be level with the high, wispy clouds."
+wheelchair days,GB,yes,day,5,5,5635,deep,deepest_whale_dive,almost N,2,,,,"Straight down, that's almost the deepest whale dive on record twice over."
+wheelchair days,GB,yes,day,5,6,4877,home,southend_pier_length,more than N,2,,,,You covered the length of the world's longest pleasure pier more than twice.
+wheelchair days,GB,yes,day,5,7,3449,creatures,garden_snail_day,N times,137,,,,You covered 137 big days out for a garden snail.
+wheelchair days,GB,yes,day,5,8,4834,transport,jp_shibayama_railway,more than N,2,,,,You covered the length of the whole Shibayama Railway more than twice.
+wheelchair days,GB,yes,day,5,9,6537,odd,snail_race_course,N times,19809,,,,"You covered the length of the World Snail Racing course about 20,000 times."
+wheelchair days,GB,yes,day,5,10,3967,food,shortest_legal_bananas,N times,28335,,,,"That's about 28,000 of the shortest bananas European rules normally allow, laid end to end."
+wheelchair days,GB,yes,day,5,11,3154,sport,vikersund_hill_record,N times,12,,,,You covered the longest ski jump at Vikersund 12 times.
+wheelchair days,GB,yes,day,5,12,3784,home,papa_westray_flight,more than N,1,,,,"You covered the distance of the world's shortest scheduled flight, and then some."
+wheelchair days,GB,yes,day,5,13,6774,odd,cd_spiral_track,more than N,1,,,,"You covered the whole spiral track of a CD, unwound, and then some."
+wheelchair days,GB,yes,day,5,14,3485,transport,venetian_gondola_length,N times,316,,,,"You covered the length of 316 Venetian gondolas, parked nose to tail."
+wheelchair days,GB,yes,day,5,15,5161,food,naples_longest_pizza,almost N,3,,,,You almost covered Naples' mile-long pizza three times.
+quiet days,US,no,day,9,1,290,odd,wife_carrying_track,more than N,1,,,,"You covered the length of the wife-carrying world championship track, and then some."
+quiet days,US,no,day,9,2,184,home,lombard_street_crooked_block,N times,1,,,,You covered the length of San Francisco's famous crooked block.
+quiet days,US,no,day,9,3,327,food,neapolitan_pizzas,N times,934,,,,"That's about 934 Neapolitan pizzas, laid edge to edge."
+quiet days,US,no,day,9,4,310,sport,vikersund_hill_record,more than N,1,,,,"You went as far as the longest ski jump at Vikersund, and then some."
+quiet days,US,no,day,9,5,232,creatures,red_kangaroo_leap,N times,29,,,,That's 29 red kangaroo leaps.
+quiet days,US,no,day,9,6,282,science,dna_in_one_cell,N times,135,,,,"You covered the length of all the DNA in 135 of your cells, unspooled."
+quiet days,US,no,day,9,7,332,transport,venetian_gondola_length,N times,30,,,,"You covered the length of 30 Venetian gondolas, parked nose to tail."
+quiet days,US,no,day,9,8,213,places,rundetaarn_spiral_ramp,N times,1,,,,You covered the length of the spiral ramp in Copenhagen's Round Tower.
+quiet days,US,no,day,9,9,202,home,home_run,almost N,2,,,,You almost rounded the bases twice.
+quiet days,US,no,day,9,10,374,deep,sunlight_zone_depth,almost N,2,,,,"Straight down, that's almost the sea's whole sunlit zone, twice over."
+quiet days,US,no,day,9,11,258,space,moonwalk_apollo11,more than N,4,,,,You walked the first Moon landing's farthest trip more than four times.
+quiet days,US,no,day,9,12,232,odd,phone_throw_record,more than N,2,,,,You covered the world record for throwing a mobile phone more than twice.
+quiet days,US,no,day,9,13,149,sport,jp_koshien_centre,more than N,1,,,,"You covered the distance from home plate to the centre-field fence at Koshien, and then some."
+quiet days,US,no,day,9,14,239,home,wright_first_flight,almost N,7,,,,You almost covered the Wright brothers' first flight seven times.
+quiet days,US,no,day,9,15,176,transport,vizcaya_bridge_length,more than N,1,,,,"You covered the full span of the hanging ferry bridge near Bilbao, and then some."
+quiet days,US,no,day,9,16,286,home,wright_fourth_flight,more than N,1,,,,"You covered the Wright Flyer's longest flight, and then some."
+quiet days,US,no,day,9,17,398,food,shortest_legal_bananas,N times,2842,,,,"That's about 2,800 of the shortest bananas European rules normally allow, laid end to end."
+quiet days,US,no,day,9,18,169,odd,moon_golf_shot,almost N,5,,,,You almost covered the Moon's longest golf shot five times.
+quiet days,US,no,day,9,19,264,food,longest_baguette,almost N,2,,,,"You almost covered the world's longest baguette twice, end to end."
+quiet days,US,no,day,9,20,252,fallback,lombard_street_crooked_block,more than N,1,,,,"You covered the length of San Francisco's famous crooked block, and then some."
+quiet days,US,no,day,9,21,292,food,mexico_giant_torta,almost N,3,,,,You almost covered the length of Mexico City's giant sandwich three times.
+quiet days,US,no,day,9,22,284,places,tower_bridge_length,almost N,1,,,,You almost crossed Tower Bridge.
+quiet days,US,no,day,9,23,161,food,spaghetti_end_to_end,N times,644,,,,"That's about 644 strands of dry spaghetti, laid end to end."
+quiet days,US,no,day,9,24,288,fallback,wife_carrying_track,more than N,1,,,,"You covered the length of the wife-carrying world championship track, and then some."
+quiet days,US,no,day,9,25,190,fallback,neapolitan_pizzas,N times,542,,,,"That's about 542 Neapolitan pizzas, laid edge to edge."
+quiet days,US,no,day,9,26,186,fallback,red_kangaroo_leap,N times,23,,,,That's 23 red kangaroo leaps.
+quiet days,US,no,day,9,27,336,places,football_pitch_lap,almost N,1,,,,You almost lapped a football pitch.
+quiet days,US,no,day,9,28,315,fallback,vikersund_hill_record,more than N,1,,,,"You went as far as the longest ski jump at Vikersund, and then some."
+quiet days,US,no,day,9,29,151,fallback,dna_in_one_cell,N times,72,,,,"You covered the length of all the DNA in 72 of your cells, unspooled."
+quiet days,US,no,day,9,30,292,fallback,venetian_gondola_length,N times,26,,,,"You covered the length of 26 Venetian gondolas, parked nose to tail."

@@ -1,0 +1,76 @@
+comparison_id,input,unit,verdict,count,english_sentence
+colosseum_lap,5200,m,almost N,10,You almost circled the Colosseum ten times.
+colosseum_lap,5400,m,none,0,
+colosseum_lap,5100,m,none,0,
+colosseum_lap,545,m,none,0,
+colosseum_lap,500,m,almost N,1,You almost circled the Colosseum.
+colosseum_lap,300,m,none,0,
+colosseum_height,16,flights,about,1,You climbed about the height of the Colosseum.
+colosseum_height,15,flights,almost N,1,You almost climbed the height of the Colosseum.
+golden_gate_tower_height,74,flights,almost N,1,You almost climbed the height of a Golden Gate Bridge tower.
+golden_gate_tower_height,76,flights,N times,1,You climbed the height of a Golden Gate Bridge tower.
+marathon,38400,m,almost N,1,You almost covered a marathon.
+marathon,42195,m,N times,1,You covered a marathon.
+marathon,42100,m,almost N,1,You almost covered a marathon.
+marathon,36000,m,none,0,
+marathon,43000,m,N times,1,You covered a marathon.
+zoo_elephant_week,38400,m,N times,1,You covered as much ground as a zoo elephant does in a week.
+golden_gate_length,2737,m,N times,1,You crossed the Golden Gate Bridge.
+golden_gate_length,5300,m,almost N,2,You almost crossed the Golden Gate Bridge twice.
+golden_gate_length,11300,m,N times,4,You crossed the Golden Gate Bridge four times.
+eiffel_top_floor,89,flights,almost N,1,You almost climbed high enough for the top floor of the Eiffel Tower.
+eiffel_top_floor,93,flights,N times,1,You climbed high enough for the top floor of the Eiffel Tower.
+imperial_palace_lap,4800,m,almost N,1,You almost circled Tokyo's Imperial Palace.
+imperial_palace_lap,5150,m,none,0,
+imperial_palace_lap,5300,m,none,0,
+imperial_palace_lap,5400,m,more than N,1,"You circled Tokyo's Imperial Palace, and then some."
+running_track_lap,400,m,N times,1,You lapped a running track.
+running_track_lap,780,m,almost N,2,You almost lapped a running track twice.
+central_park_loop,9600,m,almost N,1,You almost lapped Central Park.
+selma_montgomery,87500,m,N times,1,You walked the distance from Selma to Montgomery.
+selma_montgomery,100000,m,none,0,
+sloth_day,400,m,N times,16,You covered 16 sloth days in one of yours.
+red_kangaroo_leap,400,m,N times,50,That's 50 red kangaroo leaps.
+red_kangaroo_leap,10,m,none,0,
+colosseum_lap,2000,m,almost N,4,You almost circled the Colosseum four times.
+colosseum_lap,2100,m,none,0,
+marathon,80000,m,almost N,2,You almost covered two marathons.
+marathon,84390,m,N times,2,You covered two marathons.
+marathon,95000,m,more than N,2,You covered more than two marathons.
+running_track_lap,900,m,more than N,2,You lapped a running track more than twice.
+eiffel_top_floor,108,flights,more than N,1,"You climbed high enough for the top floor of the Eiffel Tower, and then some."
+apollo11_whole_walk,1006,m,N times,1,You covered the whole Apollo 11 moonwalk.
+moon_golf_shot,256.2,m,N times,7,You covered the Moon's longest golf shot seven times.
+space_third,33400,m,N times,1,"Straight up, you'd be a third of the way to space."
+space_third,38400,m,none,0,
+space_half,46000,m,almost N,1,"Straight up, you'd almost be halfway to space."
+space_half,50600,m,N times,1,"Straight up, you'd be halfway to space."
+space_karman_line,94000,m,almost N,1,"Straight up, you'd almost be in space."
+space_karman_line,99999.9,m,almost N,1,"Straight up, you'd almost be in space."
+space_karman_line,112000,m,N times,1,"Straight up, you'd be in space."
+space_karman_line,80000,m,none,0,
+space_karman_line,201000,m,none,0,
+jet_cruise_altitude,9800,m,N times,1,"Straight up, you'd be level with the passenger jets."
+jet_cruise_altitude,8700,m,almost N,1,"Straight up, you'd almost be level with the passenger jets."
+jet_cruise_altitude,13000,m,none,0,
+challenger_deep,10200,m,almost N,1,"Straight down, you'd almost be at the deepest point in the ocean."
+challenger_deep,11000,m,N times,1,"Straight down, you'd be at the deepest point in the ocean."
+deepest_whale_dive,3100,m,N times,1,"Straight down, you'd be as deep as any whale has been recorded."
+deepest_whale_dive,5700,m,almost N,2,"Straight down, that's almost the deepest whale dive on record twice over."
+jp_sumo_ring,5200,m,N times,363,You covered the distance around a sumo ring 363 times.
+neapolitan_pizzas,5200,m,N times,14857,"That's about 15,000 Neapolitan pizzas, laid edge to edge."
+jp_shinkansen_second,5200,m,N times,65,You went as far as a Tokaido bullet train does in about 65 seconds.
+jp_yamanote_loop,32000,m,almost N,1,You almost covered the length of one full loop of Tokyo's Yamanote Line.
+jp_yamanote_loop,34500,m,N times,1,You covered the length of one full loop of Tokyo's Yamanote Line.
+goheung_gimbap,5200,m,almost N,4,"You almost covered the length of four gimbaps, each rolled by 1,535 people."
+poronkusema,7600,m,N times,1,You covered one poronkusema: how far a reindeer goes between pee stops.
+norwegian_mil,9400,m,almost N,1,You almost covered one Norwegian mile.
+garden_snail_day,5200,m,N times,208,You covered 208 big days out for a garden snail.
+garden_snail_day,40,m,none,0,
+naples_longest_pizza,5400,m,almost N,3,You almost covered Naples' mile-long pizza three times.
+everest_height_as_distance,8300,m,almost N,1,"Stood on end, your distance is almost as tall as Mount Everest."
+tokyo_tower_height,104,flights,almost N,1,You almost climbed the height of Tokyo Tower.
+tokyo_tower_height,111,flights,N times,1,You climbed the height of Tokyo Tower.
+jp_cup_noodles,16,flights,N times,448,"You climbed the height of 448 cups of instant noodles, stacked."
+han_river_swim,1000,m,N times,1,You swam far enough to cross the Han River.
+mexico_giant_torta,520,m,N times,5,You covered the length of Mexico City's giant sandwich five times.

@@ -1,0 +1,11 @@
+card,metric,value,window,region,seed,day_or_week_number,deck,place_of_comparison_card,deck_of_comparison_card,not_near,expected_id,verdict,count
+comparison,distance,5200,day,US,0,1,places,,,,colosseum_lap,almost N,10
+comparison,distance,38400,week,US,0,3,sport,,,,marathon,almost N,1
+comparison,distance,94000,week,GB,0,4,space,,,,space_karman_line,almost N,1
+comparison,distance,3100,day,GB,0,1,deep,,,,deepest_whale_dive,N times,1
+comparison,distance,32000,week,JP,0,3,home,,,,jp_yamanote_loop,almost N,1
+comparison,distance,5200,day,AU,0,1,creatures,,,,garden_snail_day,N times,208
+twist,climb,16,day,US,0,1,,colosseum,,,colosseum_height,about,1
+climb,climb,76,week,US,0,4,,,,,golden_gate_tower_height,N times,1
+odd one,distance,38400,week,US,0,4,,,sport,marathon,zoo_elephant_week,N times,1
+"odd one, size within 5%",distance,37400,week,US,0,4,,,space,apollo17_rover,red_kangaroo_leap,N times,4675
