@@ -12,7 +12,7 @@ concurrency:
 jobs:
   build:
     runs-on: xcode-27
-    timeout-minutes: 150
+    timeout-minutes: 180
     steps:
       - uses: actions/checkout@v7
 
@@ -102,22 +102,73 @@ jobs:
           tail -n 25 build/logs/test-build.log
           exit $status
 
-      # Unit tests and every screenshot at default and largest text. The language screenshots wait
-      # for the small iPhone.
-      - name: App and UI tests, large iPhone
+      # The tests run in three parts, each uploading what it made, so that the first pictures can be
+      # read while the rest is still running.
+      - name: Tests, default text
         if: ${{ !cancelled() && steps.build_tests.outcome == 'success' }}
         run: |
           status=0
+          UDID=${{ steps.simulator.outputs.udid }}
           xcodebuild test-without-building -project Factum.xcodeproj -scheme Factum \
-            -destination "platform=iOS Simulator,id=${{ steps.simulator.outputs.udid }}" \
+            -destination "platform=iOS Simulator,id=$UDID" \
             -parallel-testing-enabled NO \
             -test-timeouts-enabled YES -default-test-execution-time-allowance 600 \
-            -skip-testing:FactumUITests/LanguageScreenshotTests \
-            -derivedDataPath build/dd -resultBundlePath build/Factum-large.xcresult > build/logs/app-tests.log 2>&1 || status=$?
-          tail -n 40 build/logs/app-tests.log
+            -only-testing:FactumTests -only-testing:FactumUITests/ScreenshotTests \
+            -derivedDataPath build/dd -resultBundlePath build/Factum-default.xcresult > build/logs/tests-default.log 2>&1 || status=$?
+          python3 scripts/ci.py results build/Factum-default.xcresult build/screenshots/default || true
+          grep -E "error: -\[|Test Case .* failed" build/logs/tests-default.log | head -n 80 || true
           exit $status
 
-      - name: UI tests, small iPhone
+      - name: Upload screenshots, default text
+        if: ${{ !cancelled() && steps.build_tests.outcome == 'success' }}
+        uses: actions/upload-artifact@v7
+        with:
+          name: screenshots-default
+          path: build/screenshots/default
+          if-no-files-found: warn
+
+      - name: Upload logs, default text
+        if: ${{ !cancelled() && steps.build_tests.outcome == 'success' }}
+        uses: actions/upload-artifact@v7
+        with:
+          name: logs-default
+          path: build/logs
+          if-no-files-found: warn
+
+      - name: Tests, largest text and sharing
+        if: ${{ !cancelled() && steps.build_tests.outcome == 'success' }}
+        run: |
+          status=0
+          UDID=${{ steps.simulator.outputs.udid }}
+          xcodebuild test-without-building -project Factum.xcodeproj -scheme Factum \
+            -destination "platform=iOS Simulator,id=$UDID" \
+            -parallel-testing-enabled NO \
+            -test-timeouts-enabled YES -default-test-execution-time-allowance 600 \
+            -only-testing:FactumUITests \
+            -skip-testing:FactumUITests/ScreenshotTests \
+            -skip-testing:FactumUITests/LanguageScreenshotTests \
+            -derivedDataPath build/dd -resultBundlePath build/Factum-largest.xcresult > build/logs/tests-largest.log 2>&1 || status=$?
+          python3 scripts/ci.py results build/Factum-largest.xcresult build/screenshots/largest || true
+          grep -E "error: -\[|Test Case .* failed" build/logs/tests-largest.log | head -n 80 || true
+          exit $status
+
+      - name: Upload screenshots, largest text and sharing
+        if: ${{ !cancelled() && steps.build_tests.outcome == 'success' }}
+        uses: actions/upload-artifact@v7
+        with:
+          name: screenshots-largest
+          path: build/screenshots/largest
+          if-no-files-found: warn
+
+      - name: Upload logs, largest text and sharing
+        if: ${{ !cancelled() && steps.build_tests.outcome == 'success' }}
+        uses: actions/upload-artifact@v7
+        with:
+          name: logs-largest
+          path: build/logs
+          if-no-files-found: warn
+
+      - name: Tests, small iPhone
         if: ${{ !cancelled() && steps.build_tests.outcome == 'success' }}
         run: |
           status=0
@@ -129,10 +180,27 @@ jobs:
             -parallel-testing-enabled NO \
             -test-timeouts-enabled YES -default-test-execution-time-allowance 900 \
             -only-testing:FactumUITests \
-            -derivedDataPath build/dd -resultBundlePath build/Factum-small.xcresult > build/logs/ui-tests-small.log 2>&1 || status=$?
+            -derivedDataPath build/dd -resultBundlePath build/Factum-small.xcresult > build/logs/tests-small.log 2>&1 || status=$?
           xcrun simctl shutdown "$UDID" || true
-          tail -n 40 build/logs/ui-tests-small.log
+          python3 scripts/ci.py results build/Factum-small.xcresult build/screenshots/small || true
+          grep -E "error: -\[|Test Case .* failed" build/logs/tests-small.log | head -n 80 || true
           exit $status
+
+      - name: Upload screenshots, small iPhone
+        if: ${{ !cancelled() && steps.build_tests.outcome == 'success' }}
+        uses: actions/upload-artifact@v7
+        with:
+          name: screenshots-small
+          path: build/screenshots/small
+          if-no-files-found: warn
+
+      - name: Upload logs, small iPhone
+        if: ${{ !cancelled() && steps.build_tests.outcome == 'success' }}
+        uses: actions/upload-artifact@v7
+        with:
+          name: logs-small
+          path: build/logs
+          if-no-files-found: warn
 
       # Best effort: there are no watch UI tests, only a picture of the app in demo mode.
       - name: Watch screenshot
@@ -140,16 +208,6 @@ jobs:
         continue-on-error: true
         timeout-minutes: 10
         run: python3 scripts/ci.py watch build/dd-watch/Build/Products build/screenshots/watch > build/logs/watch-screenshot.log 2>&1
-
-      - name: Export screenshots
-        if: ${{ !cancelled() }}
-        run: |
-          for size in large small; do
-            if [ -d "build/Factum-$size.xcresult" ]; then
-              xcrun xcresulttool export attachments --path "build/Factum-$size.xcresult" --output-path "build/screenshots/$size"
-              python3 scripts/ci.py screenshots "build/screenshots/$size"
-            fi
-          done
 
       - name: Error summary
         if: ${{ always() }}
@@ -183,6 +241,7 @@ jobs:
           name: logs
           path: |
             build/logs
-            build/Factum-large.xcresult
+            build/Factum-default.xcresult
+            build/Factum-largest.xcresult
             build/Factum-small.xcresult
           if-no-files-found: warn

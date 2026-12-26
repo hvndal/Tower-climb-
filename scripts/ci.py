@@ -4,6 +4,7 @@
   ci.py simulator [large|small|watch|NAME]
                                 print the UDID of a simulator, creating it if needed
   ci.py screenshots DIR         give exported test attachments readable names
+  ci.py results BUNDLE DIR      export a result bundle's attachments and name them
   ci.py watch PRODUCTS OUTDIR   install the built watch app on a simulator and screenshot it
   ci.py words                   fail on words the app must never show
   ci.py summary LOGDIR          GitHub annotations and a compact error summary
@@ -110,6 +111,15 @@ def screenshots(folder: str) -> int:
             count += 1
     print(f"{count} attachments in {folder}")
     return 0
+
+
+def results(bundle: str, folder: str) -> int:
+    if not Path(bundle).is_dir():
+        print(f"no result bundle at {bundle}")
+        return 0
+    subprocess.check_call(
+        ["xcrun", "xcresulttool", "export", "attachments", "--path", bundle, "--output-path", folder])
+    return screenshots(folder)
 
 
 def watch(products: str, output: str) -> int:
@@ -235,6 +245,8 @@ if __name__ == "__main__":
         sys.exit(simulator(rest[0] if rest else "iPhone 17"))
     if command == "screenshots" and rest:
         sys.exit(screenshots(rest[0]))
+    if command == "results" and len(rest) == 2:
+        sys.exit(results(*rest))
     if command == "watch" and len(rest) == 2:
         sys.exit(watch(rest[0], rest[1]))
     if command == "words":
