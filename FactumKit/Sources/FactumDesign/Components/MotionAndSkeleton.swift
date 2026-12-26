@@ -7,6 +7,11 @@ private struct AppearEffect: ViewModifier {
     @State private var shown = false
     @FactumEffects private var effects
 
+    // Written out: Xcode 27's @State macro stops the compiler synthesizing this one.
+    init(index: Int) {
+        self.index = index
+    }
+
     func body(content: Content) -> some View {
         content
             .opacity(shown || effects.isExport ? 1 : 0)
@@ -25,6 +30,10 @@ private struct SkeletonEffect: ViewModifier {
     let isLoading: Bool
     @State private var dimmed = false
     @FactumEffects private var effects
+
+    init(isLoading: Bool) {
+        self.isLoading = isLoading
+    }
 
     func body(content: Content) -> some View {
         if isLoading {

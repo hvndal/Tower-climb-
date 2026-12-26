@@ -131,17 +131,20 @@ public struct LandmarkPhotoBand: View {
                     )
                 }
                 .offset(x: frame.minX, y: frame.minY)
-            LinearGradient(
-                stops: [
-                    .init(color: Color(TokenColor(hex: 0x0D4A55)), location: 0),
-                    .init(color: Color(TokenColor(hex: 0x2D7F86)), location: 0.45),
-                    .init(color: Color(TokenColor(hex: 0x5FA39C)), location: 0.7),
-                ],
-                startPoint: .top,
-                endPoint: .bottom
-            )
-            .opacity(0.66)
-            .blendMode(.multiply)
+            // A filled rectangle, not a bare gradient: with Xcode 27's unified builder a gradient's
+            // opacity and blend mode are ambiguous between ShapeStyle and View.
+            Rectangle()
+                .fill(LinearGradient(
+                    stops: [
+                        .init(color: Color(TokenColor(hex: 0x0D4A55)), location: 0),
+                        .init(color: Color(TokenColor(hex: 0x2D7F86)), location: 0.45),
+                        .init(color: Color(TokenColor(hex: 0x5FA39C)), location: 0.7),
+                    ],
+                    startPoint: .top,
+                    endPoint: .bottom
+                ))
+                .opacity(0.66)
+                .blendMode(.multiply)
         }
         .frame(width: container.width, height: container.height, alignment: .topLeading)
         .compositingGroup()
