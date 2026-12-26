@@ -1,0 +1,26 @@
+{
+  "shortcut.today": {
+    "en": [
+      "What did I do today in ${applicationName}"
+    ],
+    "comment": "Phrase a person says to Siri. ${applicationName} is replaced with the app name, keep it exactly. Write how people really talk. You may give several phrases."
+  },
+  "shortcut.startRun": {
+    "en": [
+      "Start a run in ${applicationName}"
+    ],
+    "comment": "Phrase a person says to Siri to start a run. Keep ${applicationName} exactly."
+  },
+  "shortcut.showDay": {
+    "en": [
+      "Show my day in ${applicationName}"
+    ],
+    "comment": "Phrase a person says to Siri to open today's recap. Keep ${applicationName} exactly."
+  },
+  "shortcut.showWeek": {
+    "en": [
+      "Show my week in ${applicationName}"
+    ],
+    "comment": "Phrase a person says to Siri to open this week's recap. Keep ${applicationName} exactly."
+  }
+}

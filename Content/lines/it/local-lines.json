@@ -1,0 +1,40 @@
+{
+ "naples_longest_pizza": {
+  "exact": {
+   "you": "Hai percorso tutta la pizza da record di Napoli. Solo in lunghezza, purtroppo."
+  },
+  "almost": {
+   "you": "Hai percorso quasi tutta la pizza da record di Napoli. Il resto era cornicione."
+  },
+  "multiple": {
+   "you": "Hai percorso {n} volte la pizza da record di Napoli. Il cornicione non finiva più."
+  }
+ },
+ "venetian_gondola_length": {
+  "multiple": {
+   "you": "Hai percorso la lunghezza di {n} gondole in fila. Un ingorgo, ma elegante."
+  }
+ },
+ "rimini_beach_length": {
+  "exact": {
+   "you": "Hai percorso la lunghezza della spiaggia di Rimini, ombrellone per ombrellone."
+  },
+  "almost": {
+   "you": "Hai quasi percorso la lunghezza della spiaggia di Rimini."
+  },
+  "multiple": {
+   "you": "Hai percorso {n} volte la lunghezza della spiaggia di Rimini. I bagnini ormai ti salutano."
+  }
+ },
+ "stelvio_ride": {
+  "exact": {
+   "you": "Hai pedalato quanto la salita dello Stelvio. I 48 tornanti te li abboniamo."
+  },
+  "almost": {
+   "you": "Hai pedalato quasi quanto la salita dello Stelvio."
+  },
+  "multiple": {
+   "you": "Hai pedalato quanto {n} salite dello Stelvio. I tornanti te li abboniamo."
+  }
+ }
+}

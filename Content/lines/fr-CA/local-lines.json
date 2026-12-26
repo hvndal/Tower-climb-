@@ -1,0 +1,46 @@
+{
+ "montmorency_falls_height": {
+  "exact": {
+   "you": "Tu as monté la hauteur de la chute Montmorency. À sec, en plus."
+  },
+  "almost": {
+   "you": "Tu as presque monté la hauteur de la chute Montmorency."
+  },
+  "multiple": {
+   "you": "Tu as monté {n} fois la hauteur de la chute Montmorency. À sec, en plus."
+  }
+ },
+ "montreal_reso_length": {
+  "exact": {
+   "you": "Tu as fait l'équivalent du Montréal souterrain au complet. Pas besoin de tuque."
+  },
+  "almost": {
+   "you": "Tu as presque fait l'équivalent du Montréal souterrain au complet."
+  },
+  "multiple": {
+   "you": "Tu as fait {n} fois l'équivalent du Montréal souterrain au complet. Ta tuque s'ennuie."
+  }
+ },
+ "montreal_circuit_lap": {
+  "exact": {
+   "you": "Tu as fait l'équivalent d'un tour complet du circuit du Grand Prix de Montréal. À vélo, comme du monde."
+  },
+  "almost": {
+   "you": "Tu as presque fait l'équivalent d'un tour complet du circuit du Grand Prix de Montréal."
+  },
+  "multiple": {
+   "you": "Tu as fait l'équivalent de {n} tours du circuit du Grand Prix de Montréal. Zéro arrêt aux puits."
+  }
+ },
+ "charlevoix_metro_depth": {
+  "exact": {
+   "you": "Tu as monté de quoi sortir de Charlevoix, la station de métro la plus creuse de Montréal."
+  },
+  "almost": {
+   "you": "Tu as presque monté de quoi sortir de Charlevoix, la station la plus creuse de Montréal."
+  },
+  "multiple": {
+   "you": "Tu as monté de quoi sortir {n} fois du métro Charlevoix, le plus creux de Montréal."
+  }
+ }
+}

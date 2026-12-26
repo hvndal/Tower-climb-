@@ -1,0 +1,6 @@
+{
+  "watch.placeholder": {
+    "en": "Your day, in feats.",
+    "comment": "Apple Watch first screen subtitle. A 'feat' is a real world distance matched by walking. Very short screen: max about 30 characters."
+  }
+}

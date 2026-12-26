@@ -1,0 +1,46 @@
+{
+ "mexico_giant_torta": {
+  "exact": {
+   "you": "Recorriste completita la torta gigante de la Venustiano Carranza."
+  },
+  "almost": {
+   "you": "Ya casi llegabas al final de la torta gigante de la Venustiano Carranza."
+  },
+  "multiple": {
+   "you": "Recorriste {n} veces la torta gigante de la Venustiano Carranza. Con todo, sin cebolla."
+  }
+ },
+ "cablebus_line2_length": {
+  "exact": {
+   "you": "Te aventaste la Línea 2 del Cablebús completa, pero a ras de suelo."
+  },
+  "almost": {
+   "you": "Casi te avientas la Línea 2 del Cablebús completa."
+  },
+  "multiple": {
+   "you": "Te aventaste {n} veces la Línea 2 del Cablebús. Y sin hacer fila."
+  }
+ },
+ "monarch_butterfly_day": {
+  "exact": {
+   "you": "Recorriste lo que una mariposa monarca en un día de viaje. Ella fue volando, eso sí."
+  },
+  "almost": {
+   "you": "Casi recorres lo que una mariposa monarca en un día de viaje."
+  },
+  "multiple": {
+   "you": "Recorriste {n} días de viaje de una mariposa monarca. Saludos a Michoacán."
+  }
+ },
+ "angel_independencia_height": {
+  "exact": {
+   "you": "Subiste lo que mide el Ángel de la Independencia. Ahora sí hay motivo para ir a festejar."
+  },
+  "almost": {
+   "you": "Casi subes lo que mide el Ángel de la Independencia."
+  },
+  "multiple": {
+   "you": "Subiste {n} veces lo que mide el Ángel de la Independencia. Festeja donde siempre."
+  }
+ }
+}

@@ -1,0 +1,249 @@
+# XcodeGen project. Generate with:
+#   python3 scripts/build_strings.py && xcodegen generate
+# Factum.xcodeproj, Config/Generated/ and the *.xcstrings files are build products: never commit them.
+name: Factum
+
+options:
+  bundleIdPrefix: app.factum
+  developmentLanguage: en
+  createIntermediateGroups: true
+  deploymentTarget:
+    iOS: "26.0"
+    watchOS: "26.0"
+
+settings:
+  base:
+    SWIFT_VERSION: "6.0"
+    SWIFT_STRICT_CONCURRENCY: complete
+    MARKETING_VERSION: "1.0.0"
+    CURRENT_PROJECT_VERSION: "1"
+    # Strings come from Localization/ through scripts/build_strings.py, not from extraction.
+    SWIFT_EMIT_LOC_STRINGS: NO
+    ENABLE_USER_SCRIPT_SANDBOXING: YES
+
+packages:
+  FactumKit:
+    path: FactumKit
+
+targets:
+  Factum:
+    type: application
+    platform: iOS
+    sources:
+      - App
+      - Shared/Code
+      - Shared/Intents
+      - Shared/Resources
+      - Shared/Photos
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: app.factum
+        TARGETED_DEVICE_FAMILY: "1"
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+    info:
+      path: Config/Generated/Factum-Info.plist
+      properties:
+        CFBundleDisplayName: Factum
+        CFBundleShortVersionString: $(MARKETING_VERSION)
+        CFBundleVersion: $(CURRENT_PROJECT_VERSION)
+        ITSAppUsesNonExemptEncryption: false
+        LSApplicationCategoryType: public.app-category.healthcare-fitness
+        UILaunchScreen: {}
+        UISupportedInterfaceOrientations:
+          - UIInterfaceOrientationPortrait
+        UIAppFonts:
+          - Archivo-Variable.ttf
+        # location: GPS during a run. audio: spoken countdowns with the screen locked.
+        # workout-processing is a watchOS only value, so it is not listed here.
+        UIBackgroundModes:
+          - location
+          - audio
+        NSSupportsLiveActivities: true
+        NSUserActivityTypes:
+          - app.factum.recap
+        NSHealthShareUsageDescription: "Factum reads your steps, distance and flights climbed to show what your day adds up to. Your Health data stays on your device."
+        NSHealthUpdateUsageDescription: "Factum saves your runs and walks, with their route, to Health."
+        NSLocationWhenInUseUsageDescription: "Factum uses your location only during a run or walk you start, to measure distance and draw your route."
+        NSMotionUsageDescription: "Factum counts your steps to estimate distance when GPS is not available."
+        NSPhotoLibraryAddUsageDescription: "Factum saves a picture to your photo library when you tap Save."
+    entitlements:
+      path: Config/Generated/Factum.entitlements
+      properties:
+        com.apple.developer.healthkit: true
+        com.apple.developer.healthkit.background-delivery: true
+        com.apple.security.application-groups:
+          - group.app.factum.shared
+    dependencies:
+      - package: FactumKit
+        product: FactumCore
+      - package: FactumKit
+        product: FactumRun
+      - package: FactumKit
+        product: FactumContent
+      - package: FactumKit
+        product: FactumDesign
+      - package: FactumKit
+        product: FactumSystem
+      - target: FactumWidgets
+      - target: FactumWatch
+    scheme:
+      testTargets:
+        - FactumTests
+        - FactumUITests
+      storeKitConfiguration: Config/Factum.storekit
+
+  FactumWidgets:
+    type: app-extension
+    platform: iOS
+    sources:
+      - Widgets
+      - Shared/Code
+      - Shared/Intents
+      - Shared/Resources
+      - Shared/Photos
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: app.factum.widgets
+        TARGETED_DEVICE_FAMILY: "1"
+    info:
+      path: Config/Generated/FactumWidgets-Info.plist
+      properties:
+        CFBundleDisplayName: Factum
+        CFBundleShortVersionString: $(MARKETING_VERSION)
+        CFBundleVersion: $(CURRENT_PROJECT_VERSION)
+        UIAppFonts:
+          - Archivo-Variable.ttf
+        NSExtension:
+          NSExtensionPointIdentifier: com.apple.widgetkit-extension
+    entitlements:
+      path: Config/Generated/FactumWidgets.entitlements
+      properties:
+        com.apple.security.application-groups:
+          - group.app.factum.shared
+    dependencies:
+      - package: FactumKit
+        product: FactumCore
+      - package: FactumKit
+        product: FactumContent
+      - package: FactumKit
+        product: FactumDesign
+      - package: FactumKit
+        product: FactumSystem
+
+  FactumWatch:
+    type: application
+    platform: watchOS
+    sources:
+      - Watch
+      - Shared/Code
+      - Shared/Resources
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: app.factum.watchkitapp
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+    info:
+      path: Config/Generated/FactumWatch-Info.plist
+      properties:
+        CFBundleDisplayName: Factum
+        CFBundleShortVersionString: $(MARKETING_VERSION)
+        CFBundleVersion: $(CURRENT_PROJECT_VERSION)
+        WKApplication: true
+        WKCompanionAppBundleIdentifier: app.factum
+        UIAppFonts:
+          - Archivo-Variable.ttf
+        WKBackgroundModes:
+          - workout-processing
+        UIBackgroundModes:
+          - location
+          - audio
+        NSUserActivityTypes:
+          - app.factum.recap
+        NSHealthShareUsageDescription: "Factum reads your steps, distance and flights climbed to show what your day adds up to. Your Health data stays on your device."
+        NSHealthUpdateUsageDescription: "Factum saves your runs and walks, with their route, to Health."
+        NSLocationWhenInUseUsageDescription: "Factum uses your location only during a run or walk you start, to measure distance and draw your route."
+        NSMotionUsageDescription: "Factum counts your steps to estimate distance when GPS is not available."
+    entitlements:
+      path: Config/Generated/FactumWatch.entitlements
+      properties:
+        com.apple.developer.healthkit: true
+        com.apple.developer.healthkit.background-delivery: true
+        com.apple.security.application-groups:
+          - group.app.factum.shared
+    dependencies:
+      - package: FactumKit
+        product: FactumCore
+      - package: FactumKit
+        product: FactumRun
+      - package: FactumKit
+        product: FactumContent
+      - package: FactumKit
+        product: FactumDesign
+      - package: FactumKit
+        product: FactumSystem
+      - target: FactumWatchWidgets
+    scheme: {}
+
+  FactumWatchWidgets:
+    type: app-extension
+    platform: watchOS
+    sources:
+      - WatchWidgets
+      - Shared/Code
+      - Shared/Resources
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: app.factum.watchkitapp.widgets
+    info:
+      path: Config/Generated/FactumWatchWidgets-Info.plist
+      properties:
+        CFBundleDisplayName: Factum
+        CFBundleShortVersionString: $(MARKETING_VERSION)
+        CFBundleVersion: $(CURRENT_PROJECT_VERSION)
+        UIAppFonts:
+          - Archivo-Variable.ttf
+        NSExtension:
+          NSExtensionPointIdentifier: com.apple.widgetkit-extension
+    entitlements:
+      path: Config/Generated/FactumWatchWidgets.entitlements
+      properties:
+        com.apple.security.application-groups:
+          - group.app.factum.shared
+    dependencies:
+      - package: FactumKit
+        product: FactumCore
+      - package: FactumKit
+        product: FactumContent
+      - package: FactumKit
+        product: FactumDesign
+
+  FactumTests:
+    type: bundle.unit-test
+    platform: iOS
+    sources:
+      - AppTests
+      # StoreKitTest loads this from the test bundle.
+      - path: Config/Factum.storekit
+        buildPhase: resources
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: app.factum.tests
+        GENERATE_INFOPLIST_FILE: YES
+    dependencies:
+      - target: Factum
+      - package: FactumKit
+        product: FactumCore
+      - package: FactumKit
+        product: FactumContent
+
+  FactumUITests:
+    type: bundle.ui-testing
+    platform: iOS
+    sources:
+      - UITests
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: app.factum.uitests
+        GENERATE_INFOPLIST_FILE: YES
+        TEST_TARGET_NAME: Factum
+    dependencies:
+      - target: Factum

@@ -1,0 +1,14 @@
+{
+  "tab.today": {
+    "en": "Today",
+    "comment": "Tab bar label, first tab: the current day. A noun. No placeholders. Max about 12 characters."
+  },
+  "tab.collection": {
+    "en": "Collection",
+    "comment": "Tab bar label, second tab: every real world landmark or feat the person has matched with their walking. Like a photo collection. Max about 12 characters."
+  },
+  "tab.go": {
+    "en": "Go",
+    "comment": "Tab bar label, third tab: starts a run or walk. An energetic verb as in 'let's go'. Max about 8 characters."
+  }
+}

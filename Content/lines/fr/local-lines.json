@@ -1,0 +1,51 @@
+{
+ "jet_deau_geneva": {
+  "exact": {
+   "you": "Tu as grimpé aussi haut que le Jet d'eau de Genève. Et tu es encore au sec."
+  },
+  "almost": {
+   "you": "Tu as grimpé presque aussi haut que le Jet d'eau de Genève."
+  },
+  "multiple": {
+   "you": "Tu as grimpé {n} fois la hauteur du Jet d'eau de Genève."
+  }
+ },
+ "longest_baguette": {
+  "exact": {
+   "you": "Tu as parcouru la plus longue baguette du monde, d'un croûton à l'autre."
+  },
+  "almost": {
+   "you": "Tu as presque atteint l'autre croûton de la plus longue baguette du monde."
+  },
+  "multiple": {
+   "you": "Tu as parcouru {n} fois la plus longue baguette du monde, croûtons compris."
+  }
+ },
+ "hall_of_mirrors_length": {
+  "multiple": {
+   "you": "Tu as parcouru {n} fois la longueur de la galerie des Glaces, à Versailles. Ton reflet demande une pause."
+  }
+ },
+ "montmartre_funicular_climb": {
+  "exact": {
+   "you": "Tu as grimpé autant que le funiculaire de Montmartre. Sans ticket."
+  },
+  "almost": {
+   "you": "Tu as presque grimpé autant que le funiculaire de Montmartre."
+  },
+  "multiple": {
+   "you": "Tu as grimpé {n} fois le dénivelé du funiculaire de Montmartre. Sans ticket."
+  }
+ },
+ "dune_du_pilat_height": {
+  "exact": {
+   "you": "Tu as grimpé l'équivalent de la dune du Pilat, sans sable dans les chaussures."
+  },
+  "almost": {
+   "you": "Tu as presque grimpé l'équivalent de la dune du Pilat."
+  },
+  "multiple": {
+   "you": "Tu as grimpé {n} fois l'équivalent de la dune du Pilat. Zéro grain de sable."
+  }
+ }
+}

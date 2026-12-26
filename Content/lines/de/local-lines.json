@@ -1,0 +1,35 @@
+{
+ "miniatur_wunderland_track": {
+  "exact": {
+   "you": "Du hast so viele Meter geschafft, wie im Miniatur Wunderland an Gleisen liegen. In Lebensgröße."
+  },
+  "almost": {
+   "you": "Du hast fast so viele Meter geschafft, wie im Miniatur Wunderland an Gleisen liegen."
+  },
+  "multiple": {
+   "you": "Du hast {n}mal so viele Meter geschafft, wie im Miniatur Wunderland an Gleisen liegen."
+  }
+ },
+ "wuppertal_schwebebahn": {
+  "exact": {
+   "you": "Du hast die ganze Schwebebahn-Strecke in Wuppertal geschafft. Ganz ohne Schweben."
+  },
+  "almost": {
+   "you": "Du hast fast die ganze Schwebebahn-Strecke in Wuppertal geschafft."
+  },
+  "multiple": {
+   "you": "Du hast die Schwebebahn-Strecke in Wuppertal {n}mal geschafft."
+  }
+ },
+ "wiener_riesenrad_height": {
+  "exact": {
+   "you": "Du hast die Höhe vom Wiener Riesenrad geschafft. Ganz ohne Waggon."
+  },
+  "almost": {
+   "you": "Du hast fast die Höhe vom Wiener Riesenrad geschafft."
+  },
+  "multiple": {
+   "you": "Du hast die Höhe vom Wiener Riesenrad {n}mal geschafft."
+  }
+ }
+}

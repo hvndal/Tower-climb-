@@ -1,0 +1,112 @@
+# Detail lines for comparison rows whose "detail" column is empty in brief/data/comparisons.csv.
+# Only facts from that row's note, value and source. {m:45} metres, {km:2.7} kilometres
+# (US English shows feet and miles).
+tower_bridge_length|About {m:287}, not counting the roads that lead up to it.
+football_pitch_lap|Pitch sizes vary within the rules, so yours may be a little roomier.
+dom_luis_bridge_length|That's the upper deck. The lower one is only {m:172}.
+running_track_lap|Lane one of a standard outdoor track. The outer lanes are longer.
+eiffel_base_lap|The square made by its four legs, not the longer walk round the security fence.
+charles_bridge_length|About {m:516} across the Vltava in Prague.
+colosseum_lap|Published figures for the way round run from {m:524} to {m:545}.
+erasmus_bridge_length|The whole bridge. The main span alone is {m:285}.
+great_pyramid_lap|Once round the original base, on the ground.
+stroget_length|Roughly {km:1.1} of Copenhagen shopping street.
+sydney_harbour_bridge_length|That's the whole bridge. The arch itself spans {m:504}.
+la_rambla_length|From Plaça de Catalunya to the Columbus Monument.
+unter_den_linden_length|The boulevard only, not the longer axis that carries on west.
+brooklyn_bridge_length|About {m:1834}, though some measures from Centre Street are a little shorter.
+champs_elysees_length|From Place de la Concorde to Place Charles de Gaulle.
+golden_gate_length|The bridge operator's own figure, approaches included.
+grand_canal_length|It's a waterway with no path all the way along it, so this is the distance only.
+copacabana_length|Counting Leme beach next door. Copacabana alone is about {km:3}.
+lucca_walls_lap|The top of the walls is a public walkway.
+imperial_palace_lap|The palace running course. Tokyo's tourism site puts it at {km:5.3}.
+oresund_bridge_length|It runs from Sweden to the island of Peberholm. Road on one deck, rail on the other.
+central_park_loop|The longest loop on the park drives, not the outer edge of the park.
+reforma_length|The whole avenue. The first project was only {km:3.15}.
+seoul_city_wall_lap|The original wall. About {km:14.5} has been preserved or restored.
+afsluitdijk_length|About {km:32} of dam and road, with water on both sides.
+manhattan_lap|The Great Saunter, a yearly walk that follows the shore as closely as it can.
+cloud_gate_height|About {m:10} tall.
+hollywood_sign_height|One letter, since the sign was rebuilt in 1978.
+brandenburg_gate_height|About {m:26} to the top. Height only.
+santa_justa_height|{m:45} is the full height of the structure.
+pisa_height|It has 294 or 296 steps inside, depending on who counts.
+torre_latino_height|{m:182} if you include the antenna.
+golden_gate_tower_height|Measured from the water. From the road it's {m:152}.
+n_seoul_tower_height|The tower alone, not counting Namsan, the hill under it.
+tokyo_tower_height|Right to the tip of the antenna.
+berlin_tv_tower_height|Antenna included. The viewing deck is at {m:203}.
+sugarloaf_height|Measured from the harbour.
+taipei_101_height|Spire included. The roof is at {m:449.2}.
+preikestolen_height|That's the cliff above the fjord. The hiking trail starts higher up.
+skytree_height|{m:634} to the very tip.
+burj_khalifa_height|About {m:830} to the very tip.
+sloth_day|A maned sloth in Brazil, over 24 hours. No hurry at all.
+cat_day|The middle figure for outdoor cats tracked in Denmark.
+zoo_elephant_day|That's a zoo elephant. Wild ones vary a lot.
+cheetah_day|Just under {km:11} from start to finish in one Kalahari study. The real path was longer.
+polar_bear_day|It depends a lot on the state of the sea ice.
+emperor_penguin_trek|One way, and the short end of treks that run up to {km:120}.
+giraffe_height|A big male, at the top of the range.
+penguin_dive_climb|An emperor penguin goes this deep, then comes back up.
+moonwalk_apollo11|The farthest either astronaut got from the lander, one way.
+moon_golf_shot|From Apollo 14 in 1971, estimated later from the pictures.
+iss_one_second|The station's speed shifts a little with altitude.
+spirit_rover_total|Its final total. It took Spirit about six years.
+ingenuity_total|Its final total, over 72 flights on Mars.
+apollo17_rover|Three days of driving, added up.
+curiosity_total|Still driving. Total as of December 2026.
+perseverance_total|Still driving. Total as of December 2026.
+opportunity_total|Its final total. It took the rover nearly 15 years.
+curiosity_climb|Height gained as of August 2026. It may have climbed further since.
+half_marathon|The distance, however you split it up.
+marathon|The full distance, however you split it up.
+grand_national|The current race distance. It has changed over the years.
+boat_race|Measured along the middle of the river's stream.
+comrades_up|The 2026 up run, Durban to Pietermaritzburg. The course changes each year.
+wright_first_flight|The first powered flight, 17 December 1903.
+wright_fourth_flight|The fourth and last flight that day, 17 December 1903.
+revere_ride|By his route, which included a detour. The direct way is shorter.
+salt_march_day1|The first day of the 1930 march, which ran about {km:385} in all.
+selma_montgomery|The 1965 civil rights march from Selma to Montgomery.
+nurse_shift|From a study of hospital nurses in South Korea. Day shifts ran from {km:1.3} to {km:12.6}.
+mail_round|From a small US step-counter study in 2007, estimated from steps.
+midfielder_match|A professional league average. Centre-backs covered about {km:9.2}.
+tennis_match|Per player in men's first-week matches. Women's matches are shorter.
+home_run|Straight lines from base to base. Real runners curve a little wider.
+routemaster_line|The classic short Routemaster. The long one is {m:9.14}.
+loch_ness_length|About {km:36} from end to end.
+channel_width|At its narrowest.
+baguette_stack|A typical baguette. They can be up to {m:1} long.
+a380_height|Ground to the top of the tail fin.
+panama_lift|The lake's usual level. It moves with the rain.
+angel_escalator|The vertical rise of the escalator at Angel station.
+titanic_height|Keel to the tops of the funnels, including the part under water.
+horseshoe_falls|The Horseshoe Falls. Other falls at Niagara are lower.
+hyperion_tree|It is still growing. The area around it is closed to visitors.
+great_blue_hole|Its depth, counted here as height.
+dead_sea_climb|From the shore back up to sea level, as of 2025. The lake is still dropping.
+angel_falls|Usually listed as the tallest waterfall on Earth. Some lists rank others higher.
+grand_canyon_climb|The Bright Angel Trail from the South Rim.
+pool_length|One way, not there and back.
+blue_whale_swim|The longest one scientists have measured. Most are shorter.
+bosphorus_narrowest|At its narrowest. It's a busy shipping lane.
+dardanelles_narrowest|At its narrowest. Real crossings are longer because of the current.
+alcatraz_swim|In a straight line.
+full_triathlon_swim|The swim leg of a full-distance triathlon.
+monaco_lap|The current Grand Prix layout, used since 2015.
+nordschleife_lap|The long loop of the Nürburgring.
+penny_farthing_hour|The record distance for one hour on a penny farthing.
+alpe_dhuez_ride|Road length only, not counting the climbing.
+alpe_dhuez_climb|Other measurements exist, depending on where you start and stop.
+london_brighton|The route of the veteran car run. Other routes differ.
+wheel_basketball_court|About {m:28.65} pushed. International courts are {m:28} long.
+wheel_track_lap|Once round a standard track in the inside lane.
+wheel_pitch_lap|Round the lines of a recommended-size pitch. Others vary.
+wheel_basketball_game|From one measured game.
+wheel_marathon|The marathon distance, however you split it up.
+colosseum_height|Published figures say 48, 48.5 or 50 metres.
+eiffel_top_floor|The top visitor floor, not the {m:330} tip.
+apollo11_whole_walk|About {km:1}, everything the crew walked on the Moon.
+zoo_elephant_week|Seven days of a zoo elephant at {km:5.3} a day.

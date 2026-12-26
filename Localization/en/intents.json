@@ -1,0 +1,26 @@
+{
+  "intent.today.title": {
+    "en": "What did I do today?",
+    "comment": "Name of a Siri / Shortcuts action that reads out today's distance. Max about 30 characters."
+  },
+  "intent.startRun.title": {
+    "en": "Start a run",
+    "comment": "Name of a Siri / Shortcuts action that opens the app to start a run. Max about 30 characters."
+  },
+  "intent.showDay.title": {
+    "en": "Show my day",
+    "comment": "Name of a Siri / Shortcuts action that opens today's recap. Max about 30 characters."
+  },
+  "intent.showWeek.title": {
+    "en": "Show my week",
+    "comment": "Name of a Siri / Shortcuts action that opens this week's recap. Max about 30 characters."
+  },
+  "intent.today.nothing": {
+    "en": "There's nothing recorded for today yet.",
+    "comment": "Siri answer when there is no distance today. Friendly, spoken aloud. Max about 70 characters."
+  },
+  "intent.today.distance": {
+    "en": "You've moved %@ today.",
+    "comment": "Siri answer, spoken aloud. %@ is a distance already formatted with its unit, for example '5.2 kilometers' or '3.2 miles'. Max about 60 characters."
+  }
+}

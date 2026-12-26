@@ -1,0 +1,14 @@
+{
+  "widget.today.name": {
+    "en": "Today",
+    "comment": "Name of the home screen widget in the system widget gallery. Max about 20 characters."
+  },
+  "widget.today.description": {
+    "en": "What your day adds up to.",
+    "comment": "One line description under the widget name in the widget gallery. Max about 60 characters."
+  },
+  "widget.today.empty": {
+    "en": "Open Factum to see your day.",
+    "comment": "Inside the small widget before there is any data. Factum is the app name; do not translate it. Max about 40 characters."
+  }
+}

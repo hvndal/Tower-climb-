@@ -1,0 +1,40 @@
+{
+ "himmelbjerget_height": {
+  "exact": {
+   "you": "Du har klatret lige så højt som Himmelbjerget. Husk at trække vejret."
+  },
+  "almost": {
+   "you": "Du har klatret næsten lige så højt som Himmelbjerget."
+  },
+  "multiple": {
+   "you": "Du har klatret Himmelbjergets højde {n} gange."
+  }
+ },
+ "rundetaarn_spiral_ramp": {
+  "exact": {
+   "you": "Du er kommet lige så langt, som sneglegangen i Rundetaarn er lang."
+  },
+  "almost": {
+   "you": "Du er kommet næsten lige så langt, som sneglegangen i Rundetaarn er lang."
+  },
+  "multiple": {
+   "you": "Du er kommet lige så langt som {n} ture gennem sneglegangen i Rundetaarn."
+  }
+ },
+ "little_mermaid_stack": {
+  "multiple": {
+   "you": "Du har klatret lige så højt som {n} små havfruer oven på hinanden."
+  }
+ },
+ "christiansborg_swim": {
+  "exact": {
+   "you": "Du har svømmet, hvad der svarer til en tur rundt om Christiansborg."
+  },
+  "almost": {
+   "you": "Du har næsten svømmet, hvad der svarer til en tur rundt om Christiansborg."
+  },
+  "multiple": {
+   "you": "Du har svømmet, hvad der svarer til {n} ture rundt om Christiansborg."
+  }
+ }
+}

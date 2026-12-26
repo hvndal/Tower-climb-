@@ -1,0 +1,44 @@
+{
+  "_note": "All coordinates are 0...1 from the left and from the top of the image. Photos are never mirrored.",
+  "photos": [
+    {"id": "colosseum-from-above", "file": "colosseum-from-above.jpg", "width": 3556, "height": 2000, "focalPoint": {"x": 0.505, "y": 0.66}, "licence": "Pexels License", "releaseNote": "Italy can require permission and a fee for commercial images of the Colosseum.", "overlays": [
+      {"kind": "ring", "itemIDs": ["colosseum_lap"], "geometryFrom": "colosseum-from-above"}
+    ]},
+    {"id": "feat-colosseum", "file": "feat-colosseum.jpg", "width": 2667, "height": 2000, "focalPoint": {"x": 0.42, "y": 0.55}, "licence": "Pexels License", "releaseNote": "Italy can require permission and a fee for commercial images of the Colosseum.", "overlays": [
+      {"kind": "vertical", "itemIDs": ["colosseum_height"], "points": [[0.708, 0.665], [0.708, 0.330]]}
+    ]},
+    {"id": "feat-golden-gate", "file": "feat-golden-gate.jpg", "width": 3000, "height": 2000, "focalPoint": {"x": 0.40, "y": 0.50}, "licence": "Pexels License", "overlays": [
+      {"kind": "line", "itemIDs": ["golden_gate_length"], "points": [[0.090, 0.965], [0.250, 0.875], [0.358, 0.830], [0.500, 0.737], [0.667, 0.643], [0.792, 0.588], [0.904, 0.553]], "occluder": [[0.3225, 0.600], [0.362, 0.600], [0.362, 0.872], [0.3245, 0.872]]},
+      {"kind": "level", "itemIDs": ["golden_gate_tower_height", "golden_gate_tower"], "points": [[0.232, 0.054], [0.390, 0.054]]}
+    ]},
+    {"id": "tokyo-tower", "file": "tokyo-tower.jpg", "width": 1133, "height": 1700, "focalPoint": {"x": 0.50, "y": 0.45}, "licence": "Pexels License", "releaseNote": "Check commercial rights for Tokyo Tower before release.", "overlays": [
+      {"kind": "vertical", "itemIDs": ["tokyo_tower_height", "tokyo_tower"], "points": [[0.853, 0.752], [0.853, 0.127]]}
+    ]},
+    {"id": "han-river-bridge", "file": "han-river-bridge.jpg", "width": 2550, "height": 1700, "focalPoint": {"x": 0.65, "y": 0.60}, "licence": "Pexels License", "overlays": [
+      {"kind": "level", "itemIDs": ["han_river_swim"], "points": [[0.438, 0.824], [0.825, 0.824]]}
+    ]},
+    {"id": "deep-diver", "file": "deep-diver.jpg", "width": 1275, "height": 1700, "focalPoint": {"x": 0.48, "y": 0.47}, "licence": "Pexels License", "overlays": [
+      {"kind": "vertical", "itemIDs": ["challenger_deep", "average_ocean_depth", "deepest_whale_dive"], "points": [[0.701, 0.169], [0.701, 0.549]]}
+    ]},
+    {"id": "space-earth", "file": "space-earth.jpg", "width": 1700, "height": 3022, "focalPoint": {"x": 0.50, "y": 0.28}, "licence": "Pexels License", "overlays": [
+      {"kind": "vertical", "itemIDs": ["space_karman_line", "space_tenth", "space_fifth", "space_quarter", "space_third", "space_half", "space_three_quarters", "jet_cruise_altitude"], "points": [[0.526, 0.246], [0.526, 0.034]], "scaleTopMetres": 100000}
+    ]},
+    {"id": "yamanote-train", "file": "yamanote-train.jpg", "width": 2550, "height": 1700, "focalPoint": {"x": 0.34, "y": 0.55}, "licence": "Pexels License", "releaseNote": "Line name, livery and operator sign are visible. Ask before commercial use.", "overlays": []},
+    {"id": "snail", "file": "snail.jpg", "width": 1413, "height": 1700, "focalPoint": {"x": 0.52, "y": 0.55}, "licence": "Pexels License", "overlays": []},
+    {"id": "elephant-cutout", "file": "elephant-cutout.png", "width": 1500, "height": 922, "focalPoint": {"x": 0.50, "y": 0.50}, "licence": "Adobe Stock free collection, asset 132489426", "releaseNote": "Confirm the licence covers use inside an app and on images people share.", "isCutout": true, "overlays": []},
+    {"id": "alt-orange-runner", "file": "alt-orange-runner.jpg", "width": 1333, "height": 2000, "focalPoint": {"x": 0.50, "y": 0.60}, "licence": "Pexels License", "overlays": []},
+    {"id": "alt-sun-runner", "file": "alt-sun-runner.jpg", "width": 1760, "height": 2200, "focalPoint": {"x": 0.515, "y": 0.72}, "licence": "Pexels License", "overlays": []},
+    {"id": "alt-tunnel-runner", "file": "alt-tunnel-runner.jpg", "width": 1467, "height": 2200, "focalPoint": {"x": 0.54, "y": 0.55}, "licence": "Pexels License", "releaseNote": "Part of a face is visible.", "overlays": []},
+    {"id": "daily-number-stairs", "file": "daily-number-stairs.jpg", "width": 1333, "height": 2000, "focalPoint": {"x": 0.46, "y": 0.50}, "licence": "Pexels License", "overlays": []},
+    {"id": "onboarding-teal-runner", "file": "onboarding-teal-runner.jpg", "width": 1600, "height": 2000, "focalPoint": {"x": 0.50, "y": 0.52}, "licence": "Pexels License", "releaseNote": "Retouch the wall posters and the shirt logo before release.", "overlays": []}
+  ],
+  "roles": {
+    "onboarding": "onboarding-teal-runner",
+    "go": "onboarding-teal-runner",
+    "dailyNumber": "daily-number-stairs",
+    "weeklyNumber": "onboarding-teal-runner",
+    "weeklyType": "alt-sun-runner",
+    "weeklyMarathon": "alt-orange-runner",
+    "alternativeRunner": "alt-tunnel-runner"
+  }
+}

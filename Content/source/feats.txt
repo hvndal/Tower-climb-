@@ -1,0 +1,215 @@
+# Authored feats. scripts/build_content.py turns this into the bundled feats.json and the English strings.
+# Columns, separated by "|":
+#   id | metric | value | truth | kind | regions | source | name | headline | story | photo
+# metric: d distance, c climb, s swim, r cycle. value: metres, or "=" to take the comparisons.csv value.
+# truth: R Recorded, D Disputed, L Legend.
+# source: a row number of brief/data/checked-facts.csv (counting data rows from 0),
+#   "cmp:<id>" for a row of brief/data/comparisons.csv, or "add:<id>" for an entry of sources-added.json.
+# headline: "len", "lap", "h" (height), "c" (covered), "sw", "r", or a whole sentence.
+# story tokens: {m:146.6} metres, {km:2.7} kilometres. US English gets feet and miles.
+# Text uses only the wording of the source. No living athletes. No jokes about sacred places.
+
+# Places and crossings
+golden_gate_length|d|2737|R|places|US|165|the Golden Gate Bridge|len|It runs {km:2.737} end to end, and its towers stand {m:227} above the water.|feat-golden-gate
+champs_elysees_length|d|1910|R|places|FR|140|the Champs-Élysées|len|The Paris avenue is {m:1910} long and {m:70} wide.|
+york_city_walls|d|3400|R|places|GB|145|York's city walls|len|The trail along the walls runs {km:3.4}, past five gateways and 45 towers.|
+corinth_canal|d|6343|R|places|GR|133|the Corinth Canal|len|The operator puts the canal at {m:6343} long. At its deepest, the cutting is {m:79}.|
+thessaloniki_waterfront|d|3500|R|places|GR|130|the Thessaloniki waterfront|len|The New Waterfront runs {km:3.5} from the White Tower to the Concert Hall.|
+acrocorinth_walls|d|3000|D|places|GR|126|the walls of Acrocorinth|c|About {m:3000} of wall runs round the castle rock above ancient Corinth.|
+samaria_gorge|d|16000|R|nature|GR|134|the Samaria Gorge|len|The walk through the gorge in Crete is about {km:16} to the sea.|
+la_rambla_length|d|1200|R|places|ES|146|La Rambla|len|Barcelona's promenade runs about {km:1.2} from Plaça de Catalunya to the Columbus Monument.|
+royal_mile_length|d|1600|D|places|GB|144|the Royal Mile|len|Edinburgh's Royal Mile is about a mile. Some guides use the longer Scots mile.|
+dubrovnik_walls|d|1940|R|places|HR|148|the walls of Dubrovnik|c|About {m:1940} of wall runs around the old city.|
+xian_city_wall|d|13700|R|places|CN|162|the Xi'an city wall|lap|The wall is about {km:13.7} around.|
+sydney_harbour_bridge_length|d|1149|R|places|AU|170|the Sydney Harbour Bridge|len|It is about {m:1149} from end to end.|
+selaron_steps_length|d|125|R|places|BR|167|the Selarón Steps|len|Rio's Escadaria Selarón has 215 steps over about {m:125}.|
+sphinx_length|d|73|R|history|EG|155|the Great Sphinx|You covered the length of the Great Sphinx.|The Sphinx at Giza is {m:20} high and {m:73} long.|
+great_zimbabwe_wall|d|250|R|history|ZA|154|the Great Enclosure at Great Zimbabwe|You walked the length of the wall round the Great Enclosure.|Its outer wall is about {m:250} around and up to {m:11} high.|
+roe_river|d|61|D|nature|US|173|the Roe River|len|Montana's Roe River is {m:61} long. It was once listed as the shortest river in the world.|
+jp_yamanote_loop|d|=|R|places|JP|cmp:jp_yamanote_loop|Tokyo's Yamanote Line|lap|The loop line circles central Tokyo.|yamanote-train
+jp_tenjinbashisuji|d|=|R|places|JP|cmp:jp_tenjinbashisuji|the Tenjinbashisuji arcade|len|Certified as Japan's longest shopping arcade.|
+seoul_line_2_loop|d|=|R|places|KR|cmp:seoul_line_2_loop|Seoul's Line 2 loop|lap|The loop line ends exactly where it starts.|
+han_river_swim|s|=|R|sport|KR|cmp:han_river_swim|the Han River swim|You swam the Han River swim course.|Seoul's supervised summer festival swim is {km:1} long.|han-river-bridge
+seoul_city_wall|d|18600|R|history|KR|59|Seoul's city wall|lap|The Hanyangdoseong wall was built in 1396, a circuit over four mountains.|
+seoul_naksan_section|d|2100|R|places|KR|357|the Naksan section of Seoul's city wall|c|The Naksan stretch of the old wall is {km:2.1}, about an hour on foot.|
+brooklyn_bridge_length|d|=|R|places|US|cmp:brooklyn_bridge_length|the Brooklyn Bridge|len|The bridge crosses the East River in New York.|
+central_park_loop|d|=|R|places|US|cmp:central_park_loop|the Central Park loop|c|The longest loop on the park drives.|
+tower_bridge_length|d|=|R|places|GB|cmp:tower_bridge_length|Tower Bridge|len|The London bridge, without its approach roads.|
+unter_den_linden|d|=|R|places|DE|cmp:unter_den_linden_length|Unter den Linden|len|Berlin's boulevard, without the longer axis that carries on west.|
+charles_bridge|d|=|R|places|CZ|cmp:charles_bridge_length|the Charles Bridge|len|Prague's old stone bridge over the Vltava.|
+oresund_bridge|d|=|R|places|SE DK|cmp:oresund_bridge_length|the Øresund Bridge|len|A road and rail bridge from Sweden to the island of Peberholm.|
+stroget_length|d|=|R|places|DK|cmp:stroget_length|Strøget|len|Copenhagen's long pedestrian shopping street.|
+afsluitdijk|d|=|R|places|NL|cmp:afsluitdijk_length|the Afsluitdijk|len|The long dam and causeway in the north of the Netherlands.|
+erasmus_bridge|d|=|R|places|NL|cmp:erasmus_bridge_length|the Erasmus Bridge|len|Rotterdam's bridge, its main span {m:285} long.|
+arouca_516|d|=|R|places|PT|cmp:arouca_516_bridge|the 516 Arouca bridge|len|A suspension footbridge {m:175} above the river Paiva.|
+vasco_da_gama_bridge|d|12345|R|places|PT|add:vasco_da_gama|the Vasco da Gama Bridge|len|Lisbon's long bridge across the Tagus.|
+dom_luis_bridge|d|=|R|places|PT|cmp:dom_luis_bridge_length|the Dom Luís I Bridge|len|The upper deck of Porto's iron bridge.|
+rideau_skateway|d|=|R|places|CA|cmp:rideau_canal_skateway|the Rideau Canal Skateway|len|Ottawa turns its canal into a skating route every winter.|
+montreal_reso|d|=|R|places|CA|cmp:montreal_reso_length|Montreal's underground city|len|The network of indoor passages under downtown Montreal.|
+busselton_jetty|d|=|R|places|AU|cmp:busselton_jetty_length|Busselton Jetty|len|The bay was too shallow for ships, so the jetty kept growing.|
+avenida_paulista|d|=|R|places|BR|cmp:avenida_paulista_length|Avenida Paulista|len|São Paulo's best-known avenue, open since 1891.|
+copacabana|d|=|D|places|BR|cmp:copacabana_length|Copacabana and Leme beach|c|The long curve of sand, counting the Leme end.|
+reforma|d|=|D|places|MX|cmp:reforma_length|Paseo de la Reforma|len|Mexico City's grand avenue.|
+hong_kong_tram|d|=|D|places|HK|cmp:hong_kong_tram_line|the Hong Kong tram line|len|The line runs from Shau Kei Wan to Kennedy Town.|
+maokong_gondola|d|=|D|places|TW|cmp:maokong_gondola|the Maokong Gondola|len|The cable car from Taipei Zoo up to the tea houses.|
+gotthard_tunnel|d|57100|R|places|CH|add:gotthard|the Gotthard Base Tunnel|len|The longest railway tunnel in the world, under the Swiss Alps.|
+
+# Old stories, pilgrimages and walks
+white_sands_trackway|d|1600|R|history|US|5|the White Sands trackway|You covered about as far as the White Sands footprints.|More than 400 human prints over about a mile, over 10,000 years old, out and back.|
+darwin_sandwalk|d|402|R|history|GB|1|Darwin's Sandwalk|lap|A quarter-mile gravel circuit at Down House, Darwin's thinking path.|
+olympia_stadion|d|192.27|R|race|GR|345|the stadium track at Olympia|len|The ancient track measures {m:192.27}. Tradition says Herakles paced it out.|
+via_dolorosa|d|600|D|history|IL|3|the Via Dolorosa|len|About {m:600} through Jerusalem, a devotional route with 14 stations.|
+sai_seven_laps|d|2761.5|R|history|SA|4|the seven laps of the Sa'i|c|Seven laps between Safa and Marwa come to {m:2761.5}, per a Saudi government site.|
+hajj_walk|d|58000|D|history|SA|377|the walking of the Hajj|c|Published estimates put the whole Hajj at about {km:58} of walking.|
+fushimi_inari_loop|d|4400|D|history|JP|161|the Fushimi Inari loop|c|A trail through the torii gates of Mount Inari, about {km:4.4}.|
+borobudur_path|d|5000|D|history|ID|7|the walk up Borobudur|c|Walking clockwise up through all nine levels is commonly given as about {km:5}.|
+croagh_patrick_trail|d|7000|R|history|IE|45|the Croagh Patrick pilgrim trail|c|About {km:7} to the summit of the Irish mountain and back.|
+adams_peak_path|d|7000|R|history|LK|47|the path up Sri Pada|c|A {km:7} path to the summit of Adam's Peak.|
+kailash_kora|d|52000|R|history|CN IN|50|the Kailash circuit|c|A {km:52} circuit of a peak that has never been climbed.|
+camino_last_100|d|100000|R|history|ES|339|the last stretch of the Camino|You covered the distance the Compostela asks for.|The certificate requires at least the last {km:100} on foot.|
+kaihogyo_day|d|30000|R|history|JP|51|a Kaihogyo monk's day|c|Monks of Mount Hiei cover about {km:30} a day in 100-day blocks.|
+dickens_day|d|19000|R|history|GB|53|a long day for Dickens|You walked as far as Dickens often did in a day.|He often walked {km:19} in a day.|
+dickens_gads_hill|d|48000|R|history|GB|53|Dickens's night walk to Gad's Hill|c|In October 1857 he left London at 2 a.m. and walked about {km:48} to Kent.|
+basho_journey|d|2400000|R|history|JP|52|Basho's Narrow Road to the Deep North|You covered the distance of Basho's journey.|About {km:2400} in some 150 days.|
+tokaido_courier|d|490000|R|job|JP|34|the Tokaido courier road|len|Edo couriers carried mail along it in about three or four days.|
+versailles_march|d|19000|R|history|FR|43|the women's march to Versailles|c|In October 1789, about {km:19} from Paris in heavy rain.|
+vegetius_march|d|29600|R|history|IT|36|a Roman training march|c|Vegetius wrote that recruits should cover 20 Roman miles in five summer hours.|
+athens_sparta|d|246000|D|history|GR|30|Pheidippides' run to Sparta|c|Herodotus has him run from Athens to Sparta in about two days.|
+marathon_legend|d|40000|L|myth|GR|31|the legendary run from Marathon|c|The tale of the runner who reached Athens and died first appears centuries later.|
+euchidas_run|d|185000|L|myth|GR|32|the run of Euchidas|c|Plutarch says he ran to Delphi and back with sacred fire in a single day.|
+taharqa_race|d|100000|R|history|EG|33|Taharqa's soldiers' race|c|A stela from about 685 BC records soldiers racing from Memphis to the Fayum and back.|
+aztec_fish_relay|d|400000|L|myth|MX|35|the Aztec fish relay|c|The legend has runners bringing fresh fish from the Gulf to Moctezuma.|
+porters_to_namche|d|100000|R|job|NP|55|the porters' road to Namche|len|Porters carried nearly their own weight along it, in seven to nine days.|
+shackleton_crossing|d|35000|R|history|GB IE|57|Shackleton's crossing of South Georgia|c|About {km:35} in 36 hours without stopping.|
+birkebeiner_race|d|54000|D|history|NO|58|the Birkebeiner|c|The modern race follows, roughly, skiers who carried an infant king over the mountains in 1206.|
+berlin_wall_trail|d|160000|R|history|DE|338|the Berlin Wall Trail|len|About {km:160} around the former West Berlin.|
+ino_survey|d|3244000|R|history|JP|354|Ino Tadataka's first survey|c|He began surveying Japan on foot at 55. His first survey covered {km:3244}.|
+
+# Races and sport
+marathon|d|42195|R|race||cmp:marathon|a marathon|You covered a marathon.|The full {km:42.195}, however you split it.|alt-orange-runner
+half_marathon|d|21097.5|R|race||cmp:half_marathon|a half marathon|You covered a half marathon.|Half the classic distance.|
+bikila_rome|d|42195|R|race|IT|343|Bikila's Rome marathon|You covered the distance Bikila ran barefoot in Rome.|Abebe Bikila won the 1960 Olympic marathon barefoot, finishing at the Arch of Constantine.|
+kyriakides_boston|d|42195|R|race|GR US|346|Kyriakides' Boston marathon|You covered the distance Kyriakides ran in Boston.|His 1946 win helped raise aid for a famine-struck Greece.|
+tewanima_10000|d|10000|R|race|US|372|Louis Tewanima's 10,000 metres|You covered Tewanima's Olympic distance.|The Hopi runner won silver at the 1912 Olympics.|
+milkha_400|d|400|R|race|IN|349|Milkha Singh's 400 metres|You covered Milkha Singh's distance.|He finished fourth in the 1960 Olympic final, a record that stood until 1998.|
+bannister_mile|d|1609.344|R|race|GB|332|Bannister's mile|You covered the mile.|At Oxford in 1954, the first mile under four minutes.|
+cliff_young_race|d|875000|R|race|AU|119|Cliff Young's Sydney to Melbourne|You covered the first Sydney to Melbourne race.|A 61-year-old farmer won it in 1983, over about {km:875}.|
+heartbreak_hill|d|805|R|race|US|93|Heartbreak Hill|len|The climb near mile 20 of the Boston Marathon.|
+sao_silvestre|d|15000|R|race|BR|364|the São Silvestre|You covered the São Silvestre.|São Paulo runs it every 31 December and finishes with a climb.|
+comrades_up|d|=|R|race|ZA|cmp:comrades_up|the Comrades up run|You covered the Comrades up run.|The long road from Durban to Pietermaritzburg.|
+two_oceans|d|56000|R|race|ZA|add:two_oceans|the Two Oceans ultra|c|A {km:56} race around the Cape Peninsula.|
+hakone_ekiden|d|217100|R|race|JP|352|the Hakone Ekiden|c|Ten legs, {km:217.1} in all.|
+hakone_leg5|d|20800|R|race|JP|352|the mountain leg of the Hakone Ekiden|c|The uphill fifth leg is {km:20.8}.|
+hakone_outbound|d|107500|R|race|JP|352|the outward half of the Hakone Ekiden|c|The way out is {km:107.5}.|
+vasaloppet|d|90000|R|race|SE|add:vasaloppet|the Vasaloppet|You covered the Vasaloppet.|The long ski race from Sälen to Mora.|
+backyard_loop|d|6706|R|race|BE|121|a backyard ultra loop|c|Each hourly loop in a backyard ultra is {km:6.7}.|
+wife_carrying|d|=|R|race|FI|cmp:wife_carrying_track|the wife-carrying track|len|Finland holds world championships on it.|
+tennis_match|d|3859|R|sport||72|a tennis match|c|About {m:3859} per match for international male players on hard courts.|
+rugby_womens_match|d|4982|R|sport|GB|84|a women's rugby match|c|English domestic players averaged about {m:4982} a match.|
+wheelchair_rugby_match|d|4000|R|sport||73|a wheelchair rugby match|c|Elite players typically cover {m:3500} to {m:4600}.|
+referee_match|d|12500|R|sport||78|a World Cup referee's match|c|Referees typically cover {km:12} to {km:13} a match, according to FIFA.|
+midfielder_benchmark|d|8700|R|sport|ES|77|a midfielder's match|c|At the 2023 Women's World Cup, a benchmark minimum was about {km:8.7}.|
+big_bash_bowler|d|6500|R|sport|AU|86|a fast bowler's T20 match|c|Big Bash fast bowlers averaged {km:6.5} a match.|
+channel_swim|s|33000|R|sport|GB FR|99|the English Channel|You swam the English Channel.|The crossing is about {km:33}.|
+hellespont_swim|s|5000|R|history|TR GR GB|152|Byron's swim across the Hellespont|You swam as far as Byron did.|He swam it in 1810, about {km:5} with the current.|
+sun_moon_lake|s|=|D|sport|TW|cmp:sun_moon_lake_swim|the Sun Moon Lake swim|You swam the Sun Moon Lake crossing.|Thousands swim across the lake every autumn.|
+ventoux_ride|r|21000|R|sport|FR|335|the climb of Mont Ventoux|r|From Bédoin, about {km:21} to the top.|
+alpe_dhuez_ride|r|=|R|sport|FR|cmp:alpe_dhuez_ride|Alpe d'Huez|r|The road up to the ski station.|
+
+# Jobs
+mail_carrier_day|d|12070|R|job|US|11|a mail carrier's working day|c|US mail carriers averaged {km:12.07} of steps in a workday in one study.|
+server_shift|d|6437|R|job|US|191|a restaurant server's day|c|About {km:6.4} in one study of steps at work.|
+nurse_shift_us|d|5472|R|job|US|191|a nurse's working day|c|About {km:5.5} in one study of steps at work.|
+office_day|d|2736|R|job|US|191|a secretary's working day|c|About {km:2.7} in one study of steps at work.|
+refuse_collector_day|d|25000|R|job|BR|365|a refuse collector's day|c|Belo Horizonte says its collectors cover about {km:25} a day.|
+
+# Space
+apollo11_whole_walk|d|1006|R|space||0|the Apollo 11 moonwalk|You covered the Apollo 11 moonwalk.|The crew walked about {km:1} in all, never far from the lander.|
+apollo12_moonwalks|d|2300|R|space||175|Apollo 12's moonwalks|c|About {km:2.3} on foot, without a rover.|
+apollo14_moonwalks|d|4000|R|space||175|Apollo 14's moonwalks|c|About {km:4} on foot, without a rover.|
+apollo16_rover|d|26700|R|space||175|Apollo 16's rover drives|c|By rover, {km:26.7} on the Moon.|
+apollo15_rover|d|27800|R|space||175|Apollo 15's rover drives|c|By rover, {km:27.8} on the Moon.|
+spirit_rover|d|=|R|space||cmp:spirit_rover_total|the Spirit rover's whole journey|You covered all the ground Spirit covered on Mars.|It took Spirit about six years.|
+
+# Animals
+zoo_elephant_day|d|5300|R|creatures||183|a zoo elephant's average day|You covered a zoo elephant's average day.|Elephants at 30 North American zoos walked {km:5.3} a day on average.|elephant-cutout
+wildebeest_day|d|14200|R|creatures||182|a wildebeest's day|c|Collared wildebeest in Kenya moved about {km:14.2} a day in the Mara.|
+penguin_forage|d|296000|R|creatures||181|an emperor penguin's longest food trip|c|Birds walking over sea ice travelled up to {km:296} to feed.|
+tortoise_migration|d|6000|R|creatures||184|a giant tortoise's migration|c|Galápagos giant tortoises cover about {km:6} in two to three weeks.|
+polar_bear_day|d|=|R|creatures||cmp:polar_bear_day|a polar bear's day|c|It depends a lot on the sea ice.|
+cheetah_day|d|=|R|creatures||cmp:cheetah_day|a cheetah's day|c|Nearly {km:11} in one study in the Kalahari.|
+cat_day|d|=|R|creatures||cmp:cat_day|a house cat's day outdoors|c|The middle result for cats tracked in Denmark.|
+bar_headed_goose|c|7290|R|creatures|IN|180|a bar-headed goose's flight|You climbed as high as the geese fly.|Tracked geese have flown as high as {m:7290}.|
+
+# Heights: monuments
+colosseum_height|c|48.5|D|history|IT|123|the Colosseum|h|About {m:48.5} high, counting its cornices and attic.|feat-colosseum
+arc_de_triomphe_height|c|50|R|places|FR|138|the Arc de Triomphe|h|About {m:50} high, with 284 steps.|
+atomium_height|c|102|R|places|BE|add:atomium|the Atomium|h|Brussels built it for the 1958 world's fair, {m:102} tall.|
+bruges_belfry|c|83|R|history|BE|add:bruges_belfry|the Belfry of Bruges|h|{m:83} high, with 366 steps to the top.|
+pisa_height|c|56|R|places|IT|135|the Leaning Tower of Pisa|h|About {m:56} above the ground.|
+giotto_campanile|c|84.7|R|history|IT|136|Giotto's bell tower|h|The bell tower in Florence has 414 steps.|
+st_peters_dome|c|133.3|R|history|IT VA|341|the dome of St Peter's|h|{m:133.3} from the street to the cross.|
+acropolis_rock|c|70|R|history|GR|128|the Acropolis rock|h|The rock rises about {m:70} above the plain around it.|
+lycabettus|c|277|R|nature|GR|132|Mount Lycabettus|h|The Athens hill stands {m:277} above sea level.|
+palamidi_hill|c|216|D|history|GR|131|the Palamidi hill|h|The fortress hill at Nafplio is {m:216} high, with 857 steps.|
+acrocorinth_rock|c|575|D|nature|GR|126|the rock of Acrocorinth|h|About {m:575} at the summit, though sources differ.|
+monument_london|c|61.6|R|history|GB|141|the Monument|h|The memorial to the Great Fire of London has 311 steps.|
+nelsons_column|c|51.6|R|places|GB|143|Nelson's Column|h|{m:51.6} from pedestal to hat.|
+tower_of_hercules|c|55|R|history|ES|147|the Tower of Hercules|h|The Roman lighthouse at A Coruña is {m:55} tall.|
+eiffel_first_floor|c|57|R|places|FR|139|the Eiffel Tower's first floor|h|The first floor is about {m:57} up.|
+eiffel_second_floor|c|116|R|places|FR|139|the Eiffel Tower's second floor|h|The second floor is about {m:116} up, 674 steps.|
+eiffel_tower_height|c|330|R|places|FR|add:eiffel|the Eiffel Tower|h|{m:330} since a new antenna went up in 2022.|
+cologne_cathedral|c|97|R|history|DE|336|Cologne Cathedral's south tower|You climbed to the viewing platform of Cologne Cathedral.|533 steps to a platform about {m:97} up.|
+ulm_minster|c|161.5|R|history|DE|337|Ulm Minster|h|{m:161.5} tall, with 768 steps.|
+berlin_tv_tower|c|=|R|places|DE|cmp:berlin_tv_tower_height|the Berlin TV Tower|h|Its height includes the antenna.|
+brandenburg_gate|c|=|R|places|DE|cmp:brandenburg_gate_height|the Brandenburg Gate|h|Berlin's best-known gate.|
+grossglockner|c|3798|R|nature|AT|add:grossglockner|the Grossglockner|h|Austria's highest mountain, {m:3798} above sea level.|
+stephansdom_tower|c|136|R|history|AT|add:stephansdom|St Stephen's south tower in Vienna|h|The tower is {m:136} high, with 343 steps to its viewing room.|
+riesenrad|c|=|D|places|AT|cmp:wiener_riesenrad_height|the Vienna Giant Ferris Wheel|h|It first turned in 1897.|
+niesen_stairs|c|1669|R|race|CH|91|the Niesen stairway|h|11,674 steps, described by its operator as the world's longest staircase.|
+jet_deau|c|=|R|places|CH|cmp:jet_deau_geneva|the Jet d'Eau|h|Geneva's fountain throws water about {m:140} up.|
+galata_tower|c|62.59|R|history|TR|150|the Galata Tower|h|{m:62.59} of architectural height in Istanbul.|
+koutoubia_minaret|c|77|R|history|MA|153|the Koutoubia minaret|h|It has a ramp inside instead of stairs.|
+great_pyramid_height|c|146.6|R|history|EG|22|the Great Pyramid as built|h|{m:146.6} when it was new, about {m:138.5} today.|
+qutub_minar|c|72.5|R|history|IN|157|the Qutub Minar|h|The Delhi minaret is {m:72.5} tall, with 379 steps.|
+charminar|c|56|D|history|IN|158|the Charminar|h|Hyderabad's monument, with 149 steps inside each minaret.|
+statue_of_liberty|c|93|R|places|US|163|the Statue of Liberty and its pedestal|h|The statue is {m:46.05} tall on a pedestal of {m:46.93}.|
+cape_hatteras|c|60.4|R|job|US|164|Cape Hatteras Lighthouse|h|257 steps, which keepers climbed carrying fuel.|
+golden_gate_tower|c|227|R|places|US|165|a Golden Gate tower|h|Each tower stands {m:227} above the water.|feat-golden-gate
+empire_run_up|c|320|R|race|US|328|the Empire State Building Run-Up|You climbed the Empire State Building Run-Up.|1,576 steps, about {m:320} of climbing.|
+torre_latino|c|=|R|places|MX|cmp:torre_latino_height|the Torre Latinoamericana|h|The Mexico City tower, without its antenna.|
+sugarloaf|c|=|R|nature|BR|cmp:sugarloaf_height|Sugarloaf Mountain|h|Measured from the harbour in Rio.|
+elevador_lacerda|c|=|R|places|BR|cmp:elevador_lacerda_height|the Lacerda Elevator|h|Salvador's lift between the lower and upper city.|
+sydney_bridge_summit|c|134|R|places|AU|170|the summit of the Sydney Harbour Bridge|h|The summit is {m:134} above sea level.|
+taipei_101|c|=|R|places|TW|cmp:taipei_101_height|Taipei 101|h|Its height includes the spire.|
+yushan|c|3952|R|nature|TW|add:yushan|Yushan|h|Taiwan's highest mountain, {m:3952}.|
+victoria_peak|c|552|R|nature|HK|add:victoria_peak|Victoria Peak|h|The highest point on Hong Kong Island.|
+mid_levels_escalator|c|=|R|places|HK|cmp:mid_levels_escalator_climb|the Mid-Levels escalator|h|The covered escalators climb about {m:135} in all.|
+tokyo_tower|c|=|R|places|JP|cmp:tokyo_tower_height|Tokyo Tower|h|{m:333} to the tip of the antenna.|tokyo-tower
+tokyo_skytree|c|=|R|places|JP|cmp:skytree_height|Tokyo Skytree|h|Its height runs to the very tip.|
+mount_inari|c|233|R|history|JP|161|Mount Inari|h|The summit is {m:233} up.|
+fuji_yoshida|c|1450|R|nature|JP|353|Mount Fuji's Yoshida trail|You climbed as much as the Yoshida trail up Fuji.|About {m:1450} of climbing from the trailhead.|
+lotte_world_tower|c|555|R|race|KR|358|the Lotte World Tower|h|The Sky Run climbs 2,917 stairs, 123 floors.|
+n_seoul_tower|c|=|R|places|KR|cmp:n_seoul_tower_height|N Seoul Tower|h|The tower alone, without the hill under it.|
+mount_tai_bends|c|400|R|history|CN|46|the Eighteen Bends of Mount Tai|h|The last stretch to the summit rises {m:400} over more than 1,600 steps.|
+cave_of_hira|c|270|R|history|SA|48|the climb to the Cave of Hira|You climbed as high as the Cave of Hira.|The cave is about {m:270} above the foot of the mountain.|
+burj_khalifa|c|=|R|places|AE|cmp:burj_khalifa_height|the Burj Khalifa|h|Its height counts to the roof of the spire.|
+cn_tower_deck|c|346|R|places|CA|add:cn_tower|the CN Tower's lookout|h|Toronto's main observation level is {m:346} up.|
+montmorency_falls|c|=|R|nature|CA|cmp:montmorency_falls_height|Montmorency Falls|h|Taller than Niagara.|
+niagara_horseshoe|c|=|R|nature|US CA|cmp:horseshoe_falls|the Horseshoe Falls|h|The biggest of the falls at Niagara.|
+hillary_last_day|c|346|R|history|NP GB|56|the last climb to the top of Everest|You climbed as far as Hillary and Tenzing did on summit day.|On 29 May 1953 they climbed about {m:346} from their top camp.|
+grand_canyon_climb|c|925|R|nature|US|329|the Bright Angel Trail to Havasupai Gardens|You climbed the height change of the Bright Angel Trail.|The round trip to Havasupai Gardens changes about {m:925} in height.|
+llanberis_path|c|975|R|nature|GB|331|the Llanberis Path|You climbed the ascent of the Llanberis Path.|About {m:975} of climbing up Snowdon.|
+croagh_patrick_climb|c|750|R|history|IE|45|Croagh Patrick|h|The pilgrim trail climbs about {m:750}.|
+preikestolen|c|=|R|nature|NO|cmp:preikestolen_height|Preikestolen|h|The cliff stands {m:604} above the fjord.|
+floyen|c|=|R|nature|NO|cmp:floyen_climb|Fløyen|h|Bergen's mountain, a short ride up by funicular.|
+turning_torso|c|=|R|places|SE|cmp:turning_torso_height|Turning Torso|h|Malmö's tower twists a quarter turn on the way up.|
+himmelbjerget|c|=|R|nature|DK|cmp:himmelbjerget_height|Himmelbjerget|h|Denmark's Sky Mountain.|
+rundetaarn|c|34.8|R|history|DK|add:rundetaarn|the Round Tower in Copenhagen|h|A spiral ramp leads to the top.|
+halti|c|1324|R|nature|FI|add:halti|Halti|h|The highest point in Finland.|
+helsinki_tower|c|=|R|places|FI|cmp:helsinki_stadium_tower|the Helsinki Olympic Stadium tower|h|{m:72.71} tall.|
+vaalserberg|c|=|R|nature|NL|cmp:vaalserberg_height|the Vaalserberg|h|The highest point in the mainland Netherlands.|
+santa_justa|c|=|R|places|PT|cmp:santa_justa_height|the Santa Justa Lift|h|Lisbon's iron lift.|
+table_mountain|c|1086|R|nature|ZA|add:table_mountain|Table Mountain|h|About {m:1086} at its highest point, Maclear's Beacon.|
+hyperion|c|=|R|nature|US|cmp:hyperion_tree|the tallest known tree|You climbed the height of the tallest known tree.|A coast redwood in California, {m:116.22} tall.|
+lions_mound|c|40|R|history|BE|add:lions_mound|the Lion's Mound at Waterloo|h|A 226-step climb on the old battlefield.|

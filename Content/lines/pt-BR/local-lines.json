@@ -1,0 +1,46 @@
+{
+ "sapucai_parade_length": {
+  "exact": {
+   "you": "Você percorreu uma Sapucaí inteira. Faltou só a fantasia."
+  },
+  "almost": {
+   "you": "Você quase percorreu uma Sapucaí inteira."
+  },
+  "multiple": {
+   "you": "Você percorreu {n} Sapucaís inteiras. Nota dez em evolução."
+  }
+ },
+ "elevador_lacerda_height": {
+  "exact": {
+   "you": "Você subiu a altura do Elevador Lacerda. E sem fila."
+  },
+  "almost": {
+   "you": "Você quase subiu a altura do Elevador Lacerda."
+  },
+  "multiple": {
+   "you": "Você subiu {n} vezes a altura do Elevador Lacerda. O elevador ficou sem graça."
+  }
+ },
+ "avenida_paulista_length": {
+  "exact": {
+   "you": "Você fez uma Paulista inteira, de ponta a ponta. E sem procurar vaga."
+  },
+  "almost": {
+   "you": "Você quase fez uma Paulista inteira, de ponta a ponta."
+  },
+  "multiple": {
+   "you": "Você fez {n} Paulistas inteiras. Já dá para dar informação na rua."
+  }
+ },
+ "sao_silvestre_race": {
+  "exact": {
+   "you": "Você fez uma São Silvestre inteira. Com ou sem a subida da Brigadeiro, tá valendo."
+  },
+  "almost": {
+   "you": "Você quase fez uma São Silvestre inteira."
+  },
+  "multiple": {
+   "you": "Você fez {n} São Silvestres. E o ano só tem uma."
+  }
+ }
+}

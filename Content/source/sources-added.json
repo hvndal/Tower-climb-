@@ -1,0 +1,18 @@
+{
+  "atomium": ["https://www.brussels.be/atomium", "https://en.wikipedia.org/wiki/Atomium"],
+  "bruges_belfry": ["https://en.wikipedia.org/wiki/Belfry_of_Bruges", "https://www.lonelyplanet.com/points-of-interest/belfort/428091"],
+  "cn_tower": ["https://cntower.ca/tickets", "https://en.wikipedia.org/wiki/CN_Tower"],
+  "eiffel": ["https://www.toureiffel.paris/en/news/history-and-culture/300-330-meters-story-towers-height", "https://www.euronews.com/2022/03/16/us-france-eiffel-antenna"],
+  "gotthard": ["https://www.eda.admin.ch/content/dam/PRS-Web/en/dokumente/gottardo2016-fact-figures_EN.pdf", "https://en.wikipedia.org/wiki/Gotthard_Base_Tunnel"],
+  "grossglockner": ["https://grossglockner.at/en/nature-experience-grossglockner/history-grossglockner", "https://en.wikipedia.org/wiki/Grossglockner"],
+  "halti": ["https://www.nationalparks.fi/kasivarsi/sights", "https://en.wikipedia.org/wiki/Halti"],
+  "lions_mound": ["https://visitwallonia.com/content/lions-mound-part-waterloo-battlefield", "https://en.wikipedia.org/wiki/Lion%27s_Mound"],
+  "rundetaarn": ["https://www.atlasobscura.com/places/rundetarn", "https://en.wikipedia.org/wiki/Rundetaarn"],
+  "stephansdom": ["https://www.wien.info/en/see-do/sights-from-a-to-z/st-stephans-cathedral-359690", "https://www.lonelyplanet.com/austria/vienna/attractions/cathedral-south-tower/a/poi-sig/1145014/358656"],
+  "table_mountain": ["https://en.wikipedia.org/wiki/Maclear%27s_Beacon", "https://www.capetownetc.com/cape-town/sir-thomas-maclears-beacon-a-history/"],
+  "two_oceans": ["https://www.twooceansmarathon.org.za/events/ultra-marathon/", "https://www.wikipedia.com/wiki/Two_Oceans_Marathon"],
+  "vasaloppet": ["https://www.vasaloppet.se/en/races/ski-races/vasaloppet", "https://en.wikipedia.org/wiki/Vasaloppet"],
+  "vasco_da_gama": ["https://en.wikipedia.org/wiki/Vasco_da_Gama_Bridge", "https://www.vinci-construction-projets.com/en/realisations/vasco-da-gama-bridge/"],
+  "victoria_peak": ["https://en.wikipedia.org/wiki/Victoria_Peak", "https://www.trip.com/hot/articles/victoria-peak.html"],
+  "yushan": ["https://en.wikipedia.org/wiki/Yushan_(mountain)", "https://www.summitpost.org/yushan/150453"]
+}

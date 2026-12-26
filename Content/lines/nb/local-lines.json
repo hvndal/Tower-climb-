@@ -1,0 +1,46 @@
+{
+ "norwegian_mil": {
+  "exact": {
+   "you": "Du har lagt en hel mil bak deg."
+  },
+  "almost": {
+   "you": "Du har lagt nesten en hel mil bak deg."
+  },
+  "multiple": {
+   "you": "Du har lagt {n} mil bak deg."
+  }
+ },
+ "vikersund_hill_record": {
+  "exact": {
+   "you": "Du kom like langt som bakkerekorden i Vikersund. Med bedre bakkekontakt."
+  },
+  "almost": {
+   "you": "Du kom nesten like langt som bakkerekorden i Vikersund."
+  },
+  "multiple": {
+   "you": "Du har tilbakelagt bakkerekorden i Vikersund {n} ganger."
+  }
+ },
+ "floyen_climb": {
+  "exact": {
+   "you": "Du har tatt alle høydemeterne fra havnivå til Fløyen. Banen gikk visst uten deg."
+  },
+  "almost": {
+   "you": "Du har tatt nesten alle høydemeterne fra havnivå til Fløyen."
+  },
+  "multiple": {
+   "you": "Du har tatt høydemeterne fra havnivå til Fløyen {n} ganger."
+  }
+ },
+ "atlantic_ocean_road": {
+  "exact": {
+   "you": "Du har syklet like langt som hele Atlanterhavsveien, med åtte bruer og det hele."
+  },
+  "almost": {
+   "you": "Du har syklet nesten like langt som hele Atlanterhavsveien."
+  },
+  "multiple": {
+   "you": "Du har syklet like langt som Atlanterhavsveien {n} ganger."
+  }
+ }
+}

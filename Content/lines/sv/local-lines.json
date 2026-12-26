@@ -1,0 +1,46 @@
+{
+ "vansbrosimningen": {
+  "exact": {
+   "you": "Du har simmat en hel Vansbrosimning."
+  },
+  "almost": {
+   "you": "Du har nästan simmat en hel Vansbrosimning."
+  },
+  "multiple": {
+   "you": "Du har simmat {n} hela Vansbrosimningar."
+  }
+ },
+ "avesta_dala_horse": {
+  "exact": {
+   "you": "Du har klättrat lika högt som dalahästen i Avesta. Den stora, alltså."
+  },
+  "almost": {
+   "you": "Du har klättrat nästan lika högt som den stora dalahästen i Avesta."
+  },
+  "multiple": {
+   "you": "Du har klättrat lika högt som {n} stora Avestahästar staplade på varandra."
+  }
+ },
+ "turning_torso_height": {
+  "exact": {
+   "you": "Du har klättrat lika högt som Turning Torso. Utan att snurra till det."
+  },
+  "almost": {
+   "you": "Du har klättrat nästan lika högt som Turning Torso."
+  },
+  "multiple": {
+   "you": "Du har klättrat lika högt som Turning Torso {n} gånger om."
+  }
+ },
+ "vasaloppet_first_soup": {
+  "exact": {
+   "you": "Du har kommit lika långt som till första blåbärssoppan i Vasaloppet."
+  },
+  "almost": {
+   "you": "Du har kommit nästan lika långt som till första blåbärssoppan i Vasaloppet."
+  },
+  "multiple": {
+   "you": "Du har kommit lika långt som till första blåbärssoppan i Vasaloppet, {n} gånger om."
+  }
+ }
+}

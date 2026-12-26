@@ -1,0 +1,147 @@
+#if os(iOS) || os(watchOS)
+import SwiftUI
+
+/// Heavy wide white headline with one lime part.
+public struct LimeHeadline: View {
+    private let text: String
+    private let highlight: String?
+    private let spec: TypeSpec
+
+    /// - Parameters:
+    ///   - text: The whole localized sentence.
+    ///   - highlight: The localized part of `text` to draw in lime.
+    public init(_ text: String, highlight: String? = nil, spec: TypeSpec = .cardHeadline) {
+        self.text = text
+        self.highlight = highlight
+        self.spec = spec
+    }
+
+    public var body: some View {
+        Text(attributed)
+            .factumType(spec, for: text)
+            .foregroundStyle(Color.factumTextPrimary)
+            .multilineTextAlignment(.leading)
+            .minimumScaleFactor(0.6)
+            .accessibilityAddTraits(.isHeader)
+    }
+
+    private var attributed: AttributedString {
+        var result = AttributedString(text)
+        if let range = HeadlineHighlight.range(in: text, highlight: highlight),
+           let lime = Range(range, in: result) {
+            result[lime].foregroundColor = Color.factumLime
+        }
+        return result
+    }
+}
+
+/// The short line under a headline, in SF Pro.
+public struct DetailText: View {
+    private let text: String
+    @ScaledMetric(relativeTo: .body) private var size: CGFloat
+    @FactumEffects private var effects
+
+    public init(_ text: String, size: CGFloat = 18) {
+        self.text = text
+        _size = ScaledMetric(wrappedValue: size, relativeTo: .body)
+    }
+
+    public var body: some View {
+        Text(text)
+            .font(.system(size: size, weight: .semibold))
+            .lineSpacing(size * 0.1)
+            .foregroundStyle(effects.increaseContrast ? Color.factumTextPrimary : Color.factumTextDetail)
+            .multilineTextAlignment(.leading)
+    }
+}
+
+/// The giant number. Shrinks to fit its width; never wraps.
+public struct HeroNumber: View {
+    private let value: String
+    private let unit: String?
+    private let spec: TypeSpec
+
+    /// `value` and `unit` come from the system formatters.
+    public init(_ value: String, unit: String? = nil, spec: TypeSpec = .hero) {
+        self.value = value
+        self.unit = unit
+        self.spec = spec
+    }
+
+    public var body: some View {
+        HStack(alignment: .firstTextBaseline, spacing: 12) {
+            Text(value)
+                .monospacedDigit()
+                .factumType(spec, for: value, scales: false)
+                .lineLimit(1)
+                .minimumScaleFactor(0.2)
+            if let unit {
+                Text(unit)
+                    .factumType(.heroUnit.sized(spec.size * 0.34), for: unit, scales: false)
+                    .lineLimit(1)
+                    .minimumScaleFactor(0.5)
+                    .layoutPriority(1)
+            }
+        }
+        .foregroundStyle(Color.factumTextPrimary)
+        .accessibilityElement(children: .combine)
+    }
+}
+
+/// A hero number that counts up in under 0.8 s. Shows the final value at once with Reduce Motion.
+public struct CountingNumber: View {
+    private let value: Double
+    private let unit: String?
+    private let spec: TypeSpec
+    private let format: @Sendable (Double) -> String
+    @State private var shown: Double = 0
+    @FactumEffects private var effects
+
+    public init(
+        value: Double,
+        unit: String? = nil,
+        spec: TypeSpec = .hero,
+        format: @escaping @Sendable (Double) -> String
+    ) {
+        self.value = value
+        self.unit = unit
+        self.spec = spec
+        self.format = format
+    }
+
+    public var body: some View {
+        CountingBody(value: effects.countsUp ? shown : value, unit: unit, spec: spec, format: format)
+            .accessibilityElement(children: .ignore)
+            .accessibilityLabel(Text(verbatim: [format(value), unit].compactMap(\.self).joined(separator: " ")))
+            .onChange(of: value, initial: true) { _, new in
+                withAnimation(.easeOut(duration: Motion.countUpDuration)) { shown = new }
+            }
+    }
+}
+
+private struct CountingBody: View, Animatable {
+    var value: Double
+    let unit: String?
+    let spec: TypeSpec
+    let format: @Sendable (Double) -> String
+
+    nonisolated var animatableData: Double {
+        get { value }
+        set { value = newValue }
+    }
+
+    var body: some View {
+        HeroNumber(format(value), unit: unit, spec: spec)
+    }
+}
+
+#Preview("Headline") {
+    VStack(alignment: .leading, spacing: 16) {
+        HeroNumber("5.2", unit: "km", spec: .heroDaily)
+        LimeHeadline("You almost circled the Colosseum ten times.", highlight: "ten times.")
+        DetailText("5.2 km on foot today")
+    }
+    .padding(Metrics.textMargin)
+    .background(Color.factumInk)
+}
+#endif

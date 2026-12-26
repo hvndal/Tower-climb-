@@ -1,0 +1,46 @@
+{
+ "poronkusema": {
+  "exact": {
+   "you": "Taitoit kokonaisen poronkuseman."
+  },
+  "almost": {
+   "you": "Taitoit melkein kokonaisen poronkuseman."
+  },
+  "multiple": {
+   "you": "Taitoit {n} poronkusemaa."
+  }
+ },
+ "wife_carrying_track": {
+  "exact": {
+   "you": "Taitoit eukonkannon MM-radan mitan. Eukko ei ollut pakollinen."
+  },
+  "almost": {
+   "you": "Taitoit melkein eukonkannon MM-radan mitan."
+  },
+  "multiple": {
+   "you": "Taitoit eukonkannon MM-radan mitan {n} kertaa."
+  }
+ },
+ "helsinki_stadium_tower": {
+  "exact": {
+   "you": "Kipusit Stadionin tornin verran."
+  },
+  "almost": {
+   "you": "Kipusit melkein Stadionin tornin verran."
+  },
+  "multiple": {
+   "you": "Kipusit Stadionin tornin verran {n} kertaa."
+  }
+ },
+ "phone_throw_record": {
+  "exact": {
+   "you": "Pääsit kännykänheiton maailmanennätyksen verran eteenpäin."
+  },
+  "almost": {
+   "you": "Pääsit melkein kännykänheiton maailmanennätyksen verran eteenpäin."
+  },
+  "multiple": {
+   "you": "Pääsit eteenpäin {n} kännykänheiton maailmanennätyksen verran."
+  }
+ }
+}

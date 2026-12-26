@@ -1,0 +1,2330 @@
+{
+ "feat.golden_gate_length.name": {
+  "en": "the Golden Gate Bridge",
+  "comment": "Name of a feat, used inside sentences such as 'Next: %@' and 'You just ran %@.'. Add an article only if your sentences need it. Keep it short."
+ },
+ "feat.golden_gate_length.headline": {
+  "en": "You covered the length of the Golden Gate Bridge.",
+  "comment": "Headline for the feat 'the Golden Gate Bridge'. One short whole sentence."
+ },
+ "feat.golden_gate_length.story": {
+  "en": "It runs 1.7 miles end to end, and its towers stand 745 feet above the water.",
+  "comment": "One or two sentences under the headline for 'the Golden Gate Bridge'. Use only these facts."
+ },
+ "feat.champs_elysees_length.name": {
+  "en": "the Champs-Élysées",
+  "comment": "Name of a feat, used inside sentences such as 'Next: %@' and 'You just ran %@.'. Add an article only if your sentences need it. Keep it short."
+ },
+ "feat.champs_elysees_length.headline": {
+  "en": "You covered the length of the Champs-Élysées.",
+  "comment": "Headline for the feat 'the Champs-Élysées'. One short whole sentence."
+ },
+ "feat.champs_elysees_length.story": {
+  "en": "The Paris avenue is 6,270 feet long and 230 feet wide.",
+  "comment": "One or two sentences under the headline for 'the Champs-Élysées'. Use only these facts."
+ },
+ "feat.york_city_walls.name": {
+  "en": "York's city walls",
+  "comment": "Name of a feat, used inside sentences such as 'Next: %@' and 'You just ran %@.'. Add an article only if your sentences need it. Keep it short."
+ },
+ "feat.york_city_walls.headline": {
+  "en": "You covered the length of York's city walls.",
+  "comment": "Headline for the feat 'York's city walls'. One short whole sentence."
+ },
+ "feat.york_city_walls.story": {
+  "en": "The trail along the walls runs 2.1 miles, past five gateways and 45 towers.",
+  "comment": "One or two sentences under the headline for 'York's city walls'. Use only these facts."
+ },
+ "feat.corinth_canal.name": {
+  "en": "the Corinth Canal",
+  "comment": "Name of a feat, used inside sentences such as 'Next: %@' and 'You just ran %@.'. Add an article only if your sentences need it. Keep it short."
+ },
+ "feat.corinth_canal.headline": {
+  "en": "You covered the length of the Corinth Canal.",
+  "comment": "Headline for the feat 'the Corinth Canal'. One short whole sentence."
+ },
+ "feat.corinth_canal.story": {
+  "en": "The operator puts the canal at 20,810 feet long. At its deepest, the cutting is 259 feet.",
+  "comment": "One or two sentences under the headline for 'the Corinth Canal'. Use only these facts."
+ },
+ "feat.thessaloniki_waterfront.name": {
+  "en": "the Thessaloniki waterfront",
+  "comment": "Name of a feat, used inside sentences such as 'Next: %@' and 'You just ran %@.'. Add an article only if your sentences need it. Keep it short."
+ },
+ "feat.thessaloniki_waterfront.headline": {
+  "en": "You covered the length of the Thessaloniki waterfront.",
+  "comment": "Headline for the feat 'the Thessaloniki waterfront'. One short whole sentence."
+ },
+ "feat.thessaloniki_waterfront.story": {
+  "en": "The New Waterfront runs 2.2 miles from the White Tower to the Concert Hall.",
+  "comment": "One or two sentences under the headline for 'the Thessaloniki waterfront'. Use only these facts."
+ },
+ "feat.acrocorinth_walls.name": {
+  "en": "the walls of Acrocorinth",
+  "comment": "Name of a feat, used inside sentences such as 'Next: %@' and 'You just ran %@.'. Add an article only if your sentences need it. Keep it short."
+ },
+ "feat.acrocorinth_walls.headline": {
+  "en": "You covered the walls of Acrocorinth.",
+  "comment": "Headline for the feat 'the walls of Acrocorinth'. One short whole sentence."
+ },
+ "feat.acrocorinth_walls.story": {
+  "en": "About 9,840 feet of wall runs round the castle rock above ancient Corinth.",
+  "comment": "One or two sentences under the headline for 'the walls of Acrocorinth'. Use only these facts."
+ },
+ "feat.samaria_gorge.name": {
+  "en": "the Samaria Gorge",
+  "comment": "Name of a feat, used inside sentences such as 'Next: %@' and 'You just ran %@.'. Add an article only if your sentences need it. Keep it short."
+ },
+ "feat.samaria_gorge.headline": {
+  "en": "You covered the length of the Samaria Gorge.",
+  "comment": "Headline for the feat 'the Samaria Gorge'. One short whole sentence."
+ },
+ "feat.samaria_gorge.story": {
+  "en": "The walk through the gorge in Crete is about 9.9 miles to the sea.",
+  "comment": "One or two sentences under the headline for 'the Samaria Gorge'. Use only these facts."
+ },
+ "feat.la_rambla_length.name": {
+  "en": "La Rambla",
+  "comment": "Name of a feat, used inside sentences such as 'Next: %@' and 'You just ran %@.'. Add an article only if your sentences need it. Keep it short."
+ },
+ "feat.la_rambla_length.headline": {
+  "en": "You covered the length of La Rambla.",
+  "comment": "Headline for the feat 'La Rambla'. One short whole sentence."
+ },
+ "feat.la_rambla_length.story": {
+  "en": "Barcelona's promenade runs about 0.7 miles from Plaça de Catalunya to the Columbus Monument.",
+  "comment": "One or two sentences under the headline for 'La Rambla'. Use only these facts."
+ },
+ "feat.royal_mile_length.name": {
+  "en": "the Royal Mile",
+  "comment": "Name of a feat, used inside sentences such as 'Next: %@' and 'You just ran %@.'. Add an article only if your sentences need it. Keep it short."
+ },
+ "feat.royal_mile_length.headline": {
+  "en": "You covered the length of the Royal Mile.",
+  "comment": "Headline for the feat 'the Royal Mile'. One short whole sentence."
+ },
+ "feat.royal_mile_length.story": {
+  "en": "Edinburgh's Royal Mile is about a mile. Some guides use the longer Scots mile.",
+  "comment": "One or two sentences under the headline for 'the Royal Mile'. Use only these facts."
+ },
+ "feat.dubrovnik_walls.name": {
+  "en": "the walls of Dubrovnik",
+  "comment": "Name of a feat, used inside sentences such as 'Next: %@' and 'You just ran %@.'. Add an article only if your sentences need it. Keep it short."
+ },
+ "feat.dubrovnik_walls.headline": {
+  "en": "You covered the walls of Dubrovnik.",
+  "comment": "Headline for the feat 'the walls of Dubrovnik'. One short whole sentence."
+ },
+ "feat.dubrovnik_walls.story": {
+  "en": "About 6,360 feet of wall runs around the old city.",
+  "comment": "One or two sentences under the headline for 'the walls of Dubrovnik'. Use only these facts."
+ },
+ "feat.xian_city_wall.name": {
+  "en": "the Xi'an city wall",
+  "comment": "Name of a feat, used inside sentences such as 'Next: %@' and 'You just ran %@.'. Add an article only if your sentences need it. Keep it short."
+ },
+ "feat.xian_city_wall.headline": {
+  "en": "You covered a lap of the Xi'an city wall.",
+  "comment": "Headline for the feat 'the Xi'an city wall'. One short whole sentence."
+ },
+ "feat.xian_city_wall.story": {
+  "en": "The wall is about 8.5 miles around.",
+  "comment": "One or two sentences under the headline for 'the Xi'an city wall'. Use only these facts."
+ },
+ "feat.sydney_harbour_bridge_length.name": {
+  "en": "the Sydney Harbour Bridge",
+  "comment": "Name of a feat, used inside sentences such as 'Next: %@' and 'You just ran %@.'. Add an article only if your sentences need it. Keep it short."
+ },
+ "feat.sydney_harbour_bridge_length.headline": {
+  "en": "You covered the length of the Sydney Harbour Bridge.",
+  "comment": "Headline for the feat 'the Sydney Harbour Bridge'. One short whole sentence."
+ },
+ "feat.sydney_harbour_bridge_length.story": {
+  "en": "It is about 3,770 feet from end to end.",
+  "comment": "One or two sentences under the headline for 'the Sydney Harbour Bridge'. Use only these facts."
+ },
+ "feat.selaron_steps_length.name": {
+  "en": "the Selarón Steps",
+  "comment": "Name of a feat, used inside sentences such as 'Next: %@' and 'You just ran %@.'. Add an article only if your sentences need it. Keep it short."
+ },
+ "feat.selaron_steps_length.headline": {
+  "en": "You covered the length of the Selarón Steps.",
+  "comment": "Headline for the feat 'the Selarón Steps'. One short whole sentence."
+ },
+ "feat.selaron_steps_length.story": {
+  "en": "Rio's Escadaria Selarón has 215 steps over about 410 feet.",
+  "comment": "One or two sentences under the headline for 'the Selarón Steps'. Use only these facts."
+ },
+ "feat.sphinx_length.name": {
+  "en": "the Great Sphinx",
+  "comment": "Name of a feat, used inside sentences such as 'Next: %@' and 'You just ran %@.'. Add an article only if your sentences need it. Keep it short."
+ },
+ "feat.sphinx_length.headline": {
+  "en": "You covered the length of the Great Sphinx.",
+  "comment": "Headline for the feat 'the Great Sphinx'. One short whole sentence."
+ },
+ "feat.sphinx_length.story": {
+  "en": "The Sphinx at Giza is 66 feet high and 240 feet long.",
+  "comment": "One or two sentences under the headline for 'the Great Sphinx'. Use only these facts."
+ },
+ "feat.great_zimbabwe_wall.name": {
+  "en": "the Great Enclosure at Great Zimbabwe",
+  "comment": "Name of a feat, used inside sentences such as 'Next: %@' and 'You just ran %@.'. Add an article only if your sentences need it. Keep it short."
+ },
+ "feat.great_zimbabwe_wall.headline": {
+  "en": "You walked the length of the wall round the Great Enclosure.",
+  "comment": "Headline for the feat 'the Great Enclosure at Great Zimbabwe'. One short whole sentence."
+ },
+ "feat.great_zimbabwe_wall.story": {
+  "en": "Its outer wall is about 820 feet around and up to 36 feet high.",
+  "comment": "One or two sentences under the headline for 'the Great Enclosure at Great Zimbabwe'. Use only these facts."
+ },
+ "feat.roe_river.name": {
+  "en": "the Roe River",
+  "comment": "Name of a feat, used inside sentences such as 'Next: %@' and 'You just ran %@.'. Add an article only if your sentences need it. Keep it short."
+ },
+ "feat.roe_river.headline": {
+  "en": "You covered the length of the Roe River.",
+  "comment": "Headline for the feat 'the Roe River'. One short whole sentence."
+ },
+ "feat.roe_river.story": {
+  "en": "Montana's Roe River is 200 feet long. It was once listed as the shortest river in the world.",
+  "comment": "One or two sentences under the headline for 'the Roe River'. Use only these facts."
+ },
+ "feat.jp_yamanote_loop.name": {
+  "en": "Tokyo's Yamanote Line",
+  "comment": "Name of a feat, used inside sentences such as 'Next: %@' and 'You just ran %@.'. Add an article only if your sentences need it. Keep it short."
+ },
+ "feat.jp_yamanote_loop.headline": {
+  "en": "You covered a lap of Tokyo's Yamanote Line.",
+  "comment": "Headline for the feat 'Tokyo's Yamanote Line'. One short whole sentence."
+ },
+ "feat.jp_yamanote_loop.story": {
+  "en": "The loop line circles central Tokyo.",
+  "comment": "One or two sentences under the headline for 'Tokyo's Yamanote Line'. Use only these facts."
+ },
+ "feat.jp_tenjinbashisuji.name": {
+  "en": "the Tenjinbashisuji arcade",
+  "comment": "Name of a feat, used inside sentences such as 'Next: %@' and 'You just ran %@.'. Add an article only if your sentences need it. Keep it short."
+ },
+ "feat.jp_tenjinbashisuji.headline": {
+  "en": "You covered the length of the Tenjinbashisuji arcade.",
+  "comment": "Headline for the feat 'the Tenjinbashisuji arcade'. One short whole sentence."
+ },
+ "feat.jp_tenjinbashisuji.story": {
+  "en": "Certified as Japan's longest shopping arcade.",
+  "comment": "One or two sentences under the headline for 'the Tenjinbashisuji arcade'. Use only these facts."
+ },
+ "feat.seoul_line_2_loop.name": {
+  "en": "Seoul's Line 2 loop",
+  "comment": "Name of a feat, used inside sentences such as 'Next: %@' and 'You just ran %@.'. Add an article only if your sentences need it. Keep it short."
+ },
+ "feat.seoul_line_2_loop.headline": {
+  "en": "You covered a lap of Seoul's Line 2 loop.",
+  "comment": "Headline for the feat 'Seoul's Line 2 loop'. One short whole sentence."
+ },
+ "feat.seoul_line_2_loop.story": {
+  "en": "The loop line ends exactly where it starts.",
+  "comment": "One or two sentences under the headline for 'Seoul's Line 2 loop'. Use only these facts."
+ },
+ "feat.han_river_swim.name": {
+  "en": "the Han River swim",
+  "comment": "Name of a feat, used inside sentences such as 'Next: %@' and 'You just ran %@.'. Add an article only if your sentences need it. Keep it short."
+ },
+ "feat.han_river_swim.headline": {
+  "en": "You swam the Han River swim course.",
+  "comment": "Headline for the feat 'the Han River swim'. One short whole sentence."
+ },
+ "feat.han_river_swim.story": {
+  "en": "Seoul's supervised summer festival swim is 0.6 miles long.",
+  "comment": "One or two sentences under the headline for 'the Han River swim'. Use only these facts."
+ },
+ "feat.seoul_city_wall.name": {
+  "en": "Seoul's city wall",
+  "comment": "Name of a feat, used inside sentences such as 'Next: %@' and 'You just ran %@.'. Add an article only if your sentences need it. Keep it short."
+ },
+ "feat.seoul_city_wall.headline": {
+  "en": "You covered a lap of Seoul's city wall.",
+  "comment": "Headline for the feat 'Seoul's city wall'. One short whole sentence."
+ },
+ "feat.seoul_city_wall.story": {
+  "en": "The Hanyangdoseong wall was built in 1396, a circuit over four mountains.",
+  "comment": "One or two sentences under the headline for 'Seoul's city wall'. Use only these facts."
+ },
+ "feat.seoul_naksan_section.name": {
+  "en": "the Naksan section of Seoul's city wall",
+  "comment": "Name of a feat, used inside sentences such as 'Next: %@' and 'You just ran %@.'. Add an article only if your sentences need it. Keep it short."
+ },
+ "feat.seoul_naksan_section.headline": {
+  "en": "You covered the Naksan section of Seoul's city wall.",
+  "comment": "Headline for the feat 'the Naksan section of Seoul's city wall'. One short whole sentence."
+ },
+ "feat.seoul_naksan_section.story": {
+  "en": "The Naksan stretch of the old wall is 1.3 miles, about an hour on foot.",
+  "comment": "One or two sentences under the headline for 'the Naksan section of Seoul's city wall'. Use only these facts."
+ },
+ "feat.brooklyn_bridge_length.name": {
+  "en": "the Brooklyn Bridge",
+  "comment": "Name of a feat, used inside sentences such as 'Next: %@' and 'You just ran %@.'. Add an article only if your sentences need it. Keep it short."
+ },
+ "feat.brooklyn_bridge_length.headline": {
+  "en": "You covered the length of the Brooklyn Bridge.",
+  "comment": "Headline for the feat 'the Brooklyn Bridge'. One short whole sentence."
+ },
+ "feat.brooklyn_bridge_length.story": {
+  "en": "The bridge crosses the East River in New York.",
+  "comment": "One or two sentences under the headline for 'the Brooklyn Bridge'. Use only these facts."
+ },
+ "feat.central_park_loop.name": {
+  "en": "the Central Park loop",
+  "comment": "Name of a feat, used inside sentences such as 'Next: %@' and 'You just ran %@.'. Add an article only if your sentences need it. Keep it short."
+ },
+ "feat.central_park_loop.headline": {
+  "en": "You covered the Central Park loop.",
+  "comment": "Headline for the feat 'the Central Park loop'. One short whole sentence."
+ },
+ "feat.central_park_loop.story": {
+  "en": "The longest loop on the park drives.",
+  "comment": "One or two sentences under the headline for 'the Central Park loop'. Use only these facts."
+ },
+ "feat.tower_bridge_length.name": {
+  "en": "Tower Bridge",
+  "comment": "Name of a feat, used inside sentences such as 'Next: %@' and 'You just ran %@.'. Add an article only if your sentences need it. Keep it short."
+ },
+ "feat.tower_bridge_length.headline": {
+  "en": "You covered the length of Tower Bridge.",
+  "comment": "Headline for the feat 'Tower Bridge'. One short whole sentence."
+ },
+ "feat.tower_bridge_length.story": {
+  "en": "The London bridge, without its approach roads.",
+  "comment": "One or two sentences under the headline for 'Tower Bridge'. Use only these facts."
+ },
+ "feat.unter_den_linden.name": {
+  "en": "Unter den Linden",
+  "comment": "Name of a feat, used inside sentences such as 'Next: %@' and 'You just ran %@.'. Add an article only if your sentences need it. Keep it short."
+ },
+ "feat.unter_den_linden.headline": {
+  "en": "You covered the length of Unter den Linden.",
+  "comment": "Headline for the feat 'Unter den Linden'. One short whole sentence."
+ },
+ "feat.unter_den_linden.story": {
+  "en": "Berlin's boulevard, without the longer axis that carries on west.",
+  "comment": "One or two sentences under the headline for 'Unter den Linden'. Use only these facts."
+ },
+ "feat.charles_bridge.name": {
+  "en": "the Charles Bridge",
+  "comment": "Name of a feat, used inside sentences such as 'Next: %@' and 'You just ran %@.'. Add an article only if your sentences need it. Keep it short."
+ },
+ "feat.charles_bridge.headline": {
+  "en": "You covered the length of the Charles Bridge.",
+  "comment": "Headline for the feat 'the Charles Bridge'. One short whole sentence."
+ },
+ "feat.charles_bridge.story": {
+  "en": "Prague's old stone bridge over the Vltava.",
+  "comment": "One or two sentences under the headline for 'the Charles Bridge'. Use only these facts."
+ },
+ "feat.oresund_bridge.name": {
+  "en": "the Øresund Bridge",
+  "comment": "Name of a feat, used inside sentences such as 'Next: %@' and 'You just ran %@.'. Add an article only if your sentences need it. Keep it short."
+ },
+ "feat.oresund_bridge.headline": {
+  "en": "You covered the length of the Øresund Bridge.",
+  "comment": "Headline for the feat 'the Øresund Bridge'. One short whole sentence."
+ },
+ "feat.oresund_bridge.story": {
+  "en": "A road and rail bridge from Sweden to the island of Peberholm.",
+  "comment": "One or two sentences under the headline for 'the Øresund Bridge'. Use only these facts."
+ },
+ "feat.stroget_length.name": {
+  "en": "Strøget",
+  "comment": "Name of a feat, used inside sentences such as 'Next: %@' and 'You just ran %@.'. Add an article only if your sentences need it. Keep it short."
+ },
+ "feat.stroget_length.headline": {
+  "en": "You covered the length of Strøget.",
+  "comment": "Headline for the feat 'Strøget'. One short whole sentence."
+ },
+ "feat.stroget_length.story": {
+  "en": "Copenhagen's long pedestrian shopping street.",
+  "comment": "One or two sentences under the headline for 'Strøget'. Use only these facts."
+ },
+ "feat.afsluitdijk.name": {
+  "en": "the Afsluitdijk",
+  "comment": "Name of a feat, used inside sentences such as 'Next: %@' and 'You just ran %@.'. Add an article only if your sentences need it. Keep it short."
+ },
+ "feat.afsluitdijk.headline": {
+  "en": "You covered the length of the Afsluitdijk.",
+  "comment": "Headline for the feat 'the Afsluitdijk'. One short whole sentence."
+ },
+ "feat.afsluitdijk.story": {
+  "en": "The long dam and causeway in the north of the Netherlands.",
+  "comment": "One or two sentences under the headline for 'the Afsluitdijk'. Use only these facts."
+ },
+ "feat.erasmus_bridge.name": {
+  "en": "the Erasmus Bridge",
+  "comment": "Name of a feat, used inside sentences such as 'Next: %@' and 'You just ran %@.'. Add an article only if your sentences need it. Keep it short."
+ },
+ "feat.erasmus_bridge.headline": {
+  "en": "You covered the length of the Erasmus Bridge.",
+  "comment": "Headline for the feat 'the Erasmus Bridge'. One short whole sentence."
+ },
+ "feat.erasmus_bridge.story": {
+  "en": "Rotterdam's bridge, its main span 935 feet long.",
+  "comment": "One or two sentences under the headline for 'the Erasmus Bridge'. Use only these facts."
+ },
+ "feat.arouca_516.name": {
+  "en": "the 516 Arouca bridge",
+  "comment": "Name of a feat, used inside sentences such as 'Next: %@' and 'You just ran %@.'. Add an article only if your sentences need it. Keep it short."
+ },
+ "feat.arouca_516.headline": {
+  "en": "You covered the length of the 516 Arouca bridge.",
+  "comment": "Headline for the feat 'the 516 Arouca bridge'. One short whole sentence."
+ },
+ "feat.arouca_516.story": {
+  "en": "A suspension footbridge 574 feet above the river Paiva.",
+  "comment": "One or two sentences under the headline for 'the 516 Arouca bridge'. Use only these facts."
+ },
+ "feat.vasco_da_gama_bridge.name": {
+  "en": "the Vasco da Gama Bridge",
+  "comment": "Name of a feat, used inside sentences such as 'Next: %@' and 'You just ran %@.'. Add an article only if your sentences need it. Keep it short."
+ },
+ "feat.vasco_da_gama_bridge.headline": {
+  "en": "You covered the length of the Vasco da Gama Bridge.",
+  "comment": "Headline for the feat 'the Vasco da Gama Bridge'. One short whole sentence."
+ },
+ "feat.vasco_da_gama_bridge.story": {
+  "en": "Lisbon's long bridge across the Tagus.",
+  "comment": "One or two sentences under the headline for 'the Vasco da Gama Bridge'. Use only these facts."
+ },
+ "feat.dom_luis_bridge.name": {
+  "en": "the Dom Luís I Bridge",
+  "comment": "Name of a feat, used inside sentences such as 'Next: %@' and 'You just ran %@.'. Add an article only if your sentences need it. Keep it short."
+ },
+ "feat.dom_luis_bridge.headline": {
+  "en": "You covered the length of the Dom Luís I Bridge.",
+  "comment": "Headline for the feat 'the Dom Luís I Bridge'. One short whole sentence."
+ },
+ "feat.dom_luis_bridge.story": {
+  "en": "The upper deck of Porto's iron bridge.",
+  "comment": "One or two sentences under the headline for 'the Dom Luís I Bridge'. Use only these facts."
+ },
+ "feat.rideau_skateway.name": {
+  "en": "the Rideau Canal Skateway",
+  "comment": "Name of a feat, used inside sentences such as 'Next: %@' and 'You just ran %@.'. Add an article only if your sentences need it. Keep it short."
+ },
+ "feat.rideau_skateway.headline": {
+  "en": "You covered the length of the Rideau Canal Skateway.",
+  "comment": "Headline for the feat 'the Rideau Canal Skateway'. One short whole sentence."
+ },
+ "feat.rideau_skateway.story": {
+  "en": "Ottawa turns its canal into a skating route every winter.",
+  "comment": "One or two sentences under the headline for 'the Rideau Canal Skateway'. Use only these facts."
+ },
+ "feat.montreal_reso.name": {
+  "en": "Montreal's underground city",
+  "comment": "Name of a feat, used inside sentences such as 'Next: %@' and 'You just ran %@.'. Add an article only if your sentences need it. Keep it short."
+ },
+ "feat.montreal_reso.headline": {
+  "en": "You covered the length of Montreal's underground city.",
+  "comment": "Headline for the feat 'Montreal's underground city'. One short whole sentence."
+ },
+ "feat.montreal_reso.story": {
+  "en": "The network of indoor passages under downtown Montreal.",
+  "comment": "One or two sentences under the headline for 'Montreal's underground city'. Use only these facts."
+ },
+ "feat.busselton_jetty.name": {
+  "en": "Busselton Jetty",
+  "comment": "Name of a feat, used inside sentences such as 'Next: %@' and 'You just ran %@.'. Add an article only if your sentences need it. Keep it short."
+ },
+ "feat.busselton_jetty.headline": {
+  "en": "You covered the length of Busselton Jetty.",
+  "comment": "Headline for the feat 'Busselton Jetty'. One short whole sentence."
+ },
+ "feat.busselton_jetty.story": {
+  "en": "The bay was too shallow for ships, so the jetty kept growing.",
+  "comment": "One or two sentences under the headline for 'Busselton Jetty'. Use only these facts."
+ },
+ "feat.avenida_paulista.name": {
+  "en": "Avenida Paulista",
+  "comment": "Name of a feat, used inside sentences such as 'Next: %@' and 'You just ran %@.'. Add an article only if your sentences need it. Keep it short."
+ },
+ "feat.avenida_paulista.headline": {
+  "en": "You covered the length of Avenida Paulista.",
+  "comment": "Headline for the feat 'Avenida Paulista'. One short whole sentence."
+ },
+ "feat.avenida_paulista.story": {
+  "en": "São Paulo's best-known avenue, open since 1891.",
+  "comment": "One or two sentences under the headline for 'Avenida Paulista'. Use only these facts."
+ },
+ "feat.copacabana.name": {
+  "en": "Copacabana and Leme beach",
+  "comment": "Name of a feat, used inside sentences such as 'Next: %@' and 'You just ran %@.'. Add an article only if your sentences need it. Keep it short."
+ },
+ "feat.copacabana.headline": {
+  "en": "You covered Copacabana and Leme beach.",
+  "comment": "Headline for the feat 'Copacabana and Leme beach'. One short whole sentence."
+ },
+ "feat.copacabana.story": {
+  "en": "The long curve of sand, counting the Leme end.",
+  "comment": "One or two sentences under the headline for 'Copacabana and Leme beach'. Use only these facts."
+ },
+ "feat.reforma.name": {
+  "en": "Paseo de la Reforma",
+  "comment": "Name of a feat, used inside sentences such as 'Next: %@' and 'You just ran %@.'. Add an article only if your sentences need it. Keep it short."
+ },
+ "feat.reforma.headline": {
+  "en": "You covered the length of Paseo de la Reforma.",
+  "comment": "Headline for the feat 'Paseo de la Reforma'. One short whole sentence."
+ },
+ "feat.reforma.story": {
+  "en": "Mexico City's grand avenue.",
+  "comment": "One or two sentences under the headline for 'Paseo de la Reforma'. Use only these facts."
+ },
+ "feat.hong_kong_tram.name": {
+  "en": "the Hong Kong tram line",
+  "comment": "Name of a feat, used inside sentences such as 'Next: %@' and 'You just ran %@.'. Add an article only if your sentences need it. Keep it short."
+ },
+ "feat.hong_kong_tram.headline": {
+  "en": "You covered the length of the Hong Kong tram line.",
+  "comment": "Headline for the feat 'the Hong Kong tram line'. One short whole sentence."
+ },
+ "feat.hong_kong_tram.story": {
+  "en": "The line runs from Shau Kei Wan to Kennedy Town.",
+  "comment": "One or two sentences under the headline for 'the Hong Kong tram line'. Use only these facts."
+ },
+ "feat.maokong_gondola.name": {
+  "en": "the Maokong Gondola",
+  "comment": "Name of a feat, used inside sentences such as 'Next: %@' and 'You just ran %@.'. Add an article only if your sentences need it. Keep it short."
+ },
+ "feat.maokong_gondola.headline": {
+  "en": "You covered the length of the Maokong Gondola.",
+  "comment": "Headline for the feat 'the Maokong Gondola'. One short whole sentence."
+ },
+ "feat.maokong_gondola.story": {
+  "en": "The cable car from Taipei Zoo up to the tea houses.",
+  "comment": "One or two sentences under the headline for 'the Maokong Gondola'. Use only these facts."
+ },
+ "feat.gotthard_tunnel.name": {
+  "en": "the Gotthard Base Tunnel",
+  "comment": "Name of a feat, used inside sentences such as 'Next: %@' and 'You just ran %@.'. Add an article only if your sentences need it. Keep it short."
+ },
+ "feat.gotthard_tunnel.headline": {
+  "en": "You covered the length of the Gotthard Base Tunnel.",
+  "comment": "Headline for the feat 'the Gotthard Base Tunnel'. One short whole sentence."
+ },
+ "feat.gotthard_tunnel.story": {
+  "en": "The longest railway tunnel in the world, under the Swiss Alps.",
+  "comment": "One or two sentences under the headline for 'the Gotthard Base Tunnel'. Use only these facts."
+ },
+ "feat.white_sands_trackway.name": {
+  "en": "the White Sands trackway",
+  "comment": "Name of a feat, used inside sentences such as 'Next: %@' and 'You just ran %@.'. Add an article only if your sentences need it. Keep it short."
+ },
+ "feat.white_sands_trackway.headline": {
+  "en": "You covered about as far as the White Sands footprints.",
+  "comment": "Headline for the feat 'the White Sands trackway'. One short whole sentence."
+ },
+ "feat.white_sands_trackway.story": {
+  "en": "More than 400 human prints over about a mile, over 10,000 years old, out and back.",
+  "comment": "One or two sentences under the headline for 'the White Sands trackway'. Use only these facts."
+ },
+ "feat.darwin_sandwalk.name": {
+  "en": "Darwin's Sandwalk",
+  "comment": "Name of a feat, used inside sentences such as 'Next: %@' and 'You just ran %@.'. Add an article only if your sentences need it. Keep it short."
+ },
+ "feat.darwin_sandwalk.headline": {
+  "en": "You covered a lap of Darwin's Sandwalk.",
+  "comment": "Headline for the feat 'Darwin's Sandwalk'. One short whole sentence."
+ },
+ "feat.darwin_sandwalk.story": {
+  "en": "A quarter-mile gravel circuit at Down House, Darwin's thinking path.",
+  "comment": "One or two sentences under the headline for 'Darwin's Sandwalk'. Use only these facts."
+ },
+ "feat.olympia_stadion.name": {
+  "en": "the stadium track at Olympia",
+  "comment": "Name of a feat, used inside sentences such as 'Next: %@' and 'You just ran %@.'. Add an article only if your sentences need it. Keep it short."
+ },
+ "feat.olympia_stadion.headline": {
+  "en": "You covered the length of the stadium track at Olympia.",
+  "comment": "Headline for the feat 'the stadium track at Olympia'. One short whole sentence."
+ },
+ "feat.olympia_stadion.story": {
+  "en": "The ancient track measures 631 feet. Tradition says Herakles paced it out.",
+  "comment": "One or two sentences under the headline for 'the stadium track at Olympia'. Use only these facts."
+ },
+ "feat.via_dolorosa.name": {
+  "en": "the Via Dolorosa",
+  "comment": "Name of a feat, used inside sentences such as 'Next: %@' and 'You just ran %@.'. Add an article only if your sentences need it. Keep it short."
+ },
+ "feat.via_dolorosa.headline": {
+  "en": "You covered the length of the Via Dolorosa.",
+  "comment": "Headline for the feat 'the Via Dolorosa'. One short whole sentence."
+ },
+ "feat.via_dolorosa.story": {
+  "en": "About 1,969 feet through Jerusalem, a devotional route with 14 stations.",
+  "comment": "One or two sentences under the headline for 'the Via Dolorosa'. Use only these facts."
+ },
+ "feat.sai_seven_laps.name": {
+  "en": "the seven laps of the Sa'i",
+  "comment": "Name of a feat, used inside sentences such as 'Next: %@' and 'You just ran %@.'. Add an article only if your sentences need it. Keep it short."
+ },
+ "feat.sai_seven_laps.headline": {
+  "en": "You covered the seven laps of the Sa'i.",
+  "comment": "Headline for the feat 'the seven laps of the Sa'i'. One short whole sentence."
+ },
+ "feat.sai_seven_laps.story": {
+  "en": "Seven laps between Safa and Marwa come to 9,060 feet, per a Saudi government site.",
+  "comment": "One or two sentences under the headline for 'the seven laps of the Sa'i'. Use only these facts."
+ },
+ "feat.hajj_walk.name": {
+  "en": "the walking of the Hajj",
+  "comment": "Name of a feat, used inside sentences such as 'Next: %@' and 'You just ran %@.'. Add an article only if your sentences need it. Keep it short."
+ },
+ "feat.hajj_walk.headline": {
+  "en": "You covered the walking of the Hajj.",
+  "comment": "Headline for the feat 'the walking of the Hajj'. One short whole sentence."
+ },
+ "feat.hajj_walk.story": {
+  "en": "Published estimates put the whole Hajj at about 36 miles of walking.",
+  "comment": "One or two sentences under the headline for 'the walking of the Hajj'. Use only these facts."
+ },
+ "feat.fushimi_inari_loop.name": {
+  "en": "the Fushimi Inari loop",
+  "comment": "Name of a feat, used inside sentences such as 'Next: %@' and 'You just ran %@.'. Add an article only if your sentences need it. Keep it short."
+ },
+ "feat.fushimi_inari_loop.headline": {
+  "en": "You covered the Fushimi Inari loop.",
+  "comment": "Headline for the feat 'the Fushimi Inari loop'. One short whole sentence."
+ },
+ "feat.fushimi_inari_loop.story": {
+  "en": "A trail through the torii gates of Mount Inari, about 2.7 miles.",
+  "comment": "One or two sentences under the headline for 'the Fushimi Inari loop'. Use only these facts."
+ },
+ "feat.borobudur_path.name": {
+  "en": "the walk up Borobudur",
+  "comment": "Name of a feat, used inside sentences such as 'Next: %@' and 'You just ran %@.'. Add an article only if your sentences need it. Keep it short."
+ },
+ "feat.borobudur_path.headline": {
+  "en": "You covered the walk up Borobudur.",
+  "comment": "Headline for the feat 'the walk up Borobudur'. One short whole sentence."
+ },
+ "feat.borobudur_path.story": {
+  "en": "Walking clockwise up through all nine levels is commonly given as about 3.1 miles.",
+  "comment": "One or two sentences under the headline for 'the walk up Borobudur'. Use only these facts."
+ },
+ "feat.croagh_patrick_trail.name": {
+  "en": "the Croagh Patrick pilgrim trail",
+  "comment": "Name of a feat, used inside sentences such as 'Next: %@' and 'You just ran %@.'. Add an article only if your sentences need it. Keep it short."
+ },
+ "feat.croagh_patrick_trail.headline": {
+  "en": "You covered the Croagh Patrick pilgrim trail.",
+  "comment": "Headline for the feat 'the Croagh Patrick pilgrim trail'. One short whole sentence."
+ },
+ "feat.croagh_patrick_trail.story": {
+  "en": "About 4.3 miles to the summit of the Irish mountain and back.",
+  "comment": "One or two sentences under the headline for 'the Croagh Patrick pilgrim trail'. Use only these facts."
+ },
+ "feat.adams_peak_path.name": {
+  "en": "the path up Sri Pada",
+  "comment": "Name of a feat, used inside sentences such as 'Next: %@' and 'You just ran %@.'. Add an article only if your sentences need it. Keep it short."
+ },
+ "feat.adams_peak_path.headline": {
+  "en": "You covered the path up Sri Pada.",
+  "comment": "Headline for the feat 'the path up Sri Pada'. One short whole sentence."
+ },
+ "feat.adams_peak_path.story": {
+  "en": "A 4.3 miles path to the summit of Adam's Peak.",
+  "comment": "One or two sentences under the headline for 'the path up Sri Pada'. Use only these facts."
+ },
+ "feat.kailash_kora.name": {
+  "en": "the Kailash circuit",
+  "comment": "Name of a feat, used inside sentences such as 'Next: %@' and 'You just ran %@.'. Add an article only if your sentences need it. Keep it short."
+ },
+ "feat.kailash_kora.headline": {
+  "en": "You covered the Kailash circuit.",
+  "comment": "Headline for the feat 'the Kailash circuit'. One short whole sentence."
+ },
+ "feat.kailash_kora.story": {
+  "en": "A 32 miles circuit of a peak that has never been climbed.",
+  "comment": "One or two sentences under the headline for 'the Kailash circuit'. Use only these facts."
+ },
+ "feat.camino_last_100.name": {
+  "en": "the last stretch of the Camino",
+  "comment": "Name of a feat, used inside sentences such as 'Next: %@' and 'You just ran %@.'. Add an article only if your sentences need it. Keep it short."
+ },
+ "feat.camino_last_100.headline": {
+  "en": "You covered the distance the Compostela asks for.",
+  "comment": "Headline for the feat 'the last stretch of the Camino'. One short whole sentence."
+ },
+ "feat.camino_last_100.story": {
+  "en": "The certificate requires at least the last 62 miles on foot.",
+  "comment": "One or two sentences under the headline for 'the last stretch of the Camino'. Use only these facts."
+ },
+ "feat.kaihogyo_day.name": {
+  "en": "a Kaihogyo monk's day",
+  "comment": "Name of a feat, used inside sentences such as 'Next: %@' and 'You just ran %@.'. Add an article only if your sentences need it. Keep it short."
+ },
+ "feat.kaihogyo_day.headline": {
+  "en": "You covered a Kaihogyo monk's day.",
+  "comment": "Headline for the feat 'a Kaihogyo monk's day'. One short whole sentence."
+ },
+ "feat.kaihogyo_day.story": {
+  "en": "Monks of Mount Hiei cover about 18.6 miles a day in 100-day blocks.",
+  "comment": "One or two sentences under the headline for 'a Kaihogyo monk's day'. Use only these facts."
+ },
+ "feat.dickens_day.name": {
+  "en": "a long day for Dickens",
+  "comment": "Name of a feat, used inside sentences such as 'Next: %@' and 'You just ran %@.'. Add an article only if your sentences need it. Keep it short."
+ },
+ "feat.dickens_day.headline": {
+  "en": "You walked as far as Dickens often did in a day.",
+  "comment": "Headline for the feat 'a long day for Dickens'. One short whole sentence."
+ },
+ "feat.dickens_day.story": {
+  "en": "He often walked 11.8 miles in a day.",
+  "comment": "One or two sentences under the headline for 'a long day for Dickens'. Use only these facts."
+ },
+ "feat.dickens_gads_hill.name": {
+  "en": "Dickens's night walk to Gad's Hill",
+  "comment": "Name of a feat, used inside sentences such as 'Next: %@' and 'You just ran %@.'. Add an article only if your sentences need it. Keep it short."
+ },
+ "feat.dickens_gads_hill.headline": {
+  "en": "You covered Dickens's night walk to Gad's Hill.",
+  "comment": "Headline for the feat 'Dickens's night walk to Gad's Hill'. One short whole sentence."
+ },
+ "feat.dickens_gads_hill.story": {
+  "en": "In October 1857 he left London at 2 a.m. and walked about 29.8 miles to Kent.",
+  "comment": "One or two sentences under the headline for 'Dickens's night walk to Gad's Hill'. Use only these facts."
+ },
+ "feat.basho_journey.name": {
+  "en": "Basho's Narrow Road to the Deep North",
+  "comment": "Name of a feat, used inside sentences such as 'Next: %@' and 'You just ran %@.'. Add an article only if your sentences need it. Keep it short."
+ },
+ "feat.basho_journey.headline": {
+  "en": "You covered the distance of Basho's journey.",
+  "comment": "Headline for the feat 'Basho's Narrow Road to the Deep North'. One short whole sentence."
+ },
+ "feat.basho_journey.story": {
+  "en": "About 1,491 miles in some 150 days.",
+  "comment": "One or two sentences under the headline for 'Basho's Narrow Road to the Deep North'. Use only these facts."
+ },
+ "feat.tokaido_courier.name": {
+  "en": "the Tokaido courier road",
+  "comment": "Name of a feat, used inside sentences such as 'Next: %@' and 'You just ran %@.'. Add an article only if your sentences need it. Keep it short."
+ },
+ "feat.tokaido_courier.headline": {
+  "en": "You covered the length of the Tokaido courier road.",
+  "comment": "Headline for the feat 'the Tokaido courier road'. One short whole sentence."
+ },
+ "feat.tokaido_courier.story": {
+  "en": "Edo couriers carried mail along it in about three or four days.",
+  "comment": "One or two sentences under the headline for 'the Tokaido courier road'. Use only these facts."
+ },
+ "feat.versailles_march.name": {
+  "en": "the women's march to Versailles",
+  "comment": "Name of a feat, used inside sentences such as 'Next: %@' and 'You just ran %@.'. Add an article only if your sentences need it. Keep it short."
+ },
+ "feat.versailles_march.headline": {
+  "en": "You covered the women's march to Versailles.",
+  "comment": "Headline for the feat 'the women's march to Versailles'. One short whole sentence."
+ },
+ "feat.versailles_march.story": {
+  "en": "In October 1789, about 11.8 miles from Paris in heavy rain.",
+  "comment": "One or two sentences under the headline for 'the women's march to Versailles'. Use only these facts."
+ },
+ "feat.vegetius_march.name": {
+  "en": "a Roman training march",
+  "comment": "Name of a feat, used inside sentences such as 'Next: %@' and 'You just ran %@.'. Add an article only if your sentences need it. Keep it short."
+ },
+ "feat.vegetius_march.headline": {
+  "en": "You covered a Roman training march.",
+  "comment": "Headline for the feat 'a Roman training march'. One short whole sentence."
+ },
+ "feat.vegetius_march.story": {
+  "en": "Vegetius wrote that recruits should cover 20 Roman miles in five summer hours.",
+  "comment": "One or two sentences under the headline for 'a Roman training march'. Use only these facts."
+ },
+ "feat.athens_sparta.name": {
+  "en": "Pheidippides' run to Sparta",
+  "comment": "Name of a feat, used inside sentences such as 'Next: %@' and 'You just ran %@.'. Add an article only if your sentences need it. Keep it short."
+ },
+ "feat.athens_sparta.headline": {
+  "en": "You covered Pheidippides' run to Sparta.",
+  "comment": "Headline for the feat 'Pheidippides' run to Sparta'. One short whole sentence."
+ },
+ "feat.athens_sparta.story": {
+  "en": "Herodotus has him run from Athens to Sparta in about two days.",
+  "comment": "One or two sentences under the headline for 'Pheidippides' run to Sparta'. Use only these facts."
+ },
+ "feat.marathon_legend.name": {
+  "en": "the legendary run from Marathon",
+  "comment": "Name of a feat, used inside sentences such as 'Next: %@' and 'You just ran %@.'. Add an article only if your sentences need it. Keep it short."
+ },
+ "feat.marathon_legend.headline": {
+  "en": "You covered the legendary run from Marathon.",
+  "comment": "Headline for the feat 'the legendary run from Marathon'. One short whole sentence."
+ },
+ "feat.marathon_legend.story": {
+  "en": "The tale of the runner who reached Athens and died first appears centuries later.",
+  "comment": "One or two sentences under the headline for 'the legendary run from Marathon'. Use only these facts."
+ },
+ "feat.euchidas_run.name": {
+  "en": "the run of Euchidas",
+  "comment": "Name of a feat, used inside sentences such as 'Next: %@' and 'You just ran %@.'. Add an article only if your sentences need it. Keep it short."
+ },
+ "feat.euchidas_run.headline": {
+  "en": "You covered the run of Euchidas.",
+  "comment": "Headline for the feat 'the run of Euchidas'. One short whole sentence."
+ },
+ "feat.euchidas_run.story": {
+  "en": "Plutarch says he ran to Delphi and back with sacred fire in a single day.",
+  "comment": "One or two sentences under the headline for 'the run of Euchidas'. Use only these facts."
+ },
+ "feat.taharqa_race.name": {
+  "en": "Taharqa's soldiers' race",
+  "comment": "Name of a feat, used inside sentences such as 'Next: %@' and 'You just ran %@.'. Add an article only if your sentences need it. Keep it short."
+ },
+ "feat.taharqa_race.headline": {
+  "en": "You covered Taharqa's soldiers' race.",
+  "comment": "Headline for the feat 'Taharqa's soldiers' race'. One short whole sentence."
+ },
+ "feat.taharqa_race.story": {
+  "en": "A stela from about 685 BC records soldiers racing from Memphis to the Fayum and back.",
+  "comment": "One or two sentences under the headline for 'Taharqa's soldiers' race'. Use only these facts."
+ },
+ "feat.aztec_fish_relay.name": {
+  "en": "the Aztec fish relay",
+  "comment": "Name of a feat, used inside sentences such as 'Next: %@' and 'You just ran %@.'. Add an article only if your sentences need it. Keep it short."
+ },
+ "feat.aztec_fish_relay.headline": {
+  "en": "You covered the Aztec fish relay.",
+  "comment": "Headline for the feat 'the Aztec fish relay'. One short whole sentence."
+ },
+ "feat.aztec_fish_relay.story": {
+  "en": "The legend has runners bringing fresh fish from the Gulf to Moctezuma.",
+  "comment": "One or two sentences under the headline for 'the Aztec fish relay'. Use only these facts."
+ },
+ "feat.porters_to_namche.name": {
+  "en": "the porters' road to Namche",
+  "comment": "Name of a feat, used inside sentences such as 'Next: %@' and 'You just ran %@.'. Add an article only if your sentences need it. Keep it short."
+ },
+ "feat.porters_to_namche.headline": {
+  "en": "You covered the length of the porters' road to Namche.",
+  "comment": "Headline for the feat 'the porters' road to Namche'. One short whole sentence."
+ },
+ "feat.porters_to_namche.story": {
+  "en": "Porters carried nearly their own weight along it, in seven to nine days.",
+  "comment": "One or two sentences under the headline for 'the porters' road to Namche'. Use only these facts."
+ },
+ "feat.shackleton_crossing.name": {
+  "en": "Shackleton's crossing of South Georgia",
+  "comment": "Name of a feat, used inside sentences such as 'Next: %@' and 'You just ran %@.'. Add an article only if your sentences need it. Keep it short."
+ },
+ "feat.shackleton_crossing.headline": {
+  "en": "You covered Shackleton's crossing of South Georgia.",
+  "comment": "Headline for the feat 'Shackleton's crossing of South Georgia'. One short whole sentence."
+ },
+ "feat.shackleton_crossing.story": {
+  "en": "About 21.7 miles in 36 hours without stopping.",
+  "comment": "One or two sentences under the headline for 'Shackleton's crossing of South Georgia'. Use only these facts."
+ },
+ "feat.birkebeiner_race.name": {
+  "en": "the Birkebeiner",
+  "comment": "Name of a feat, used inside sentences such as 'Next: %@' and 'You just ran %@.'. Add an article only if your sentences need it. Keep it short."
+ },
+ "feat.birkebeiner_race.headline": {
+  "en": "You covered the Birkebeiner.",
+  "comment": "Headline for the feat 'the Birkebeiner'. One short whole sentence."
+ },
+ "feat.birkebeiner_race.story": {
+  "en": "The modern race follows, roughly, skiers who carried an infant king over the mountains in 1206.",
+  "comment": "One or two sentences under the headline for 'the Birkebeiner'. Use only these facts."
+ },
+ "feat.berlin_wall_trail.name": {
+  "en": "the Berlin Wall Trail",
+  "comment": "Name of a feat, used inside sentences such as 'Next: %@' and 'You just ran %@.'. Add an article only if your sentences need it. Keep it short."
+ },
+ "feat.berlin_wall_trail.headline": {
+  "en": "You covered the length of the Berlin Wall Trail.",
+  "comment": "Headline for the feat 'the Berlin Wall Trail'. One short whole sentence."
+ },
+ "feat.berlin_wall_trail.story": {
+  "en": "About 99 miles around the former West Berlin.",
+  "comment": "One or two sentences under the headline for 'the Berlin Wall Trail'. Use only these facts."
+ },
+ "feat.ino_survey.name": {
+  "en": "Ino Tadataka's first survey",
+  "comment": "Name of a feat, used inside sentences such as 'Next: %@' and 'You just ran %@.'. Add an article only if your sentences need it. Keep it short."
+ },
+ "feat.ino_survey.headline": {
+  "en": "You covered Ino Tadataka's first survey.",
+  "comment": "Headline for the feat 'Ino Tadataka's first survey'. One short whole sentence."
+ },
+ "feat.ino_survey.story": {
+  "en": "He began surveying Japan on foot at 55. His first survey covered 2,016 miles.",
+  "comment": "One or two sentences under the headline for 'Ino Tadataka's first survey'. Use only these facts."
+ },
+ "feat.marathon.name": {
+  "en": "a marathon",
+  "comment": "Name of a feat, used inside sentences such as 'Next: %@' and 'You just ran %@.'. Add an article only if your sentences need it. Keep it short."
+ },
+ "feat.marathon.headline": {
+  "en": "You covered a marathon.",
+  "comment": "Headline for the feat 'a marathon'. One short whole sentence."
+ },
+ "feat.marathon.story": {
+  "en": "The full 26.2 miles, however you split it.",
+  "comment": "One or two sentences under the headline for 'a marathon'. Use only these facts."
+ },
+ "feat.half_marathon.name": {
+  "en": "a half marathon",
+  "comment": "Name of a feat, used inside sentences such as 'Next: %@' and 'You just ran %@.'. Add an article only if your sentences need it. Keep it short."
+ },
+ "feat.half_marathon.headline": {
+  "en": "You covered a half marathon.",
+  "comment": "Headline for the feat 'a half marathon'. One short whole sentence."
+ },
+ "feat.half_marathon.story": {
+  "en": "Half the classic distance.",
+  "comment": "One or two sentences under the headline for 'a half marathon'. Use only these facts."
+ },
+ "feat.bikila_rome.name": {
+  "en": "Bikila's Rome marathon",
+  "comment": "Name of a feat, used inside sentences such as 'Next: %@' and 'You just ran %@.'. Add an article only if your sentences need it. Keep it short."
+ },
+ "feat.bikila_rome.headline": {
+  "en": "You covered the distance Bikila ran barefoot in Rome.",
+  "comment": "Headline for the feat 'Bikila's Rome marathon'. One short whole sentence."
+ },
+ "feat.bikila_rome.story": {
+  "en": "Abebe Bikila won the 1960 Olympic marathon barefoot, finishing at the Arch of Constantine.",
+  "comment": "One or two sentences under the headline for 'Bikila's Rome marathon'. Use only these facts."
+ },
+ "feat.kyriakides_boston.name": {
+  "en": "Kyriakides' Boston marathon",
+  "comment": "Name of a feat, used inside sentences such as 'Next: %@' and 'You just ran %@.'. Add an article only if your sentences need it. Keep it short."
+ },
+ "feat.kyriakides_boston.headline": {
+  "en": "You covered the distance Kyriakides ran in Boston.",
+  "comment": "Headline for the feat 'Kyriakides' Boston marathon'. One short whole sentence."
+ },
+ "feat.kyriakides_boston.story": {
+  "en": "His 1946 win helped raise aid for a famine-struck Greece.",
+  "comment": "One or two sentences under the headline for 'Kyriakides' Boston marathon'. Use only these facts."
+ },
+ "feat.tewanima_10000.name": {
+  "en": "Louis Tewanima's 10,000 metres",
+  "comment": "Name of a feat, used inside sentences such as 'Next: %@' and 'You just ran %@.'. Add an article only if your sentences need it. Keep it short."
+ },
+ "feat.tewanima_10000.headline": {
+  "en": "You covered Tewanima's Olympic distance.",
+  "comment": "Headline for the feat 'Louis Tewanima's 10,000 metres'. One short whole sentence."
+ },
+ "feat.tewanima_10000.story": {
+  "en": "The Hopi runner won silver at the 1912 Olympics.",
+  "comment": "One or two sentences under the headline for 'Louis Tewanima's 10,000 metres'. Use only these facts."
+ },
+ "feat.milkha_400.name": {
+  "en": "Milkha Singh's 400 metres",
+  "comment": "Name of a feat, used inside sentences such as 'Next: %@' and 'You just ran %@.'. Add an article only if your sentences need it. Keep it short."
+ },
+ "feat.milkha_400.headline": {
+  "en": "You covered Milkha Singh's distance.",
+  "comment": "Headline for the feat 'Milkha Singh's 400 metres'. One short whole sentence."
+ },
+ "feat.milkha_400.story": {
+  "en": "He finished fourth in the 1960 Olympic final, a record that stood until 1998.",
+  "comment": "One or two sentences under the headline for 'Milkha Singh's 400 metres'. Use only these facts."
+ },
+ "feat.bannister_mile.name": {
+  "en": "Bannister's mile",
+  "comment": "Name of a feat, used inside sentences such as 'Next: %@' and 'You just ran %@.'. Add an article only if your sentences need it. Keep it short."
+ },
+ "feat.bannister_mile.headline": {
+  "en": "You covered the mile.",
+  "comment": "Headline for the feat 'Bannister's mile'. One short whole sentence."
+ },
+ "feat.bannister_mile.story": {
+  "en": "At Oxford in 1954, the first mile under four minutes.",
+  "comment": "One or two sentences under the headline for 'Bannister's mile'. Use only these facts."
+ },
+ "feat.cliff_young_race.name": {
+  "en": "Cliff Young's Sydney to Melbourne",
+  "comment": "Name of a feat, used inside sentences such as 'Next: %@' and 'You just ran %@.'. Add an article only if your sentences need it. Keep it short."
+ },
+ "feat.cliff_young_race.headline": {
+  "en": "You covered the first Sydney to Melbourne race.",
+  "comment": "Headline for the feat 'Cliff Young's Sydney to Melbourne'. One short whole sentence."
+ },
+ "feat.cliff_young_race.story": {
+  "en": "A 61-year-old farmer won it in 1983, over about 544 miles.",
+  "comment": "One or two sentences under the headline for 'Cliff Young's Sydney to Melbourne'. Use only these facts."
+ },
+ "feat.heartbreak_hill.name": {
+  "en": "Heartbreak Hill",
+  "comment": "Name of a feat, used inside sentences such as 'Next: %@' and 'You just ran %@.'. Add an article only if your sentences need it. Keep it short."
+ },
+ "feat.heartbreak_hill.headline": {
+  "en": "You covered the length of Heartbreak Hill.",
+  "comment": "Headline for the feat 'Heartbreak Hill'. One short whole sentence."
+ },
+ "feat.heartbreak_hill.story": {
+  "en": "The climb near mile 20 of the Boston Marathon.",
+  "comment": "One or two sentences under the headline for 'Heartbreak Hill'. Use only these facts."
+ },
+ "feat.sao_silvestre.name": {
+  "en": "the São Silvestre",
+  "comment": "Name of a feat, used inside sentences such as 'Next: %@' and 'You just ran %@.'. Add an article only if your sentences need it. Keep it short."
+ },
+ "feat.sao_silvestre.headline": {
+  "en": "You covered the São Silvestre.",
+  "comment": "Headline for the feat 'the São Silvestre'. One short whole sentence."
+ },
+ "feat.sao_silvestre.story": {
+  "en": "São Paulo runs it every 31 December and finishes with a climb.",
+  "comment": "One or two sentences under the headline for 'the São Silvestre'. Use only these facts."
+ },
+ "feat.comrades_up.name": {
+  "en": "the Comrades up run",
+  "comment": "Name of a feat, used inside sentences such as 'Next: %@' and 'You just ran %@.'. Add an article only if your sentences need it. Keep it short."
+ },
+ "feat.comrades_up.headline": {
+  "en": "You covered the Comrades up run.",
+  "comment": "Headline for the feat 'the Comrades up run'. One short whole sentence."
+ },
+ "feat.comrades_up.story": {
+  "en": "The long road from Durban to Pietermaritzburg.",
+  "comment": "One or two sentences under the headline for 'the Comrades up run'. Use only these facts."
+ },
+ "feat.two_oceans.name": {
+  "en": "the Two Oceans ultra",
+  "comment": "Name of a feat, used inside sentences such as 'Next: %@' and 'You just ran %@.'. Add an article only if your sentences need it. Keep it short."
+ },
+ "feat.two_oceans.headline": {
+  "en": "You covered the Two Oceans ultra.",
+  "comment": "Headline for the feat 'the Two Oceans ultra'. One short whole sentence."
+ },
+ "feat.two_oceans.story": {
+  "en": "A 35 miles race around the Cape Peninsula.",
+  "comment": "One or two sentences under the headline for 'the Two Oceans ultra'. Use only these facts."
+ },
+ "feat.hakone_ekiden.name": {
+  "en": "the Hakone Ekiden",
+  "comment": "Name of a feat, used inside sentences such as 'Next: %@' and 'You just ran %@.'. Add an article only if your sentences need it. Keep it short."
+ },
+ "feat.hakone_ekiden.headline": {
+  "en": "You covered the Hakone Ekiden.",
+  "comment": "Headline for the feat 'the Hakone Ekiden'. One short whole sentence."
+ },
+ "feat.hakone_ekiden.story": {
+  "en": "Ten legs, 135 miles in all.",
+  "comment": "One or two sentences under the headline for 'the Hakone Ekiden'. Use only these facts."
+ },
+ "feat.hakone_leg5.name": {
+  "en": "the mountain leg of the Hakone Ekiden",
+  "comment": "Name of a feat, used inside sentences such as 'Next: %@' and 'You just ran %@.'. Add an article only if your sentences need it. Keep it short."
+ },
+ "feat.hakone_leg5.headline": {
+  "en": "You covered the mountain leg of the Hakone Ekiden.",
+  "comment": "Headline for the feat 'the mountain leg of the Hakone Ekiden'. One short whole sentence."
+ },
+ "feat.hakone_leg5.story": {
+  "en": "The uphill fifth leg is 12.9 miles.",
+  "comment": "One or two sentences under the headline for 'the mountain leg of the Hakone Ekiden'. Use only these facts."
+ },
+ "feat.hakone_outbound.name": {
+  "en": "the outward half of the Hakone Ekiden",
+  "comment": "Name of a feat, used inside sentences such as 'Next: %@' and 'You just ran %@.'. Add an article only if your sentences need it. Keep it short."
+ },
+ "feat.hakone_outbound.headline": {
+  "en": "You covered the outward half of the Hakone Ekiden.",
+  "comment": "Headline for the feat 'the outward half of the Hakone Ekiden'. One short whole sentence."
+ },
+ "feat.hakone_outbound.story": {
+  "en": "The way out is 67 miles.",
+  "comment": "One or two sentences under the headline for 'the outward half of the Hakone Ekiden'. Use only these facts."
+ },
+ "feat.vasaloppet.name": {
+  "en": "the Vasaloppet",
+  "comment": "Name of a feat, used inside sentences such as 'Next: %@' and 'You just ran %@.'. Add an article only if your sentences need it. Keep it short."
+ },
+ "feat.vasaloppet.headline": {
+  "en": "You covered the Vasaloppet.",
+  "comment": "Headline for the feat 'the Vasaloppet'. One short whole sentence."
+ },
+ "feat.vasaloppet.story": {
+  "en": "The long ski race from Sälen to Mora.",
+  "comment": "One or two sentences under the headline for 'the Vasaloppet'. Use only these facts."
+ },
+ "feat.backyard_loop.name": {
+  "en": "a backyard ultra loop",
+  "comment": "Name of a feat, used inside sentences such as 'Next: %@' and 'You just ran %@.'. Add an article only if your sentences need it. Keep it short."
+ },
+ "feat.backyard_loop.headline": {
+  "en": "You covered a backyard ultra loop.",
+  "comment": "Headline for the feat 'a backyard ultra loop'. One short whole sentence."
+ },
+ "feat.backyard_loop.story": {
+  "en": "Each hourly loop in a backyard ultra is 4.2 miles.",
+  "comment": "One or two sentences under the headline for 'a backyard ultra loop'. Use only these facts."
+ },
+ "feat.wife_carrying.name": {
+  "en": "the wife-carrying track",
+  "comment": "Name of a feat, used inside sentences such as 'Next: %@' and 'You just ran %@.'. Add an article only if your sentences need it. Keep it short."
+ },
+ "feat.wife_carrying.headline": {
+  "en": "You covered the length of the wife-carrying track.",
+  "comment": "Headline for the feat 'the wife-carrying track'. One short whole sentence."
+ },
+ "feat.wife_carrying.story": {
+  "en": "Finland holds world championships on it.",
+  "comment": "One or two sentences under the headline for 'the wife-carrying track'. Use only these facts."
+ },
+ "feat.tennis_match.name": {
+  "en": "a tennis match",
+  "comment": "Name of a feat, used inside sentences such as 'Next: %@' and 'You just ran %@.'. Add an article only if your sentences need it. Keep it short."
+ },
+ "feat.tennis_match.headline": {
+  "en": "You covered a tennis match.",
+  "comment": "Headline for the feat 'a tennis match'. One short whole sentence."
+ },
+ "feat.tennis_match.story": {
+  "en": "About 12,660 feet per match for international male players on hard courts.",
+  "comment": "One or two sentences under the headline for 'a tennis match'. Use only these facts."
+ },
+ "feat.rugby_womens_match.name": {
+  "en": "a women's rugby match",
+  "comment": "Name of a feat, used inside sentences such as 'Next: %@' and 'You just ran %@.'. Add an article only if your sentences need it. Keep it short."
+ },
+ "feat.rugby_womens_match.headline": {
+  "en": "You covered a women's rugby match.",
+  "comment": "Headline for the feat 'a women's rugby match'. One short whole sentence."
+ },
+ "feat.rugby_womens_match.story": {
+  "en": "English domestic players averaged about 16,350 feet a match.",
+  "comment": "One or two sentences under the headline for 'a women's rugby match'. Use only these facts."
+ },
+ "feat.wheelchair_rugby_match.name": {
+  "en": "a wheelchair rugby match",
+  "comment": "Name of a feat, used inside sentences such as 'Next: %@' and 'You just ran %@.'. Add an article only if your sentences need it. Keep it short."
+ },
+ "feat.wheelchair_rugby_match.headline": {
+  "en": "You covered a wheelchair rugby match.",
+  "comment": "Headline for the feat 'a wheelchair rugby match'. One short whole sentence."
+ },
+ "feat.wheelchair_rugby_match.story": {
+  "en": "Elite players typically cover 11,480 feet to 15,090 feet.",
+  "comment": "One or two sentences under the headline for 'a wheelchair rugby match'. Use only these facts."
+ },
+ "feat.referee_match.name": {
+  "en": "a World Cup referee's match",
+  "comment": "Name of a feat, used inside sentences such as 'Next: %@' and 'You just ran %@.'. Add an article only if your sentences need it. Keep it short."
+ },
+ "feat.referee_match.headline": {
+  "en": "You covered a World Cup referee's match.",
+  "comment": "Headline for the feat 'a World Cup referee's match'. One short whole sentence."
+ },
+ "feat.referee_match.story": {
+  "en": "Referees typically cover 7.5 miles to 8.1 miles a match, according to FIFA.",
+  "comment": "One or two sentences under the headline for 'a World Cup referee's match'. Use only these facts."
+ },
+ "feat.midfielder_benchmark.name": {
+  "en": "a midfielder's match",
+  "comment": "Name of a feat, used inside sentences such as 'Next: %@' and 'You just ran %@.'. Add an article only if your sentences need it. Keep it short."
+ },
+ "feat.midfielder_benchmark.headline": {
+  "en": "You covered a midfielder's match.",
+  "comment": "Headline for the feat 'a midfielder's match'. One short whole sentence."
+ },
+ "feat.midfielder_benchmark.story": {
+  "en": "At the 2023 Women's World Cup, a benchmark minimum was about 5.4 miles.",
+  "comment": "One or two sentences under the headline for 'a midfielder's match'. Use only these facts."
+ },
+ "feat.big_bash_bowler.name": {
+  "en": "a fast bowler's T20 match",
+  "comment": "Name of a feat, used inside sentences such as 'Next: %@' and 'You just ran %@.'. Add an article only if your sentences need it. Keep it short."
+ },
+ "feat.big_bash_bowler.headline": {
+  "en": "You covered a fast bowler's T20 match.",
+  "comment": "Headline for the feat 'a fast bowler's T20 match'. One short whole sentence."
+ },
+ "feat.big_bash_bowler.story": {
+  "en": "Big Bash fast bowlers averaged 4 miles a match.",
+  "comment": "One or two sentences under the headline for 'a fast bowler's T20 match'. Use only these facts."
+ },
+ "feat.channel_swim.name": {
+  "en": "the English Channel",
+  "comment": "Name of a feat, used inside sentences such as 'Next: %@' and 'You just ran %@.'. Add an article only if your sentences need it. Keep it short."
+ },
+ "feat.channel_swim.headline": {
+  "en": "You swam the English Channel.",
+  "comment": "Headline for the feat 'the English Channel'. One short whole sentence."
+ },
+ "feat.channel_swim.story": {
+  "en": "The crossing is about 20.5 miles.",
+  "comment": "One or two sentences under the headline for 'the English Channel'. Use only these facts."
+ },
+ "feat.hellespont_swim.name": {
+  "en": "Byron's swim across the Hellespont",
+  "comment": "Name of a feat, used inside sentences such as 'Next: %@' and 'You just ran %@.'. Add an article only if your sentences need it. Keep it short."
+ },
+ "feat.hellespont_swim.headline": {
+  "en": "You swam as far as Byron did.",
+  "comment": "Headline for the feat 'Byron's swim across the Hellespont'. One short whole sentence."
+ },
+ "feat.hellespont_swim.story": {
+  "en": "He swam it in 1810, about 3.1 miles with the current.",
+  "comment": "One or two sentences under the headline for 'Byron's swim across the Hellespont'. Use only these facts."
+ },
+ "feat.sun_moon_lake.name": {
+  "en": "the Sun Moon Lake swim",
+  "comment": "Name of a feat, used inside sentences such as 'Next: %@' and 'You just ran %@.'. Add an article only if your sentences need it. Keep it short."
+ },
+ "feat.sun_moon_lake.headline": {
+  "en": "You swam the Sun Moon Lake crossing.",
+  "comment": "Headline for the feat 'the Sun Moon Lake swim'. One short whole sentence."
+ },
+ "feat.sun_moon_lake.story": {
+  "en": "Thousands swim across the lake every autumn.",
+  "comment": "One or two sentences under the headline for 'the Sun Moon Lake swim'. Use only these facts."
+ },
+ "feat.ventoux_ride.name": {
+  "en": "the climb of Mont Ventoux",
+  "comment": "Name of a feat, used inside sentences such as 'Next: %@' and 'You just ran %@.'. Add an article only if your sentences need it. Keep it short."
+ },
+ "feat.ventoux_ride.headline": {
+  "en": "You rode the climb of Mont Ventoux.",
+  "comment": "Headline for the feat 'the climb of Mont Ventoux'. One short whole sentence."
+ },
+ "feat.ventoux_ride.story": {
+  "en": "From Bédoin, about 13 miles to the top.",
+  "comment": "One or two sentences under the headline for 'the climb of Mont Ventoux'. Use only these facts."
+ },
+ "feat.alpe_dhuez_ride.name": {
+  "en": "Alpe d'Huez",
+  "comment": "Name of a feat, used inside sentences such as 'Next: %@' and 'You just ran %@.'. Add an article only if your sentences need it. Keep it short."
+ },
+ "feat.alpe_dhuez_ride.headline": {
+  "en": "You rode Alpe d'Huez.",
+  "comment": "Headline for the feat 'Alpe d'Huez'. One short whole sentence."
+ },
+ "feat.alpe_dhuez_ride.story": {
+  "en": "The road up to the ski station.",
+  "comment": "One or two sentences under the headline for 'Alpe d'Huez'. Use only these facts."
+ },
+ "feat.mail_carrier_day.name": {
+  "en": "a mail carrier's working day",
+  "comment": "Name of a feat, used inside sentences such as 'Next: %@' and 'You just ran %@.'. Add an article only if your sentences need it. Keep it short."
+ },
+ "feat.mail_carrier_day.headline": {
+  "en": "You covered a mail carrier's working day.",
+  "comment": "Headline for the feat 'a mail carrier's working day'. One short whole sentence."
+ },
+ "feat.mail_carrier_day.story": {
+  "en": "US mail carriers averaged 7.5 miles of steps in a workday in one study.",
+  "comment": "One or two sentences under the headline for 'a mail carrier's working day'. Use only these facts."
+ },
+ "feat.server_shift.name": {
+  "en": "a restaurant server's day",
+  "comment": "Name of a feat, used inside sentences such as 'Next: %@' and 'You just ran %@.'. Add an article only if your sentences need it. Keep it short."
+ },
+ "feat.server_shift.headline": {
+  "en": "You covered a restaurant server's day.",
+  "comment": "Headline for the feat 'a restaurant server's day'. One short whole sentence."
+ },
+ "feat.server_shift.story": {
+  "en": "About 4 miles in one study of steps at work.",
+  "comment": "One or two sentences under the headline for 'a restaurant server's day'. Use only these facts."
+ },
+ "feat.nurse_shift_us.name": {
+  "en": "a nurse's working day",
+  "comment": "Name of a feat, used inside sentences such as 'Next: %@' and 'You just ran %@.'. Add an article only if your sentences need it. Keep it short."
+ },
+ "feat.nurse_shift_us.headline": {
+  "en": "You covered a nurse's working day.",
+  "comment": "Headline for the feat 'a nurse's working day'. One short whole sentence."
+ },
+ "feat.nurse_shift_us.story": {
+  "en": "About 3.4 miles in one study of steps at work.",
+  "comment": "One or two sentences under the headline for 'a nurse's working day'. Use only these facts."
+ },
+ "feat.office_day.name": {
+  "en": "a secretary's working day",
+  "comment": "Name of a feat, used inside sentences such as 'Next: %@' and 'You just ran %@.'. Add an article only if your sentences need it. Keep it short."
+ },
+ "feat.office_day.headline": {
+  "en": "You covered a secretary's working day.",
+  "comment": "Headline for the feat 'a secretary's working day'. One short whole sentence."
+ },
+ "feat.office_day.story": {
+  "en": "About 1.7 miles in one study of steps at work.",
+  "comment": "One or two sentences under the headline for 'a secretary's working day'. Use only these facts."
+ },
+ "feat.refuse_collector_day.name": {
+  "en": "a refuse collector's day",
+  "comment": "Name of a feat, used inside sentences such as 'Next: %@' and 'You just ran %@.'. Add an article only if your sentences need it. Keep it short."
+ },
+ "feat.refuse_collector_day.headline": {
+  "en": "You covered a refuse collector's day.",
+  "comment": "Headline for the feat 'a refuse collector's day'. One short whole sentence."
+ },
+ "feat.refuse_collector_day.story": {
+  "en": "Belo Horizonte says its collectors cover about 15.5 miles a day.",
+  "comment": "One or two sentences under the headline for 'a refuse collector's day'. Use only these facts."
+ },
+ "feat.apollo11_whole_walk.name": {
+  "en": "the Apollo 11 moonwalk",
+  "comment": "Name of a feat, used inside sentences such as 'Next: %@' and 'You just ran %@.'. Add an article only if your sentences need it. Keep it short."
+ },
+ "feat.apollo11_whole_walk.headline": {
+  "en": "You covered the Apollo 11 moonwalk.",
+  "comment": "Headline for the feat 'the Apollo 11 moonwalk'. One short whole sentence."
+ },
+ "feat.apollo11_whole_walk.story": {
+  "en": "The crew walked about 0.6 miles in all, never far from the lander.",
+  "comment": "One or two sentences under the headline for 'the Apollo 11 moonwalk'. Use only these facts."
+ },
+ "feat.apollo12_moonwalks.name": {
+  "en": "Apollo 12's moonwalks",
+  "comment": "Name of a feat, used inside sentences such as 'Next: %@' and 'You just ran %@.'. Add an article only if your sentences need it. Keep it short."
+ },
+ "feat.apollo12_moonwalks.headline": {
+  "en": "You covered Apollo 12's moonwalks.",
+  "comment": "Headline for the feat 'Apollo 12's moonwalks'. One short whole sentence."
+ },
+ "feat.apollo12_moonwalks.story": {
+  "en": "About 1.4 miles on foot, without a rover.",
+  "comment": "One or two sentences under the headline for 'Apollo 12's moonwalks'. Use only these facts."
+ },
+ "feat.apollo14_moonwalks.name": {
+  "en": "Apollo 14's moonwalks",
+  "comment": "Name of a feat, used inside sentences such as 'Next: %@' and 'You just ran %@.'. Add an article only if your sentences need it. Keep it short."
+ },
+ "feat.apollo14_moonwalks.headline": {
+  "en": "You covered Apollo 14's moonwalks.",
+  "comment": "Headline for the feat 'Apollo 14's moonwalks'. One short whole sentence."
+ },
+ "feat.apollo14_moonwalks.story": {
+  "en": "About 2.5 miles on foot, without a rover.",
+  "comment": "One or two sentences under the headline for 'Apollo 14's moonwalks'. Use only these facts."
+ },
+ "feat.apollo16_rover.name": {
+  "en": "Apollo 16's rover drives",
+  "comment": "Name of a feat, used inside sentences such as 'Next: %@' and 'You just ran %@.'. Add an article only if your sentences need it. Keep it short."
+ },
+ "feat.apollo16_rover.headline": {
+  "en": "You covered Apollo 16's rover drives.",
+  "comment": "Headline for the feat 'Apollo 16's rover drives'. One short whole sentence."
+ },
+ "feat.apollo16_rover.story": {
+  "en": "By rover, 16.6 miles on the Moon.",
+  "comment": "One or two sentences under the headline for 'Apollo 16's rover drives'. Use only these facts."
+ },
+ "feat.apollo15_rover.name": {
+  "en": "Apollo 15's rover drives",
+  "comment": "Name of a feat, used inside sentences such as 'Next: %@' and 'You just ran %@.'. Add an article only if your sentences need it. Keep it short."
+ },
+ "feat.apollo15_rover.headline": {
+  "en": "You covered Apollo 15's rover drives.",
+  "comment": "Headline for the feat 'Apollo 15's rover drives'. One short whole sentence."
+ },
+ "feat.apollo15_rover.story": {
+  "en": "By rover, 17.3 miles on the Moon.",
+  "comment": "One or two sentences under the headline for 'Apollo 15's rover drives'. Use only these facts."
+ },
+ "feat.spirit_rover.name": {
+  "en": "the Spirit rover's whole journey",
+  "comment": "Name of a feat, used inside sentences such as 'Next: %@' and 'You just ran %@.'. Add an article only if your sentences need it. Keep it short."
+ },
+ "feat.spirit_rover.headline": {
+  "en": "You covered all the ground Spirit covered on Mars.",
+  "comment": "Headline for the feat 'the Spirit rover's whole journey'. One short whole sentence."
+ },
+ "feat.spirit_rover.story": {
+  "en": "It took Spirit about six years.",
+  "comment": "One or two sentences under the headline for 'the Spirit rover's whole journey'. Use only these facts."
+ },
+ "feat.zoo_elephant_day.name": {
+  "en": "a zoo elephant's average day",
+  "comment": "Name of a feat, used inside sentences such as 'Next: %@' and 'You just ran %@.'. Add an article only if your sentences need it. Keep it short."
+ },
+ "feat.zoo_elephant_day.headline": {
+  "en": "You covered a zoo elephant's average day.",
+  "comment": "Headline for the feat 'a zoo elephant's average day'. One short whole sentence."
+ },
+ "feat.zoo_elephant_day.story": {
+  "en": "Elephants at 30 North American zoos walked 3.3 miles a day on average.",
+  "comment": "One or two sentences under the headline for 'a zoo elephant's average day'. Use only these facts."
+ },
+ "feat.wildebeest_day.name": {
+  "en": "a wildebeest's day",
+  "comment": "Name of a feat, used inside sentences such as 'Next: %@' and 'You just ran %@.'. Add an article only if your sentences need it. Keep it short."
+ },
+ "feat.wildebeest_day.headline": {
+  "en": "You covered a wildebeest's day.",
+  "comment": "Headline for the feat 'a wildebeest's day'. One short whole sentence."
+ },
+ "feat.wildebeest_day.story": {
+  "en": "Collared wildebeest in Kenya moved about 8.8 miles a day in the Mara.",
+  "comment": "One or two sentences under the headline for 'a wildebeest's day'. Use only these facts."
+ },
+ "feat.penguin_forage.name": {
+  "en": "an emperor penguin's longest food trip",
+  "comment": "Name of a feat, used inside sentences such as 'Next: %@' and 'You just ran %@.'. Add an article only if your sentences need it. Keep it short."
+ },
+ "feat.penguin_forage.headline": {
+  "en": "You covered an emperor penguin's longest food trip.",
+  "comment": "Headline for the feat 'an emperor penguin's longest food trip'. One short whole sentence."
+ },
+ "feat.penguin_forage.story": {
+  "en": "Birds walking over sea ice travelled up to 184 miles to feed.",
+  "comment": "One or two sentences under the headline for 'an emperor penguin's longest food trip'. Use only these facts."
+ },
+ "feat.tortoise_migration.name": {
+  "en": "a giant tortoise's migration",
+  "comment": "Name of a feat, used inside sentences such as 'Next: %@' and 'You just ran %@.'. Add an article only if your sentences need it. Keep it short."
+ },
+ "feat.tortoise_migration.headline": {
+  "en": "You covered a giant tortoise's migration.",
+  "comment": "Headline for the feat 'a giant tortoise's migration'. One short whole sentence."
+ },
+ "feat.tortoise_migration.story": {
+  "en": "Galápagos giant tortoises cover about 3.7 miles in two to three weeks.",
+  "comment": "One or two sentences under the headline for 'a giant tortoise's migration'. Use only these facts."
+ },
+ "feat.polar_bear_day.name": {
+  "en": "a polar bear's day",
+  "comment": "Name of a feat, used inside sentences such as 'Next: %@' and 'You just ran %@.'. Add an article only if your sentences need it. Keep it short."
+ },
+ "feat.polar_bear_day.headline": {
+  "en": "You covered a polar bear's day.",
+  "comment": "Headline for the feat 'a polar bear's day'. One short whole sentence."
+ },
+ "feat.polar_bear_day.story": {
+  "en": "It depends a lot on the sea ice.",
+  "comment": "One or two sentences under the headline for 'a polar bear's day'. Use only these facts."
+ },
+ "feat.cheetah_day.name": {
+  "en": "a cheetah's day",
+  "comment": "Name of a feat, used inside sentences such as 'Next: %@' and 'You just ran %@.'. Add an article only if your sentences need it. Keep it short."
+ },
+ "feat.cheetah_day.headline": {
+  "en": "You covered a cheetah's day.",
+  "comment": "Headline for the feat 'a cheetah's day'. One short whole sentence."
+ },
+ "feat.cheetah_day.story": {
+  "en": "Nearly 6.8 miles in one study in the Kalahari.",
+  "comment": "One or two sentences under the headline for 'a cheetah's day'. Use only these facts."
+ },
+ "feat.cat_day.name": {
+  "en": "a house cat's day outdoors",
+  "comment": "Name of a feat, used inside sentences such as 'Next: %@' and 'You just ran %@.'. Add an article only if your sentences need it. Keep it short."
+ },
+ "feat.cat_day.headline": {
+  "en": "You covered a house cat's day outdoors.",
+  "comment": "Headline for the feat 'a house cat's day outdoors'. One short whole sentence."
+ },
+ "feat.cat_day.story": {
+  "en": "The middle result for cats tracked in Denmark.",
+  "comment": "One or two sentences under the headline for 'a house cat's day outdoors'. Use only these facts."
+ },
+ "feat.bar_headed_goose.name": {
+  "en": "a bar-headed goose's flight",
+  "comment": "Name of a feat, used inside sentences such as 'Next: %@' and 'You just ran %@.'. Add an article only if your sentences need it. Keep it short."
+ },
+ "feat.bar_headed_goose.headline": {
+  "en": "You climbed as high as the geese fly.",
+  "comment": "Headline for the feat 'a bar-headed goose's flight'. One short whole sentence."
+ },
+ "feat.bar_headed_goose.story": {
+  "en": "Tracked geese have flown as high as 23,920 feet.",
+  "comment": "One or two sentences under the headline for 'a bar-headed goose's flight'. Use only these facts."
+ },
+ "feat.colosseum_height.name": {
+  "en": "the Colosseum",
+  "comment": "Name of a feat, used inside sentences such as 'Next: %@' and 'You just ran %@.'. Add an article only if your sentences need it. Keep it short."
+ },
+ "feat.colosseum_height.headline": {
+  "en": "You climbed the height of the Colosseum.",
+  "comment": "Headline for the feat 'the Colosseum'. One short whole sentence."
+ },
+ "feat.colosseum_height.story": {
+  "en": "About 159 feet high, counting its cornices and attic.",
+  "comment": "One or two sentences under the headline for 'the Colosseum'. Use only these facts."
+ },
+ "feat.arc_de_triomphe_height.name": {
+  "en": "the Arc de Triomphe",
+  "comment": "Name of a feat, used inside sentences such as 'Next: %@' and 'You just ran %@.'. Add an article only if your sentences need it. Keep it short."
+ },
+ "feat.arc_de_triomphe_height.headline": {
+  "en": "You climbed the height of the Arc de Triomphe.",
+  "comment": "Headline for the feat 'the Arc de Triomphe'. One short whole sentence."
+ },
+ "feat.arc_de_triomphe_height.story": {
+  "en": "About 164 feet high, with 284 steps.",
+  "comment": "One or two sentences under the headline for 'the Arc de Triomphe'. Use only these facts."
+ },
+ "feat.atomium_height.name": {
+  "en": "the Atomium",
+  "comment": "Name of a feat, used inside sentences such as 'Next: %@' and 'You just ran %@.'. Add an article only if your sentences need it. Keep it short."
+ },
+ "feat.atomium_height.headline": {
+  "en": "You climbed the height of the Atomium.",
+  "comment": "Headline for the feat 'the Atomium'. One short whole sentence."
+ },
+ "feat.atomium_height.story": {
+  "en": "Brussels built it for the 1958 world's fair, 335 feet tall.",
+  "comment": "One or two sentences under the headline for 'the Atomium'. Use only these facts."
+ },
+ "feat.bruges_belfry.name": {
+  "en": "the Belfry of Bruges",
+  "comment": "Name of a feat, used inside sentences such as 'Next: %@' and 'You just ran %@.'. Add an article only if your sentences need it. Keep it short."
+ },
+ "feat.bruges_belfry.headline": {
+  "en": "You climbed the height of the Belfry of Bruges.",
+  "comment": "Headline for the feat 'the Belfry of Bruges'. One short whole sentence."
+ },
+ "feat.bruges_belfry.story": {
+  "en": "272 feet high, with 366 steps to the top.",
+  "comment": "One or two sentences under the headline for 'the Belfry of Bruges'. Use only these facts."
+ },
+ "feat.pisa_height.name": {
+  "en": "the Leaning Tower of Pisa",
+  "comment": "Name of a feat, used inside sentences such as 'Next: %@' and 'You just ran %@.'. Add an article only if your sentences need it. Keep it short."
+ },
+ "feat.pisa_height.headline": {
+  "en": "You climbed the height of the Leaning Tower of Pisa.",
+  "comment": "Headline for the feat 'the Leaning Tower of Pisa'. One short whole sentence."
+ },
+ "feat.pisa_height.story": {
+  "en": "About 184 feet above the ground.",
+  "comment": "One or two sentences under the headline for 'the Leaning Tower of Pisa'. Use only these facts."
+ },
+ "feat.giotto_campanile.name": {
+  "en": "Giotto's bell tower",
+  "comment": "Name of a feat, used inside sentences such as 'Next: %@' and 'You just ran %@.'. Add an article only if your sentences need it. Keep it short."
+ },
+ "feat.giotto_campanile.headline": {
+  "en": "You climbed the height of Giotto's bell tower.",
+  "comment": "Headline for the feat 'Giotto's bell tower'. One short whole sentence."
+ },
+ "feat.giotto_campanile.story": {
+  "en": "The bell tower in Florence has 414 steps.",
+  "comment": "One or two sentences under the headline for 'Giotto's bell tower'. Use only these facts."
+ },
+ "feat.st_peters_dome.name": {
+  "en": "the dome of St Peter's",
+  "comment": "Name of a feat, used inside sentences such as 'Next: %@' and 'You just ran %@.'. Add an article only if your sentences need it. Keep it short."
+ },
+ "feat.st_peters_dome.headline": {
+  "en": "You climbed the height of the dome of St Peter's.",
+  "comment": "Headline for the feat 'the dome of St Peter's'. One short whole sentence."
+ },
+ "feat.st_peters_dome.story": {
+  "en": "437 feet from the street to the cross.",
+  "comment": "One or two sentences under the headline for 'the dome of St Peter's'. Use only these facts."
+ },
+ "feat.acropolis_rock.name": {
+  "en": "the Acropolis rock",
+  "comment": "Name of a feat, used inside sentences such as 'Next: %@' and 'You just ran %@.'. Add an article only if your sentences need it. Keep it short."
+ },
+ "feat.acropolis_rock.headline": {
+  "en": "You climbed the height of the Acropolis rock.",
+  "comment": "Headline for the feat 'the Acropolis rock'. One short whole sentence."
+ },
+ "feat.acropolis_rock.story": {
+  "en": "The rock rises about 230 feet above the plain around it.",
+  "comment": "One or two sentences under the headline for 'the Acropolis rock'. Use only these facts."
+ },
+ "feat.lycabettus.name": {
+  "en": "Mount Lycabettus",
+  "comment": "Name of a feat, used inside sentences such as 'Next: %@' and 'You just ran %@.'. Add an article only if your sentences need it. Keep it short."
+ },
+ "feat.lycabettus.headline": {
+  "en": "You climbed the height of Mount Lycabettus.",
+  "comment": "Headline for the feat 'Mount Lycabettus'. One short whole sentence."
+ },
+ "feat.lycabettus.story": {
+  "en": "The Athens hill stands 909 feet above sea level.",
+  "comment": "One or two sentences under the headline for 'Mount Lycabettus'. Use only these facts."
+ },
+ "feat.palamidi_hill.name": {
+  "en": "the Palamidi hill",
+  "comment": "Name of a feat, used inside sentences such as 'Next: %@' and 'You just ran %@.'. Add an article only if your sentences need it. Keep it short."
+ },
+ "feat.palamidi_hill.headline": {
+  "en": "You climbed the height of the Palamidi hill.",
+  "comment": "Headline for the feat 'the Palamidi hill'. One short whole sentence."
+ },
+ "feat.palamidi_hill.story": {
+  "en": "The fortress hill at Nafplio is 709 feet high, with 857 steps.",
+  "comment": "One or two sentences under the headline for 'the Palamidi hill'. Use only these facts."
+ },
+ "feat.acrocorinth_rock.name": {
+  "en": "the rock of Acrocorinth",
+  "comment": "Name of a feat, used inside sentences such as 'Next: %@' and 'You just ran %@.'. Add an article only if your sentences need it. Keep it short."
+ },
+ "feat.acrocorinth_rock.headline": {
+  "en": "You climbed the height of the rock of Acrocorinth.",
+  "comment": "Headline for the feat 'the rock of Acrocorinth'. One short whole sentence."
+ },
+ "feat.acrocorinth_rock.story": {
+  "en": "About 1,886 feet at the summit, though sources differ.",
+  "comment": "One or two sentences under the headline for 'the rock of Acrocorinth'. Use only these facts."
+ },
+ "feat.monument_london.name": {
+  "en": "the Monument",
+  "comment": "Name of a feat, used inside sentences such as 'Next: %@' and 'You just ran %@.'. Add an article only if your sentences need it. Keep it short."
+ },
+ "feat.monument_london.headline": {
+  "en": "You climbed the height of the Monument.",
+  "comment": "Headline for the feat 'the Monument'. One short whole sentence."
+ },
+ "feat.monument_london.story": {
+  "en": "The memorial to the Great Fire of London has 311 steps.",
+  "comment": "One or two sentences under the headline for 'the Monument'. Use only these facts."
+ },
+ "feat.nelsons_column.name": {
+  "en": "Nelson's Column",
+  "comment": "Name of a feat, used inside sentences such as 'Next: %@' and 'You just ran %@.'. Add an article only if your sentences need it. Keep it short."
+ },
+ "feat.nelsons_column.headline": {
+  "en": "You climbed the height of Nelson's Column.",
+  "comment": "Headline for the feat 'Nelson's Column'. One short whole sentence."
+ },
+ "feat.nelsons_column.story": {
+  "en": "169 feet from pedestal to hat.",
+  "comment": "One or two sentences under the headline for 'Nelson's Column'. Use only these facts."
+ },
+ "feat.tower_of_hercules.name": {
+  "en": "the Tower of Hercules",
+  "comment": "Name of a feat, used inside sentences such as 'Next: %@' and 'You just ran %@.'. Add an article only if your sentences need it. Keep it short."
+ },
+ "feat.tower_of_hercules.headline": {
+  "en": "You climbed the height of the Tower of Hercules.",
+  "comment": "Headline for the feat 'the Tower of Hercules'. One short whole sentence."
+ },
+ "feat.tower_of_hercules.story": {
+  "en": "The Roman lighthouse at A Coruña is 180 feet tall.",
+  "comment": "One or two sentences under the headline for 'the Tower of Hercules'. Use only these facts."
+ },
+ "feat.eiffel_first_floor.name": {
+  "en": "the Eiffel Tower's first floor",
+  "comment": "Name of a feat, used inside sentences such as 'Next: %@' and 'You just ran %@.'. Add an article only if your sentences need it. Keep it short."
+ },
+ "feat.eiffel_first_floor.headline": {
+  "en": "You climbed the height of the Eiffel Tower's first floor.",
+  "comment": "Headline for the feat 'the Eiffel Tower's first floor'. One short whole sentence."
+ },
+ "feat.eiffel_first_floor.story": {
+  "en": "The first floor is about 187 feet up.",
+  "comment": "One or two sentences under the headline for 'the Eiffel Tower's first floor'. Use only these facts."
+ },
+ "feat.eiffel_second_floor.name": {
+  "en": "the Eiffel Tower's second floor",
+  "comment": "Name of a feat, used inside sentences such as 'Next: %@' and 'You just ran %@.'. Add an article only if your sentences need it. Keep it short."
+ },
+ "feat.eiffel_second_floor.headline": {
+  "en": "You climbed the height of the Eiffel Tower's second floor.",
+  "comment": "Headline for the feat 'the Eiffel Tower's second floor'. One short whole sentence."
+ },
+ "feat.eiffel_second_floor.story": {
+  "en": "The second floor is about 381 feet up, 674 steps.",
+  "comment": "One or two sentences under the headline for 'the Eiffel Tower's second floor'. Use only these facts."
+ },
+ "feat.eiffel_tower_height.name": {
+  "en": "the Eiffel Tower",
+  "comment": "Name of a feat, used inside sentences such as 'Next: %@' and 'You just ran %@.'. Add an article only if your sentences need it. Keep it short."
+ },
+ "feat.eiffel_tower_height.headline": {
+  "en": "You climbed the height of the Eiffel Tower.",
+  "comment": "Headline for the feat 'the Eiffel Tower'. One short whole sentence."
+ },
+ "feat.eiffel_tower_height.story": {
+  "en": "1,083 feet since a new antenna went up in 2022.",
+  "comment": "One or two sentences under the headline for 'the Eiffel Tower'. Use only these facts."
+ },
+ "feat.cologne_cathedral.name": {
+  "en": "Cologne Cathedral's south tower",
+  "comment": "Name of a feat, used inside sentences such as 'Next: %@' and 'You just ran %@.'. Add an article only if your sentences need it. Keep it short."
+ },
+ "feat.cologne_cathedral.headline": {
+  "en": "You climbed to the viewing platform of Cologne Cathedral.",
+  "comment": "Headline for the feat 'Cologne Cathedral's south tower'. One short whole sentence."
+ },
+ "feat.cologne_cathedral.story": {
+  "en": "533 steps to a platform about 318 feet up.",
+  "comment": "One or two sentences under the headline for 'Cologne Cathedral's south tower'. Use only these facts."
+ },
+ "feat.ulm_minster.name": {
+  "en": "Ulm Minster",
+  "comment": "Name of a feat, used inside sentences such as 'Next: %@' and 'You just ran %@.'. Add an article only if your sentences need it. Keep it short."
+ },
+ "feat.ulm_minster.headline": {
+  "en": "You climbed the height of Ulm Minster.",
+  "comment": "Headline for the feat 'Ulm Minster'. One short whole sentence."
+ },
+ "feat.ulm_minster.story": {
+  "en": "530 feet tall, with 768 steps.",
+  "comment": "One or two sentences under the headline for 'Ulm Minster'. Use only these facts."
+ },
+ "feat.berlin_tv_tower.name": {
+  "en": "the Berlin TV Tower",
+  "comment": "Name of a feat, used inside sentences such as 'Next: %@' and 'You just ran %@.'. Add an article only if your sentences need it. Keep it short."
+ },
+ "feat.berlin_tv_tower.headline": {
+  "en": "You climbed the height of the Berlin TV Tower.",
+  "comment": "Headline for the feat 'the Berlin TV Tower'. One short whole sentence."
+ },
+ "feat.berlin_tv_tower.story": {
+  "en": "Its height includes the antenna.",
+  "comment": "One or two sentences under the headline for 'the Berlin TV Tower'. Use only these facts."
+ },
+ "feat.brandenburg_gate.name": {
+  "en": "the Brandenburg Gate",
+  "comment": "Name of a feat, used inside sentences such as 'Next: %@' and 'You just ran %@.'. Add an article only if your sentences need it. Keep it short."
+ },
+ "feat.brandenburg_gate.headline": {
+  "en": "You climbed the height of the Brandenburg Gate.",
+  "comment": "Headline for the feat 'the Brandenburg Gate'. One short whole sentence."
+ },
+ "feat.brandenburg_gate.story": {
+  "en": "Berlin's best-known gate.",
+  "comment": "One or two sentences under the headline for 'the Brandenburg Gate'. Use only these facts."
+ },
+ "feat.grossglockner.name": {
+  "en": "the Grossglockner",
+  "comment": "Name of a feat, used inside sentences such as 'Next: %@' and 'You just ran %@.'. Add an article only if your sentences need it. Keep it short."
+ },
+ "feat.grossglockner.headline": {
+  "en": "You climbed the height of the Grossglockner.",
+  "comment": "Headline for the feat 'the Grossglockner'. One short whole sentence."
+ },
+ "feat.grossglockner.story": {
+  "en": "Austria's highest mountain, 12,460 feet above sea level.",
+  "comment": "One or two sentences under the headline for 'the Grossglockner'. Use only these facts."
+ },
+ "feat.stephansdom_tower.name": {
+  "en": "St Stephen's south tower in Vienna",
+  "comment": "Name of a feat, used inside sentences such as 'Next: %@' and 'You just ran %@.'. Add an article only if your sentences need it. Keep it short."
+ },
+ "feat.stephansdom_tower.headline": {
+  "en": "You climbed the height of St Stephen's south tower in Vienna.",
+  "comment": "Headline for the feat 'St Stephen's south tower in Vienna'. One short whole sentence."
+ },
+ "feat.stephansdom_tower.story": {
+  "en": "The tower is 446 feet high, with 343 steps to its viewing room.",
+  "comment": "One or two sentences under the headline for 'St Stephen's south tower in Vienna'. Use only these facts."
+ },
+ "feat.riesenrad.name": {
+  "en": "the Vienna Giant Ferris Wheel",
+  "comment": "Name of a feat, used inside sentences such as 'Next: %@' and 'You just ran %@.'. Add an article only if your sentences need it. Keep it short."
+ },
+ "feat.riesenrad.headline": {
+  "en": "You climbed the height of the Vienna Giant Ferris Wheel.",
+  "comment": "Headline for the feat 'the Vienna Giant Ferris Wheel'. One short whole sentence."
+ },
+ "feat.riesenrad.story": {
+  "en": "It first turned in 1897.",
+  "comment": "One or two sentences under the headline for 'the Vienna Giant Ferris Wheel'. Use only these facts."
+ },
+ "feat.niesen_stairs.name": {
+  "en": "the Niesen stairway",
+  "comment": "Name of a feat, used inside sentences such as 'Next: %@' and 'You just ran %@.'. Add an article only if your sentences need it. Keep it short."
+ },
+ "feat.niesen_stairs.headline": {
+  "en": "You climbed the height of the Niesen stairway.",
+  "comment": "Headline for the feat 'the Niesen stairway'. One short whole sentence."
+ },
+ "feat.niesen_stairs.story": {
+  "en": "11,674 steps, described by its operator as the world's longest staircase.",
+  "comment": "One or two sentences under the headline for 'the Niesen stairway'. Use only these facts."
+ },
+ "feat.jet_deau.name": {
+  "en": "the Jet d'Eau",
+  "comment": "Name of a feat, used inside sentences such as 'Next: %@' and 'You just ran %@.'. Add an article only if your sentences need it. Keep it short."
+ },
+ "feat.jet_deau.headline": {
+  "en": "You climbed the height of the Jet d'Eau.",
+  "comment": "Headline for the feat 'the Jet d'Eau'. One short whole sentence."
+ },
+ "feat.jet_deau.story": {
+  "en": "Geneva's fountain throws water about 459 feet up.",
+  "comment": "One or two sentences under the headline for 'the Jet d'Eau'. Use only these facts."
+ },
+ "feat.galata_tower.name": {
+  "en": "the Galata Tower",
+  "comment": "Name of a feat, used inside sentences such as 'Next: %@' and 'You just ran %@.'. Add an article only if your sentences need it. Keep it short."
+ },
+ "feat.galata_tower.headline": {
+  "en": "You climbed the height of the Galata Tower.",
+  "comment": "Headline for the feat 'the Galata Tower'. One short whole sentence."
+ },
+ "feat.galata_tower.story": {
+  "en": "205 feet of architectural height in Istanbul.",
+  "comment": "One or two sentences under the headline for 'the Galata Tower'. Use only these facts."
+ },
+ "feat.koutoubia_minaret.name": {
+  "en": "the Koutoubia minaret",
+  "comment": "Name of a feat, used inside sentences such as 'Next: %@' and 'You just ran %@.'. Add an article only if your sentences need it. Keep it short."
+ },
+ "feat.koutoubia_minaret.headline": {
+  "en": "You climbed the height of the Koutoubia minaret.",
+  "comment": "Headline for the feat 'the Koutoubia minaret'. One short whole sentence."
+ },
+ "feat.koutoubia_minaret.story": {
+  "en": "It has a ramp inside instead of stairs.",
+  "comment": "One or two sentences under the headline for 'the Koutoubia minaret'. Use only these facts."
+ },
+ "feat.great_pyramid_height.name": {
+  "en": "the Great Pyramid as built",
+  "comment": "Name of a feat, used inside sentences such as 'Next: %@' and 'You just ran %@.'. Add an article only if your sentences need it. Keep it short."
+ },
+ "feat.great_pyramid_height.headline": {
+  "en": "You climbed the height of the Great Pyramid as built.",
+  "comment": "Headline for the feat 'the Great Pyramid as built'. One short whole sentence."
+ },
+ "feat.great_pyramid_height.story": {
+  "en": "481 feet when it was new, about 454 feet today.",
+  "comment": "One or two sentences under the headline for 'the Great Pyramid as built'. Use only these facts."
+ },
+ "feat.qutub_minar.name": {
+  "en": "the Qutub Minar",
+  "comment": "Name of a feat, used inside sentences such as 'Next: %@' and 'You just ran %@.'. Add an article only if your sentences need it. Keep it short."
+ },
+ "feat.qutub_minar.headline": {
+  "en": "You climbed the height of the Qutub Minar.",
+  "comment": "Headline for the feat 'the Qutub Minar'. One short whole sentence."
+ },
+ "feat.qutub_minar.story": {
+  "en": "The Delhi minaret is 238 feet tall, with 379 steps.",
+  "comment": "One or two sentences under the headline for 'the Qutub Minar'. Use only these facts."
+ },
+ "feat.charminar.name": {
+  "en": "the Charminar",
+  "comment": "Name of a feat, used inside sentences such as 'Next: %@' and 'You just ran %@.'. Add an article only if your sentences need it. Keep it short."
+ },
+ "feat.charminar.headline": {
+  "en": "You climbed the height of the Charminar.",
+  "comment": "Headline for the feat 'the Charminar'. One short whole sentence."
+ },
+ "feat.charminar.story": {
+  "en": "Hyderabad's monument, with 149 steps inside each minaret.",
+  "comment": "One or two sentences under the headline for 'the Charminar'. Use only these facts."
+ },
+ "feat.statue_of_liberty.name": {
+  "en": "the Statue of Liberty and its pedestal",
+  "comment": "Name of a feat, used inside sentences such as 'Next: %@' and 'You just ran %@.'. Add an article only if your sentences need it. Keep it short."
+ },
+ "feat.statue_of_liberty.headline": {
+  "en": "You climbed the height of the Statue of Liberty and its pedestal.",
+  "comment": "Headline for the feat 'the Statue of Liberty and its pedestal'. One short whole sentence."
+ },
+ "feat.statue_of_liberty.story": {
+  "en": "The statue is 151 feet tall on a pedestal of 154 feet.",
+  "comment": "One or two sentences under the headline for 'the Statue of Liberty and its pedestal'. Use only these facts."
+ },
+ "feat.cape_hatteras.name": {
+  "en": "Cape Hatteras Lighthouse",
+  "comment": "Name of a feat, used inside sentences such as 'Next: %@' and 'You just ran %@.'. Add an article only if your sentences need it. Keep it short."
+ },
+ "feat.cape_hatteras.headline": {
+  "en": "You climbed the height of Cape Hatteras Lighthouse.",
+  "comment": "Headline for the feat 'Cape Hatteras Lighthouse'. One short whole sentence."
+ },
+ "feat.cape_hatteras.story": {
+  "en": "257 steps, which keepers climbed carrying fuel.",
+  "comment": "One or two sentences under the headline for 'Cape Hatteras Lighthouse'. Use only these facts."
+ },
+ "feat.golden_gate_tower.name": {
+  "en": "a Golden Gate tower",
+  "comment": "Name of a feat, used inside sentences such as 'Next: %@' and 'You just ran %@.'. Add an article only if your sentences need it. Keep it short."
+ },
+ "feat.golden_gate_tower.headline": {
+  "en": "You climbed the height of a Golden Gate tower.",
+  "comment": "Headline for the feat 'a Golden Gate tower'. One short whole sentence."
+ },
+ "feat.golden_gate_tower.story": {
+  "en": "Each tower stands 745 feet above the water.",
+  "comment": "One or two sentences under the headline for 'a Golden Gate tower'. Use only these facts."
+ },
+ "feat.empire_run_up.name": {
+  "en": "the Empire State Building Run-Up",
+  "comment": "Name of a feat, used inside sentences such as 'Next: %@' and 'You just ran %@.'. Add an article only if your sentences need it. Keep it short."
+ },
+ "feat.empire_run_up.headline": {
+  "en": "You climbed the Empire State Building Run-Up.",
+  "comment": "Headline for the feat 'the Empire State Building Run-Up'. One short whole sentence."
+ },
+ "feat.empire_run_up.story": {
+  "en": "1,576 steps, about 1,050 feet of climbing.",
+  "comment": "One or two sentences under the headline for 'the Empire State Building Run-Up'. Use only these facts."
+ },
+ "feat.torre_latino.name": {
+  "en": "the Torre Latinoamericana",
+  "comment": "Name of a feat, used inside sentences such as 'Next: %@' and 'You just ran %@.'. Add an article only if your sentences need it. Keep it short."
+ },
+ "feat.torre_latino.headline": {
+  "en": "You climbed the height of the Torre Latinoamericana.",
+  "comment": "Headline for the feat 'the Torre Latinoamericana'. One short whole sentence."
+ },
+ "feat.torre_latino.story": {
+  "en": "The Mexico City tower, without its antenna.",
+  "comment": "One or two sentences under the headline for 'the Torre Latinoamericana'. Use only these facts."
+ },
+ "feat.sugarloaf.name": {
+  "en": "Sugarloaf Mountain",
+  "comment": "Name of a feat, used inside sentences such as 'Next: %@' and 'You just ran %@.'. Add an article only if your sentences need it. Keep it short."
+ },
+ "feat.sugarloaf.headline": {
+  "en": "You climbed the height of Sugarloaf Mountain.",
+  "comment": "Headline for the feat 'Sugarloaf Mountain'. One short whole sentence."
+ },
+ "feat.sugarloaf.story": {
+  "en": "Measured from the harbour in Rio.",
+  "comment": "One or two sentences under the headline for 'Sugarloaf Mountain'. Use only these facts."
+ },
+ "feat.elevador_lacerda.name": {
+  "en": "the Lacerda Elevator",
+  "comment": "Name of a feat, used inside sentences such as 'Next: %@' and 'You just ran %@.'. Add an article only if your sentences need it. Keep it short."
+ },
+ "feat.elevador_lacerda.headline": {
+  "en": "You climbed the height of the Lacerda Elevator.",
+  "comment": "Headline for the feat 'the Lacerda Elevator'. One short whole sentence."
+ },
+ "feat.elevador_lacerda.story": {
+  "en": "Salvador's lift between the lower and upper city.",
+  "comment": "One or two sentences under the headline for 'the Lacerda Elevator'. Use only these facts."
+ },
+ "feat.sydney_bridge_summit.name": {
+  "en": "the summit of the Sydney Harbour Bridge",
+  "comment": "Name of a feat, used inside sentences such as 'Next: %@' and 'You just ran %@.'. Add an article only if your sentences need it. Keep it short."
+ },
+ "feat.sydney_bridge_summit.headline": {
+  "en": "You climbed the height of the summit of the Sydney Harbour Bridge.",
+  "comment": "Headline for the feat 'the summit of the Sydney Harbour Bridge'. One short whole sentence."
+ },
+ "feat.sydney_bridge_summit.story": {
+  "en": "The summit is 440 feet above sea level.",
+  "comment": "One or two sentences under the headline for 'the summit of the Sydney Harbour Bridge'. Use only these facts."
+ },
+ "feat.taipei_101.name": {
+  "en": "Taipei 101",
+  "comment": "Name of a feat, used inside sentences such as 'Next: %@' and 'You just ran %@.'. Add an article only if your sentences need it. Keep it short."
+ },
+ "feat.taipei_101.headline": {
+  "en": "You climbed the height of Taipei 101.",
+  "comment": "Headline for the feat 'Taipei 101'. One short whole sentence."
+ },
+ "feat.taipei_101.story": {
+  "en": "Its height includes the spire.",
+  "comment": "One or two sentences under the headline for 'Taipei 101'. Use only these facts."
+ },
+ "feat.yushan.name": {
+  "en": "Yushan",
+  "comment": "Name of a feat, used inside sentences such as 'Next: %@' and 'You just ran %@.'. Add an article only if your sentences need it. Keep it short."
+ },
+ "feat.yushan.headline": {
+  "en": "You climbed the height of Yushan.",
+  "comment": "Headline for the feat 'Yushan'. One short whole sentence."
+ },
+ "feat.yushan.story": {
+  "en": "Taiwan's highest mountain, 12,970 feet.",
+  "comment": "One or two sentences under the headline for 'Yushan'. Use only these facts."
+ },
+ "feat.victoria_peak.name": {
+  "en": "Victoria Peak",
+  "comment": "Name of a feat, used inside sentences such as 'Next: %@' and 'You just ran %@.'. Add an article only if your sentences need it. Keep it short."
+ },
+ "feat.victoria_peak.headline": {
+  "en": "You climbed the height of Victoria Peak.",
+  "comment": "Headline for the feat 'Victoria Peak'. One short whole sentence."
+ },
+ "feat.victoria_peak.story": {
+  "en": "The highest point on Hong Kong Island.",
+  "comment": "One or two sentences under the headline for 'Victoria Peak'. Use only these facts."
+ },
+ "feat.mid_levels_escalator.name": {
+  "en": "the Mid-Levels escalator",
+  "comment": "Name of a feat, used inside sentences such as 'Next: %@' and 'You just ran %@.'. Add an article only if your sentences need it. Keep it short."
+ },
+ "feat.mid_levels_escalator.headline": {
+  "en": "You climbed the height of the Mid-Levels escalator.",
+  "comment": "Headline for the feat 'the Mid-Levels escalator'. One short whole sentence."
+ },
+ "feat.mid_levels_escalator.story": {
+  "en": "The covered escalators climb about 443 feet in all.",
+  "comment": "One or two sentences under the headline for 'the Mid-Levels escalator'. Use only these facts."
+ },
+ "feat.tokyo_tower.name": {
+  "en": "Tokyo Tower",
+  "comment": "Name of a feat, used inside sentences such as 'Next: %@' and 'You just ran %@.'. Add an article only if your sentences need it. Keep it short."
+ },
+ "feat.tokyo_tower.headline": {
+  "en": "You climbed the height of Tokyo Tower.",
+  "comment": "Headline for the feat 'Tokyo Tower'. One short whole sentence."
+ },
+ "feat.tokyo_tower.story": {
+  "en": "1,093 feet to the tip of the antenna.",
+  "comment": "One or two sentences under the headline for 'Tokyo Tower'. Use only these facts."
+ },
+ "feat.tokyo_skytree.name": {
+  "en": "Tokyo Skytree",
+  "comment": "Name of a feat, used inside sentences such as 'Next: %@' and 'You just ran %@.'. Add an article only if your sentences need it. Keep it short."
+ },
+ "feat.tokyo_skytree.headline": {
+  "en": "You climbed the height of Tokyo Skytree.",
+  "comment": "Headline for the feat 'Tokyo Skytree'. One short whole sentence."
+ },
+ "feat.tokyo_skytree.story": {
+  "en": "Its height runs to the very tip.",
+  "comment": "One or two sentences under the headline for 'Tokyo Skytree'. Use only these facts."
+ },
+ "feat.mount_inari.name": {
+  "en": "Mount Inari",
+  "comment": "Name of a feat, used inside sentences such as 'Next: %@' and 'You just ran %@.'. Add an article only if your sentences need it. Keep it short."
+ },
+ "feat.mount_inari.headline": {
+  "en": "You climbed the height of Mount Inari.",
+  "comment": "Headline for the feat 'Mount Inari'. One short whole sentence."
+ },
+ "feat.mount_inari.story": {
+  "en": "The summit is 764 feet up.",
+  "comment": "One or two sentences under the headline for 'Mount Inari'. Use only these facts."
+ },
+ "feat.fuji_yoshida.name": {
+  "en": "Mount Fuji's Yoshida trail",
+  "comment": "Name of a feat, used inside sentences such as 'Next: %@' and 'You just ran %@.'. Add an article only if your sentences need it. Keep it short."
+ },
+ "feat.fuji_yoshida.headline": {
+  "en": "You climbed as much as the Yoshida trail up Fuji.",
+  "comment": "Headline for the feat 'Mount Fuji's Yoshida trail'. One short whole sentence."
+ },
+ "feat.fuji_yoshida.story": {
+  "en": "About 4,760 feet of climbing from the trailhead.",
+  "comment": "One or two sentences under the headline for 'Mount Fuji's Yoshida trail'. Use only these facts."
+ },
+ "feat.lotte_world_tower.name": {
+  "en": "the Lotte World Tower",
+  "comment": "Name of a feat, used inside sentences such as 'Next: %@' and 'You just ran %@.'. Add an article only if your sentences need it. Keep it short."
+ },
+ "feat.lotte_world_tower.headline": {
+  "en": "You climbed the height of the Lotte World Tower.",
+  "comment": "Headline for the feat 'the Lotte World Tower'. One short whole sentence."
+ },
+ "feat.lotte_world_tower.story": {
+  "en": "The Sky Run climbs 2,917 stairs, 123 floors.",
+  "comment": "One or two sentences under the headline for 'the Lotte World Tower'. Use only these facts."
+ },
+ "feat.n_seoul_tower.name": {
+  "en": "N Seoul Tower",
+  "comment": "Name of a feat, used inside sentences such as 'Next: %@' and 'You just ran %@.'. Add an article only if your sentences need it. Keep it short."
+ },
+ "feat.n_seoul_tower.headline": {
+  "en": "You climbed the height of N Seoul Tower.",
+  "comment": "Headline for the feat 'N Seoul Tower'. One short whole sentence."
+ },
+ "feat.n_seoul_tower.story": {
+  "en": "The tower alone, without the hill under it.",
+  "comment": "One or two sentences under the headline for 'N Seoul Tower'. Use only these facts."
+ },
+ "feat.mount_tai_bends.name": {
+  "en": "the Eighteen Bends of Mount Tai",
+  "comment": "Name of a feat, used inside sentences such as 'Next: %@' and 'You just ran %@.'. Add an article only if your sentences need it. Keep it short."
+ },
+ "feat.mount_tai_bends.headline": {
+  "en": "You climbed the height of the Eighteen Bends of Mount Tai.",
+  "comment": "Headline for the feat 'the Eighteen Bends of Mount Tai'. One short whole sentence."
+ },
+ "feat.mount_tai_bends.story": {
+  "en": "The last stretch to the summit rises 1,312 feet over more than 1,600 steps.",
+  "comment": "One or two sentences under the headline for 'the Eighteen Bends of Mount Tai'. Use only these facts."
+ },
+ "feat.cave_of_hira.name": {
+  "en": "the climb to the Cave of Hira",
+  "comment": "Name of a feat, used inside sentences such as 'Next: %@' and 'You just ran %@.'. Add an article only if your sentences need it. Keep it short."
+ },
+ "feat.cave_of_hira.headline": {
+  "en": "You climbed as high as the Cave of Hira.",
+  "comment": "Headline for the feat 'the climb to the Cave of Hira'. One short whole sentence."
+ },
+ "feat.cave_of_hira.story": {
+  "en": "The cave is about 886 feet above the foot of the mountain.",
+  "comment": "One or two sentences under the headline for 'the climb to the Cave of Hira'. Use only these facts."
+ },
+ "feat.burj_khalifa.name": {
+  "en": "the Burj Khalifa",
+  "comment": "Name of a feat, used inside sentences such as 'Next: %@' and 'You just ran %@.'. Add an article only if your sentences need it. Keep it short."
+ },
+ "feat.burj_khalifa.headline": {
+  "en": "You climbed the height of the Burj Khalifa.",
+  "comment": "Headline for the feat 'the Burj Khalifa'. One short whole sentence."
+ },
+ "feat.burj_khalifa.story": {
+  "en": "Its height counts to the roof of the spire.",
+  "comment": "One or two sentences under the headline for 'the Burj Khalifa'. Use only these facts."
+ },
+ "feat.cn_tower_deck.name": {
+  "en": "the CN Tower's lookout",
+  "comment": "Name of a feat, used inside sentences such as 'Next: %@' and 'You just ran %@.'. Add an article only if your sentences need it. Keep it short."
+ },
+ "feat.cn_tower_deck.headline": {
+  "en": "You climbed the height of the CN Tower's lookout.",
+  "comment": "Headline for the feat 'the CN Tower's lookout'. One short whole sentence."
+ },
+ "feat.cn_tower_deck.story": {
+  "en": "Toronto's main observation level is 1,135 feet up.",
+  "comment": "One or two sentences under the headline for 'the CN Tower's lookout'. Use only these facts."
+ },
+ "feat.montmorency_falls.name": {
+  "en": "Montmorency Falls",
+  "comment": "Name of a feat, used inside sentences such as 'Next: %@' and 'You just ran %@.'. Add an article only if your sentences need it. Keep it short."
+ },
+ "feat.montmorency_falls.headline": {
+  "en": "You climbed the height of Montmorency Falls.",
+  "comment": "Headline for the feat 'Montmorency Falls'. One short whole sentence."
+ },
+ "feat.montmorency_falls.story": {
+  "en": "Taller than Niagara.",
+  "comment": "One or two sentences under the headline for 'Montmorency Falls'. Use only these facts."
+ },
+ "feat.niagara_horseshoe.name": {
+  "en": "the Horseshoe Falls",
+  "comment": "Name of a feat, used inside sentences such as 'Next: %@' and 'You just ran %@.'. Add an article only if your sentences need it. Keep it short."
+ },
+ "feat.niagara_horseshoe.headline": {
+  "en": "You climbed the height of the Horseshoe Falls.",
+  "comment": "Headline for the feat 'the Horseshoe Falls'. One short whole sentence."
+ },
+ "feat.niagara_horseshoe.story": {
+  "en": "The biggest of the falls at Niagara.",
+  "comment": "One or two sentences under the headline for 'the Horseshoe Falls'. Use only these facts."
+ },
+ "feat.hillary_last_day.name": {
+  "en": "the last climb to the top of Everest",
+  "comment": "Name of a feat, used inside sentences such as 'Next: %@' and 'You just ran %@.'. Add an article only if your sentences need it. Keep it short."
+ },
+ "feat.hillary_last_day.headline": {
+  "en": "You climbed as far as Hillary and Tenzing did on summit day.",
+  "comment": "Headline for the feat 'the last climb to the top of Everest'. One short whole sentence."
+ },
+ "feat.hillary_last_day.story": {
+  "en": "On 29 May 1953 they climbed about 1,135 feet from their top camp.",
+  "comment": "One or two sentences under the headline for 'the last climb to the top of Everest'. Use only these facts."
+ },
+ "feat.grand_canyon_climb.name": {
+  "en": "the Bright Angel Trail to Havasupai Gardens",
+  "comment": "Name of a feat, used inside sentences such as 'Next: %@' and 'You just ran %@.'. Add an article only if your sentences need it. Keep it short."
+ },
+ "feat.grand_canyon_climb.headline": {
+  "en": "You climbed the height change of the Bright Angel Trail.",
+  "comment": "Headline for the feat 'the Bright Angel Trail to Havasupai Gardens'. One short whole sentence."
+ },
+ "feat.grand_canyon_climb.story": {
+  "en": "The round trip to Havasupai Gardens changes about 3,030 feet in height.",
+  "comment": "One or two sentences under the headline for 'the Bright Angel Trail to Havasupai Gardens'. Use only these facts."
+ },
+ "feat.llanberis_path.name": {
+  "en": "the Llanberis Path",
+  "comment": "Name of a feat, used inside sentences such as 'Next: %@' and 'You just ran %@.'. Add an article only if your sentences need it. Keep it short."
+ },
+ "feat.llanberis_path.headline": {
+  "en": "You climbed the ascent of the Llanberis Path.",
+  "comment": "Headline for the feat 'the Llanberis Path'. One short whole sentence."
+ },
+ "feat.llanberis_path.story": {
+  "en": "About 3,200 feet of climbing up Snowdon.",
+  "comment": "One or two sentences under the headline for 'the Llanberis Path'. Use only these facts."
+ },
+ "feat.croagh_patrick_climb.name": {
+  "en": "Croagh Patrick",
+  "comment": "Name of a feat, used inside sentences such as 'Next: %@' and 'You just ran %@.'. Add an article only if your sentences need it. Keep it short."
+ },
+ "feat.croagh_patrick_climb.headline": {
+  "en": "You climbed the height of Croagh Patrick.",
+  "comment": "Headline for the feat 'Croagh Patrick'. One short whole sentence."
+ },
+ "feat.croagh_patrick_climb.story": {
+  "en": "The pilgrim trail climbs about 2,460 feet.",
+  "comment": "One or two sentences under the headline for 'Croagh Patrick'. Use only these facts."
+ },
+ "feat.preikestolen.name": {
+  "en": "Preikestolen",
+  "comment": "Name of a feat, used inside sentences such as 'Next: %@' and 'You just ran %@.'. Add an article only if your sentences need it. Keep it short."
+ },
+ "feat.preikestolen.headline": {
+  "en": "You climbed the height of Preikestolen.",
+  "comment": "Headline for the feat 'Preikestolen'. One short whole sentence."
+ },
+ "feat.preikestolen.story": {
+  "en": "The cliff stands 1,982 feet above the fjord.",
+  "comment": "One or two sentences under the headline for 'Preikestolen'. Use only these facts."
+ },
+ "feat.floyen.name": {
+  "en": "Fløyen",
+  "comment": "Name of a feat, used inside sentences such as 'Next: %@' and 'You just ran %@.'. Add an article only if your sentences need it. Keep it short."
+ },
+ "feat.floyen.headline": {
+  "en": "You climbed the height of Fløyen.",
+  "comment": "Headline for the feat 'Fløyen'. One short whole sentence."
+ },
+ "feat.floyen.story": {
+  "en": "Bergen's mountain, a short ride up by funicular.",
+  "comment": "One or two sentences under the headline for 'Fløyen'. Use only these facts."
+ },
+ "feat.turning_torso.name": {
+  "en": "Turning Torso",
+  "comment": "Name of a feat, used inside sentences such as 'Next: %@' and 'You just ran %@.'. Add an article only if your sentences need it. Keep it short."
+ },
+ "feat.turning_torso.headline": {
+  "en": "You climbed the height of Turning Torso.",
+  "comment": "Headline for the feat 'Turning Torso'. One short whole sentence."
+ },
+ "feat.turning_torso.story": {
+  "en": "Malmö's tower twists a quarter turn on the way up.",
+  "comment": "One or two sentences under the headline for 'Turning Torso'. Use only these facts."
+ },
+ "feat.himmelbjerget.name": {
+  "en": "Himmelbjerget",
+  "comment": "Name of a feat, used inside sentences such as 'Next: %@' and 'You just ran %@.'. Add an article only if your sentences need it. Keep it short."
+ },
+ "feat.himmelbjerget.headline": {
+  "en": "You climbed the height of Himmelbjerget.",
+  "comment": "Headline for the feat 'Himmelbjerget'. One short whole sentence."
+ },
+ "feat.himmelbjerget.story": {
+  "en": "Denmark's Sky Mountain.",
+  "comment": "One or two sentences under the headline for 'Himmelbjerget'. Use only these facts."
+ },
+ "feat.rundetaarn.name": {
+  "en": "the Round Tower in Copenhagen",
+  "comment": "Name of a feat, used inside sentences such as 'Next: %@' and 'You just ran %@.'. Add an article only if your sentences need it. Keep it short."
+ },
+ "feat.rundetaarn.headline": {
+  "en": "You climbed the height of the Round Tower in Copenhagen.",
+  "comment": "Headline for the feat 'the Round Tower in Copenhagen'. One short whole sentence."
+ },
+ "feat.rundetaarn.story": {
+  "en": "A spiral ramp leads to the top.",
+  "comment": "One or two sentences under the headline for 'the Round Tower in Copenhagen'. Use only these facts."
+ },
+ "feat.halti.name": {
+  "en": "Halti",
+  "comment": "Name of a feat, used inside sentences such as 'Next: %@' and 'You just ran %@.'. Add an article only if your sentences need it. Keep it short."
+ },
+ "feat.halti.headline": {
+  "en": "You climbed the height of Halti.",
+  "comment": "Headline for the feat 'Halti'. One short whole sentence."
+ },
+ "feat.halti.story": {
+  "en": "The highest point in Finland.",
+  "comment": "One or two sentences under the headline for 'Halti'. Use only these facts."
+ },
+ "feat.helsinki_tower.name": {
+  "en": "the Helsinki Olympic Stadium tower",
+  "comment": "Name of a feat, used inside sentences such as 'Next: %@' and 'You just ran %@.'. Add an article only if your sentences need it. Keep it short."
+ },
+ "feat.helsinki_tower.headline": {
+  "en": "You climbed the height of the Helsinki Olympic Stadium tower.",
+  "comment": "Headline for the feat 'the Helsinki Olympic Stadium tower'. One short whole sentence."
+ },
+ "feat.helsinki_tower.story": {
+  "en": "239 feet tall.",
+  "comment": "One or two sentences under the headline for 'the Helsinki Olympic Stadium tower'. Use only these facts."
+ },
+ "feat.vaalserberg.name": {
+  "en": "the Vaalserberg",
+  "comment": "Name of a feat, used inside sentences such as 'Next: %@' and 'You just ran %@.'. Add an article only if your sentences need it. Keep it short."
+ },
+ "feat.vaalserberg.headline": {
+  "en": "You climbed the height of the Vaalserberg.",
+  "comment": "Headline for the feat 'the Vaalserberg'. One short whole sentence."
+ },
+ "feat.vaalserberg.story": {
+  "en": "The highest point in the mainland Netherlands.",
+  "comment": "One or two sentences under the headline for 'the Vaalserberg'. Use only these facts."
+ },
+ "feat.santa_justa.name": {
+  "en": "the Santa Justa Lift",
+  "comment": "Name of a feat, used inside sentences such as 'Next: %@' and 'You just ran %@.'. Add an article only if your sentences need it. Keep it short."
+ },
+ "feat.santa_justa.headline": {
+  "en": "You climbed the height of the Santa Justa Lift.",
+  "comment": "Headline for the feat 'the Santa Justa Lift'. One short whole sentence."
+ },
+ "feat.santa_justa.story": {
+  "en": "Lisbon's iron lift.",
+  "comment": "One or two sentences under the headline for 'the Santa Justa Lift'. Use only these facts."
+ },
+ "feat.table_mountain.name": {
+  "en": "Table Mountain",
+  "comment": "Name of a feat, used inside sentences such as 'Next: %@' and 'You just ran %@.'. Add an article only if your sentences need it. Keep it short."
+ },
+ "feat.table_mountain.headline": {
+  "en": "You climbed the height of Table Mountain.",
+  "comment": "Headline for the feat 'Table Mountain'. One short whole sentence."
+ },
+ "feat.table_mountain.story": {
+  "en": "About 3,560 feet at its highest point, Maclear's Beacon.",
+  "comment": "One or two sentences under the headline for 'Table Mountain'. Use only these facts."
+ },
+ "feat.hyperion.name": {
+  "en": "the tallest known tree",
+  "comment": "Name of a feat, used inside sentences such as 'Next: %@' and 'You just ran %@.'. Add an article only if your sentences need it. Keep it short."
+ },
+ "feat.hyperion.headline": {
+  "en": "You climbed the height of the tallest known tree.",
+  "comment": "Headline for the feat 'the tallest known tree'. One short whole sentence."
+ },
+ "feat.hyperion.story": {
+  "en": "A coast redwood in California, 381 feet tall.",
+  "comment": "One or two sentences under the headline for 'the tallest known tree'. Use only these facts."
+ },
+ "feat.lions_mound.name": {
+  "en": "the Lion's Mound at Waterloo",
+  "comment": "Name of a feat, used inside sentences such as 'Next: %@' and 'You just ran %@.'. Add an article only if your sentences need it. Keep it short."
+ },
+ "feat.lions_mound.headline": {
+  "en": "You climbed the height of the Lion's Mound at Waterloo.",
+  "comment": "Headline for the feat 'the Lion's Mound at Waterloo'. One short whole sentence."
+ },
+ "feat.lions_mound.story": {
+  "en": "A 226-step climb on the old battlefield.",
+  "comment": "One or two sentences under the headline for 'the Lion's Mound at Waterloo'. Use only these facts."
+ },
+ "feat.kind.places": {
+  "en": "Places",
+  "comment": "Filter chip naming a kind of feat. One or two words."
+ },
+ "feat.kind.history": {
+  "en": "History",
+  "comment": "Filter chip naming a kind of feat. One or two words."
+ },
+ "feat.kind.myth": {
+  "en": "Myths",
+  "comment": "Filter chip naming a kind of feat. One or two words."
+ },
+ "feat.kind.race": {
+  "en": "Races",
+  "comment": "Filter chip naming a kind of feat. One or two words."
+ },
+ "feat.kind.sport": {
+  "en": "Sport",
+  "comment": "Filter chip naming a kind of feat. One or two words."
+ },
+ "feat.kind.creatures": {
+  "en": "Animals",
+  "comment": "Filter chip naming a kind of feat. One or two words."
+ },
+ "feat.kind.space": {
+  "en": "Space",
+  "comment": "Filter chip naming a kind of feat. One or two words."
+ },
+ "feat.kind.job": {
+  "en": "Jobs",
+  "comment": "Filter chip naming a kind of feat. One or two words."
+ },
+ "feat.kind.nature": {
+  "en": "Nature",
+  "comment": "Filter chip naming a kind of feat. One or two words."
+ }
+}

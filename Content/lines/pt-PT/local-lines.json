@@ -1,0 +1,46 @@
+{
+ "nazare_record_wave": {
+  "exact": {
+   "you": "Subiste a altura da onda recorde da Nazaré. E nem molhaste os pés."
+  },
+  "almost": {
+   "you": "Quase subiste a altura da onda recorde da Nazaré."
+  },
+  "multiple": {
+   "you": "Subiste {n} vezes a altura da onda recorde da Nazaré. Sem fato e sem susto."
+  }
+ },
+ "arouca_516_bridge": {
+  "exact": {
+   "you": "Fizeste o comprimento todo da ponte suspensa de Arouca. Podes largar o corrimão."
+  },
+  "almost": {
+   "you": "Quase fizeste o comprimento todo da ponte suspensa de Arouca. Agora também não vais voltar para trás."
+  },
+  "multiple": {
+   "you": "Fizeste {n} vezes o comprimento da ponte suspensa de Arouca. O corrimão já te conhece."
+  }
+ },
+ "transpraia_beach_train": {
+  "exact": {
+   "you": "Fizeste a distância toda do comboio da Caparica, até à Fonte da Telha."
+  },
+  "almost": {
+   "you": "Quase fizeste a distância toda do comboio da Caparica. O comboio também já não a faz."
+  },
+  "multiple": {
+   "you": "Fizeste {n} vezes a linha do comboio da Caparica. Alguém tinha de manter o serviço."
+  }
+ },
+ "ecopista_do_dao_ride": {
+  "exact": {
+   "you": "Pedalaste o equivalente à Ecopista do Dão inteira, de Santa Comba Dão a Viseu."
+  },
+  "almost": {
+   "you": "Quase pedalaste o equivalente à Ecopista do Dão inteira. Já se via Viseu."
+  },
+  "multiple": {
+   "you": "Pedalaste {n} vezes a extensão da Ecopista do Dão. Na linha antiga, a isto chamava-se horário."
+  }
+ }
+}

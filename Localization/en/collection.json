@@ -1,0 +1,6 @@
+{
+  "collection.empty": {
+    "en": "Your feats will collect here.",
+    "comment": "Empty Collection screen. A 'feat' is a real world distance or height the person matched, such as a bridge's length. Max about 50 characters."
+  }
+}

@@ -1,0 +1,46 @@
+{
+ "zuidplaspolder_to_sea_level": {
+  "exact": {
+   "you": "Je bent hoog genoeg geklommen om vanaf het laagste punt van Nederland op zeeniveau uit te komen."
+  },
+  "almost": {
+   "you": "Je bent bijna hoog genoeg geklommen om vanaf het laagste punt van Nederland op zeeniveau uit te komen."
+  },
+  "multiple": {
+   "you": "Je bent hoog genoeg geklommen om {n} keer van het laagste punt van Nederland naar zeeniveau te gaan."
+  }
+ },
+ "vaalserberg_height": {
+  "exact": {
+   "you": "Je hebt de hoogte van de Vaalserberg geklommen. Gerekend vanaf zeeniveau, dat wel."
+  },
+  "almost": {
+   "you": "Je hebt bijna de hoogte van de Vaalserberg geklommen."
+  },
+  "multiple": {
+   "you": "Je hebt {n} keer de hoogte van de Vaalserberg geklommen."
+  }
+ },
+ "nescio_bridge": {
+  "exact": {
+   "you": "Je hebt ver genoeg gefietst voor de hele Nesciobrug."
+  },
+  "almost": {
+   "you": "Je hebt bijna ver genoeg gefietst voor de hele Nesciobrug."
+  },
+  "multiple": {
+   "you": "Je hebt ver genoeg gefietst om {n} keer de Nesciobrug over te gaan."
+  }
+ },
+ "de_noord_windmill": {
+  "exact": {
+   "you": "Je bent zo hoog geklommen als molen De Noord in Schiedam. Daar kwam geen zuchtje wind aan te pas."
+  },
+  "almost": {
+   "you": "Je bent bijna zo hoog geklommen als molen De Noord in Schiedam."
+  },
+  "multiple": {
+   "you": "Je bent {n} keer zo hoog geklommen als molen De Noord in Schiedam."
+  }
+ }
+}

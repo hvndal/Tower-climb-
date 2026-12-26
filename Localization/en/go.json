@@ -1,0 +1,6 @@
+{
+  "go.start": {
+    "en": "Start",
+    "comment": "Large button that starts recording a run or walk. A verb. Max about 16 characters."
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "CFBundleDisplayName": {
+    "en": "Factum",
+    "comment": "App name under the icon. Never translate or transliterate."
+  },
+  "NSHealthShareUsageDescription": {
+    "en": "Factum reads your steps, distance and flights climbed to show what your day adds up to. Your Health data stays on your device.",
+    "comment": "iOS permission sheet: why the app reads Health. Factum is the app name. Plain and honest."
+  },
+  "NSHealthUpdateUsageDescription": {
+    "en": "Factum saves your runs and walks, with their route, to Health.",
+    "comment": "iOS permission sheet: why the app writes to Health."
+  },
+  "NSLocationWhenInUseUsageDescription": {
+    "en": "Factum uses your location only during a run or walk you start, to measure distance and draw your route.",
+    "comment": "iOS permission sheet: why the app needs location. Make clear it is only during a run."
+  },
+  "NSMotionUsageDescription": {
+    "en": "Factum counts your steps to estimate distance when GPS is not available.",
+    "comment": "iOS permission sheet: why the app reads motion and fitness data."
+  },
+  "NSPhotoLibraryAddUsageDescription": {
+    "en": "Factum saves a picture to your photo library when you tap Save.",
+    "comment": "iOS permission sheet: why the app adds photos to the library."
+  }
+}

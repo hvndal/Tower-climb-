@@ -1,0 +1,11 @@
+# Build products
+Factum.xcodeproj/
+Config/Generated/
+*.xcstrings
+build/
+.build/
+.swiftpm/
+DerivedData/
+xcuserdata/
+__pycache__/
+.DS_Store

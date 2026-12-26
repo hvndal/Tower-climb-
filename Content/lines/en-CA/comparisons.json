@@ -1,0 +1,376 @@
+{
+ "tower_bridge_length": {
+  "detail": "About 287 m, not counting the roads that lead up to it."
+ },
+ "dom_luis_bridge_length": {
+  "detail": "That's the upper deck. The lower one is only 172 m."
+ },
+ "eiffel_base_lap": {
+  "detail": "The square made by its four legs, not the longer walk round the security fence."
+ },
+ "charles_bridge_length": {
+  "detail": "About 516 m across the Vltava in Prague."
+ },
+ "colosseum_lap": {
+  "detail": "Published figures for the way round run from 524 m to 545 m."
+ },
+ "erasmus_bridge_length": {
+  "detail": "The whole bridge. The main span alone is 285 m."
+ },
+ "great_pyramid_lap": {
+  "detail": "Once round the original base, on the ground."
+ },
+ "stroget_length": {
+  "detail": "Roughly 1.1 km of Copenhagen shopping street."
+ },
+ "sydney_harbour_bridge_length": {
+  "detail": "That's the whole bridge. The arch itself spans 504 m."
+ },
+ "brooklyn_bridge_length": {
+  "detail": "About 1,834 m, though some measures from Centre Street are a little shorter."
+ },
+ "copacabana_length": {
+  "detail": "Counting Leme beach next door. Copacabana alone is about 3 km."
+ },
+ "imperial_palace_lap": {
+  "detail": "The palace running course. Tokyo's tourism site puts it at 5.3 km."
+ },
+ "reforma_length": {
+  "detail": "The whole avenue. The first project was only 3.15 km."
+ },
+ "seoul_city_wall_lap": {
+  "detail": "The original wall. About 14.5 km has been preserved or restored."
+ },
+ "afsluitdijk_length": {
+  "detail": "About 32 km of dam and road, with water on both sides."
+ },
+ "cloud_gate_height": {
+  "detail": "About 10 m tall."
+ },
+ "brandenburg_gate_height": {
+  "detail": "About 26 m to the top. Height only."
+ },
+ "santa_justa_height": {
+  "detail": "45 m is the full height of the structure."
+ },
+ "torre_latino_height": {
+  "detail": "182 m if you include the antenna."
+ },
+ "golden_gate_tower_height": {
+  "detail": "Measured from the water. From the road it's 152 m."
+ },
+ "berlin_tv_tower_height": {
+  "detail": "Antenna included. The viewing deck is at 203 m."
+ },
+ "sugarloaf_height": {
+  "detail": "Measured from the harbour."
+ },
+ "taipei_101_height": {
+  "detail": "Spire included. The roof is at 449.2 m."
+ },
+ "skytree_height": {
+  "detail": "634 m to the very tip."
+ },
+ "burj_khalifa_height": {
+  "detail": "About 830 m to the very tip."
+ },
+ "cheetah_day": {
+  "detail": "Just under 11 km from start to finish in one Kalahari study. The real path was longer."
+ },
+ "emperor_penguin_trek": {
+  "detail": "One way, and the short end of treks that run up to 120 km."
+ },
+ "red_kangaroo_leap": {
+  "detail": "A big red can clear 8 metres in one go."
+ },
+ "apollo17_rover": {
+  "exact": {
+   "you": "You covered every kilometre Apollo 17 drove on the Moon.",
+   "me": "I covered every kilometre Apollo 17 drove on the Moon."
+  },
+  "almost": {
+   "you": "You almost covered every kilometre Apollo 17 drove on the Moon.",
+   "me": "I almost covered every kilometre Apollo 17 drove on the Moon."
+  },
+  "more": {
+   "you": "You covered every kilometre Apollo 17 drove on the Moon, and then some.",
+   "me": "I covered every kilometre Apollo 17 drove on the Moon, and then some."
+  }
+ },
+ "salt_march_day1": {
+  "detail": "The first day of the 1930 march, which ran about 385 km in all."
+ },
+ "nurse_shift": {
+  "detail": "From a study of hospital nurses in South Korea. Day shifts ran from 1.3 km to 12.6 km."
+ },
+ "midfielder_match": {
+  "detail": "A professional league average. Centre-backs covered about 9.2 km."
+ },
+ "routemaster_line": {
+  "detail": "The classic short Routemaster. The long one is 9.14 m."
+ },
+ "loch_ness_length": {
+  "detail": "About 36 km from end to end."
+ },
+ "baguette_stack": {
+  "detail": "A typical baguette. They can be up to 1 m long."
+ },
+ "wheel_basketball_court": {
+  "detail": "About 28.65 m pushed. International courts are 28 m long."
+ },
+ "wheel_track_lap": {
+  "detail": "Once round a standard track in the inside lane."
+ },
+ "wheel_pitch_lap": {
+  "detail": "Round the lines of a recommended-size pitch. Others vary."
+ },
+ "colosseum_height": {
+  "detail": "Published figures say 48, 48.5 or 50 metres."
+ },
+ "eiffel_top_floor": {
+  "detail": "The top visitor floor, not the 330 m tip."
+ },
+ "apollo11_whole_walk": {
+  "detail": "About 1 km, everything the crew walked on the Moon."
+ },
+ "zoo_elephant_week": {
+  "detail": "Seven days of a zoo elephant at 5.3 km a day."
+ },
+ "jp_shinkansen_second": {
+  "detail": "It does 285 km/h. For looking at the scenery, we recommend your speed."
+ },
+ "jp_koshien_centre": {
+  "exact": {
+   "you": "You covered the distance from home plate to the centre-field fence at Koshien.",
+   "me": "I covered the distance from home plate to the centre-field fence at Koshien."
+  },
+  "almost": {
+   "you": "You almost covered the distance from home plate to the centre-field fence at Koshien.",
+   "me": "I almost covered the distance from home plate to the centre-field fence at Koshien."
+  },
+  "multiple": {
+   "you": "You covered the distance from home plate to the centre-field fence at Koshien {n} times.",
+   "me": "I covered the distance from home plate to the centre-field fence at Koshien {n} times."
+  },
+  "almost_multiple": {
+   "you": "You almost covered the distance from home plate to the centre-field fence at Koshien {n} times.",
+   "me": "I almost covered the distance from home plate to the centre-field fence at Koshien {n} times."
+  },
+  "more": {
+   "you": "You covered the distance from home plate to the centre-field fence at Koshien, and then some.",
+   "me": "I covered the distance from home plate to the centre-field fence at Koshien, and then some."
+  },
+  "more_multiple": {
+   "you": "You covered the distance from home plate to the centre-field fence at Koshien more than {n} times.",
+   "me": "I covered the distance from home plate to the centre-field fence at Koshien more than {n} times."
+  }
+ },
+ "jp_kanmon_tunnel": {
+  "detail": "The public passage in the Kanmon Tunnel is 780 m long, with the prefectural border marked around the middle."
+ },
+ "jp_route_174": {
+  "exact": {
+   "you": "You covered the length of an entire national highway. It is in Kobe and it is 187.1 metres long.",
+   "me": "I covered the length of an entire national highway. It is in Kobe and it is 187.1 metres long."
+  },
+  "almost": {
+   "you": "You almost covered the length of an entire national highway. It is in Kobe and it is 187.1 metres long.",
+   "me": "I almost covered the length of an entire national highway. It is in Kobe and it is 187.1 metres long."
+  },
+  "more": {
+   "you": "You covered more than an entire national highway. It is in Kobe and it is 187.1 metres long.",
+   "me": "I covered more than an entire national highway. It is in Kobe and it is 187.1 metres long."
+  }
+ },
+ "jp_shibayama_railway": {
+  "exact": {
+   "you": "You covered the length of an entire railway company's line. The Shibayama Railway is 2.2 km long.",
+   "me": "I covered the length of an entire railway company's line. The Shibayama Railway is 2.2 km long."
+  },
+  "almost": {
+   "you": "You almost covered the length of an entire railway company's line. The Shibayama Railway is 2.2 km long.",
+   "me": "I almost covered the length of an entire railway company's line. The Shibayama Railway is 2.2 km long."
+  },
+  "more": {
+   "you": "You covered more than an entire railway company's line. The Shibayama Railway is 2.2 km long.",
+   "me": "I covered more than an entire railway company's line. The Shibayama Railway is 2.2 km long."
+  }
+ },
+ "jp_toilet_roll": {
+  "detail": "Based on a 60 m single-ply roll. Apologies to the double-ply household."
+ },
+ "jp_cup_noodles": {
+  "detail": "At 10.7 cm a cup. The more you fill, the soggier the first one gets."
+ },
+ "jp_puchicalator": {
+  "detail": "Five steps, 83.4 cm, in Kawasaki, and listed in the 1991 Guinness book. You are there almost before you are on."
+ },
+ "jp_roppongi_depth": {
+  "detail": "The lower Oedo Line platform is 42.3 metres down. A fair excuse for being late."
+ },
+ "jp_keiyo_transfer": {
+  "detail": "Technically the same station. About 600 metres of it."
+ },
+ "jp_tenpozan": {
+  "exact": {
+   "you": "You climbed the height of a mountain. Tenpozan in Osaka is 4.53 metres high.",
+   "me": "I climbed the height of a mountain. Tenpozan in Osaka is 4.53 metres high."
+  },
+  "almost": {
+   "you": "You almost climbed the height of a mountain. Tenpozan in Osaka is 4.53 metres high.",
+   "me": "I almost climbed the height of a mountain. Tenpozan in Osaka is 4.53 metres high."
+  },
+  "more": {
+   "you": "You climbed more than the height of a mountain. Tenpozan in Osaka is 4.53 metres high.",
+   "me": "I climbed more than the height of a mountain. Tenpozan in Osaka is 4.53 metres high."
+  },
+  "about": {
+   "you": "You climbed about the height of a mountain. Tenpozan in Osaka is 4.53 metres high.",
+   "me": "I climbed about the height of a mountain. Tenpozan in Osaka is 4.53 metres high."
+  }
+ },
+ "goheung_gimbap": {
+  "detail": "It was real: 1,344 metres long, made in Goheung, Korea, in 2015, with 21,000 sheets of seaweed."
+ },
+ "raohe_night_market": {
+  "detail": "600 metres, if you don't stop for a pepper bun. You'd stop."
+ },
+ "sun_moon_lake_swim": {
+  "detail": "The real one has floating platforms every 50 metres, with snacks. You may have had fewer."
+ },
+ "jet_deau_geneva": {
+  "detail": "The water sets off at 200 km/h, then comes back down again. You were more sensible."
+ },
+ "vaalserberg_height": {
+  "detail": "322 metres. The Dutch call it a mountain, and nobody has the heart to argue."
+ },
+ "vansbrosimningen": {
+  "detail": "The real one is two kilometres with the current, then one against it. Presumably for balance."
+ },
+ "avesta_dala_horse": {
+  "detail": "13 metres tall and about 67 tonnes, mostly concrete. Not the one they sell at the airport."
+ },
+ "vasaloppet_first_soup": {
+  "detail": "24 kilometres in. The checkpoint before it has no soup, which seems unkind."
+ },
+ "norwegian_mil": {
+  "detail": "That's 10 kilometres. When a Norwegian says 'just a mile away', ask questions."
+ },
+ "vikersund_hill_record": {
+  "detail": "253.5 metres, all of it in the air. You kept the ground involved."
+ },
+ "himmelbjerget_height": {
+  "detail": "147 metres above sea level. In Denmark, that's the sky."
+ },
+ "rundetaarn_spiral_ramp": {
+  "detail": "More than seven turns to get up a 35 metre tower. They were in no hurry."
+ },
+ "poronkusema": {
+  "detail": "A real old Finnish measure: about 7.5 km at most, less in bad snow. No reindeer was consulted for this app."
+ },
+ "wife_carrying_track": {
+  "detail": "253.5 metres and a metre-deep pool, with a passenger. For you, both were optional."
+ },
+ "helsinki_stadium_tower": {
+  "detail": "72.71 metres: the same as the winning men's javelin throw at the 1932 Olympics. Finns take javelin seriously."
+ },
+ "phone_throw_record": {
+  "detail": "110.42 metres. The sport began in Finland in 2000. Please hold on to yours."
+ },
+ "longest_baguette": {
+  "detail": "140.53 m, baked in Suresnes in 2024. It does not fit in a bicycle basket."
+ },
+ "hall_of_mirrors_length": {
+  "detail": "73 metres and 357 mirrors, in case you wanted a second opinion on your hair."
+ },
+ "montreal_reso_length": {
+  "detail": "32 km of tunnels, built by people who have met February."
+ },
+ "naples_longest_pizza": {
+  "detail": "250 chefs made it on the seafront in 2016. California later made one 77 metres longer. Naples has not commented on the crust."
+ },
+ "rimini_beach_length": {
+  "detail": "15 km of sand and, in August, roughly none of it visible."
+ },
+ "santa_clara_island_swim": {
+  "detail": "The island's beach is under 30 metres long, so do save someone a spot."
+ },
+ "mexico_giant_torta": {
+  "detail": "100 metres and about 1.5 tonnes, made in 2026. A napkin was presumably involved."
+ },
+ "sapucai_parade_length": {
+  "detail": "700 metres of avenue. The feathers are optional."
+ },
+ "elevador_lacerda_height": {
+  "detail": "The ride takes about 30 seconds, not counting the queue."
+ },
+ "nazare_record_wave": {
+  "detail": "The official record is 26.21 metres, set in 2020. Stairs hold still, which helps."
+ },
+ "arouca_516_bridge": {
+  "detail": "It hangs 175 metres above the river. It is called 516 because it is 516 metres long. Efficient people."
+ },
+ "transpraia_beach_train": {
+  "detail": "It carried beachgoers for about 60 years, then stopped in 2020. You kept to the timetable."
+ },
+ "wombat_night": {
+  "detail": "Up to 3 km, mostly eating grass in the dark. No judgement either way."
+ },
+ "big_merino_height": {
+  "detail": "The Big Merino in Goulburn weighs 97 tonnes. Do not attempt to shear."
+ },
+ "pier_to_pub_swim": {
+  "detail": "1.2 km in the sea at Lorne. Possibly the clearest finish line in sport."
+ },
+ "space_karman_line": {
+  "detail": "By the usual definition, space starts 100 km up. For plenty of people, the sea is further."
+ },
+ "highest_bird_flight": {
+  "detail": "A Rüppell's vulture, 11,300 m up, with very little competition."
+ },
+ "everest_height_as_distance": {
+  "detail": "8,848.86 m above sea level, as agreed by Nepal and China in 2020."
+ },
+ "sunlight_zone_depth": {
+  "detail": "Below 200 m it's too dim for plants. Bring a book and a flashlight."
+ },
+ "deepest_whale_dive": {
+  "detail": "One Cuvier's beaked whale, one breath, 2,992 m. Then it had to come back up."
+ },
+ "average_ocean_depth": {
+  "detail": "No ocean is average, of course. But if one were, 3,682 m."
+ },
+ "neapolitan_pizzas": {
+  "detail": "At 35 cm each, the biggest the official rules allow. The rules do not do extra large."
+ },
+ "shortest_legal_bananas": {
+  "detail": "14 cm each. Yes, there are rules for bananas."
+ },
+ "spaghetti_end_to_end": {
+  "detail": "25 cm each, and not one of them snapped in half. We're not monsters."
+ },
+ "dna_in_one_cell": {
+  "detail": "About 2 m per cell, and you have trillions of cells. No rush."
+ },
+ "phobos_length": {
+  "detail": "Phobos is 27 km long and shaped like a potato. NASA's word, not ours."
+ },
+ "space_fifth": {
+  "detail": "Space starts about 100 km up. Closer than most weekend trips."
+ },
+ "space_three_quarters": {
+  "detail": "Space starts about 100 km up. The sky is nearly black from here."
+ },
+ "space_tenth": {
+  "detail": "Space starts about 100 km up. That is closer than you would think."
+ },
+ "space_quarter": {
+  "detail": "Space starts about 100 km up. No traffic so far."
+ },
+ "space_third": {
+  "detail": "Space starts about 100 km up. Still time to turn back."
+ },
+ "space_half": {
+  "detail": "Space starts about 100 km up. You have left the weather and the birds behind."
+ }
+}

@@ -1,0 +1,14 @@
+{
+  "today.example.label": {
+    "en": "Example day",
+    "comment": "Small label above made up sample data, shown when the person has not allowed Health access yet. Says clearly it is not their data. Max about 24 characters."
+  },
+  "today.example.headline": {
+    "en": "You almost circled the Colosseum ten times.",
+    "comment": "Big headline on the example day. The person walked 5.2 km, which is nearly ten laps around the outside of the Colosseum in Rome. Playful, warm, speaks to the person as 'you'. Max about 60 characters."
+  },
+  "today.empty": {
+    "en": "Nothing to show yet. Your day will appear here.",
+    "comment": "Today screen when Health has no data. Calm, never reads as failure. Max about 70 characters."
+  }
+}

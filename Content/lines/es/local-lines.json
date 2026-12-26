@@ -1,0 +1,46 @@
+{
+ "santa_clara_island_swim": {
+  "exact": {
+   "you": "Has nadado lo que hay de Ondarreta a la isla de Santa Clara."
+  },
+  "almost": {
+   "you": "Casi has nadado lo que hay de Ondarreta a la isla de Santa Clara."
+  },
+  "multiple": {
+   "you": "Has nadado {n} veces lo que hay de Ondarreta a la isla de Santa Clara. Te van a empadronar."
+  }
+ },
+ "vizcaya_bridge_length": {
+  "exact": {
+   "you": "Has hecho la distancia del Puente Colgante, de Portugalete a Las Arenas."
+  },
+  "almost": {
+   "you": "Casi has hecho la distancia del Puente Colgante, de Portugalete a Las Arenas."
+  },
+  "multiple": {
+   "you": "Has hecho {n} veces la distancia del Puente Colgante. Hazte el abono."
+  }
+ },
+ "segovia_aqueduct_height": {
+  "exact": {
+   "you": "Has subido la altura del acueducto de Segovia, piedra a piedra."
+  },
+  "almost": {
+   "you": "Casi has subido la altura del acueducto de Segovia."
+  },
+  "multiple": {
+   "you": "Has subido {n} veces la altura del acueducto de Segovia. Los romanos tomarían nota."
+  }
+ },
+ "iberian_lynx_day": {
+  "exact": {
+   "you": "Has hecho los mismos kilómetros que un lince ibérico en un día. Sin cazar ni un conejo."
+  },
+  "almost": {
+   "you": "Casi has hecho los mismos kilómetros que un lince ibérico en un día."
+  },
+  "multiple": {
+   "you": "Has hecho los kilómetros de un lince ibérico en {n} días. Y sin perseguir ni un conejo."
+  }
+ }
+}
