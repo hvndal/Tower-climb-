@@ -251,7 +251,7 @@ struct PurchaseTests {
         let store = InMemoryFactumStore()
         let today = DayStamp(year: 2026, month: 12, day: 22)
         for age in [2, 45] {
-            try await store.add(
+            await store.add(
                 CollectionEntry(itemID: "golden_gate_length", day: today.adding(days: -age), window: .day, metres: 2737))
         }
         let model = appModel(store: store)
@@ -270,6 +270,6 @@ struct PurchaseTests {
             await model.refresh()
             return model.collection.count == 1
         }
-        #expect(try await store.collection().count == 2)
+        #expect(await store.collection().count == 2)
     }
 }

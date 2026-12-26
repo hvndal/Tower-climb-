@@ -2,10 +2,22 @@ import FactumCore
 import FactumDesign
 import SwiftUI
 
+/// The way out of a full screen run, back to the other tabs.
+struct GoMinimize: Equatable {
+    var action: @MainActor @Sendable () -> Void
+
+    @MainActor
+    func callAsFunction() { action() }
+
+    /// The root view always asks for the same thing, so a new closure is not a new value and the
+    /// screens that read it are not redrawn for it.
+    static func == (lhs: GoMinimize, rhs: GoMinimize) -> Bool { true }
+}
+
 extension EnvironmentValues {
     /// Set by the root view to "show Today". While it is set, the live run takes over the tab bar and
     /// offers this as the way out. Without it the tab bar stays, so the person is never stuck.
-    @Entry var goMinimize: (@MainActor @Sendable () -> Void)? = nil
+    @Entry var goMinimize: GoMinimize? = nil
 }
 
 /// A hit being celebrated on screen. Timed by the wall clock, so it lasts about four seconds even

@@ -93,7 +93,7 @@ private struct MainTabs: View {
             Tab(value: AppTab.go, role: goRole) {
                 // During a run Go takes over the bar with its own controls, and offers this way out.
                 GoView()
-                    .environment(\.goMinimize, { [router] in router.selection = .today })
+                    .environment(\.goMinimize, GoMinimize(action: { [router] in router.selection = .today }))
             } label: {
                 Label {
                     Text(L10n.string("tab.go"))

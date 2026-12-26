@@ -299,10 +299,12 @@ def unit(value: str) -> dict:
 
 def plural_localization(forms: dict[str, str], argument: int, expected: dict[int, str]) -> dict:
     cases = {k: v for k, v in forms.items() if k not in META}
-    if len(expected) <= 1:
+    # xcstringstool rejects a plain plural variation whose text leaves the number out, so those
+    # ("flight" under a number drawn separately) need a substitution too.
+    if len(expected) <= 1 and all(SPECIFIER.search(v) for v in cases.values()):
         return {"variations": {"plural": {k: unit(v) for k, v in sorted(cases.items())}}}
     # Several arguments: the plural goes into a substitution and refers to its own number as %arg.
-    own = re.compile(rf"%{argument}\$(?:lld|ld|d)")
+    own = re.compile(rf"%(?:{argument}\$)?(?:lld|ld|d)")
     return {
         "stringUnit": {"state": "translated", "value": "%#@count@"},
         "substitutions": {
