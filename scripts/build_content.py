@@ -43,7 +43,7 @@ NEEDS_LEGAL_REVIEW = [*range(61, 72), 75, 76, 85, 88, 89, 90, 92, 95, 97, 98, 10
 HELD_FOR_TONE = {40: "Salt March", 41: "Montgomery bus boycott", 42: "Selma to Montgomery", 347: "Salt March"}
 
 EXTRA_PHOTOS = {
-    "marathon": "alt-orange-runner", "zoo_elephant_day": "elephant-cutout", "zoo_elephant_week": "elephant-cutout",
+    "marathon": "alt-orange-runner",
     "garden_snail_day": "snail", "jp_yamanote_loop": "yamanote-train",
 }
 

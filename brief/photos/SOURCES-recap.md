@@ -12,7 +12,6 @@ Pexels License:
 - snail: https://www.pexels.com/photo/close-up-of-snail-on-black-background-31280238/
 
 Adobe Stock, free collection:
-- elephant-cutout: asset 132489426, "Running African bull elephant (Loxodonta africana), Amboseli National Park, Kenya", background removed. Confirm the licence covers use inside an app and on images people share.
 
 The Colosseum, Golden Gate and runner photos used in the other cards are in the first build pack's `photos/` folder. All photos used by the designs are also in `design/source/ph/`.
 

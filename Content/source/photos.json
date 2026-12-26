@@ -25,7 +25,6 @@
     ]},
     {"id": "yamanote-train", "file": "yamanote-train.jpg", "width": 2550, "height": 1700, "focalPoint": {"x": 0.34, "y": 0.55}, "licence": "Pexels License", "releaseNote": "Line name, livery and operator sign are visible. Ask before commercial use.", "overlays": []},
     {"id": "snail", "file": "snail.jpg", "width": 1413, "height": 1700, "focalPoint": {"x": 0.52, "y": 0.55}, "licence": "Pexels License", "overlays": []},
-    {"id": "elephant-cutout", "file": "elephant-cutout.png", "width": 1500, "height": 922, "focalPoint": {"x": 0.50, "y": 0.50}, "licence": "Adobe Stock free collection, asset 132489426", "releaseNote": "Confirm the licence covers use inside an app and on images people share.", "isCutout": true, "overlays": []},
     {"id": "alt-orange-runner", "file": "alt-orange-runner.jpg", "width": 1333, "height": 2000, "focalPoint": {"x": 0.50, "y": 0.60}, "licence": "Pexels License", "overlays": []},
     {"id": "alt-sun-runner", "file": "alt-sun-runner.jpg", "width": 1760, "height": 2200, "focalPoint": {"x": 0.515, "y": 0.72}, "licence": "Pexels License", "overlays": []},
     {"id": "alt-tunnel-runner", "file": "alt-tunnel-runner.jpg", "width": 1467, "height": 2200, "focalPoint": {"x": 0.54, "y": 0.55}, "licence": "Pexels License", "releaseNote": "Part of a face is visible.", "overlays": []},

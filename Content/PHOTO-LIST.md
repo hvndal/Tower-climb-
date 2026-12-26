@@ -9,11 +9,10 @@ Real photographs only: no drawings and no generated pictures of real places.
 - `feat-colosseum`: Italy can require permission and a fee for commercial images of the Colosseum.
 - `tokyo-tower`: Check commercial rights for Tokyo Tower before release.
 - `yamanote-train`: Line name, livery and operator sign are visible. Ask before commercial use.
-- `elephant-cutout`: Confirm the licence covers use inside an app and on images people share.
 - `alt-tunnel-runner`: Part of a face is visible.
 - `onboarding-teal-runner`: Retouch the wall posters and the shirt logo before release.
 
-## Feats without a photo (183)
+## Feats without a photo (184)
 
 | Feat | Shot needed | Search terms |
 |---|---|---|
@@ -125,6 +124,7 @@ Real photographs only: no drawings and no generated pictures of real places.
 | Apollo 16's rover drives | A NASA public domain photo from the mission | Apollo 16's rover drives |
 | Apollo 15's rover drives | A NASA public domain photo from the mission | Apollo 15's rover drives |
 | the Spirit rover's whole journey | A NASA public domain photo from the mission | Spirit rover's whole journey |
+| a zoo elephant's average day | The animal moving in its own habitat, dark or plain background | zoo elephant's average day |
 | a wildebeest's day | The animal moving in its own habitat, dark or plain background | wildebeest's day |
 | an emperor penguin's longest food trip | The animal moving in its own habitat, dark or plain background | emperor penguin's longest food trip |
 | a giant tortoise's migration | The animal moving in its own habitat, dark or plain background | giant tortoise's migration |

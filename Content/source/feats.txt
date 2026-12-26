@@ -132,7 +132,7 @@ apollo15_rover|d|27800|R|space||175|Apollo 15's rover drives|c|By rover, {km:27.
 spirit_rover|d|=|R|space||cmp:spirit_rover_total|the Spirit rover's whole journey|You covered all the ground Spirit covered on Mars.|It took Spirit about six years.|
 
 # Animals
-zoo_elephant_day|d|5300|R|creatures||183|a zoo elephant's average day|You covered a zoo elephant's average day.|Elephants at 30 North American zoos walked {km:5.3} a day on average.|elephant-cutout
+zoo_elephant_day|d|5300|R|creatures||183|a zoo elephant's average day|You covered a zoo elephant's average day.|Elephants at 30 North American zoos walked {km:5.3} a day on average.|
 wildebeest_day|d|14200|R|creatures||182|a wildebeest's day|c|Collared wildebeest in Kenya moved about {km:14.2} a day in the Mara.|
 penguin_forage|d|296000|R|creatures||181|an emperor penguin's longest food trip|c|Birds walking over sea ice travelled up to {km:296} to feed.|
 tortoise_migration|d|6000|R|creatures||184|a giant tortoise's migration|c|Galápagos giant tortoises cover about {km:6} in two to three weeks.|

@@ -507,20 +507,6 @@
    "overlays": []
   },
   {
-   "id": "elephant-cutout",
-   "file": "elephant-cutout.png",
-   "width": 1500,
-   "height": 922,
-   "focalPoint": {
-    "x": 0.5,
-    "y": 0.5
-   },
-   "licence": "Adobe Stock free collection, asset 132489426",
-   "releaseNote": "Confirm the licence covers use inside an app and on images people share.",
-   "isCutout": true,
-   "overlays": []
-  },
-  {
    "id": "alt-orange-runner",
    "file": "alt-orange-runner.jpg",
    "width": 1333,
