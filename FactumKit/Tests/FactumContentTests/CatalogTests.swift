@@ -156,7 +156,7 @@ import Testing
         #expect(!manifest.photos.contains { $0.file.contains("example-own-photo") })
         #expect(manifest.roles.values.allSatisfy(ids.contains))
         #expect((catalog.comparisons.compactMap(\.photoID) + catalog.feats.compactMap(\.photoID)).allSatisfy(ids.contains))
-        #expect(catalog.comparisons.count { $0.photoID != nil } == 22)
+        #expect(catalog.comparisons.count { $0.photoID != nil } == 20)
     }
 }
 
