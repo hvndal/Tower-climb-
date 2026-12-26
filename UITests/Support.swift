@@ -73,8 +73,8 @@ class FactumUITestCase: XCTestCase {
     private let catalog = StringCatalog.load()
 
     /// Today of the design images, so the screenshots are the same every run.
-    private static let demoArguments = [
-        "-factum.demo", "-factum.today", "2026-12-22", "-factum.seed", "1", "-factum.holdStories",
+    private static let fixedArguments = [
+        "-factum.today", "2026-12-22", "-factum.seed", "1", "-factum.holdStories",
     ]
 
     // MARK: Launching
@@ -82,8 +82,10 @@ class FactumUITestCase: XCTestCase {
     /// - Parameters:
     ///   - onboarding: start at the welcome screen.
     ///   - history: keep the demo's past runs and Collection; false gives an empty app.
+    ///   - demo: false runs on the real adapters, which ask for nothing until something is tapped.
     func launch(
-        onboarding: Bool = false, history: Bool = true, locale: String = "en_US", extra: [String] = []
+        onboarding: Bool = false, history: Bool = true, demo: Bool = true, locale: String = "en_US",
+        extra: [String] = []
     ) {
         continueAfterFailure = true
         app?.terminate()
@@ -91,7 +93,8 @@ class FactumUITestCase: XCTestCase {
         // The system's own "-key value" pairs go first so they are read as pairs.
         var arguments = ["-AppleLanguages", "(\(language))", "-AppleLocale", locale]
         arguments += textSize.arguments
-        arguments += Self.demoArguments
+        if demo { arguments.append("-factum.demo") }
+        arguments += Self.fixedArguments
         if !onboarding { arguments.append("-factum.skipOnboarding") }
         if !history { arguments.append("-factum.reset") }
         app.launchArguments = arguments + extra
@@ -167,7 +170,8 @@ class FactumUITestCase: XCTestCase {
     func finishReveal() {
         let reveal = element("today.reveal")
         for _ in 0..<6 where reveal.exists {
-            if reveal.isHittable { reveal.tap() }
+            // By position: asking the element anything fails if the reveal ends in between.
+            tap(x: 0.5, y: 0.4)
             wait(1.5)
         }
         XCTAssertFalse(reveal.exists, "the reveal does not end")
@@ -207,6 +211,10 @@ class FactumUITestCase: XCTestCase {
         wait(0.7)
         // A slow simulator can swallow a tap made during the transition.
         if currentCard()?.key == key { tap(x: rightToLeft ? 0.1 : 0.9, y: 0.45) }
+        // A card's words are not there until its drawing has landed.
+        _ = app.descendants(matching: .any)
+            .matching(NSPredicate(format: "identifier BEGINSWITH 'recap.card' OR identifier == 'recap.name.skip'"))
+            .firstMatch.waitForExistence(timeout: 10)
     }
 
     /// Goes through the open recap up to the share card, or `limit` cards. Screenshots each as

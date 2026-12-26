@@ -40,7 +40,8 @@ struct GoFinishView: View {
 
     var body: some View {
         Group {
-            if let bounds = RouteBounds(summary.route) {
+            // Wide enough that the names beside the pins stay on screen.
+            if let bounds = RouteBounds(summary.route, padding: 2) {
                 map(bounds)
             } else {
                 withoutMap

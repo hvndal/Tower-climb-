@@ -110,6 +110,8 @@ class ScreenshotTests: FactumUITestCase {
             let countdown = element("go.countdown").exists
             if countdown, !inCountdown {
                 countdowns += 1
+                // The number flips over first.
+                wait(0.8)
                 shot("42-so-close-\(countdowns)")
             }
             inCountdown = countdown
@@ -155,8 +157,12 @@ class ScreenshotTests: FactumUITestCase {
         }
     }
 
+    /// Demo mode counts its own reveal as the person's, so the Collection is only empty for someone
+    /// who said "Not now": nothing of the example day is theirs.
     func testEmptyCollection() {
-        launch(history: false)
+        launch(onboarding: true, history: false, demo: false)
+        guard require("onboarding.notNow", timeout: 30) else { return }
+        tap("onboarding.notNow")
         settleToday()
         tapTab("tab.collection")
         require("collection.empty")

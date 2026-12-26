@@ -107,6 +107,8 @@ struct TodayView: View {
                             page.frame(maxWidth: .infinity, minHeight: proxy.size.height, alignment: .bottomLeading)
                             if !clock.isPlaying, !needsReveal, let result = content?.comparison {
                                 TodayStory(result: result) { open(.day) }
+                                    // Past the tab bar, which the scrolled content runs under.
+                                    .padding(.top, 96)
                             }
                         }
                     }

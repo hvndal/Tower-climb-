@@ -18,18 +18,29 @@ public struct LimeHeadline: View {
 
     public var body: some View {
         Text(attributed)
-            .factumType(spec, for: text)
+            .factumType(fittedSpec, for: text)
             .foregroundStyle(Color.factumTextPrimary)
             .multilineTextAlignment(.leading)
             .minimumScaleFactor(0.6)
             .accessibilityAddTraits(.isHeader)
     }
 
+    /// Smaller when one word, such as "Latinoamericana", would otherwise break in the middle.
+    /// Languages written without spaces wrap anywhere and keep their size.
+    private var fittedSpec: TypeSpec {
+        let longest = text.split(whereSeparator: { $0.isWhitespace || $0 == "-" }).map(\.count).max() ?? 0
+        guard text.contains(" "), longest > 12, longest <= 24 else { return spec }
+        return spec.sized(spec.size * max(12 / Double(longest), 0.65))
+    }
+
     private var attributed: AttributedString {
         var result = AttributedString(text)
-        if let range = HeadlineHighlight.range(in: text, highlight: highlight),
-           let lime = Range(range, in: result) {
-            result[lime].foregroundColor = Color.factumLime
+        if var range = HeadlineHighlight.range(in: text, highlight: highlight) {
+            // A full stop straight after the lime words is lime too.
+            if text[range.upperBound...].allSatisfy(\.isPunctuation) { range = range.lowerBound..<text.endIndex }
+            if let lime = Range(range, in: result) {
+                result[lime].foregroundColor = Color.factumLime
+            }
         }
         return result
     }

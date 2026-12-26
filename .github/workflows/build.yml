@@ -102,6 +102,21 @@ jobs:
           tail -n 25 build/logs/test-build.log
           exit $status
 
+      # On iOS 27 the first process to use StoreKit's test session on a new simulator can be left
+      # talking to the sandbox, with no products. One throwaway test takes that place; its result is
+      # not looked at, and the same test runs again with all the others below.
+      - name: Warm up StoreKit testing
+        if: ${{ !cancelled() && steps.build_tests.outcome == 'success' }}
+        continue-on-error: true
+        timeout-minutes: 10
+        run: |
+          xcodebuild test-without-building -project Factum.xcodeproj -scheme Factum \
+            -destination "platform=iOS Simulator,id=${{ steps.simulator.outputs.udid }}" \
+            -parallel-testing-enabled NO \
+            -test-timeouts-enabled YES -default-test-execution-time-allowance 120 \
+            '-only-testing:FactumTests/PurchaseTests/buyingAProductTheWayTheAppDoes()' \
+            -derivedDataPath build/dd > build/logs/storekit-warmup.log 2>&1
+
       # The tests run in three parts, each uploading what it made, so that the first pictures can be
       # read while the rest is still running.
       - name: Tests, default text

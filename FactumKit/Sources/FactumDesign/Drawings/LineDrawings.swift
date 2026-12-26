@@ -232,8 +232,9 @@ public struct VerticalScaleView: View, Animatable {
             let text = context.resolve(
                 Text(label).font(.title3.weight(.heavy)).foregroundStyle(Color.white)
             )
-            // The main label takes the opposite side from the marks so they never collide.
-            context.draw(text, at: CGPoint(x: x - side * 20, y: end), anchor: side > 0 ? .trailing : .leading)
+            // Before the line in reading order, where there is room in both directions. Going up, the
+            // marks are on the other side; going down they are all well above the line's end.
+            context.draw(text, at: CGPoint(x: x + (mirrored ? 20 : -20), y: end), anchor: mirrored ? .leading : .trailing)
         }
         .environment(\.layoutDirection, .leftToRight)
         .factumGlow(radius: 8)

@@ -138,9 +138,11 @@ struct CollectionFrame: View {
                 .factumType(.restHeadline.sized(24), for: title)
                 .foregroundStyle(Color.factumTextPrimary)
                 .multilineTextAlignment(.leading)
+                .fixedSize(horizontal: false, vertical: true)
             Text(CollectionCopy.date(item.entry, timeZone: model.calendar.timeZone))
                 .font(.subheadline.weight(.medium))
                 .foregroundStyle(Color.factumTextDetail)
+                .fixedSize(horizontal: false, vertical: true)
         }
         .padding(18)
         .frame(maxWidth: .infinity, minHeight: 240, alignment: .bottomLeading)

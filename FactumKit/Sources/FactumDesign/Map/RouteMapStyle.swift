@@ -55,6 +55,9 @@ public struct RoutePin: MapContent {
                         .shadow(color: Color(TokenColor.mapBackground), radius: 1)
                         .shadow(color: Color(TokenColor.mapBackground), radius: 3)
                         .fixedSize()
+                        // Map labels stay small: larger ones cover each other and the route.
+                        // VoiceOver reads the name either way.
+                        .dynamicTypeSize(...DynamicTypeSize.xLarge)
                         .offset(y: -20)
                 }
                 .accessibilityElement(children: .ignore)

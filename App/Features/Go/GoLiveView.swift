@@ -214,7 +214,6 @@ struct GoLiveView: View {
                 }
             }
             .frame(maxWidth: .infinity, alignment: .leading)
-            .animation(reduceMotion ? .linear(duration: Motion.reducedFade) : .easeOut(duration: 0.55), value: isSoClose)
 
             Group {
                 if let next = state.next {
@@ -233,6 +232,8 @@ struct GoLiveView: View {
             }
             .padding(.horizontal, 8)
         }
+        // On the whole block, so the number and the lines under it move together and never overlap.
+        .animation(reduceMotion ? .linear(duration: Motion.reducedFade) : .easeOut(duration: 0.55), value: isSoClose)
     }
 
     private var distance: some View {

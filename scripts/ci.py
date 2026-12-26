@@ -89,6 +89,9 @@ def simulator(wanted: str) -> int:
 ATTACHMENT_SUFFIX = re.compile(r"_\d+_[0-9A-Fa-f]{8}(?:-[0-9A-Fa-f]{4}){3}-[0-9A-Fa-f]{12}(?=\.\w+$|$)")
 
 
+UNSAFE = re.compile(r'["<>:|*?\\\r\n]')
+
+
 def screenshots(folder: str) -> int:
     root = Path(folder)
     manifest = root / "manifest.json"
@@ -102,7 +105,8 @@ def screenshots(folder: str) -> int:
             wanted = item.get("suggestedHumanReadableName")
             if not (source.is_file() and wanted):
                 continue
-            target = root / ATTACHMENT_SUFFIX.sub("", Path(wanted).name)
+            # upload-artifact refuses a whole folder over one name with any of these in it.
+            target = root / UNSAFE.sub("-", ATTACHMENT_SUFFIX.sub("", Path(wanted).name))
             number = 2
             while target.exists():
                 target = target.with_name(f"{target.stem}-{number}{target.suffix}")

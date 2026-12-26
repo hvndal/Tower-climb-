@@ -73,8 +73,8 @@ struct RecapCardView: View {
 
     private func content(drawn: Double, landed: Bool, flash: Double) -> some View {
         let large = typeSize.isAccessibilitySize
-        // VoiceOver never waits for the drawing.
-        let shown = landed || voiceOver
+        // VoiceOver never waits for the drawing, and at accessibility sizes there is none to wait for.
+        let shown = landed || voiceOver || large
         return ZStack(alignment: .top) {
             RecapBackdropView(
                 kind: scene.backdrop, drawn: drawn, flash: flash,
