@@ -20,3 +20,7 @@ A photo licence does not cover rights to the monument itself. Italy can require 
 The same goes for Tokyo Tower and the Yamanote Line train (name, livery and operator's sign are visible). Ask before using them commercially. Japan: a Joban Line train also has a green stripe, so check the sign in any replacement photo.
 
 Japanese and Korean text in the designs is set in Noto Sans JP and Noto Sans KR (SIL Open Font License).
+
+Search result art (Pexels License):
+- search-subway-steps: https://www.pexels.com/photo/black-and-white-photo-on-men-silhouettes-on-subway-steps-14213354/
+- search-red-stairs (alternate): https://www.pexels.com/photo/5473229/
