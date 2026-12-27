@@ -12,6 +12,7 @@ struct CollectionView: View {
     @State private var showsSettings = false
     @State private var showsPaywall = false
     @Namespace private var zoom
+    @FactumEffects private var effects
 
     private var items: [CollectionShelf.Item] {
         CollectionShelf.items(model.collection, recaps: recaps, catalog: model.catalog)
@@ -80,7 +81,12 @@ struct CollectionView: View {
                         NavigationLink(value: item.id) {
                             CollectionFrame(item: item)
                         }
-                        .buttonStyle(.plain)
+                        .buttonStyle(FactumPressStyle())
+                        .scrollTransition { [movesContent = effects.movesContent] card, phase in
+                            card
+                                .scaleEffect(movesContent && !phase.isIdentity ? 0.93 : 1)
+                                .opacity(phase.isIdentity ? 1 : 0.6)
+                        }
                         .matchedTransitionSource(id: item.id, in: zoom)
                         .accessibilityIdentifier("collection.item")
                     }
@@ -88,6 +94,8 @@ struct CollectionView: View {
                 }
                 .padding(.horizontal, 16)
                 .padding(.vertical, 8)
+                // Filtering moves the cards to their new places.
+                .animation(effects.movesContent ? .snappy : nil, value: shown.map(\.id))
             }
         }
     }

@@ -14,10 +14,13 @@ public struct LimeButtonStyle: ButtonStyle {
 private struct LimeButtonBody: View {
     let configuration: ButtonStyleConfiguration
     @Environment(\.isEnabled) private var isEnabled
+    @Environment(\.factumIsBusy) private var isBusy
     @FactumEffects private var effects
 
     var body: some View {
         configuration.label
+            .opacity(isBusy ? 0 : 1)
+            .overlay { if isBusy { ProgressView().tint(Color.factumTextOnLime) } }
             .font(.body.weight(.bold))
             .foregroundStyle(Color.factumTextOnLime)
             .multilineTextAlignment(.center)
@@ -25,9 +28,10 @@ private struct LimeButtonBody: View {
             .frame(maxWidth: .infinity, minHeight: Metrics.buttonHeight)
             .background(Color.factumLime, in: .capsule)
             .contentShape(.capsule)
-            .opacity(isEnabled ? (configuration.isPressed ? 0.85 : 1) : 0.45)
+            .opacity(isEnabled || isBusy ? (configuration.isPressed ? 0.85 : 1) : 0.45)
             .scaleEffect(configuration.isPressed && effects.movesContent ? 0.98 : 1)
             .animation(.smooth(duration: 0.25), value: configuration.isPressed)
+            .factumPressHaptic(configuration.isPressed)
     }
 }
 
@@ -58,7 +62,18 @@ public struct GlassSecondaryButtonStyle: ButtonStyle {
     public init() {}
 
     public func makeBody(configuration: Configuration) -> some View {
+        GlassSecondaryBody(configuration: configuration)
+    }
+}
+
+private struct GlassSecondaryBody: View {
+    let configuration: ButtonStyleConfiguration
+    @Environment(\.factumIsBusy) private var isBusy
+
+    var body: some View {
         configuration.label
+            .opacity(isBusy ? 0 : 1)
+            .overlay { if isBusy { ProgressView().tint(Color.factumTextPrimary) } }
             .font(.body.weight(.semibold))
             .foregroundStyle(Color.factumTextPrimary)
             .multilineTextAlignment(.center)
@@ -67,6 +82,7 @@ public struct GlassSecondaryButtonStyle: ButtonStyle {
             .contentShape(.capsule)
             .factumGlass(in: Capsule())
             .opacity(configuration.isPressed ? 0.85 : 1)
+            .factumPressHaptic(configuration.isPressed)
     }
 }
 
@@ -94,6 +110,7 @@ public struct GlassCircleButton: View {
     public var body: some View {
         Button(action: action) {
             Image(systemName: systemImage)
+                .contentTransition(.symbolEffect(.replace))
                 .font(.system(size: 15, weight: .semibold))
                 .foregroundStyle(Color.factumTextPrimary)
                 .frame(width: Metrics.circleButton, height: Metrics.circleButton)
@@ -101,7 +118,7 @@ public struct GlassCircleButton: View {
                 .frame(width: Metrics.minimumHitTarget, height: Metrics.minimumHitTarget)
                 .contentShape(.rect)
         }
-        .buttonStyle(.plain)
+        .buttonStyle(FactumPressStyle())
         .accessibilityLabel(Text(label))
     }
 }
@@ -138,7 +155,7 @@ public struct ShareBarItem: View {
             .frame(maxWidth: .infinity, minHeight: Metrics.minimumHitTarget)
             .contentShape(.rect)
         }
-        .buttonStyle(.plain)
+        .buttonStyle(FactumPressStyle())
         // Like a tab bar: larger labels would break inside words. A long press shows them large.
         .dynamicTypeSize(...DynamicTypeSize.xxLarge)
         .accessibilityShowsLargeContentViewer {

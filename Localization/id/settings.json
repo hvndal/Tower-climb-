@@ -57,5 +57,18 @@
  "settings.privacy.sharing": "Tidak ada yang dibagikan sampai kamu membagikannya. Gambar hanya berisi yang terlihat, tanpa rute atau lokasimu.",
  "settings.privacy.purchases": "Pembelian ditangani Apple. Factum tidak mengetahui siapa kamu.",
  "settings.privacy.delete": "Kamu bisa menghapus semua yang disimpan Factum di Pengaturan, lewat Hapus semua dataku.",
- "settings.rate": "Beri nilai Factum"
+ "settings.rate": "Beri nilai Factum",
+ "settings.sounds": "Suara",
+ "widgetguide.row": "Tambah widget",
+ "widgetguide.title": "Selalu terlihat",
+ "widgetguide.intro": "Widget Factum menampilkan perbandingan terbaru Anda di layar dan diperbarui sepanjang hari.",
+ "widgetguide.home.title": "Layar Utama",
+ "widgetguide.home.1": "Sentuh dan tahan area kosong di Layar Utama hingga app bergoyang.",
+ "widgetguide.home.2": "Ketuk Edit, lalu Tambah Widget.",
+ "widgetguide.home.3": "Cari Factum, pilih ukuran, lalu ketuk Tambah Widget.",
+ "widgetguide.lock.title": "Layar Terkunci",
+ "widgetguide.lock.1": "Sentuh dan tahan Layar Terkunci, lalu ketuk Sesuaikan.",
+ "widgetguide.lock.2": "Ketuk Tambah Widget, lalu pilih Factum.",
+ "widgetguide.lock.3": "Ketuk Selesai.",
+ "widgetguide.note": "Widget kecil Layar Utama gratis. Widget lainnya tersedia dengan Factum Pro."
 }

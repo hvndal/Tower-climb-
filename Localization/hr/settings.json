@@ -57,5 +57,18 @@
  "settings.privacy.sharing": "Ništa se ne dijeli dok to ne podijeliš. Dijeljene slike sadrže samo ono što se na njima vidi, nikad rutu ni lokaciju.",
  "settings.privacy.purchases": "Kupnje obrađuje Apple. Factum ne saznaje tko si.",
  "settings.privacy.delete": "Sve što Factum čuva možeš izbrisati u Postavkama, pod Izbriši sve moje podatke.",
- "settings.rate": "Ocijeni Factum"
+ "settings.rate": "Ocijeni Factum",
+ "settings.sounds": "Zvukovi",
+ "widgetguide.row": "Dodaj widget",
+ "widgetguide.title": "Neka ti bude pred očima",
+ "widgetguide.intro": "Factum widget drži tvoju najnoviju usporedbu na zaslonu i osvježava se tijekom dana.",
+ "widgetguide.home.title": "Početni zaslon",
+ "widgetguide.home.1": "Dodirni i zadrži prazan dio početnog zaslona dok se aplikacije ne počnu tresti.",
+ "widgetguide.home.2": "Dodirni Uredi, zatim Dodaj widget.",
+ "widgetguide.home.3": "Potraži Factum, odaberi veličinu i dodirni Dodaj widget.",
+ "widgetguide.lock.title": "Zaključani zaslon",
+ "widgetguide.lock.1": "Dodirni i zadrži zaključani zaslon, zatim dodirni Prilagodi.",
+ "widgetguide.lock.2": "Dodirni Dodaj widgete i odaberi Factum.",
+ "widgetguide.lock.3": "Dodirni OK.",
+ "widgetguide.note": "Mali widget za početni zaslon je besplatan. Ostali dolaze uz Factum Pro."
 }

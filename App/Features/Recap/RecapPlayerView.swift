@@ -94,6 +94,7 @@ struct RecapPlayerView: View {
         }
         .task(id: "\(stage)|\(page?.id ?? "")") { await arrived() }
         .task(id: TimerKey(page: page?.id ?? "", runs: runsByItself)) { await runTimer() }
+        .sensoryFeedback(.selection, trigger: index)
         .onChange(of: isPressing) { _, pressing in
             // Also when the system takes the touch away.
             if !pressing { pressStart = nil }

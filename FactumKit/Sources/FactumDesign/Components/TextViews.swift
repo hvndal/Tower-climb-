@@ -87,6 +87,9 @@ public struct HeroNumber: View {
         HStack(alignment: .firstTextBaseline, spacing: 12) {
             Text(value)
                 .monospacedDigit()
+                // Digits roll when the number changes.
+                .contentTransition(.numericText())
+                .animation(.snappy(duration: 0.3), value: value)
                 .factumType(spec, for: value, scales: false)
                 .lineLimit(1)
                 .minimumScaleFactor(0.2)

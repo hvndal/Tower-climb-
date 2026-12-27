@@ -57,5 +57,18 @@
   "settings.privacy.sharing": "Mitään ei jaeta, ennen kuin itse jaat. Jaetuissa kuvissa on vain se, mitä näet, ei koskaan reittiä tai sijaintia.",
   "settings.privacy.purchases": "Apple hoitaa ostot. Factum ei saa tietää, kuka olet.",
   "settings.privacy.delete": "Voit poistaa kaikki Factumin tiedot Asetuksissa kohdasta Poista kaikki tietoni.",
-  "settings.rate": "Arvioi Factum"
+  "settings.rate": "Arvioi Factum",
+  "settings.sounds": "Äänet",
+  "widgetguide.row": "Lisää widgetti",
+  "widgetguide.title": "Pidä se näkyvillä",
+  "widgetguide.intro": "Factum-widgetti pitää uusimman vertailusi näytöllä ja päivittyy päivän mittaan.",
+  "widgetguide.home.title": "Koti-valikko",
+  "widgetguide.home.1": "Pidä tyhjää kohtaa Koti-valikossa painettuna, kunnes apit alkavat heilua.",
+  "widgetguide.home.2": "Napauta Muokkaa ja sitten Lisää widgetti.",
+  "widgetguide.home.3": "Etsi Factum, valitse koko ja napauta Lisää widgetti.",
+  "widgetguide.lock.title": "Lukittu näyttö",
+  "widgetguide.lock.1": "Pidä lukittua näyttöä painettuna ja napauta sitten Muokkaa.",
+  "widgetguide.lock.2": "Napauta Lisää widgettejä ja valitse Factum.",
+  "widgetguide.lock.3": "Napauta Valmis.",
+  "widgetguide.note": "Pieni Koti-valikon widgetti on maksuton. Muut saat Factum Prolla."
 }

@@ -567,6 +567,1404 @@
    "licence": "Pexels License",
    "releaseNote": "Retouch the wall posters and the shirt logo before release.",
    "overlays": []
+  },
+  {
+   "id": "giraffe",
+   "file": "giraffe.jpg",
+   "width": 800,
+   "height": 1200,
+   "focalPoint": {
+    "x": 0.52,
+    "y": 0.35
+   },
+   "licence": "Pexels License",
+   "overlays": []
+  },
+  {
+   "id": "elephant",
+   "file": "elephant.jpg",
+   "width": 1400,
+   "height": 934,
+   "focalPoint": {
+    "x": 0.55,
+    "y": 0.6
+   },
+   "licence": "Pexels License",
+   "overlays": []
+  },
+  {
+   "id": "whale",
+   "file": "whale.jpg",
+   "width": 927,
+   "height": 1400,
+   "focalPoint": {
+    "x": 0.5,
+    "y": 0.45
+   },
+   "licence": "Pexels License",
+   "overlays": []
+  },
+  {
+   "id": "penguins",
+   "file": "penguins.jpg",
+   "width": 1400,
+   "height": 935,
+   "focalPoint": {
+    "x": 0.5,
+    "y": 0.55
+   },
+   "licence": "Pexels License",
+   "overlays": []
+  },
+  {
+   "id": "polar-bear",
+   "file": "polar-bear.jpg",
+   "width": 867,
+   "height": 1300,
+   "focalPoint": {
+    "x": 0.5,
+    "y": 0.55
+   },
+   "licence": "Pexels License",
+   "overlays": []
+  },
+  {
+   "id": "cheetah",
+   "file": "cheetah.jpg",
+   "width": 932,
+   "height": 1400,
+   "focalPoint": {
+    "x": 0.45,
+    "y": 0.55
+   },
+   "licence": "Pexels License",
+   "overlays": []
+  },
+  {
+   "id": "kangaroo",
+   "file": "kangaroo.jpg",
+   "width": 933,
+   "height": 1400,
+   "focalPoint": {
+    "x": 0.6,
+    "y": 0.75
+   },
+   "licence": "Pexels License",
+   "overlays": []
+  },
+  {
+   "id": "sloth",
+   "file": "sloth.jpg",
+   "width": 788,
+   "height": 1400,
+   "focalPoint": {
+    "x": 0.55,
+    "y": 0.4
+   },
+   "licence": "Pexels License",
+   "overlays": []
+  },
+  {
+   "id": "cat",
+   "file": "cat.jpg",
+   "width": 933,
+   "height": 1400,
+   "focalPoint": {
+    "x": 0.4,
+    "y": 0.6
+   },
+   "licence": "Pexels License",
+   "overlays": []
+  },
+  {
+   "id": "honeybee",
+   "file": "honeybee.jpg",
+   "width": 953,
+   "height": 1400,
+   "focalPoint": {
+    "x": 0.6,
+    "y": 0.55
+   },
+   "licence": "Pexels License",
+   "overlays": []
+  },
+  {
+   "id": "butterfly",
+   "file": "butterfly.jpg",
+   "width": 1400,
+   "height": 934,
+   "focalPoint": {
+    "x": 0.35,
+    "y": 0.55
+   },
+   "licence": "Pexels License",
+   "overlays": []
+  },
+  {
+   "id": "geese",
+   "file": "geese.jpg",
+   "width": 1099,
+   "height": 1400,
+   "focalPoint": {
+    "x": 0.5,
+    "y": 0.45
+   },
+   "licence": "Pexels License",
+   "overlays": []
+  },
+  {
+   "id": "wildebeest",
+   "file": "wildebeest.jpg",
+   "width": 1400,
+   "height": 934,
+   "focalPoint": {
+    "x": 0.5,
+    "y": 0.65
+   },
+   "licence": "Pexels License",
+   "overlays": []
+  },
+  {
+   "id": "tortoise",
+   "file": "tortoise.jpg",
+   "width": 800,
+   "height": 1200,
+   "focalPoint": {
+    "x": 0.45,
+    "y": 0.5
+   },
+   "licence": "Pexels License",
+   "overlays": []
+  },
+  {
+   "id": "wombat",
+   "file": "wombat.jpg",
+   "width": 800,
+   "height": 1200,
+   "focalPoint": {
+    "x": 0.5,
+    "y": 0.45
+   },
+   "licence": "Pexels License",
+   "overlays": []
+  },
+  {
+   "id": "lynx",
+   "file": "lynx.jpg",
+   "width": 787,
+   "height": 1400,
+   "focalPoint": {
+    "x": 0.5,
+    "y": 0.5
+   },
+   "licence": "Pexels License",
+   "overlays": []
+  },
+  {
+   "id": "reindeer",
+   "file": "reindeer.jpg",
+   "width": 931,
+   "height": 1400,
+   "focalPoint": {
+    "x": 0.5,
+    "y": 0.5
+   },
+   "licence": "Pexels License",
+   "overlays": []
+  },
+  {
+   "id": "sheep",
+   "file": "sheep.jpg",
+   "width": 934,
+   "height": 1400,
+   "focalPoint": {
+    "x": 0.5,
+    "y": 0.55
+   },
+   "licence": "Pexels License",
+   "overlays": []
+  },
+  {
+   "id": "horse",
+   "file": "horse.jpg",
+   "width": 1400,
+   "height": 934,
+   "focalPoint": {
+    "x": 0.65,
+    "y": 0.55
+   },
+   "licence": "Pexels License",
+   "overlays": []
+  },
+  {
+   "id": "moon",
+   "file": "moon.jpg",
+   "width": 1120,
+   "height": 1400,
+   "focalPoint": {
+    "x": 0.5,
+    "y": 0.45
+   },
+   "licence": "Pexels License",
+   "overlays": []
+  },
+  {
+   "id": "red-desert",
+   "file": "red-desert.jpg",
+   "width": 933,
+   "height": 1400,
+   "focalPoint": {
+    "x": 0.5,
+    "y": 0.5
+   },
+   "licence": "Pexels License",
+   "overlays": []
+  },
+  {
+   "id": "starry-sky",
+   "file": "starry-sky.jpg",
+   "width": 931,
+   "height": 1400,
+   "focalPoint": {
+    "x": 0.5,
+    "y": 0.45
+   },
+   "licence": "Pexels License",
+   "overlays": []
+  },
+  {
+   "id": "lightning",
+   "file": "lightning.jpg",
+   "width": 788,
+   "height": 1400,
+   "focalPoint": {
+    "x": 0.55,
+    "y": 0.4
+   },
+   "licence": "Pexels License",
+   "overlays": []
+  },
+  {
+   "id": "cirrus",
+   "file": "cirrus.jpg",
+   "width": 933,
+   "height": 1400,
+   "focalPoint": {
+    "x": 0.5,
+    "y": 0.45
+   },
+   "licence": "Pexels License",
+   "overlays": []
+  },
+  {
+   "id": "parachute",
+   "file": "parachute.jpg",
+   "width": 1051,
+   "height": 1400,
+   "focalPoint": {
+    "x": 0.5,
+    "y": 0.5
+   },
+   "licence": "Pexels License",
+   "overlays": []
+  },
+  {
+   "id": "balloon",
+   "file": "balloon.jpg",
+   "width": 933,
+   "height": 1400,
+   "focalPoint": {
+    "x": 0.6,
+    "y": 0.45
+   },
+   "licence": "Pexels License",
+   "overlays": []
+  },
+  {
+   "id": "plane-wing",
+   "file": "plane-wing.jpg",
+   "width": 1051,
+   "height": 1400,
+   "focalPoint": {
+    "x": 0.55,
+    "y": 0.45
+   },
+   "licence": "Pexels License",
+   "overlays": []
+  },
+  {
+   "id": "eiffel-tower",
+   "file": "eiffel-tower.jpg",
+   "width": 933,
+   "height": 1400,
+   "focalPoint": {
+    "x": 0.5,
+    "y": 0.4
+   },
+   "licence": "Pexels License",
+   "overlays": []
+  },
+  {
+   "id": "arc-de-triomphe",
+   "file": "arc-de-triomphe.jpg",
+   "width": 928,
+   "height": 1400,
+   "focalPoint": {
+    "x": 0.5,
+    "y": 0.45
+   },
+   "licence": "Pexels License",
+   "overlays": []
+  },
+  {
+   "id": "pisa",
+   "file": "pisa.jpg",
+   "width": 933,
+   "height": 1400,
+   "focalPoint": {
+    "x": 0.4,
+    "y": 0.45
+   },
+   "licence": "Pexels License",
+   "overlays": []
+  },
+  {
+   "id": "burj-khalifa",
+   "file": "burj-khalifa.jpg",
+   "width": 933,
+   "height": 1400,
+   "focalPoint": {
+    "x": 0.55,
+    "y": 0.4
+   },
+   "licence": "Pexels License",
+   "overlays": []
+  },
+  {
+   "id": "taipei-101",
+   "file": "taipei-101.jpg",
+   "width": 1050,
+   "height": 1400,
+   "focalPoint": {
+    "x": 0.5,
+    "y": 0.45
+   },
+   "licence": "Pexels License",
+   "overlays": []
+  },
+  {
+   "id": "brooklyn-bridge",
+   "file": "brooklyn-bridge.jpg",
+   "width": 1400,
+   "height": 1397,
+   "focalPoint": {
+    "x": 0.45,
+    "y": 0.5
+   },
+   "licence": "Pexels License",
+   "overlays": []
+  },
+  {
+   "id": "tower-bridge",
+   "file": "tower-bridge.jpg",
+   "width": 1400,
+   "height": 934,
+   "focalPoint": {
+    "x": 0.5,
+    "y": 0.5
+   },
+   "licence": "Pexels License",
+   "overlays": []
+  },
+  {
+   "id": "sydney-bridge",
+   "file": "sydney-bridge.jpg",
+   "width": 675,
+   "height": 1200,
+   "focalPoint": {
+    "x": 0.5,
+    "y": 0.4
+   },
+   "licence": "Pexels License",
+   "overlays": []
+  },
+  {
+   "id": "pyramid",
+   "file": "pyramid.jpg",
+   "width": 1400,
+   "height": 930,
+   "focalPoint": {
+    "x": 0.55,
+    "y": 0.5
+   },
+   "licence": "Pexels License",
+   "overlays": []
+  },
+  {
+   "id": "sphinx",
+   "file": "sphinx.jpg",
+   "width": 933,
+   "height": 1400,
+   "focalPoint": {
+    "x": 0.5,
+    "y": 0.45
+   },
+   "licence": "Pexels License",
+   "overlays": []
+  },
+  {
+   "id": "brandenburg-gate",
+   "file": "brandenburg-gate.jpg",
+   "width": 1200,
+   "height": 838,
+   "focalPoint": {
+    "x": 0.5,
+    "y": 0.5
+   },
+   "licence": "Pexels License",
+   "overlays": []
+  },
+  {
+   "id": "statue-of-liberty",
+   "file": "statue-of-liberty.jpg",
+   "width": 933,
+   "height": 1400,
+   "focalPoint": {
+    "x": 0.45,
+    "y": 0.4
+   },
+   "licence": "Pexels License",
+   "overlays": []
+  },
+  {
+   "id": "mount-fuji",
+   "file": "mount-fuji.jpg",
+   "width": 1400,
+   "height": 934,
+   "focalPoint": {
+    "x": 0.5,
+    "y": 0.45
+   },
+   "licence": "Pexels License",
+   "overlays": []
+  },
+  {
+   "id": "everest",
+   "file": "everest.jpg",
+   "width": 849,
+   "height": 1200,
+   "focalPoint": {
+    "x": 0.5,
+    "y": 0.55
+   },
+   "licence": "Pexels License",
+   "overlays": []
+  },
+  {
+   "id": "grand-canyon",
+   "file": "grand-canyon.jpg",
+   "width": 1120,
+   "height": 1400,
+   "focalPoint": {
+    "x": 0.55,
+    "y": 0.6
+   },
+   "licence": "Pexels License",
+   "overlays": []
+  },
+  {
+   "id": "niagara",
+   "file": "niagara.jpg",
+   "width": 1050,
+   "height": 1400,
+   "focalPoint": {
+    "x": 0.5,
+    "y": 0.5
+   },
+   "licence": "Pexels License",
+   "overlays": []
+  },
+  {
+   "id": "torii-gates",
+   "file": "torii-gates.jpg",
+   "width": 900,
+   "height": 1200,
+   "focalPoint": {
+    "x": 0.55,
+    "y": 0.55
+   },
+   "licence": "Pexels License",
+   "overlays": []
+  },
+  {
+   "id": "waterfall",
+   "file": "waterfall.jpg",
+   "width": 933,
+   "height": 1400,
+   "focalPoint": {
+    "x": 0.5,
+    "y": 0.45
+   },
+   "licence": "Pexels License",
+   "overlays": []
+  },
+  {
+   "id": "mountain-peak",
+   "file": "mountain-peak.jpg",
+   "width": 933,
+   "height": 1400,
+   "focalPoint": {
+    "x": 0.5,
+    "y": 0.45
+   },
+   "licence": "Pexels License",
+   "overlays": []
+  },
+  {
+   "id": "mountain-trail",
+   "file": "mountain-trail.jpg",
+   "width": 1050,
+   "height": 1400,
+   "focalPoint": {
+    "x": 0.75,
+    "y": 0.75
+   },
+   "licence": "Pexels License",
+   "overlays": []
+  },
+  {
+   "id": "fjord",
+   "file": "fjord.jpg",
+   "width": 800,
+   "height": 1200,
+   "focalPoint": {
+    "x": 0.6,
+    "y": 0.5
+   },
+   "licence": "Pexels License",
+   "overlays": []
+  },
+  {
+   "id": "redwoods",
+   "file": "redwoods.jpg",
+   "width": 800,
+   "height": 1200,
+   "focalPoint": {
+    "x": 0.5,
+    "y": 0.45
+   },
+   "licence": "Pexels License",
+   "overlays": []
+  },
+  {
+   "id": "castle-wall",
+   "file": "castle-wall.jpg",
+   "width": 900,
+   "height": 1200,
+   "focalPoint": {
+    "x": 0.5,
+    "y": 0.55
+   },
+   "licence": "Pexels License",
+   "overlays": []
+  },
+  {
+   "id": "temple-columns",
+   "file": "temple-columns.jpg",
+   "width": 1200,
+   "height": 900,
+   "focalPoint": {
+    "x": 0.4,
+    "y": 0.45
+   },
+   "licence": "Pexels License",
+   "overlays": []
+  },
+  {
+   "id": "old-alley",
+   "file": "old-alley.jpg",
+   "width": 800,
+   "height": 1200,
+   "focalPoint": {
+    "x": 0.5,
+    "y": 0.5
+   },
+   "licence": "Pexels License",
+   "overlays": []
+  },
+  {
+   "id": "church-silhouette",
+   "file": "church-silhouette.jpg",
+   "width": 1050,
+   "height": 1400,
+   "focalPoint": {
+    "x": 0.25,
+    "y": 0.4
+   },
+   "licence": "Pexels License",
+   "overlays": []
+  },
+  {
+   "id": "desert-dunes",
+   "file": "desert-dunes.jpg",
+   "width": 1120,
+   "height": 1400,
+   "focalPoint": {
+    "x": 0.4,
+    "y": 0.6
+   },
+   "licence": "Pexels License",
+   "overlays": []
+  },
+  {
+   "id": "manhattan",
+   "file": "manhattan.jpg",
+   "width": 1200,
+   "height": 800,
+   "focalPoint": {
+    "x": 0.45,
+    "y": 0.45
+   },
+   "licence": "Pexels License",
+   "overlays": []
+  },
+  {
+   "id": "boulevard",
+   "file": "boulevard.jpg",
+   "width": 933,
+   "height": 1400,
+   "focalPoint": {
+    "x": 0.55,
+    "y": 0.6
+   },
+   "licence": "Pexels License",
+   "overlays": []
+  },
+  {
+   "id": "arcade",
+   "file": "arcade.jpg",
+   "width": 1400,
+   "height": 874,
+   "focalPoint": {
+    "x": 0.5,
+    "y": 0.5
+   },
+   "licence": "Pexels License",
+   "overlays": []
+  },
+  {
+   "id": "spiral-stairs",
+   "file": "spiral-stairs.jpg",
+   "width": 1400,
+   "height": 934,
+   "focalPoint": {
+    "x": 0.6,
+    "y": 0.4
+   },
+   "licence": "Pexels License",
+   "overlays": []
+  },
+  {
+   "id": "stone-steps",
+   "file": "stone-steps.jpg",
+   "width": 800,
+   "height": 1200,
+   "focalPoint": {
+    "x": 0.5,
+    "y": 0.5
+   },
+   "licence": "Pexels License",
+   "overlays": []
+  },
+  {
+   "id": "footbridge",
+   "file": "footbridge.jpg",
+   "width": 900,
+   "height": 1200,
+   "focalPoint": {
+    "x": 0.5,
+    "y": 0.5
+   },
+   "licence": "Pexels License",
+   "overlays": []
+  },
+  {
+   "id": "long-bridge",
+   "file": "long-bridge.jpg",
+   "width": 1400,
+   "height": 934,
+   "focalPoint": {
+    "x": 0.6,
+    "y": 0.6
+   },
+   "licence": "Pexels License",
+   "overlays": []
+  },
+  {
+   "id": "pier",
+   "file": "pier.jpg",
+   "width": 1400,
+   "height": 934,
+   "focalPoint": {
+    "x": 0.5,
+    "y": 0.55
+   },
+   "licence": "Pexels License",
+   "overlays": []
+  },
+  {
+   "id": "beach",
+   "file": "beach.jpg",
+   "width": 933,
+   "height": 1400,
+   "focalPoint": {
+    "x": 0.45,
+    "y": 0.7
+   },
+   "licence": "Pexels License",
+   "overlays": []
+  },
+  {
+   "id": "lighthouse",
+   "file": "lighthouse.jpg",
+   "width": 1120,
+   "height": 1400,
+   "focalPoint": {
+    "x": 0.55,
+    "y": 0.45
+   },
+   "licence": "Pexels License",
+   "overlays": []
+  },
+  {
+   "id": "windmill",
+   "file": "windmill.jpg",
+   "width": 1400,
+   "height": 934,
+   "focalPoint": {
+    "x": 0.55,
+    "y": 0.5
+   },
+   "licence": "Pexels License",
+   "overlays": []
+  },
+  {
+   "id": "ferris-wheel",
+   "file": "ferris-wheel.jpg",
+   "width": 675,
+   "height": 1200,
+   "focalPoint": {
+    "x": 0.5,
+    "y": 0.45
+   },
+   "licence": "Pexels License",
+   "overlays": []
+  },
+  {
+   "id": "fountain",
+   "file": "fountain.jpg",
+   "width": 1024,
+   "height": 1400,
+   "focalPoint": {
+    "x": 0.5,
+    "y": 0.55
+   },
+   "licence": "Pexels License",
+   "overlays": []
+  },
+  {
+   "id": "canal",
+   "file": "canal.jpg",
+   "width": 900,
+   "height": 1400,
+   "focalPoint": {
+    "x": 0.5,
+    "y": 0.55
+   },
+   "licence": "Pexels License",
+   "overlays": []
+  },
+  {
+   "id": "venice-gondola",
+   "file": "venice-gondola.jpg",
+   "width": 933,
+   "height": 1400,
+   "focalPoint": {
+    "x": 0.5,
+    "y": 0.55
+   },
+   "licence": "Pexels License",
+   "overlays": []
+  },
+  {
+   "id": "open-water",
+   "file": "open-water.jpg",
+   "width": 1300,
+   "height": 686,
+   "focalPoint": {
+    "x": 0.45,
+    "y": 0.45
+   },
+   "licence": "Pexels License",
+   "overlays": []
+  },
+  {
+   "id": "pool",
+   "file": "pool.jpg",
+   "width": 788,
+   "height": 1400,
+   "focalPoint": {
+    "x": 0.5,
+    "y": 0.5
+   },
+   "licence": "Pexels License",
+   "overlays": []
+  },
+  {
+   "id": "dead-sea",
+   "file": "dead-sea.jpg",
+   "width": 1400,
+   "height": 934,
+   "focalPoint": {
+    "x": 0.5,
+    "y": 0.45
+   },
+   "licence": "Pexels License",
+   "overlays": []
+  },
+  {
+   "id": "running-track",
+   "file": "running-track.jpg",
+   "width": 1400,
+   "height": 934,
+   "focalPoint": {
+    "x": 0.5,
+    "y": 0.55
+   },
+   "licence": "Pexels License",
+   "overlays": []
+  },
+  {
+   "id": "football-pitch",
+   "file": "football-pitch.jpg",
+   "width": 960,
+   "height": 1200,
+   "focalPoint": {
+    "x": 0.45,
+    "y": 0.45
+   },
+   "licence": "Pexels License",
+   "overlays": []
+  },
+  {
+   "id": "tennis-court",
+   "file": "tennis-court.jpg",
+   "width": 1272,
+   "height": 1400,
+   "focalPoint": {
+    "x": 0.5,
+    "y": 0.6
+   },
+   "licence": "Pexels License",
+   "overlays": []
+  },
+  {
+   "id": "wheelchair-court",
+   "file": "wheelchair-court.jpg",
+   "width": 1200,
+   "height": 960,
+   "focalPoint": {
+    "x": 0.5,
+    "y": 0.45
+   },
+   "licence": "Pexels License",
+   "overlays": []
+  },
+  {
+   "id": "wheelchair-race",
+   "file": "wheelchair-race.jpg",
+   "width": 1400,
+   "height": 1260,
+   "focalPoint": {
+    "x": 0.5,
+    "y": 0.7
+   },
+   "licence": "Pexels License",
+   "releaseNote": "Race numbers and some sponsor banners are still visible at the edge.",
+   "overlays": []
+  },
+  {
+   "id": "cyclist",
+   "file": "cyclist.jpg",
+   "width": 933,
+   "height": 1400,
+   "focalPoint": {
+    "x": 0.5,
+    "y": 0.65
+   },
+   "licence": "Pexels License",
+   "overlays": []
+  },
+  {
+   "id": "mountain-road",
+   "file": "mountain-road.jpg",
+   "width": 1300,
+   "height": 756,
+   "focalPoint": {
+    "x": 0.55,
+    "y": 0.6
+   },
+   "licence": "Pexels License",
+   "overlays": []
+  },
+  {
+   "id": "ski",
+   "file": "ski.jpg",
+   "width": 1400,
+   "height": 1050,
+   "focalPoint": {
+    "x": 0.4,
+    "y": 0.6
+   },
+   "licence": "Pexels License",
+   "overlays": []
+  },
+  {
+   "id": "ice-skates",
+   "file": "ice-skates.jpg",
+   "width": 1050,
+   "height": 1400,
+   "focalPoint": {
+    "x": 0.5,
+    "y": 0.45
+   },
+   "licence": "Pexels License",
+   "overlays": []
+  },
+  {
+   "id": "race-circuit",
+   "file": "race-circuit.jpg",
+   "width": 1300,
+   "height": 731,
+   "focalPoint": {
+    "x": 0.45,
+    "y": 0.45
+   },
+   "licence": "Pexels License",
+   "overlays": []
+  },
+  {
+   "id": "surf-wave",
+   "file": "surf-wave.jpg",
+   "width": 1400,
+   "height": 934,
+   "focalPoint": {
+    "x": 0.45,
+    "y": 0.45
+   },
+   "licence": "Pexels License",
+   "overlays": []
+  },
+  {
+   "id": "rowing",
+   "file": "rowing.jpg",
+   "width": 1200,
+   "height": 800,
+   "focalPoint": {
+    "x": 0.5,
+    "y": 0.5
+   },
+   "licence": "Pexels License",
+   "overlays": []
+  },
+  {
+   "id": "baseball",
+   "file": "baseball.jpg",
+   "width": 1050,
+   "height": 1400,
+   "focalPoint": {
+    "x": 0.5,
+    "y": 0.55
+   },
+   "licence": "Pexels License",
+   "overlays": []
+  },
+  {
+   "id": "sumo",
+   "file": "sumo.jpg",
+   "width": 1200,
+   "height": 900,
+   "focalPoint": {
+    "x": 0.5,
+    "y": 0.55
+   },
+   "licence": "Pexels License",
+   "releaseNote": "Spectators are in the frame; faces are small.",
+   "overlays": []
+  },
+  {
+   "id": "metro",
+   "file": "metro.jpg",
+   "width": 933,
+   "height": 1400,
+   "focalPoint": {
+    "x": 0.5,
+    "y": 0.5
+   },
+   "licence": "Pexels License",
+   "overlays": []
+  },
+  {
+   "id": "fast-train",
+   "file": "fast-train.jpg",
+   "width": 1400,
+   "height": 934,
+   "focalPoint": {
+    "x": 0.5,
+    "y": 0.5
+   },
+   "licence": "Pexels License",
+   "overlays": []
+  },
+  {
+   "id": "cable-car",
+   "file": "cable-car.jpg",
+   "width": 1400,
+   "height": 934,
+   "focalPoint": {
+    "x": 0.45,
+    "y": 0.5
+   },
+   "licence": "Pexels License",
+   "overlays": []
+  },
+  {
+   "id": "tram",
+   "file": "tram.jpg",
+   "width": 800,
+   "height": 1200,
+   "focalPoint": {
+    "x": 0.5,
+    "y": 0.6
+   },
+   "licence": "Pexels License",
+   "overlays": []
+  },
+  {
+   "id": "red-bus",
+   "file": "red-bus.jpg",
+   "width": 929,
+   "height": 1300,
+   "focalPoint": {
+    "x": 0.5,
+    "y": 0.6
+   },
+   "licence": "Pexels License",
+   "releaseNote": "A London bus design and route sign are visible.",
+   "overlays": []
+  },
+  {
+   "id": "ferry-ship",
+   "file": "ferry-ship.jpg",
+   "width": 933,
+   "height": 1400,
+   "focalPoint": {
+    "x": 0.5,
+    "y": 0.5
+   },
+   "licence": "Pexels License",
+   "overlays": []
+  },
+  {
+   "id": "biplane",
+   "file": "biplane.jpg",
+   "width": 1400,
+   "height": 933,
+   "focalPoint": {
+    "x": 0.5,
+    "y": 0.5
+   },
+   "licence": "Pexels License",
+   "overlays": []
+  },
+  {
+   "id": "vintage-car",
+   "file": "vintage-car.jpg",
+   "width": 933,
+   "height": 1400,
+   "focalPoint": {
+    "x": 0.5,
+    "y": 0.55
+   },
+   "licence": "Pexels License",
+   "overlays": []
+  },
+  {
+   "id": "pizza",
+   "file": "pizza.jpg",
+   "width": 933,
+   "height": 1400,
+   "focalPoint": {
+    "x": 0.5,
+    "y": 0.55
+   },
+   "licence": "Pexels License",
+   "overlays": []
+  },
+  {
+   "id": "baguette",
+   "file": "baguette.jpg",
+   "width": 731,
+   "height": 1300,
+   "focalPoint": {
+    "x": 0.5,
+    "y": 0.4
+   },
+   "licence": "Pexels License",
+   "overlays": []
+  },
+  {
+   "id": "bananas",
+   "file": "bananas.jpg",
+   "width": 1050,
+   "height": 1400,
+   "focalPoint": {
+    "x": 0.5,
+    "y": 0.45
+   },
+   "licence": "Pexels License",
+   "overlays": []
+  },
+  {
+   "id": "noodles",
+   "file": "noodles.jpg",
+   "width": 933,
+   "height": 1400,
+   "focalPoint": {
+    "x": 0.45,
+    "y": 0.45
+   },
+   "licence": "Pexels License",
+   "overlays": []
+  },
+  {
+   "id": "night-market",
+   "file": "night-market.jpg",
+   "width": 900,
+   "height": 1200,
+   "focalPoint": {
+    "x": 0.5,
+    "y": 0.5
+   },
+   "licence": "Pexels License",
+   "releaseNote": "Shop signs are visible.",
+   "overlays": []
+  },
+  {
+   "id": "gimbap",
+   "file": "gimbap.jpg",
+   "width": 900,
+   "height": 1200,
+   "focalPoint": {
+    "x": 0.5,
+    "y": 0.5
+   },
+   "licence": "Pexels License",
+   "overlays": []
+  },
+  {
+   "id": "disc",
+   "file": "disc.jpg",
+   "width": 1400,
+   "height": 934,
+   "focalPoint": {
+    "x": 0.5,
+    "y": 0.55
+   },
+   "licence": "Pexels License",
+   "overlays": []
+  },
+  {
+   "id": "cells",
+   "file": "cells.jpg",
+   "width": 973,
+   "height": 1300,
+   "focalPoint": {
+    "x": 0.5,
+    "y": 0.4
+   },
+   "licence": "Pexels License",
+   "overlays": []
+  },
+  {
+   "id": "toilet-roll",
+   "file": "toilet-roll.jpg",
+   "width": 1400,
+   "height": 1400,
+   "focalPoint": {
+    "x": 0.5,
+    "y": 0.5
+   },
+   "licence": "Pexels License",
+   "overlays": []
+  },
+  {
+   "id": "phone",
+   "file": "phone.jpg",
+   "width": 1400,
+   "height": 934,
+   "focalPoint": {
+    "x": 0.4,
+    "y": 0.4
+   },
+   "licence": "Pexels License",
+   "overlays": []
+  },
+  {
+   "id": "hospital",
+   "file": "hospital.jpg",
+   "width": 1050,
+   "height": 1400,
+   "focalPoint": {
+    "x": 0.4,
+    "y": 0.45
+   },
+   "licence": "Pexels License",
+   "overlays": []
+  },
+  {
+   "id": "office",
+   "file": "office.jpg",
+   "width": 1400,
+   "height": 934,
+   "focalPoint": {
+    "x": 0.5,
+    "y": 0.45
+   },
+   "licence": "Pexels License",
+   "overlays": []
+  },
+  {
+   "id": "refuse-truck",
+   "file": "refuse-truck.jpg",
+   "width": 1400,
+   "height": 934,
+   "focalPoint": {
+    "x": 0.65,
+    "y": 0.45
+   },
+   "licence": "Pexels License",
+   "overlays": []
+  },
+  {
+   "id": "restaurant",
+   "file": "restaurant.jpg",
+   "width": 787,
+   "height": 1400,
+   "focalPoint": {
+    "x": 0.5,
+    "y": 0.6
+   },
+   "licence": "Pexels License",
+   "overlays": []
+  },
+  {
+   "id": "country-road",
+   "file": "country-road.jpg",
+   "width": 900,
+   "height": 1200,
+   "focalPoint": {
+    "x": 0.45,
+    "y": 0.55
+   },
+   "licence": "Pexels License",
+   "overlays": []
+  },
+  {
+   "id": "cricket",
+   "file": "cricket.jpg",
+   "width": 867,
+   "height": 1300,
+   "focalPoint": {
+    "x": 0.5,
+    "y": 0.55
+   },
+   "licence": "Pexels License",
+   "overlays": []
+  },
+  {
+   "id": "drill-rig",
+   "file": "drill-rig.jpg",
+   "width": 1400,
+   "height": 788,
+   "focalPoint": {
+    "x": 0.5,
+    "y": 0.5
+   },
+   "licence": "Pexels License",
+   "overlays": []
+  },
+  {
+   "id": "aqueduct",
+   "file": "aqueduct.jpg",
+   "width": 800,
+   "height": 1200,
+   "focalPoint": {
+    "x": 0.5,
+    "y": 0.45
+   },
+   "licence": "Pexels License",
+   "overlays": []
+  },
+  {
+   "id": "observation-tower",
+   "file": "observation-tower.jpg",
+   "width": 933,
+   "height": 1400,
+   "focalPoint": {
+    "x": 0.5,
+    "y": 0.4
+   },
+   "licence": "Pexels License",
+   "overlays": []
+  },
+  {
+   "id": "mailbox",
+   "file": "mailbox.jpg",
+   "width": 1400,
+   "height": 934,
+   "focalPoint": {
+    "x": 0.45,
+    "y": 0.55
+   },
+   "licence": "Pexels License",
+   "overlays": []
+  },
+  {
+   "id": "cloud-gate",
+   "file": "cloud-gate.jpg",
+   "width": 1200,
+   "height": 900,
+   "focalPoint": {
+    "x": 0.5,
+    "y": 0.55
+   },
+   "licence": "Pexels License",
+   "releaseNote": "Cloud Gate is a copyrighted artwork. Check commercial use before release.",
+   "overlays": []
+  },
+  {
+   "id": "hollywood-sign",
+   "file": "hollywood-sign.jpg",
+   "width": 933,
+   "height": 1400,
+   "focalPoint": {
+    "x": 0.55,
+    "y": 0.3
+   },
+   "licence": "Pexels License",
+   "releaseNote": "The Hollywood Sign is a trademark. Check commercial use before release.",
+   "overlays": []
   }
  ],
  "roles": {

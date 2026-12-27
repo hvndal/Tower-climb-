@@ -57,5 +57,18 @@
  "settings.privacy.sharing": "שום דבר לא משותף עד שתשתפו. בתמונות ששותפו יש רק מה שרואים בהן, אף פעם לא מסלול או מיקום.",
  "settings.privacy.purchases": "הרכישות מטופלות על ידי Apple. Factum לא יודע מי אתם.",
  "settings.privacy.delete": "אפשר למחוק את כל מה ש-Factum שומר בהגדרות, תחת ״מחיקת כל הנתונים שלי״.",
- "settings.rate": "דירוג Factum"
+ "settings.rate": "דירוג Factum",
+ "settings.sounds": "צלילים",
+ "widgetguide.row": "הוספת וידג׳ט",
+ "widgetguide.title": "שיהיה מול העיניים",
+ "widgetguide.intro": "הווידג׳ט של Factum משאיר את ההשוואה האחרונה שלכם על המסך ומתעדכן לאורך היום.",
+ "widgetguide.home.title": "מסך הבית",
+ "widgetguide.home.1": "געו והחזיקו אזור ריק במסך הבית עד שהיישומים מתחילים לרטוט.",
+ "widgetguide.home.2": "הקישו על ״עריכה״ ואז על ״הוספת וידג׳ט״.",
+ "widgetguide.home.3": "חפשו את Factum, בחרו גודל והקישו על ״הוסף וידג׳ט״.",
+ "widgetguide.lock.title": "מסך הנעילה",
+ "widgetguide.lock.1": "געו והחזיקו את מסך הנעילה, ואז הקישו על ״התאמה אישית״.",
+ "widgetguide.lock.2": "הקישו על ״הוספת וידג׳טים״ ובחרו ב-Factum.",
+ "widgetguide.lock.3": "הקישו על ״סיום״.",
+ "widgetguide.note": "הווידג׳ט הקטן למסך הבית חינמי. השאר כלולים ב-Factum Pro."
 }

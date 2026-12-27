@@ -57,5 +57,18 @@
  "settings.privacy.sharing": "Nichts wird geteilt, bis du es teilst. Geteilte Bilder enthalten nur, was du darauf siehst, nie eine Route oder deinen Standort.",
  "settings.privacy.purchases": "Käufe wickelt Apple ab. Factum erfährt nicht, wer du bist.",
  "settings.privacy.delete": "Alles, was Factum speichert, kannst du in den Einstellungen unter „Alle meine Daten löschen“ entfernen.",
- "settings.rate": "Factum bewerten"
+ "settings.rate": "Factum bewerten",
+ "settings.sounds": "Töne",
+ "widgetguide.row": "Widget hinzufügen",
+ "widgetguide.title": "Immer im Blick",
+ "widgetguide.intro": "Das Factum-Widget zeigt deinen neuesten Vergleich auf dem Bildschirm und aktualisiert sich über den Tag.",
+ "widgetguide.home.title": "Home-Bildschirm",
+ "widgetguide.home.1": "Lege den Finger auf eine freie Stelle des Home-Bildschirms, bis die Apps wackeln.",
+ "widgetguide.home.2": "Tippe auf „Bearbeiten“ und dann auf „Widget hinzufügen“.",
+ "widgetguide.home.3": "Suche nach Factum, wähle eine Größe und tippe auf „Widget hinzufügen“.",
+ "widgetguide.lock.title": "Sperrbildschirm",
+ "widgetguide.lock.1": "Lege den Finger auf den Sperrbildschirm und tippe dann auf „Anpassen“.",
+ "widgetguide.lock.2": "Tippe auf „Widgets hinzufügen“ und wähle Factum.",
+ "widgetguide.lock.3": "Tippe auf „Fertig“.",
+ "widgetguide.note": "Das kleine Widget für den Home-Bildschirm ist kostenlos. Die anderen gehören zu Factum Pro."
 }

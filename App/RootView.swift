@@ -44,7 +44,7 @@ struct RootView: View {
     var body: some View {
         Group {
             if !model.isReady {
-                Color.factumInk.ignoresSafeArea()
+                FactumLoadingView()
             } else if !model.settings.onboardingDone {
                 OnboardingView {
                     router.selection = .today
@@ -178,6 +178,7 @@ private struct MainTabs: View {
             .accessibilityIdentifier("tab.go")
         }
         .tint(.factumLime)
+        .sensoryFeedback(.selection, trigger: router.selection)
         // A card shared from any screen is one win a day.
         .onReceive(NotificationCenter.default.publisher(for: .factumCardShared)) { _ in
             model.recordWin("share:\(model.today.dayNumber)")

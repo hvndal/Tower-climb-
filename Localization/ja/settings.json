@@ -57,5 +57,18 @@
  "settings.privacy.sharing": "あなたが共有するまで何も共有されません。共有画像には見えるものだけが含まれ、ルートや位置情報は含まれません。",
  "settings.privacy.purchases": "購入の手続きはAppleが行います。Factumはあなたが誰かを知りません。",
  "settings.privacy.delete": "Factumが保存するデータは、「設定」の「すべてのデータを削除」ですべて削除できます。",
- "settings.rate": "Factumを評価する"
+ "settings.rate": "Factumを評価する",
+ "settings.sounds": "サウンド",
+ "widgetguide.row": "ウィジェットを追加",
+ "widgetguide.title": "いつでも目に入る場所に",
+ "widgetguide.intro": "Factumのウィジェットは最新のたとえを画面に表示し、一日を通して更新されます。",
+ "widgetguide.home.title": "ホーム画面",
+ "widgetguide.home.1": "アプリが波打ち始めるまで、ホーム画面の空いている場所をタッチして押さえたままにします。",
+ "widgetguide.home.2": "「編集」をタップしてから、「ウィジェットを追加」をタップします。",
+ "widgetguide.home.3": "Factumを検索してサイズを選び、「ウィジェットを追加」をタップします。",
+ "widgetguide.lock.title": "ロック画面",
+ "widgetguide.lock.1": "ロック画面をタッチして押さえたままにしてから、「カスタマイズ」をタップします。",
+ "widgetguide.lock.2": "「ウィジェットを追加」をタップして、Factumを選びます。",
+ "widgetguide.lock.3": "「完了」をタップします。",
+ "widgetguide.note": "ホーム画面の小さいウィジェットは無料です。そのほかはFactum Proで使えます。"
 }

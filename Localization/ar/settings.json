@@ -57,5 +57,18 @@
  "settings.privacy.sharing": "لا يُشارَك شيء إلا إذا شاركته. الصور المشتركة لا تحوي إلا ما تراه، لا مسارًا ولا موقعًا.",
  "settings.privacy.purchases": "تعالج Apple المشتريات. ولا يعرف Factum من أنت.",
  "settings.privacy.delete": "يمكنك حذف كل ما يحتفظ به Factum من الإعدادات، عبر «حذف كل بياناتي».",
- "settings.rate": "تقييم Factum"
+ "settings.rate": "تقييم Factum",
+ "settings.sounds": "الأصوات",
+ "widgetguide.row": "إضافة أداة",
+ "widgetguide.title": "اجعلها أمام عينيك",
+ "widgetguide.intro": "تعرض أداة Factum أحدث مقارنة لك على شاشتك وتتحدّث خلال اليوم.",
+ "widgetguide.home.title": "الشاشة الرئيسية",
+ "widgetguide.home.1": "المس مساحة فارغة في الشاشة الرئيسية مطولًا إلى أن تبدأ التطبيقات في الاهتزاز.",
+ "widgetguide.home.2": "اضغط على «تعديل»، ثم «إضافة أداة».",
+ "widgetguide.home.3": "ابحث عن Factum، واختر حجمًا، ثم اضغط على «إضافة أداة».",
+ "widgetguide.lock.title": "شاشة القفل",
+ "widgetguide.lock.1": "المس شاشة القفل مطولًا، ثم اضغط على «تخصيص».",
+ "widgetguide.lock.2": "اضغط على «إضافة أدوات» واختر Factum.",
+ "widgetguide.lock.3": "اضغط على «تم».",
+ "widgetguide.note": "أداة الشاشة الرئيسية الصغيرة مجانية. أما البقية فتأتي مع Factum Pro."
 }

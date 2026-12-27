@@ -102,7 +102,7 @@ struct GoPhotoLayer: View {
         } else if let photo {
             PhotoBackdrop(
                 image: photo.image, imageSize: photo.size, focalPoint: photo.focalPoint, fade: fade,
-                reveal: reveal, speed: speed)
+                reveal: reveal, speed: speed, drifts: true)
         } else {
             FactumGradientBackdrop()
         }

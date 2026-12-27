@@ -57,5 +57,18 @@
  "settings.privacy.sharing": "Ingenting deles før du deler det. Delte bilder inneholder bare det du ser, aldri rute eller posisjon.",
  "settings.privacy.purchases": "Kjøp håndteres av Apple. Factum får ikke vite hvem du er.",
  "settings.privacy.delete": "Du kan slette alt Factum har lagret i Innstillinger, under Slett alle dataene mine.",
- "settings.rate": "Vurder Factum"
+ "settings.rate": "Vurder Factum",
+ "settings.sounds": "Lyder",
+ "widgetguide.row": "Legg til en widget",
+ "widgetguide.title": "Ha det for øye",
+ "widgetguide.intro": "Factum-widgeten viser den nyeste sammenligningen din på skjermen og oppdateres gjennom dagen.",
+ "widgetguide.home.title": "Hjem-skjerm",
+ "widgetguide.home.1": "Trykk og hold på et tomt område på Hjem-skjermen til appene begynner å skjelve.",
+ "widgetguide.home.2": "Trykk på Rediger og deretter på Legg til widget.",
+ "widgetguide.home.3": "Søk etter Factum, velg en størrelse og trykk på Legg til widget.",
+ "widgetguide.lock.title": "Låst skjerm",
+ "widgetguide.lock.1": "Trykk og hold på låst skjerm, og trykk deretter på Tilpass.",
+ "widgetguide.lock.2": "Trykk på Legg til widgeter og velg Factum.",
+ "widgetguide.lock.3": "Trykk på Ferdig.",
+ "widgetguide.note": "Den lille widgeten på Hjem-skjermen er gratis. De andre følger med Factum Pro."
 }

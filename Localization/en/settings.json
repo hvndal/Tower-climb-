@@ -234,5 +234,57 @@
   "settings.rate": {
     "en": "Rate Factum",
     "comment": "Settings screen (a standard iOS grouped form, opened from the Collection screen). Row in the About section that opens the App Store page where the person can write a review. A verb phrase. 'Factum' is the app name, do not translate. Max about 30 characters."
+  },
+  "settings.sounds": {
+    "en": "Sounds",
+    "comment": "Settings screen and the 'Add a widget' guide. Switch that turns the app's short sound effects on or off. Plural noun. Max about 20 characters."
+  },
+  "widgetguide.row": {
+    "en": "Add a widget",
+    "comment": "Settings screen and the 'Add a widget' guide. Button and settings row that opens a guide to adding the Factum widget. Use Apple's word for widget. Max about 26 characters."
+  },
+  "widgetguide.title": {
+    "en": "Keep it in sight",
+    "comment": "Settings screen and the 'Add a widget' guide. Title of the guide sheet. Max about 24 characters."
+  },
+  "widgetguide.intro": {
+    "en": "The Factum widget keeps your latest comparison on your screen and updates through the day.",
+    "comment": "Settings screen and the 'Add a widget' guide. Sentence under a picture of the widget. 'Factum' is the product name, do not translate."
+  },
+  "widgetguide.home.title": {
+    "en": "Home Screen",
+    "comment": "Settings screen and the 'Add a widget' guide. Section header. Apple's official name for the iPhone Home Screen."
+  },
+  "widgetguide.home.1": {
+    "en": "Touch and hold an empty part of the Home Screen until the apps jiggle.",
+    "comment": "Settings screen and the 'Add a widget' guide. Step 1, as Apple words it on iPhone."
+  },
+  "widgetguide.home.2": {
+    "en": "Tap Edit, then Add Widget.",
+    "comment": "Settings screen and the 'Add a widget' guide. Step 2. 'Edit' and 'Add Widget' are iOS buttons: use exactly what iOS shows in this language."
+  },
+  "widgetguide.home.3": {
+    "en": "Search for Factum, choose a size and tap Add Widget.",
+    "comment": "Settings screen and the 'Add a widget' guide. Step 3. 'Add Widget' is an iOS button: use exactly what iOS shows. 'Factum' is not translated."
+  },
+  "widgetguide.lock.title": {
+    "en": "Lock Screen",
+    "comment": "Settings screen and the 'Add a widget' guide. Section header. Apple's official name for the iPhone Lock Screen."
+  },
+  "widgetguide.lock.1": {
+    "en": "Touch and hold the Lock Screen, then tap Customize.",
+    "comment": "Settings screen and the 'Add a widget' guide. Step 1. 'Customize' is the iOS button: use exactly what iOS shows in this language."
+  },
+  "widgetguide.lock.2": {
+    "en": "Tap Add Widgets and choose Factum.",
+    "comment": "Settings screen and the 'Add a widget' guide. Step 2. 'Add Widgets' is the iOS button: use exactly what iOS shows."
+  },
+  "widgetguide.lock.3": {
+    "en": "Tap Done.",
+    "comment": "Settings screen and the 'Add a widget' guide. Step 3. 'Done' is the iOS button: use exactly what iOS shows."
+  },
+  "widgetguide.note": {
+    "en": "The small Home Screen widget is free. The others come with Factum Pro.",
+    "comment": "Settings screen and the 'Add a widget' guide. Footnote for people without a subscription. 'Factum Pro' is the product name, do not translate."
   }
 }

@@ -57,5 +57,18 @@
  "settings.privacy.sharing": "ไม่มีอะไรถูกแชร์จนกว่าคุณจะแชร์เอง รูปที่แชร์มีเฉพาะสิ่งที่เห็นบนรูป ไม่มีเส้นทางหรือตำแหน่ง",
  "settings.privacy.purchases": "Apple เป็นผู้จัดการการซื้อ Factum ไม่รู้ว่าคุณเป็นใคร",
  "settings.privacy.delete": "คุณลบทุกอย่างที่ Factum เก็บไว้ได้ในการตั้งค่า ที่ ลบข้อมูลทั้งหมดของฉัน",
- "settings.rate": "ให้คะแนน Factum"
+ "settings.rate": "ให้คะแนน Factum",
+ "settings.sounds": "เสียง",
+ "widgetguide.row": "เพิ่มวิดเจ็ต",
+ "widgetguide.title": "ให้เห็นอยู่เสมอ",
+ "widgetguide.intro": "วิดเจ็ต Factum แสดงการเปรียบเทียบล่าสุดของคุณบนหน้าจอ และอัปเดตตลอดทั้งวัน",
+ "widgetguide.home.title": "หน้าจอโฮม",
+ "widgetguide.home.1": "แตะพื้นที่ว่างบนหน้าจอโฮมค้างไว้จนกว่าแอปจะเริ่มสั่น",
+ "widgetguide.home.2": "แตะ แก้ไข จากนั้นแตะ เพิ่มวิดเจ็ต",
+ "widgetguide.home.3": "ค้นหา Factum เลือกขนาด แล้วแตะ เพิ่มวิดเจ็ต",
+ "widgetguide.lock.title": "หน้าจอล็อค",
+ "widgetguide.lock.1": "แตะหน้าจอล็อคค้างไว้ จากนั้นแตะ กำหนดเอง",
+ "widgetguide.lock.2": "แตะ เพิ่มวิดเจ็ต แล้วเลือก Factum",
+ "widgetguide.lock.3": "แตะ เสร็จสิ้น",
+ "widgetguide.note": "วิดเจ็ตขนาดเล็กบนหน้าจอโฮมใช้ฟรี แบบอื่นๆ มาพร้อม Factum Pro"
 }

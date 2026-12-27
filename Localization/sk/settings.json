@@ -57,5 +57,18 @@
  "settings.privacy.sharing": "Nič sa nezdieľa, kým to nezdieľate. Obrázky obsahujú len to, čo na nich vidíte, nikdy trasu ani polohu.",
  "settings.privacy.purchases": "Nákupy spracúva Apple. Factum sa nedozvie, kto ste.",
  "settings.privacy.delete": "Všetko, čo Factum uchováva, vymažete v Nastaveniach cez Vymazať všetky údaje.",
- "settings.rate": "Ohodnotiť Factum"
+ "settings.rate": "Ohodnotiť Factum",
+ "settings.sounds": "Zvuky",
+ "widgetguide.row": "Pridať widget",
+ "widgetguide.title": "Majte to na očiach",
+ "widgetguide.intro": "Widget Factum drží vaše najnovšie porovnanie na obrazovke a počas dňa sa aktualizuje.",
+ "widgetguide.home.title": "Plocha",
+ "widgetguide.home.1": "Podržte prst na prázdnom mieste plochy, kým sa apky nezačnú chvieť.",
+ "widgetguide.home.2": "Klepnite na Upraviť a potom na Pridať widget.",
+ "widgetguide.home.3": "Vyhľadajte Factum, vyberte veľkosť a klepnite na Pridať widget.",
+ "widgetguide.lock.title": "Zamknutá obrazovka",
+ "widgetguide.lock.1": "Podržte prst na zamknutej obrazovke a potom klepnite na Prispôsobiť.",
+ "widgetguide.lock.2": "Klepnite na Pridať widgety a vyberte Factum.",
+ "widgetguide.lock.3": "Klepnite na Hotovo.",
+ "widgetguide.note": "Malý widget na ploche je zadarmo. Ostatné sú súčasťou Factum Pro."
 }

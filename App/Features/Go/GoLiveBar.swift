@@ -79,7 +79,7 @@ struct GoLiveBar: View {
             Button(action: resume) {
                 whiteCapsule(L10n.string("go.resume"))
             }
-            .buttonStyle(.plain)
+            .buttonStyle(FactumPressStyle())
             GoHoldToEndButton(isWalk: state.activity == .walk, action: end)
         }
         .padding(6)
@@ -124,6 +124,8 @@ struct GoLiveBar: View {
         Text(value)
             .font(.callout.weight(.semibold))
             .monospacedDigit()
+            .contentTransition(.numericText())
+            .animation(.snappy(duration: 0.3), value: value)
             .foregroundStyle(Color.factumTextPrimary)
             .lineLimit(1)
             .fixedSize()
@@ -136,7 +138,7 @@ struct GoLiveBar: View {
         Button(action: pause) {
             whiteCapsule(L10n.string("go.pause"))
         }
-        .buttonStyle(.plain)
+        .buttonStyle(FactumPressStyle())
         .accessibilityIdentifier("go.pause")
     }
 

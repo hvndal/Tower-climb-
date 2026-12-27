@@ -61,7 +61,7 @@ struct CollectionDetailView: View {
         if let photo, photo.isCutout != true, let image {
             PhotoBackdrop(
                 image: Image(uiImage: image), imageSize: image.size, focalPoint: photo.focalPoint,
-                fade: .tall)
+                fade: .tall, drifts: true)
         } else if let photo, photo.isCutout == true {
             CollectionPhoto(photo: photo, anchor: CGPoint(x: 0.5, y: 0.34))
                 .overlay { InkFade(.tall) }

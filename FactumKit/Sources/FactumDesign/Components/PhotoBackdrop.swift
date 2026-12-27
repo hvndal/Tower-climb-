@@ -84,6 +84,7 @@ public struct PhotoBackdrop: View {
     private let graded: Bool
     private let reveal: Double
     private let speed: Double
+    private let drifts: Bool
 
     /// - Parameters:
     ///   - imageSize: Pixel or point size of `image`, needed to place the focal point.
@@ -91,6 +92,7 @@ public struct PhotoBackdrop: View {
     ///     clear of the Dynamic Island and the text.
     ///   - reveal: 0...1 for the reveal light.
     ///   - speed: 0...1 speed blur for the live run.
+    ///   - drifts: Slow movement. Leave off when something is drawn on top that must line up.
     public init(
         image: Image,
         imageSize: CGSize,
@@ -100,7 +102,8 @@ public struct PhotoBackdrop: View {
         fade: BackdropFade = .card,
         graded: Bool = true,
         reveal: Double = 1,
-        speed: Double = 0
+        speed: Double = 0,
+        drifts: Bool = false
     ) {
         self.image = image
         self.imageSize = imageSize
@@ -111,6 +114,7 @@ public struct PhotoBackdrop: View {
         self.graded = graded
         self.reveal = reveal
         self.speed = speed
+        self.drifts = drifts
     }
 
     public var body: some View {
@@ -131,6 +135,7 @@ public struct PhotoBackdrop: View {
                 )
                 .factumReveal(progress: reveal)
                 .factumSpeedBlur(speed)
+                .factumDrift(drifts)
                 .offset(x: frame.minX, y: frame.minY)
                 .frame(width: proxy.size.width, height: proxy.size.height, alignment: .topLeading)
                 .clipped()

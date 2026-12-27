@@ -57,5 +57,18 @@
  "settings.privacy.sharing": "Er wordt niets gedeeld tot jij het deelt. Op gedeelde beelden staat alleen wat je ziet, nooit een route of je locatie.",
  "settings.privacy.purchases": "Aankopen lopen via Apple. Factum komt niet te weten wie je bent.",
  "settings.privacy.delete": "Alles wat Factum bewaart verwijder je in Instellingen, via Verwijder al mijn gegevens.",
- "settings.rate": "Beoordeel Factum"
+ "settings.rate": "Beoordeel Factum",
+ "settings.sounds": "Geluiden",
+ "widgetguide.row": "Voeg een widget toe",
+ "widgetguide.title": "Houd het in zicht",
+ "widgetguide.intro": "De Factum-widget houdt je nieuwste vergelijking op je scherm en werkt zich de hele dag bij.",
+ "widgetguide.home.title": "Beginscherm",
+ "widgetguide.home.1": "Houd je vinger op een leeg deel van het beginscherm totdat de apps beginnen te trillen.",
+ "widgetguide.home.2": "Tik op 'Wijzig' en vervolgens op 'Voeg widget toe'.",
+ "widgetguide.home.3": "Zoek Factum, kies een formaat en tik op 'Voeg widget toe'.",
+ "widgetguide.lock.title": "Toegangsscherm",
+ "widgetguide.lock.1": "Houd je vinger op het toegangsscherm en tik vervolgens op 'Pas aan'.",
+ "widgetguide.lock.2": "Tik op 'Voeg widgets toe' en kies Factum.",
+ "widgetguide.lock.3": "Tik op 'Gereed'.",
+ "widgetguide.note": "De kleine widget voor het beginscherm is gratis. De andere horen bij Factum Pro."
 }

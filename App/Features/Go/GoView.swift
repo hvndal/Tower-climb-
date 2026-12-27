@@ -71,12 +71,16 @@ struct GoView: View {
         .onChange(of: model.run.isActive) {
             hapticCount += 1
             celebration = nil
+            (model.run.isActive ? FactumSound.start : .finish).play()
         }
         .onChange(of: model.run.state?.hits.count ?? 0) { old, new in
             if new > old { celebrate() }
         }
         .onChange(of: GoLogic.isSoClose(remaining: model.run.state?.remainingMetres)) { _, soClose in
-            if soClose { announceCountdown() }
+            guard soClose, model.run.isActive else { return }
+            // The spoken countdown says it itself.
+            if !(model.settings.spokenCountdownEnabled && model.isAllowed(.spokenCountdown)) { FactumSound.soon.play() }
+            announceCountdown()
         }
         .task(id: celebration) {
             guard celebration != nil else { return }
@@ -94,6 +98,7 @@ struct GoView: View {
             celebration = GoCelebration(featID: hit.featID, ordinal: state.hits.count)
         }
         hapticCount += 1
+        FactumSound.hit.play()
         AccessibilityNotification.Announcement(
             GoText.hit(hit.featID, activity: state.activity, wheelchair: model.usesWheelchair)
         ).post()

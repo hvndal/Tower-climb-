@@ -57,5 +57,18 @@
  "settings.privacy.sharing": "ਤੁਹਾਡੇ ਸਾਂਝਾ ਕੀਤੇ ਬਿਨਾਂ ਕੁਝ ਸਾਂਝਾ ਨਹੀਂ ਹੁੰਦਾ। ਤਸਵੀਰਾਂ ਵਿੱਚ ਸਿਰਫ਼ ਉਹੀ ਹੁੰਦਾ ਹੈ ਜੋ ਦਿਸਦਾ ਹੈ, ਰਸਤਾ ਜਾਂ ਟਿਕਾਣਾ ਕਦੇ ਨਹੀਂ।",
  "settings.privacy.purchases": "ਖਰੀਦਾਂ Apple ਸੰਭਾਲਦਾ ਹੈ। Factum ਨੂੰ ਪਤਾ ਨਹੀਂ ਲੱਗਦਾ ਕਿ ਤੁਸੀਂ ਕੌਣ ਹੋ।",
  "settings.privacy.delete": "ਸੈਟਿੰਗਾਂ ਵਿੱਚ 'ਮੇਰਾ ਸਾਰਾ ਡਾਟਾ ਮਿਟਾਓ' ਰਾਹੀਂ ਤੁਸੀਂ Factum ਦਾ ਰੱਖਿਆ ਸਭ ਕੁਝ ਮਿਟਾ ਸਕਦੇ ਹੋ।",
- "settings.rate": "Factum ਨੂੰ ਰੇਟ ਕਰੋ"
+ "settings.rate": "Factum ਨੂੰ ਰੇਟ ਕਰੋ",
+ "settings.sounds": "ਧੁਨੀਆਂ",
+ "widgetguide.row": "ਵਿਜੇਟ ਜੋੜੋ",
+ "widgetguide.title": "ਨਜ਼ਰ ਸਾਹਮਣੇ ਰੱਖੋ",
+ "widgetguide.intro": "Factum ਵਿਜੇਟ ਤੁਹਾਡੀ ਤਾਜ਼ਾ ਤੁਲਨਾ ਸਕਰੀਨ ’ਤੇ ਰੱਖਦਾ ਹੈ ਅਤੇ ਦਿਨ ਭਰ ਅੱਪਡੇਟ ਹੁੰਦਾ ਹੈ।",
+ "widgetguide.home.title": "ਹੋਮ ਸਕਰੀਨ",
+ "widgetguide.home.1": "ਐਪਾਂ ਹਿੱਲਣ ਲੱਗਣ ਤੱਕ ਹੋਮ ਸਕਰੀਨ ਦੀ ਖਾਲੀ ਥਾਂ ਨੂੰ ਟੱਚ ਕਰ ਕੇ ਰੱਖੋ।",
+ "widgetguide.home.2": "“ਸੋਧ ਕਰੋ” ’ਤੇ ਟੈਪ ਕਰੋ, ਫਿਰ “ਵਿਜੇਟ ਜੋੜੋ” ’ਤੇ।",
+ "widgetguide.home.3": "Factum ਖੋਜੋ, ਅਕਾਰ ਚੁਣੋ ਅਤੇ “ਵਿਜੇਟ ਜੋੜੋ” ’ਤੇ ਟੈਪ ਕਰੋ।",
+ "widgetguide.lock.title": "ਲੌਕ ਸਕਰੀਨ",
+ "widgetguide.lock.1": "ਲੌਕ ਸਕਰੀਨ ਨੂੰ ਟੱਚ ਕਰ ਕੇ ਰੱਖੋ, ਫਿਰ “ਵਿਉਂਤੋ” ’ਤੇ ਟੈਪ ਕਰੋ।",
+ "widgetguide.lock.2": "“ਵਿਜੇਟ ਜੋੜੋ” ’ਤੇ ਟੈਪ ਕਰੋ ਅਤੇ Factum ਚੁਣੋ।",
+ "widgetguide.lock.3": "“ਹੋ ਗਿਆ” ’ਤੇ ਟੈਪ ਕਰੋ।",
+ "widgetguide.note": "ਹੋਮ ਸਕਰੀਨ ਦਾ ਛੋਟਾ ਵਿਜੇਟ ਮੁਫ਼ਤ ਹੈ। ਬਾਕੀ Factum Pro ਨਾਲ ਮਿਲਦੇ ਹਨ।"
 }

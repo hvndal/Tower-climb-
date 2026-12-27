@@ -57,5 +57,18 @@
  "settings.privacy.sharing": "Nič se ne deli, dokler tega ne narediš. Na deljenih slikah je le vidno, nikoli pot ali lokacija.",
  "settings.privacy.purchases": "Nakupe obdeluje Apple. Factum ne izve, kdo si.",
  "settings.privacy.delete": "Vse, kar hrani Factum, izbrišeš v Nastavitvah pod Izbriši vse moje podatke.",
- "settings.rate": "Oceni Factum"
+ "settings.rate": "Oceni Factum",
+ "settings.sounds": "Zvoki",
+ "widgetguide.row": "Dodaj gradnik",
+ "widgetguide.title": "Imej ga pred očmi",
+ "widgetguide.intro": "Gradnik Factum ohranja tvojo najnovejšo primerjavo na zaslonu in se čez dan posodablja.",
+ "widgetguide.home.title": "Domači zaslon",
+ "widgetguide.home.1": "Dotakni se praznega dela domačega zaslona in ga pridrži, da se aplikacije začnejo premikati.",
+ "widgetguide.home.2": "Tapni Uredi in nato Dodaj gradnik.",
+ "widgetguide.home.3": "Poišči Factum, izberi velikost in tapni Dodaj gradnik.",
+ "widgetguide.lock.title": "Zaklenjeni zaslon",
+ "widgetguide.lock.1": "Dotakni se zaklenjenega zaslona in ga pridrži, nato tapni Prilagodi.",
+ "widgetguide.lock.2": "Tapni Dodaj gradnike in izberi Factum.",
+ "widgetguide.lock.3": "Tapni Dokončano.",
+ "widgetguide.note": "Mali gradnik za domači zaslon je brezplačen. Drugi so na voljo s Factum Pro."
 }

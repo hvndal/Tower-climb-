@@ -235,13 +235,10 @@ struct PaywallView: View {
             Button {
                 buy(offer.plan)
             } label: {
-                if isWorking {
-                    ProgressView().tint(Color.factumTextOnLime)
-                } else {
-                    Text(offer.trialDays == nil ? L10n.string("paywall.cta.subscribe") : L10n.string("paywall.cta.trial"))
-                }
+                Text(offer.trialDays == nil ? L10n.string("paywall.cta.subscribe") : L10n.string("paywall.cta.trial"))
             }
             .buttonStyle(.factumLime)
+            .factumBusy(isWorking)
             .disabled(isWorking)
             .accessibilityIdentifier("paywall.buy")
 

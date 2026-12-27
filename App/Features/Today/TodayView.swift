@@ -17,6 +17,7 @@ struct TodayView: View {
     @State private var storyShade = 0.0
     @State private var isVisible = false
     @State private var sheet: Sheet? = nil
+    @State private var isConnecting = false
     @State private var cover: Recap? = nil
     @State private var notice: Notice? = nil
 
@@ -80,6 +81,7 @@ struct TodayView: View {
         screen
             .factumHaptic(.soft, trigger: clock.softHaptics)
             .factumHaptic(.firm, trigger: clock.firmHaptics)
+            .onChange(of: clock.firmHaptics) { FactumSound.reveal.play() }
             .task { await model.loadToday() }
             .onAppear {
                 isVisible = true
@@ -161,6 +163,7 @@ struct TodayView: View {
         ZStack {
             if let content {
                 TodayRevealBackdrop(content: content, frame: revealFrame)
+                    .factumDrift()
             } else {
                 FactumGradientBackdrop()
             }
@@ -227,9 +230,19 @@ struct TodayView: View {
     }
 
     private var connectButton: some View {
-        Button(L10n.string("today.example.connect")) {
-            Task { await model.connectHealth() }
+        Button {
+            guard !isConnecting else { return }
+            isConnecting = true
+            Task {
+                _ = await model.connectHealth()
+                isConnecting = false
+            }
+        } label: {
+            Text(L10n.string("today.example.connect"))
+                .opacity(isConnecting ? 0 : 1)
+                .overlay { if isConnecting { ProgressView() } }
         }
+        .factumPressHaptic(isConnecting)
         .buttonStyle(.glass)
         .controlSize(.large)
     }

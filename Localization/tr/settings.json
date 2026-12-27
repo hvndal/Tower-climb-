@@ -57,5 +57,18 @@
  "settings.privacy.sharing": "Sen paylaşmadan hiçbir şey paylaşılmaz. Paylaşım görsellerinde yalnızca gördüklerin vardır; rota ya da konum yoktur.",
  "settings.privacy.purchases": "Satın alımları Apple yönetir. Factum kim olduğunu öğrenmez.",
  "settings.privacy.delete": "Factum’un sakladığı her şeyi Ayarlar’da Tüm verilerimi sil ile silebilirsin.",
- "settings.rate": "Factum’u puanla"
+ "settings.rate": "Factum’u puanla",
+ "settings.sounds": "Sesler",
+ "widgetguide.row": "Araç takımı ekle",
+ "widgetguide.title": "Gözünün önünde olsun",
+ "widgetguide.intro": "Factum araç takımı en son karşılaştırmanı ekranında tutar ve gün boyunca güncellenir.",
+ "widgetguide.home.title": "Ana Ekran",
+ "widgetguide.home.1": "Uygulamalar titremeye başlayana kadar Ana Ekran’da boş bir yeri basılı tut.",
+ "widgetguide.home.2": "Düzenle’ye, sonra Araç Takımı Ekle’ye dokun.",
+ "widgetguide.home.3": "Factum’u ara, bir boyut seç ve Araç Takımı Ekle’ye dokun.",
+ "widgetguide.lock.title": "Kilitli Ekran",
+ "widgetguide.lock.1": "Kilitli ekranı basılı tut, sonra Özelleştir’e dokun.",
+ "widgetguide.lock.2": "Araç Takımı Ekle’ye dokun ve Factum’u seç.",
+ "widgetguide.lock.3": "Bitti’ye dokun.",
+ "widgetguide.note": "Ana Ekran’daki küçük araç takımı ücretsizdir. Diğerleri Factum Pro ile gelir."
 }

@@ -57,5 +57,18 @@
   "settings.privacy.sharing": "Tiada apa-apa dikongsi sehingga anda kongsikannya. Gambar kongsian hanya ada apa yang anda nampak, bukan laluan atau lokasi.",
   "settings.privacy.purchases": "Pembelian diuruskan oleh Apple. Factum tidak mengetahui siapa anda.",
   "settings.privacy.delete": "Anda boleh padam semua simpanan Factum dalam Seting, di bawah Padam semua data saya.",
-  "settings.rate": "Nilaikan Factum"
+  "settings.rate": "Nilaikan Factum",
+  "settings.sounds": "Bunyi",
+  "widgetguide.row": "Tambah widget",
+  "widgetguide.title": "Sentiasa kelihatan",
+  "widgetguide.intro": "Widget Factum memaparkan perbandingan terkini anda pada skrin dan dikemas kini sepanjang hari.",
+  "widgetguide.home.title": "Skrin Utama",
+  "widgetguide.home.1": "Sentuh dan tahan ruang kosong pada Skrin Utama sehingga app bergoyang.",
+  "widgetguide.home.2": "Ketik Edit, kemudian Tambah Widget.",
+  "widgetguide.home.3": "Cari Factum, pilih saiz dan ketik Tambah Widget.",
+  "widgetguide.lock.title": "Skrin Kunci",
+  "widgetguide.lock.1": "Sentuh dan tahan Skrin Kunci, kemudian ketik Sesuaikan.",
+  "widgetguide.lock.2": "Ketik Tambah Widget dan pilih Factum.",
+  "widgetguide.lock.3": "Ketik Selesai.",
+  "widgetguide.note": "Widget kecil Skrin Utama adalah percuma. Yang lain disertakan dengan Factum Pro."
 }

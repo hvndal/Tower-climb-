@@ -156,7 +156,20 @@ import Testing
         #expect(!manifest.photos.contains { $0.file.contains("example-own-photo") })
         #expect(manifest.roles.values.allSatisfy(ids.contains))
         #expect((catalog.comparisons.compactMap(\.photoID) + catalog.feats.compactMap(\.photoID)).allSatisfy(ids.contains))
-        #expect(catalog.comparisons.count { $0.photoID != nil } == 20)
+    }
+
+    @Test func everyComparisonAndFeatHasAPhoto() throws {
+        let manifest = try PhotoManifest.load()
+        let catalog = try BundledCatalog.load(language: "en")
+        let items = catalog.comparisons.map { ($0.id, $0.photoID) } + catalog.feats.map { ($0.id, $0.photoID) }
+        for (id, photoID) in items {
+            let photo = photoID.flatMap(manifest.photo)
+            #expect(photo != nil, "\(id) has no photo in the manifest")
+            guard let photo else { continue }
+            for path in ["Shared/Photos/\(photo.file)", "Watch/Photos/watch-\(photo.file)"] {
+                #expect(FileManager.default.fileExists(atPath: Repository.url(path).path), "\(id): \(path)")
+            }
+        }
     }
 }
 

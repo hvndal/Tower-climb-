@@ -57,5 +57,18 @@
  "settings.privacy.sharing": "No es comparteix res fins que ho fas tu. Les imatges compartides només contenen el que hi veus, mai cap ruta ni la teva ubicació.",
  "settings.privacy.purchases": "Les compres les gestiona Apple. Factum no sap qui ets.",
  "settings.privacy.delete": "Pots esborrar tot el que guarda Factum a Configuració, a Esborrar totes les meves dades.",
- "settings.rate": "Valorar Factum"
+ "settings.rate": "Valorar Factum",
+ "settings.sounds": "Sons",
+ "widgetguide.row": "Afegir un giny",
+ "widgetguide.title": "Tingues-ho a la vista",
+ "widgetguide.intro": "El giny de Factum mostra la teva última comparació a la pantalla i s’actualitza durant el dia.",
+ "widgetguide.home.title": "Pantalla d’inici",
+ "widgetguide.home.1": "Mantén premuda una zona buida de la pantalla d’inici fins que les apps tremolin.",
+ "widgetguide.home.2": "Toca “Edita” i, després, “Afegeix el giny”.",
+ "widgetguide.home.3": "Cerca Factum, tria una mida i toca “Afegeix el giny”.",
+ "widgetguide.lock.title": "Pantalla bloquejada",
+ "widgetguide.lock.1": "Mantén premuda la pantalla bloquejada i toca “Personalitza”.",
+ "widgetguide.lock.2": "Toca “Afegeix ginys” i tria Factum.",
+ "widgetguide.lock.3": "Toca “Fet”.",
+ "widgetguide.note": "El giny petit de la pantalla d’inici és gratuït. Els altres venen amb Factum Pro."
 }

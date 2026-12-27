@@ -45,6 +45,9 @@ struct CollectionPhoto: View {
             // Marked as an export so that no animated grain runs in every frame of a scrolling list.
             FactumGradientBackdrop()
                 .environment(\.factumIsExport, true)
+            if photo != nil, image == nil {
+                FactumShimmer()
+            }
             if let photo, let image {
                 GeometryReader { proxy in
                     let frame = PhotoLayout.aspectFill(

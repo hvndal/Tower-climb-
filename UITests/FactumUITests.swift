@@ -64,6 +64,11 @@ class ScreenshotTests: FactumUITestCase {
         app.swipeUp()
         wait(1)
         shot("09-today-story")
+        if tap("today.addWidget") {
+            require("widgetguide", timeout: 5)
+            wait(1)
+            shot("10-widget-guide")
+        }
     }
 
     func testYourDayCards() {

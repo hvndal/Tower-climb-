@@ -57,5 +57,18 @@
  "settings.privacy.sharing": "جب تک آپ شیئر نہ کریں کچھ شیئر نہیں ہوتا۔ تصویروں میں صرف وہی ہے جو نظر آتا ہے، راستہ یا لوکیشن کبھی نہیں۔",
  "settings.privacy.purchases": "خریداریاں Apple سنبھالتا ہے۔ Factum کو معلوم نہیں ہوتا کہ آپ کون ہیں۔",
  "settings.privacy.delete": "آپ Factum کا سارا محفوظ ڈیٹا سیٹنگز میں ’میرا سارا ڈیٹا حذف کریں‘ سے مٹا سکتے ہیں۔",
- "settings.rate": "Factum کو ریٹ کریں"
+ "settings.rate": "Factum کو ریٹ کریں",
+ "settings.sounds": "آوازیں",
+ "widgetguide.row": "ویجٹ شامل کریں",
+ "widgetguide.title": "نظروں کے سامنے رکھیں",
+ "widgetguide.intro": "Factum ویجٹ آپ کا تازہ ترین موازنہ اسکرین پر رکھتا ہے اور دن بھر اپ ڈیٹ ہوتا ہے۔",
+ "widgetguide.home.title": "ہوم اسکرین",
+ "widgetguide.home.1": "ہوم اسکرین کی خالی جگہ کو چھو کر رکھیں یہاں تک کہ ایپس ہلنے لگیں۔",
+ "widgetguide.home.2": "”ترمیم کریں“ پر، پھر ”ویجٹ شامل کریں“ پر تھپتھپائیں۔",
+ "widgetguide.home.3": "Factum تلاش کریں، سائز چنیں اور ”ویجٹ شامل کریں“ پر تھپتھپائیں۔",
+ "widgetguide.lock.title": "لاک اسکرین",
+ "widgetguide.lock.1": "لاک اسکرین کو چھو کر رکھیں، پھر ”حسب ضرورت بنائیں“ پر تھپتھپائیں۔",
+ "widgetguide.lock.2": "”ویجٹس شامل کریں“ پر تھپتھپائیں اور Factum چنیں۔",
+ "widgetguide.lock.3": "”ہو گیا“ پر تھپتھپائیں۔",
+ "widgetguide.note": "ہوم اسکرین کا چھوٹا ویجٹ مفت ہے۔ باقی Factum Pro کے ساتھ ملتے ہیں۔"
 }

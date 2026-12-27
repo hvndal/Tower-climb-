@@ -57,5 +57,18 @@
  "settings.privacy.sharing": "Nimic nu se distribuie până nu o faci tu. Imaginile conțin doar ce vezi pe ele, niciodată traseul sau locația.",
  "settings.privacy.purchases": "Achizițiile sunt gestionate de Apple. Factum nu află cine ești.",
  "settings.privacy.delete": "Poți șterge tot ce păstrează Factum din Configurări, la Șterge toate datele mele.",
- "settings.rate": "Evaluează Factum"
+ "settings.rate": "Evaluează Factum",
+ "settings.sounds": "Sunete",
+ "widgetguide.row": "Adaugă un widget",
+ "widgetguide.title": "Ține-l la vedere",
+ "widgetguide.intro": "Widgetul Factum îți păstrează ultima comparație pe ecran și se actualizează pe parcursul zilei.",
+ "widgetguide.home.title": "Ecranul principal",
+ "widgetguide.home.1": "Ține apăsat pe o zonă goală a ecranului principal până când aplicațiile încep să tremure.",
+ "widgetguide.home.2": "Apasă pe Editați, apoi pe Adăugați un widget.",
+ "widgetguide.home.3": "Caută Factum, alege o dimensiune și apasă pe Adăugați widgetul.",
+ "widgetguide.lock.title": "Ecranul de blocare",
+ "widgetguide.lock.1": "Ține apăsat pe ecranul de blocare, apoi apasă pe Personalizați.",
+ "widgetguide.lock.2": "Apasă pe Adăugați widgeturi și alege Factum.",
+ "widgetguide.lock.3": "Apasă pe OK.",
+ "widgetguide.note": "Widgetul mic pentru ecranul principal este gratuit. Celelalte vin cu Factum Pro."
 }

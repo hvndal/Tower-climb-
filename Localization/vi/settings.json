@@ -57,5 +57,18 @@
  "settings.privacy.sharing": "Không có gì được chia sẻ cho đến khi bạn chia sẻ. Ảnh chia sẻ chỉ chứa những gì bạn thấy, không có lộ trình hay vị trí.",
  "settings.privacy.purchases": "Việc mua do Apple xử lý. Factum không biết bạn là ai.",
  "settings.privacy.delete": "Bạn có thể xóa mọi thứ Factum giữ trong Cài đặt, ở mục Xóa toàn bộ dữ liệu.",
- "settings.rate": "Đánh giá Factum"
+ "settings.rate": "Đánh giá Factum",
+ "settings.sounds": "Âm thanh",
+ "widgetguide.row": "Thêm tiện ích",
+ "widgetguide.title": "Luôn trong tầm mắt",
+ "widgetguide.intro": "Tiện ích Factum giữ so sánh mới nhất của bạn trên màn hình và cập nhật suốt cả ngày.",
+ "widgetguide.home.title": "Màn hình chính",
+ "widgetguide.home.1": "Chạm và giữ một vùng trống trên Màn hình chính cho đến khi các ứng dụng rung lắc.",
+ "widgetguide.home.2": "Chạm vào Sửa, sau đó chạm vào Thêm tiện ích.",
+ "widgetguide.home.3": "Tìm Factum, chọn kích cỡ rồi chạm vào Thêm tiện ích.",
+ "widgetguide.lock.title": "Màn hình khóa",
+ "widgetguide.lock.1": "Chạm và giữ Màn hình khóa, sau đó chạm vào Tùy chỉnh.",
+ "widgetguide.lock.2": "Chạm vào Thêm tiện ích và chọn Factum.",
+ "widgetguide.lock.3": "Chạm vào Xong.",
+ "widgetguide.note": "Tiện ích nhỏ trên Màn hình chính miễn phí. Các tiện ích khác đi kèm Factum Pro."
 }

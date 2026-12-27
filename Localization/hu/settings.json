@@ -57,5 +57,18 @@
   "settings.privacy.sharing": "Semmi nem kerül ki, amíg meg nem osztod. A képeken csak az van, amit látsz, útvonal és hely soha.",
   "settings.privacy.purchases": "A vásárlásokat az Apple intézi. A Factum nem tudja meg, ki vagy.",
   "settings.privacy.delete": "A Factum minden adatát törölheted a Beállításokban, az Összes adatom törlése gombbal.",
-  "settings.rate": "Értékeld a Factumot"
+  "settings.rate": "Értékeld a Factumot",
+  "settings.sounds": "Hangok",
+  "widgetguide.row": "Widget hozzáadása",
+  "widgetguide.title": "Legyen szem előtt",
+  "widgetguide.intro": "A Factum widget a képernyőn tartja a legfrissebb összehasonlításodat, és napközben frissül.",
+  "widgetguide.home.title": "Főképernyő",
+  "widgetguide.home.1": "Tartsd megérintve a Főképernyő egy üres részét, amíg az appok rezegni nem kezdenek.",
+  "widgetguide.home.2": "Koppints a Szerkesztés, majd a Widget hozzáadása elemre.",
+  "widgetguide.home.3": "Keress rá a Factumra, válassz méretet, és koppints a Widget hozzáadása elemre.",
+  "widgetguide.lock.title": "Zárolási képernyő",
+  "widgetguide.lock.1": "Tartsd megérintve a zárolási képernyőt, majd koppints a Testreszabás elemre.",
+  "widgetguide.lock.2": "Koppints a Widgetek hozzáadása elemre, és válaszd a Factumot.",
+  "widgetguide.lock.3": "Koppints a Kész elemre.",
+  "widgetguide.note": "A kis főképernyős widget ingyenes. A többi a Factum Pro része."
 }

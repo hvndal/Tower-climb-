@@ -57,5 +57,18 @@
  "settings.privacy.sharing": "Δεν κοινοποιείται τίποτα αν δεν το κάνεις εσύ. Οι εικόνες περιέχουν μόνο ό,τι βλέπεις, ποτέ διαδρομή ή τοποθεσία.",
  "settings.privacy.purchases": "Οι αγορές γίνονται μέσω της Apple. Το Factum δεν μαθαίνει ποιος είσαι.",
  "settings.privacy.delete": "Μπορείς να διαγράψεις όλα όσα κρατά το Factum στις Ρυθμίσεις, στο «Διαγραφή όλων των δεδομένων».",
- "settings.rate": "Βαθμολόγησε το Factum"
+ "settings.rate": "Βαθμολόγησε το Factum",
+ "settings.sounds": "Ήχοι",
+ "widgetguide.row": "Προσθήκη widget",
+ "widgetguide.title": "Να το βλέπεις πάντα",
+ "widgetguide.intro": "Το widget του Factum κρατά την τελευταία σου σύγκριση στην οθόνη και ενημερώνεται μέσα στη μέρα.",
+ "widgetguide.home.title": "Οθόνη Αφετηρίας",
+ "widgetguide.home.1": "Άγγιξε παρατεταμένα ένα κενό σημείο στην οθόνη Αφετηρίας μέχρι να τρεμοπαίζουν οι εφαρμογές.",
+ "widgetguide.home.2": "Άγγιξε «Επεξεργασία» και μετά «Προσθήκη widget».",
+ "widgetguide.home.3": "Αναζήτησε το Factum, διάλεξε μέγεθος και άγγιξε «Προσθήκη widget».",
+ "widgetguide.lock.title": "Οθόνη κλειδώματος",
+ "widgetguide.lock.1": "Άγγιξε παρατεταμένα την οθόνη κλειδώματος και μετά άγγιξε «Προσαρμογή».",
+ "widgetguide.lock.2": "Άγγιξε «Προσθήκη widget» και διάλεξε το Factum.",
+ "widgetguide.lock.3": "Άγγιξε «Τέλος».",
+ "widgetguide.note": "Το μικρό widget της οθόνης Αφετηρίας είναι δωρεάν. Τα υπόλοιπα έρχονται με το Factum Pro."
 }

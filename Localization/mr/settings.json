@@ -57,5 +57,18 @@
  "settings.privacy.sharing": "तुम्ही शेअर केल्याशिवाय काहीही शेअर होत नाही. चित्रांत दिसतं तेवढंच असतं, मार्ग किंवा लोकेशन कधीच नाही.",
  "settings.privacy.purchases": "खरेदी Apple हाताळते. तुम्ही कोण आहात हे Factum ला कळत नाही.",
  "settings.privacy.delete": "सेटिंग्जमधील माझा सर्व डेटा हटवा मधून Factum ने ठेवलेलं सगळं तुम्ही हटवू शकता.",
- "settings.rate": "Factum ला रेटिंग द्या"
+ "settings.rate": "Factum ला रेटिंग द्या",
+ "settings.sounds": "ध्वनी",
+ "widgetguide.row": "विजेट समाविष्ट करा",
+ "widgetguide.title": "नजरेसमोर ठेवा",
+ "widgetguide.intro": "Factum विजेट तुमची ताजी तुलना स्क्रीनवर ठेवते आणि दिवसभर अपडेट होते.",
+ "widgetguide.home.title": "होम स्क्रीन",
+ "widgetguide.home.1": "ॲप हलू लागेपर्यंत होम स्क्रीनच्या रिकाम्या जागेवर टच आणि होल्ड करा.",
+ "widgetguide.home.2": "‘संपादित करा’ वर टॅप करा, मग ‘विजेट समाविष्ट करा’ वर.",
+ "widgetguide.home.3": "Factum शोधा, आकार निवडा आणि ‘विजेट समाविष्ट करा’ वर टॅप करा.",
+ "widgetguide.lock.title": "लॉक स्क्रीन",
+ "widgetguide.lock.1": "लॉक स्क्रीनवर टच आणि होल्ड करा, त्यानंतर ‘कस्टमाइझ करा’ वर टॅप करा.",
+ "widgetguide.lock.2": "‘विजेट्स समाविष्ट करा’ वर टॅप करा आणि Factum निवडा.",
+ "widgetguide.lock.3": "‘पूर्ण’ वर टॅप करा.",
+ "widgetguide.note": "होम स्क्रीनचे लहान विजेट मोफत आहे. बाकीची Factum Pro सोबत मिळतात."
 }

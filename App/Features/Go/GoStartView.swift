@@ -37,6 +37,8 @@ struct GoStartView: View {
         // Again on every return to the app: the person may have changed it in Settings.
         .task(id: scenePhase) { authorization = await model.location.authorization() }
         .sheet(isPresented: $showsTargets) { GoTargetSheet(selection: $targetID) }
+        .sensoryFeedback(.selection, trigger: activityName)
+        .sensoryFeedback(.selection, trigger: targetID)
         .sheet(isPresented: $showsPaywall) { PaywallView() }
     }
 
@@ -70,6 +72,7 @@ struct GoStartView: View {
                 Text(L10n.string("go.start"))
             }
             .buttonStyle(.factumLime)
+            .factumBusy(isStarting)
             .disabled(isStarting)
             .accessibilityIdentifier("go.start")
         }
@@ -129,6 +132,7 @@ struct GoStartView: View {
             toggleSpoken(isOn: isOn)
         } label: {
             Image(systemName: isOn ? "speaker.wave.2.fill" : "speaker.slash.fill")
+                .contentTransition(.symbolEffect(.replace))
                 .font(.body.weight(.semibold))
                 .foregroundStyle(Color.factumTextPrimary)
                 .frame(width: 52, height: 52)

@@ -20,6 +20,7 @@ struct OnboardingView: View {
     @State private var revealedRecap: Recap? = nil
     @State private var revealDone = false
     @State private var isBusy = false
+    @State private var choseExample = false
     @State private var failed = false
 
     init(onFinish: @escaping () -> Void) {
@@ -38,6 +39,7 @@ struct OnboardingView: View {
         .animation(.easeInOut(duration: effects.movesContent ? Motion.itemDuration : Motion.reducedFade), value: reveal?.key)
         .factumHaptic(.soft, trigger: clock.softHaptics)
         .factumHaptic(.firm, trigger: clock.firmHaptics)
+        .onChange(of: clock.firmHaptics) { FactumSound.reveal.play() }
     }
 
     // MARK: Welcome
@@ -70,6 +72,7 @@ struct OnboardingView: View {
                             Text(L10n.string("onboarding.welcome.connect"))
                         }
                         .buttonStyle(.factumLime)
+                        .factumBusy(isBusy && !choseExample)
                         .accessibilityIdentifier("onboarding.connect")
                         Button {
                             notNow()
@@ -77,6 +80,7 @@ struct OnboardingView: View {
                             Text(L10n.string("onboarding.welcome.notnow"))
                         }
                         .buttonStyle(.factumGlassSecondary)
+                        .factumBusy(isBusy && choseExample)
                         .accessibilityIdentifier("onboarding.notNow")
                     }
                     .disabled(isBusy)
@@ -180,6 +184,7 @@ struct OnboardingView: View {
                 Text(L10n.string("onboarding.continue"))
             }
             .buttonStyle(.factumLime)
+            .factumBusy(isBusy)
             .disabled(isBusy)
             .accessibilityIdentifier("onboarding.continue")
         }
@@ -258,6 +263,7 @@ struct OnboardingView: View {
     }
 
     private func notNow() {
+        choseExample = true
         isBusy = true
         Task {
             await model.showExampleDay()

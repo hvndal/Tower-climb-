@@ -57,5 +57,18 @@
  "settings.privacy.sharing": "আপনি শেয়ার না করলে কিছুই শেয়ার হয় না। ছবিতে যা দেখেন তা-ই থাকে, রুট বা লোকেশন কখনো নয়।",
  "settings.privacy.purchases": "কেনাকাটা Apple সামলায়। আপনি কে, Factum তা জানে না।",
  "settings.privacy.delete": "সেটিংসে ‘আমার সব ডেটা মুছুন’ থেকে Factum-এর রাখা সব মুছতে পারেন।",
- "settings.rate": "Factum-কে রেটিং দিন"
+ "settings.rate": "Factum-কে রেটিং দিন",
+ "settings.sounds": "সাউন্ড",
+ "widgetguide.row": "উইজেট যোগ করুন",
+ "widgetguide.title": "চোখের সামনে রাখুন",
+ "widgetguide.intro": "Factum উইজেট আপনার সর্বশেষ তুলনাটি স্ক্রিনে রাখে এবং সারাদিন আপডেট হয়।",
+ "widgetguide.home.title": "হোম স্ক্রিন",
+ "widgetguide.home.1": "অ্যাপ নড়াচড়া শুরু না করা পর্যন্ত হোম স্ক্রিনের খালি জায়গা স্পর্শ করে ধরে রাখুন।",
+ "widgetguide.home.2": "“এডিট করুন”-এ ট্যাপ করুন, তারপর “উইজেট যোগ করুন”।",
+ "widgetguide.home.3": "Factum খুঁজুন, একটি সাইজ বেছে নিন ও “উইজেট যোগ করুন”-এ ট্যাপ করুন।",
+ "widgetguide.lock.title": "লক স্ক্রিন",
+ "widgetguide.lock.1": "লক স্ক্রিন স্পর্শ করে ধরে রাখুন, তারপর “কাস্টমাইজ করুন”-এ ট্যাপ করুন।",
+ "widgetguide.lock.2": "“উইজেট যোগ করুন”-এ ট্যাপ করুন এবং Factum বেছে নিন।",
+ "widgetguide.lock.3": "“সম্পন্ন”-তে ট্যাপ করুন।",
+ "widgetguide.note": "হোম স্ক্রিনের ছোট উইজেটটি বিনামূল্যে। বাকিগুলো Factum Pro-এর সাথে মেলে।"
 }

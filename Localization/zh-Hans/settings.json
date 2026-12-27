@@ -57,5 +57,18 @@
  "settings.privacy.sharing": "在你分享之前，不会有任何内容被分享。分享图片只包含你在图上看到的内容，绝无路线或位置。",
  "settings.privacy.purchases": "购买由 Apple 处理。Factum 不会得知你是谁。",
  "settings.privacy.delete": "你可以在“设置”中的“删除我的所有数据”删除 Factum 保存的全部内容。",
- "settings.rate": "给 Factum 评分"
+ "settings.rate": "给 Factum 评分",
+ "settings.sounds": "声音",
+ "widgetguide.row": "添加小组件",
+ "widgetguide.title": "随时看得见",
+ "widgetguide.intro": "Factum 小组件把你最新的比较显示在屏幕上，并在一天中持续更新。",
+ "widgetguide.home.title": "主屏幕",
+ "widgetguide.home.1": "按住主屏幕的空白处，直到 App 开始抖动。",
+ "widgetguide.home.2": "轻点“编辑”，然后轻点“添加小组件”。",
+ "widgetguide.home.3": "搜索 Factum，选择大小，然后轻点“添加小组件”。",
+ "widgetguide.lock.title": "锁屏",
+ "widgetguide.lock.1": "按住锁屏，然后轻点“自定义”。",
+ "widgetguide.lock.2": "轻点“添加小组件”，然后选择 Factum。",
+ "widgetguide.lock.3": "轻点“完成”。",
+ "widgetguide.note": "主屏幕小号小组件免费。其他小组件包含在 Factum Pro 中。"
 }

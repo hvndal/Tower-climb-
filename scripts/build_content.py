@@ -42,9 +42,197 @@ NEEDS_LEGAL_REVIEW = [*range(61, 72), 75, 76, 85, 88, 89, 90, 92, 95, 97, 98, 10
 # Kept out of the feats on purpose: a march for rights should not be a trophy on a share card.
 HELD_FOR_TONE = {40: "Salt March", 41: "Montgomery bus boycott", 42: "Selma to Montgomery", 347: "Salt March"}
 
-EXTRA_PHOTOS = {
-    "marathon": "alt-orange-runner",
-    "garden_snail_day": "snail", "jp_yamanote_loop": "yamanote-train",
+# Which comparisons and feats each photo stands for; an id that is both is listed once. A photo
+# column in feats.txt and the overlays in photos.json win over this table. A specific landmark gets
+# its own photo or a plainly generic one, never a different recognisable landmark.
+PHOTO_ITEMS = {
+    "giraffe": "giraffe_height",
+    "elephant": "zoo_elephant_day zoo_elephant_week",
+    "whale": "blue_whale_swim",
+    "penguins": "emperor_penguin_trek penguin_dive_climb jp_penguin_walk penguin_forage",
+    "polar-bear": "polar_bear_day",
+    "cheetah": "cheetah_day",
+    "kangaroo": "red_kangaroo_leap",
+    "sloth": "sloth_day",
+    "cat": "cat_day",
+    "honeybee": "honeybee_heather_trip",
+    "butterfly": "monarch_butterfly_day",
+    "geese": "highest_bird_flight bar_headed_goose",
+    "wildebeest": "wildebeest_day",
+    "tortoise": "tortoise_migration",
+    "wombat": "wombat_night",
+    "lynx": "iberian_lynx_day",
+    "reindeer": "poronkusema",
+    "sheep": "big_merino_height",
+    "horse": "avesta_dala_horse grand_national revere_ride",
+    "moon": (
+        "moonwalk_apollo11 moon_golf_shot apollo11_whole_walk apollo12_moonwalks apollo14_moonwalks "
+        "apollo15_rover apollo16_rover apollo17_rover phobos_length"
+    ),
+    "red-desert": (
+        "curiosity_total curiosity_climb spirit_rover_total spirit_rover perseverance_total "
+        "opportunity_total ingenuity_total olympus_mons_height"
+    ),
+    "starry-sky": "neutron_star_width earth_orbit_one_second earth_spin_one_second noctilucent_clouds",
+    "lightning": "light_microsecond sound_one_second",
+    "cirrus": "cirrus_clouds tropopause_equator",
+    "parachute": "highest_parachute_jump",
+    "balloon": "weather_balloon_peak",
+    "plane-wing": "a380_height papa_westray_flight",
+    "eiffel-tower": (
+        "eiffel_tower_height eiffel_top_floor eiffel_base_lap eiffel_first_floor eiffel_second_floor"
+    ),
+    "arc-de-triomphe": "arc_de_triomphe_height champs_elysees_length",
+    "pisa": "pisa_height",
+    "burj-khalifa": "burj_khalifa burj_khalifa_height",
+    "taipei-101": "taipei_101 taipei_101_height",
+    "brooklyn-bridge": "brooklyn_bridge_length",
+    "tower-bridge": "tower_bridge_length",
+    "sydney-bridge": "sydney_harbour_bridge_length sydney_bridge_summit",
+    "pyramid": "great_pyramid_height great_pyramid_lap",
+    "sphinx": "sphinx_length",
+    "brandenburg-gate": "brandenburg_gate brandenburg_gate_height",
+    "statue-of-liberty": "statue_of_liberty",
+    "mount-fuji": "fuji_yoshida jp_kawaguchiko_ride basho_journey",
+    "everest": "hillary_last_day everest_height_as_distance",
+    "grand-canyon": "grand_canyon_climb",
+    "niagara": "niagara_horseshoe horseshoe_falls",
+    "torii-gates": "fushimi_inari_loop mount_inari",
+    "waterfall": "angel_falls montmorency_falls montmorency_falls_height",
+    "mountain-peak": (
+        "grossglockner halti yushan lycabettus victoria_peak vaalserberg vaalserberg_height "
+        "acrocorinth_rock himmelbjerget himmelbjerget_height floyen floyen_climb mount_tai_bends "
+        "palamidi_hill table_mountain two_oceans sugarloaf sugarloaf_height"
+    ),
+    "mountain-trail": (
+        "croagh_patrick_trail croagh_patrick_climb llanberis_path adams_peak_path kailash_kora "
+        "cave_of_hira shackleton_crossing porters_to_namche seongsan_ilchulbong_height "
+        "white_sands_trackway samaria_gorge jp_tenpozan"
+    ),
+    "fjord": "preikestolen preikestolen_height loch_ness_length jp_dobuchi_strait",
+    "redwoods": "hyperion hyperion_tree",
+    "castle-wall": (
+        "york_city_walls acrocorinth_walls dubrovnik_walls lucca_walls_lap xian_city_wall "
+        "seoul_city_wall seoul_city_wall_lap seoul_naksan_section great_zimbabwe_wall "
+        "berlin_wall_trail"
+    ),
+    "temple-columns": "olympia_stadion athens_sparta euchidas_run acropolis_rock",
+    "old-alley": "via_dolorosa royal_mile_length",
+    "church-silhouette": (
+        "cologne_cathedral ulm_minster stephansdom_tower giotto_campanile bruges_belfry "
+        "st_peters_dome"
+    ),
+    "desert-dunes": "sai_seven_laps hajj_walk taharqa_race dune_du_pilat_height",
+    "manhattan": "manhattan_lap empire_run_up",
+    "boulevard": (
+        "unter_den_linden unter_den_linden_length la_rambla_length reforma reforma_length "
+        "avenida_paulista avenida_paulista_length sapucai_parade_length stroget_length jp_route_174 "
+        "lombard_street_crooked_block thessaloniki_waterfront versailles_march jp_shibuya_scramble"
+    ),
+    "arcade": "jp_tenjinbashisuji montreal_reso montreal_reso_length hall_of_mirrors_length",
+    "spiral-stairs": (
+        "rundetaarn rundetaarn_spiral_ramp angel_independencia_height jp_keiyo_transfer "
+        "monument_london qutub_minar galata_tower koutoubia_minaret nelsons_column charminar"
+    ),
+    "stone-steps": "selaron_steps_length niesen_stairs jp_stair_road_339 lions_mound borobudur_path",
+    "footbridge": "arouca_516 arouca_516_bridge jp_horai_bridge",
+    "long-bridge": (
+        "afsluitdijk afsluitdijk_length vasco_da_gama_bridge erasmus_bridge erasmus_bridge_length "
+        "nescio_bridge vizcaya_bridge_length atlantic_ocean_road charles_bridge charles_bridge_length "
+        "dom_luis_bridge dom_luis_bridge_length oresund_bridge oresund_bridge_length"
+    ),
+    "pier": "busselton_jetty busselton_jetty_length southend_pier_length little_mermaid_stack",
+    "beach": "copacabana copacabana_length rimini_beach_length transpraia_beach_train aztec_fish_relay",
+    "lighthouse": "cape_hatteras tower_of_hercules",
+    "windmill": "de_noord_windmill",
+    "ferris-wheel": "riesenrad wiener_riesenrad_height",
+    "fountain": "jet_deau jet_deau_geneva banpo_rainbow_fountain",
+    "canal": "corinth_canal panama_lift falkirk_wheel_lift roe_river",
+    "venice-gondola": "grand_canal_length venetian_gondola_length",
+    "open-water": (
+        "channel_swim channel_width hellespont_swim bosphorus_narrowest dardanelles_narrowest "
+        "alcatraz_swim christiansborg_swim santa_clara_island_swim jp_kinko_bay_swim "
+        "full_triathlon_swim pier_to_pub_swim sun_moon_lake sun_moon_lake_swim vansbrosimningen"
+    ),
+    "pool": "pool_length",
+    "dead-sea": "dead_sea_climb zuidplaspolder_to_sea_level",
+    "running-track": (
+        "running_track_lap wheel_track_lap milkha_400 bannister_mile tewanima_10000 backyard_loop "
+        "helsinki_tower helsinki_stadium_tower"
+    ),
+    "football-pitch": (
+        "football_pitch_lap wheel_pitch_lap midfielder_match midfielder_benchmark referee_match "
+        "rugby_womens_match"
+    ),
+    "tennis-court": "tennis_match",
+    "wheelchair-court": "wheel_basketball_court wheel_basketball_game wheelchair_rugby_match",
+    "wheelchair-race": "wheel_marathon",
+    "cyclist": "ecopista_do_dao_ride jp_shimanami_ride penny_farthing_hour",
+    "mountain-road": "alpe_dhuez_ride alpe_dhuez_climb stelvio_ride ventoux_ride",
+    "ski": "vasaloppet vasaloppet_first_soup birkebeiner_race vikersund_hill_record",
+    "ice-skates": "rideau_skateway rideau_canal_skateway ice_resurfacer_trip",
+    "race-circuit": "montreal_circuit_lap monaco_lap nordschleife_lap",
+    "surf-wave": "nazare_record_wave",
+    "rowing": "boat_race",
+    "baseball": "jp_koshien_centre home_run",
+    "sumo": "jp_sumo_ring",
+    "metro": (
+        "seoul_line_2_loop charlevoix_metro_depth jp_roppongi_depth jp_doai_station jp_nippori_gap "
+        "jp_shibayama_railway wuppertal_schwebebahn jp_kanmon_tunnel angel_escalator "
+        "mid_levels_escalator mid_levels_escalator_climb jp_puchicalator"
+    ),
+    "fast-train": "jp_shinkansen_second gotthard_tunnel miniatur_wunderland_track",
+    "cable-car": (
+        "maokong_gondola namsan_cable_car cablebus_line2_length montmartre_funicular_climb "
+        "duquesne_incline_climb santa_justa santa_justa_height elevador_lacerda "
+        "elevador_lacerda_height"
+    ),
+    "tram": "hong_kong_tram hong_kong_tram_line",
+    "red-bus": "routemaster_line",
+    "ferry-ship": "titanic_height",
+    "biplane": "wright_first_flight wright_fourth_flight",
+    "vintage-car": "london_brighton",
+    "pizza": "naples_longest_pizza neapolitan_pizzas",
+    "baguette": "baguette_stack longest_baguette mexico_giant_torta",
+    "bananas": "shortest_legal_bananas",
+    "noodles": "jp_nagashi_somen jp_cup_noodles spaghetti_end_to_end",
+    "night-market": "raohe_night_market",
+    "gimbap": "goheung_gimbap",
+    "disc": "cd_spiral_track",
+    "cells": "dna_in_one_cell",
+    "toilet-roll": "jp_toilet_roll",
+    "phone": "phone_throw_record",
+    "hospital": "nurse_shift nurse_shift_us",
+    "office": "office_day",
+    "refuse-truck": "refuse_collector_day",
+    "restaurant": "server_shift",
+    "country-road": (
+        "camino_last_100 darwin_sandwalk dickens_day dickens_gads_hill ino_survey kaihogyo_day "
+        "norwegian_mil salt_march_day1 selma_montgomery vegetius_march wife_carrying "
+        "wife_carrying_track central_park_loop tokaido_courier imperial_palace_lap"
+    ),
+    "cricket": "big_bash_bowler",
+    "drill-rig": "deepest_borehole",
+    "aqueduct": "segovia_aqueduct_height",
+    "observation-tower": (
+        "tokyo_skytree skytree_height n_seoul_tower n_seoul_tower_height berlin_tv_tower "
+        "berlin_tv_tower_height cn_tower_deck atomium_height torre_latino torre_latino_height "
+        "turning_torso turning_torso_height lotte_world_tower lotte_world_tower_height"
+    ),
+    "mailbox": "mail_round mail_carrier_day",
+    "cloud-gate": "cloud_gate_height",
+    "hollywood-sign": "hollywood_sign_height",
+    "alt-orange-runner": (
+        "marathon bikila_rome cliff_young_race half_marathon marathon_legend hakone_ekiden "
+        "hakone_outbound"
+    ),
+    "alt-sun-runner": (
+        "comrades_up heartbreak_hill kyriakides_boston sao_silvestre sao_silvestre_race hakone_leg5"
+    ),
+    "snail": "garden_snail_day snail_race_course",
+    "space-earth": "iss_altitude iss_one_second",
+    "deep-diver": "sunlight_zone_depth great_blue_hole",
+    "yamanote-train": "jp_yamanote_loop",
 }
 
 # Same distance as "a marathon", which a week of exactly that distance should be called.
@@ -302,13 +490,13 @@ def windows_for(metric: str, metres: float) -> list[str]:
     return ["month", "year"]
 
 
-def feats(comparison_rows, photos_by_id):
+def feats(comparison_rows, photos_by_id, photo_of):
     facts = read_csv(ROOT / "brief" / "data" / "checked-facts.csv")
     added = read_json(SOURCE / "sources-added.json")
     by_id = {row["id"]: row for row in comparison_rows}
     metrics = {"d": "distance", "c": "climb", "s": "swim", "r": "cycle"}
     truths = {"R": "Recorded", "D": "Disputed", "L": "Legend"}
-    bundled, us, british, meta, seen = [], {}, {}, [], set()
+    bundled, us, british, seen = [], {}, {}, set()
     for columns in read_lines(SOURCE / "feats.txt"):
         if len(columns) != 11:
             sys.exit(f"feats.txt: {columns[0]} has {len(columns)} columns, not 11")
@@ -340,7 +528,7 @@ def feats(comparison_rows, photos_by_id):
             sys.exit(f"feats.txt: {feat_id} has no source URL")
         metres = float(value)
         sentence = HEADLINES.get(headline or ("h" if metric == "climb" else "c"), headline).replace("{name}", name)
-        photo = photo or ""
+        photo = photo or photo_of.get(feat_id, "")
         item = {
             "id": feat_id, "metric": metric, "value": metres, "unit": "metres",
             "windows": ["run"] if feat_id in NAMED_MARATHONS else windows_for(metric, metres), "kind": kind, "truth": truth, "source": url,
@@ -351,8 +539,7 @@ def feats(comparison_rows, photos_by_id):
         bundled.append(item)
         us[feat_id] = {"name": name, "headline": sentence, "story": render(story, True)}
         british[feat_id] = {"name": name, "headline": sentence, "story": render(story, False)}
-        meta.append((item, us[feat_id]))
-    return bundled, us, british, meta
+    return bundled, us, british
 
 
 def feat_strings(us) -> dict:
@@ -453,37 +640,14 @@ def content_gaps(feat_items) -> None:
     (ROOT / "Content" / "CONTENT-GAPS.md").write_text("\n".join(lines), encoding="utf-8")
 
 
-SHOTS = {
-    "places": "Wide view along it with leading lines, room at the top for the headline, no identifiable people",
-    "history": "The site as it is today, quiet, no costumes",
-    "myth": "The landscape of the story, dusk or dawn",
-    "race": "The course, or runners with no readable numbers, faces or logos",
-    "sport": "The playing surface or a player in silhouette, no faces or team logos",
-    "creatures": "The animal moving in its own habitat, dark or plain background",
-    "space": "A NASA public domain photo from the mission",
-    "job": "The work in progress, hands or silhouette, no faces",
-    "nature": "The whole landform in one frame, low light",
-}
-
-
-def photo_list(meta, photos) -> None:
-    rows = []
-    for item, text in meta:
-        if "photoID" in item:
-            continue
-        name = re.sub(r"^(the|a|an) ", "", text["name"])
-        shot = SHOTS[item["kind"]]
-        if item["metric"] == "climb" and item["kind"] not in ("creatures", "space"):
-            shot = "Full height from the ground, portrait, sky above for the headline"
-        rows.append(f"| {text['name']} | {shot} | {name} |")
+def photo_list(photos) -> None:
     notes = [f"- `{p['id']}`: {p['releaseNote']}" for p in photos if p.get("releaseNote")]
     lines = [
         "# Photo list", "",
-        "Written by `scripts/build_content.py`. Feats below have no photo and use the ink and teal gradient.",
-        "Real photographs only: no drawings and no generated pictures of real places.", "",
+        "Written by `scripts/build_content.py`. Every comparison and feat has a photo; the build fails if",
+        "one has none. Real photographs only: no drawings and no generated pictures of real places.", "",
+        "Sources are in `brief/photos/SOURCES*.md`.", "",
         "## Before release", "", *notes, "",
-        f"## Feats without a photo ({len(rows)})", "",
-        "| Feat | Shot needed | Search terms |", "|---|---|---|", *rows, "",
     ]
     (ROOT / "Content" / "PHOTO-LIST.md").write_text("\n".join(lines), encoding="utf-8")
 
@@ -495,7 +659,7 @@ def main() -> int:
     manifest = read_json(SOURCE / "photos.json")
     photos = manifest["photos"]
     by_photo = {photo["id"]: photo for photo in photos}
-    photo_of = dict(EXTRA_PHOTOS)
+    photo_of = {}
     for photo in photos:
         for overlay in photo["overlays"]:
             if name := overlay.pop("geometryFrom", None):
@@ -504,6 +668,16 @@ def main() -> int:
                 overlay["occluder"] = geometry["occluder"]
             for item_id in overlay["itemIDs"]:
                 photo_of.setdefault(item_id, photo["id"])
+    table = {}
+    for photo_id, item_ids in PHOTO_ITEMS.items():
+        if photo_id not in by_photo:
+            sys.exit(f"PHOTO_ITEMS: unknown photo {photo_id}")
+        for item_id in item_ids.split():
+            if item_id in table:
+                sys.exit(f"PHOTO_ITEMS: {item_id} is listed twice")
+            table[item_id] = photo_id
+    for item_id, photo_id in table.items():
+        photo_of.setdefault(item_id, photo_id)
 
     detail_templates = {columns[0]: "|".join(columns[1:]) for columns in read_lines(SOURCE / "details.txt")}
     bundled, us, british, canadian = comparisons(rows, overrides, detail_templates, photo_of)
@@ -526,7 +700,7 @@ def main() -> int:
     write_json(RESOURCES / "local-lines.json", local, compact=True)
     write_json(RESOURCES / "recap-copy.json", recap_copy(), compact=True)
 
-    feat_items, feat_us, feat_british, meta = feats(rows, by_photo)
+    feat_items, feat_us, feat_british = feats(rows, by_photo, photo_of)
     write_json(RESOURCES / "feats.json", feat_items, compact=True)
     write_json(EN / "feats.json", feat_strings(feat_us))
     variant = {
@@ -536,6 +710,12 @@ def main() -> int:
     }
     for language in ("en-GB", "en-AU", "en-CA"):
         write_json(content_lines.LINES / language / "feats.json", variant)
+
+    item_ids = {item["id"] for item in bundled + feat_items}
+    if unknown := sorted(set(table) - item_ids):
+        sys.exit(f"PHOTO_ITEMS: unknown ids {unknown}")
+    if missing := sorted({item["id"] for item in bundled + feat_items if item.get("photoID") not in by_photo}):
+        sys.exit(f"no photo for {missing}")
 
     write_json(RESOURCES / "content-version.json", {"version": CONTENT_VERSION})
     PHOTOS_OUT.mkdir(parents=True, exist_ok=True)
@@ -551,7 +731,7 @@ def main() -> int:
     ])
     lines_readme()
     content_gaps(feat_items)
-    photo_list(meta, photos)
+    photo_list(photos)
     content_lines.write_line_languages(build_strings.LANGUAGES)
     print(f"{len(bundled)} comparisons, {len(feat_items)} feats, {len(local)} local lines, {len(photos)} photos")
     return 0

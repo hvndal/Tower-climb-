@@ -8,6 +8,7 @@ struct TodayStory: View {
     let result: ComparisonResult
     let openDay: () -> Void
     @Environment(AppModel.self) private var model
+    @State private var showsWidgetGuide = false
 
     var body: some View {
         VStack(alignment: .leading, spacing: 16) {
@@ -41,7 +42,15 @@ struct TodayStory: View {
             }
             .buttonStyle(.factumGlassSecondary)
             .padding(.top, 8)
+            Button {
+                showsWidgetGuide = true
+            } label: {
+                Label(L10n.string("widgetguide.row"), systemImage: "plus.square.on.square")
+            }
+            .buttonStyle(.factumGlassSecondary)
+            .accessibilityIdentifier("today.addWidget")
         }
+        .sheet(isPresented: $showsWidgetGuide) { WidgetGuideView() }
         .frame(maxWidth: .infinity, alignment: .leading)
         .padding(.horizontal, Metrics.textMargin)
         .padding(.vertical, 40)

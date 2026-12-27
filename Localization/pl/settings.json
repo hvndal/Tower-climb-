@@ -57,5 +57,18 @@
  "settings.privacy.sharing": "Nic nie jest udostępniane bez ciebie. Obrazki zawierają tylko to, co na nich widać, nigdy trasę ani lokalizację.",
  "settings.privacy.purchases": "Zakupy obsługuje Apple. Factum nie dowiaduje się, kim jesteś.",
  "settings.privacy.delete": "Wszystko, co trzyma Factum, usuniesz w Ustawieniach: „Usuń wszystkie moje dane”.",
- "settings.rate": "Oceń Factum"
+ "settings.rate": "Oceń Factum",
+ "settings.sounds": "Dźwięki",
+ "widgetguide.row": "Dodaj widżet",
+ "widgetguide.title": "Miej to na oku",
+ "widgetguide.intro": "Widżet Factum pokazuje na ekranie twoje najnowsze porównanie i aktualizuje się w ciągu dnia.",
+ "widgetguide.home.title": "Ekran początkowy",
+ "widgetguide.home.1": "Dotknij i przytrzymaj puste miejsce na ekranie początkowym, aż aplikacje zaczną drżeć.",
+ "widgetguide.home.2": "Stuknij w Edytuj, a potem w Dodaj widżet.",
+ "widgetguide.home.3": "Wyszukaj Factum, wybierz wielkość i stuknij w Dodaj widżet.",
+ "widgetguide.lock.title": "Ekran blokady",
+ "widgetguide.lock.1": "Dotknij i przytrzymaj ekran blokady, a następnie stuknij w Dostosuj.",
+ "widgetguide.lock.2": "Stuknij w Dodaj widżety i wybierz Factum.",
+ "widgetguide.lock.3": "Stuknij w Gotowe.",
+ "widgetguide.note": "Mały widżet na ekran początkowy jest darmowy. Pozostałe są w Factum Pro."
 }

@@ -24,7 +24,7 @@ struct RecapBackdropView: View {
         case .photo(let photo, let fade):
             PhotoBackdrop(
                 image: Image(uiImage: photo.image), imageSize: photo.size, focalPoint: photo.info.focalPoint,
-                fade: fade)
+                fade: fade, drifts: true)
         case .rings(let photo, let geometry, let laps):
             ZStack {
                 LandmarkLapsView(

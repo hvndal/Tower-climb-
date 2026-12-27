@@ -57,5 +57,18 @@
  "settings.privacy.sharing": "Rien n’est partagé sans toi. Les images partagées ne contiennent que ce qu’on y voit, jamais d’itinéraire ni ta position.",
  "settings.privacy.purchases": "Les achats sont gérés par Apple. Factum ne sait pas qui tu es.",
  "settings.privacy.delete": "Tu peux tout supprimer dans Réglages, avec Supprimer mes données.",
- "settings.rate": "Noter Factum"
+ "settings.rate": "Noter Factum",
+ "settings.sounds": "Sons",
+ "widgetguide.row": "Ajouter un widget",
+ "widgetguide.title": "Garde-le à l’œil",
+ "widgetguide.intro": "Le widget Factum garde ta dernière comparaison à l’écran et se met à jour au fil de la journée.",
+ "widgetguide.home.title": "Écran d’accueil",
+ "widgetguide.home.1": "Maintiens le doigt sur une zone vide de l’écran d’accueil jusqu’à ce que les apps s’animent.",
+ "widgetguide.home.2": "Touche Modifier, puis « Ajouter un widget ».",
+ "widgetguide.home.3": "Cherche Factum, choisis une taille et touche « Ajouter le widget ».",
+ "widgetguide.lock.title": "Écran verrouillé",
+ "widgetguide.lock.1": "Maintiens le doigt sur l’écran verrouillé, puis touche Personnaliser.",
+ "widgetguide.lock.2": "Touche « Ajouter des widgets » et choisis Factum.",
+ "widgetguide.lock.3": "Touche OK.",
+ "widgetguide.note": "Le petit widget de l’écran d’accueil est gratuit. Les autres sont inclus dans Factum Pro."
 }

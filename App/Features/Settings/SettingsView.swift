@@ -21,6 +21,9 @@ struct SettingsView: View {
     @State private var confirmsDelete = false
     @State private var restoreMessage: String?
     @State private var isRestoring = false
+    @State private var isConnecting = false
+    @State private var showsWidgetGuide = false
+    @AppStorage(FactumSound.enabledKey) private var soundsOn = true
 
     var body: some View {
         NavigationStack {
@@ -50,6 +53,7 @@ struct SettingsView: View {
         // The system's own look: no lime in Settings.
         .tint(.factumTextPrimary)
         .sheet(isPresented: $showsPaywall) { PaywallView() }
+        .sheet(isPresented: $showsWidgetGuide) { WidgetGuideView() }
         .manageSubscriptionsSheet(isPresented: $showsManage)
         .onAppear { name = model.settings.name ?? "" }
         .onDisappear { saveName() }
@@ -59,6 +63,16 @@ struct SettingsView: View {
 
     /// The paywall may not appear before the first reveal or during a run, so neither does its row.
     private var offersPro: Bool { model.shouldShowPaywall(.proFeature(.fullHistory)) }
+
+    private func busyRow(_ title: String, busy: Bool) -> some View {
+        HStack {
+            Text(title)
+            if busy {
+                Spacer()
+                ProgressView()
+            }
+        }
+    }
 
     // MARK: Sections
 
@@ -77,8 +91,12 @@ struct SettingsView: View {
                 }
                 .accessibilityIdentifier("settings.pro")
             }
-            Button(L10n.string("paywall.restore")) { restore() }
-                .disabled(isRestoring)
+            Button {
+                restore()
+            } label: {
+                busyRow(L10n.string("paywall.restore"), busy: isRestoring)
+            }
+            .disabled(isRestoring)
         }
         .alert(
             restoreMessage ?? "",
@@ -109,6 +127,16 @@ struct SettingsView: View {
                     .submitLabel(.done)
                     .onSubmit { saveName() }
             }
+            Toggle(L10n.string("settings.sounds"), isOn: $soundsOn)
+                .tint(.green)
+            Button {
+                showsWidgetGuide = true
+            } label: {
+                LabeledContent(L10n.string("widgetguide.row")) {
+                    Image(systemName: "chevron.forward").accessibilityHidden(true)
+                }
+            }
+            .accessibilityIdentifier("settings.widgets")
         } header: {
             Text(L10n.string("settings.section.general"))
         } footer: {
@@ -175,9 +203,16 @@ struct SettingsView: View {
     private var accessSection: some View {
         Section {
             if model.healthAccessRequestNeeded || (model.isExample && !model.options.isDemo) {
-                Button(L10n.string("settings.health.connect")) {
-                    Task { await model.connectHealth() }
+                Button {
+                    isConnecting = true
+                    Task {
+                        _ = await model.connectHealth()
+                        isConnecting = false
+                    }
+                } label: {
+                    busyRow(L10n.string("settings.health.connect"), busy: isConnecting)
                 }
+                .disabled(isConnecting)
             } else {
                 LabeledContent(L10n.string("settings.health"), value: L10n.string("settings.health.asked"))
             }

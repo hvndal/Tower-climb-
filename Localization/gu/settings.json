@@ -57,5 +57,18 @@
  "settings.privacy.sharing": "તમે શેર ન કરો ત્યાં સુધી કંઈ શેર થતું નથી. શેર ચિત્રોમાં દેખાય તેટલું જ હોય છે, રૂટ કે લોકેશન કદી નહીં.",
  "settings.privacy.purchases": "ખરીદી Apple સંભાળે છે. તમે કોણ છો તે Factum જાણતું નથી.",
  "settings.privacy.delete": "સેટિંગ્સમાં “મારો બધો ડેટા ડિલીટ કરો” દબાવીને તમે Factum રાખે છે તે બધું કાઢી શકો છો.",
- "settings.rate": "Factum ને રેટિંગ આપો"
+ "settings.rate": "Factum ને રેટિંગ આપો",
+ "settings.sounds": "સાઉન્ડ",
+ "widgetguide.row": "વિજેટ ઉમેરો",
+ "widgetguide.title": "નજર સામે રાખો",
+ "widgetguide.intro": "Factum વિજેટ તમારી તાજી સરખામણી સ્ક્રીન પર રાખે છે અને દિવસ દરમિયાન અપડેટ થાય છે.",
+ "widgetguide.home.title": "હોમ સ્ક્રીન",
+ "widgetguide.home.1": "ઍપ્સ જિગલ થવા લાગે ત્યાં સુધી હોમ સ્ક્રીનની ખાલી જગ્યાને ટચ કરી દબાવી રાખો.",
+ "widgetguide.home.2": "“સંપાદિત કરો” પર ટૅપ કરો, પછી “વિજેટ ઉમેરો”.",
+ "widgetguide.home.3": "Factum શોધો, સાઇઝ પસંદ કરો અને “વિજેટ ઉમેરો” પર ટૅપ કરો.",
+ "widgetguide.lock.title": "લૉક સ્ક્રીન",
+ "widgetguide.lock.1": "લૉક સ્ક્રીનને ટચ કરી દબાવી રાખો, પછી “કસ્ટમાઇઝ કરો” પર ટૅપ કરો.",
+ "widgetguide.lock.2": "“વિજેટ ઉમેરો” પર ટૅપ કરો અને Factum પસંદ કરો.",
+ "widgetguide.lock.3": "“પૂર્ણ” પર ટૅપ કરો.",
+ "widgetguide.note": "હોમ સ્ક્રીનનું નાનું વિજેટ મફત છે. બાકીનાં Factum Pro સાથે મળે છે."
 }

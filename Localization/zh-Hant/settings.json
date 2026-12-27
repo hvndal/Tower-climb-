@@ -57,5 +57,18 @@
  "settings.privacy.sharing": "在你分享之前，不會有任何內容被分享。分享圖片只包含你在圖上看到的內容，絕無路線或位置。",
  "settings.privacy.purchases": "購買由 Apple 處理。Factum 不會得知你是誰。",
  "settings.privacy.delete": "你可以在「設定」中的「刪除我的所有資料」刪除 Factum 儲存的全部內容。",
- "settings.rate": "給 Factum 評分"
+ "settings.rate": "給 Factum 評分",
+ "settings.sounds": "聲音",
+ "widgetguide.row": "加入小工具",
+ "widgetguide.title": "隨時看得見",
+ "widgetguide.intro": "Factum 小工具會在螢幕上顯示你最新的比較，並在一天中持續更新。",
+ "widgetguide.home.title": "主畫面",
+ "widgetguide.home.1": "按住主畫面的空白處，直到 App 開始晃動。",
+ "widgetguide.home.2": "點一下「編輯」，然後點一下「加入小工具」。",
+ "widgetguide.home.3": "搜尋 Factum，選擇大小，然後點一下「加入小工具」。",
+ "widgetguide.lock.title": "鎖定畫面",
+ "widgetguide.lock.1": "按住鎖定畫面，然後點一下「自訂」。",
+ "widgetguide.lock.2": "點一下「加入小工具」，然後選擇 Factum。",
+ "widgetguide.lock.3": "點一下「完成」。",
+ "widgetguide.note": "主畫面的小型小工具免費。其他小工具包含在 Factum Pro 中。"
 }
