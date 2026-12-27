@@ -176,6 +176,8 @@ struct TodayView: View {
     @ViewBuilder
     private var backdrop: some View {
         ZStack {
+            // Holds the whole screen while one backdrop fades into another.
+            Color.factumInk.ignoresSafeArea()
             if let content {
                 TodayRevealBackdrop(content: content, frame: revealFrame)
                     .factumDrift()
@@ -290,6 +292,8 @@ struct TodayView: View {
         .factumPressHaptic(isConnecting)
         .buttonStyle(.glass)
         .controlSize(.large)
+        // Past this the label wraps until the button is a large circle over the picture.
+        .dynamicTypeSize(...DynamicTypeSize.accessibility1)
         .factumShake(trigger: connectFailures)
         .factumHaptic(.error, trigger: connectFailures)
     }

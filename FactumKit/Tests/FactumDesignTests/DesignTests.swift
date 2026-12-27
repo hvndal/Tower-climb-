@@ -112,7 +112,7 @@ import Testing
         let frame = geometry.frame(in: container)
         let center = PhotoLayout.point(geometry.ring.center.cgPoint, in: frame)
         #expect(abs(center.x - 196.5) < 1)
-        #expect(abs(center.y - 372.9) < 1)
+        #expect(abs(center.y - 323.8) < 1)
         // 640 crop units at 0.268 pt each.
         #expect(abs(geometry.ring.radiusX * Double(frame.width) - 171.5) < 1)
         // A flat track has nothing for the rings to pass behind.

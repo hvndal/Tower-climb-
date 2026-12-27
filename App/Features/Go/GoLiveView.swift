@@ -38,9 +38,9 @@ struct GoLiveView: View {
                 Spacer(minLength: 12)
                 Group {
                     if let celebration {
-                        hitBlock(celebration)
+                        hitBlock(celebration).transition(Self.takeTurns)
                     } else {
-                        numberBlock
+                        numberBlock.transition(Self.takeTurns)
                     }
                 }
                 .padding(.horizontal, 20)
@@ -212,6 +212,11 @@ struct GoLiveView: View {
 
     // MARK: The number
 
+    /// The one leaving is gone before the next shows, so two sets of words never lie on each other.
+    private static let takeTurns = AnyTransition.asymmetric(
+        insertion: .opacity.animation(Motion.fade.delay(Motion.fadeDuration)),
+        removal: .opacity.animation(Motion.fade))
+
     private var numberBlock: some View {
         VStack(alignment: .leading, spacing: 12) {
             if isPaused {
@@ -227,6 +232,8 @@ struct GoLiveView: View {
                     distance.transition(flip)
                 }
             }
+            // The tail of a decimal comma hangs below the number.
+            .padding(.bottom, Locale.current.decimalSeparator == "," ? 14 : 0)
             .frame(maxWidth: .infinity, alignment: .leading)
 
             Group {
@@ -290,6 +297,8 @@ struct GoLiveView: View {
             .factumAppear(0)
             if let next = state.next {
                 DetailText(GoText.next(next.featID, inMetres: next.metres - state.metres, units: units))
+                    // Wraps: the distance at the end is never cut off.
+                    .fixedSize(horizontal: false, vertical: true)
                     .factumAppear(1)
             }
         }

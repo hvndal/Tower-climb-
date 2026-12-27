@@ -145,7 +145,11 @@ public struct RisingLineView: View, Animatable {
             let text = context.resolve(
                 Text(label).font(.body.weight(.heavy)).foregroundStyle(Color.white)
             )
-            context.draw(text, at: CGPoint(x: x + inward * 22, y: top + 6), anchor: mirrored ? .leading : .trailing)
+            // Shaded, so that it reads over a pale sky.
+            context.drawLayer { layer in
+                layer.addFilter(.shadow(color: .black.opacity(0.8), radius: 4))
+                layer.draw(text, at: CGPoint(x: x + inward * 22, y: top + 6), anchor: mirrored ? .leading : .trailing)
+            }
         }
         .environment(\.layoutDirection, .leftToRight)
         .factumGlow(radius: 8)
@@ -238,7 +242,10 @@ public struct VerticalScaleView: View, Animatable {
             )
             // Before the line in reading order, where there is room in both directions. Going up, the
             // marks are on the other side; going down they are all well above the line's end.
-            context.draw(text, at: CGPoint(x: x + (mirrored ? 20 : -20), y: end), anchor: mirrored ? .leading : .trailing)
+            context.drawLayer { layer in
+                layer.addFilter(.shadow(color: .black.opacity(0.8), radius: 4))
+                layer.draw(text, at: CGPoint(x: x + (mirrored ? 20 : -20), y: end), anchor: mirrored ? .leading : .trailing)
+            }
         }
         .environment(\.layoutDirection, .leftToRight)
         .factumGlow(radius: 8)

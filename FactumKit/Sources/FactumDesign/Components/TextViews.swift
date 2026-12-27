@@ -31,7 +31,7 @@ public struct LimeHeadline: View {
     private var fittedSpec: TypeSpec {
         let longest = text.split(whereSeparator: { $0.isWhitespace || $0 == "-" }).map(\.count).max() ?? 0
         // Fewer letters fit on a line once the text is at an accessibility size.
-        let fits = typeSize.isAccessibilitySize ? 10 : 12
+        let fits = typeSize.isAccessibilitySize ? 8 : 11
         guard text.contains(" "), longest > fits, longest <= 24 else { return spec }
         return spec.sized(spec.size * max(Double(fits) / Double(longest), 0.6))
     }

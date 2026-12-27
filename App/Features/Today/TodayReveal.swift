@@ -247,5 +247,7 @@ struct AweLine: View {
             .font(.system(.title2, design: .rounded).weight(.heavy))
             .foregroundStyle(Color.factumLime)
             .fixedSize(horizontal: false, vertical: true)
+            // Long headlines push this line up into the bright part of some photos.
+            .shadow(color: .black.opacity(0.8), radius: 6)
     }
 }

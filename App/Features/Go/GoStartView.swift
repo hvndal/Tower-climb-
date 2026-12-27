@@ -147,6 +147,8 @@ struct GoStartView: View {
                 .contentTransition(effects.movesContent ? .symbolEffect(.replace) : .opacity)
                 .animation(Motion.snappy, value: isOn)
                 .font(.body.weight(.semibold))
+                // The circle does not grow, so the symbol stops growing while it still fits.
+                .dynamicTypeSize(...DynamicTypeSize.accessibility1)
                 .foregroundStyle(Color.factumTextPrimary)
                 .frame(width: 52, height: 52)
                 .contentShape(.circle)

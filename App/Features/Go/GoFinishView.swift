@@ -7,6 +7,7 @@ import SwiftUI
 /// The finish: the route on a dark map with every feat pinned where it was hit, and "One run.
 /// Five feats.". Only what was hit, never what was not.
 struct GoFinishView: View {
+    @Environment(\.dynamicTypeSize) private var typeSize
     let record: RunRecord
 
     @Environment(AppModel.self) private var model
@@ -41,7 +42,7 @@ struct GoFinishView: View {
     var body: some View {
         Group {
             // Wide enough that the names beside the pins stay on screen.
-            if let bounds = RouteBounds(summary.route, padding: 2) {
+            if let bounds = RouteBounds(summary.route, padding: 2.5) {
                 map(bounds)
             } else {
                 withoutMap
@@ -147,7 +148,11 @@ struct GoFinishView: View {
     }
 
     private var actions: some View {
-        HStack(spacing: 10) {
+        // Side by side, the words break apart at accessibility sizes.
+        let layout = typeSize.isAccessibilitySize
+            ? AnyLayout(VStackLayout(spacing: 10))
+            : AnyLayout(HStackLayout(spacing: 10))
+        return layout {
             Button(L10n.string("go.summary.done")) {
                 if ReviewPolicy.isWinningRun(metres: record.metres, featCount: record.hits.count) {
                     model.recordWin("run:\(record.id)")

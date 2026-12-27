@@ -209,11 +209,13 @@ struct PaywallView: View {
                         Text(L10n.string("paywall.saving", PaywallPlans.percent(percent)))
                             .font(.footnote)
                             .foregroundStyle(Color.factumTextSecondary)
+                            .fixedSize(horizontal: false, vertical: true)
                     }
                     if let days = offer.trialDays {
                         Text(TextKey("paywall.trial.days", [.int(days)]).resolved())
                             .font(.footnote)
                             .foregroundStyle(Color.factumTextSecondary)
+                            .fixedSize(horizontal: false, vertical: true)
                     }
                 }
                 .frame(maxWidth: .infinity, alignment: .leading)
@@ -221,6 +223,8 @@ struct PaywallView: View {
                     // The amount actually charged is the largest price on the screen.
                     Text(PaywallPlans.priceText(offer).resolved())
                         .font(.title3.weight(.bold))
+                        // Wraps: a price is never cut short.
+                        .fixedSize(horizontal: false, vertical: true)
                     if offer.plan != .monthly {
                         Text(L10n.string("paywall.permonth", offer.monthlyDisplayPrice))
                             .font(.footnote)

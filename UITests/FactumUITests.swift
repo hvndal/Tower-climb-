@@ -45,6 +45,8 @@ class ScreenshotTests: FactumUITestCase {
     func testTodayRevealAndRest() {
         launch(history: false)
         if element("today.reveal").waitForExistence(timeout: 40) {
+            // The button is there while the day still loads. The words are not.
+            require("today.headline", timeout: 30)
             shot("06-reveal-number")
             wait(2)
             // By itself at the default size; large text waits for a tap.

@@ -55,8 +55,8 @@
  "go.bar.distance": "ਦੂਰੀ",
  "go.bar.time": "ਸਮਾਂ",
  "go.bar.pace": "ਰਫ਼ਤਾਰ",
- "go.pace.km": "%@ /km",
- "go.pace.mile": "%@ /mi",
+ "go.pace.km": "%@ /ਕਿ.ਮੀ.",
+ "go.pace.mile": "%@ /ਮੀਲ",
  "go.pace.none": "–:––",
  "go.summary.headline.single.run": "ਇੱਕ ਦੌੜ। ਇੱਕ ਕਾਰਨਾਮਾ।",
  "go.summary.headline.run": {
