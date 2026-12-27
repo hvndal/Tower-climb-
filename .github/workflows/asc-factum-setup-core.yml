@@ -1,0 +1,719 @@
+name: ASC Factum Setup Core
+
+on:
+  workflow_dispatch:
+  push:
+    branches:
+      - claude/friendly-cray-5ktlhp
+    paths:
+      - .github/workflows/asc-factum-setup-core.yml
+
+jobs:
+  setup-core:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    env:
+      ASC_KEY_ID: ${{ secrets.ASC_KEY_ID }}
+      ASC_ISSUER_ID: ${{ secrets.ASC_ISSUER_ID }}
+      ASC_KEY_P8: ${{ secrets.ASC_KEY_P8 }}
+      APP_ID: "6852703518"
+      BUNDLE_ID: tech.mander.factum
+      PYTHONUNBUFFERED: "1"
+    steps:
+      - uses: actions/checkout@v4
+      - run: pip install --quiet pyjwt==2.* cryptography
+      - name: Configure ASC core (NO SUBMIT)
+        run: |
+          python3 - <<'PY'
+          import base64, concurrent.futures, csv, hashlib, json, os, pathlib, re, time, urllib.error, urllib.request
+          import jwt
+
+          raw = os.environ["ASC_KEY_P8"].strip()
+          pem = raw.replace("\\n", "\n") if "BEGIN" in raw else base64.b64decode(re.sub(r"\s+", "", raw)).decode("utf-8")
+          API = "https://api.appstoreconnect.apple.com"
+          APP_ID = os.environ["APP_ID"]
+          _tok_box = {"tok": "", "exp": 0}
+
+          def token():
+              now = int(time.time())
+              if now >= _tok_box["exp"] - 120:
+                  _tok_box["exp"] = now + 1000
+                  _tok_box["tok"] = jwt.encode(
+                      {"iss": os.environ["ASC_ISSUER_ID"], "iat": now, "exp": _tok_box["exp"], "aud": "appstoreconnect-v1"},
+                      pem, algorithm="ES256", headers={"kid": os.environ["ASC_KEY_ID"], "typ": "JWT"},
+                  )
+              return _tok_box["tok"]
+
+          def req(method, path, body=None, allow_error=False, retries=4):
+              url = path if path.startswith("http") else API + path
+              data = json.dumps(body).encode("utf-8") if body is not None else None
+              for attempt in range(retries):
+                  headers = {"Authorization": "Bearer " + token()}
+                  if data is not None:
+                      headers["Content-Type"] = "application/json"
+                  r = urllib.request.Request(url, data=data, headers=headers, method=method)
+                  try:
+                      with urllib.request.urlopen(r, timeout=60) as resp:
+                          raw_b = resp.read()
+                          return json.loads(raw_b) if raw_b else {}
+                  except urllib.error.HTTPError as e:
+                      msg = e.read().decode("utf-8", "ignore")
+                      if e.code in (429, 500, 502, 503, 504) and attempt < retries - 1:
+                          time.sleep(2 ** attempt + 1)
+                          continue
+                      if allow_error:
+                          return {"_error": e.code, "_msg": msg[:600]}
+                      raise RuntimeError(f"{method} {path}: HTTP {e.code} {msg[:1000]}")
+                  except Exception as e:
+                      if attempt < retries - 1:
+                          time.sleep(2 ** attempt + 1)
+                          continue
+                      if allow_error:
+                          return {"_error": -1, "_msg": str(e)}
+                      raise
+
+          def get_all(path):
+              out, url = [], path
+              while url:
+                  d = req("GET", url)
+                  out.extend(d.get("data", []))
+                  url = d.get("links", {}).get("next")
+              return out
+
+          def upload_binary(ops, data_bytes):
+              for op in ops:
+                  chunk = data_bytes[op["offset"]:op["offset"] + op["length"]]
+                  hdrs = {h["name"]: h["value"] for h in op.get("requestHeaders", [])}
+                  r = urllib.request.Request(op["url"], data=chunk, headers=hdrs, method=op["method"])
+                  with urllib.request.urlopen(r, timeout=120) as resp:
+                      resp.read()
+
+          # ------------------------------------------------------------------
+          # 1. Inspect core objects
+          # ------------------------------------------------------------------
+          app_info = req("GET", f"/v1/apps/{APP_ID}/appInfos?limit=5")["data"][0]
+          info_id = app_info["id"]
+          ver = req("GET", f"/v1/apps/{APP_ID}/appStoreVersions?filter[platform]=IOS&limit=5")["data"][0]
+          ver_id = ver["id"]
+          assert ver["attributes"]["appStoreState"] == "PREPARE_FOR_SUBMISSION", f"Unexpected state: {ver['attributes']['appStoreState']}"
+          print(f"appInfo={info_id} version={ver_id} ({ver['attributes']['versionString']} {ver['attributes']['appStoreState']})")
+
+          # ------------------------------------------------------------------
+          # 2. Categories (HEALTH_AND_FITNESS + SPORTS)
+          # ------------------------------------------------------------------
+          r = req("PATCH", f"/v1/appInfos/{info_id}", {
+              "data": {
+                  "type": "appInfos",
+                  "id": info_id,
+                  "relationships": {
+                      "primaryCategory": {"data": {"type": "appCategories", "id": "HEALTH_AND_FITNESS"}},
+                      "secondaryCategory": {"data": {"type": "appCategories", "id": "SPORTS"}},
+                  }
+              }
+          }, allow_error=True)
+          print("Categories:", "OK" if "_error" not in r else r)
+
+          # ------------------------------------------------------------------
+          # 3. Version copyright, releaseType, and attach build if processed
+          # ------------------------------------------------------------------
+          r = req("PATCH", f"/v1/appStoreVersions/{ver_id}", {
+              "data": {
+                  "type": "appStoreVersions",
+                  "id": ver_id,
+                  "attributes": {"copyright": "2026 MANDER", "releaseType": "AFTER_APPROVAL"},
+              }
+          }, allow_error=True)
+          print("Version copyright/releaseType:", "OK" if "_error" not in r else r)
+
+          builds = req("GET", f"/v1/builds?filter[app]={APP_ID}&sort=-uploadedDate&limit=10")["data"]
+          print(f"Builds found: {len(builds)}")
+          for b in builds:
+              ba = b["attributes"]
+              print(f"  build={ba['version']} state={ba['processingState']} id={b['id']}")
+              if ba["processingState"] == "VALID":
+                  rb = req("PATCH", f"/v1/appStoreVersions/{ver_id}/relationships/build", {
+                      "data": {"type": "builds", "id": b["id"]}
+                  }, allow_error=True)
+                  print("  attach build:", "OK" if "_error" not in rb else rb)
+                  # Export compliance: standard HTTPS only -> usesNonExemptEncryption=False
+                  if ba.get("usesNonExemptEncryption") is None:
+                      re_enc = req("PATCH", f"/v1/builds/{b['id']}", {
+                          "data": {"type": "builds", "id": b["id"], "attributes": {"usesNonExemptEncryption": False}}
+                      }, allow_error=True)
+                      print("  set usesNonExemptEncryption=False:", "OK" if "_error" not in re_enc else re_enc)
+                  break
+
+          # ------------------------------------------------------------------
+          # 4. App Review Detail (copy contact from BeforeCam server-side, NO PII printed)
+          # ------------------------------------------------------------------
+          review_notes = (
+              "Factum turns daily steps, GPS runs/walks, and flights climbed from Apple Health into real-world feats.\n\n"
+              "No account or sign-in is required.\n"
+              "- Apple Health: On first launch, tap 'Connect Apple Health' to read steps, walking/running distance, "
+              "flights climbed, and wheelchair pushes (and save recorded runs/walks with route). If the device has no "
+              "Health history yet, tap 'Not now' to explore the labeled 'Example day' sample data.\n"
+              "- GPS & Background Audio: On the 'Go' tab, start a GPS run or walk to see the live countdown to the next "
+              "real feat and the route map on completion. Background location is used only during an active run; "
+              "background audio plays spoken feat countdowns (Pro feature).\n"
+              "- Apple Watch: Includes a companion watchOS app and widgets/complications sharing data via App Group "
+              "group.app.factum.shared.\n"
+              "- Deep links (iOS 18+): factum://today, factum://go, factum://recap, factum://collection.\n\n"
+              "Auto-renewable subscriptions (Factum Pro):\n"
+              "- Where to find: Collection tab -> Settings (gear icon) -> Factum Pro.\n"
+              "- tech.mander.factum.pro.yearly ($29.99/year, 7-day free trial)\n"
+              "- tech.mander.factum.pro.sixmonths ($19.99/6 months)\n"
+              "- tech.mander.factum.pro.monthly ($5.99/month)\n"
+              "Restore purchases and Manage subscription links are on the paywall and in Settings. "
+              "Privacy Policy: https://www.mander.tech/apps/factum/privacy | "
+              "Terms: https://www.mander.tech/apps/factum/terms | "
+              "Support: https://www.mander.tech/apps/factum/support"
+          )
+          contact_attrs = {"demoAccountRequired": False, "notes": review_notes}
+          bc = req("GET", "/v1/apps?filter[bundleId]=com.beforecam.app", allow_error=True).get("data", [])
+          if bc:
+              bcv = req("GET", f"/v1/apps/{bc[0]['id']}/appStoreVersions?filter[platform]=IOS&limit=5")["data"][0]
+              brd = req("GET", f"/v1/appStoreVersions/{bcv['id']}/appStoreReviewDetail", allow_error=True).get("data", {})
+              ba = brd.get("attributes", {})
+              for k in ("contactFirstName", "contactLastName", "contactEmail", "contactPhone"):
+                  if ba.get(k):
+                      contact_attrs[k] = ba[k]
+              print("Copied contact keys (values redacted):", sorted(k for k in contact_attrs if k.startswith("contact")))
+
+          cur_rd = req("GET", f"/v1/appStoreVersions/{ver_id}/appStoreReviewDetail", allow_error=True).get("data")
+          if cur_rd and cur_rd.get("id"):
+              rr = req("PATCH", f"/v1/appStoreReviewDetails/{cur_rd['id']}", {
+                  "data": {"type": "appStoreReviewDetails", "id": cur_rd["id"], "attributes": contact_attrs}
+              }, allow_error=True)
+          else:
+              rr = req("POST", "/v1/appStoreReviewDetails", {
+                  "data": {
+                      "type": "appStoreReviewDetails",
+                      "attributes": contact_attrs,
+                      "relationships": {"appStoreVersion": {"data": {"type": "appStoreVersions", "id": ver_id}}},
+                  }
+              }, allow_error=True)
+          print("App Review Detail:", "OK" if "_error" not in rr else rr)
+
+          # ------------------------------------------------------------------
+          # 5. App Download Price = $0.00 Free (USA base territory)
+          # ------------------------------------------------------------------
+          cur_sched = req("GET", f"/v1/apps/{APP_ID}/appPriceSchedule", allow_error=True)
+          if "_error" in cur_sched or not cur_sched.get("data"):
+              free_pp = None
+              for pp in get_all(f"/v1/apps/{APP_ID}/appPricePoints?filter[territory]=USA&limit=200"):
+                  if float(pp["attributes"]["customerPrice"]) == 0.0:
+                      free_pp = pp["id"]
+                      break
+              assert free_pp, "Could not find $0.00 USA app price point"
+              mp_id = "$" + "{mp1}"
+              rp = req("POST", "/v1/appPriceSchedules", {
+                  "data": {
+                      "type": "appPriceSchedules",
+                      "relationships": {
+                          "app": {"data": {"type": "apps", "id": APP_ID}},
+                          "baseTerritory": {"data": {"type": "territories", "id": "USA"}},
+                          "manualPrices": {"data": [{"type": "appPrices", "id": mp_id}]},
+                      }
+                  },
+                  "included": [{
+                      "type": "appPrices",
+                      "id": mp_id,
+                      "attributes": {"startDate": None},
+                      "relationships": {"appPricePoint": {"data": {"type": "appPricePoints", "id": free_pp}}},
+                  }]
+              }, allow_error=True)
+              print("App price $0.00:", "OK" if "_error" not in rp else rp)
+          else:
+              print("App price schedule already exists")
+
+          # ------------------------------------------------------------------
+          # 6. App Availability: 174/175 territories, CHN DISABLED (needs ICP)
+          # ------------------------------------------------------------------
+          all_terrs = [t["id"] for t in get_all("/v1/territories?limit=200")]
+          avail_terrs = [t for t in all_terrs if t != "CHN"]
+          print(f"Territories total={len(all_terrs)} enabled_minus_CHN={len(avail_terrs)}")
+
+          cur_avail = req("GET", f"/v1/apps/{APP_ID}/appAvailabilityV2", allow_error=True)
+          if "_error" in cur_avail or not cur_avail.get("data"):
+              inc = []
+              refs = []
+              for tid in all_terrs:
+                  lid = "$" + "{" + tid + "}"
+                  refs.append({"type": "territoryAvailabilities", "id": lid})
+                  inc.append({
+                      "type": "territoryAvailabilities",
+                      "id": lid,
+                      "attributes": {"available": tid != "CHN", "preOrderEnabled": False},
+                      "relationships": {"territory": {"data": {"type": "territories", "id": tid}}},
+                  })
+              ra = req("POST", "/v2/appAvailabilities", {
+                  "data": {
+                      "type": "appAvailabilities",
+                      "attributes": {"availableInNewTerritories": True},
+                      "relationships": {
+                          "app": {"data": {"type": "apps", "id": APP_ID}},
+                          "territoryAvailabilities": {"data": refs},
+                      }
+                  },
+                  "included": inc,
+              }, allow_error=True)
+              print("AppAvailabilityV2 create:", "OK" if "_error" not in ra else ra)
+          else:
+              avail_id = cur_avail["data"]["id"]
+              tas = get_all(f"/v2/appAvailabilities/{avail_id}/territoryAvailabilities?include=territory&limit=200")
+              changed = 0
+              for ta in tas:
+                  tid = ta.get("relationships", {}).get("territory", {}).get("data", {}).get("id")
+                  want_avail = tid != "CHN"
+                  if ta["attributes"]["available"] != want_avail:
+                      req("PATCH", f"/v1/territoryAvailabilities/{ta['id']}", {
+                          "data": {"type": "territoryAvailabilities", "id": ta["id"], "attributes": {"available": want_avail}}
+                      }, allow_error=True)
+                      changed += 1
+              print(f"AppAvailabilityV2 patched {changed} territories (CHN disabled)")
+
+          # ------------------------------------------------------------------
+          # 7. Upload ALL ASC-supported Localizations from STORE/*.md
+          # ------------------------------------------------------------------
+          LOCALE_MAP = {"ar": "ar-SA", "de": "de-DE", "nl": "nl-NL"}
+          PRIVACY_URL = "https://www.mander.tech/apps/factum/privacy"
+          SUPPORT_URL = "https://www.mander.tech/apps/factum/support"
+          MARKETING_URL = "https://www.mander.tech/apps/factum"
+
+          def parse_store_md(md_path):
+              txt = md_path.read_text(encoding="utf-8")
+              def sec(header):
+                  m = re.search(rf"^## {re.escape(header)}\s*\n(.*?)(?=\n## |\Z)", txt, re.S | re.M)
+                  return m.group(1).strip() if m else ""
+              return {
+                  "name": sec("Name"),
+                  "subtitle": sec("Subtitle"),
+                  "keywords": sec("Keywords"),
+                  "promotionalText": sec("Promotional text"),
+                  "description": sec("Description"),
+              }
+
+          existing_info_locs = {l["attributes"]["locale"]: l["id"] for l in get_all(f"/v1/appInfos/{info_id}/appInfoLocalizations?limit=100")}
+          existing_ver_locs = {l["attributes"]["locale"]: l["id"] for l in get_all(f"/v1/appStoreVersions/{ver_id}/appStoreVersionLocalizations?limit=100")}
+
+          accepted, skipped = [], []
+          for md_file in sorted(pathlib.Path("STORE").glob("*.md")):
+              if md_file.name == "events-and-pages.md":
+                  continue
+              stem = md_file.stem
+              asc_loc = LOCALE_MAP.get(stem, stem)
+              fields = parse_store_md(md_file)
+
+              # AppInfo localization (name, subtitle, privacyPolicyUrl)
+              info_attrs = {
+                  "name": fields["name"],
+                  "subtitle": fields["subtitle"],
+                  "privacyPolicyUrl": PRIVACY_URL,
+              }
+              if asc_loc in existing_info_locs:
+                  r1 = req("PATCH", f"/v1/appInfoLocalizations/{existing_info_locs[asc_loc]}", {
+                      "data": {"type": "appInfoLocalizations", "id": existing_info_locs[asc_loc], "attributes": info_attrs}
+                  }, allow_error=True)
+              else:
+                  info_attrs["locale"] = asc_loc
+                  r1 = req("POST", "/v1/appInfoLocalizations", {
+                      "data": {
+                          "type": "appInfoLocalizations",
+                          "attributes": info_attrs,
+                          "relationships": {"appInfo": {"data": {"type": "appInfos", "id": info_id}}},
+                      }
+                  }, allow_error=True)
+              if "_error" in r1:
+                  skipped.append((stem, asc_loc, f"info:{r1['_error']}:{r1['_msg'][:120]}"))
+                  continue
+
+              # Version localization (keywords, promotionalText, description, supportUrl, marketingUrl)
+              ver_attrs = {
+                  "keywords": fields["keywords"],
+                  "promotionalText": fields["promotionalText"],
+                  "description": fields["description"],
+                  "supportUrl": SUPPORT_URL,
+                  "marketingUrl": MARKETING_URL,
+              }
+              if asc_loc in existing_ver_locs:
+                  r2 = req("PATCH", f"/v1/appStoreVersionLocalizations/{existing_ver_locs[asc_loc]}", {
+                      "data": {"type": "appStoreVersionLocalizations", "id": existing_ver_locs[asc_loc], "attributes": ver_attrs}
+                  }, allow_error=True)
+              else:
+                  ver_attrs["locale"] = asc_loc
+                  r2 = req("POST", "/v1/appStoreVersionLocalizations", {
+                      "data": {
+                          "type": "appStoreVersionLocalizations",
+                          "attributes": ver_attrs,
+                          "relationships": {"appStoreVersion": {"data": {"type": "appStoreVersions", "id": ver_id}}},
+                      }
+                  }, allow_error=True)
+              if "_error" in r2:
+                  skipped.append((stem, asc_loc, f"ver:{r2['_error']}:{r2['_msg'][:120]}"))
+                  continue
+              accepted.append(asc_loc)
+
+          print(f"LOCALIZATIONS ACCEPTED ({len(accepted)}): {accepted}")
+          print(f"LOCALIZATIONS SKIPPED ({len(skipped)}):")
+          for s in skipped:
+              print(" ", s)
+
+          # ------------------------------------------------------------------
+          # 8. Subscription Group + 3 Subscriptions + 175-country PRICING.csv + 7-day trial + Promoted Purchases
+          # ------------------------------------------------------------------
+          groups = req("GET", f"/v1/apps/{APP_ID}/subscriptionGroups?limit=20").get("data", [])
+          grp_id = next((g["id"] for g in groups if g["attributes"]["referenceName"] == "Factum Pro"), None)
+          if not grp_id:
+              rg = req("POST", "/v1/subscriptionGroups", {
+                  "data": {
+                      "type": "subscriptionGroups",
+                      "attributes": {"referenceName": "Factum Pro"},
+                      "relationships": {"app": {"data": {"type": "apps", "id": APP_ID}}},
+                  }
+              })
+              grp_id = rg["data"]["id"]
+              print(f"Created subscription group Factum Pro: {grp_id}")
+          else:
+              print(f"Found subscription group Factum Pro: {grp_id}")
+
+          grp_locs = {l["attributes"]["locale"] for l in req("GET", f"/v1/subscriptionGroups/{grp_id}/subscriptionGroupLocalizations?limit=50").get("data", [])}
+          if "en-US" not in grp_locs:
+              req("POST", "/v1/subscriptionGroupLocalizations", {
+                  "data": {
+                      "type": "subscriptionGroupLocalizations",
+                      "attributes": {"name": "Factum Pro", "customAppName": "Factum", "locale": "en-US"},
+                      "relationships": {"subscriptionGroup": {"data": {"type": "subscriptionGroups", "id": grp_id}}},
+                  }
+              })
+
+          pricing_rows = {}
+          with open("PRICING.csv", encoding="utf-8") as f:
+              for row in csv.DictReader(f):
+                  pricing_rows[row["territory_code"]] = row
+
+          SUB_DEFS = [
+              {
+                  "productId": "tech.mander.factum.pro.yearly",
+                  "name": "Factum Pro Yearly",
+                  "display": "Factum Pro Yearly",
+                  "desc": "Full history, monthly feats, spoken countdowns & Watch",
+                  "period": "ONE_YEAR",
+                  "level": 1,
+                  "col": "yearly",
+                  "trial_days": 7,
+              },
+              {
+                  "productId": "tech.mander.factum.pro.sixmonths",
+                  "name": "Factum Pro 6 Months",
+                  "display": "Factum Pro 6 Months",
+                  "desc": "Full history, monthly feats, spoken countdowns & Watch",
+                  "period": "SIX_MONTHS",
+                  "level": 2,
+                  "col": "six_months",
+                  "trial_days": 0,
+              },
+              {
+                  "productId": "tech.mander.factum.pro.monthly",
+                  "name": "Factum Pro Monthly",
+                  "display": "Factum Pro Monthly",
+                  "desc": "Full history, monthly feats, spoken countdowns & Watch",
+                  "period": "ONE_MONTH",
+                  "level": 3,
+                  "col": "monthly",
+                  "trial_days": 0,
+              },
+          ]
+          existing_subs = {s["attributes"]["productId"]: s for s in get_all(f"/v1/subscriptionGroups/{grp_id}/subscriptions?limit=20")}
+          paywall_path = pathlib.Path("screenshots/19-paywall.jpg")
+          paywall_bytes = paywall_path.read_bytes() if paywall_path.exists() else None
+          paywall_md5 = hashlib.md5(paywall_bytes).hexdigest() if paywall_bytes else None
+
+          existing_promos = {
+              p.get("relationships", {}).get("subscription", {}).get("data", {}).get("id")
+              for p in req("GET", f"/v1/apps/{APP_ID}/promotedPurchases?limit=50", allow_error=True).get("data", [])
+          }
+
+          sub_ids = {}
+          for sd in SUB_DEFS:
+              pid = sd["productId"]
+              if pid in existing_subs:
+                  sub_id = existing_subs[pid]["id"]
+                  print(f"Found sub {pid}: {sub_id}")
+              else:
+                  rs = req("POST", "/v1/subscriptions", {
+                      "data": {
+                          "type": "subscriptions",
+                          "attributes": {
+                              "name": sd["name"],
+                              "productId": pid,
+                              "familySharable": False,
+                              "subscriptionPeriod": sd["period"],
+                              "groupLevel": sd["level"],
+                              "reviewNote": "Where to find: Collection tab -> Settings (gear icon) -> Factum Pro.",
+                          },
+                          "relationships": {"group": {"data": {"type": "subscriptionGroups", "id": grp_id}}},
+                      }
+                  })
+                  sub_id = rs["data"]["id"]
+                  print(f"Created sub {pid}: {sub_id}")
+              sub_ids[pid] = sub_id
+
+              # Localization (en-US)
+              slocs = {l["attributes"]["locale"] for l in req("GET", f"/v1/subscriptions/{sub_id}/subscriptionLocalizations?limit=50").get("data", [])}
+              if "en-US" not in slocs:
+                  rl = req("POST", "/v1/subscriptionLocalizations", {
+                      "data": {
+                          "type": "subscriptionLocalizations",
+                          "attributes": {"name": sd["display"], "description": sd["desc"], "locale": "en-US"},
+                          "relationships": {"subscription": {"data": {"type": "subscriptions", "id": sub_id}}},
+                      }
+                  }, allow_error=True)
+                  print(f"  {pid} en-US loc:", "OK" if "_error" not in rl else rl)
+
+              # Subscription availability (174 territories, CHN omitted to match app)
+              sa_cur = req("GET", f"/v1/subscriptions/{sub_id}/subscriptionAvailability", allow_error=True)
+              if "_error" in sa_cur or not sa_cur.get("data"):
+                  rsa = req("POST", "/v1/subscriptionAvailabilities", {
+                      "data": {
+                          "type": "subscriptionAvailabilities",
+                          "attributes": {"availableInNewTerritories": True},
+                          "relationships": {
+                              "subscription": {"data": {"type": "subscriptions", "id": sub_id}},
+                              "availableTerritories": {"data": [{"type": "territories", "id": t} for t in avail_terrs]},
+                          }
+                      }
+                  }, allow_error=True)
+                  print(f"  {pid} availability (174):", "OK" if "_error" not in rsa else rsa)
+
+              # Review screenshot
+              rs_cur = req("GET", f"/v1/subscriptions/{sub_id}/appStoreReviewScreenshot", allow_error=True)
+              if paywall_bytes and ("_error" in rs_cur or not rs_cur.get("data")):
+                  rrs = req("POST", "/v1/subscriptionAppStoreReviewScreenshots", {
+                      "data": {
+                          "type": "subscriptionAppStoreReviewScreenshots",
+                          "attributes": {"fileName": "19-paywall.jpg", "fileSize": len(paywall_bytes)},
+                          "relationships": {"subscription": {"data": {"type": "subscriptions", "id": sub_id}}},
+                      }
+                  }, allow_error=True)
+                  if "_error" not in rrs:
+                      ss_id = rrs["data"]["id"]
+                      upload_binary(rrs["data"]["attributes"]["uploadOperations"], paywall_bytes)
+                      req("PATCH", f"/v1/subscriptionAppStoreReviewScreenshots/{ss_id}", {
+                          "data": {"type": "subscriptionAppStoreReviewScreenshots", "id": ss_id, "attributes": {"uploaded": True, "sourceFileChecksum": paywall_md5}}
+                      }, allow_error=True)
+                      print(f"  {pid} review screenshot: OK")
+                  else:
+                      print(f"  {pid} review screenshot err:", rrs)
+
+              # Prices from PRICING.csv (parallelized)
+              existing_price_terrs = {
+                  p.get("relationships", {}).get("subscriptionPricePoint", {}).get("data", {}).get("id", "")
+                  for p in get_all(f"/v1/subscriptions/{sub_id}/prices?limit=200")
+              }
+              # Also check existing count; if >=170 already priced, skip re-setting
+              if len(existing_price_terrs) < 170:
+                  def set_terr_price(tid):
+                      row = pricing_rows.get(tid)
+                      if not row:
+                          return (tid, "no_csv_row")
+                      target = float(row[sd["col"]])
+                      pps = get_all(f"/v1/subscriptions/{sub_id}/pricePoints?filter[territory]={tid}&limit=200")
+                      if not pps:
+                          return (tid, "no_price_points")
+                      best = min(pps, key=lambda p: abs(float(p["attributes"]["customerPrice"]) - target))
+                      res = req("POST", "/v1/subscriptionPrices", {
+                          "data": {
+                              "type": "subscriptionPrices",
+                              "attributes": {"preserveCurrentPrice": False},
+                              "relationships": {
+                                  "subscription": {"data": {"type": "subscriptions", "id": sub_id}},
+                                  "subscriptionPricePoint": {"data": {"type": "subscriptionPricePoints", "id": best["id"]}},
+                              }
+                          }
+                      }, allow_error=True)
+                      if "_error" in res:
+                          return (tid, f"err:{res['_error']}")
+                      return (tid, f"ok:{best['attributes']['customerPrice']}")
+
+                  ok_c, err_list = 0, []
+                  # Set USA first, then rest in parallel
+                  usa_res = set_terr_price("USA")
+                  if usa_res[1].startswith("ok:"):
+                      ok_c += 1
+                  else:
+                      err_list.append(usa_res)
+                  others = [t for t in all_terrs if t != "USA"]
+                  with concurrent.futures.ThreadPoolExecutor(max_workers=6) as ex:
+                      for tid, status in ex.map(set_terr_price, others):
+                          if status.startswith("ok:"):
+                              ok_c += 1
+                          else:
+                              err_list.append((tid, status))
+                  print(f"  {pid} prices set: {ok_c}/{len(all_terrs)} errors={err_list[:8]}")
+              else:
+                  print(f"  {pid} prices already set ({len(existing_price_terrs)})")
+
+              # 7-day free trial intro offer on yearly (across all 174 available territories)
+              if sd["trial_days"] == 7:
+                  cur_offers = get_all(f"/v1/subscriptions/{sub_id}/introductoryOffers?include=territory&limit=200")
+                  have_t = {o.get("relationships", {}).get("territory", {}).get("data", {}).get("id") for o in cur_offers}
+                  need_t = [t for t in avail_terrs if t not in have_t]
+                  if need_t:
+                      def add_trial(tid):
+                          res = req("POST", "/v1/subscriptionIntroductoryOffers", {
+                              "data": {
+                                  "type": "subscriptionIntroductoryOffers",
+                                  "attributes": {"duration": "ONE_WEEK", "offerMode": "FREE_TRIAL", "numberOfPeriods": 1},
+                                  "relationships": {
+                                      "subscription": {"data": {"type": "subscriptions", "id": sub_id}},
+                                      "territory": {"data": {"type": "territories", "id": tid}},
+                                  }
+                              }
+                          }, allow_error=True)
+                          return (tid, "ok" if "_error" not in res else f"err:{res['_error']}")
+                      ok_o, err_o = 0, []
+                      with concurrent.futures.ThreadPoolExecutor(max_workers=6) as ex:
+                          for tid, st in ex.map(add_trial, need_t):
+                              if st == "ok":
+                                  ok_o += 1
+                              else:
+                                  err_o.append((tid, st))
+                      print(f"  {pid} 7d trial set: {ok_o}/{len(need_t)} errors={err_o[:8]}")
+                  else:
+                      print(f"  {pid} 7d trial already set ({len(have_t)})")
+
+              # Promoted Purchase
+              if sub_id not in existing_promos:
+                  rpr = req("POST", "/v1/promotedPurchases", {
+                      "data": {
+                          "type": "promotedPurchases",
+                          "attributes": {"visibleForAllUsers": True, "enabled": True},
+                          "relationships": {
+                              "app": {"data": {"type": "apps", "id": APP_ID}},
+                              "subscription": {"data": {"type": "subscriptions", "id": sub_id}},
+                          }
+                      }
+                  }, allow_error=True)
+                  print(f"  {pid} promoted purchase:", "OK" if "_error" not in rpr else rpr)
+
+          # ------------------------------------------------------------------
+          # 9. Create 3 Custom Product Pages (CPPs) - DRAFT ONLY
+          # ------------------------------------------------------------------
+          CPPS = [
+              {
+                  "name": "Run tracking",
+                  "deepLink": "factum://go",
+                  "promo": "Start a GPS run or walk, count down to the next real feat and see your route on a map when you finish.",
+                  "keywords": ["jogging", "marathon", "route", "map", "hike"],
+              },
+              {
+                  "name": "Step counting",
+                  "deepLink": "factum://today",
+                  "promo": "Your steps and miles from Apple Health, put next to a real feat. Wheelchair mode counts pushes.",
+                  "keywords": ["counter", "mile", "distance", "wheelchair", "widget"],
+              },
+              {
+                  "name": "Stairs and landmarks",
+                  "deepLink": "factum://collection",
+                  "promo": "Climb 16 flights and you did a Colosseum. See which real height or landmark your stairs add up to.",
+                  "keywords": ["floor", "climb", "flight", "landmark"],
+              },
+          ]
+          cur_cpps = {c["attributes"]["name"]: c["id"] for c in req("GET", f"/v1/apps/{APP_ID}/appCustomProductPages?limit=50", allow_error=True).get("data", [])}
+          for c in CPPS:
+              if c["name"] in cur_cpps:
+                  print(f"CPP exists: {c['name']} -> {cur_cpps[c['name']]}")
+                  continue
+              vid = "$" + "{ver1}"
+              lid = "$" + "{loc1}"
+              rc = req("POST", "/v1/appCustomProductPages", {
+                  "data": {
+                      "type": "appCustomProductPages",
+                      "attributes": {"name": c["name"]},
+                      "relationships": {
+                          "app": {"data": {"type": "apps", "id": APP_ID}},
+                          "appCustomProductPageVersions": {"data": [{"type": "appCustomProductPageVersions", "id": vid}]},
+                      }
+                  },
+                  "included": [
+                      {
+                          "type": "appCustomProductPageVersions",
+                          "id": vid,
+                          "attributes": {"deepLink": c["deepLink"]},
+                          "relationships": {"appCustomProductPageLocalizations": {"data": [{"type": "appCustomProductPageLocalizations", "id": lid}]}},
+                      },
+                      {
+                          "type": "appCustomProductPageLocalizations",
+                          "id": lid,
+                          "attributes": {"locale": "en-US", "promotionalText": c["promo"]},
+                      },
+                  ]
+              }, allow_error=True)
+              if "_error" in rc:
+                  print(f"CPP create err {c['name']}:", rc)
+                  continue
+              cpp_id = rc["data"]["id"]
+              print(f"Created CPP {c['name']}: {cpp_id}")
+              # Try attaching organic search keywords (if supported by ASC REST API)
+              loc_obj = next((x for x in rc.get("included", []) if x["type"] == "appCustomProductPageLocalizations"), None)
+              if loc_obj:
+                  kw_r = req("PATCH", f"/v1/appCustomProductPageLocalizations/{loc_obj['id']}", {
+                      "data": {
+                          "type": "appCustomProductPageLocalizations",
+                          "id": loc_obj["id"],
+                          "relationships": {
+                              "searchKeywords": {"data": [{"type": "appKeywords", "id": k} for k in c["keywords"]]}
+                          }
+                      }
+                  }, allow_error=True)
+                  print(f"  CPP {c['name']} searchKeywords:", "OK" if "_error" not in kw_r else f"API note: {kw_r['_error']} {kw_r['_msg'][:160]}")
+
+          # ------------------------------------------------------------------
+          # 10. Create 1 In-App Event DRAFT (DO NOT SUBMIT!)
+          # ------------------------------------------------------------------
+          cur_events = {e["attributes"]["referenceName"]: e["id"] for e in req("GET", f"/v1/apps/{APP_ID}/appEvents?limit=20", allow_error=True).get("data", [])}
+          if "Find Your First Feat" in cur_events:
+              print("IAE draft exists:", cur_events["Find Your First Feat"])
+          else:
+              re_ev = req("POST", "/v1/appEvents", {
+                  "data": {
+                      "type": "appEvents",
+                      "attributes": {
+                          "referenceName": "Find Your First Feat",
+                          "badge": "SPECIAL_EVENT",
+                          "deepLink": "factum://today",
+                          "purchaseRequirement": "NO_COST_ASSOCIATED",
+                          "priority": "HIGH",
+                          "purpose": "APPROPRIATE_FOR_ALL_USERS",
+                          "primaryLocale": "en-US",
+                          "territorySchedules": [{
+                              "territories": avail_terrs,
+                              "publishStart": "2026-12-30T08:00:00Z",
+                              "eventStart": "2027-01-04T08:00:00Z",
+                              "eventEnd": "2027-01-31T23:59:00Z",
+                          }],
+                      },
+                      "relationships": {"app": {"data": {"type": "apps", "id": APP_ID}}},
+                  }
+              }, allow_error=True)
+              if "_error" not in re_ev:
+                  ev_id = re_ev["data"]["id"]
+                  print(f"Created IAE draft: {ev_id}")
+                  rl = req("POST", "/v1/appEventLocalizations", {
+                      "data": {
+                          "type": "appEventLocalizations",
+                          "attributes": {
+                              "locale": "en-US",
+                              "name": "Find Your First Feat",
+                              "shortDescription": "See what your day adds up to",
+                              "longDescription": "Connect Apple Health and see which real feat your steps and stairs match.",
+                          },
+                          "relationships": {"appEvent": {"data": {"type": "appEvents", "id": ev_id}}},
+                      }
+                  }, allow_error=True)
+                  print("  IAE en-US loc:", "OK" if "_error" not in rl else rl)
+              else:
+                  print("IAE create err:", re_ev)
+
+          print("DONE CORE SETUP (VERSION 1.0 NOT SUBMITTED)")
+          PY
