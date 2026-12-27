@@ -105,7 +105,8 @@ class ScreenshotTests: FactumUITestCase {
         var countdowns = 0
         var inHit = false
         var inCountdown = false
-        let deadline = Date().addingTimeInterval(200)
+        // Screenshots at the largest text are slow enough to eat minutes of this.
+        let deadline = Date().addingTimeInterval(320)
         while hits < 5, Date() < deadline {
             let countdown = element("go.countdown").exists
             if countdown, !inCountdown {
