@@ -123,9 +123,8 @@ public struct ReviewPolicy: Sendable {
 
 /// Factum's page on the App Store.
 public enum AppStoreListing {
-    /// The numeric Apple ID from App Store Connect. Empty until the app has one, which hides the
-    /// "Rate Factum" row.
-    public static let appStoreID = ""
+    /// The numeric Apple ID from App Store Connect.
+    public static let appStoreID = "6852703518"
 
     /// Opens the App Store on the "write a review" sheet. Nil without a valid ID.
     public static func writeReviewURL(appStoreID: String = appStoreID) -> URL? {
