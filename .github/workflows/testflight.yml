@@ -49,10 +49,12 @@ jobs:
 
       - name: Install XcodeGen binary and generate project
         run: |
-          curl -fsSL https://github.com/yonaskolb/XcodeGen/releases/download/2.44.1/xcodegen.zip -o "$RUNNER_TEMP/xcodegen.zip"
+          curl -fsSL https://github.com/yonaskolb/XcodeGen/releases/download/2.49.1/xcodegen.zip -o "$RUNNER_TEMP/xcodegen.zip"
           unzip -q "$RUNNER_TEMP/xcodegen.zip" -d "$RUNNER_TEMP"
+          "$RUNNER_TEMP/xcodegen/bin/xcodegen" --version
           python3 scripts/build_strings.py
           "$RUNNER_TEMP/xcodegen/bin/xcodegen" generate
+          grep -n "AppIcon" Factum.xcodeproj/project.pbxproj || true
 
       - name: Metal toolchain
         run: |
@@ -76,7 +78,6 @@ jobs:
 
       - name: Archive (unsigned)
         run: |
-          set -o pipefail
           BUILD_NUMBER="$(date -u +%y%m%d%H%M)"
           echo "BUILD_NUMBER=$BUILD_NUMBER" >> "$GITHUB_ENV"
           echo "== Archiving Factum build $BUILD_NUMBER"
@@ -91,7 +92,7 @@ jobs:
             CODE_SIGN_STYLE=Automatic \
             CURRENT_PROJECT_VERSION="$BUILD_NUMBER" \
             CODE_SIGNING_ALLOWED=NO \
-            > build/logs/archive.log 2>&1
+            > build/logs/archive.log 2>&1 || true
           grep -E "error:|\*\* ARCHIVE" build/logs/archive.log | sort -u | head -200 || true
           if ! grep -q "ARCHIVE SUCCEEDED" build/logs/archive.log; then
             tail -80 build/logs/archive.log
