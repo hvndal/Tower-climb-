@@ -7,13 +7,13 @@ Do not publish until the app itself ships this language (today the app's screens
 Shown in: Israel
 
 ## Name
-Factum: מד צעדים וריצה
+מד צעדים וריצה: Factum
 
 ## Subtitle
 הליכה, מדרגות ומסלולי GPS
 
 ## Keywords
-פדומטר,מרחק,קומות,מרתון,קילומטר,כושר,טיול,ג'וגינג
+פדומטר,מרחק,קומות,מרתון,קילומטר,כושר,טיול,ג'וגינג,trail
 
 ## Promotional text
 היום עשיתם משהו גדול. גלו לאיזה הישג אמיתי מתאימים הצעדים, הריצה או המדרגות שלכם.

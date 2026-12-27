@@ -7,13 +7,13 @@ Do not publish until the app itself ships this language (today the app's screens
 Shown in: India
 
 ## Name
-Factum: स्टेप काउंटर
+स्टेप काउंटर: Factum
 
 ## Subtitle
 चालणे, धावणे आणि GPS
 
 ## Keywords
-पेडोमीटर,अंतर,पायऱ्या,मॅरेथॉन
+पेडोमीटर,अंतर,पायऱ्या,मॅरेथॉन,trail,pace,cardio
 
 ## Promotional text
 आज तुम्ही काहीतरी मोठं केलं. तुमची पावलं, धाव किंवा जिने कोणत्या खऱ्या पराक्रमाइतके आहेत ते पाहा.

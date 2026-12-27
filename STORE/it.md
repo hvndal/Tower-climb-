@@ -7,7 +7,7 @@ Do not publish until the app itself ships this language (today the app's screens
 Shown in: Italy, Switzerland
 
 ## Name
-Factum: Contapassi e Corsa
+Contapassi e Corsa: Factum
 
 ## Subtitle
 Pedometro, camminata, GPS

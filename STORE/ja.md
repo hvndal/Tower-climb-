@@ -7,13 +7,13 @@ Do not publish until the app itself ships this language (today the app's screens
 Shown in: Japan
 
 ## Name
-Factum: 歩数計・ランニング
+歩数計・ランニング: Factum
 
 ## Subtitle
 万歩計とGPSで今日の偉業がわかる
 
 ## Keywords
-ウォーキング,ジョギング,マラソン,距離測定,世界遺産,階段昇降
+ウォーキング,ジョギング,マラソン,距離測定,世界遺産,階段昇降,trail,pace
 
 ## Promotional text
 今日のあなたは、実はすごいことをしています。歩数、走った距離、上った階数が、どんな実在の偉業に並ぶかを見てみましょう。

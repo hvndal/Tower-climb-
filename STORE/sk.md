@@ -7,7 +7,7 @@ Do not publish until the app itself ships this language (today the app's screens
 Shown in: Slovakia
 
 ## Name
-Factum: Krokomer a beh
+Krokomer a beh: Factum
 
 ## Subtitle
 Chôdza, schody, GPS trasy

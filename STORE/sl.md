@@ -7,13 +7,13 @@ Do not publish until the app itself ships this language (today the app's screens
 Shown in: Slovenia
 
 ## Name
-Factum: Števec korakov in tek
+Števec korakov in tek: Factum
 
 ## Subtitle
 Hoja, stopnice, GPS poti
 
 ## Keywords
-pedometer,sprehod,razdalja,nadstropja,maraton,kilometri,pohod,zemljevid,znamenitosti
+pedometer,sprehod,razdalja,nadstropja,maraton,kilometri,pohod,zemljevid,znamenitosti,trail,pace
 
 ## Promotional text
 Danes ste naredili nekaj velikega. Poglejte, kateremu resničnemu podvigu ustrezajo vaši koraki, tek ali stopnice.

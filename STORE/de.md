@@ -7,7 +7,7 @@ Do not publish until the app itself ships this language (today the app's screens
 Shown in: Germany, Austria, Switzerland
 
 ## Name
-Factum: Schrittzähler & Lauf
+Schrittzähler & Lauf: Factum
 
 ## Subtitle
 Joggen, Gehen, Treppen & GPS

@@ -7,13 +7,13 @@ Do not publish until the app itself ships this language (today the app's screens
 Shown in: India
 
 ## Name
-Factum: ஸ்டெப் கவுண்டர்
+ஸ்டெப் கவுண்டர்: Factum
 
 ## Subtitle
 நடை, ஓட்டம் & GPS
 
 ## Keywords
-பெடோமீட்டர்,தூரம்,மாரத்தான்
+பெடோமீட்டர்,தூரம்,மாரத்தான்,trail,pace,cardio
 
 ## Promotional text
 இன்று நீங்கள் பெரிய ஒன்றைச் செய்துள்ளீர்கள். உங்கள் அடிகள், ஓட்டம் அல்லது படிகள் எந்த உண்மையான சாதனைக்குச் சமம் என்று பாருங்கள்.

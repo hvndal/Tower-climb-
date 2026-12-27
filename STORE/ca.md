@@ -7,13 +7,13 @@ Do not publish until the app itself ships this language (today the app's screens
 Shown in: Spain
 
 ## Name
-Factum: Comptapassos i córrer
+Comptapassos i córrer: Factum
 
 ## Subtitle
 Caminar, escales, rutes GPS
 
 ## Keywords
-podòmetre,cursa,distància,pisos,marató,quilòmetres,passeig,senderisme,mapa,monument
+podòmetre,cursa,distància,pisos,marató,quilòmetres,passeig,senderisme,mapa,monument,trail,pace
 
 ## Promotional text
 Avui has fet una cosa gran. Descobreix a quina fita real equivalen els teus passos, la teva cursa o els pisos que has pujat.

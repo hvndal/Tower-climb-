@@ -7,13 +7,13 @@ Do not publish until the app itself ships this language (today the app's screens
 Shown in: India
 
 ## Name
-Factum: સ્ટેપ કાઉન્ટર
+સ્ટેપ કાઉન્ટર: Factum
 
 ## Subtitle
 ચાલવું, દોડ અને GPS
 
 ## Keywords
-પેડોમીટર,અંતર,સીડી,મેરેથોન
+પેડોમીટર,અંતર,સીડી,મેરેથોન,trail,pace,cardio,summit
 
 ## Promotional text
 આજે તમે કંઈક મોટું કર્યું. જુઓ કે તમારાં પગલાં, દોડ કે દાદર કયા સાચા પરાક્રમ જેટલાં છે.

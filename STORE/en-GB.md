@@ -1,16 +1,15 @@
 # en-GB — English (U.K.)
 
-
 Shown in: UK, India, South Africa; also the default in Norway, Denmark, Finland, Belgium
 
 ## Name
-Factum: Step Counter & Run
+Step Counter & Run: Factum
 
 ## Subtitle
 Walking Pedometer & GPS Route
 
 ## Keywords
-tracker,jogging,distance,mile,stair,landmark,marathon,hike,stroll,floor,climb,ramble,sair,daur
+tracker,jogging,distance,mile,stair,landmark,marathon,hike,stroll,floor,climb,ramble,sair,daur,trail
 
 ## Promotional text
 You did something great today. See which real feat your walk, run or stairs match, right down to the last flight.

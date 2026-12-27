@@ -7,7 +7,7 @@ Do not publish until the app itself ships this language (today the app's screens
 Shown in: Denmark
 
 ## Name
-Factum: Skridttæller og løb
+Skridttæller og løb: Factum
 
 ## Subtitle
 Gåtur, trapper, GPS

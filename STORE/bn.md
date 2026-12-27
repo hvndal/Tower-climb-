@@ -7,13 +7,13 @@ Do not publish until the app itself ships this language (today the app's screens
 Shown in: India
 
 ## Name
-Factum: স্টেপ কাউন্টার
+স্টেপ কাউন্টার: Factum
 
 ## Subtitle
 হাঁটা, দৌড় আর GPS
 
 ## Keywords
-পেডোমিটার,দূরত্ব,সিঁড়ি,ম্যারাথন
+পেডোমিটার,দূরত্ব,সিঁড়ি,ম্যারাথন,trail
 
 ## Promotional text
 আজ আপনি দারুণ কিছু করেছেন। দেখুন আপনার পদক্ষেপ, দৌড় বা সিঁড়ি ভাঙা কোন বাস্তব কীর্তির সমান।

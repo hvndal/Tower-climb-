@@ -7,13 +7,13 @@ Do not publish until the app itself ships this language (today the app's screens
 Shown in: Netherlands, Belgium
 
 ## Name
-Factum: Stappenteller & Run
+Stappenteller & Run: Factum
 
 ## Subtitle
 Hardlopen, wandelen en GPS
 
 ## Keywords
-stappen,rennen,joggen,afstand,trappen,verdiepingen,marathon,kilometer,route,pedometer,kaart
+stappen,rennen,joggen,afstand,trappen,verdiepingen,marathon,kilometer,route,pedometer,kaart,trail
 
 ## Promotional text
 Je hebt vandaag iets groots gedaan. Zie met welke echte prestatie je stappen, je rondje of je trappen overeenkomen.

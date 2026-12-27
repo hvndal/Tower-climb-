@@ -7,13 +7,13 @@ Do not publish until the app itself ships this language (today the app's screens
 Shown in: India, Pakistan
 
 ## Name
-Factum: قدم شمار اور دوڑ
+قدم شمار اور دوڑ: Factum
 
 ## Subtitle
 سیر، سیڑھیاں، GPS
 
 ## Keywords
-پیڈومیٹر,فاصلہ,میراتھن,راستہ,منزلیں,کلومیٹر
+پیڈومیٹر,فاصلہ,میراتھن,راستہ,منزلیں,کلومیٹر,trail,pace,cardio
 
 ## Promotional text
 آج آپ نے کچھ شاندار کیا۔ دیکھیں کہ آپ کے قدم، دوڑ یا سیڑھیاں کس حقیقی کارنامے کے برابر ہیں۔

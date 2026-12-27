@@ -7,13 +7,13 @@ Do not publish until the app itself ships this language (today the app's screens
 Shown in: Cyprus, Türkiye
 
 ## Name
-Factum: Adım Sayar ve Koşu
+Adım Sayar ve Koşu: Factum
 
 ## Subtitle
 Yürüyüş, merdiven, GPS rota
 
 ## Keywords
-pedometre,mesafe,maraton,kilometre,koşmak,egzersiz,parkur,harita,tırmanış,doğa
+pedometre,mesafe,maraton,kilometre,koşmak,egzersiz,parkur,harita,tırmanış,doğa,trail,pace,tower
 
 ## Promotional text
 Bugün büyük bir şey başardın. Adımlarının, koşunun veya çıktığın katların hangi gerçek başarıya denk geldiğini gör.

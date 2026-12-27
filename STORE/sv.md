@@ -7,13 +7,13 @@ Do not publish until the app itself ships this language (today the app's screens
 Shown in: Sweden
 
 ## Name
-Factum: Stegräknare & Löpning
+Stegräknare & Löpning: Factum
 
 ## Subtitle
 Promenad, trappor och GPS
 
 ## Keywords
-steg,springa,jogga,distans,våningar,maraton,kilometer,rutt,vandring,pedometer,motion,karta
+steg,springa,jogga,distans,våningar,maraton,kilometer,rutt,vandring,pedometer,motion,karta,trail
 
 ## Promotional text
 Du har gjort något stort i dag. Se vilken verklig bedrift dina steg, din löprunda eller dina trappor motsvarar.

@@ -7,7 +7,7 @@ Do not publish until the app itself ships this language (today the app's screens
 Shown in: Spain
 
 ## Name
-Factum: Podómetro y Correr
+Podómetro y Correr: Factum
 
 ## Subtitle
 Contador de pasos, GPS, rutas

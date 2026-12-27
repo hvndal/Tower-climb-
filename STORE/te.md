@@ -7,13 +7,13 @@ Do not publish until the app itself ships this language (today the app's screens
 Shown in: India
 
 ## Name
-Factum: స్టెప్ కౌంటర్
+స్టెప్ కౌంటర్: Factum
 
 ## Subtitle
 నడక, పరుగు & GPS
 
 ## Keywords
-పెడోమీటర్,దూరం,మెట్లు,మారథాన్
+పెడోమీటర్,దూరం,మెట్లు,మారథాన్,trail,pace,cardio
 
 ## Promotional text
 ఈ రోజు మీరు గొప్ప పని చేశారు. మీ అడుగులు, పరుగు లేదా మెట్లు ఏ నిజమైన ఘనతకు సమానమో చూడండి.

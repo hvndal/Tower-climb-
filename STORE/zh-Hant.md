@@ -9,13 +9,13 @@ Shown in: Taiwan, Hong Kong
 Also indexed by the US storefront. Name and subtitle are native. No English words added for the US: this listing serves a large native market.
 
 ## Name
-Factum: 計步器與跑步
+計步器與跑步: Factum
 
 ## Subtitle
 走路、爬樓梯、GPS 路線紀錄
 
 ## Keywords
-步數統計,健走運動,慢跑日誌,馬拉松,里程累積,世界遺產
+步數統計,健走運動,慢跑日誌,馬拉松,里程累積,世界遺產,tower,outdoor,indoor
 
 ## Promotional text
 今天的你完成了一件了不起的事。看看你的步數、跑步距離或爬過的樓層，相當於哪一項真實壯舉。

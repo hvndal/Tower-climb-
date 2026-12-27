@@ -7,7 +7,7 @@ Do not publish until the app itself ships this language (today the app's screens
 Shown in: Hungary
 
 ## Name
-Factum: Lépésszámláló és futás
+Lépésszámláló és futás: Factum
 
 ## Subtitle
 Séta, lépcsők, GPS útvonal

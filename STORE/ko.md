@@ -9,13 +9,13 @@ Shown in: South Korea
 Also indexed by the US storefront. Name and subtitle are native. No English words added for the US: this listing serves a large native market.
 
 ## Name
-Factum: 만보기 & 러닝
+만보기 & 러닝: Factum
 
 ## Subtitle
 걸음수, 계단, GPS 달리기 기록
 
 ## Keywords
-걷기운동,조깅코스,거리측정,마라톤,워킹일지,랜드마크
+걷기운동,조깅코스,거리측정,마라톤,워킹일지,랜드마크,trail,pace,cardio,summit
 
 ## Promotional text
 오늘 당신은 대단한 일을 했어요. 걸음수, 달린 거리, 오른 층수가 어떤 실제 위업과 맞먹는지 확인해 보세요.

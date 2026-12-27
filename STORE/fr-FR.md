@@ -9,7 +9,7 @@ Shown in: France, Belgium, Switzerland
 Also indexed by the US storefront. Name and subtitle are native. No English words added for the US: this listing serves a large native market.
 
 ## Name
-Factum: Podomètre & Course
+Podomètre & Course: Factum
 
 ## Subtitle
 Compteur de pas, marche et GPS

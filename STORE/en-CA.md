@@ -1,16 +1,15 @@
 # en-CA — English (Canada)
 
-
 Shown in: Canada
 
 ## Name
-Factum: Pedometer & Run GPS
+Pedometer & Run GPS: Factum
 
 ## Subtitle
 Walk & Stair Step Counter
 
 ## Keywords
-tracker,kilometre,distance,jogging,hike,marathon,trail,landmark,route,floor,climb,sair,daur
+tracker,kilometre,distance,jogging,hike,marathon,trail,landmark,route,floor,climb,sair,daur,pace
 
 ## Promotional text
 You did something great today. See which real feat your kilometres, run or stairs add up to.

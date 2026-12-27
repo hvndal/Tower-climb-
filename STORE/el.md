@@ -7,7 +7,7 @@ Do not publish until the app itself ships this language (today the app's screens
 Shown in: Cyprus, Greece
 
 ## Name
-Factum: Βηματομετρητής
+Βηματομετρητής: Factum
 
 ## Subtitle
 Περπάτημα, τρέξιμο και GPS

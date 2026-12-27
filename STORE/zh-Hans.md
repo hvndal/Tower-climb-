@@ -9,13 +9,13 @@ Shown in: China mainland, Singapore, United States
 Also indexed by the US storefront. Name and subtitle are native. Spare keyword space carries extra English words not already in en-US.
 
 ## Name
-Factum: 计步器与跑步
+计步器与跑步: Factum
 
 ## Subtitle
 走路、爬楼梯、GPS运动轨迹
 
 ## Keywords
-里程记录,马拉松,世界遗产,trail,trek,jog,odometer,monument,pace
+里程记录,马拉松,世界遗产,trail,trek,jog,odometer,monument,pace,altitude,ascent,cadence
 
 ## Promotional text
 今天的你做到了一件了不起的事。看看你的步数、跑步距离或爬过的楼层，相当于哪一项真实壮举。

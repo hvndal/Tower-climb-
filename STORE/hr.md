@@ -7,13 +7,13 @@ Do not publish until the app itself ships this language (today the app's screens
 Shown in: Bosnia and Herzegovina, Croatia, Montenegro, Serbia
 
 ## Name
-Factum: Brojač koraka i GPS
+Brojač koraka i GPS: Factum
 
 ## Subtitle
 Hodanje, trčanje, stepenice
 
 ## Keywords
-pedometar,šetnja,udaljenost,katovi,maraton,kilometri,staza,rekreacija,karta,ruta
+pedometar,šetnja,udaljenost,katovi,maraton,kilometri,staza,rekreacija,karta,ruta,trail,pace,cardio
 
 ## Promotional text
 Danas ste napravili nešto veliko. Pogledajte kojem stvarnom pothvatu odgovaraju vaši koraci, trčanje ili stepenice.

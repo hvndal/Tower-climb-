@@ -9,7 +9,7 @@ Shown in: Mexico, Latin America; also shown in the US
 Also indexed by the US storefront. Name and subtitle are native. No English words added for the US: this listing serves a large native market.
 
 ## Name
-Factum: Contador de Pasos
+Contador de Pasos: Factum
 
 ## Subtitle
 Podómetro, correr y caminar

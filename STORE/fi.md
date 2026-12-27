@@ -7,7 +7,7 @@ Do not publish until the app itself ships this language (today the app's screens
 Shown in: Finland
 
 ## Name
-Factum: Askelmittari ja juoksu
+Askelmittari ja juoksu: Factum
 
 ## Subtitle
 Kävely, portaat, GPS-lenkit

@@ -7,13 +7,13 @@ Do not publish until the app itself ships this language (today the app's screens
 Shown in: Indonesia
 
 ## Name
-Factum: Penghitung Langkah
+Penghitung Langkah: Factum
 
 ## Subtitle
 Lari, jalan kaki & rute GPS
 
 ## Keywords
-pedometer,joging,jarak,tangga,lantai,maraton,kilometer,peta,pendakian,harian
+pedometer,joging,jarak,tangga,lantai,maraton,kilometer,peta,pendakian,harian,trail,pace,cardio,tower
 
 ## Promotional text
 Hari ini kamu melakukan hal hebat. Lihat pencapaian nyata mana yang setara dengan langkah, lari, atau tanggamu.

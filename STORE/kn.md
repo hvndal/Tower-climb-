@@ -7,13 +7,13 @@ Do not publish until the app itself ships this language (today the app's screens
 Shown in: India
 
 ## Name
-Factum: ಸ್ಟೆಪ್ ಕೌಂಟರ್
+ಸ್ಟೆಪ್ ಕೌಂಟರ್: Factum
 
 ## Subtitle
 ನಡಿಗೆ, ಓಟ ಮತ್ತು GPS
 
 ## Keywords
-ಪೆಡೋಮೀಟರ್,ಮೆಟ್ಟಿಲು,ಮ್ಯಾರಥಾನ್
+ಪೆಡೋಮೀಟರ್,ಮೆಟ್ಟಿಲು,ಮ್ಯಾರಥಾನ್,trail,pace,cardio
 
 ## Promotional text
 ಇಂದು ನೀವು ದೊಡ್ಡದೊಂದು ಸಾಧನೆ ಮಾಡಿದ್ದೀರಿ. ನಿಮ್ಮ ಹೆಜ್ಜೆ, ಓಟ ಅಥವಾ ಮೆಟ್ಟಿಲುಗಳು ಯಾವ ನಿಜವಾದ ಸಾಧನೆಗೆ ಸಮ ಎಂದು ನೋಡಿ.

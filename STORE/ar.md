@@ -9,13 +9,13 @@ Shown in: Algeria, Bahrain, Egypt, Iraq and 13 more
 Also indexed by the US storefront. Name and subtitle are native. Spare keyword space carries extra English words not already in en-US.
 
 ## Name
-Factum: عداد الخطوات والجري
+عداد الخطوات والجري: Factum
 
 ## Subtitle
 المشي والدرج وتتبع GPS
 
 ## Keywords
-ركض,هرولة,مسافة,ماراثون,معالم,طوابق,trail,trek,jog,pace
+ركض,هرولة,مسافة,ماراثون,معالم,طوابق,trail,trek,jog,pace,treadmill
 
 ## Promotional text
 أنجزت اليوم شيئًا رائعًا. اكتشف أي إنجاز حقيقي تعادله خطواتك أو جريك أو الطوابق التي صعدتها.

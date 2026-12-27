@@ -7,13 +7,13 @@ Do not publish until the app itself ships this language (today the app's screens
 Shown in: Poland
 
 ## Name
-Factum: Krokomierz i bieganie
+Krokomierz i bieganie: Factum
 
 ## Subtitle
 Spacery, schody, trasy GPS
 
 ## Keywords
-pedometr,kroki,marsz,dystans,piętra,maraton,kilometry,wędrówka,jogging,mapa,zabytki
+pedometr,kroki,marsz,dystans,piętra,maraton,kilometry,wędrówka,jogging,mapa,zabytki,trail,pace
 
 ## Promotional text
 Masz dziś na koncie coś wielkiego. Zobacz, jakiemu prawdziwemu wyczynowi odpowiadają Twoje kroki, bieg lub piętra.

@@ -7,13 +7,13 @@ Do not publish until the app itself ships this language (today the app's screens
 Shown in: Malaysia
 
 ## Name
-Factum: Pengira Langkah
+Pengira Langkah: Factum
 
 ## Subtitle
 Larian, berjalan & laluan GPS
 
 ## Keywords
-pedometer,berlari,joging,jarak,tangga,tingkat,maraton,senaman,peta,harian
+pedometer,berlari,joging,jarak,tangga,tingkat,maraton,senaman,peta,harian,trail,pace,cardio,summit
 
 ## Promotional text
 Hari ini anda buat sesuatu yang hebat. Lihat pencapaian sebenar yang setara dengan langkah, larian atau tangga anda.

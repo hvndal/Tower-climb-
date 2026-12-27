@@ -7,13 +7,13 @@ Do not publish until the app itself ships this language (today the app's screens
 Shown in: Russia, Ukraine
 
 ## Name
-Factum: Крокомір та біг
+Крокомір та біг: Factum
 
 ## Subtitle
 Ходьба, сходи, GPS-маршрути
 
 ## Keywords
-педометр,кроки,пробіжка,дистанція,поверхи,мапа
+педометр,кроки,пробіжка,дистанція,поверхи,мапа,trail,pace
 
 ## Promotional text
 Сьогодні ви зробили щось велике. Дізнайтеся, якому справжньому досягненню дорівнюють ваші кроки, пробіжка чи поверхи.

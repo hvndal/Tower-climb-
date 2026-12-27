@@ -7,7 +7,7 @@ Do not publish until the app itself ships this language (today the app's screens
 Shown in: Canada
 
 ## Name
-Factum: Podomètre et course
+Podomètre et course: Factum
 
 ## Subtitle
 Compteur de pas, marche, GPS

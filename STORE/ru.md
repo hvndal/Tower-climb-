@@ -9,13 +9,13 @@ Shown in: Russia, Ukraine, United States
 Also indexed by the US storefront. Name and subtitle are native. Spare keyword space carries extra English words not already in en-US.
 
 ## Name
-Factum: Шагомер и бег
+Шагомер и бег: Factum
 
 ## Subtitle
 Ходьба, лестницы, GPS-треки
 
 ## Keywords
-педометр,шаги,пробежка,дистанция,марафон,trail,jog
+педометр,шаги,пробежка,дистанция,марафон,trail,jog,stride,tempo
 
 ## Promotional text
 Сегодня вы сделали кое-что великое. Узнайте, какому настоящему достижению равны ваши шаги, пробежка или этажи.

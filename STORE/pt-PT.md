@@ -7,7 +7,7 @@ Do not publish until the app itself ships this language (today the app's screens
 Shown in: Portugal
 
 ## Name
-Factum: Podómetro e Corrida
+Podómetro e Corrida: Factum
 
 ## Subtitle
 Contador de passos, caminhada

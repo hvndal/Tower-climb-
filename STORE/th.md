@@ -7,13 +7,13 @@ Do not publish until the app itself ships this language (today the app's screens
 Shown in: Thailand
 
 ## Name
-Factum: นับก้าวและวิ่ง
+นับก้าวและวิ่ง: Factum
 
 ## Subtitle
 เดิน ขึ้นบันได และ GPS
 
 ## Keywords
-ระยะทาง,มาราธอน,จ็อกกิ้ง,เส้นทาง
+ระยะทาง,มาราธอน,จ็อกกิ้ง,เส้นทาง,trail
 
 ## Promotional text
 วันนี้คุณทำเรื่องยิ่งใหญ่ไว้ มาดูกันว่าก้าว การวิ่ง หรือชั้นบันไดของคุณเทียบได้กับความสำเร็จจริงอะไร

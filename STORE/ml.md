@@ -7,13 +7,13 @@ Do not publish until the app itself ships this language (today the app's screens
 Shown in: India
 
 ## Name
-Factum: സ്റ്റെപ്പ് കൗണ്ടർ
+സ്റ്റെപ്പ് കൗണ്ടർ: Factum
 
 ## Subtitle
 നടത്തം, ഓട്ടം, GPS
 
 ## Keywords
-പെഡോമീറ്റർ,ദൂരം,മാരത്തൺ
+പെഡോമീറ്റർ,ദൂരം,മാരത്തൺ,trail,pace,cardio,summit,tower
 
 ## Promotional text
 ഇന്ന് നിങ്ങൾ വലിയൊരു കാര്യം ചെയ്തു. നിങ്ങളുടെ ചുവടുകളോ ഓട്ടമോ പടികളോ ഏത് യഥാർത്ഥ നേട്ടത്തിന് തുല്യമെന്ന് കാണൂ.

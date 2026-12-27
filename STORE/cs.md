@@ -7,13 +7,13 @@ Do not publish until the app itself ships this language (today the app's screens
 Shown in: Czechia
 
 ## Name
-Factum: Krokoměr a běh
+Krokoměr a běh: Factum
 
 ## Subtitle
 Chůze, schody, GPS trasy
 
 ## Keywords
-pedometr,kroky,vzdálenost,patra,maraton,kilometry,procházka,turistika,mapa,památky
+pedometr,kroky,vzdálenost,patra,maraton,kilometry,procházka,turistika,mapa,památky,trail,pace
 
 ## Promotional text
 Dnes jste dokázali něco velkého. Zjistěte, jakému skutečnému výkonu odpovídají vaše kroky, běh nebo vyšlapaná patra.

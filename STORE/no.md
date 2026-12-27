@@ -7,13 +7,13 @@ Do not publish until the app itself ships this language (today the app's screens
 Shown in: Norway
 
 ## Name
-Factum: Skritteller og løping
+Skritteller og løping: Factum
 
 ## Subtitle
 Gåtur, trapper, GPS
 
 ## Keywords
-skritt,jogge,distanse,etasjer,maraton,kilometer,rute,fottur,pedometer,trening,kart,monument
+skritt,jogge,distanse,etasjer,maraton,kilometer,rute,fottur,pedometer,trening,kart,monument,trail
 
 ## Promotional text
 Du har gjort noe stort i dag. Se hvilken virkelig bragd skrittene, løpeturen eller trappene dine tilsvarer.

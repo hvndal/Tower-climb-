@@ -7,13 +7,13 @@ Do not publish until the app itself ships this language (today the app's screens
 Shown in: India
 
 ## Name
-Factum: ଷ୍ଟେପ୍ କାଉଣ୍ଟର
+ଷ୍ଟେପ୍ କାଉଣ୍ଟର: Factum
 
 ## Subtitle
 ଚାଲିବା, ଦୌଡ଼ ଏବଂ GPS
 
 ## Keywords
-ପେଡୋମିଟର,ଦୂରତା,ପାହାଚ,ମାରାଥନ
+ପେଡୋମିଟର,ଦୂରତା,ପାହାଚ,ମାରାଥନ,trail,pace,cardio,summit
 
 ## Promotional text
 ଆଜି ଆପଣ କିଛି ବଡ଼ କାମ କରିଛନ୍ତି। ଆପଣଙ୍କ ପାଦ, ଦୌଡ଼ କିମ୍ବା ପାହାଚ କେଉଁ ପ୍ରକୃତ କୀର୍ତ୍ତି ସହ ସମାନ ଦେଖନ୍ତୁ।

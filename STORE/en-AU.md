@@ -1,16 +1,15 @@
 # en-AU — English (Australia)
 
-
 Shown in: Australia
 
 ## Name
-Factum: Step Counter & Run
+Step Counter & Run: Factum
 
 ## Subtitle
 Pedometer, GPS Walk & Stair
 
 ## Keywords
-tracker,kilometre,bushwalk,distance,jogging,hike,marathon,landmark,route,floor,climb
+tracker,kilometre,bushwalk,distance,jogging,hike,marathon,landmark,route,floor,climb,pace,trail
 
 ## Promotional text
 You did something great today. See which real feat your walk, run or stair climb adds up to.

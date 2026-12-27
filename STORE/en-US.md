@@ -1,10 +1,9 @@
 # en-US — English (U.S.)
 
-
 Shown in: US
 
 ## Name
-Factum: Run & Step Tracker
+Run & Step Tracker: Factum
 
 ## Subtitle
 GPS Walk & Stair Pedometer

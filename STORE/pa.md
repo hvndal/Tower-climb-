@@ -13,7 +13,7 @@ Factum: ਕਦਮ ਗਿਣੋ Step Counter
 ਸੈਰ, ਦੌੜ, ਪੌੜੀਆਂ ਅਤੇ GPS
 
 ## Keywords
-pedometer,kadam,sair,daur,turna,walk,ਕਸਰਤ
+pedometer,kadam,sair,daur,turna,walk,ਕਸਰਤ,trail,pace,cardio,summit,tower,outdoor,indoor
 
 ## Promotional text
 ਅੱਜ ਤੁਸੀਂ ਕੁਝ ਵੱਡਾ ਕੀਤਾ। ਦੇਖੋ ਤੁਹਾਡੇ ਕਦਮ, ਦੌੜ ਜਾਂ ਪੌੜੀਆਂ ਕਿਹੜੇ ਅਸਲੀ ਕਾਰਨਾਮੇ ਦੇ ਬਰਾਬਰ ਹਨ।

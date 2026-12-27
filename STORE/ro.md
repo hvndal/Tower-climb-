@@ -7,7 +7,7 @@ Do not publish until the app itself ships this language (today the app's screens
 Shown in: Romania
 
 ## Name
-Factum: Pedometru și alergare
+Pedometru și alergare: Factum
 
 ## Subtitle
 Numără pașii, mers, GPS

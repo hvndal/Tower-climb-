@@ -9,7 +9,7 @@ Shown in: Brazil
 Also indexed by the US storefront. Name and subtitle are native. No English words added for the US: this listing serves a large native market.
 
 ## Name
-Factum: Contador de Passos
+Contador de Passos: Factum
 
 ## Subtitle
 Pedômetro, corrida e caminhada

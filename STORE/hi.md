@@ -13,7 +13,7 @@ Factum: कदम गिनें Step Counter
 पैदल चलना, दौड़ और GPS
 
 ## Keywords
-pedometer,kadam,paidal,sair,daud,walk,सीढ़ी
+pedometer,kadam,paidal,sair,daud,walk,सीढ़ी,trail,pace,cardio,summit,tower,outdoor,indoor
 
 ## Promotional text
 आज आपने कुछ बड़ा किया। देखें कि आपके कदम, दौड़ या सीढ़ियाँ किस असली कारनामे के बराबर हैं।

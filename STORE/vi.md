@@ -9,13 +9,13 @@ Shown in: United States, Vietnam
 Also indexed by the US storefront. Name and subtitle are native. Spare keyword space carries extra English words not already in en-US.
 
 ## Name
-Factum: Đếm bước chân & chạy
+Đếm bước chân & chạy: Factum
 
 ## Subtitle
 Đi bộ, leo cầu thang và GPS
 
 ## Keywords
-pedometer,quãng đường,tầng lầu,trail,trek,odometer,monument,pace,recap,daily
+pedometer,quãng đường,tầng lầu,trail,trek,odometer,monument,pace,recap,daily,goal,metric
 
 ## Promotional text
 Hôm nay bạn đã làm được điều lớn lao. Xem bước chân, buổi chạy hay số tầng của bạn tương đương kỳ tích có thật nào.
