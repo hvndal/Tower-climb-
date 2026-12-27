@@ -50,7 +50,7 @@ struct WidgetGuideView: View {
         let lap = ExampleData.colosseumLap
         let result = FactumCore.ComparisonResult(
             comparison: lap, verdict: Verdict(kind: .almost, count: 10), covered: LengthRange(personMetres: 5200))
-        return ComparisonText.sentence(for: result, comparison: lap)
+        return ComparisonText.sentence(for: result, comparison: lap) ?? ""
     }
 
     /// A small widget with the example sentence, at about the size it has on the Home Screen.
