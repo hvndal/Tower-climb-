@@ -99,6 +99,25 @@ jobs:
             exit 1
           fi
 
+      - name: Embed entitlements (ad-hoc) before cloud-signed export
+        run: |
+          APP="$RUNNER_TEMP/Factum.xcarchive/Products/Applications/Factum.app"
+          WATCH_APP="$APP/Watch/FactumWatch.app"
+          WATCH_WIDGET="$WATCH_APP/PlugIns/FactumWatchWidgets.appex"
+          IOS_WIDGET="$APP/PlugIns/FactumWidgets.appex"
+
+          echo "== Embedding entitlements inside-out"
+          ls -la "$APP/PlugIns" "$WATCH_APP/PlugIns"
+          codesign --force --sign - --entitlements Config/Generated/FactumWatchWidgets.entitlements "$WATCH_WIDGET"
+          codesign --force --sign - --entitlements Config/Generated/FactumWatch.entitlements "$WATCH_APP"
+          codesign --force --sign - --entitlements Config/Generated/FactumWidgets.entitlements "$IOS_WIDGET"
+          codesign --force --sign - --entitlements Config/Generated/Factum.entitlements "$APP"
+
+          for target in "$WATCH_WIDGET" "$WATCH_APP" "$IOS_WIDGET" "$APP"; do
+            echo "--- entitlements: $(basename "$target") ---"
+            codesign -d --entitlements - "$target" 2>&1 || true
+          done
+
       - name: Export and upload to TestFlight
         run: |
           cat > "$RUNNER_TEMP/ExportOptions.plist" <<PLIST
