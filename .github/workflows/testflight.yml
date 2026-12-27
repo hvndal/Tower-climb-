@@ -10,6 +10,11 @@ name: TestFlight
 
 on:
   workflow_dispatch:
+  push:
+    branches:
+      - claude/friendly-cray-5ktlhp
+    paths:
+      - .github/workflows/testflight.yml
 
 concurrency:
   group: testflight
