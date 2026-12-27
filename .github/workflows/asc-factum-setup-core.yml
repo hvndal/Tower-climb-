@@ -44,7 +44,7 @@ jobs:
                   )
               return _tok_box["tok"]
 
-          def req(method, path, body=None, allow_error=False, retries=4):
+          def req(method, path, body=None, allow_error=False, retries=7):
               url = path if path.startswith("http") else API + path
               data = json.dumps(body).encode("utf-8") if body is not None else None
               for attempt in range(retries):
@@ -58,15 +58,21 @@ jobs:
                           return json.loads(raw_b) if raw_b else {}
                   except urllib.error.HTTPError as e:
                       msg = e.read().decode("utf-8", "ignore")
-                      if e.code in (429, 500, 502, 503, 504) and attempt < retries - 1:
-                          time.sleep(2 ** attempt + 1)
+                      if e.code == 429 and attempt < retries - 1:
+                          ra = e.headers.get("Retry-After")
+                          wait = int(ra) + 2 if (ra and ra.isdigit()) else min(65, 10 * (attempt + 1))
+                          print(f"  [429] {method} {path[:70]} sleeping {wait}s (try {attempt+1}/{retries})")
+                          time.sleep(wait)
+                          continue
+                      if e.code in (500, 502, 503, 504) and attempt < retries - 1:
+                          time.sleep(2 ** attempt + 2)
                           continue
                       if allow_error:
-                          return {"_error": e.code, "_msg": msg[:600]}
+                          return {"_error": e.code, "_msg": msg[:900]}
                       raise RuntimeError(f"{method} {path}: HTTP {e.code} {msg[:1000]}")
                   except Exception as e:
                       if attempt < retries - 1:
-                          time.sleep(2 ** attempt + 1)
+                          time.sleep(2 ** attempt + 2)
                           continue
                       if allow_error:
                           return {"_error": -1, "_msg": str(e)}
@@ -294,17 +300,16 @@ jobs:
               }
 
           existing_info_locs = {l["attributes"]["locale"]: l["id"] for l in get_all(f"/v1/appInfos/{info_id}/appInfoLocalizations?limit=100")}
-          existing_ver_locs = {l["attributes"]["locale"]: l["id"] for l in get_all(f"/v1/appStoreVersions/{ver_id}/appStoreVersionLocalizations?limit=100")}
 
-          accepted, skipped = [], []
+          # Step 7a: Ensure all supported appInfoLocalizations first
+          supported_pairs = []
+          skipped = []
           for md_file in sorted(pathlib.Path("STORE").glob("*.md")):
               if md_file.name == "events-and-pages.md":
                   continue
               stem = md_file.stem
               asc_loc = LOCALE_MAP.get(stem, stem)
               fields = parse_store_md(md_file)
-
-              # AppInfo localization (name, subtitle, privacyPolicyUrl)
               info_attrs = {
                   "name": fields["name"],
                   "subtitle": fields["subtitle"],
@@ -324,10 +329,15 @@ jobs:
                       }
                   }, allow_error=True)
               if "_error" in r1:
-                  skipped.append((stem, asc_loc, f"info:{r1['_error']}:{r1['_msg'][:120]}"))
+                  skipped.append((stem, asc_loc, f"info:{r1['_error']}"))
                   continue
+              supported_pairs.append((stem, asc_loc, fields))
 
-              # Version localization (keywords, promotionalText, description, supportUrl, marketingUrl)
+          # Step 7b: Refresh appStoreVersionLocalizations (ASC auto-creates rows for new appInfo locs!)
+          existing_ver_locs = {l["attributes"]["locale"]: l["id"] for l in get_all(f"/v1/appStoreVersions/{ver_id}/appStoreVersionLocalizations?limit=100")}
+          print(f"Refreshed version locs before patch: {len(existing_ver_locs)}")
+          accepted = []
+          for stem, asc_loc, fields in supported_pairs:
               ver_attrs = {
                   "keywords": fields["keywords"],
                   "promotionalText": fields["promotionalText"],
@@ -349,7 +359,7 @@ jobs:
                       }
                   }, allow_error=True)
               if "_error" in r2:
-                  skipped.append((stem, asc_loc, f"ver:{r2['_error']}:{r2['_msg'][:120]}"))
+                  skipped.append((stem, asc_loc, f"ver:{r2['_error']}:{r2['_msg'][:400]}"))
                   continue
               accepted.append(asc_loc)
 
@@ -505,53 +515,80 @@ jobs:
                   else:
                       print(f"  {pid} review screenshot err:", rrs)
 
-              # Prices from PRICING.csv (parallelized)
-              existing_price_terrs = {
-                  p.get("relationships", {}).get("subscriptionPricePoint", {}).get("data", {}).get("id", "")
-                  for p in get_all(f"/v1/subscriptions/{sub_id}/prices?limit=200")
-              }
-              # Also check existing count; if >=170 already priced, skip re-setting
-              if len(existing_price_terrs) < 170:
-                  def set_terr_price(tid):
+              # Prices from PRICING.csv — use USA equalizations (1-2 API calls!) for full territories,
+              # and per-territory pricePoints only for the 18 lower-30/lower-50 PPP territories.
+              def terr_from_pp_id(pp_id):
+                  try:
+                      padded = pp_id + "=" * (-len(pp_id) % 4)
+                      return json.loads(base64.urlsafe_b64decode(padded)).get("t")
+                  except Exception:
+                      return None
+
+              existing_prices = get_all(f"/v1/subscriptions/{sub_id}/prices?include=subscriptionPricePoint&limit=200")
+              done_terrs = set()
+              for p in existing_prices:
+                  pid_ref = p.get("relationships", {}).get("subscriptionPricePoint", {}).get("data", {}).get("id", "")
+                  t = terr_from_pp_id(pid_ref)
+                  if t:
+                      done_terrs.add(t)
+              print(f"  {pid} already priced territories: {len(done_terrs)}")
+
+              if len(done_terrs) < len(all_terrs):
+                  usa_target = float(pricing_rows["USA"][sd["col"]])
+                  usa_pps = get_all(f"/v1/subscriptions/{sub_id}/pricePoints?filter[territory]=USA&limit=200")
+                  usa_best = min(usa_pps, key=lambda p: abs(float(p["attributes"]["customerPrice"]) - usa_target))
+                  eq_pps = get_all(f"/v1/subscriptionPricePoints/{usa_best['id']}/equalizations?include=territory&limit=200")
+                  eq_map = {}
+                  for ep in eq_pps:
+                      t = ep.get("relationships", {}).get("territory", {}).get("data", {}).get("id") or terr_from_pp_id(ep["id"])
+                      if t:
+                          eq_map[t] = ep["id"]
+                  eq_map["USA"] = usa_best["id"]
+                  print(f"  {pid} equalizations fetched: {len(eq_map)} (USA={usa_best['attributes']['customerPrice']})")
+
+                  # Only fetch individual pricePoints for discounted lower-30 / lower-50 territories missing from done_terrs
+                  override_map = {}
+                  for tid in all_terrs:
+                      if tid in done_terrs:
+                          continue
                       row = pricing_rows.get(tid)
-                      if not row:
-                          return (tid, "no_csv_row")
-                      target = float(row[sd["col"]])
-                      pps = get_all(f"/v1/subscriptions/{sub_id}/pricePoints?filter[territory]={tid}&limit=200")
-                      if not pps:
-                          return (tid, "no_price_points")
-                      best = min(pps, key=lambda p: abs(float(p["attributes"]["customerPrice"]) - target))
+                      if row and row["group"] in ("lower-30", "lower-50"):
+                          target = float(row[sd["col"]])
+                          pps = get_all(f"/v1/subscriptions/{sub_id}/pricePoints?filter[territory]={tid}&limit=200")
+                          if pps:
+                              best = min(pps, key=lambda p: abs(float(p["attributes"]["customerPrice"]) - target))
+                              override_map[tid] = best["id"]
+                          time.sleep(0.15)
+                  print(f"  {pid} custom PPP overrides resolved: {len(override_map)}")
+
+                  # Ordered: USA first, then the rest gently paced to stay well under Apple rate limit
+                  todo = [t for t in (["USA"] + [x for x in all_terrs if x != "USA"]) if t not in done_terrs]
+                  ok_c, err_list = 0, []
+                  for tid in todo:
+                      pp_id = override_map.get(tid) or eq_map.get(tid)
+                      if not pp_id:
+                          err_list.append((tid, "no_pp"))
+                          continue
                       res = req("POST", "/v1/subscriptionPrices", {
                           "data": {
                               "type": "subscriptionPrices",
                               "attributes": {"preserveCurrentPrice": False},
                               "relationships": {
                                   "subscription": {"data": {"type": "subscriptions", "id": sub_id}},
-                                  "subscriptionPricePoint": {"data": {"type": "subscriptionPricePoints", "id": best["id"]}},
+                                  "subscriptionPricePoint": {"data": {"type": "subscriptionPricePoints", "id": pp_id}},
                               }
                           }
                       }, allow_error=True)
-                      if "_error" in res:
-                          return (tid, f"err:{res['_error']}")
-                      return (tid, f"ok:{best['attributes']['customerPrice']}")
-
-                  ok_c, err_list = 0, []
-                  # Set USA first, then rest in parallel
-                  usa_res = set_terr_price("USA")
-                  if usa_res[1].startswith("ok:"):
-                      ok_c += 1
-                  else:
-                      err_list.append(usa_res)
-                  others = [t for t in all_terrs if t != "USA"]
-                  with concurrent.futures.ThreadPoolExecutor(max_workers=6) as ex:
-                      for tid, status in ex.map(set_terr_price, others):
-                          if status.startswith("ok:"):
+                      if "_error" not in res:
+                          ok_c += 1
+                      else:
+                          # Ignore if already exists / duplicate
+                          if res["_error"] == 409:
                               ok_c += 1
                           else:
-                              err_list.append((tid, status))
-                  print(f"  {pid} prices set: {ok_c}/{len(all_terrs)} errors={err_list[:8]}")
-              else:
-                  print(f"  {pid} prices already set ({len(existing_price_terrs)})")
+                              err_list.append((tid, f"err:{res['_error']}"))
+                      time.sleep(0.12)
+                  print(f"  {pid} prices set this run: {ok_c}/{len(todo)} (total~{len(done_terrs)+ok_c}/{len(all_terrs)}) errors={err_list[:8]}")
 
               # 7-day free trial intro offer on yearly (across all 174 available territories)
               if sd["trial_days"] == 7:
@@ -559,7 +596,8 @@ jobs:
                   have_t = {o.get("relationships", {}).get("territory", {}).get("data", {}).get("id") for o in cur_offers}
                   need_t = [t for t in avail_terrs if t not in have_t]
                   if need_t:
-                      def add_trial(tid):
+                      ok_o, err_o = 0, []
+                      for tid in need_t:
                           res = req("POST", "/v1/subscriptionIntroductoryOffers", {
                               "data": {
                                   "type": "subscriptionIntroductoryOffers",
@@ -570,14 +608,11 @@ jobs:
                                   }
                               }
                           }, allow_error=True)
-                          return (tid, "ok" if "_error" not in res else f"err:{res['_error']}")
-                      ok_o, err_o = 0, []
-                      with concurrent.futures.ThreadPoolExecutor(max_workers=6) as ex:
-                          for tid, st in ex.map(add_trial, need_t):
-                              if st == "ok":
-                                  ok_o += 1
-                              else:
-                                  err_o.append((tid, st))
+                          if "_error" not in res or res["_error"] == 409:
+                              ok_o += 1
+                          else:
+                              err_o.append((tid, f"err:{res['_error']}"))
+                          time.sleep(0.12)
                       print(f"  {pid} 7d trial set: {ok_o}/{len(need_t)} errors={err_o[:8]}")
                   else:
                       print(f"  {pid} 7d trial already set ({len(have_t)})")
