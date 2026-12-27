@@ -1,0 +1,324 @@
+name: ASC Factum Creative Assets & IAE Media
+
+on:
+  workflow_dispatch:
+  push:
+    branches:
+      - claude/friendly-cray-5ktlhp
+    paths:
+      - .github/workflows/asc-factum-creative-iae.yml
+
+permissions:
+  contents: read
+  actions: read
+
+jobs:
+  creative-and-iae:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    env:
+      ASC_KEY_ID: ${{ secrets.ASC_KEY_ID }}
+      ASC_ISSUER_ID: ${{ secrets.ASC_ISSUER_ID }}
+      ASC_KEY_P8: ${{ secrets.ASC_KEY_P8 }}
+      GH_TOKEN: ${{ github.token }}
+      APP_ID: "6852703518"
+      CI_SHOTS_RUN_ID: "52076570838"
+      PYTHONUNBUFFERED: "1"
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Install Noto fonts & Python deps
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq fonts-noto-core fonts-noto-cjk >/dev/null
+          pip install --quiet pyjwt==2.* cryptography
+
+      - name: Install Playwright & Chromium
+        run: |
+          npm install --no-save playwright >/dev/null
+          npx playwright install chromium >/dev/null
+          npx playwright install-deps chromium >/dev/null 2>&1 || true
+
+      - name: Download real simulator screenshots artifact
+        run: |
+          mkdir -p "$RUNNER_TEMP/ci-shots"
+          gh run download "$CI_SHOTS_RUN_ID" -R "${{ github.repository }}" -n screenshots-default -D "$RUNNER_TEMP/ci-shots"
+
+      - name: Render Header, IAE & 39 localized Search banners
+        run: |
+          NODE_PATH="$PWD/node_modules" node scripts/render_store_assets.js . "$RUNNER_TEMP/ci-shots" "$RUNNER_TEMP/store-assets" --parts header,iae,search
+          du -sh "$RUNNER_TEMP/store-assets"/*
+
+      - name: Upload IAE Media & Asset Library Creative Assets (NO SUBMIT)
+        run: |
+          python3 - <<'PY'
+          import base64, hashlib, json, os, pathlib, re, time, urllib.error, urllib.request
+          import jwt
+
+          raw = os.environ["ASC_KEY_P8"].strip()
+          pem = raw.replace("\\n", "\n") if "BEGIN" in raw else base64.b64decode(re.sub(r"\s+", "", raw)).decode("utf-8")
+          API = "https://api.appstoreconnect.apple.com"
+          APP_ID = os.environ["APP_ID"]
+          ASSETS = pathlib.Path(os.environ["RUNNER_TEMP"]) / "store-assets"
+          _tok_box = {"tok": "", "exp": 0}
+
+          def token():
+              now = int(time.time())
+              if now >= _tok_box["exp"] - 120:
+                  _tok_box["exp"] = now + 1000
+                  _tok_box["tok"] = jwt.encode(
+                      {"iss": os.environ["ASC_ISSUER_ID"], "iat": now, "exp": _tok_box["exp"], "aud": "appstoreconnect-v1"},
+                      pem, algorithm="ES256", headers={"kid": os.environ["ASC_KEY_ID"], "typ": "JWT"},
+                  )
+              return _tok_box["tok"]
+
+          def req(method, path, body=None, allow_error=False, retries=7):
+              url = path if path.startswith("http") else API + path
+              data = json.dumps(body).encode("utf-8") if body is not None else None
+              for attempt in range(retries):
+                  headers = {"Authorization": "Bearer " + token()}
+                  if data is not None:
+                      headers["Content-Type"] = "application/json"
+                  r = urllib.request.Request(url, data=data, headers=headers, method=method)
+                  try:
+                      with urllib.request.urlopen(r, timeout=90) as resp:
+                          raw_b = resp.read()
+                          return json.loads(raw_b) if raw_b else {}
+                  except urllib.error.HTTPError as e:
+                      msg = e.read().decode("utf-8", "ignore")
+                      if e.code == 429 and attempt < retries - 1:
+                          ra = e.headers.get("Retry-After")
+                          wait = int(ra) + 2 if (ra and ra.isdigit()) else min(65, 10 * (attempt + 1))
+                          print(f"  [429] {method} {path[:65]} sleep {wait}s")
+                          time.sleep(wait)
+                          continue
+                      if e.code in (500, 502, 503, 504) and attempt < retries - 1:
+                          time.sleep(2 ** attempt + 2)
+                          continue
+                      if allow_error:
+                          return {"_error": e.code, "_msg": msg[:600]}
+                      raise RuntimeError(f"{method} {path}: HTTP {e.code} {msg[:900]}")
+                  except Exception as e:
+                      if attempt < retries - 1:
+                          time.sleep(2 ** attempt + 2)
+                          continue
+                      if allow_error:
+                          return {"_error": -1, "_msg": str(e)}
+                      raise
+
+          def get_all(path):
+              out, url = [], path
+              while url:
+                  d = req("GET", url)
+                  out.extend(d.get("data", []))
+                  url = d.get("links", {}).get("next")
+              return out
+
+          def upload_ops(ops, data_bytes):
+              for op in ops:
+                  chunk = data_bytes[op["offset"]:op["offset"] + op["length"]]
+                  hdrs = {h["name"]: h["value"] for h in op.get("requestHeaders", [])}
+                  r = urllib.request.Request(op["url"], data=chunk, headers=hdrs, method=op["method"])
+                  with urllib.request.urlopen(r, timeout=180) as resp:
+                      resp.read()
+
+          # ------------------------------------------------------------------
+          # 1. Fix IAE EVENT_CARD & EVENT_DETAILS_PAGE (no sourceFileChecksum!)
+          # ------------------------------------------------------------------
+          events = req("GET", f"/v1/apps/{APP_ID}/appEvents?limit=20").get("data", [])
+          ev = next((e for e in events if e["attributes"]["referenceName"] == "Find Your First Feat"), None)
+          if ev:
+              elocs = get_all(f"/v1/appEvents/{ev['id']}/localizations?limit=20")
+              eloc = next((l["id"] for l in elocs if l["attributes"]["locale"] == "en-US"), None)
+              if eloc:
+                  for s in get_all(f"/v1/appEventLocalizations/{eloc}/appEventScreenshots?limit=20"):
+                      st = s["attributes"].get("assetDeliveryState", {}).get("state")
+                      if st != "COMPLETE":
+                          req("DELETE", f"/v1/appEventScreenshots/{s['id']}", allow_error=True)
+                  cur_ok = {
+                      s["attributes"]["appEventAssetType"]
+                      for s in get_all(f"/v1/appEventLocalizations/{eloc}/appEventScreenshots?limit=20")
+                      if s["attributes"].get("assetDeliveryState", {}).get("state") == "COMPLETE"
+                  }
+                  for asset_type, fpath in [
+                      ("EVENT_CARD", ASSETS / "iae/event-card-1920x1080.jpg"),
+                      ("EVENT_DETAILS_PAGE", ASSETS / "iae/event-detail-1080x1920.jpg"),
+                  ]:
+                      if asset_type in cur_ok:
+                          print(f"IAE {asset_type}: already COMPLETE")
+                          continue
+                      b = fpath.read_bytes()
+                      cr = req("POST", "/v1/appEventScreenshots", {
+                          "data": {
+                              "type": "appEventScreenshots",
+                              "attributes": {"fileName": fpath.name, "fileSize": len(b), "appEventAssetType": asset_type},
+                              "relationships": {"appEventLocalization": {"data": {"type": "appEventLocalizations", "id": eloc}}},
+                          }
+                      })
+                      esid = cr["data"]["id"]
+                      upload_ops(cr["data"]["attributes"]["uploadOperations"], b)
+                      dr = req("PATCH", f"/v1/appEventScreenshots/{esid}", {
+                          "data": {"type": "appEventScreenshots", "id": esid, "attributes": {"uploaded": True}}
+                      }, allow_error=True)
+                      print(f"IAE {asset_type}:", "OK" if "_error" not in dr else dr)
+
+          # ------------------------------------------------------------------
+          # 2. App Asset Library: Header (21:9) + 39 Localized Search (3:2)
+          # ------------------------------------------------------------------
+          ref = req("GET", "/v1/appAssetLibraryRefData", allow_error=True)
+          header_group, search_group = None, None
+          if "_error" not in ref:
+              print("RefData keys:", list(ref.get("data", {}).keys()) if isinstance(ref.get("data"), dict) else type(ref.get("data")))
+              dump = json.dumps(ref)
+              print("RefData snippet:", dump[:900])
+              # Try extracting valid placementGroup for PRODUCT_PAGE_HEADER_ASSET & APP_STORE_SEARCH_RESULTS_ASSET
+              def find_group(obj, target_type):
+                  if isinstance(obj, dict):
+                      pt = obj.get("placementType") or obj.get("type")
+                      if pt == target_type and obj.get("placementGroup"):
+                          return obj["placementGroup"]
+                      if pt == target_type and obj.get("placementGroups"):
+                          gs = obj["placementGroups"]
+                          return gs[0].get("id") if isinstance(gs[0], dict) else gs[0]
+                      for v in obj.values():
+                          g = find_group(v, target_type)
+                          if g:
+                              return g
+                  elif isinstance(obj, list):
+                      for x in obj:
+                          g = find_group(x, target_type)
+                          if g:
+                              return g
+                  return None
+              header_group = find_group(ref, "PRODUCT_PAGE_HEADER_ASSET")
+              search_group = find_group(ref, "APP_STORE_SEARCH_RESULTS_ASSET")
+          else:
+              print("RefData err:", ref)
+          header_group = header_group or "DEFAULT_PROFILE"
+          search_group = search_group or "DEFAULT_PROFILE"
+          print(f"Using placementGroups -> header={header_group} search={search_group}")
+
+          lib = req("GET", f"/v1/apps/{APP_ID}/assetLibrary", allow_error=True)
+          print("assetLibrary status:", "OK" if "_error" not in lib else lib)
+          if "_error" in lib or not lib.get("data"):
+              raise RuntimeError(f"Could not fetch assetLibrary: {lib}")
+          lib_id = lib["data"]["id"]
+          print(f"lib_id={lib_id}")
+
+          existing_imgs = {}
+          ei_res = req("GET", f"/v1/appAssetLibraries/{lib_id}/images?limit=200", allow_error=True)
+          if "_error" not in ei_res:
+              for im in ei_res.get("data", []):
+                  existing_imgs[im["attributes"]["referenceName"]] = im["id"]
+          print(f"Existing library images: {len(existing_imgs)}")
+
+          def upload_lib_image(fpath, ref_name, category="CREATIVE_ASSETS"):
+              if ref_name in existing_imgs:
+                  return existing_imgs[ref_name]
+              b = fpath.read_bytes()
+              md5 = hashlib.md5(b).hexdigest()
+              cr = req("POST", "/v1/appAssetLibraryImages", {
+                  "data": {
+                      "type": "appAssetLibraryImages",
+                      "attributes": {
+                          "fileName": fpath.name,
+                          "fileSize": len(b),
+                          "referenceName": ref_name,
+                          "category": category,
+                      },
+                      "relationships": {
+                          "assetLibrary": {"data": {"type": "appAssetLibraries", "id": lib_id}},
+                      }
+                  }
+              }, allow_error=True)
+              if "_error" in cr:
+                  print(f"  LibImage {ref_name} create err: {cr['_error']} {cr['_msg'][:300]}")
+                  return None
+              iid = cr["data"]["id"]
+              upload_ops(cr["data"]["attributes"]["uploadOperations"], b)
+              dr = req("PATCH", f"/v1/appAssetLibraryImages/{iid}", {
+                  "data": {"type": "appAssetLibraryImages", "id": iid, "attributes": {"uploaded": True, "sourceFileChecksum": md5}}
+              }, allow_error=True)
+              if "_error" in dr and "sourceFileChecksum" in str(dr["_msg"]):
+                  dr = req("PATCH", f"/v1/appAssetLibraryImages/{iid}", {
+                      "data": {"type": "appAssetLibraryImages", "id": iid, "attributes": {"uploaded": True}}
+                  }, allow_error=True)
+              if "_error" in dr:
+                  print(f"  LibImage {ref_name} commit err: {dr['_error']} {dr['_msg'][:300]}")
+                  return None
+              existing_imgs[ref_name] = iid
+              return iid
+
+          def wait_image_ready(img_id, max_wait=90):
+              t0 = time.time()
+              while time.time() - t0 < max_wait:
+                  r = req("GET", f"/v1/appAssetLibraryImages/{img_id}", allow_error=True)
+                  st = r.get("data", {}).get("attributes", {}).get("assetDeliveryState", {}).get("state")
+                  if st in ("COMPLETE", "APPROVED", "READY"):
+                      return st
+                  if st == "FAILED":
+                      return f"FAILED:{r.get('data', {}).get('attributes', {}).get('assetDeliveryState')}"
+                  time.sleep(3)
+              return "TIMEOUT"
+
+          def place_image(img_id, loc_id, ptype, pgroup, label):
+              pr = req("POST", "/v1/appAssetLibraryPlacements", {
+                  "data": {
+                      "type": "appAssetLibraryPlacements",
+                      "attributes": {"placementType": ptype, "placementGroup": pgroup},
+                      "relationships": {
+                          "image": {"data": {"type": "appAssetLibraryImages", "id": img_id}},
+                          "appStoreVersionLocalization": {"data": {"type": "appStoreVersionLocalizations", "id": loc_id}},
+                      }
+                  }
+              }, allow_error=True)
+              if "_error" in pr:
+                  print(f"  Place {label}: err {pr['_error']} {pr['_msg'][:260]}")
+                  return False
+              return True
+
+          LOCALE_MAP = {"ar": "ar-SA", "de": "de-DE", "nl": "nl-NL"}
+          ver = req("GET", f"/v1/apps/{APP_ID}/appStoreVersions?filter[platform]=IOS&limit=5")["data"][0]
+          ver_id = ver["id"]
+          ver_locs = {l["attributes"]["locale"]: l["id"] for l in get_all(f"/v1/appStoreVersions/{ver_id}/appStoreVersionLocalizations?limit=100")}
+
+          # Upload Header (21:9) and place on all 4 English locales (en-US, en-GB, en-CA, en-AU)
+          hdr_id = upload_lib_image(ASSETS / "header/header-3840x1646.jpg", "Factum Header 21x9")
+          if hdr_id:
+              hst = wait_image_ready(hdr_id, max_wait=90)
+              print(f"Header uploaded id={hdr_id} state={hst}")
+              placed_h = 0
+              for el in ("en-US", "en-GB", "en-CA", "en-AU"):
+                  if el in ver_locs and place_image(hdr_id, ver_locs[el], "PRODUCT_PAGE_HEADER_ASSET", header_group, f"header/{el}"):
+                      placed_h += 1
+              print(f"Header placements OK: {placed_h}/4")
+
+          # Upload all 39 localized Search banners (3:2), then place each on its locale
+          uploaded_search = []
+          for sfile in sorted((ASSETS / "search").glob("search-*.jpg")):
+              stem = sfile.stem.replace("search-", "")
+              asc_loc = LOCALE_MAP.get(stem, stem)
+              if asc_loc not in ver_locs:
+                  continue
+              sid = upload_lib_image(sfile, f"Factum Search {asc_loc}")
+              if sid:
+                  uploaded_search.append((asc_loc, sid))
+              time.sleep(0.2)
+          print(f"Search banners uploaded: {len(uploaded_search)}/39")
+
+          # Upload alternate red stairs en-US (kept ready in library for PPO test, not placed)
+          alt = ASSETS / "search/alternate-red-stairs-en-US.jpg"
+          if alt.exists():
+              aid = upload_lib_image(alt, "Factum Search Alt Red Stairs en-US")
+              print(f"Alt PPO search banner uploaded: {aid}")
+
+          # Wait briefly then place all 39 localized Search banners
+          placed_s = 0
+          for asc_loc, sid in uploaded_search:
+              st = wait_image_ready(sid, max_wait=60)
+              if place_image(sid, ver_locs[asc_loc], "APP_STORE_SEARCH_RESULTS_ASSET", search_group, f"search/{asc_loc}"):
+                  placed_s += 1
+              time.sleep(0.15)
+          print(f"Search placements OK: {placed_s}/{len(uploaded_search)}")
+          print("DONE CREATIVE & IAE (NO SUBMIT)")
+          PY
