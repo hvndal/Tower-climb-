@@ -6258,5 +6258,257 @@
    "me": "Straight up, I'd almost be halfway to space."
   },
   "detail": "Space starts about 62 miles up. You have left the weather and the birds behind."
+ },
+ "giraffe_neck_length": {
+  "_context": "giraffe_neck_length: a giraffe's neck. Recorded. Required: every language.",
+  "exact": {
+   "you": "You went the length of a giraffe's neck.",
+   "me": "I went the length of a giraffe's neck."
+  },
+  "almost": {
+   "you": "You almost went the length of a giraffe's neck.",
+   "me": "I almost went the length of a giraffe's neck."
+  },
+  "multiple": {
+   "you": "You went the length of a giraffe's neck {n} times.",
+   "me": "I went the length of a giraffe's neck {n} times."
+  },
+  "almost_multiple": {
+   "you": "You almost went the length of a giraffe's neck {n} times.",
+   "me": "I almost went the length of a giraffe's neck {n} times."
+  },
+  "more": {
+   "you": "You went the length of a giraffe's neck, and then some.",
+   "me": "I went the length of a giraffe's neck, and then some."
+  },
+  "more_multiple": {
+   "you": "You went the length of a giraffe's neck more than {n} times.",
+   "me": "I went the length of a giraffe's neck more than {n} times."
+  },
+  "detail": "Up to 8 feet of neck, and you got past all of it. A standing ovation from very high up."
+ },
+ "ostrich_stride": {
+  "_context": "ostrich_stride: an ostrich's running stride. Recorded. Required: every language.",
+  "exact": {
+   "you": "You went the length of an ostrich's running stride.",
+   "me": "I went the length of an ostrich's running stride."
+  },
+  "almost": {
+   "you": "You almost went the length of an ostrich's running stride.",
+   "me": "I almost went the length of an ostrich's running stride."
+  },
+  "multiple": {
+   "you": "You went the length of an ostrich's running stride {n} times.",
+   "me": "I went the length of an ostrich's running stride {n} times."
+  },
+  "almost_multiple": {
+   "you": "You almost went the length of an ostrich's running stride {n} times.",
+   "me": "I almost went the length of an ostrich's running stride {n} times."
+  },
+  "more": {
+   "you": "You went the length of an ostrich's running stride, and then some.",
+   "me": "I went the length of an ostrich's running stride, and then some."
+  },
+  "more_multiple": {
+   "you": "You went the length of an ostrich's running stride more than {n} times.",
+   "me": "I went the length of an ostrich's running stride more than {n} times."
+  },
+  "detail": "At full speed an ostrich covers up to 16 feet in one stride. Yours took a few, which is allowed."
+ },
+ "baseball_bat_length": {
+  "_context": "baseball_bat_length: the longest baseball bat allowed. Recorded. Required: every language.",
+  "exact": {
+   "you": "You went the length of the longest baseball bat allowed.",
+   "me": "I went the length of the longest baseball bat allowed."
+  },
+  "almost": {
+   "you": "You almost went the length of the longest baseball bat allowed.",
+   "me": "I almost went the length of the longest baseball bat allowed."
+  },
+  "multiple": {
+   "you": "You went the length of the longest baseball bat allowed {n} times.",
+   "me": "I went the length of the longest baseball bat allowed {n} times."
+  },
+  "almost_multiple": {
+   "you": "You almost went the length of the longest baseball bat allowed {n} times.",
+   "me": "I almost went the length of the longest baseball bat allowed {n} times."
+  },
+  "more": {
+   "you": "You went the length of the longest baseball bat allowed, and then some.",
+   "me": "I went the length of the longest baseball bat allowed, and then some."
+  },
+  "more_multiple": {
+   "you": "You went the length of the longest baseball bat allowed more than {n} times.",
+   "me": "I went the length of the longest baseball bat allowed more than {n} times."
+  },
+  "detail": "The rulebook stops a bat at 42 inches. Nobody gets to stop you."
+ },
+ "bowling_lane_length": {
+  "_context": "bowling_lane_length: a bowling lane. Recorded. Required: every language.",
+  "exact": {
+   "you": "You went the length of a bowling lane.",
+   "me": "I went the length of a bowling lane."
+  },
+  "almost": {
+   "you": "You almost went the length of a bowling lane.",
+   "me": "I almost went the length of a bowling lane."
+  },
+  "multiple": {
+   "you": "You went the length of a bowling lane {n} times.",
+   "me": "I went the length of a bowling lane {n} times."
+  },
+  "almost_multiple": {
+   "you": "You almost went the length of a bowling lane {n} times.",
+   "me": "I almost went the length of a bowling lane {n} times."
+  },
+  "more": {
+   "you": "You went the length of a bowling lane, and then some.",
+   "me": "I went the length of a bowling lane, and then some."
+  },
+  "more_multiple": {
+   "you": "You went the length of a bowling lane more than {n} times.",
+   "me": "I went the length of a bowling lane more than {n} times."
+  },
+  "detail": "60 feet from the foul line to the front pin. No gutter balls in sight."
+ },
+ "nba_court_length": {
+  "_context": "nba_court_length: an NBA basketball court. Recorded. Required: every language.",
+  "exact": {
+   "you": "You went the length of an NBA basketball court.",
+   "me": "I went the length of an NBA basketball court."
+  },
+  "almost": {
+   "you": "You almost went the length of an NBA basketball court.",
+   "me": "I almost went the length of an NBA basketball court."
+  },
+  "multiple": {
+   "you": "You went the length of an NBA basketball court {n} times.",
+   "me": "I went the length of an NBA basketball court {n} times."
+  },
+  "almost_multiple": {
+   "you": "You almost went the length of an NBA basketball court {n} times.",
+   "me": "I almost went the length of an NBA basketball court {n} times."
+  },
+  "more": {
+   "you": "You went the length of an NBA basketball court, and then some.",
+   "me": "I went the length of an NBA basketball court, and then some."
+  },
+  "more_multiple": {
+   "you": "You went the length of an NBA basketball court more than {n} times.",
+   "me": "I went the length of an NBA basketball court more than {n} times."
+  },
+  "detail": "94 feet from end to end. No dribbling required."
+ },
+ "blue_whale_length": {
+  "_context": "blue_whale_length: the longest blue whale ever measured. Recorded. Required: every language.",
+  "exact": {
+   "you": "You went the length of the longest blue whale ever measured.",
+   "me": "I went the length of the longest blue whale ever measured."
+  },
+  "almost": {
+   "you": "You almost went the length of the longest blue whale ever measured.",
+   "me": "I almost went the length of the longest blue whale ever measured."
+  },
+  "multiple": {
+   "you": "You went the length of the longest blue whale ever measured {n} times.",
+   "me": "I went the length of the longest blue whale ever measured {n} times."
+  },
+  "almost_multiple": {
+   "you": "You almost went the length of the longest blue whale ever measured {n} times.",
+   "me": "I almost went the length of the longest blue whale ever measured {n} times."
+  },
+  "more": {
+   "you": "You went the length of the longest blue whale ever measured, and then some.",
+   "me": "I went the length of the longest blue whale ever measured, and then some."
+  },
+  "more_multiple": {
+   "you": "You went the length of the longest blue whale ever measured more than {n} times.",
+   "me": "I went the length of the longest blue whale ever measured more than {n} times."
+  },
+  "detail": "98 feet from nose to tail. That is a lot of whale."
+ },
+ "jumbo_jet_length": {
+  "_context": "jumbo_jet_length: a jumbo jet. Recorded. Required: every language.",
+  "exact": {
+   "you": "You went the length of a jumbo jet.",
+   "me": "I went the length of a jumbo jet."
+  },
+  "almost": {
+   "you": "You almost went the length of a jumbo jet.",
+   "me": "I almost went the length of a jumbo jet."
+  },
+  "multiple": {
+   "you": "You went the length of a jumbo jet {n} times.",
+   "me": "I went the length of a jumbo jet {n} times."
+  },
+  "almost_multiple": {
+   "you": "You almost went the length of a jumbo jet {n} times.",
+   "me": "I almost went the length of a jumbo jet {n} times."
+  },
+  "more": {
+   "you": "You went the length of a jumbo jet, and then some.",
+   "me": "I went the length of a jumbo jet, and then some."
+  },
+  "more_multiple": {
+   "you": "You went the length of a jumbo jet more than {n} times.",
+   "me": "I went the length of a jumbo jet more than {n} times."
+  },
+  "detail": "A Boeing 747-8 is 250 feet nose to tail. No boarding pass needed."
+ },
+ "racing_snail_hour": {
+  "_context": "racing_snail_hour: a racing snail's hour-long trail. Recorded. Required: every language.",
+  "exact": {
+   "you": "You went the length of a racing snail's hour-long trail.",
+   "me": "I went the length of a racing snail's hour-long trail."
+  },
+  "almost": {
+   "you": "You almost went the length of a racing snail's hour-long trail.",
+   "me": "I almost went the length of a racing snail's hour-long trail."
+  },
+  "multiple": {
+   "you": "You went the length of a racing snail's hour-long trail {n} times.",
+   "me": "I went the length of a racing snail's hour-long trail {n} times."
+  },
+  "almost_multiple": {
+   "you": "You almost went the length of a racing snail's hour-long trail {n} times.",
+   "me": "I almost went the length of a racing snail's hour-long trail {n} times."
+  },
+  "more": {
+   "you": "You went the length of a racing snail's hour-long trail, and then some.",
+   "me": "I went the length of a racing snail's hour-long trail, and then some."
+  },
+  "more_multiple": {
+   "you": "You went the length of a racing snail's hour-long trail more than {n} times.",
+   "me": "I went the length of a racing snail's hour-long trail more than {n} times."
+  },
+  "detail": "Racing snails manage about a tenth of an inch a second. Keep that up for an hour and you get 28 feet. Whoosh."
+ },
+ "tortoise_ten_minutes": {
+  "_context": "tortoise_ten_minutes: a giant tortoise's ten-minute stroll. Recorded. Required: every language.",
+  "exact": {
+   "you": "You went the length of a giant tortoise's ten-minute stroll.",
+   "me": "I went the length of a giant tortoise's ten-minute stroll."
+  },
+  "almost": {
+   "you": "You almost went the length of a giant tortoise's ten-minute stroll.",
+   "me": "I almost went the length of a giant tortoise's ten-minute stroll."
+  },
+  "multiple": {
+   "you": "You went the length of a giant tortoise's ten-minute stroll {n} times.",
+   "me": "I went the length of a giant tortoise's ten-minute stroll {n} times."
+  },
+  "almost_multiple": {
+   "you": "You almost went the length of a giant tortoise's ten-minute stroll {n} times.",
+   "me": "I almost went the length of a giant tortoise's ten-minute stroll {n} times."
+  },
+  "more": {
+   "you": "You went the length of a giant tortoise's ten-minute stroll, and then some.",
+   "me": "I went the length of a giant tortoise's ten-minute stroll, and then some."
+  },
+  "more_multiple": {
+   "you": "You went the length of a giant tortoise's ten-minute stroll more than {n} times.",
+   "me": "I went the length of a giant tortoise's ten-minute stroll more than {n} times."
+  },
+  "detail": "A Galápagos giant tortoise ambles about 164 feet in ten minutes. You are in excellent company."
  }
 }

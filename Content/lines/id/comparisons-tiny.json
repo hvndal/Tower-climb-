@@ -1,0 +1,245 @@
+{
+ "giraffe_neck_length": {
+  "exact": {
+   "you": "Kamu menempuh sepanjang leher jerapah.",
+   "me": "Aku menempuh sepanjang leher jerapah."
+  },
+  "almost": {
+   "you": "Kamu hampir menempuh sepanjang leher jerapah.",
+   "me": "Aku hampir menempuh sepanjang leher jerapah."
+  },
+  "multiple": {
+   "you": "Kamu menempuh sepanjang leher jerapah sebanyak {n} kali.",
+   "me": "Aku menempuh sepanjang leher jerapah sebanyak {n} kali."
+  },
+  "almost_multiple": {
+   "you": "Kamu hampir menempuh sepanjang leher jerapah sebanyak {n} kali.",
+   "me": "Aku hampir menempuh sepanjang leher jerapah sebanyak {n} kali."
+  },
+  "more": {
+   "you": "Kamu menempuh sepanjang leher jerapah, bahkan lebih.",
+   "me": "Aku menempuh sepanjang leher jerapah, bahkan lebih."
+  },
+  "more_multiple": {
+   "you": "Kamu menempuh sepanjang leher jerapah lebih dari {n} kali.",
+   "me": "Aku menempuh sepanjang leher jerapah lebih dari {n} kali."
+  },
+  "detail": "Lehernya bisa sampai 2,4 m, dan kamu melewati semuanya. Tepuk tangan dari ketinggian."
+ },
+ "ostrich_stride": {
+  "exact": {
+   "you": "Kamu menempuh sepanjang satu langkah lari burung unta.",
+   "me": "Aku menempuh sepanjang satu langkah lari burung unta."
+  },
+  "almost": {
+   "you": "Kamu hampir menempuh sepanjang satu langkah lari burung unta.",
+   "me": "Aku hampir menempuh sepanjang satu langkah lari burung unta."
+  },
+  "multiple": {
+   "you": "Kamu menempuh sepanjang satu langkah lari burung unta sebanyak {n} kali.",
+   "me": "Aku menempuh sepanjang satu langkah lari burung unta sebanyak {n} kali."
+  },
+  "almost_multiple": {
+   "you": "Kamu hampir menempuh sepanjang satu langkah lari burung unta sebanyak {n} kali.",
+   "me": "Aku hampir menempuh sepanjang satu langkah lari burung unta sebanyak {n} kali."
+  },
+  "more": {
+   "you": "Kamu menempuh sepanjang satu langkah lari burung unta, bahkan lebih.",
+   "me": "Aku menempuh sepanjang satu langkah lari burung unta, bahkan lebih."
+  },
+  "more_multiple": {
+   "you": "Kamu menempuh sepanjang satu langkah lari burung unta lebih dari {n} kali.",
+   "me": "Aku menempuh sepanjang satu langkah lari burung unta lebih dari {n} kali."
+  },
+  "detail": "Saat ngebut, burung unta melangkah sampai 5 m. Kamu boleh pakai beberapa langkah."
+ },
+ "baseball_bat_length": {
+  "exact": {
+   "you": "Kamu menempuh sepanjang pemukul bisbol terpanjang yang diizinkan.",
+   "me": "Aku menempuh sepanjang pemukul bisbol terpanjang yang diizinkan."
+  },
+  "almost": {
+   "you": "Kamu hampir menempuh sepanjang pemukul bisbol terpanjang yang diizinkan.",
+   "me": "Aku hampir menempuh sepanjang pemukul bisbol terpanjang yang diizinkan."
+  },
+  "multiple": {
+   "you": "Kamu menempuh sepanjang pemukul bisbol terpanjang yang diizinkan sebanyak {n} kali.",
+   "me": "Aku menempuh sepanjang pemukul bisbol terpanjang yang diizinkan sebanyak {n} kali."
+  },
+  "almost_multiple": {
+   "you": "Kamu hampir menempuh sepanjang pemukul bisbol terpanjang yang diizinkan sebanyak {n} kali.",
+   "me": "Aku hampir menempuh sepanjang pemukul bisbol terpanjang yang diizinkan sebanyak {n} kali."
+  },
+  "more": {
+   "you": "Kamu menempuh sepanjang pemukul bisbol terpanjang yang diizinkan, bahkan lebih.",
+   "me": "Aku menempuh sepanjang pemukul bisbol terpanjang yang diizinkan, bahkan lebih."
+  },
+  "more_multiple": {
+   "you": "Kamu menempuh sepanjang pemukul bisbol terpanjang yang diizinkan lebih dari {n} kali.",
+   "me": "Aku menempuh sepanjang pemukul bisbol terpanjang yang diizinkan lebih dari {n} kali."
+  },
+  "detail": "Aturan menghentikan pemukul di 1,07 m. Tak ada yang menghentikanmu."
+ },
+ "bowling_lane_length": {
+  "exact": {
+   "you": "Kamu menempuh sepanjang satu lintasan boling.",
+   "me": "Aku menempuh sepanjang satu lintasan boling."
+  },
+  "almost": {
+   "you": "Kamu hampir menempuh sepanjang satu lintasan boling.",
+   "me": "Aku hampir menempuh sepanjang satu lintasan boling."
+  },
+  "multiple": {
+   "you": "Kamu menempuh sepanjang satu lintasan boling sebanyak {n} kali.",
+   "me": "Aku menempuh sepanjang satu lintasan boling sebanyak {n} kali."
+  },
+  "almost_multiple": {
+   "you": "Kamu hampir menempuh sepanjang satu lintasan boling sebanyak {n} kali.",
+   "me": "Aku hampir menempuh sepanjang satu lintasan boling sebanyak {n} kali."
+  },
+  "more": {
+   "you": "Kamu menempuh sepanjang satu lintasan boling, bahkan lebih.",
+   "me": "Aku menempuh sepanjang satu lintasan boling, bahkan lebih."
+  },
+  "more_multiple": {
+   "you": "Kamu menempuh sepanjang satu lintasan boling lebih dari {n} kali.",
+   "me": "Aku menempuh sepanjang satu lintasan boling lebih dari {n} kali."
+  },
+  "detail": "18,29 m dari garis foul ke pin terdepan. Tidak ada selokan bola."
+ },
+ "nba_court_length": {
+  "exact": {
+   "you": "Kamu menempuh sepanjang lapangan basket NBA.",
+   "me": "Aku menempuh sepanjang lapangan basket NBA."
+  },
+  "almost": {
+   "you": "Kamu hampir menempuh sepanjang lapangan basket NBA.",
+   "me": "Aku hampir menempuh sepanjang lapangan basket NBA."
+  },
+  "multiple": {
+   "you": "Kamu menempuh sepanjang lapangan basket NBA sebanyak {n} kali.",
+   "me": "Aku menempuh sepanjang lapangan basket NBA sebanyak {n} kali."
+  },
+  "almost_multiple": {
+   "you": "Kamu hampir menempuh sepanjang lapangan basket NBA sebanyak {n} kali.",
+   "me": "Aku hampir menempuh sepanjang lapangan basket NBA sebanyak {n} kali."
+  },
+  "more": {
+   "you": "Kamu menempuh sepanjang lapangan basket NBA, bahkan lebih.",
+   "me": "Aku menempuh sepanjang lapangan basket NBA, bahkan lebih."
+  },
+  "more_multiple": {
+   "you": "Kamu menempuh sepanjang lapangan basket NBA lebih dari {n} kali.",
+   "me": "Aku menempuh sepanjang lapangan basket NBA lebih dari {n} kali."
+  },
+  "detail": "28,65 m dari ujung ke ujung. Tanpa perlu menggiring bola."
+ },
+ "blue_whale_length": {
+  "exact": {
+   "you": "Kamu menempuh sepanjang paus biru terpanjang yang pernah diukur.",
+   "me": "Aku menempuh sepanjang paus biru terpanjang yang pernah diukur."
+  },
+  "almost": {
+   "you": "Kamu hampir menempuh sepanjang paus biru terpanjang yang pernah diukur.",
+   "me": "Aku hampir menempuh sepanjang paus biru terpanjang yang pernah diukur."
+  },
+  "multiple": {
+   "you": "Kamu menempuh sepanjang paus biru terpanjang yang pernah diukur sebanyak {n} kali.",
+   "me": "Aku menempuh sepanjang paus biru terpanjang yang pernah diukur sebanyak {n} kali."
+  },
+  "almost_multiple": {
+   "you": "Kamu hampir menempuh sepanjang paus biru terpanjang yang pernah diukur sebanyak {n} kali.",
+   "me": "Aku hampir menempuh sepanjang paus biru terpanjang yang pernah diukur sebanyak {n} kali."
+  },
+  "more": {
+   "you": "Kamu menempuh sepanjang paus biru terpanjang yang pernah diukur, bahkan lebih.",
+   "me": "Aku menempuh sepanjang paus biru terpanjang yang pernah diukur, bahkan lebih."
+  },
+  "more_multiple": {
+   "you": "Kamu menempuh sepanjang paus biru terpanjang yang pernah diukur lebih dari {n} kali.",
+   "me": "Aku menempuh sepanjang paus biru terpanjang yang pernah diukur lebih dari {n} kali."
+  },
+  "detail": "29,9 m dari moncong sampai ekor. Banyak sekali paus."
+ },
+ "jumbo_jet_length": {
+  "exact": {
+   "you": "Kamu menempuh sepanjang pesawat jumbo jet.",
+   "me": "Aku menempuh sepanjang pesawat jumbo jet."
+  },
+  "almost": {
+   "you": "Kamu hampir menempuh sepanjang pesawat jumbo jet.",
+   "me": "Aku hampir menempuh sepanjang pesawat jumbo jet."
+  },
+  "multiple": {
+   "you": "Kamu menempuh sepanjang pesawat jumbo jet sebanyak {n} kali.",
+   "me": "Aku menempuh sepanjang pesawat jumbo jet sebanyak {n} kali."
+  },
+  "almost_multiple": {
+   "you": "Kamu hampir menempuh sepanjang pesawat jumbo jet sebanyak {n} kali.",
+   "me": "Aku hampir menempuh sepanjang pesawat jumbo jet sebanyak {n} kali."
+  },
+  "more": {
+   "you": "Kamu menempuh sepanjang pesawat jumbo jet, bahkan lebih.",
+   "me": "Aku menempuh sepanjang pesawat jumbo jet, bahkan lebih."
+  },
+  "more_multiple": {
+   "you": "Kamu menempuh sepanjang pesawat jumbo jet lebih dari {n} kali.",
+   "me": "Aku menempuh sepanjang pesawat jumbo jet lebih dari {n} kali."
+  },
+  "detail": "Boeing 747-8 panjangnya 76,25 m. Tanpa boarding pass."
+ },
+ "racing_snail_hour": {
+  "exact": {
+   "you": "Kamu menempuh sepanjang jejak siput balap selama satu jam.",
+   "me": "Aku menempuh sepanjang jejak siput balap selama satu jam."
+  },
+  "almost": {
+   "you": "Kamu hampir menempuh sepanjang jejak siput balap selama satu jam.",
+   "me": "Aku hampir menempuh sepanjang jejak siput balap selama satu jam."
+  },
+  "multiple": {
+   "you": "Kamu menempuh sepanjang jejak siput balap selama satu jam sebanyak {n} kali.",
+   "me": "Aku menempuh sepanjang jejak siput balap selama satu jam sebanyak {n} kali."
+  },
+  "almost_multiple": {
+   "you": "Kamu hampir menempuh sepanjang jejak siput balap selama satu jam sebanyak {n} kali.",
+   "me": "Aku hampir menempuh sepanjang jejak siput balap selama satu jam sebanyak {n} kali."
+  },
+  "more": {
+   "you": "Kamu menempuh sepanjang jejak siput balap selama satu jam, bahkan lebih.",
+   "me": "Aku menempuh sepanjang jejak siput balap selama satu jam, bahkan lebih."
+  },
+  "more_multiple": {
+   "you": "Kamu menempuh sepanjang jejak siput balap selama satu jam lebih dari {n} kali.",
+   "me": "Aku menempuh sepanjang jejak siput balap selama satu jam lebih dari {n} kali."
+  },
+  "detail": "Siput balap bisa 2,4 mm per detik. Satu jam jadi 8,64 m. Wuss."
+ },
+ "tortoise_ten_minutes": {
+  "exact": {
+   "you": "Kamu menempuh sepanjang jalan santai kura-kura raksasa selama sepuluh menit.",
+   "me": "Aku menempuh sepanjang jalan santai kura-kura raksasa selama sepuluh menit."
+  },
+  "almost": {
+   "you": "Kamu hampir menempuh sepanjang jalan santai kura-kura raksasa selama sepuluh menit.",
+   "me": "Aku hampir menempuh sepanjang jalan santai kura-kura raksasa selama sepuluh menit."
+  },
+  "multiple": {
+   "you": "Kamu menempuh sepanjang jalan santai kura-kura raksasa selama sepuluh menit sebanyak {n} kali.",
+   "me": "Aku menempuh sepanjang jalan santai kura-kura raksasa selama sepuluh menit sebanyak {n} kali."
+  },
+  "almost_multiple": {
+   "you": "Kamu hampir menempuh sepanjang jalan santai kura-kura raksasa selama sepuluh menit sebanyak {n} kali.",
+   "me": "Aku hampir menempuh sepanjang jalan santai kura-kura raksasa selama sepuluh menit sebanyak {n} kali."
+  },
+  "more": {
+   "you": "Kamu menempuh sepanjang jalan santai kura-kura raksasa selama sepuluh menit, bahkan lebih.",
+   "me": "Aku menempuh sepanjang jalan santai kura-kura raksasa selama sepuluh menit, bahkan lebih."
+  },
+  "more_multiple": {
+   "you": "Kamu menempuh sepanjang jalan santai kura-kura raksasa selama sepuluh menit lebih dari {n} kali.",
+   "me": "Aku menempuh sepanjang jalan santai kura-kura raksasa selama sepuluh menit lebih dari {n} kali."
+  },
+  "detail": "Kura-kura raksasa Galápagos berjalan sekitar 50 m dalam sepuluh menit. Kamu dalam kawanan yang baik."
+ }
+}

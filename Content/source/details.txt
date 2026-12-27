@@ -110,3 +110,13 @@ colosseum_height|Published figures say 48, 48.5 or 50 metres.
 eiffel_top_floor|The top visitor floor, not the {m:330} tip.
 apollo11_whole_walk|About {km:1}, everything the crew walked on the Moon.
 zoo_elephant_week|Seven days of a zoo elephant at {km:5.3} a day.
+# Very small distances.
+giraffe_neck_length|Up to {m:2.4} of neck, and you got past all of it. A standing ovation from very high up.
+ostrich_stride|At full speed an ostrich covers up to {m:5} in one stride. Yours took a few, which is allowed.
+baseball_bat_length|The rulebook stops a bat at {m:1.07}. Nobody gets to stop you.
+bowling_lane_length|{m:18.29} from the foul line to the front pin. No gutter balls in sight.
+nba_court_length|{m:28.65} from end to end. No dribbling required.
+blue_whale_length|{m:29.9} from nose to tail. That is a lot of whale.
+jumbo_jet_length|A Boeing 747-8 is {m:76.25} nose to tail. No boarding pass needed.
+racing_snail_hour|Racing snails manage 2.4 millimetres a second. Keep that up for an hour and you get {m:8.64}. Whoosh.
+tortoise_ten_minutes|A Galápagos giant tortoise ambles about {m:50} in ten minutes. You are in excellent company.

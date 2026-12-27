@@ -80,16 +80,19 @@
 		253D48CBB7177D558362C015 /* wildebeest.jpg in Resources */ = {isa = PBXBuildFile; fileRef = B17E0BE3120391850C49944F /* wildebeest.jpg */; };
 		2559D31F7CEECBC511D6DC1E /* ice-skates.jpg in Resources */ = {isa = PBXBuildFile; fileRef = 17823E0314DE9E5C38AA1FF8 /* ice-skates.jpg */; };
 		25866BF2787C032188E68D74 /* cirrus.jpg in Resources */ = {isa = PBXBuildFile; fileRef = 472CA03EC3FB836ADC1C76AF /* cirrus.jpg */; };
+		2593BF7A05C6CB2094A602FB /* bowling-lane.jpg in Resources */ = {isa = PBXBuildFile; fileRef = 9BFDF83968C1292EE9D5E9FC /* bowling-lane.jpg */; };
 		261CAD20EB8B0A2EA0BD5054 /* RecapNameView.swift in Sources */ = {isa = PBXBuildFile; fileRef = C400447B9E73147ED10148C0 /* RecapNameView.swift */; };
 		269D53E0695B4F0F912F914C /* watch-moon.jpg in Resources */ = {isa = PBXBuildFile; fileRef = 07D92884F12EAF50F3504E99 /* watch-moon.jpg */; };
 		2796991A1F702CD57CE21FAA /* watch-church-silhouette.jpg in Resources */ = {isa = PBXBuildFile; fileRef = F56D05299E1F555A397F0805 /* watch-church-silhouette.jpg */; };
 		279FF43F507229F82B4C216E /* watch-sumo.jpg in Resources */ = {isa = PBXBuildFile; fileRef = 6C59E11208B0E919B17CB14A /* watch-sumo.jpg */; };
 		27B85CFBB26283865B416E2C /* daily-number-stairs.jpg in Resources */ = {isa = PBXBuildFile; fileRef = F53A107D9390EED3DF0EF907 /* daily-number-stairs.jpg */; };
+		297BA1F5FF77B7A45458A8AF /* basketball-court.jpg in Resources */ = {isa = PBXBuildFile; fileRef = BDE7C0992C226D9059EEA155 /* basketball-court.jpg */; };
 		29C9C6BB8FA7A74F2D4D69D2 /* watch-ferry-ship.jpg in Resources */ = {isa = PBXBuildFile; fileRef = A5663750E63ABF21D2EA5FB0 /* watch-ferry-ship.jpg */; };
 		29CD077FD61B01EE4D3C9F46 /* alt-tunnel-runner.jpg in Resources */ = {isa = PBXBuildFile; fileRef = 5DD4DC4A716F252F2BC18CCD /* alt-tunnel-runner.jpg */; };
 		2A3F0FA769499017AC720C53 /* han-river-bridge.jpg in Resources */ = {isa = PBXBuildFile; fileRef = FAA5BDAA0BDDBEB45B97A36A /* han-river-bridge.jpg */; };
 		2A6C5A9053E1FF09F645C259 /* watch-arc-de-triomphe.jpg in Resources */ = {isa = PBXBuildFile; fileRef = B6C341BFB9FABCBE223CBD24 /* watch-arc-de-triomphe.jpg */; };
 		2AC9B14B81F3291CA50B183A /* watch-daily-number-stairs.jpg in Resources */ = {isa = PBXBuildFile; fileRef = 86B2B6EFAD295475B20FC960 /* watch-daily-number-stairs.jpg */; };
+		2B3324E3AA465C46BDF1AAFA /* basketball-court.jpg in Resources */ = {isa = PBXBuildFile; fileRef = BDE7C0992C226D9059EEA155 /* basketball-court.jpg */; };
 		2B9E70A6CF5ACE4262FA2AC3 /* watch-statue-of-liberty.jpg in Resources */ = {isa = PBXBuildFile; fileRef = B4F0FD7CAC091D1EDAD67D80 /* watch-statue-of-liberty.jpg */; };
 		2BC34E4F4627B82C92F0D581 /* watch-giraffe.jpg in Resources */ = {isa = PBXBuildFile; fileRef = C63451FBCAD20313FBC5E7AA /* watch-giraffe.jpg */; };
 		2BD7995DAF11F301381B0737 /* watch-canal.jpg in Resources */ = {isa = PBXBuildFile; fileRef = C2CEF66EEF4E46CF9BDE05BE /* watch-canal.jpg */; };
@@ -234,10 +237,12 @@
 		6B82A9C860BD3AD522D0A918 /* tram.jpg in Resources */ = {isa = PBXBuildFile; fileRef = 689F0C4EF63DFF443E5DD7C4 /* tram.jpg */; };
 		6CC49324605E883DA693F27E /* footbridge.jpg in Resources */ = {isa = PBXBuildFile; fileRef = 8977FB51C38C4DBDA707F601 /* footbridge.jpg */; };
 		6D802ACEFAA1B51F48E954B2 /* disc.jpg in Resources */ = {isa = PBXBuildFile; fileRef = 9D2B1709F655C9AD25D50109 /* disc.jpg */; };
+		6DF3B4273E50CC05CE359597 /* watch-bowling-lane.jpg in Resources */ = {isa = PBXBuildFile; fileRef = 1DAD7D94E8F1BD3100BDCE66 /* watch-bowling-lane.jpg */; };
 		6E7AF329D6AFDD639DAFFC6C /* watch-lightning.jpg in Resources */ = {isa = PBXBuildFile; fileRef = 80B51C671F51540ECE9EC013 /* watch-lightning.jpg */; };
 		6EFC187D53B7C22A3B3F253F /* FactumWatchApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 66FEBC450551226FA77D9AB0 /* FactumWatchApp.swift */; };
 		704F8A2531AF29BB0A3915A0 /* football-pitch.jpg in Resources */ = {isa = PBXBuildFile; fileRef = 882B07E5143381FDA92DF5C3 /* football-pitch.jpg */; };
 		7051DB42FC4407AC5109200D /* watch-mountain-peak.jpg in Resources */ = {isa = PBXBuildFile; fileRef = 271B06007704B38A90AE1AB6 /* watch-mountain-peak.jpg */; };
+		70AD52483F94C8085D9496B6 /* watch-ostrich.jpg in Resources */ = {isa = PBXBuildFile; fileRef = 3306BC5BE8EAE7C33E1CD1F2 /* watch-ostrich.jpg */; };
 		70CE7DDAB79D5B2EDB025461 /* FactumWatchWidgets.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = 7C191A5EA2C985CA8D3A3F82 /* FactumWatchWidgets.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
 		71F29BFEB94E36EF33A5D8CD /* TodayView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B810B4C442D17ABB51EA1EE0 /* TodayView.swift */; };
 		72EFCFD5B7DE371ECEA0D7E4 /* plane-wing.jpg in Resources */ = {isa = PBXBuildFile; fileRef = EFBE6B014C12EDC48AF6DA1F /* plane-wing.jpg */; };
@@ -338,6 +343,7 @@
 		989004018E60167A034A6B8D /* eiffel-tower.jpg in Resources */ = {isa = PBXBuildFile; fileRef = C946EECE7090F163B47C0799 /* eiffel-tower.jpg */; };
 		98C02DBA6CB0DFC3784A2DF4 /* watch-dead-sea.jpg in Resources */ = {isa = PBXBuildFile; fileRef = CDE242E736AB7DCB4BF584C8 /* watch-dead-sea.jpg */; };
 		99032434B891C61B965DB77E /* ProLegalLinks.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6390EC4250B75E5C1E3A881A /* ProLegalLinks.swift */; };
+		9A4A91A8865CB8B4EFEDF26B /* bowling-lane.jpg in Resources */ = {isa = PBXBuildFile; fileRef = 9BFDF83968C1292EE9D5E9FC /* bowling-lane.jpg */; };
 		9A75EF0CC3F5A4960642D35E /* giraffe.jpg in Resources */ = {isa = PBXBuildFile; fileRef = 3A3DC7426A1B6C2F13B384AB /* giraffe.jpg */; };
 		9AE08D513C91CFE8F01793EC /* plane-wing.jpg in Resources */ = {isa = PBXBuildFile; fileRef = EFBE6B014C12EDC48AF6DA1F /* plane-wing.jpg */; };
 		9B1F0E165A442C858E2A9EEB /* FactumContent in Frameworks */ = {isa = PBXBuildFile; productRef = 5F00A5AE44AA606BED39E8BC /* FactumContent */; };
@@ -381,6 +387,7 @@
 		AC10FCE3AB1027F9AD520FC2 /* GoFinishView.swift in Sources */ = {isa = PBXBuildFile; fileRef = D5C6A798D5EB7B2BA859F01C /* GoFinishView.swift */; };
 		AC9149A6ED206F7CEDF60EFB /* ferris-wheel.jpg in Resources */ = {isa = PBXBuildFile; fileRef = 2F17232766A7DC359B333EEE /* ferris-wheel.jpg */; };
 		AC97AAC800BDB35538B04F96 /* watch-taipei-101.jpg in Resources */ = {isa = PBXBuildFile; fileRef = D0C17FA708B1B39CA6625F12 /* watch-taipei-101.jpg */; };
+		AD1555C52D124A14ADA73036 /* watch-basketball-court.jpg in Resources */ = {isa = PBXBuildFile; fileRef = E2970D7AD35FF638FBFDEC98 /* watch-basketball-court.jpg */; };
 		AD47B380B6ED5ED528B2709D /* desert-dunes.jpg in Resources */ = {isa = PBXBuildFile; fileRef = A0D1C34BF544CD88211DA524 /* desert-dunes.jpg */; };
 		AD4F3802DDBB2F2042C4E7E8 /* TodayRevealClock.swift in Sources */ = {isa = PBXBuildFile; fileRef = D63A493EA983CB83D51299AB /* TodayRevealClock.swift */; };
 		AD5C27791BAACB196A48CBFB /* ShareImageTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1A3CD89C05C07A4BB7C22DA4 /* ShareImageTests.swift */; };
@@ -397,6 +404,7 @@
 		B7F7D562214D1A3FC3F400A6 /* horse.jpg in Resources */ = {isa = PBXBuildFile; fileRef = E060D35E6F7CBFC6099A2D87 /* horse.jpg */; };
 		B866BF3523DC7E9571D8EB86 /* watch-tower-bridge.jpg in Resources */ = {isa = PBXBuildFile; fileRef = AFFF42701D94A9A2A79B4D5F /* watch-tower-bridge.jpg */; };
 		B87891C08BC081C9178EF9D1 /* taipei-101.jpg in Resources */ = {isa = PBXBuildFile; fileRef = 623785ADC3E9CA7F03D25EC4 /* taipei-101.jpg */; };
+		B8A3F5AFE292D188BF64C047 /* ostrich.jpg in Resources */ = {isa = PBXBuildFile; fileRef = D4AC7525BED94FEAABDE506D /* ostrich.jpg */; };
 		B8F8A437F88465C109C754B5 /* redwoods.jpg in Resources */ = {isa = PBXBuildFile; fileRef = 6F363EE816B777233D911BED /* redwoods.jpg */; };
 		BA31B617A6E6776E55428A2F /* race-circuit.jpg in Resources */ = {isa = PBXBuildFile; fileRef = FE517AD0A8B063E9DC2C2E33 /* race-circuit.jpg */; };
 		BA78223E47AE6189CEF58EA2 /* FactumCore in Frameworks */ = {isa = PBXBuildFile; productRef = 99ABC3958554165B50033422 /* FactumCore */; };
@@ -541,6 +549,7 @@
 		FD0F50BF75FC75BD807E737E /* watch-bananas.jpg in Resources */ = {isa = PBXBuildFile; fileRef = 0801D302E9E8D39ED82AC3FA /* watch-bananas.jpg */; };
 		FD12E9E763124BADB275E992 /* watch-wildebeest.jpg in Resources */ = {isa = PBXBuildFile; fileRef = 9A0926A423FA20E84747C4EA /* watch-wildebeest.jpg */; };
 		FD37E73AB275067D80297725 /* alt-sun-runner.jpg in Resources */ = {isa = PBXBuildFile; fileRef = 3E5BBA231675EE8B04D6D5F5 /* alt-sun-runner.jpg */; };
+		FDC7A0931414A67ED9D28F3C /* ostrich.jpg in Resources */ = {isa = PBXBuildFile; fileRef = D4AC7525BED94FEAABDE506D /* ostrich.jpg */; };
 		FED71BD810281D7B74D96884 /* WatchTodayPages.swift in Sources */ = {isa = PBXBuildFile; fileRef = BAE8FAE69D6EFC242A8B2B90 /* WatchTodayPages.swift */; };
 /* End PBXBuildFile section */
 
@@ -649,6 +658,7 @@
 		1AB6BA5F9C81DCBC77BE91A8 /* lighthouse.jpg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = lighthouse.jpg; sourceTree = "<group>"; };
 		1C3AC1E2A89A4DC3003E7F7F /* cricket.jpg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = cricket.jpg; sourceTree = "<group>"; };
 		1D5F74C6DDF8CCA34715A50C /* FactumIntents.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FactumIntents.swift; sourceTree = "<group>"; };
+		1DAD7D94E8F1BD3100BDCE66 /* watch-bowling-lane.jpg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = "watch-bowling-lane.jpg"; sourceTree = "<group>"; };
 		1E402411FA603BE4F3AE46F4 /* red-bus.jpg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = "red-bus.jpg"; sourceTree = "<group>"; };
 		20404443AFC5BCA17B3EE831 /* wheelchair-race.jpg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = "wheelchair-race.jpg"; sourceTree = "<group>"; };
 		20DDE1FBE4FBB96F62D74158 /* watch-temple-columns.jpg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = "watch-temple-columns.jpg"; sourceTree = "<group>"; };
@@ -683,6 +693,7 @@
 		31BB4B1662A793C088A02EF1 /* watch-cheetah.jpg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = "watch-cheetah.jpg"; sourceTree = "<group>"; };
 		31EEA7F7F91A42A01EB61973 /* watch-burj-khalifa.jpg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = "watch-burj-khalifa.jpg"; sourceTree = "<group>"; };
 		32D713EDD1F387303D2B85C5 /* sphinx.jpg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = sphinx.jpg; sourceTree = "<group>"; };
+		3306BC5BE8EAE7C33E1CD1F2 /* watch-ostrich.jpg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = "watch-ostrich.jpg"; sourceTree = "<group>"; };
 		33A65DDA28D15E18D5B3591A /* RunLiveActivity.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RunLiveActivity.swift; sourceTree = "<group>"; };
 		342C0A9F1F495F478685AE32 /* watch-whale.jpg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = "watch-whale.jpg"; sourceTree = "<group>"; };
 		3602A782055FEBCD735DB10F /* red-desert.jpg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = "red-desert.jpg"; sourceTree = "<group>"; };
@@ -829,6 +840,7 @@
 		9A0926A423FA20E84747C4EA /* watch-wildebeest.jpg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = "watch-wildebeest.jpg"; sourceTree = "<group>"; };
 		9AF4282336CD364B2389E39F /* watch-reindeer.jpg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = "watch-reindeer.jpg"; sourceTree = "<group>"; };
 		9BA2A77EFCAAA364E122B51E /* watch-honeybee.jpg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = "watch-honeybee.jpg"; sourceTree = "<group>"; };
+		9BFDF83968C1292EE9D5E9FC /* bowling-lane.jpg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = "bowling-lane.jpg"; sourceTree = "<group>"; };
 		9C97E58665E56763390C4601 /* arc-de-triomphe.jpg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = "arc-de-triomphe.jpg"; sourceTree = "<group>"; };
 		9CD8BEBB86F5DFB5500A28F6 /* watch-footbridge.jpg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = "watch-footbridge.jpg"; sourceTree = "<group>"; };
 		9D2B1709F655C9AD25D50109 /* disc.jpg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = disc.jpg; sourceTree = "<group>"; };
@@ -885,6 +897,7 @@
 		BCF491B8CC9271A580EDBA03 /* WatchHandoffViews.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WatchHandoffViews.swift; sourceTree = "<group>"; };
 		BD29AA41BDBCBC048228527E /* watch-night-market.jpg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = "watch-night-market.jpg"; sourceTree = "<group>"; };
 		BD3E7397EC6DAAB2C4A2A537 /* watch-wombat.jpg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = "watch-wombat.jpg"; sourceTree = "<group>"; };
+		BDE7C0992C226D9059EEA155 /* basketball-court.jpg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = "basketball-court.jpg"; sourceTree = "<group>"; };
 		C125EACF25D5459F75510053 /* watch-metro.jpg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = "watch-metro.jpg"; sourceTree = "<group>"; };
 		C2CEF66EEF4E46CF9BDE05BE /* watch-canal.jpg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = "watch-canal.jpg"; sourceTree = "<group>"; };
 		C31893C4447F5D9E0B105BB5 /* manhattan.jpg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = manhattan.jpg; sourceTree = "<group>"; };
@@ -909,6 +922,7 @@
 		D0C17FA708B1B39CA6625F12 /* watch-taipei-101.jpg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = "watch-taipei-101.jpg"; sourceTree = "<group>"; };
 		D30E286EFBC72253DD68C8E9 /* CollectionDetailView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CollectionDetailView.swift; sourceTree = "<group>"; };
 		D398F8D2070FF22FE53B5ACE /* grand-canyon.jpg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = "grand-canyon.jpg"; sourceTree = "<group>"; };
+		D4AC7525BED94FEAABDE506D /* ostrich.jpg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = ostrich.jpg; sourceTree = "<group>"; };
 		D5C6A798D5EB7B2BA859F01C /* GoFinishView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GoFinishView.swift; sourceTree = "<group>"; };
 		D5D81E983538F49A98289C20 /* biplane.jpg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = biplane.jpg; sourceTree = "<group>"; };
 		D6175C4B77279B81CAED1A58 /* Factum.storekit */ = {isa = PBXFileReference; path = Factum.storekit; sourceTree = "<group>"; };
@@ -936,6 +950,7 @@
 		E11E217CAEC95F737AAE29EC /* cheetah.jpg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = cheetah.jpg; sourceTree = "<group>"; };
 		E17747CD72D2CAC927F6D060 /* pyramid.jpg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = pyramid.jpg; sourceTree = "<group>"; };
 		E1F3C69B836791F3FF61B701 /* watch-alt-orange-runner.jpg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = "watch-alt-orange-runner.jpg"; sourceTree = "<group>"; };
+		E2970D7AD35FF638FBFDEC98 /* watch-basketball-court.jpg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = "watch-basketball-court.jpg"; sourceTree = "<group>"; };
 		E2FAB0D8EF02DC3FDE0222E8 /* WatchBackdrop.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WatchBackdrop.swift; sourceTree = "<group>"; };
 		E3C115CB462A59C7252A2347 /* LanguageScreenshotTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LanguageScreenshotTests.swift; sourceTree = "<group>"; };
 		E3F812D30D7B8B8ACC382F0C /* running-track.jpg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = "running-track.jpg"; sourceTree = "<group>"; };
@@ -1143,9 +1158,11 @@
 				FE0D709246E8F0BA3AE0DDD8 /* balloon.jpg */,
 				7D9A84227D368C79DB998B3E /* bananas.jpg */,
 				11C3F24F02A2E38DA04974BA /* baseball.jpg */,
+				BDE7C0992C226D9059EEA155 /* basketball-court.jpg */,
 				66168EE912A62A8757E26F8F /* beach.jpg */,
 				D5D81E983538F49A98289C20 /* biplane.jpg */,
 				2CB4FED1610BACB3CFDC9DB5 /* boulevard.jpg */,
+				9BFDF83968C1292EE9D5E9FC /* bowling-lane.jpg */,
 				89E75932B08FE27C5F887CA4 /* brandenburg-gate.jpg */,
 				2352650BB4E7C1B8A5B9A24D /* brooklyn-bridge.jpg */,
 				13FC780C74B07038E140B1CB /* burj-khalifa.jpg */,
@@ -1212,6 +1229,7 @@
 				DA28ED29EDF66592B0BE4429 /* old-alley.jpg */,
 				B1DDAE3358313587FD5E92DA /* onboarding-teal-runner.jpg */,
 				5BF6AB528DF2A3FE6500018E /* open-water.jpg */,
+				D4AC7525BED94FEAABDE506D /* ostrich.jpg */,
 				29D6D8523D25E2E5D853B388 /* parachute.jpg */,
 				608EDB9A7C50F31916468EBA /* penguins.jpg */,
 				49D418C87A4A816752A15A88 /* phone.jpg */,
@@ -1323,9 +1341,11 @@
 				1969FCF2EF3D348687E13FD0 /* watch-balloon.jpg */,
 				0801D302E9E8D39ED82AC3FA /* watch-bananas.jpg */,
 				73D71A805142BBF127160A5C /* watch-baseball.jpg */,
+				E2970D7AD35FF638FBFDEC98 /* watch-basketball-court.jpg */,
 				6288FE0D7591D369D9440E02 /* watch-beach.jpg */,
 				AC26CEAC267F377C4769834F /* watch-biplane.jpg */,
 				A5DEFA3ABFE0E861826CA1F9 /* watch-boulevard.jpg */,
+				1DAD7D94E8F1BD3100BDCE66 /* watch-bowling-lane.jpg */,
 				3E50DFA0FD9AFBD24212E372 /* watch-brandenburg-gate.jpg */,
 				5D640A551EEE1041BFA235D2 /* watch-brooklyn-bridge.jpg */,
 				31EEA7F7F91A42A01EB61973 /* watch-burj-khalifa.jpg */,
@@ -1392,6 +1412,7 @@
 				9EA74BBDFA077BFFE8BC7AAE /* watch-old-alley.jpg */,
 				A1CEDE2BDA4CEADC660BEE56 /* watch-onboarding-teal-runner.jpg */,
 				6D931BF96EDC02A563E3EDC9 /* watch-open-water.jpg */,
+				3306BC5BE8EAE7C33E1CD1F2 /* watch-ostrich.jpg */,
 				594D49CAE17720897DDC1572 /* watch-parachute.jpg */,
 				CDFA86E13792F9C2209EF8A9 /* watch-penguins.jpg */,
 				E647119095B5FEB2454A88F4 /* watch-phone.jpg */,
@@ -1902,9 +1923,11 @@
 				76477396B7D8219E7FB785BF /* balloon.jpg in Resources */,
 				CE4BEAC15AE38E8A080CF69C /* bananas.jpg in Resources */,
 				5EE9E38D13EE3176FA83E96A /* baseball.jpg in Resources */,
+				297BA1F5FF77B7A45458A8AF /* basketball-court.jpg in Resources */,
 				DA3D5A2DC31029A615E53F49 /* beach.jpg in Resources */,
 				CF812276BF8C62367C18A3A8 /* biplane.jpg in Resources */,
 				56E1448F27D2CB22CE3D82E5 /* boulevard.jpg in Resources */,
+				2593BF7A05C6CB2094A602FB /* bowling-lane.jpg in Resources */,
 				73F669BBD3B634A7879F3587 /* brandenburg-gate.jpg in Resources */,
 				5CF402B34C04A4C0D06F9249 /* brooklyn-bridge.jpg in Resources */,
 				88DB03E742B1D60430B68E84 /* burj-khalifa.jpg in Resources */,
@@ -1971,6 +1994,7 @@
 				A028DA9404901AE044A5E15C /* old-alley.jpg in Resources */,
 				E404E3622B202B9B532AE3B2 /* onboarding-teal-runner.jpg in Resources */,
 				83B38C4B9E42FF108BCEE215 /* open-water.jpg in Resources */,
+				FDC7A0931414A67ED9D28F3C /* ostrich.jpg in Resources */,
 				891E1FD80DE496E2C8D3EB62 /* parachute.jpg in Resources */,
 				A4FA63EF42C9F471549C2C9B /* penguins.jpg in Resources */,
 				3EBDBA3DFBAA9C57EEEB1502 /* phone.jpg in Resources */,
@@ -2058,9 +2082,11 @@
 				7A22D0265A4E9EEA76BDABCF /* watch-balloon.jpg in Resources */,
 				FD0F50BF75FC75BD807E737E /* watch-bananas.jpg in Resources */,
 				73C05BF4218F634AFC8A56C6 /* watch-baseball.jpg in Resources */,
+				AD1555C52D124A14ADA73036 /* watch-basketball-court.jpg in Resources */,
 				1FF344952607F611303AEADA /* watch-beach.jpg in Resources */,
 				9E5B7951866C5B62BE94D035 /* watch-biplane.jpg in Resources */,
 				51F7D82E079AAF3DE5990048 /* watch-boulevard.jpg in Resources */,
+				6DF3B4273E50CC05CE359597 /* watch-bowling-lane.jpg in Resources */,
 				E4F5CD45292D24C102F8ADDE /* watch-brandenburg-gate.jpg in Resources */,
 				F86876B1210F24694A6F1F25 /* watch-brooklyn-bridge.jpg in Resources */,
 				7994D9E371217065FF3FE246 /* watch-burj-khalifa.jpg in Resources */,
@@ -2127,6 +2153,7 @@
 				536E3DA7DECC742937F20851 /* watch-old-alley.jpg in Resources */,
 				CEF9F4FA62A512B3C500FD3A /* watch-onboarding-teal-runner.jpg in Resources */,
 				CF8F23415AE1E98478015E45 /* watch-open-water.jpg in Resources */,
+				70AD52483F94C8085D9496B6 /* watch-ostrich.jpg in Resources */,
 				DABF49233E09DE72B18F3E55 /* watch-parachute.jpg in Resources */,
 				3D17125F2C7F7D1DC1F1F58B /* watch-penguins.jpg in Resources */,
 				7AD4095D68ABEFB2E0F62055 /* watch-phone.jpg in Resources */,
@@ -2221,9 +2248,11 @@
 				1A53D3A5EC43FC8FCDFF2BDE /* balloon.jpg in Resources */,
 				EA1981DC889905E43D9FFEC4 /* bananas.jpg in Resources */,
 				9DAC033A1EF195ABAB3F34D4 /* baseball.jpg in Resources */,
+				2B3324E3AA465C46BDF1AAFA /* basketball-court.jpg in Resources */,
 				2C80348EC73408E1C2B1F06D /* beach.jpg in Resources */,
 				738EAE2C97489AED842AAC8C /* biplane.jpg in Resources */,
 				79A62F2A235C9652D7278373 /* boulevard.jpg in Resources */,
+				9A4A91A8865CB8B4EFEDF26B /* bowling-lane.jpg in Resources */,
 				51CD3AE7A60F770A2C40E6FC /* brandenburg-gate.jpg in Resources */,
 				DD4C681F5D7762B4E3D4A4C7 /* brooklyn-bridge.jpg in Resources */,
 				928CDA6E818BFB206D095873 /* burj-khalifa.jpg in Resources */,
@@ -2290,6 +2319,7 @@
 				7AA804E218BD7265FB982FD5 /* old-alley.jpg in Resources */,
 				9E482E00B3687EB3B8F11FFE /* onboarding-teal-runner.jpg in Resources */,
 				79FFF42DD65D5C9E86791171 /* open-water.jpg in Resources */,
+				B8A3F5AFE292D188BF64C047 /* ostrich.jpg in Resources */,
 				0052C0E9B50543CB7C5448C9 /* parachute.jpg in Resources */,
 				6316E3A990B862877EB91DB4 /* penguins.jpg in Resources */,
 				9E57C063134BE2F4D07D2726 /* phone.jpg in Resources */,

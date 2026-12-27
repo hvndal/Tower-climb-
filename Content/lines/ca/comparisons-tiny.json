@@ -1,0 +1,245 @@
+{
+ "giraffe_neck_length": {
+  "exact": {
+   "you": "Has recorregut la llargada d’un coll de girafa.",
+   "me": "He recorregut la llargada d’un coll de girafa."
+  },
+  "almost": {
+   "you": "Gairebé has recorregut la llargada d’un coll de girafa.",
+   "me": "Gairebé he recorregut la llargada d’un coll de girafa."
+  },
+  "multiple": {
+   "you": "Has recorregut {n} vegades la llargada d’un coll de girafa.",
+   "me": "He recorregut {n} vegades la llargada d’un coll de girafa."
+  },
+  "almost_multiple": {
+   "you": "Gairebé has recorregut {n} vegades la llargada d’un coll de girafa.",
+   "me": "Gairebé he recorregut {n} vegades la llargada d’un coll de girafa."
+  },
+  "more": {
+   "you": "Has recorregut la llargada d’un coll de girafa, i encara més.",
+   "me": "He recorregut la llargada d’un coll de girafa, i encara més."
+  },
+  "more_multiple": {
+   "you": "Has recorregut més de {n} vegades la llargada d’un coll de girafa.",
+   "me": "He recorregut més de {n} vegades la llargada d’un coll de girafa."
+  },
+  "detail": "Fins a 2,4 m de coll, i l’has passat sencer. Ovació dempeus des de molt amunt."
+ },
+ "ostrich_stride": {
+  "exact": {
+   "you": "Has recorregut la llargada d’una gambada d’estruç a la carrera.",
+   "me": "He recorregut la llargada d’una gambada d’estruç a la carrera."
+  },
+  "almost": {
+   "you": "Gairebé has recorregut la llargada d’una gambada d’estruç a la carrera.",
+   "me": "Gairebé he recorregut la llargada d’una gambada d’estruç a la carrera."
+  },
+  "multiple": {
+   "you": "Has recorregut {n} vegades la llargada d’una gambada d’estruç a la carrera.",
+   "me": "He recorregut {n} vegades la llargada d’una gambada d’estruç a la carrera."
+  },
+  "almost_multiple": {
+   "you": "Gairebé has recorregut {n} vegades la llargada d’una gambada d’estruç a la carrera.",
+   "me": "Gairebé he recorregut {n} vegades la llargada d’una gambada d’estruç a la carrera."
+  },
+  "more": {
+   "you": "Has recorregut la llargada d’una gambada d’estruç a la carrera, i encara més.",
+   "me": "He recorregut la llargada d’una gambada d’estruç a la carrera, i encara més."
+  },
+  "more_multiple": {
+   "you": "Has recorregut més de {n} vegades la llargada d’una gambada d’estruç a la carrera.",
+   "me": "He recorregut més de {n} vegades la llargada d’una gambada d’estruç a la carrera."
+  },
+  "detail": "A tota velocitat, un estruç fa fins a 5 m per gambada. Tu n’has fet unes quantes, i s’hi val."
+ },
+ "baseball_bat_length": {
+  "exact": {
+   "you": "Has recorregut la llargada del bat de beisbol més llarg permès.",
+   "me": "He recorregut la llargada del bat de beisbol més llarg permès."
+  },
+  "almost": {
+   "you": "Gairebé has recorregut la llargada del bat de beisbol més llarg permès.",
+   "me": "Gairebé he recorregut la llargada del bat de beisbol més llarg permès."
+  },
+  "multiple": {
+   "you": "Has recorregut {n} vegades la llargada del bat de beisbol més llarg permès.",
+   "me": "He recorregut {n} vegades la llargada del bat de beisbol més llarg permès."
+  },
+  "almost_multiple": {
+   "you": "Gairebé has recorregut {n} vegades la llargada del bat de beisbol més llarg permès.",
+   "me": "Gairebé he recorregut {n} vegades la llargada del bat de beisbol més llarg permès."
+  },
+  "more": {
+   "you": "Has recorregut la llargada del bat de beisbol més llarg permès, i encara més.",
+   "me": "He recorregut la llargada del bat de beisbol més llarg permès, i encara més."
+  },
+  "more_multiple": {
+   "you": "Has recorregut més de {n} vegades la llargada del bat de beisbol més llarg permès.",
+   "me": "He recorregut més de {n} vegades la llargada del bat de beisbol més llarg permès."
+  },
+  "detail": "El reglament atura el bat a 1,07 m. A tu no t’atura ningú."
+ },
+ "bowling_lane_length": {
+  "exact": {
+   "you": "Has recorregut la llargada d’una pista de bitlles.",
+   "me": "He recorregut la llargada d’una pista de bitlles."
+  },
+  "almost": {
+   "you": "Gairebé has recorregut la llargada d’una pista de bitlles.",
+   "me": "Gairebé he recorregut la llargada d’una pista de bitlles."
+  },
+  "multiple": {
+   "you": "Has recorregut {n} vegades la llargada d’una pista de bitlles.",
+   "me": "He recorregut {n} vegades la llargada d’una pista de bitlles."
+  },
+  "almost_multiple": {
+   "you": "Gairebé has recorregut {n} vegades la llargada d’una pista de bitlles.",
+   "me": "Gairebé he recorregut {n} vegades la llargada d’una pista de bitlles."
+  },
+  "more": {
+   "you": "Has recorregut la llargada d’una pista de bitlles, i encara més.",
+   "me": "He recorregut la llargada d’una pista de bitlles, i encara més."
+  },
+  "more_multiple": {
+   "you": "Has recorregut més de {n} vegades la llargada d’una pista de bitlles.",
+   "me": "He recorregut més de {n} vegades la llargada d’una pista de bitlles."
+  },
+  "detail": "18,29 m de la línia de falta a la primera bitlla. Cap canal a la vista."
+ },
+ "nba_court_length": {
+  "exact": {
+   "you": "Has recorregut la llargada d’una pista de bàsquet de l’NBA.",
+   "me": "He recorregut la llargada d’una pista de bàsquet de l’NBA."
+  },
+  "almost": {
+   "you": "Gairebé has recorregut la llargada d’una pista de bàsquet de l’NBA.",
+   "me": "Gairebé he recorregut la llargada d’una pista de bàsquet de l’NBA."
+  },
+  "multiple": {
+   "you": "Has recorregut {n} vegades la llargada d’una pista de bàsquet de l’NBA.",
+   "me": "He recorregut {n} vegades la llargada d’una pista de bàsquet de l’NBA."
+  },
+  "almost_multiple": {
+   "you": "Gairebé has recorregut {n} vegades la llargada d’una pista de bàsquet de l’NBA.",
+   "me": "Gairebé he recorregut {n} vegades la llargada d’una pista de bàsquet de l’NBA."
+  },
+  "more": {
+   "you": "Has recorregut la llargada d’una pista de bàsquet de l’NBA, i encara més.",
+   "me": "He recorregut la llargada d’una pista de bàsquet de l’NBA, i encara més."
+  },
+  "more_multiple": {
+   "you": "Has recorregut més de {n} vegades la llargada d’una pista de bàsquet de l’NBA.",
+   "me": "He recorregut més de {n} vegades la llargada d’una pista de bàsquet de l’NBA."
+  },
+  "detail": "28,65 m d’un extrem a l’altre. Sense haver de botar la pilota."
+ },
+ "blue_whale_length": {
+  "exact": {
+   "you": "Has recorregut la llargada de la balena blava més llarga mai mesurada.",
+   "me": "He recorregut la llargada de la balena blava més llarga mai mesurada."
+  },
+  "almost": {
+   "you": "Gairebé has recorregut la llargada de la balena blava més llarga mai mesurada.",
+   "me": "Gairebé he recorregut la llargada de la balena blava més llarga mai mesurada."
+  },
+  "multiple": {
+   "you": "Has recorregut {n} vegades la llargada de la balena blava més llarga mai mesurada.",
+   "me": "He recorregut {n} vegades la llargada de la balena blava més llarga mai mesurada."
+  },
+  "almost_multiple": {
+   "you": "Gairebé has recorregut {n} vegades la llargada de la balena blava més llarga mai mesurada.",
+   "me": "Gairebé he recorregut {n} vegades la llargada de la balena blava més llarga mai mesurada."
+  },
+  "more": {
+   "you": "Has recorregut la llargada de la balena blava més llarga mai mesurada, i encara més.",
+   "me": "He recorregut la llargada de la balena blava més llarga mai mesurada, i encara més."
+  },
+  "more_multiple": {
+   "you": "Has recorregut més de {n} vegades la llargada de la balena blava més llarga mai mesurada.",
+   "me": "He recorregut més de {n} vegades la llargada de la balena blava més llarga mai mesurada."
+  },
+  "detail": "29,9 m del morro a la cua. Això és molta balena."
+ },
+ "jumbo_jet_length": {
+  "exact": {
+   "you": "Has recorregut la llargada d’un avió jumbo.",
+   "me": "He recorregut la llargada d’un avió jumbo."
+  },
+  "almost": {
+   "you": "Gairebé has recorregut la llargada d’un avió jumbo.",
+   "me": "Gairebé he recorregut la llargada d’un avió jumbo."
+  },
+  "multiple": {
+   "you": "Has recorregut {n} vegades la llargada d’un avió jumbo.",
+   "me": "He recorregut {n} vegades la llargada d’un avió jumbo."
+  },
+  "almost_multiple": {
+   "you": "Gairebé has recorregut {n} vegades la llargada d’un avió jumbo.",
+   "me": "Gairebé he recorregut {n} vegades la llargada d’un avió jumbo."
+  },
+  "more": {
+   "you": "Has recorregut la llargada d’un avió jumbo, i encara més.",
+   "me": "He recorregut la llargada d’un avió jumbo, i encara més."
+  },
+  "more_multiple": {
+   "you": "Has recorregut més de {n} vegades la llargada d’un avió jumbo.",
+   "me": "He recorregut més de {n} vegades la llargada d’un avió jumbo."
+  },
+  "detail": "Un Boeing 747-8 fa 76,25 m. Sense targeta d’embarcament."
+ },
+ "racing_snail_hour": {
+  "exact": {
+   "you": "Has recorregut la llargada d’una hora de rastre d’un cargol de curses.",
+   "me": "He recorregut la llargada d’una hora de rastre d’un cargol de curses."
+  },
+  "almost": {
+   "you": "Gairebé has recorregut la llargada d’una hora de rastre d’un cargol de curses.",
+   "me": "Gairebé he recorregut la llargada d’una hora de rastre d’un cargol de curses."
+  },
+  "multiple": {
+   "you": "Has recorregut {n} vegades la llargada d’una hora de rastre d’un cargol de curses.",
+   "me": "He recorregut {n} vegades la llargada d’una hora de rastre d’un cargol de curses."
+  },
+  "almost_multiple": {
+   "you": "Gairebé has recorregut {n} vegades la llargada d’una hora de rastre d’un cargol de curses.",
+   "me": "Gairebé he recorregut {n} vegades la llargada d’una hora de rastre d’un cargol de curses."
+  },
+  "more": {
+   "you": "Has recorregut la llargada d’una hora de rastre d’un cargol de curses, i encara més.",
+   "me": "He recorregut la llargada d’una hora de rastre d’un cargol de curses, i encara més."
+  },
+  "more_multiple": {
+   "you": "Has recorregut més de {n} vegades la llargada d’una hora de rastre d’un cargol de curses.",
+   "me": "He recorregut més de {n} vegades la llargada d’una hora de rastre d’un cargol de curses."
+  },
+  "detail": "Els cargols de curses arriben a 2,4 mm per segon. En una hora són 8,64 m. Apa!"
+ },
+ "tortoise_ten_minutes": {
+  "exact": {
+   "you": "Has recorregut la llargada d’una passejada de deu minuts d’una tortuga gegant.",
+   "me": "He recorregut la llargada d’una passejada de deu minuts d’una tortuga gegant."
+  },
+  "almost": {
+   "you": "Gairebé has recorregut la llargada d’una passejada de deu minuts d’una tortuga gegant.",
+   "me": "Gairebé he recorregut la llargada d’una passejada de deu minuts d’una tortuga gegant."
+  },
+  "multiple": {
+   "you": "Has recorregut {n} vegades la llargada d’una passejada de deu minuts d’una tortuga gegant.",
+   "me": "He recorregut {n} vegades la llargada d’una passejada de deu minuts d’una tortuga gegant."
+  },
+  "almost_multiple": {
+   "you": "Gairebé has recorregut {n} vegades la llargada d’una passejada de deu minuts d’una tortuga gegant.",
+   "me": "Gairebé he recorregut {n} vegades la llargada d’una passejada de deu minuts d’una tortuga gegant."
+  },
+  "more": {
+   "you": "Has recorregut la llargada d’una passejada de deu minuts d’una tortuga gegant, i encara més.",
+   "me": "He recorregut la llargada d’una passejada de deu minuts d’una tortuga gegant, i encara més."
+  },
+  "more_multiple": {
+   "you": "Has recorregut més de {n} vegades la llargada d’una passejada de deu minuts d’una tortuga gegant.",
+   "me": "He recorregut més de {n} vegades la llargada d’una passejada de deu minuts d’una tortuga gegant."
+  },
+  "detail": "Una tortuga gegant de les Galápagos passeja uns 50 m en deu minuts. Vas en molt bona companyia."
+ }
+}

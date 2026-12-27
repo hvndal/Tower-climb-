@@ -55,6 +55,12 @@ struct GoLiveView: View {
                 .padding(.bottom, 6)
             }
         }
+        .overlay {
+            if let celebration {
+                CelebrationOverlay(cheer: L10n.string("celebrate.cheer"))
+                    .id(celebration)
+            }
+        }
         // The numbers are already huge; this keeps them on screen at the largest sizes.
         .dynamicTypeSize(...DynamicTypeSize.accessibility3)
     }
@@ -69,7 +75,8 @@ struct GoLiveView: View {
                     if let location = hit.location {
                         RoutePin(
                             location, label: GoText.standaloneName(hit.featID),
-                            isNewest: hit.featID == state.hits.last?.featID)
+                            isNewest: hit.featID == state.hits.last?.featID,
+                            photo: model.goPhoto(featID: hit.featID)?.image)
                     }
                 }
             }

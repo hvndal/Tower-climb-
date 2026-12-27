@@ -1,0 +1,245 @@
+{
+ "giraffe_neck_length": {
+  "exact": {
+   "you": "Du hast die Länge eines Giraffenhalses zurückgelegt.",
+   "me": "Ich habe die Länge eines Giraffenhalses zurückgelegt."
+  },
+  "almost": {
+   "you": "Du hast fast die Länge eines Giraffenhalses zurückgelegt.",
+   "me": "Ich habe fast die Länge eines Giraffenhalses zurückgelegt."
+  },
+  "multiple": {
+   "you": "Du hast {n}mal die Länge eines Giraffenhalses zurückgelegt.",
+   "me": "Ich habe {n}mal die Länge eines Giraffenhalses zurückgelegt."
+  },
+  "almost_multiple": {
+   "you": "Du hast fast {n}mal die Länge eines Giraffenhalses zurückgelegt.",
+   "me": "Ich habe fast {n}mal die Länge eines Giraffenhalses zurückgelegt."
+  },
+  "more": {
+   "you": "Du hast die Länge eines Giraffenhalses zurückgelegt und noch etwas mehr.",
+   "me": "Ich habe die Länge eines Giraffenhalses zurückgelegt und noch etwas mehr."
+  },
+  "more_multiple": {
+   "you": "Du hast mehr als {n}mal die Länge eines Giraffenhalses zurückgelegt.",
+   "me": "Ich habe mehr als {n}mal die Länge eines Giraffenhalses zurückgelegt."
+  },
+  "detail": "Bis zu 2,4 m Hals, und du bist an allem vorbei. Stehende Ovationen von ganz oben."
+ },
+ "ostrich_stride": {
+  "exact": {
+   "you": "Du hast die Länge eines Straußenschritts im Sprint zurückgelegt.",
+   "me": "Ich habe die Länge eines Straußenschritts im Sprint zurückgelegt."
+  },
+  "almost": {
+   "you": "Du hast fast die Länge eines Straußenschritts im Sprint zurückgelegt.",
+   "me": "Ich habe fast die Länge eines Straußenschritts im Sprint zurückgelegt."
+  },
+  "multiple": {
+   "you": "Du hast {n}mal die Länge eines Straußenschritts im Sprint zurückgelegt.",
+   "me": "Ich habe {n}mal die Länge eines Straußenschritts im Sprint zurückgelegt."
+  },
+  "almost_multiple": {
+   "you": "Du hast fast {n}mal die Länge eines Straußenschritts im Sprint zurückgelegt.",
+   "me": "Ich habe fast {n}mal die Länge eines Straußenschritts im Sprint zurückgelegt."
+  },
+  "more": {
+   "you": "Du hast die Länge eines Straußenschritts im Sprint zurückgelegt und noch etwas mehr.",
+   "me": "Ich habe die Länge eines Straußenschritts im Sprint zurückgelegt und noch etwas mehr."
+  },
+  "more_multiple": {
+   "you": "Du hast mehr als {n}mal die Länge eines Straußenschritts im Sprint zurückgelegt.",
+   "me": "Ich habe mehr als {n}mal die Länge eines Straußenschritts im Sprint zurückgelegt."
+  },
+  "detail": "Im vollen Lauf schafft ein Strauß bis zu 5 m pro Schritt. Du durftest dir ein paar mehr nehmen."
+ },
+ "baseball_bat_length": {
+  "exact": {
+   "you": "Du hast die Länge des längsten erlaubten Baseballschlägers zurückgelegt.",
+   "me": "Ich habe die Länge des längsten erlaubten Baseballschlägers zurückgelegt."
+  },
+  "almost": {
+   "you": "Du hast fast die Länge des längsten erlaubten Baseballschlägers zurückgelegt.",
+   "me": "Ich habe fast die Länge des längsten erlaubten Baseballschlägers zurückgelegt."
+  },
+  "multiple": {
+   "you": "Du hast {n}mal die Länge des längsten erlaubten Baseballschlägers zurückgelegt.",
+   "me": "Ich habe {n}mal die Länge des längsten erlaubten Baseballschlägers zurückgelegt."
+  },
+  "almost_multiple": {
+   "you": "Du hast fast {n}mal die Länge des längsten erlaubten Baseballschlägers zurückgelegt.",
+   "me": "Ich habe fast {n}mal die Länge des längsten erlaubten Baseballschlägers zurückgelegt."
+  },
+  "more": {
+   "you": "Du hast die Länge des längsten erlaubten Baseballschlägers zurückgelegt und noch etwas mehr.",
+   "me": "Ich habe die Länge des längsten erlaubten Baseballschlägers zurückgelegt und noch etwas mehr."
+  },
+  "more_multiple": {
+   "you": "Du hast mehr als {n}mal die Länge des längsten erlaubten Baseballschlägers zurückgelegt.",
+   "me": "Ich habe mehr als {n}mal die Länge des längsten erlaubten Baseballschlägers zurückgelegt."
+  },
+  "detail": "Die Regeln stoppen einen Schläger bei 1,07 m. Dich stoppt niemand."
+ },
+ "bowling_lane_length": {
+  "exact": {
+   "you": "Du hast die Länge einer Bowlingbahn zurückgelegt.",
+   "me": "Ich habe die Länge einer Bowlingbahn zurückgelegt."
+  },
+  "almost": {
+   "you": "Du hast fast die Länge einer Bowlingbahn zurückgelegt.",
+   "me": "Ich habe fast die Länge einer Bowlingbahn zurückgelegt."
+  },
+  "multiple": {
+   "you": "Du hast {n}mal die Länge einer Bowlingbahn zurückgelegt.",
+   "me": "Ich habe {n}mal die Länge einer Bowlingbahn zurückgelegt."
+  },
+  "almost_multiple": {
+   "you": "Du hast fast {n}mal die Länge einer Bowlingbahn zurückgelegt.",
+   "me": "Ich habe fast {n}mal die Länge einer Bowlingbahn zurückgelegt."
+  },
+  "more": {
+   "you": "Du hast die Länge einer Bowlingbahn zurückgelegt und noch etwas mehr.",
+   "me": "Ich habe die Länge einer Bowlingbahn zurückgelegt und noch etwas mehr."
+  },
+  "more_multiple": {
+   "you": "Du hast mehr als {n}mal die Länge einer Bowlingbahn zurückgelegt.",
+   "me": "Ich habe mehr als {n}mal die Länge einer Bowlingbahn zurückgelegt."
+  },
+  "detail": "18,29 m von der Foullinie bis zum ersten Pin. Weit und breit keine Rinne."
+ },
+ "nba_court_length": {
+  "exact": {
+   "you": "Du hast die Länge eines NBA-Basketballfelds zurückgelegt.",
+   "me": "Ich habe die Länge eines NBA-Basketballfelds zurückgelegt."
+  },
+  "almost": {
+   "you": "Du hast fast die Länge eines NBA-Basketballfelds zurückgelegt.",
+   "me": "Ich habe fast die Länge eines NBA-Basketballfelds zurückgelegt."
+  },
+  "multiple": {
+   "you": "Du hast {n}mal die Länge eines NBA-Basketballfelds zurückgelegt.",
+   "me": "Ich habe {n}mal die Länge eines NBA-Basketballfelds zurückgelegt."
+  },
+  "almost_multiple": {
+   "you": "Du hast fast {n}mal die Länge eines NBA-Basketballfelds zurückgelegt.",
+   "me": "Ich habe fast {n}mal die Länge eines NBA-Basketballfelds zurückgelegt."
+  },
+  "more": {
+   "you": "Du hast die Länge eines NBA-Basketballfelds zurückgelegt und noch etwas mehr.",
+   "me": "Ich habe die Länge eines NBA-Basketballfelds zurückgelegt und noch etwas mehr."
+  },
+  "more_multiple": {
+   "you": "Du hast mehr als {n}mal die Länge eines NBA-Basketballfelds zurückgelegt.",
+   "me": "Ich habe mehr als {n}mal die Länge eines NBA-Basketballfelds zurückgelegt."
+  },
+  "detail": "28,65 m von einem Ende zum anderen. Dribbeln war nicht nötig."
+ },
+ "blue_whale_length": {
+  "exact": {
+   "you": "Du hast die Länge des längsten je vermessenen Blauwals zurückgelegt.",
+   "me": "Ich habe die Länge des längsten je vermessenen Blauwals zurückgelegt."
+  },
+  "almost": {
+   "you": "Du hast fast die Länge des längsten je vermessenen Blauwals zurückgelegt.",
+   "me": "Ich habe fast die Länge des längsten je vermessenen Blauwals zurückgelegt."
+  },
+  "multiple": {
+   "you": "Du hast {n}mal die Länge des längsten je vermessenen Blauwals zurückgelegt.",
+   "me": "Ich habe {n}mal die Länge des längsten je vermessenen Blauwals zurückgelegt."
+  },
+  "almost_multiple": {
+   "you": "Du hast fast {n}mal die Länge des längsten je vermessenen Blauwals zurückgelegt.",
+   "me": "Ich habe fast {n}mal die Länge des längsten je vermessenen Blauwals zurückgelegt."
+  },
+  "more": {
+   "you": "Du hast die Länge des längsten je vermessenen Blauwals zurückgelegt und noch etwas mehr.",
+   "me": "Ich habe die Länge des längsten je vermessenen Blauwals zurückgelegt und noch etwas mehr."
+  },
+  "more_multiple": {
+   "you": "Du hast mehr als {n}mal die Länge des längsten je vermessenen Blauwals zurückgelegt.",
+   "me": "Ich habe mehr als {n}mal die Länge des längsten je vermessenen Blauwals zurückgelegt."
+  },
+  "detail": "29,9 m von der Nase bis zum Schwanz. Das ist eine Menge Wal."
+ },
+ "jumbo_jet_length": {
+  "exact": {
+   "you": "Du hast die Länge eines Jumbojets zurückgelegt.",
+   "me": "Ich habe die Länge eines Jumbojets zurückgelegt."
+  },
+  "almost": {
+   "you": "Du hast fast die Länge eines Jumbojets zurückgelegt.",
+   "me": "Ich habe fast die Länge eines Jumbojets zurückgelegt."
+  },
+  "multiple": {
+   "you": "Du hast {n}mal die Länge eines Jumbojets zurückgelegt.",
+   "me": "Ich habe {n}mal die Länge eines Jumbojets zurückgelegt."
+  },
+  "almost_multiple": {
+   "you": "Du hast fast {n}mal die Länge eines Jumbojets zurückgelegt.",
+   "me": "Ich habe fast {n}mal die Länge eines Jumbojets zurückgelegt."
+  },
+  "more": {
+   "you": "Du hast die Länge eines Jumbojets zurückgelegt und noch etwas mehr.",
+   "me": "Ich habe die Länge eines Jumbojets zurückgelegt und noch etwas mehr."
+  },
+  "more_multiple": {
+   "you": "Du hast mehr als {n}mal die Länge eines Jumbojets zurückgelegt.",
+   "me": "Ich habe mehr als {n}mal die Länge eines Jumbojets zurückgelegt."
+  },
+  "detail": "Eine Boeing 747-8 misst 76,25 m. Ganz ohne Bordkarte geschafft."
+ },
+ "racing_snail_hour": {
+  "exact": {
+   "you": "Du hast die Länge einer Stunde Rennschneckenspur zurückgelegt.",
+   "me": "Ich habe die Länge einer Stunde Rennschneckenspur zurückgelegt."
+  },
+  "almost": {
+   "you": "Du hast fast die Länge einer Stunde Rennschneckenspur zurückgelegt.",
+   "me": "Ich habe fast die Länge einer Stunde Rennschneckenspur zurückgelegt."
+  },
+  "multiple": {
+   "you": "Du hast {n}mal die Länge einer Stunde Rennschneckenspur zurückgelegt.",
+   "me": "Ich habe {n}mal die Länge einer Stunde Rennschneckenspur zurückgelegt."
+  },
+  "almost_multiple": {
+   "you": "Du hast fast {n}mal die Länge einer Stunde Rennschneckenspur zurückgelegt.",
+   "me": "Ich habe fast {n}mal die Länge einer Stunde Rennschneckenspur zurückgelegt."
+  },
+  "more": {
+   "you": "Du hast die Länge einer Stunde Rennschneckenspur zurückgelegt und noch etwas mehr.",
+   "me": "Ich habe die Länge einer Stunde Rennschneckenspur zurückgelegt und noch etwas mehr."
+  },
+  "more_multiple": {
+   "you": "Du hast mehr als {n}mal die Länge einer Stunde Rennschneckenspur zurückgelegt.",
+   "me": "Ich habe mehr als {n}mal die Länge einer Stunde Rennschneckenspur zurückgelegt."
+  },
+  "detail": "Rennschnecken schaffen 2,4 mm pro Sekunde. Eine Stunde lang sind das 8,64 m. Wusch."
+ },
+ "tortoise_ten_minutes": {
+  "exact": {
+   "you": "Du hast die Länge eines zehnminütigen Spaziergangs einer Riesenschildkröte zurückgelegt.",
+   "me": "Ich habe die Länge eines zehnminütigen Spaziergangs einer Riesenschildkröte zurückgelegt."
+  },
+  "almost": {
+   "you": "Du hast fast die Länge eines zehnminütigen Spaziergangs einer Riesenschildkröte zurückgelegt.",
+   "me": "Ich habe fast die Länge eines zehnminütigen Spaziergangs einer Riesenschildkröte zurückgelegt."
+  },
+  "multiple": {
+   "you": "Du hast {n}mal die Länge eines zehnminütigen Spaziergangs einer Riesenschildkröte zurückgelegt.",
+   "me": "Ich habe {n}mal die Länge eines zehnminütigen Spaziergangs einer Riesenschildkröte zurückgelegt."
+  },
+  "almost_multiple": {
+   "you": "Du hast fast {n}mal die Länge eines zehnminütigen Spaziergangs einer Riesenschildkröte zurückgelegt.",
+   "me": "Ich habe fast {n}mal die Länge eines zehnminütigen Spaziergangs einer Riesenschildkröte zurückgelegt."
+  },
+  "more": {
+   "you": "Du hast die Länge eines zehnminütigen Spaziergangs einer Riesenschildkröte zurückgelegt und noch etwas mehr.",
+   "me": "Ich habe die Länge eines zehnminütigen Spaziergangs einer Riesenschildkröte zurückgelegt und noch etwas mehr."
+  },
+  "more_multiple": {
+   "you": "Du hast mehr als {n}mal die Länge eines zehnminütigen Spaziergangs einer Riesenschildkröte zurückgelegt.",
+   "me": "Ich habe mehr als {n}mal die Länge eines zehnminütigen Spaziergangs einer Riesenschildkröte zurückgelegt."
+  },
+  "detail": "Eine Galápagos-Riesenschildkröte schlendert in zehn Minuten etwa 50 m. Beste Gesellschaft."
+ }
+}

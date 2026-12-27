@@ -1,0 +1,245 @@
+{
+ "giraffe_neck_length": {
+  "exact": {
+   "you": "Za tabo je dolžina žirafjega vratu.",
+   "me": "Za mano je dolžina žirafjega vratu."
+  },
+  "almost": {
+   "you": "Za tabo je skoraj dolžina žirafjega vratu.",
+   "me": "Za mano je skoraj dolžina žirafjega vratu."
+  },
+  "multiple": {
+   "you": "Za tabo je {n}-krat dolžina žirafjega vratu.",
+   "me": "Za mano je {n}-krat dolžina žirafjega vratu."
+  },
+  "almost_multiple": {
+   "you": "Za tabo je skoraj {n}-krat dolžina žirafjega vratu.",
+   "me": "Za mano je skoraj {n}-krat dolžina žirafjega vratu."
+  },
+  "more": {
+   "you": "Za tabo je dolžina žirafjega vratu in še nekaj več.",
+   "me": "Za mano je dolžina žirafjega vratu in še nekaj več."
+  },
+  "more_multiple": {
+   "you": "Za tabo je več kot {n}-krat dolžina žirafjega vratu.",
+   "me": "Za mano je več kot {n}-krat dolžina žirafjega vratu."
+  },
+  "detail": "Do 2,4 m vratu, in ves je za tabo. Stoječe ovacije z velike višine."
+ },
+ "ostrich_stride": {
+  "exact": {
+   "you": "Za tabo je dolžina koraka tekočega noja.",
+   "me": "Za mano je dolžina koraka tekočega noja."
+  },
+  "almost": {
+   "you": "Za tabo je skoraj dolžina koraka tekočega noja.",
+   "me": "Za mano je skoraj dolžina koraka tekočega noja."
+  },
+  "multiple": {
+   "you": "Za tabo je {n}-krat dolžina koraka tekočega noja.",
+   "me": "Za mano je {n}-krat dolžina koraka tekočega noja."
+  },
+  "almost_multiple": {
+   "you": "Za tabo je skoraj {n}-krat dolžina koraka tekočega noja.",
+   "me": "Za mano je skoraj {n}-krat dolžina koraka tekočega noja."
+  },
+  "more": {
+   "you": "Za tabo je dolžina koraka tekočega noja in še nekaj več.",
+   "me": "Za mano je dolžina koraka tekočega noja in še nekaj več."
+  },
+  "more_multiple": {
+   "you": "Za tabo je več kot {n}-krat dolžina koraka tekočega noja.",
+   "me": "Za mano je več kot {n}-krat dolžina koraka tekočega noja."
+  },
+  "detail": "Noj v polnem diru naredi do 5 m dolg korak. Ti jih lahko narediš več."
+ },
+ "baseball_bat_length": {
+  "exact": {
+   "you": "Za tabo je dolžina najdaljšega dovoljenega bejzbolskega kija.",
+   "me": "Za mano je dolžina najdaljšega dovoljenega bejzbolskega kija."
+  },
+  "almost": {
+   "you": "Za tabo je skoraj dolžina najdaljšega dovoljenega bejzbolskega kija.",
+   "me": "Za mano je skoraj dolžina najdaljšega dovoljenega bejzbolskega kija."
+  },
+  "multiple": {
+   "you": "Za tabo je {n}-krat dolžina najdaljšega dovoljenega bejzbolskega kija.",
+   "me": "Za mano je {n}-krat dolžina najdaljšega dovoljenega bejzbolskega kija."
+  },
+  "almost_multiple": {
+   "you": "Za tabo je skoraj {n}-krat dolžina najdaljšega dovoljenega bejzbolskega kija.",
+   "me": "Za mano je skoraj {n}-krat dolžina najdaljšega dovoljenega bejzbolskega kija."
+  },
+  "more": {
+   "you": "Za tabo je dolžina najdaljšega dovoljenega bejzbolskega kija in še nekaj več.",
+   "me": "Za mano je dolžina najdaljšega dovoljenega bejzbolskega kija in še nekaj več."
+  },
+  "more_multiple": {
+   "you": "Za tabo je več kot {n}-krat dolžina najdaljšega dovoljenega bejzbolskega kija.",
+   "me": "Za mano je več kot {n}-krat dolžina najdaljšega dovoljenega bejzbolskega kija."
+  },
+  "detail": "Pravila ustavijo kij pri 1,07 m. Tebe ne ustavi nihče."
+ },
+ "bowling_lane_length": {
+  "exact": {
+   "you": "Za tabo je dolžina kegljaške steze.",
+   "me": "Za mano je dolžina kegljaške steze."
+  },
+  "almost": {
+   "you": "Za tabo je skoraj dolžina kegljaške steze.",
+   "me": "Za mano je skoraj dolžina kegljaške steze."
+  },
+  "multiple": {
+   "you": "Za tabo je {n}-krat dolžina kegljaške steze.",
+   "me": "Za mano je {n}-krat dolžina kegljaške steze."
+  },
+  "almost_multiple": {
+   "you": "Za tabo je skoraj {n}-krat dolžina kegljaške steze.",
+   "me": "Za mano je skoraj {n}-krat dolžina kegljaške steze."
+  },
+  "more": {
+   "you": "Za tabo je dolžina kegljaške steze in še nekaj več.",
+   "me": "Za mano je dolžina kegljaške steze in še nekaj več."
+  },
+  "more_multiple": {
+   "you": "Za tabo je več kot {n}-krat dolžina kegljaške steze.",
+   "me": "Za mano je več kot {n}-krat dolžina kegljaške steze."
+  },
+  "detail": "18,29 m od črte prestopa do prvega keglja. Nobenega žleba na vidiku."
+ },
+ "nba_court_length": {
+  "exact": {
+   "you": "Za tabo je dolžina košarkarskega igrišča NBA.",
+   "me": "Za mano je dolžina košarkarskega igrišča NBA."
+  },
+  "almost": {
+   "you": "Za tabo je skoraj dolžina košarkarskega igrišča NBA.",
+   "me": "Za mano je skoraj dolžina košarkarskega igrišča NBA."
+  },
+  "multiple": {
+   "you": "Za tabo je {n}-krat dolžina košarkarskega igrišča NBA.",
+   "me": "Za mano je {n}-krat dolžina košarkarskega igrišča NBA."
+  },
+  "almost_multiple": {
+   "you": "Za tabo je skoraj {n}-krat dolžina košarkarskega igrišča NBA.",
+   "me": "Za mano je skoraj {n}-krat dolžina košarkarskega igrišča NBA."
+  },
+  "more": {
+   "you": "Za tabo je dolžina košarkarskega igrišča NBA in še nekaj več.",
+   "me": "Za mano je dolžina košarkarskega igrišča NBA in še nekaj več."
+  },
+  "more_multiple": {
+   "you": "Za tabo je več kot {n}-krat dolžina košarkarskega igrišča NBA.",
+   "me": "Za mano je več kot {n}-krat dolžina košarkarskega igrišča NBA."
+  },
+  "detail": "28,65 m od konca do konca. Brez vodenja žoge."
+ },
+ "blue_whale_length": {
+  "exact": {
+   "you": "Za tabo je dolžina najdaljšega izmerjenega sinjega kita.",
+   "me": "Za mano je dolžina najdaljšega izmerjenega sinjega kita."
+  },
+  "almost": {
+   "you": "Za tabo je skoraj dolžina najdaljšega izmerjenega sinjega kita.",
+   "me": "Za mano je skoraj dolžina najdaljšega izmerjenega sinjega kita."
+  },
+  "multiple": {
+   "you": "Za tabo je {n}-krat dolžina najdaljšega izmerjenega sinjega kita.",
+   "me": "Za mano je {n}-krat dolžina najdaljšega izmerjenega sinjega kita."
+  },
+  "almost_multiple": {
+   "you": "Za tabo je skoraj {n}-krat dolžina najdaljšega izmerjenega sinjega kita.",
+   "me": "Za mano je skoraj {n}-krat dolžina najdaljšega izmerjenega sinjega kita."
+  },
+  "more": {
+   "you": "Za tabo je dolžina najdaljšega izmerjenega sinjega kita in še nekaj več.",
+   "me": "Za mano je dolžina najdaljšega izmerjenega sinjega kita in še nekaj več."
+  },
+  "more_multiple": {
+   "you": "Za tabo je več kot {n}-krat dolžina najdaljšega izmerjenega sinjega kita.",
+   "me": "Za mano je več kot {n}-krat dolžina najdaljšega izmerjenega sinjega kita."
+  },
+  "detail": "29,9 m od gobca do repa. To je kar precej kita."
+ },
+ "jumbo_jet_length": {
+  "exact": {
+   "you": "Za tabo je dolžina velikanskega potniškega letala.",
+   "me": "Za mano je dolžina velikanskega potniškega letala."
+  },
+  "almost": {
+   "you": "Za tabo je skoraj dolžina velikanskega potniškega letala.",
+   "me": "Za mano je skoraj dolžina velikanskega potniškega letala."
+  },
+  "multiple": {
+   "you": "Za tabo je {n}-krat dolžina velikanskega potniškega letala.",
+   "me": "Za mano je {n}-krat dolžina velikanskega potniškega letala."
+  },
+  "almost_multiple": {
+   "you": "Za tabo je skoraj {n}-krat dolžina velikanskega potniškega letala.",
+   "me": "Za mano je skoraj {n}-krat dolžina velikanskega potniškega letala."
+  },
+  "more": {
+   "you": "Za tabo je dolžina velikanskega potniškega letala in še nekaj več.",
+   "me": "Za mano je dolžina velikanskega potniškega letala in še nekaj več."
+  },
+  "more_multiple": {
+   "you": "Za tabo je več kot {n}-krat dolžina velikanskega potniškega letala.",
+   "me": "Za mano je več kot {n}-krat dolžina velikanskega potniškega letala."
+  },
+  "detail": "Boeing 747-8 meri 76,25 m. Brez vstopnega kupona."
+ },
+ "racing_snail_hour": {
+  "exact": {
+   "you": "Za tabo je dolžina enourne sledi dirkalnega polža.",
+   "me": "Za mano je dolžina enourne sledi dirkalnega polža."
+  },
+  "almost": {
+   "you": "Za tabo je skoraj dolžina enourne sledi dirkalnega polža.",
+   "me": "Za mano je skoraj dolžina enourne sledi dirkalnega polža."
+  },
+  "multiple": {
+   "you": "Za tabo je {n}-krat dolžina enourne sledi dirkalnega polža.",
+   "me": "Za mano je {n}-krat dolžina enourne sledi dirkalnega polža."
+  },
+  "almost_multiple": {
+   "you": "Za tabo je skoraj {n}-krat dolžina enourne sledi dirkalnega polža.",
+   "me": "Za mano je skoraj {n}-krat dolžina enourne sledi dirkalnega polža."
+  },
+  "more": {
+   "you": "Za tabo je dolžina enourne sledi dirkalnega polža in še nekaj več.",
+   "me": "Za mano je dolžina enourne sledi dirkalnega polža in še nekaj več."
+  },
+  "more_multiple": {
+   "you": "Za tabo je več kot {n}-krat dolžina enourne sledi dirkalnega polža.",
+   "me": "Za mano je več kot {n}-krat dolžina enourne sledi dirkalnega polža."
+  },
+  "detail": "Dirkalni polži zmorejo 2,4 mm na sekundo. V eni uri je to 8,64 m. Šviš."
+ },
+ "tortoise_ten_minutes": {
+  "exact": {
+   "you": "Za tabo je dolžina desetminutnega sprehoda orjaške želve.",
+   "me": "Za mano je dolžina desetminutnega sprehoda orjaške želve."
+  },
+  "almost": {
+   "you": "Za tabo je skoraj dolžina desetminutnega sprehoda orjaške želve.",
+   "me": "Za mano je skoraj dolžina desetminutnega sprehoda orjaške želve."
+  },
+  "multiple": {
+   "you": "Za tabo je {n}-krat dolžina desetminutnega sprehoda orjaške želve.",
+   "me": "Za mano je {n}-krat dolžina desetminutnega sprehoda orjaške želve."
+  },
+  "almost_multiple": {
+   "you": "Za tabo je skoraj {n}-krat dolžina desetminutnega sprehoda orjaške želve.",
+   "me": "Za mano je skoraj {n}-krat dolžina desetminutnega sprehoda orjaške želve."
+  },
+  "more": {
+   "you": "Za tabo je dolžina desetminutnega sprehoda orjaške želve in še nekaj več.",
+   "me": "Za mano je dolžina desetminutnega sprehoda orjaške želve in še nekaj več."
+  },
+  "more_multiple": {
+   "you": "Za tabo je več kot {n}-krat dolžina desetminutnega sprehoda orjaške želve.",
+   "me": "Za mano je več kot {n}-krat dolžina desetminutnega sprehoda orjaške želve."
+  },
+  "detail": "Orjaška želva z Galapagosa prehodi v desetih minutah okoli 50 m. V odlični družbi si."
+ }
+}

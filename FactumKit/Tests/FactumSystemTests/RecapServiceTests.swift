@@ -62,7 +62,7 @@ import Testing
     }
 
     @Test func quietAndEmptyDaysDrawNothing() async {
-        let quiet = await service.open(request(metres: 60))
+        let quiet = await service.open(request(metres: 0.5))
         #expect(quiet == .unavailable(.tooLittle))
         var empty = request()
         empty.snapshot = ActivitySnapshot(period: .day(Fixtures.today))

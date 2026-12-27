@@ -1,0 +1,569 @@
+{
+ "giraffe_neck_length": {
+  "exact": {
+   "you": "Ai parcurs lungimea unui gât de girafă.",
+   "me": "Am parcurs lungimea unui gât de girafă."
+  },
+  "almost": {
+   "you": "Aproape ai parcurs lungimea unui gât de girafă.",
+   "me": "Aproape am parcurs lungimea unui gât de girafă."
+  },
+  "multiple": {
+   "you": {
+    "plural": {
+     "one": "Ai parcurs de {n} ori lungimea unui gât de girafă.",
+     "few": "Ai parcurs de {n} ori lungimea unui gât de girafă.",
+     "other": "Ai parcurs de {n} de ori lungimea unui gât de girafă."
+    }
+   },
+   "me": {
+    "plural": {
+     "one": "Am parcurs de {n} ori lungimea unui gât de girafă.",
+     "few": "Am parcurs de {n} ori lungimea unui gât de girafă.",
+     "other": "Am parcurs de {n} de ori lungimea unui gât de girafă."
+    }
+   }
+  },
+  "almost_multiple": {
+   "you": {
+    "plural": {
+     "one": "Aproape ai parcurs de {n} ori lungimea unui gât de girafă.",
+     "few": "Aproape ai parcurs de {n} ori lungimea unui gât de girafă.",
+     "other": "Aproape ai parcurs de {n} de ori lungimea unui gât de girafă."
+    }
+   },
+   "me": {
+    "plural": {
+     "one": "Aproape am parcurs de {n} ori lungimea unui gât de girafă.",
+     "few": "Aproape am parcurs de {n} ori lungimea unui gât de girafă.",
+     "other": "Aproape am parcurs de {n} de ori lungimea unui gât de girafă."
+    }
+   }
+  },
+  "more": {
+   "you": "Ai parcurs lungimea unui gât de girafă, și chiar mai mult.",
+   "me": "Am parcurs lungimea unui gât de girafă, și chiar mai mult."
+  },
+  "more_multiple": {
+   "you": {
+    "plural": {
+     "one": "Ai parcurs de peste {n} ori lungimea unui gât de girafă.",
+     "few": "Ai parcurs de peste {n} ori lungimea unui gât de girafă.",
+     "other": "Ai parcurs de peste {n} de ori lungimea unui gât de girafă."
+    }
+   },
+   "me": {
+    "plural": {
+     "one": "Am parcurs de peste {n} ori lungimea unui gât de girafă.",
+     "few": "Am parcurs de peste {n} ori lungimea unui gât de girafă.",
+     "other": "Am parcurs de peste {n} de ori lungimea unui gât de girafă."
+    }
+   }
+  },
+  "detail": "Până la 2,4 m de gât, și ai trecut de tot. Aplauze în picioare de foarte sus."
+ },
+ "ostrich_stride": {
+  "exact": {
+   "you": "Ai parcurs lungimea unui pas de struț în alergare.",
+   "me": "Am parcurs lungimea unui pas de struț în alergare."
+  },
+  "almost": {
+   "you": "Aproape ai parcurs lungimea unui pas de struț în alergare.",
+   "me": "Aproape am parcurs lungimea unui pas de struț în alergare."
+  },
+  "multiple": {
+   "you": {
+    "plural": {
+     "one": "Ai parcurs de {n} ori lungimea unui pas de struț în alergare.",
+     "few": "Ai parcurs de {n} ori lungimea unui pas de struț în alergare.",
+     "other": "Ai parcurs de {n} de ori lungimea unui pas de struț în alergare."
+    }
+   },
+   "me": {
+    "plural": {
+     "one": "Am parcurs de {n} ori lungimea unui pas de struț în alergare.",
+     "few": "Am parcurs de {n} ori lungimea unui pas de struț în alergare.",
+     "other": "Am parcurs de {n} de ori lungimea unui pas de struț în alergare."
+    }
+   }
+  },
+  "almost_multiple": {
+   "you": {
+    "plural": {
+     "one": "Aproape ai parcurs de {n} ori lungimea unui pas de struț în alergare.",
+     "few": "Aproape ai parcurs de {n} ori lungimea unui pas de struț în alergare.",
+     "other": "Aproape ai parcurs de {n} de ori lungimea unui pas de struț în alergare."
+    }
+   },
+   "me": {
+    "plural": {
+     "one": "Aproape am parcurs de {n} ori lungimea unui pas de struț în alergare.",
+     "few": "Aproape am parcurs de {n} ori lungimea unui pas de struț în alergare.",
+     "other": "Aproape am parcurs de {n} de ori lungimea unui pas de struț în alergare."
+    }
+   }
+  },
+  "more": {
+   "you": "Ai parcurs lungimea unui pas de struț în alergare, și chiar mai mult.",
+   "me": "Am parcurs lungimea unui pas de struț în alergare, și chiar mai mult."
+  },
+  "more_multiple": {
+   "you": {
+    "plural": {
+     "one": "Ai parcurs de peste {n} ori lungimea unui pas de struț în alergare.",
+     "few": "Ai parcurs de peste {n} ori lungimea unui pas de struț în alergare.",
+     "other": "Ai parcurs de peste {n} de ori lungimea unui pas de struț în alergare."
+    }
+   },
+   "me": {
+    "plural": {
+     "one": "Am parcurs de peste {n} ori lungimea unui pas de struț în alergare.",
+     "few": "Am parcurs de peste {n} ori lungimea unui pas de struț în alergare.",
+     "other": "Am parcurs de peste {n} de ori lungimea unui pas de struț în alergare."
+    }
+   }
+  },
+  "detail": "În plină viteză, un struț face până la 5 m dintr-un pas. Tu ai voie cu mai mulți."
+ },
+ "baseball_bat_length": {
+  "exact": {
+   "you": "Ai parcurs lungimea celei mai lungi bâte de baseball permise.",
+   "me": "Am parcurs lungimea celei mai lungi bâte de baseball permise."
+  },
+  "almost": {
+   "you": "Aproape ai parcurs lungimea celei mai lungi bâte de baseball permise.",
+   "me": "Aproape am parcurs lungimea celei mai lungi bâte de baseball permise."
+  },
+  "multiple": {
+   "you": {
+    "plural": {
+     "one": "Ai parcurs de {n} ori lungimea celei mai lungi bâte de baseball permise.",
+     "few": "Ai parcurs de {n} ori lungimea celei mai lungi bâte de baseball permise.",
+     "other": "Ai parcurs de {n} de ori lungimea celei mai lungi bâte de baseball permise."
+    }
+   },
+   "me": {
+    "plural": {
+     "one": "Am parcurs de {n} ori lungimea celei mai lungi bâte de baseball permise.",
+     "few": "Am parcurs de {n} ori lungimea celei mai lungi bâte de baseball permise.",
+     "other": "Am parcurs de {n} de ori lungimea celei mai lungi bâte de baseball permise."
+    }
+   }
+  },
+  "almost_multiple": {
+   "you": {
+    "plural": {
+     "one": "Aproape ai parcurs de {n} ori lungimea celei mai lungi bâte de baseball permise.",
+     "few": "Aproape ai parcurs de {n} ori lungimea celei mai lungi bâte de baseball permise.",
+     "other": "Aproape ai parcurs de {n} de ori lungimea celei mai lungi bâte de baseball permise."
+    }
+   },
+   "me": {
+    "plural": {
+     "one": "Aproape am parcurs de {n} ori lungimea celei mai lungi bâte de baseball permise.",
+     "few": "Aproape am parcurs de {n} ori lungimea celei mai lungi bâte de baseball permise.",
+     "other": "Aproape am parcurs de {n} de ori lungimea celei mai lungi bâte de baseball permise."
+    }
+   }
+  },
+  "more": {
+   "you": "Ai parcurs lungimea celei mai lungi bâte de baseball permise, și chiar mai mult.",
+   "me": "Am parcurs lungimea celei mai lungi bâte de baseball permise, și chiar mai mult."
+  },
+  "more_multiple": {
+   "you": {
+    "plural": {
+     "one": "Ai parcurs de peste {n} ori lungimea celei mai lungi bâte de baseball permise.",
+     "few": "Ai parcurs de peste {n} ori lungimea celei mai lungi bâte de baseball permise.",
+     "other": "Ai parcurs de peste {n} de ori lungimea celei mai lungi bâte de baseball permise."
+    }
+   },
+   "me": {
+    "plural": {
+     "one": "Am parcurs de peste {n} ori lungimea celei mai lungi bâte de baseball permise.",
+     "few": "Am parcurs de peste {n} ori lungimea celei mai lungi bâte de baseball permise.",
+     "other": "Am parcurs de peste {n} de ori lungimea celei mai lungi bâte de baseball permise."
+    }
+   }
+  },
+  "detail": "Regulamentul oprește bâta la 1,07 m. Pe tine nu te oprește nimeni."
+ },
+ "bowling_lane_length": {
+  "exact": {
+   "you": "Ai parcurs lungimea unei piste de bowling.",
+   "me": "Am parcurs lungimea unei piste de bowling."
+  },
+  "almost": {
+   "you": "Aproape ai parcurs lungimea unei piste de bowling.",
+   "me": "Aproape am parcurs lungimea unei piste de bowling."
+  },
+  "multiple": {
+   "you": {
+    "plural": {
+     "one": "Ai parcurs de {n} ori lungimea unei piste de bowling.",
+     "few": "Ai parcurs de {n} ori lungimea unei piste de bowling.",
+     "other": "Ai parcurs de {n} de ori lungimea unei piste de bowling."
+    }
+   },
+   "me": {
+    "plural": {
+     "one": "Am parcurs de {n} ori lungimea unei piste de bowling.",
+     "few": "Am parcurs de {n} ori lungimea unei piste de bowling.",
+     "other": "Am parcurs de {n} de ori lungimea unei piste de bowling."
+    }
+   }
+  },
+  "almost_multiple": {
+   "you": {
+    "plural": {
+     "one": "Aproape ai parcurs de {n} ori lungimea unei piste de bowling.",
+     "few": "Aproape ai parcurs de {n} ori lungimea unei piste de bowling.",
+     "other": "Aproape ai parcurs de {n} de ori lungimea unei piste de bowling."
+    }
+   },
+   "me": {
+    "plural": {
+     "one": "Aproape am parcurs de {n} ori lungimea unei piste de bowling.",
+     "few": "Aproape am parcurs de {n} ori lungimea unei piste de bowling.",
+     "other": "Aproape am parcurs de {n} de ori lungimea unei piste de bowling."
+    }
+   }
+  },
+  "more": {
+   "you": "Ai parcurs lungimea unei piste de bowling, și chiar mai mult.",
+   "me": "Am parcurs lungimea unei piste de bowling, și chiar mai mult."
+  },
+  "more_multiple": {
+   "you": {
+    "plural": {
+     "one": "Ai parcurs de peste {n} ori lungimea unei piste de bowling.",
+     "few": "Ai parcurs de peste {n} ori lungimea unei piste de bowling.",
+     "other": "Ai parcurs de peste {n} de ori lungimea unei piste de bowling."
+    }
+   },
+   "me": {
+    "plural": {
+     "one": "Am parcurs de peste {n} ori lungimea unei piste de bowling.",
+     "few": "Am parcurs de peste {n} ori lungimea unei piste de bowling.",
+     "other": "Am parcurs de peste {n} de ori lungimea unei piste de bowling."
+    }
+   }
+  },
+  "detail": "18,29 m de la linia de fault la popicul din față. Niciun șanț la vedere."
+ },
+ "nba_court_length": {
+  "exact": {
+   "you": "Ai parcurs lungimea unui teren de baschet NBA.",
+   "me": "Am parcurs lungimea unui teren de baschet NBA."
+  },
+  "almost": {
+   "you": "Aproape ai parcurs lungimea unui teren de baschet NBA.",
+   "me": "Aproape am parcurs lungimea unui teren de baschet NBA."
+  },
+  "multiple": {
+   "you": {
+    "plural": {
+     "one": "Ai parcurs de {n} ori lungimea unui teren de baschet NBA.",
+     "few": "Ai parcurs de {n} ori lungimea unui teren de baschet NBA.",
+     "other": "Ai parcurs de {n} de ori lungimea unui teren de baschet NBA."
+    }
+   },
+   "me": {
+    "plural": {
+     "one": "Am parcurs de {n} ori lungimea unui teren de baschet NBA.",
+     "few": "Am parcurs de {n} ori lungimea unui teren de baschet NBA.",
+     "other": "Am parcurs de {n} de ori lungimea unui teren de baschet NBA."
+    }
+   }
+  },
+  "almost_multiple": {
+   "you": {
+    "plural": {
+     "one": "Aproape ai parcurs de {n} ori lungimea unui teren de baschet NBA.",
+     "few": "Aproape ai parcurs de {n} ori lungimea unui teren de baschet NBA.",
+     "other": "Aproape ai parcurs de {n} de ori lungimea unui teren de baschet NBA."
+    }
+   },
+   "me": {
+    "plural": {
+     "one": "Aproape am parcurs de {n} ori lungimea unui teren de baschet NBA.",
+     "few": "Aproape am parcurs de {n} ori lungimea unui teren de baschet NBA.",
+     "other": "Aproape am parcurs de {n} de ori lungimea unui teren de baschet NBA."
+    }
+   }
+  },
+  "more": {
+   "you": "Ai parcurs lungimea unui teren de baschet NBA, și chiar mai mult.",
+   "me": "Am parcurs lungimea unui teren de baschet NBA, și chiar mai mult."
+  },
+  "more_multiple": {
+   "you": {
+    "plural": {
+     "one": "Ai parcurs de peste {n} ori lungimea unui teren de baschet NBA.",
+     "few": "Ai parcurs de peste {n} ori lungimea unui teren de baschet NBA.",
+     "other": "Ai parcurs de peste {n} de ori lungimea unui teren de baschet NBA."
+    }
+   },
+   "me": {
+    "plural": {
+     "one": "Am parcurs de peste {n} ori lungimea unui teren de baschet NBA.",
+     "few": "Am parcurs de peste {n} ori lungimea unui teren de baschet NBA.",
+     "other": "Am parcurs de peste {n} de ori lungimea unui teren de baschet NBA."
+    }
+   }
+  },
+  "detail": "28,65 m de la un capăt la altul. Fără dribling."
+ },
+ "blue_whale_length": {
+  "exact": {
+   "you": "Ai parcurs lungimea celei mai lungi balene albastre măsurate vreodată.",
+   "me": "Am parcurs lungimea celei mai lungi balene albastre măsurate vreodată."
+  },
+  "almost": {
+   "you": "Aproape ai parcurs lungimea celei mai lungi balene albastre măsurate vreodată.",
+   "me": "Aproape am parcurs lungimea celei mai lungi balene albastre măsurate vreodată."
+  },
+  "multiple": {
+   "you": {
+    "plural": {
+     "one": "Ai parcurs de {n} ori lungimea celei mai lungi balene albastre măsurate vreodată.",
+     "few": "Ai parcurs de {n} ori lungimea celei mai lungi balene albastre măsurate vreodată.",
+     "other": "Ai parcurs de {n} de ori lungimea celei mai lungi balene albastre măsurate vreodată."
+    }
+   },
+   "me": {
+    "plural": {
+     "one": "Am parcurs de {n} ori lungimea celei mai lungi balene albastre măsurate vreodată.",
+     "few": "Am parcurs de {n} ori lungimea celei mai lungi balene albastre măsurate vreodată.",
+     "other": "Am parcurs de {n} de ori lungimea celei mai lungi balene albastre măsurate vreodată."
+    }
+   }
+  },
+  "almost_multiple": {
+   "you": {
+    "plural": {
+     "one": "Aproape ai parcurs de {n} ori lungimea celei mai lungi balene albastre măsurate vreodată.",
+     "few": "Aproape ai parcurs de {n} ori lungimea celei mai lungi balene albastre măsurate vreodată.",
+     "other": "Aproape ai parcurs de {n} de ori lungimea celei mai lungi balene albastre măsurate vreodată."
+    }
+   },
+   "me": {
+    "plural": {
+     "one": "Aproape am parcurs de {n} ori lungimea celei mai lungi balene albastre măsurate vreodată.",
+     "few": "Aproape am parcurs de {n} ori lungimea celei mai lungi balene albastre măsurate vreodată.",
+     "other": "Aproape am parcurs de {n} de ori lungimea celei mai lungi balene albastre măsurate vreodată."
+    }
+   }
+  },
+  "more": {
+   "you": "Ai parcurs lungimea celei mai lungi balene albastre măsurate vreodată, și chiar mai mult.",
+   "me": "Am parcurs lungimea celei mai lungi balene albastre măsurate vreodată, și chiar mai mult."
+  },
+  "more_multiple": {
+   "you": {
+    "plural": {
+     "one": "Ai parcurs de peste {n} ori lungimea celei mai lungi balene albastre măsurate vreodată.",
+     "few": "Ai parcurs de peste {n} ori lungimea celei mai lungi balene albastre măsurate vreodată.",
+     "other": "Ai parcurs de peste {n} de ori lungimea celei mai lungi balene albastre măsurate vreodată."
+    }
+   },
+   "me": {
+    "plural": {
+     "one": "Am parcurs de peste {n} ori lungimea celei mai lungi balene albastre măsurate vreodată.",
+     "few": "Am parcurs de peste {n} ori lungimea celei mai lungi balene albastre măsurate vreodată.",
+     "other": "Am parcurs de peste {n} de ori lungimea celei mai lungi balene albastre măsurate vreodată."
+    }
+   }
+  },
+  "detail": "29,9 m de la bot la coadă. Asta da balenă."
+ },
+ "jumbo_jet_length": {
+  "exact": {
+   "you": "Ai parcurs lungimea unui avion jumbo.",
+   "me": "Am parcurs lungimea unui avion jumbo."
+  },
+  "almost": {
+   "you": "Aproape ai parcurs lungimea unui avion jumbo.",
+   "me": "Aproape am parcurs lungimea unui avion jumbo."
+  },
+  "multiple": {
+   "you": {
+    "plural": {
+     "one": "Ai parcurs de {n} ori lungimea unui avion jumbo.",
+     "few": "Ai parcurs de {n} ori lungimea unui avion jumbo.",
+     "other": "Ai parcurs de {n} de ori lungimea unui avion jumbo."
+    }
+   },
+   "me": {
+    "plural": {
+     "one": "Am parcurs de {n} ori lungimea unui avion jumbo.",
+     "few": "Am parcurs de {n} ori lungimea unui avion jumbo.",
+     "other": "Am parcurs de {n} de ori lungimea unui avion jumbo."
+    }
+   }
+  },
+  "almost_multiple": {
+   "you": {
+    "plural": {
+     "one": "Aproape ai parcurs de {n} ori lungimea unui avion jumbo.",
+     "few": "Aproape ai parcurs de {n} ori lungimea unui avion jumbo.",
+     "other": "Aproape ai parcurs de {n} de ori lungimea unui avion jumbo."
+    }
+   },
+   "me": {
+    "plural": {
+     "one": "Aproape am parcurs de {n} ori lungimea unui avion jumbo.",
+     "few": "Aproape am parcurs de {n} ori lungimea unui avion jumbo.",
+     "other": "Aproape am parcurs de {n} de ori lungimea unui avion jumbo."
+    }
+   }
+  },
+  "more": {
+   "you": "Ai parcurs lungimea unui avion jumbo, și chiar mai mult.",
+   "me": "Am parcurs lungimea unui avion jumbo, și chiar mai mult."
+  },
+  "more_multiple": {
+   "you": {
+    "plural": {
+     "one": "Ai parcurs de peste {n} ori lungimea unui avion jumbo.",
+     "few": "Ai parcurs de peste {n} ori lungimea unui avion jumbo.",
+     "other": "Ai parcurs de peste {n} de ori lungimea unui avion jumbo."
+    }
+   },
+   "me": {
+    "plural": {
+     "one": "Am parcurs de peste {n} ori lungimea unui avion jumbo.",
+     "few": "Am parcurs de peste {n} ori lungimea unui avion jumbo.",
+     "other": "Am parcurs de peste {n} de ori lungimea unui avion jumbo."
+    }
+   }
+  },
+  "detail": "Un Boeing 747-8 are 76,25 m. Fără tichet de îmbarcare."
+ },
+ "racing_snail_hour": {
+  "exact": {
+   "you": "Ai parcurs lungimea unei ore de traseu al unui melc de curse.",
+   "me": "Am parcurs lungimea unei ore de traseu al unui melc de curse."
+  },
+  "almost": {
+   "you": "Aproape ai parcurs lungimea unei ore de traseu al unui melc de curse.",
+   "me": "Aproape am parcurs lungimea unei ore de traseu al unui melc de curse."
+  },
+  "multiple": {
+   "you": {
+    "plural": {
+     "one": "Ai parcurs de {n} ori lungimea unei ore de traseu al unui melc de curse.",
+     "few": "Ai parcurs de {n} ori lungimea unei ore de traseu al unui melc de curse.",
+     "other": "Ai parcurs de {n} de ori lungimea unei ore de traseu al unui melc de curse."
+    }
+   },
+   "me": {
+    "plural": {
+     "one": "Am parcurs de {n} ori lungimea unei ore de traseu al unui melc de curse.",
+     "few": "Am parcurs de {n} ori lungimea unei ore de traseu al unui melc de curse.",
+     "other": "Am parcurs de {n} de ori lungimea unei ore de traseu al unui melc de curse."
+    }
+   }
+  },
+  "almost_multiple": {
+   "you": {
+    "plural": {
+     "one": "Aproape ai parcurs de {n} ori lungimea unei ore de traseu al unui melc de curse.",
+     "few": "Aproape ai parcurs de {n} ori lungimea unei ore de traseu al unui melc de curse.",
+     "other": "Aproape ai parcurs de {n} de ori lungimea unei ore de traseu al unui melc de curse."
+    }
+   },
+   "me": {
+    "plural": {
+     "one": "Aproape am parcurs de {n} ori lungimea unei ore de traseu al unui melc de curse.",
+     "few": "Aproape am parcurs de {n} ori lungimea unei ore de traseu al unui melc de curse.",
+     "other": "Aproape am parcurs de {n} de ori lungimea unei ore de traseu al unui melc de curse."
+    }
+   }
+  },
+  "more": {
+   "you": "Ai parcurs lungimea unei ore de traseu al unui melc de curse, și chiar mai mult.",
+   "me": "Am parcurs lungimea unei ore de traseu al unui melc de curse, și chiar mai mult."
+  },
+  "more_multiple": {
+   "you": {
+    "plural": {
+     "one": "Ai parcurs de peste {n} ori lungimea unei ore de traseu al unui melc de curse.",
+     "few": "Ai parcurs de peste {n} ori lungimea unei ore de traseu al unui melc de curse.",
+     "other": "Ai parcurs de peste {n} de ori lungimea unei ore de traseu al unui melc de curse."
+    }
+   },
+   "me": {
+    "plural": {
+     "one": "Am parcurs de peste {n} ori lungimea unei ore de traseu al unui melc de curse.",
+     "few": "Am parcurs de peste {n} ori lungimea unei ore de traseu al unui melc de curse.",
+     "other": "Am parcurs de peste {n} de ori lungimea unei ore de traseu al unui melc de curse."
+    }
+   }
+  },
+  "detail": "Melcii de curse ating 2,4 mm pe secundă. Într-o oră înseamnă 8,64 m. Vâj."
+ },
+ "tortoise_ten_minutes": {
+  "exact": {
+   "you": "Ai parcurs lungimea unei plimbări de zece minute a unei broaște-țestoase uriașe.",
+   "me": "Am parcurs lungimea unei plimbări de zece minute a unei broaște-țestoase uriașe."
+  },
+  "almost": {
+   "you": "Aproape ai parcurs lungimea unei plimbări de zece minute a unei broaște-țestoase uriașe.",
+   "me": "Aproape am parcurs lungimea unei plimbări de zece minute a unei broaște-țestoase uriașe."
+  },
+  "multiple": {
+   "you": {
+    "plural": {
+     "one": "Ai parcurs de {n} ori lungimea unei plimbări de zece minute a unei broaște-țestoase uriașe.",
+     "few": "Ai parcurs de {n} ori lungimea unei plimbări de zece minute a unei broaște-țestoase uriașe.",
+     "other": "Ai parcurs de {n} de ori lungimea unei plimbări de zece minute a unei broaște-țestoase uriașe."
+    }
+   },
+   "me": {
+    "plural": {
+     "one": "Am parcurs de {n} ori lungimea unei plimbări de zece minute a unei broaște-țestoase uriașe.",
+     "few": "Am parcurs de {n} ori lungimea unei plimbări de zece minute a unei broaște-țestoase uriașe.",
+     "other": "Am parcurs de {n} de ori lungimea unei plimbări de zece minute a unei broaște-țestoase uriașe."
+    }
+   }
+  },
+  "almost_multiple": {
+   "you": {
+    "plural": {
+     "one": "Aproape ai parcurs de {n} ori lungimea unei plimbări de zece minute a unei broaște-țestoase uriașe.",
+     "few": "Aproape ai parcurs de {n} ori lungimea unei plimbări de zece minute a unei broaște-țestoase uriașe.",
+     "other": "Aproape ai parcurs de {n} de ori lungimea unei plimbări de zece minute a unei broaște-țestoase uriașe."
+    }
+   },
+   "me": {
+    "plural": {
+     "one": "Aproape am parcurs de {n} ori lungimea unei plimbări de zece minute a unei broaște-țestoase uriașe.",
+     "few": "Aproape am parcurs de {n} ori lungimea unei plimbări de zece minute a unei broaște-țestoase uriașe.",
+     "other": "Aproape am parcurs de {n} de ori lungimea unei plimbări de zece minute a unei broaște-țestoase uriașe."
+    }
+   }
+  },
+  "more": {
+   "you": "Ai parcurs lungimea unei plimbări de zece minute a unei broaște-țestoase uriașe, și chiar mai mult.",
+   "me": "Am parcurs lungimea unei plimbări de zece minute a unei broaște-țestoase uriașe, și chiar mai mult."
+  },
+  "more_multiple": {
+   "you": {
+    "plural": {
+     "one": "Ai parcurs de peste {n} ori lungimea unei plimbări de zece minute a unei broaște-țestoase uriașe.",
+     "few": "Ai parcurs de peste {n} ori lungimea unei plimbări de zece minute a unei broaște-țestoase uriașe.",
+     "other": "Ai parcurs de peste {n} de ori lungimea unei plimbări de zece minute a unei broaște-țestoase uriașe."
+    }
+   },
+   "me": {
+    "plural": {
+     "one": "Am parcurs de peste {n} ori lungimea unei plimbări de zece minute a unei broaște-țestoase uriașe.",
+     "few": "Am parcurs de peste {n} ori lungimea unei plimbări de zece minute a unei broaște-țestoase uriașe.",
+     "other": "Am parcurs de peste {n} de ori lungimea unei plimbări de zece minute a unei broaște-țestoase uriașe."
+    }
+   }
+  },
+  "detail": "O broască-țestoasă uriașă din Galápagos face cam 50 m în zece minute. Ești în companie bună."
+ }
+}

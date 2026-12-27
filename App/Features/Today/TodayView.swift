@@ -18,13 +18,17 @@ struct TodayView: View {
     @State private var isVisible = false
     @State private var sheet: Sheet? = nil
     @State private var isConnecting = false
+    /// Goes up each time a reveal lands.
+    @State private var cheers = 0
     @State private var cover: Recap? = nil
     @State private var notice: Notice? = nil
 
     init() {}
 
+    private static let widgetOfferedKey = "factum.widgetOffered"
+
     private enum Sheet: String, Identifiable {
-        case settings, paywall
+        case settings, paywall, widget
         var id: String { rawValue }
     }
 
@@ -47,6 +51,7 @@ struct TodayView: View {
                     switch sheet {
                     case .settings: SettingsView()
                     case .paywall: PaywallView()
+                    case .widget: WidgetGuideView()
                     }
                 }
                 .tint(Color.factumLime)
@@ -81,7 +86,10 @@ struct TodayView: View {
         screen
             .factumHaptic(.soft, trigger: clock.softHaptics)
             .factumHaptic(.firm, trigger: clock.firmHaptics)
-            .onChange(of: clock.firmHaptics) { FactumSound.reveal.play() }
+            .onChange(of: clock.firmHaptics) {
+                FactumSound.reveal.play()
+                cheers += 1
+            }
             .task { await model.loadToday() }
             .onAppear {
                 isVisible = true
@@ -128,6 +136,10 @@ struct TodayView: View {
                         TodayRevealHeader(content: content, frame: revealFrame)
                     }
                     skipButton
+                }
+                if cheers > 0 {
+                    CelebrationOverlay(cheer: L10n.string("celebrate.cheer"))
+                        .id(cheers)
                 }
             }
             .toolbar { toolbarItems }
@@ -341,6 +353,17 @@ struct TodayView: View {
                 notice = Notice(
                     title: L10n.string("today.notifications.title"),
                     message: L10n.string("onboarding.notifications.body"), asksNotifications: true)
+                return
+            }
+            // Once: the widget, after the cheering has died down.
+            // Not under the UI tests, which would find a sheet they did not ask for.
+            if !ProcessInfo.processInfo.arguments.contains(where: { $0.hasPrefix("-factum.") }),
+                !UserDefaults.standard.bool(forKey: Self.widgetOfferedKey),
+                !model.shouldShowPaywall(.afterReveal(revealCount: model.settings.revealCount)) {
+                try? await Task.sleep(for: .seconds(3.5))
+                guard isVisible, cover == nil, sheet == nil else { return }
+                UserDefaults.standard.set(true, forKey: Self.widgetOfferedKey)
+                sheet = .widget
                 return
             }
             // Once, after the third reveal.

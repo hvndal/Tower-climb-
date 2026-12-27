@@ -1,0 +1,245 @@
+{
+ "giraffe_neck_length": {
+  "exact": {
+   "you": "Je hebt de lengte van een girafnek afgelegd.",
+   "me": "Ik heb de lengte van een girafnek afgelegd."
+  },
+  "almost": {
+   "you": "Je hebt bijna de lengte van een girafnek afgelegd.",
+   "me": "Ik heb bijna de lengte van een girafnek afgelegd."
+  },
+  "multiple": {
+   "you": "Je hebt {n} keer de lengte van een girafnek afgelegd.",
+   "me": "Ik heb {n} keer de lengte van een girafnek afgelegd."
+  },
+  "almost_multiple": {
+   "you": "Je hebt bijna {n} keer de lengte van een girafnek afgelegd.",
+   "me": "Ik heb bijna {n} keer de lengte van een girafnek afgelegd."
+  },
+  "more": {
+   "you": "Je hebt de lengte van een girafnek afgelegd, en nog een stukje meer.",
+   "me": "Ik heb de lengte van een girafnek afgelegd, en nog een stukje meer."
+  },
+  "more_multiple": {
+   "you": "Je hebt meer dan {n} keer de lengte van een girafnek afgelegd.",
+   "me": "Ik heb meer dan {n} keer de lengte van een girafnek afgelegd."
+  },
+  "detail": "Tot 2,4 m nek, en je bent er helemaal voorbij. Een staande ovatie van heel hoog."
+ },
+ "ostrich_stride": {
+  "exact": {
+   "you": "Je hebt de lengte van een struisvogelpas in volle sprint afgelegd.",
+   "me": "Ik heb de lengte van een struisvogelpas in volle sprint afgelegd."
+  },
+  "almost": {
+   "you": "Je hebt bijna de lengte van een struisvogelpas in volle sprint afgelegd.",
+   "me": "Ik heb bijna de lengte van een struisvogelpas in volle sprint afgelegd."
+  },
+  "multiple": {
+   "you": "Je hebt {n} keer de lengte van een struisvogelpas in volle sprint afgelegd.",
+   "me": "Ik heb {n} keer de lengte van een struisvogelpas in volle sprint afgelegd."
+  },
+  "almost_multiple": {
+   "you": "Je hebt bijna {n} keer de lengte van een struisvogelpas in volle sprint afgelegd.",
+   "me": "Ik heb bijna {n} keer de lengte van een struisvogelpas in volle sprint afgelegd."
+  },
+  "more": {
+   "you": "Je hebt de lengte van een struisvogelpas in volle sprint afgelegd, en nog een stukje meer.",
+   "me": "Ik heb de lengte van een struisvogelpas in volle sprint afgelegd, en nog een stukje meer."
+  },
+  "more_multiple": {
+   "you": "Je hebt meer dan {n} keer de lengte van een struisvogelpas in volle sprint afgelegd.",
+   "me": "Ik heb meer dan {n} keer de lengte van een struisvogelpas in volle sprint afgelegd."
+  },
+  "detail": "Op volle snelheid haalt een struisvogel tot 5 m per pas. Jij nam er een paar, dat mag."
+ },
+ "baseball_bat_length": {
+  "exact": {
+   "you": "Je hebt de lengte van de langste toegestane honkbalknuppel afgelegd.",
+   "me": "Ik heb de lengte van de langste toegestane honkbalknuppel afgelegd."
+  },
+  "almost": {
+   "you": "Je hebt bijna de lengte van de langste toegestane honkbalknuppel afgelegd.",
+   "me": "Ik heb bijna de lengte van de langste toegestane honkbalknuppel afgelegd."
+  },
+  "multiple": {
+   "you": "Je hebt {n} keer de lengte van de langste toegestane honkbalknuppel afgelegd.",
+   "me": "Ik heb {n} keer de lengte van de langste toegestane honkbalknuppel afgelegd."
+  },
+  "almost_multiple": {
+   "you": "Je hebt bijna {n} keer de lengte van de langste toegestane honkbalknuppel afgelegd.",
+   "me": "Ik heb bijna {n} keer de lengte van de langste toegestane honkbalknuppel afgelegd."
+  },
+  "more": {
+   "you": "Je hebt de lengte van de langste toegestane honkbalknuppel afgelegd, en nog een stukje meer.",
+   "me": "Ik heb de lengte van de langste toegestane honkbalknuppel afgelegd, en nog een stukje meer."
+  },
+  "more_multiple": {
+   "you": "Je hebt meer dan {n} keer de lengte van de langste toegestane honkbalknuppel afgelegd.",
+   "me": "Ik heb meer dan {n} keer de lengte van de langste toegestane honkbalknuppel afgelegd."
+  },
+  "detail": "De regels stoppen een knuppel bij 1,07 m. Jou houdt niemand tegen."
+ },
+ "bowling_lane_length": {
+  "exact": {
+   "you": "Je hebt de lengte van een bowlingbaan afgelegd.",
+   "me": "Ik heb de lengte van een bowlingbaan afgelegd."
+  },
+  "almost": {
+   "you": "Je hebt bijna de lengte van een bowlingbaan afgelegd.",
+   "me": "Ik heb bijna de lengte van een bowlingbaan afgelegd."
+  },
+  "multiple": {
+   "you": "Je hebt {n} keer de lengte van een bowlingbaan afgelegd.",
+   "me": "Ik heb {n} keer de lengte van een bowlingbaan afgelegd."
+  },
+  "almost_multiple": {
+   "you": "Je hebt bijna {n} keer de lengte van een bowlingbaan afgelegd.",
+   "me": "Ik heb bijna {n} keer de lengte van een bowlingbaan afgelegd."
+  },
+  "more": {
+   "you": "Je hebt de lengte van een bowlingbaan afgelegd, en nog een stukje meer.",
+   "me": "Ik heb de lengte van een bowlingbaan afgelegd, en nog een stukje meer."
+  },
+  "more_multiple": {
+   "you": "Je hebt meer dan {n} keer de lengte van een bowlingbaan afgelegd.",
+   "me": "Ik heb meer dan {n} keer de lengte van een bowlingbaan afgelegd."
+  },
+  "detail": "18,29 m van de foutlijn tot de voorste kegel. Geen goot te bekennen."
+ },
+ "nba_court_length": {
+  "exact": {
+   "you": "Je hebt de lengte van een NBA-basketbalveld afgelegd.",
+   "me": "Ik heb de lengte van een NBA-basketbalveld afgelegd."
+  },
+  "almost": {
+   "you": "Je hebt bijna de lengte van een NBA-basketbalveld afgelegd.",
+   "me": "Ik heb bijna de lengte van een NBA-basketbalveld afgelegd."
+  },
+  "multiple": {
+   "you": "Je hebt {n} keer de lengte van een NBA-basketbalveld afgelegd.",
+   "me": "Ik heb {n} keer de lengte van een NBA-basketbalveld afgelegd."
+  },
+  "almost_multiple": {
+   "you": "Je hebt bijna {n} keer de lengte van een NBA-basketbalveld afgelegd.",
+   "me": "Ik heb bijna {n} keer de lengte van een NBA-basketbalveld afgelegd."
+  },
+  "more": {
+   "you": "Je hebt de lengte van een NBA-basketbalveld afgelegd, en nog een stukje meer.",
+   "me": "Ik heb de lengte van een NBA-basketbalveld afgelegd, en nog een stukje meer."
+  },
+  "more_multiple": {
+   "you": "Je hebt meer dan {n} keer de lengte van een NBA-basketbalveld afgelegd.",
+   "me": "Ik heb meer dan {n} keer de lengte van een NBA-basketbalveld afgelegd."
+  },
+  "detail": "28,65 m van baseline tot baseline. Dribbelen hoefde niet."
+ },
+ "blue_whale_length": {
+  "exact": {
+   "you": "Je hebt de lengte van de langste blauwe vinvis ooit gemeten afgelegd.",
+   "me": "Ik heb de lengte van de langste blauwe vinvis ooit gemeten afgelegd."
+  },
+  "almost": {
+   "you": "Je hebt bijna de lengte van de langste blauwe vinvis ooit gemeten afgelegd.",
+   "me": "Ik heb bijna de lengte van de langste blauwe vinvis ooit gemeten afgelegd."
+  },
+  "multiple": {
+   "you": "Je hebt {n} keer de lengte van de langste blauwe vinvis ooit gemeten afgelegd.",
+   "me": "Ik heb {n} keer de lengte van de langste blauwe vinvis ooit gemeten afgelegd."
+  },
+  "almost_multiple": {
+   "you": "Je hebt bijna {n} keer de lengte van de langste blauwe vinvis ooit gemeten afgelegd.",
+   "me": "Ik heb bijna {n} keer de lengte van de langste blauwe vinvis ooit gemeten afgelegd."
+  },
+  "more": {
+   "you": "Je hebt de lengte van de langste blauwe vinvis ooit gemeten afgelegd, en nog een stukje meer.",
+   "me": "Ik heb de lengte van de langste blauwe vinvis ooit gemeten afgelegd, en nog een stukje meer."
+  },
+  "more_multiple": {
+   "you": "Je hebt meer dan {n} keer de lengte van de langste blauwe vinvis ooit gemeten afgelegd.",
+   "me": "Ik heb meer dan {n} keer de lengte van de langste blauwe vinvis ooit gemeten afgelegd."
+  },
+  "detail": "29,9 m van neus tot staart. Dat is heel veel walvis."
+ },
+ "jumbo_jet_length": {
+  "exact": {
+   "you": "Je hebt de lengte van een jumbojet afgelegd.",
+   "me": "Ik heb de lengte van een jumbojet afgelegd."
+  },
+  "almost": {
+   "you": "Je hebt bijna de lengte van een jumbojet afgelegd.",
+   "me": "Ik heb bijna de lengte van een jumbojet afgelegd."
+  },
+  "multiple": {
+   "you": "Je hebt {n} keer de lengte van een jumbojet afgelegd.",
+   "me": "Ik heb {n} keer de lengte van een jumbojet afgelegd."
+  },
+  "almost_multiple": {
+   "you": "Je hebt bijna {n} keer de lengte van een jumbojet afgelegd.",
+   "me": "Ik heb bijna {n} keer de lengte van een jumbojet afgelegd."
+  },
+  "more": {
+   "you": "Je hebt de lengte van een jumbojet afgelegd, en nog een stukje meer.",
+   "me": "Ik heb de lengte van een jumbojet afgelegd, en nog een stukje meer."
+  },
+  "more_multiple": {
+   "you": "Je hebt meer dan {n} keer de lengte van een jumbojet afgelegd.",
+   "me": "Ik heb meer dan {n} keer de lengte van een jumbojet afgelegd."
+  },
+  "detail": "Een Boeing 747-8 is 76,25 m lang. Geen instapkaart nodig."
+ },
+ "racing_snail_hour": {
+  "exact": {
+   "you": "Je hebt de lengte van een uur racen door een slak afgelegd.",
+   "me": "Ik heb de lengte van een uur racen door een slak afgelegd."
+  },
+  "almost": {
+   "you": "Je hebt bijna de lengte van een uur racen door een slak afgelegd.",
+   "me": "Ik heb bijna de lengte van een uur racen door een slak afgelegd."
+  },
+  "multiple": {
+   "you": "Je hebt {n} keer de lengte van een uur racen door een slak afgelegd.",
+   "me": "Ik heb {n} keer de lengte van een uur racen door een slak afgelegd."
+  },
+  "almost_multiple": {
+   "you": "Je hebt bijna {n} keer de lengte van een uur racen door een slak afgelegd.",
+   "me": "Ik heb bijna {n} keer de lengte van een uur racen door een slak afgelegd."
+  },
+  "more": {
+   "you": "Je hebt de lengte van een uur racen door een slak afgelegd, en nog een stukje meer.",
+   "me": "Ik heb de lengte van een uur racen door een slak afgelegd, en nog een stukje meer."
+  },
+  "more_multiple": {
+   "you": "Je hebt meer dan {n} keer de lengte van een uur racen door een slak afgelegd.",
+   "me": "Ik heb meer dan {n} keer de lengte van een uur racen door een slak afgelegd."
+  },
+  "detail": "Raceslakken halen 2,4 mm per seconde. Een uur lang is dat 8,64 m. Zoef."
+ },
+ "tortoise_ten_minutes": {
+  "exact": {
+   "you": "Je hebt de lengte van een wandeling van tien minuten van een reuzenschildpad afgelegd.",
+   "me": "Ik heb de lengte van een wandeling van tien minuten van een reuzenschildpad afgelegd."
+  },
+  "almost": {
+   "you": "Je hebt bijna de lengte van een wandeling van tien minuten van een reuzenschildpad afgelegd.",
+   "me": "Ik heb bijna de lengte van een wandeling van tien minuten van een reuzenschildpad afgelegd."
+  },
+  "multiple": {
+   "you": "Je hebt {n} keer de lengte van een wandeling van tien minuten van een reuzenschildpad afgelegd.",
+   "me": "Ik heb {n} keer de lengte van een wandeling van tien minuten van een reuzenschildpad afgelegd."
+  },
+  "almost_multiple": {
+   "you": "Je hebt bijna {n} keer de lengte van een wandeling van tien minuten van een reuzenschildpad afgelegd.",
+   "me": "Ik heb bijna {n} keer de lengte van een wandeling van tien minuten van een reuzenschildpad afgelegd."
+  },
+  "more": {
+   "you": "Je hebt de lengte van een wandeling van tien minuten van een reuzenschildpad afgelegd, en nog een stukje meer.",
+   "me": "Ik heb de lengte van een wandeling van tien minuten van een reuzenschildpad afgelegd, en nog een stukje meer."
+  },
+  "more_multiple": {
+   "you": "Je hebt meer dan {n} keer de lengte van een wandeling van tien minuten van een reuzenschildpad afgelegd.",
+   "me": "Ik heb meer dan {n} keer de lengte van een wandeling van tien minuten van een reuzenschildpad afgelegd."
+  },
+  "detail": "Een galapagosreuzenschildpad kuiert in tien minuten zo'n 50 m. Je bent in goed gezelschap."
+ }
+}

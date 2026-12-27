@@ -1,0 +1,569 @@
+{
+ "giraffe_neck_length": {
+  "exact": {
+   "you": "Uspjelo ti je prijeći duljinu žirafina vrata.",
+   "me": "Uspjelo mi je prijeći duljinu žirafina vrata."
+  },
+  "almost": {
+   "you": "Umalo ti je uspjelo prijeći duljinu žirafina vrata.",
+   "me": "Umalo mi je uspjelo prijeći duljinu žirafina vrata."
+  },
+  "multiple": {
+   "you": {
+    "plural": {
+     "one": "Uspjelo ti je prijeći duljinu žirafina vrata {n} put.",
+     "few": "Uspjelo ti je prijeći duljinu žirafina vrata {n} puta.",
+     "other": "Uspjelo ti je prijeći duljinu žirafina vrata {n} puta."
+    }
+   },
+   "me": {
+    "plural": {
+     "one": "Uspjelo mi je prijeći duljinu žirafina vrata {n} put.",
+     "few": "Uspjelo mi je prijeći duljinu žirafina vrata {n} puta.",
+     "other": "Uspjelo mi je prijeći duljinu žirafina vrata {n} puta."
+    }
+   }
+  },
+  "almost_multiple": {
+   "you": {
+    "plural": {
+     "one": "Umalo ti je uspjelo prijeći duljinu žirafina vrata {n} put.",
+     "few": "Umalo ti je uspjelo prijeći duljinu žirafina vrata {n} puta.",
+     "other": "Umalo ti je uspjelo prijeći duljinu žirafina vrata {n} puta."
+    }
+   },
+   "me": {
+    "plural": {
+     "one": "Umalo mi je uspjelo prijeći duljinu žirafina vrata {n} put.",
+     "few": "Umalo mi je uspjelo prijeći duljinu žirafina vrata {n} puta.",
+     "other": "Umalo mi je uspjelo prijeći duljinu žirafina vrata {n} puta."
+    }
+   }
+  },
+  "more": {
+   "you": "Uspjelo ti je prijeći duljinu žirafina vrata, i više od toga.",
+   "me": "Uspjelo mi je prijeći duljinu žirafina vrata, i više od toga."
+  },
+  "more_multiple": {
+   "you": {
+    "plural": {
+     "one": "Uspjelo ti je prijeći duljinu žirafina vrata više od {n} puta.",
+     "few": "Uspjelo ti je prijeći duljinu žirafina vrata više od {n} puta.",
+     "other": "Uspjelo ti je prijeći duljinu žirafina vrata više od {n} puta."
+    }
+   },
+   "me": {
+    "plural": {
+     "one": "Uspjelo mi je prijeći duljinu žirafina vrata više od {n} puta.",
+     "few": "Uspjelo mi je prijeći duljinu žirafina vrata više od {n} puta.",
+     "other": "Uspjelo mi je prijeći duljinu žirafina vrata više od {n} puta."
+    }
+   }
+  },
+  "detail": "Do 2,4 m vrata, i cijeli je iza tebe. Ovacije na nogama s velike visine."
+ },
+ "ostrich_stride": {
+  "exact": {
+   "you": "Uspjelo ti je prijeći duljinu koraka noja u trku.",
+   "me": "Uspjelo mi je prijeći duljinu koraka noja u trku."
+  },
+  "almost": {
+   "you": "Umalo ti je uspjelo prijeći duljinu koraka noja u trku.",
+   "me": "Umalo mi je uspjelo prijeći duljinu koraka noja u trku."
+  },
+  "multiple": {
+   "you": {
+    "plural": {
+     "one": "Uspjelo ti je prijeći duljinu koraka noja u trku {n} put.",
+     "few": "Uspjelo ti je prijeći duljinu koraka noja u trku {n} puta.",
+     "other": "Uspjelo ti je prijeći duljinu koraka noja u trku {n} puta."
+    }
+   },
+   "me": {
+    "plural": {
+     "one": "Uspjelo mi je prijeći duljinu koraka noja u trku {n} put.",
+     "few": "Uspjelo mi je prijeći duljinu koraka noja u trku {n} puta.",
+     "other": "Uspjelo mi je prijeći duljinu koraka noja u trku {n} puta."
+    }
+   }
+  },
+  "almost_multiple": {
+   "you": {
+    "plural": {
+     "one": "Umalo ti je uspjelo prijeći duljinu koraka noja u trku {n} put.",
+     "few": "Umalo ti je uspjelo prijeći duljinu koraka noja u trku {n} puta.",
+     "other": "Umalo ti je uspjelo prijeći duljinu koraka noja u trku {n} puta."
+    }
+   },
+   "me": {
+    "plural": {
+     "one": "Umalo mi je uspjelo prijeći duljinu koraka noja u trku {n} put.",
+     "few": "Umalo mi je uspjelo prijeći duljinu koraka noja u trku {n} puta.",
+     "other": "Umalo mi je uspjelo prijeći duljinu koraka noja u trku {n} puta."
+    }
+   }
+  },
+  "more": {
+   "you": "Uspjelo ti je prijeći duljinu koraka noja u trku, i više od toga.",
+   "me": "Uspjelo mi je prijeći duljinu koraka noja u trku, i više od toga."
+  },
+  "more_multiple": {
+   "you": {
+    "plural": {
+     "one": "Uspjelo ti je prijeći duljinu koraka noja u trku više od {n} puta.",
+     "few": "Uspjelo ti je prijeći duljinu koraka noja u trku više od {n} puta.",
+     "other": "Uspjelo ti je prijeći duljinu koraka noja u trku više od {n} puta."
+    }
+   },
+   "me": {
+    "plural": {
+     "one": "Uspjelo mi je prijeći duljinu koraka noja u trku više od {n} puta.",
+     "few": "Uspjelo mi je prijeći duljinu koraka noja u trku više od {n} puta.",
+     "other": "Uspjelo mi je prijeći duljinu koraka noja u trku više od {n} puta."
+    }
+   }
+  },
+  "detail": "Noj u punom trku korakne i do 5 m. Ti smiješ u nekoliko koraka."
+ },
+ "baseball_bat_length": {
+  "exact": {
+   "you": "Uspjelo ti je prijeći duljinu najdulje dopuštene palice za bejzbol.",
+   "me": "Uspjelo mi je prijeći duljinu najdulje dopuštene palice za bejzbol."
+  },
+  "almost": {
+   "you": "Umalo ti je uspjelo prijeći duljinu najdulje dopuštene palice za bejzbol.",
+   "me": "Umalo mi je uspjelo prijeći duljinu najdulje dopuštene palice za bejzbol."
+  },
+  "multiple": {
+   "you": {
+    "plural": {
+     "one": "Uspjelo ti je prijeći duljinu najdulje dopuštene palice za bejzbol {n} put.",
+     "few": "Uspjelo ti je prijeći duljinu najdulje dopuštene palice za bejzbol {n} puta.",
+     "other": "Uspjelo ti je prijeći duljinu najdulje dopuštene palice za bejzbol {n} puta."
+    }
+   },
+   "me": {
+    "plural": {
+     "one": "Uspjelo mi je prijeći duljinu najdulje dopuštene palice za bejzbol {n} put.",
+     "few": "Uspjelo mi je prijeći duljinu najdulje dopuštene palice za bejzbol {n} puta.",
+     "other": "Uspjelo mi je prijeći duljinu najdulje dopuštene palice za bejzbol {n} puta."
+    }
+   }
+  },
+  "almost_multiple": {
+   "you": {
+    "plural": {
+     "one": "Umalo ti je uspjelo prijeći duljinu najdulje dopuštene palice za bejzbol {n} put.",
+     "few": "Umalo ti je uspjelo prijeći duljinu najdulje dopuštene palice za bejzbol {n} puta.",
+     "other": "Umalo ti je uspjelo prijeći duljinu najdulje dopuštene palice za bejzbol {n} puta."
+    }
+   },
+   "me": {
+    "plural": {
+     "one": "Umalo mi je uspjelo prijeći duljinu najdulje dopuštene palice za bejzbol {n} put.",
+     "few": "Umalo mi je uspjelo prijeći duljinu najdulje dopuštene palice za bejzbol {n} puta.",
+     "other": "Umalo mi je uspjelo prijeći duljinu najdulje dopuštene palice za bejzbol {n} puta."
+    }
+   }
+  },
+  "more": {
+   "you": "Uspjelo ti je prijeći duljinu najdulje dopuštene palice za bejzbol, i više od toga.",
+   "me": "Uspjelo mi je prijeći duljinu najdulje dopuštene palice za bejzbol, i više od toga."
+  },
+  "more_multiple": {
+   "you": {
+    "plural": {
+     "one": "Uspjelo ti je prijeći duljinu najdulje dopuštene palice za bejzbol više od {n} puta.",
+     "few": "Uspjelo ti je prijeći duljinu najdulje dopuštene palice za bejzbol više od {n} puta.",
+     "other": "Uspjelo ti je prijeći duljinu najdulje dopuštene palice za bejzbol više od {n} puta."
+    }
+   },
+   "me": {
+    "plural": {
+     "one": "Uspjelo mi je prijeći duljinu najdulje dopuštene palice za bejzbol više od {n} puta.",
+     "few": "Uspjelo mi je prijeći duljinu najdulje dopuštene palice za bejzbol više od {n} puta.",
+     "other": "Uspjelo mi je prijeći duljinu najdulje dopuštene palice za bejzbol više od {n} puta."
+    }
+   }
+  },
+  "detail": "Pravila zaustavljaju palicu na 1,07 m. Tebe ne zaustavlja nitko."
+ },
+ "bowling_lane_length": {
+  "exact": {
+   "you": "Uspjelo ti je prijeći duljinu staze za kuglanje.",
+   "me": "Uspjelo mi je prijeći duljinu staze za kuglanje."
+  },
+  "almost": {
+   "you": "Umalo ti je uspjelo prijeći duljinu staze za kuglanje.",
+   "me": "Umalo mi je uspjelo prijeći duljinu staze za kuglanje."
+  },
+  "multiple": {
+   "you": {
+    "plural": {
+     "one": "Uspjelo ti je prijeći duljinu staze za kuglanje {n} put.",
+     "few": "Uspjelo ti je prijeći duljinu staze za kuglanje {n} puta.",
+     "other": "Uspjelo ti je prijeći duljinu staze za kuglanje {n} puta."
+    }
+   },
+   "me": {
+    "plural": {
+     "one": "Uspjelo mi je prijeći duljinu staze za kuglanje {n} put.",
+     "few": "Uspjelo mi je prijeći duljinu staze za kuglanje {n} puta.",
+     "other": "Uspjelo mi je prijeći duljinu staze za kuglanje {n} puta."
+    }
+   }
+  },
+  "almost_multiple": {
+   "you": {
+    "plural": {
+     "one": "Umalo ti je uspjelo prijeći duljinu staze za kuglanje {n} put.",
+     "few": "Umalo ti je uspjelo prijeći duljinu staze za kuglanje {n} puta.",
+     "other": "Umalo ti je uspjelo prijeći duljinu staze za kuglanje {n} puta."
+    }
+   },
+   "me": {
+    "plural": {
+     "one": "Umalo mi je uspjelo prijeći duljinu staze za kuglanje {n} put.",
+     "few": "Umalo mi je uspjelo prijeći duljinu staze za kuglanje {n} puta.",
+     "other": "Umalo mi je uspjelo prijeći duljinu staze za kuglanje {n} puta."
+    }
+   }
+  },
+  "more": {
+   "you": "Uspjelo ti je prijeći duljinu staze za kuglanje, i više od toga.",
+   "me": "Uspjelo mi je prijeći duljinu staze za kuglanje, i više od toga."
+  },
+  "more_multiple": {
+   "you": {
+    "plural": {
+     "one": "Uspjelo ti je prijeći duljinu staze za kuglanje više od {n} puta.",
+     "few": "Uspjelo ti je prijeći duljinu staze za kuglanje više od {n} puta.",
+     "other": "Uspjelo ti je prijeći duljinu staze za kuglanje više od {n} puta."
+    }
+   },
+   "me": {
+    "plural": {
+     "one": "Uspjelo mi je prijeći duljinu staze za kuglanje više od {n} puta.",
+     "few": "Uspjelo mi je prijeći duljinu staze za kuglanje više od {n} puta.",
+     "other": "Uspjelo mi je prijeći duljinu staze za kuglanje više od {n} puta."
+    }
+   }
+  },
+  "detail": "18,29 m od crte prijestupa do prvog čunja. Ni traga žlijebu."
+ },
+ "nba_court_length": {
+  "exact": {
+   "you": "Uspjelo ti je prijeći duljinu košarkaškog igrališta NBA.",
+   "me": "Uspjelo mi je prijeći duljinu košarkaškog igrališta NBA."
+  },
+  "almost": {
+   "you": "Umalo ti je uspjelo prijeći duljinu košarkaškog igrališta NBA.",
+   "me": "Umalo mi je uspjelo prijeći duljinu košarkaškog igrališta NBA."
+  },
+  "multiple": {
+   "you": {
+    "plural": {
+     "one": "Uspjelo ti je prijeći duljinu košarkaškog igrališta NBA {n} put.",
+     "few": "Uspjelo ti je prijeći duljinu košarkaškog igrališta NBA {n} puta.",
+     "other": "Uspjelo ti je prijeći duljinu košarkaškog igrališta NBA {n} puta."
+    }
+   },
+   "me": {
+    "plural": {
+     "one": "Uspjelo mi je prijeći duljinu košarkaškog igrališta NBA {n} put.",
+     "few": "Uspjelo mi je prijeći duljinu košarkaškog igrališta NBA {n} puta.",
+     "other": "Uspjelo mi je prijeći duljinu košarkaškog igrališta NBA {n} puta."
+    }
+   }
+  },
+  "almost_multiple": {
+   "you": {
+    "plural": {
+     "one": "Umalo ti je uspjelo prijeći duljinu košarkaškog igrališta NBA {n} put.",
+     "few": "Umalo ti je uspjelo prijeći duljinu košarkaškog igrališta NBA {n} puta.",
+     "other": "Umalo ti je uspjelo prijeći duljinu košarkaškog igrališta NBA {n} puta."
+    }
+   },
+   "me": {
+    "plural": {
+     "one": "Umalo mi je uspjelo prijeći duljinu košarkaškog igrališta NBA {n} put.",
+     "few": "Umalo mi je uspjelo prijeći duljinu košarkaškog igrališta NBA {n} puta.",
+     "other": "Umalo mi je uspjelo prijeći duljinu košarkaškog igrališta NBA {n} puta."
+    }
+   }
+  },
+  "more": {
+   "you": "Uspjelo ti je prijeći duljinu košarkaškog igrališta NBA, i više od toga.",
+   "me": "Uspjelo mi je prijeći duljinu košarkaškog igrališta NBA, i više od toga."
+  },
+  "more_multiple": {
+   "you": {
+    "plural": {
+     "one": "Uspjelo ti je prijeći duljinu košarkaškog igrališta NBA više od {n} puta.",
+     "few": "Uspjelo ti je prijeći duljinu košarkaškog igrališta NBA više od {n} puta.",
+     "other": "Uspjelo ti je prijeći duljinu košarkaškog igrališta NBA više od {n} puta."
+    }
+   },
+   "me": {
+    "plural": {
+     "one": "Uspjelo mi je prijeći duljinu košarkaškog igrališta NBA više od {n} puta.",
+     "few": "Uspjelo mi je prijeći duljinu košarkaškog igrališta NBA više od {n} puta.",
+     "other": "Uspjelo mi je prijeći duljinu košarkaškog igrališta NBA više od {n} puta."
+    }
+   }
+  },
+  "detail": "28,65 m od kraja do kraja. Bez driblanja."
+ },
+ "blue_whale_length": {
+  "exact": {
+   "you": "Uspjelo ti je prijeći duljinu najduljeg izmjerenog plavetnog kita.",
+   "me": "Uspjelo mi je prijeći duljinu najduljeg izmjerenog plavetnog kita."
+  },
+  "almost": {
+   "you": "Umalo ti je uspjelo prijeći duljinu najduljeg izmjerenog plavetnog kita.",
+   "me": "Umalo mi je uspjelo prijeći duljinu najduljeg izmjerenog plavetnog kita."
+  },
+  "multiple": {
+   "you": {
+    "plural": {
+     "one": "Uspjelo ti je prijeći duljinu najduljeg izmjerenog plavetnog kita {n} put.",
+     "few": "Uspjelo ti je prijeći duljinu najduljeg izmjerenog plavetnog kita {n} puta.",
+     "other": "Uspjelo ti je prijeći duljinu najduljeg izmjerenog plavetnog kita {n} puta."
+    }
+   },
+   "me": {
+    "plural": {
+     "one": "Uspjelo mi je prijeći duljinu najduljeg izmjerenog plavetnog kita {n} put.",
+     "few": "Uspjelo mi je prijeći duljinu najduljeg izmjerenog plavetnog kita {n} puta.",
+     "other": "Uspjelo mi je prijeći duljinu najduljeg izmjerenog plavetnog kita {n} puta."
+    }
+   }
+  },
+  "almost_multiple": {
+   "you": {
+    "plural": {
+     "one": "Umalo ti je uspjelo prijeći duljinu najduljeg izmjerenog plavetnog kita {n} put.",
+     "few": "Umalo ti je uspjelo prijeći duljinu najduljeg izmjerenog plavetnog kita {n} puta.",
+     "other": "Umalo ti je uspjelo prijeći duljinu najduljeg izmjerenog plavetnog kita {n} puta."
+    }
+   },
+   "me": {
+    "plural": {
+     "one": "Umalo mi je uspjelo prijeći duljinu najduljeg izmjerenog plavetnog kita {n} put.",
+     "few": "Umalo mi je uspjelo prijeći duljinu najduljeg izmjerenog plavetnog kita {n} puta.",
+     "other": "Umalo mi je uspjelo prijeći duljinu najduljeg izmjerenog plavetnog kita {n} puta."
+    }
+   }
+  },
+  "more": {
+   "you": "Uspjelo ti je prijeći duljinu najduljeg izmjerenog plavetnog kita, i više od toga.",
+   "me": "Uspjelo mi je prijeći duljinu najduljeg izmjerenog plavetnog kita, i više od toga."
+  },
+  "more_multiple": {
+   "you": {
+    "plural": {
+     "one": "Uspjelo ti je prijeći duljinu najduljeg izmjerenog plavetnog kita više od {n} puta.",
+     "few": "Uspjelo ti je prijeći duljinu najduljeg izmjerenog plavetnog kita više od {n} puta.",
+     "other": "Uspjelo ti je prijeći duljinu najduljeg izmjerenog plavetnog kita više od {n} puta."
+    }
+   },
+   "me": {
+    "plural": {
+     "one": "Uspjelo mi je prijeći duljinu najduljeg izmjerenog plavetnog kita više od {n} puta.",
+     "few": "Uspjelo mi je prijeći duljinu najduljeg izmjerenog plavetnog kita više od {n} puta.",
+     "other": "Uspjelo mi je prijeći duljinu najduljeg izmjerenog plavetnog kita više od {n} puta."
+    }
+   }
+  },
+  "detail": "29,9 m od njuške do repa. To je puno kita."
+ },
+ "jumbo_jet_length": {
+  "exact": {
+   "you": "Uspjelo ti je prijeći duljinu golemog putničkog zrakoplova.",
+   "me": "Uspjelo mi je prijeći duljinu golemog putničkog zrakoplova."
+  },
+  "almost": {
+   "you": "Umalo ti je uspjelo prijeći duljinu golemog putničkog zrakoplova.",
+   "me": "Umalo mi je uspjelo prijeći duljinu golemog putničkog zrakoplova."
+  },
+  "multiple": {
+   "you": {
+    "plural": {
+     "one": "Uspjelo ti je prijeći duljinu golemog putničkog zrakoplova {n} put.",
+     "few": "Uspjelo ti je prijeći duljinu golemog putničkog zrakoplova {n} puta.",
+     "other": "Uspjelo ti je prijeći duljinu golemog putničkog zrakoplova {n} puta."
+    }
+   },
+   "me": {
+    "plural": {
+     "one": "Uspjelo mi je prijeći duljinu golemog putničkog zrakoplova {n} put.",
+     "few": "Uspjelo mi je prijeći duljinu golemog putničkog zrakoplova {n} puta.",
+     "other": "Uspjelo mi je prijeći duljinu golemog putničkog zrakoplova {n} puta."
+    }
+   }
+  },
+  "almost_multiple": {
+   "you": {
+    "plural": {
+     "one": "Umalo ti je uspjelo prijeći duljinu golemog putničkog zrakoplova {n} put.",
+     "few": "Umalo ti je uspjelo prijeći duljinu golemog putničkog zrakoplova {n} puta.",
+     "other": "Umalo ti je uspjelo prijeći duljinu golemog putničkog zrakoplova {n} puta."
+    }
+   },
+   "me": {
+    "plural": {
+     "one": "Umalo mi je uspjelo prijeći duljinu golemog putničkog zrakoplova {n} put.",
+     "few": "Umalo mi je uspjelo prijeći duljinu golemog putničkog zrakoplova {n} puta.",
+     "other": "Umalo mi je uspjelo prijeći duljinu golemog putničkog zrakoplova {n} puta."
+    }
+   }
+  },
+  "more": {
+   "you": "Uspjelo ti je prijeći duljinu golemog putničkog zrakoplova, i više od toga.",
+   "me": "Uspjelo mi je prijeći duljinu golemog putničkog zrakoplova, i više od toga."
+  },
+  "more_multiple": {
+   "you": {
+    "plural": {
+     "one": "Uspjelo ti je prijeći duljinu golemog putničkog zrakoplova više od {n} puta.",
+     "few": "Uspjelo ti je prijeći duljinu golemog putničkog zrakoplova više od {n} puta.",
+     "other": "Uspjelo ti je prijeći duljinu golemog putničkog zrakoplova više od {n} puta."
+    }
+   },
+   "me": {
+    "plural": {
+     "one": "Uspjelo mi je prijeći duljinu golemog putničkog zrakoplova više od {n} puta.",
+     "few": "Uspjelo mi je prijeći duljinu golemog putničkog zrakoplova više od {n} puta.",
+     "other": "Uspjelo mi je prijeći duljinu golemog putničkog zrakoplova više od {n} puta."
+    }
+   }
+  },
+  "detail": "Boeing 747-8 dug je 76,25 m. Bez ukrcajne propusnice."
+ },
+ "racing_snail_hour": {
+  "exact": {
+   "you": "Uspjelo ti je prijeći duljinu jednosatnog traga trkaćeg puža.",
+   "me": "Uspjelo mi je prijeći duljinu jednosatnog traga trkaćeg puža."
+  },
+  "almost": {
+   "you": "Umalo ti je uspjelo prijeći duljinu jednosatnog traga trkaćeg puža.",
+   "me": "Umalo mi je uspjelo prijeći duljinu jednosatnog traga trkaćeg puža."
+  },
+  "multiple": {
+   "you": {
+    "plural": {
+     "one": "Uspjelo ti je prijeći duljinu jednosatnog traga trkaćeg puža {n} put.",
+     "few": "Uspjelo ti je prijeći duljinu jednosatnog traga trkaćeg puža {n} puta.",
+     "other": "Uspjelo ti je prijeći duljinu jednosatnog traga trkaćeg puža {n} puta."
+    }
+   },
+   "me": {
+    "plural": {
+     "one": "Uspjelo mi je prijeći duljinu jednosatnog traga trkaćeg puža {n} put.",
+     "few": "Uspjelo mi je prijeći duljinu jednosatnog traga trkaćeg puža {n} puta.",
+     "other": "Uspjelo mi je prijeći duljinu jednosatnog traga trkaćeg puža {n} puta."
+    }
+   }
+  },
+  "almost_multiple": {
+   "you": {
+    "plural": {
+     "one": "Umalo ti je uspjelo prijeći duljinu jednosatnog traga trkaćeg puža {n} put.",
+     "few": "Umalo ti je uspjelo prijeći duljinu jednosatnog traga trkaćeg puža {n} puta.",
+     "other": "Umalo ti je uspjelo prijeći duljinu jednosatnog traga trkaćeg puža {n} puta."
+    }
+   },
+   "me": {
+    "plural": {
+     "one": "Umalo mi je uspjelo prijeći duljinu jednosatnog traga trkaćeg puža {n} put.",
+     "few": "Umalo mi je uspjelo prijeći duljinu jednosatnog traga trkaćeg puža {n} puta.",
+     "other": "Umalo mi je uspjelo prijeći duljinu jednosatnog traga trkaćeg puža {n} puta."
+    }
+   }
+  },
+  "more": {
+   "you": "Uspjelo ti je prijeći duljinu jednosatnog traga trkaćeg puža, i više od toga.",
+   "me": "Uspjelo mi je prijeći duljinu jednosatnog traga trkaćeg puža, i više od toga."
+  },
+  "more_multiple": {
+   "you": {
+    "plural": {
+     "one": "Uspjelo ti je prijeći duljinu jednosatnog traga trkaćeg puža više od {n} puta.",
+     "few": "Uspjelo ti je prijeći duljinu jednosatnog traga trkaćeg puža više od {n} puta.",
+     "other": "Uspjelo ti je prijeći duljinu jednosatnog traga trkaćeg puža više od {n} puta."
+    }
+   },
+   "me": {
+    "plural": {
+     "one": "Uspjelo mi je prijeći duljinu jednosatnog traga trkaćeg puža više od {n} puta.",
+     "few": "Uspjelo mi je prijeći duljinu jednosatnog traga trkaćeg puža više od {n} puta.",
+     "other": "Uspjelo mi je prijeći duljinu jednosatnog traga trkaćeg puža više od {n} puta."
+    }
+   }
+  },
+  "detail": "Trkaći puževi postižu 2,4 mm u sekundi. Za sat je to 8,64 m. Fiju."
+ },
+ "tortoise_ten_minutes": {
+  "exact": {
+   "you": "Uspjelo ti je prijeći duljinu desetominutne šetnje divovske kornjače.",
+   "me": "Uspjelo mi je prijeći duljinu desetominutne šetnje divovske kornjače."
+  },
+  "almost": {
+   "you": "Umalo ti je uspjelo prijeći duljinu desetominutne šetnje divovske kornjače.",
+   "me": "Umalo mi je uspjelo prijeći duljinu desetominutne šetnje divovske kornjače."
+  },
+  "multiple": {
+   "you": {
+    "plural": {
+     "one": "Uspjelo ti je prijeći duljinu desetominutne šetnje divovske kornjače {n} put.",
+     "few": "Uspjelo ti je prijeći duljinu desetominutne šetnje divovske kornjače {n} puta.",
+     "other": "Uspjelo ti je prijeći duljinu desetominutne šetnje divovske kornjače {n} puta."
+    }
+   },
+   "me": {
+    "plural": {
+     "one": "Uspjelo mi je prijeći duljinu desetominutne šetnje divovske kornjače {n} put.",
+     "few": "Uspjelo mi je prijeći duljinu desetominutne šetnje divovske kornjače {n} puta.",
+     "other": "Uspjelo mi je prijeći duljinu desetominutne šetnje divovske kornjače {n} puta."
+    }
+   }
+  },
+  "almost_multiple": {
+   "you": {
+    "plural": {
+     "one": "Umalo ti je uspjelo prijeći duljinu desetominutne šetnje divovske kornjače {n} put.",
+     "few": "Umalo ti je uspjelo prijeći duljinu desetominutne šetnje divovske kornjače {n} puta.",
+     "other": "Umalo ti je uspjelo prijeći duljinu desetominutne šetnje divovske kornjače {n} puta."
+    }
+   },
+   "me": {
+    "plural": {
+     "one": "Umalo mi je uspjelo prijeći duljinu desetominutne šetnje divovske kornjače {n} put.",
+     "few": "Umalo mi je uspjelo prijeći duljinu desetominutne šetnje divovske kornjače {n} puta.",
+     "other": "Umalo mi je uspjelo prijeći duljinu desetominutne šetnje divovske kornjače {n} puta."
+    }
+   }
+  },
+  "more": {
+   "you": "Uspjelo ti je prijeći duljinu desetominutne šetnje divovske kornjače, i više od toga.",
+   "me": "Uspjelo mi je prijeći duljinu desetominutne šetnje divovske kornjače, i više od toga."
+  },
+  "more_multiple": {
+   "you": {
+    "plural": {
+     "one": "Uspjelo ti je prijeći duljinu desetominutne šetnje divovske kornjače više od {n} puta.",
+     "few": "Uspjelo ti je prijeći duljinu desetominutne šetnje divovske kornjače više od {n} puta.",
+     "other": "Uspjelo ti je prijeći duljinu desetominutne šetnje divovske kornjače više od {n} puta."
+    }
+   },
+   "me": {
+    "plural": {
+     "one": "Uspjelo mi je prijeći duljinu desetominutne šetnje divovske kornjače više od {n} puta.",
+     "few": "Uspjelo mi je prijeći duljinu desetominutne šetnje divovske kornjače više od {n} puta.",
+     "other": "Uspjelo mi je prijeći duljinu desetominutne šetnje divovske kornjače više od {n} puta."
+    }
+   }
+  },
+  "detail": "Divovska kornjača s Galápagosa prijeđe oko 50 m u deset minuta. U odličnom si društvu."
+ }
+}

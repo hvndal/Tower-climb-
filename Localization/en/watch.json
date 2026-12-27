@@ -52,7 +52,7 @@
  },
  "watch.today.tooLittle": {
   "en": "Only a little movement was recorded today.",
-  "comment": "Apple Watch first card, small text under the distance on a day with less than 100 metres. Never sounds like a failure. Max about 60 characters."
+  "comment": "Apple Watch first card, small text under the distance on a day with less than 1 metre. Never sounds like a failure. Max about 60 characters."
  },
  "watch.today.paused": {
   "en": "Recaps are paused.",

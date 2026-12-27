@@ -1,0 +1,245 @@
+{
+ "giraffe_neck_length": {
+  "exact": {
+   "you": "Bir zürafa boynunun uzunluğu kadar yol aldın.",
+   "me": "Bir zürafa boynunun uzunluğu kadar yol aldım."
+  },
+  "almost": {
+   "you": "Neredeyse bir zürafa boynunun uzunluğu kadar yol aldın.",
+   "me": "Neredeyse bir zürafa boynunun uzunluğu kadar yol aldım."
+  },
+  "multiple": {
+   "you": "Bir zürafa boynunun uzunluğunun {n} katı yol aldın.",
+   "me": "Bir zürafa boynunun uzunluğunun {n} katı yol aldım."
+  },
+  "almost_multiple": {
+   "you": "Neredeyse bir zürafa boynunun uzunluğunun {n} katı yol aldın.",
+   "me": "Neredeyse bir zürafa boynunun uzunluğunun {n} katı yol aldım."
+  },
+  "more": {
+   "you": "Bir zürafa boynunun uzunluğu kadar yol aldın, hem de fazlasıyla.",
+   "me": "Bir zürafa boynunun uzunluğu kadar yol aldım, hem de fazlasıyla."
+  },
+  "more_multiple": {
+   "you": "Bir zürafa boynunun uzunluğunun {n} katından fazla yol aldın.",
+   "me": "Bir zürafa boynunun uzunluğunun {n} katından fazla yol aldım."
+  },
+  "detail": "2,4 m’ye kadar boyun, hepsini geçtin. Yukarılardan ayakta alkış."
+ },
+ "ostrich_stride": {
+  "exact": {
+   "you": "Koşan bir devekuşunun tek adımının uzunluğu kadar yol aldın.",
+   "me": "Koşan bir devekuşunun tek adımının uzunluğu kadar yol aldım."
+  },
+  "almost": {
+   "you": "Neredeyse koşan bir devekuşunun tek adımının uzunluğu kadar yol aldın.",
+   "me": "Neredeyse koşan bir devekuşunun tek adımının uzunluğu kadar yol aldım."
+  },
+  "multiple": {
+   "you": "Koşan bir devekuşunun tek adımının uzunluğunun {n} katı yol aldın.",
+   "me": "Koşan bir devekuşunun tek adımının uzunluğunun {n} katı yol aldım."
+  },
+  "almost_multiple": {
+   "you": "Neredeyse koşan bir devekuşunun tek adımının uzunluğunun {n} katı yol aldın.",
+   "me": "Neredeyse koşan bir devekuşunun tek adımının uzunluğunun {n} katı yol aldım."
+  },
+  "more": {
+   "you": "Koşan bir devekuşunun tek adımının uzunluğu kadar yol aldın, hem de fazlasıyla.",
+   "me": "Koşan bir devekuşunun tek adımının uzunluğu kadar yol aldım, hem de fazlasıyla."
+  },
+  "more_multiple": {
+   "you": "Koşan bir devekuşunun tek adımının uzunluğunun {n} katından fazla yol aldın.",
+   "me": "Koşan bir devekuşunun tek adımının uzunluğunun {n} katından fazla yol aldım."
+  },
+  "detail": "Devekuşu tam hızda tek adımda 5 m’ye kadar yol alır. Senin birkaç adım atman serbest."
+ },
+ "baseball_bat_length": {
+  "exact": {
+   "you": "Kurallara uygun en uzun beyzbol sopasının uzunluğu kadar yol aldın.",
+   "me": "Kurallara uygun en uzun beyzbol sopasının uzunluğu kadar yol aldım."
+  },
+  "almost": {
+   "you": "Neredeyse kurallara uygun en uzun beyzbol sopasının uzunluğu kadar yol aldın.",
+   "me": "Neredeyse kurallara uygun en uzun beyzbol sopasının uzunluğu kadar yol aldım."
+  },
+  "multiple": {
+   "you": "Kurallara uygun en uzun beyzbol sopasının uzunluğunun {n} katı yol aldın.",
+   "me": "Kurallara uygun en uzun beyzbol sopasının uzunluğunun {n} katı yol aldım."
+  },
+  "almost_multiple": {
+   "you": "Neredeyse kurallara uygun en uzun beyzbol sopasının uzunluğunun {n} katı yol aldın.",
+   "me": "Neredeyse kurallara uygun en uzun beyzbol sopasının uzunluğunun {n} katı yol aldım."
+  },
+  "more": {
+   "you": "Kurallara uygun en uzun beyzbol sopasının uzunluğu kadar yol aldın, hem de fazlasıyla.",
+   "me": "Kurallara uygun en uzun beyzbol sopasının uzunluğu kadar yol aldım, hem de fazlasıyla."
+  },
+  "more_multiple": {
+   "you": "Kurallara uygun en uzun beyzbol sopasının uzunluğunun {n} katından fazla yol aldın.",
+   "me": "Kurallara uygun en uzun beyzbol sopasının uzunluğunun {n} katından fazla yol aldım."
+  },
+  "detail": "Kurallar sopayı 1,07 m’de durdurur. Seni kimse durduramaz."
+ },
+ "bowling_lane_length": {
+  "exact": {
+   "you": "Bir bowling pistinin uzunluğu kadar yol aldın.",
+   "me": "Bir bowling pistinin uzunluğu kadar yol aldım."
+  },
+  "almost": {
+   "you": "Neredeyse bir bowling pistinin uzunluğu kadar yol aldın.",
+   "me": "Neredeyse bir bowling pistinin uzunluğu kadar yol aldım."
+  },
+  "multiple": {
+   "you": "Bir bowling pistinin uzunluğunun {n} katı yol aldın.",
+   "me": "Bir bowling pistinin uzunluğunun {n} katı yol aldım."
+  },
+  "almost_multiple": {
+   "you": "Neredeyse bir bowling pistinin uzunluğunun {n} katı yol aldın.",
+   "me": "Neredeyse bir bowling pistinin uzunluğunun {n} katı yol aldım."
+  },
+  "more": {
+   "you": "Bir bowling pistinin uzunluğu kadar yol aldın, hem de fazlasıyla.",
+   "me": "Bir bowling pistinin uzunluğu kadar yol aldım, hem de fazlasıyla."
+  },
+  "more_multiple": {
+   "you": "Bir bowling pistinin uzunluğunun {n} katından fazla yol aldın.",
+   "me": "Bir bowling pistinin uzunluğunun {n} katından fazla yol aldım."
+  },
+  "detail": "Faul çizgisinden öndeki lobuta 18,29 m. Ortalıkta oluk yok."
+ },
+ "nba_court_length": {
+  "exact": {
+   "you": "Bir NBA basketbol sahasının uzunluğu kadar yol aldın.",
+   "me": "Bir NBA basketbol sahasının uzunluğu kadar yol aldım."
+  },
+  "almost": {
+   "you": "Neredeyse bir NBA basketbol sahasının uzunluğu kadar yol aldın.",
+   "me": "Neredeyse bir NBA basketbol sahasının uzunluğu kadar yol aldım."
+  },
+  "multiple": {
+   "you": "Bir NBA basketbol sahasının uzunluğunun {n} katı yol aldın.",
+   "me": "Bir NBA basketbol sahasının uzunluğunun {n} katı yol aldım."
+  },
+  "almost_multiple": {
+   "you": "Neredeyse bir NBA basketbol sahasının uzunluğunun {n} katı yol aldın.",
+   "me": "Neredeyse bir NBA basketbol sahasının uzunluğunun {n} katı yol aldım."
+  },
+  "more": {
+   "you": "Bir NBA basketbol sahasının uzunluğu kadar yol aldın, hem de fazlasıyla.",
+   "me": "Bir NBA basketbol sahasının uzunluğu kadar yol aldım, hem de fazlasıyla."
+  },
+  "more_multiple": {
+   "you": "Bir NBA basketbol sahasının uzunluğunun {n} katından fazla yol aldın.",
+   "me": "Bir NBA basketbol sahasının uzunluğunun {n} katından fazla yol aldım."
+  },
+  "detail": "Uçtan uca 28,65 m. Top sürmek gerekmedi."
+ },
+ "blue_whale_length": {
+  "exact": {
+   "you": "Ölçülmüş en uzun mavi balinanın uzunluğu kadar yol aldın.",
+   "me": "Ölçülmüş en uzun mavi balinanın uzunluğu kadar yol aldım."
+  },
+  "almost": {
+   "you": "Neredeyse ölçülmüş en uzun mavi balinanın uzunluğu kadar yol aldın.",
+   "me": "Neredeyse ölçülmüş en uzun mavi balinanın uzunluğu kadar yol aldım."
+  },
+  "multiple": {
+   "you": "Ölçülmüş en uzun mavi balinanın uzunluğunun {n} katı yol aldın.",
+   "me": "Ölçülmüş en uzun mavi balinanın uzunluğunun {n} katı yol aldım."
+  },
+  "almost_multiple": {
+   "you": "Neredeyse ölçülmüş en uzun mavi balinanın uzunluğunun {n} katı yol aldın.",
+   "me": "Neredeyse ölçülmüş en uzun mavi balinanın uzunluğunun {n} katı yol aldım."
+  },
+  "more": {
+   "you": "Ölçülmüş en uzun mavi balinanın uzunluğu kadar yol aldın, hem de fazlasıyla.",
+   "me": "Ölçülmüş en uzun mavi balinanın uzunluğu kadar yol aldım, hem de fazlasıyla."
+  },
+  "more_multiple": {
+   "you": "Ölçülmüş en uzun mavi balinanın uzunluğunun {n} katından fazla yol aldın.",
+   "me": "Ölçülmüş en uzun mavi balinanın uzunluğunun {n} katından fazla yol aldım."
+  },
+  "detail": "Burundan kuyruğa 29,9 m. Epey bir balina."
+ },
+ "jumbo_jet_length": {
+  "exact": {
+   "you": "Bir jumbo jetin uzunluğu kadar yol aldın.",
+   "me": "Bir jumbo jetin uzunluğu kadar yol aldım."
+  },
+  "almost": {
+   "you": "Neredeyse bir jumbo jetin uzunluğu kadar yol aldın.",
+   "me": "Neredeyse bir jumbo jetin uzunluğu kadar yol aldım."
+  },
+  "multiple": {
+   "you": "Bir jumbo jetin uzunluğunun {n} katı yol aldın.",
+   "me": "Bir jumbo jetin uzunluğunun {n} katı yol aldım."
+  },
+  "almost_multiple": {
+   "you": "Neredeyse bir jumbo jetin uzunluğunun {n} katı yol aldın.",
+   "me": "Neredeyse bir jumbo jetin uzunluğunun {n} katı yol aldım."
+  },
+  "more": {
+   "you": "Bir jumbo jetin uzunluğu kadar yol aldın, hem de fazlasıyla.",
+   "me": "Bir jumbo jetin uzunluğu kadar yol aldım, hem de fazlasıyla."
+  },
+  "more_multiple": {
+   "you": "Bir jumbo jetin uzunluğunun {n} katından fazla yol aldın.",
+   "me": "Bir jumbo jetin uzunluğunun {n} katından fazla yol aldım."
+  },
+  "detail": "Boeing 747-8 76,25 m uzunluğunda. Biniş kartı bile gerekmedi."
+ },
+ "racing_snail_hour": {
+  "exact": {
+   "you": "Yarışçı bir salyangozun bir saatlik izinin uzunluğu kadar yol aldın.",
+   "me": "Yarışçı bir salyangozun bir saatlik izinin uzunluğu kadar yol aldım."
+  },
+  "almost": {
+   "you": "Neredeyse yarışçı bir salyangozun bir saatlik izinin uzunluğu kadar yol aldın.",
+   "me": "Neredeyse yarışçı bir salyangozun bir saatlik izinin uzunluğu kadar yol aldım."
+  },
+  "multiple": {
+   "you": "Yarışçı bir salyangozun bir saatlik izinin uzunluğunun {n} katı yol aldın.",
+   "me": "Yarışçı bir salyangozun bir saatlik izinin uzunluğunun {n} katı yol aldım."
+  },
+  "almost_multiple": {
+   "you": "Neredeyse yarışçı bir salyangozun bir saatlik izinin uzunluğunun {n} katı yol aldın.",
+   "me": "Neredeyse yarışçı bir salyangozun bir saatlik izinin uzunluğunun {n} katı yol aldım."
+  },
+  "more": {
+   "you": "Yarışçı bir salyangozun bir saatlik izinin uzunluğu kadar yol aldın, hem de fazlasıyla.",
+   "me": "Yarışçı bir salyangozun bir saatlik izinin uzunluğu kadar yol aldım, hem de fazlasıyla."
+  },
+  "more_multiple": {
+   "you": "Yarışçı bir salyangozun bir saatlik izinin uzunluğunun {n} katından fazla yol aldın.",
+   "me": "Yarışçı bir salyangozun bir saatlik izinin uzunluğunun {n} katından fazla yol aldım."
+  },
+  "detail": "Yarış salyangozları saniyede 2,4 mm gidebiliyor. Bir saatte 8,64 m eder. Vınn."
+ },
+ "tortoise_ten_minutes": {
+  "exact": {
+   "you": "Dev bir kaplumbağanın on dakikalık gezintisinin uzunluğu kadar yol aldın.",
+   "me": "Dev bir kaplumbağanın on dakikalık gezintisinin uzunluğu kadar yol aldım."
+  },
+  "almost": {
+   "you": "Neredeyse dev bir kaplumbağanın on dakikalık gezintisinin uzunluğu kadar yol aldın.",
+   "me": "Neredeyse dev bir kaplumbağanın on dakikalık gezintisinin uzunluğu kadar yol aldım."
+  },
+  "multiple": {
+   "you": "Dev bir kaplumbağanın on dakikalık gezintisinin uzunluğunun {n} katı yol aldın.",
+   "me": "Dev bir kaplumbağanın on dakikalık gezintisinin uzunluğunun {n} katı yol aldım."
+  },
+  "almost_multiple": {
+   "you": "Neredeyse dev bir kaplumbağanın on dakikalık gezintisinin uzunluğunun {n} katı yol aldın.",
+   "me": "Neredeyse dev bir kaplumbağanın on dakikalık gezintisinin uzunluğunun {n} katı yol aldım."
+  },
+  "more": {
+   "you": "Dev bir kaplumbağanın on dakikalık gezintisinin uzunluğu kadar yol aldın, hem de fazlasıyla.",
+   "me": "Dev bir kaplumbağanın on dakikalık gezintisinin uzunluğu kadar yol aldım, hem de fazlasıyla."
+  },
+  "more_multiple": {
+   "you": "Dev bir kaplumbağanın on dakikalık gezintisinin uzunluğunun {n} katından fazla yol aldın.",
+   "me": "Dev bir kaplumbağanın on dakikalık gezintisinin uzunluğunun {n} katından fazla yol aldım."
+  },
+  "detail": "Galápagos dev kaplumbağası on dakikada yaklaşık 50 m yürür. Harika bir arkadaşlık."
+ }
+}

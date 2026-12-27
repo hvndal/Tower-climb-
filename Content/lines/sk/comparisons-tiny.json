@@ -1,0 +1,245 @@
+{
+ "giraffe_neck_length": {
+  "exact": {
+   "you": "Prešli ste dĺžku žirafieho krku.",
+   "me": "Mám za sebou dĺžku žirafieho krku."
+  },
+  "almost": {
+   "you": "Takmer ste prešli dĺžku žirafieho krku.",
+   "me": "Mám skoro za sebou dĺžku žirafieho krku."
+  },
+  "multiple": {
+   "you": "Prešli ste dĺžku žirafieho krku {n}-krát.",
+   "me": "Mám za sebou dĺžku žirafieho krku {n}-krát."
+  },
+  "almost_multiple": {
+   "you": "Takmer ste prešli dĺžku žirafieho krku {n}-krát.",
+   "me": "Mám skoro za sebou dĺžku žirafieho krku {n}-krát."
+  },
+  "more": {
+   "you": "Prešli ste dĺžku žirafieho krku, a ešte kus.",
+   "me": "Mám za sebou dĺžku žirafieho krku, a ešte kus."
+  },
+  "more_multiple": {
+   "you": "Prešli ste dĺžku žirafieho krku viac než {n}-krát.",
+   "me": "Mám za sebou dĺžku žirafieho krku viac než {n}-krát."
+  },
+  "detail": "Až 2,4 m krku a celý je za vami. Potlesk postojačky z veľkej výšky."
+ },
+ "ostrich_stride": {
+  "exact": {
+   "you": "Prešli ste dĺžku kroku bežiaceho pštrosa.",
+   "me": "Mám za sebou dĺžku kroku bežiaceho pštrosa."
+  },
+  "almost": {
+   "you": "Takmer ste prešli dĺžku kroku bežiaceho pštrosa.",
+   "me": "Mám skoro za sebou dĺžku kroku bežiaceho pštrosa."
+  },
+  "multiple": {
+   "you": "Prešli ste dĺžku kroku bežiaceho pštrosa {n}-krát.",
+   "me": "Mám za sebou dĺžku kroku bežiaceho pštrosa {n}-krát."
+  },
+  "almost_multiple": {
+   "you": "Takmer ste prešli dĺžku kroku bežiaceho pštrosa {n}-krát.",
+   "me": "Mám skoro za sebou dĺžku kroku bežiaceho pštrosa {n}-krát."
+  },
+  "more": {
+   "you": "Prešli ste dĺžku kroku bežiaceho pštrosa, a ešte kus.",
+   "me": "Mám za sebou dĺžku kroku bežiaceho pštrosa, a ešte kus."
+  },
+  "more_multiple": {
+   "you": "Prešli ste dĺžku kroku bežiaceho pštrosa viac než {n}-krát.",
+   "me": "Mám za sebou dĺžku kroku bežiaceho pštrosa viac než {n}-krát."
+  },
+  "detail": "Pštros v plnej rýchlosti spraví krok až 5 m. Vy ich môžete spraviť viac."
+ },
+ "baseball_bat_length": {
+  "exact": {
+   "you": "Prešli ste dĺžku najdlhšej povolenej bejzbalovej pálky.",
+   "me": "Mám za sebou dĺžku najdlhšej povolenej bejzbalovej pálky."
+  },
+  "almost": {
+   "you": "Takmer ste prešli dĺžku najdlhšej povolenej bejzbalovej pálky.",
+   "me": "Mám skoro za sebou dĺžku najdlhšej povolenej bejzbalovej pálky."
+  },
+  "multiple": {
+   "you": "Prešli ste dĺžku najdlhšej povolenej bejzbalovej pálky {n}-krát.",
+   "me": "Mám za sebou dĺžku najdlhšej povolenej bejzbalovej pálky {n}-krát."
+  },
+  "almost_multiple": {
+   "you": "Takmer ste prešli dĺžku najdlhšej povolenej bejzbalovej pálky {n}-krát.",
+   "me": "Mám skoro za sebou dĺžku najdlhšej povolenej bejzbalovej pálky {n}-krát."
+  },
+  "more": {
+   "you": "Prešli ste dĺžku najdlhšej povolenej bejzbalovej pálky, a ešte kus.",
+   "me": "Mám za sebou dĺžku najdlhšej povolenej bejzbalovej pálky, a ešte kus."
+  },
+  "more_multiple": {
+   "you": "Prešli ste dĺžku najdlhšej povolenej bejzbalovej pálky viac než {n}-krát.",
+   "me": "Mám za sebou dĺžku najdlhšej povolenej bejzbalovej pálky viac než {n}-krát."
+  },
+  "detail": "Pravidlá zastavia pálku na 1,07 m. Vás nezastaví nikto."
+ },
+ "bowling_lane_length": {
+  "exact": {
+   "you": "Prešli ste dĺžku bowlingovej dráhy.",
+   "me": "Mám za sebou dĺžku bowlingovej dráhy."
+  },
+  "almost": {
+   "you": "Takmer ste prešli dĺžku bowlingovej dráhy.",
+   "me": "Mám skoro za sebou dĺžku bowlingovej dráhy."
+  },
+  "multiple": {
+   "you": "Prešli ste dĺžku bowlingovej dráhy {n}-krát.",
+   "me": "Mám za sebou dĺžku bowlingovej dráhy {n}-krát."
+  },
+  "almost_multiple": {
+   "you": "Takmer ste prešli dĺžku bowlingovej dráhy {n}-krát.",
+   "me": "Mám skoro za sebou dĺžku bowlingovej dráhy {n}-krát."
+  },
+  "more": {
+   "you": "Prešli ste dĺžku bowlingovej dráhy, a ešte kus.",
+   "me": "Mám za sebou dĺžku bowlingovej dráhy, a ešte kus."
+  },
+  "more_multiple": {
+   "you": "Prešli ste dĺžku bowlingovej dráhy viac než {n}-krát.",
+   "me": "Mám za sebou dĺžku bowlingovej dráhy viac než {n}-krát."
+  },
+  "detail": "18,29 m od čiary prešľapu po prvý kolok. Žiadny žliabok v dohľade."
+ },
+ "nba_court_length": {
+  "exact": {
+   "you": "Prešli ste dĺžku basketbalového ihriska NBA.",
+   "me": "Mám za sebou dĺžku basketbalového ihriska NBA."
+  },
+  "almost": {
+   "you": "Takmer ste prešli dĺžku basketbalového ihriska NBA.",
+   "me": "Mám skoro za sebou dĺžku basketbalového ihriska NBA."
+  },
+  "multiple": {
+   "you": "Prešli ste dĺžku basketbalového ihriska NBA {n}-krát.",
+   "me": "Mám za sebou dĺžku basketbalového ihriska NBA {n}-krát."
+  },
+  "almost_multiple": {
+   "you": "Takmer ste prešli dĺžku basketbalového ihriska NBA {n}-krát.",
+   "me": "Mám skoro za sebou dĺžku basketbalového ihriska NBA {n}-krát."
+  },
+  "more": {
+   "you": "Prešli ste dĺžku basketbalového ihriska NBA, a ešte kus.",
+   "me": "Mám za sebou dĺžku basketbalového ihriska NBA, a ešte kus."
+  },
+  "more_multiple": {
+   "you": "Prešli ste dĺžku basketbalového ihriska NBA viac než {n}-krát.",
+   "me": "Mám za sebou dĺžku basketbalového ihriska NBA viac než {n}-krát."
+  },
+  "detail": "28,65 m od konca po koniec. Bez driblovania."
+ },
+ "blue_whale_length": {
+  "exact": {
+   "you": "Prešli ste dĺžku najdlhšej zmeranej vráskavce obrovskej.",
+   "me": "Mám za sebou dĺžku najdlhšej zmeranej vráskavce obrovskej."
+  },
+  "almost": {
+   "you": "Takmer ste prešli dĺžku najdlhšej zmeranej vráskavce obrovskej.",
+   "me": "Mám skoro za sebou dĺžku najdlhšej zmeranej vráskavce obrovskej."
+  },
+  "multiple": {
+   "you": "Prešli ste dĺžku najdlhšej zmeranej vráskavce obrovskej {n}-krát.",
+   "me": "Mám za sebou dĺžku najdlhšej zmeranej vráskavce obrovskej {n}-krát."
+  },
+  "almost_multiple": {
+   "you": "Takmer ste prešli dĺžku najdlhšej zmeranej vráskavce obrovskej {n}-krát.",
+   "me": "Mám skoro za sebou dĺžku najdlhšej zmeranej vráskavce obrovskej {n}-krát."
+  },
+  "more": {
+   "you": "Prešli ste dĺžku najdlhšej zmeranej vráskavce obrovskej, a ešte kus.",
+   "me": "Mám za sebou dĺžku najdlhšej zmeranej vráskavce obrovskej, a ešte kus."
+  },
+  "more_multiple": {
+   "you": "Prešli ste dĺžku najdlhšej zmeranej vráskavce obrovskej viac než {n}-krát.",
+   "me": "Mám za sebou dĺžku najdlhšej zmeranej vráskavce obrovskej viac než {n}-krát."
+  },
+  "detail": "29,9 m od ňufáka po chvost. To je poriadna porcia veľryby."
+ },
+ "jumbo_jet_length": {
+  "exact": {
+   "you": "Prešli ste dĺžku obrovského dopravného lietadla.",
+   "me": "Mám za sebou dĺžku obrovského dopravného lietadla."
+  },
+  "almost": {
+   "you": "Takmer ste prešli dĺžku obrovského dopravného lietadla.",
+   "me": "Mám skoro za sebou dĺžku obrovského dopravného lietadla."
+  },
+  "multiple": {
+   "you": "Prešli ste dĺžku obrovského dopravného lietadla {n}-krát.",
+   "me": "Mám za sebou dĺžku obrovského dopravného lietadla {n}-krát."
+  },
+  "almost_multiple": {
+   "you": "Takmer ste prešli dĺžku obrovského dopravného lietadla {n}-krát.",
+   "me": "Mám skoro za sebou dĺžku obrovského dopravného lietadla {n}-krát."
+  },
+  "more": {
+   "you": "Prešli ste dĺžku obrovského dopravného lietadla, a ešte kus.",
+   "me": "Mám za sebou dĺžku obrovského dopravného lietadla, a ešte kus."
+  },
+  "more_multiple": {
+   "you": "Prešli ste dĺžku obrovského dopravného lietadla viac než {n}-krát.",
+   "me": "Mám za sebou dĺžku obrovského dopravného lietadla viac než {n}-krát."
+  },
+  "detail": "Boeing 747-8 meria 76,25 m. Bez palubného lístka."
+ },
+ "racing_snail_hour": {
+  "exact": {
+   "you": "Prešli ste dĺžku hodinovej stopy pretekárskeho slimáka.",
+   "me": "Mám za sebou dĺžku hodinovej stopy pretekárskeho slimáka."
+  },
+  "almost": {
+   "you": "Takmer ste prešli dĺžku hodinovej stopy pretekárskeho slimáka.",
+   "me": "Mám skoro za sebou dĺžku hodinovej stopy pretekárskeho slimáka."
+  },
+  "multiple": {
+   "you": "Prešli ste dĺžku hodinovej stopy pretekárskeho slimáka {n}-krát.",
+   "me": "Mám za sebou dĺžku hodinovej stopy pretekárskeho slimáka {n}-krát."
+  },
+  "almost_multiple": {
+   "you": "Takmer ste prešli dĺžku hodinovej stopy pretekárskeho slimáka {n}-krát.",
+   "me": "Mám skoro za sebou dĺžku hodinovej stopy pretekárskeho slimáka {n}-krát."
+  },
+  "more": {
+   "you": "Prešli ste dĺžku hodinovej stopy pretekárskeho slimáka, a ešte kus.",
+   "me": "Mám za sebou dĺžku hodinovej stopy pretekárskeho slimáka, a ešte kus."
+  },
+  "more_multiple": {
+   "you": "Prešli ste dĺžku hodinovej stopy pretekárskeho slimáka viac než {n}-krát.",
+   "me": "Mám za sebou dĺžku hodinovej stopy pretekárskeho slimáka viac než {n}-krát."
+  },
+  "detail": "Pretekárske slimáky zvládnu 2,4 mm za sekundu. Za hodinu je to 8,64 m. Fíha."
+ },
+ "tortoise_ten_minutes": {
+  "exact": {
+   "you": "Prešli ste dĺžku desaťminútovej prechádzky obrovskej korytnačky.",
+   "me": "Mám za sebou dĺžku desaťminútovej prechádzky obrovskej korytnačky."
+  },
+  "almost": {
+   "you": "Takmer ste prešli dĺžku desaťminútovej prechádzky obrovskej korytnačky.",
+   "me": "Mám skoro za sebou dĺžku desaťminútovej prechádzky obrovskej korytnačky."
+  },
+  "multiple": {
+   "you": "Prešli ste dĺžku desaťminútovej prechádzky obrovskej korytnačky {n}-krát.",
+   "me": "Mám za sebou dĺžku desaťminútovej prechádzky obrovskej korytnačky {n}-krát."
+  },
+  "almost_multiple": {
+   "you": "Takmer ste prešli dĺžku desaťminútovej prechádzky obrovskej korytnačky {n}-krát.",
+   "me": "Mám skoro za sebou dĺžku desaťminútovej prechádzky obrovskej korytnačky {n}-krát."
+  },
+  "more": {
+   "you": "Prešli ste dĺžku desaťminútovej prechádzky obrovskej korytnačky, a ešte kus.",
+   "me": "Mám za sebou dĺžku desaťminútovej prechádzky obrovskej korytnačky, a ešte kus."
+  },
+  "more_multiple": {
+   "you": "Prešli ste dĺžku desaťminútovej prechádzky obrovskej korytnačky viac než {n}-krát.",
+   "me": "Mám za sebou dĺžku desaťminútovej prechádzky obrovskej korytnačky viac než {n}-krát."
+  },
+  "detail": "Galapágska obrovská korytnačka prejde za desať minút asi 50 m. Ste vo výbornej spoločnosti."
+ }
+}

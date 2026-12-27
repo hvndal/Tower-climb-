@@ -81,7 +81,7 @@ public struct RecapRequest: Sendable {
 }
 
 public protocol RecapAssembling: Sendable {
-    /// Nil when there is nothing to recap (no data, or under 100 m).
+    /// Nil when there is nothing to recap (no data, or under 1 m).
     func recap(_ request: RecapRequest, catalog: any ContentCatalog, history: inout DeckHistory) -> Recap?
 }
 

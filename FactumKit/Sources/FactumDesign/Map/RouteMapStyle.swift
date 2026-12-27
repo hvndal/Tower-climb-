@@ -10,6 +10,14 @@ extension RoutePoint {
 }
 
 extension RouteBounds {
+    /// The whole route seen at a slant.
+    public var tiltedCamera: MapCamera {
+        let metres = max(latitudeSpan, longitudeSpan * cos(centerLatitude * .pi / 180)) * 111_000
+        return MapCamera(
+            centerCoordinate: CLLocationCoordinate2D(latitude: centerLatitude, longitude: centerLongitude),
+            distance: max(metres * 2.6, 600), heading: 0, pitch: 45)
+    }
+
     public var region: MKCoordinateRegion {
         MKCoordinateRegion(
             center: CLLocationCoordinate2D(latitude: centerLatitude, longitude: centerLongitude),
@@ -18,7 +26,7 @@ extension RouteBounds {
     }
 }
 
-/// The white route line: 6 pt, round caps.
+/// The route: a lime glow under a white line, with a dot where it began.
 public struct RouteLine: MapContent {
     private let points: [RoutePoint]
 
@@ -27,8 +35,24 @@ public struct RouteLine: MapContent {
     }
 
     public var body: some MapContent {
-        MapPolyline(coordinates: points.map(\.coordinate))
-            .stroke(Color.white, style: StrokeStyle(lineWidth: 6, lineCap: .round, lineJoin: .round))
+        let line = points.map(\.coordinate)
+        MapPolyline(coordinates: line)
+            .stroke(Color.factumLime.opacity(0.22), style: StrokeStyle(lineWidth: 20, lineCap: .round, lineJoin: .round))
+        MapPolyline(coordinates: line)
+            .stroke(Color.factumLime, style: StrokeStyle(lineWidth: 9, lineCap: .round, lineJoin: .round))
+        MapPolyline(coordinates: line)
+            .stroke(Color.white, style: StrokeStyle(lineWidth: 3, lineCap: .round, lineJoin: .round))
+        if let first = line.first {
+            Annotation(coordinate: first, anchor: .center) {
+                Image(systemName: "figure.run.circle.fill")
+                    .font(.title2)
+                    .foregroundStyle(Color.factumTextOnLime, Color.factumLime)
+                    .accessibilityHidden(true)
+            } label: {
+                Text(verbatim: "")
+            }
+            .annotationTitles(.hidden)
+        }
     }
 }
 
@@ -37,9 +61,11 @@ public struct RoutePin: MapContent {
     private let point: RoutePoint
     private let label: String
     private let isNewest: Bool
+    private let photo: Image?
 
-    /// `label` is the localized feat name.
-    public init(_ point: RoutePoint, label: String, isNewest: Bool = false) {
+    /// `label` is the localized feat name. With a `photo` the pin is a round picture of the feat.
+    public init(_ point: RoutePoint, label: String, isNewest: Bool = false, photo: Image? = nil) {
+        self.photo = photo
         self.point = point
         self.label = label
         self.isNewest = isNewest
@@ -47,7 +73,7 @@ public struct RoutePin: MapContent {
 
     public var body: some MapContent {
         Annotation(coordinate: point.coordinate, anchor: .center) {
-            RoutePinDot(isNewest: isNewest)
+            marker
                 .overlay(alignment: .bottom) {
                     Text(label)
                         .font(.subheadline.weight(.bold))
@@ -58,7 +84,7 @@ public struct RoutePin: MapContent {
                         // Map labels stay small: larger ones cover each other and the route.
                         // VoiceOver reads the name either way.
                         .dynamicTypeSize(...DynamicTypeSize.xLarge)
-                        .offset(y: -20)
+                        .offset(y: photo == nil ? -20 : -24)
                 }
                 .accessibilityElement(children: .ignore)
                 .accessibilityLabel(Text(label))
@@ -66,6 +92,21 @@ public struct RoutePin: MapContent {
             Text(label)
         }
         .annotationTitles(.hidden)
+    }
+
+    @ViewBuilder private var marker: some View {
+        if let photo {
+            let side: CGFloat = isNewest ? 54 : 40
+            photo
+                .resizable()
+                .scaledToFill()
+                .frame(width: side, height: side)
+                .clipShape(.circle)
+                .overlay(Circle().stroke(isNewest ? Color.factumLime : Color.white, lineWidth: 3))
+                .shadow(color: .black.opacity(0.5), radius: 6, y: 3)
+        } else {
+            RoutePinDot(isNewest: isNewest)
+        }
     }
 }
 
@@ -86,9 +127,10 @@ public struct RoutePinDot: View {
 }
 
 extension View {
-    /// Muted dark map with no points of interest, so only the route and its feats stand out.
+    /// Muted dark map with buildings and hills in relief and no points of interest, so only the route
+    /// and its feats stand out.
     public func factumMapStyle() -> some View {
-        mapStyle(.standard(elevation: .flat, emphasis: .muted, pointsOfInterest: .excludingAll, showsTraffic: false))
+        mapStyle(.standard(elevation: .realistic, emphasis: .muted, pointsOfInterest: .excludingAll, showsTraffic: false))
             .environment(\.colorScheme, .dark)
     }
 }

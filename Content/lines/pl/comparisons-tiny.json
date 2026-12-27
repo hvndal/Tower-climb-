@@ -1,0 +1,245 @@
+{
+ "giraffe_neck_length": {
+  "exact": {
+   "you": "Długość szyi żyrafy za tobą.",
+   "me": "Długość szyi żyrafy za mną."
+  },
+  "almost": {
+   "you": "Długość szyi żyrafy prawie za tobą.",
+   "me": "Długość szyi żyrafy prawie za mną."
+  },
+  "multiple": {
+   "you": "Długość szyi żyrafy: {n} razy za tobą.",
+   "me": "Długość szyi żyrafy: {n} razy za mną."
+  },
+  "almost_multiple": {
+   "you": "Długość szyi żyrafy: prawie {n} razy za tobą.",
+   "me": "Długość szyi żyrafy: prawie {n} razy za mną."
+  },
+  "more": {
+   "you": "Długość szyi żyrafy za tobą, i to z nawiązką.",
+   "me": "Długość szyi żyrafy za mną, i to z nawiązką."
+  },
+  "more_multiple": {
+   "you": "Długość szyi żyrafy: ponad {n} razy za tobą.",
+   "me": "Długość szyi żyrafy: ponad {n} razy za mną."
+  },
+  "detail": "Do 2,4 m szyi, i cała już za tobą. Owacje na stojąco z wysoka."
+ },
+ "ostrich_stride": {
+  "exact": {
+   "you": "Długość kroku biegnącego strusia za tobą.",
+   "me": "Długość kroku biegnącego strusia za mną."
+  },
+  "almost": {
+   "you": "Długość kroku biegnącego strusia prawie za tobą.",
+   "me": "Długość kroku biegnącego strusia prawie za mną."
+  },
+  "multiple": {
+   "you": "Długość kroku biegnącego strusia: {n} razy za tobą.",
+   "me": "Długość kroku biegnącego strusia: {n} razy za mną."
+  },
+  "almost_multiple": {
+   "you": "Długość kroku biegnącego strusia: prawie {n} razy za tobą.",
+   "me": "Długość kroku biegnącego strusia: prawie {n} razy za mną."
+  },
+  "more": {
+   "you": "Długość kroku biegnącego strusia za tobą, i to z nawiązką.",
+   "me": "Długość kroku biegnącego strusia za mną, i to z nawiązką."
+  },
+  "more_multiple": {
+   "you": "Długość kroku biegnącego strusia: ponad {n} razy za tobą.",
+   "me": "Długość kroku biegnącego strusia: ponad {n} razy za mną."
+  },
+  "detail": "Pędzący struś robi krok do 5 m. Tobie wolno zrobić kilka."
+ },
+ "baseball_bat_length": {
+  "exact": {
+   "you": "Długość najdłuższego dozwolonego kija bejsbolowego za tobą.",
+   "me": "Długość najdłuższego dozwolonego kija bejsbolowego za mną."
+  },
+  "almost": {
+   "you": "Długość najdłuższego dozwolonego kija bejsbolowego prawie za tobą.",
+   "me": "Długość najdłuższego dozwolonego kija bejsbolowego prawie za mną."
+  },
+  "multiple": {
+   "you": "Długość najdłuższego dozwolonego kija bejsbolowego: {n} razy za tobą.",
+   "me": "Długość najdłuższego dozwolonego kija bejsbolowego: {n} razy za mną."
+  },
+  "almost_multiple": {
+   "you": "Długość najdłuższego dozwolonego kija bejsbolowego: prawie {n} razy za tobą.",
+   "me": "Długość najdłuższego dozwolonego kija bejsbolowego: prawie {n} razy za mną."
+  },
+  "more": {
+   "you": "Długość najdłuższego dozwolonego kija bejsbolowego za tobą, i to z nawiązką.",
+   "me": "Długość najdłuższego dozwolonego kija bejsbolowego za mną, i to z nawiązką."
+  },
+  "more_multiple": {
+   "you": "Długość najdłuższego dozwolonego kija bejsbolowego: ponad {n} razy za tobą.",
+   "me": "Długość najdłuższego dozwolonego kija bejsbolowego: ponad {n} razy za mną."
+  },
+  "detail": "Przepisy kończą kij na 1,07 m. Ciebie nikt nie zatrzyma."
+ },
+ "bowling_lane_length": {
+  "exact": {
+   "you": "Długość toru do kręgli za tobą.",
+   "me": "Długość toru do kręgli za mną."
+  },
+  "almost": {
+   "you": "Długość toru do kręgli prawie za tobą.",
+   "me": "Długość toru do kręgli prawie za mną."
+  },
+  "multiple": {
+   "you": "Długość toru do kręgli: {n} razy za tobą.",
+   "me": "Długość toru do kręgli: {n} razy za mną."
+  },
+  "almost_multiple": {
+   "you": "Długość toru do kręgli: prawie {n} razy za tobą.",
+   "me": "Długość toru do kręgli: prawie {n} razy za mną."
+  },
+  "more": {
+   "you": "Długość toru do kręgli za tobą, i to z nawiązką.",
+   "me": "Długość toru do kręgli za mną, i to z nawiązką."
+  },
+  "more_multiple": {
+   "you": "Długość toru do kręgli: ponad {n} razy za tobą.",
+   "me": "Długość toru do kręgli: ponad {n} razy za mną."
+  },
+  "detail": "18,29 m od linii faulu do pierwszego kręgla. Ani śladu rynny."
+ },
+ "nba_court_length": {
+  "exact": {
+   "you": "Długość boiska do koszykówki NBA za tobą.",
+   "me": "Długość boiska do koszykówki NBA za mną."
+  },
+  "almost": {
+   "you": "Długość boiska do koszykówki NBA prawie za tobą.",
+   "me": "Długość boiska do koszykówki NBA prawie za mną."
+  },
+  "multiple": {
+   "you": "Długość boiska do koszykówki NBA: {n} razy za tobą.",
+   "me": "Długość boiska do koszykówki NBA: {n} razy za mną."
+  },
+  "almost_multiple": {
+   "you": "Długość boiska do koszykówki NBA: prawie {n} razy za tobą.",
+   "me": "Długość boiska do koszykówki NBA: prawie {n} razy za mną."
+  },
+  "more": {
+   "you": "Długość boiska do koszykówki NBA za tobą, i to z nawiązką.",
+   "me": "Długość boiska do koszykówki NBA za mną, i to z nawiązką."
+  },
+  "more_multiple": {
+   "you": "Długość boiska do koszykówki NBA: ponad {n} razy za tobą.",
+   "me": "Długość boiska do koszykówki NBA: ponad {n} razy za mną."
+  },
+  "detail": "28,65 m od końca do końca. Bez kozłowania."
+ },
+ "blue_whale_length": {
+  "exact": {
+   "you": "Długość najdłuższego zmierzonego płetwala błękitnego za tobą.",
+   "me": "Długość najdłuższego zmierzonego płetwala błękitnego za mną."
+  },
+  "almost": {
+   "you": "Długość najdłuższego zmierzonego płetwala błękitnego prawie za tobą.",
+   "me": "Długość najdłuższego zmierzonego płetwala błękitnego prawie za mną."
+  },
+  "multiple": {
+   "you": "Długość najdłuższego zmierzonego płetwala błękitnego: {n} razy za tobą.",
+   "me": "Długość najdłuższego zmierzonego płetwala błękitnego: {n} razy za mną."
+  },
+  "almost_multiple": {
+   "you": "Długość najdłuższego zmierzonego płetwala błękitnego: prawie {n} razy za tobą.",
+   "me": "Długość najdłuższego zmierzonego płetwala błękitnego: prawie {n} razy za mną."
+  },
+  "more": {
+   "you": "Długość najdłuższego zmierzonego płetwala błękitnego za tobą, i to z nawiązką.",
+   "me": "Długość najdłuższego zmierzonego płetwala błękitnego za mną, i to z nawiązką."
+  },
+  "more_multiple": {
+   "you": "Długość najdłuższego zmierzonego płetwala błękitnego: ponad {n} razy za tobą.",
+   "me": "Długość najdłuższego zmierzonego płetwala błękitnego: ponad {n} razy za mną."
+  },
+  "detail": "29,9 m od pyska po ogon. To kawał wieloryba."
+ },
+ "jumbo_jet_length": {
+  "exact": {
+   "you": "Długość odrzutowca jumbo jet za tobą.",
+   "me": "Długość odrzutowca jumbo jet za mną."
+  },
+  "almost": {
+   "you": "Długość odrzutowca jumbo jet prawie za tobą.",
+   "me": "Długość odrzutowca jumbo jet prawie za mną."
+  },
+  "multiple": {
+   "you": "Długość odrzutowca jumbo jet: {n} razy za tobą.",
+   "me": "Długość odrzutowca jumbo jet: {n} razy za mną."
+  },
+  "almost_multiple": {
+   "you": "Długość odrzutowca jumbo jet: prawie {n} razy za tobą.",
+   "me": "Długość odrzutowca jumbo jet: prawie {n} razy za mną."
+  },
+  "more": {
+   "you": "Długość odrzutowca jumbo jet za tobą, i to z nawiązką.",
+   "me": "Długość odrzutowca jumbo jet za mną, i to z nawiązką."
+  },
+  "more_multiple": {
+   "you": "Długość odrzutowca jumbo jet: ponad {n} razy za tobą.",
+   "me": "Długość odrzutowca jumbo jet: ponad {n} razy za mną."
+  },
+  "detail": "Boeing 747-8 ma 76,25 m. Bez karty pokładowej."
+ },
+ "racing_snail_hour": {
+  "exact": {
+   "you": "Długość godzinnego śladu wyścigowego ślimaka za tobą.",
+   "me": "Długość godzinnego śladu wyścigowego ślimaka za mną."
+  },
+  "almost": {
+   "you": "Długość godzinnego śladu wyścigowego ślimaka prawie za tobą.",
+   "me": "Długość godzinnego śladu wyścigowego ślimaka prawie za mną."
+  },
+  "multiple": {
+   "you": "Długość godzinnego śladu wyścigowego ślimaka: {n} razy za tobą.",
+   "me": "Długość godzinnego śladu wyścigowego ślimaka: {n} razy za mną."
+  },
+  "almost_multiple": {
+   "you": "Długość godzinnego śladu wyścigowego ślimaka: prawie {n} razy za tobą.",
+   "me": "Długość godzinnego śladu wyścigowego ślimaka: prawie {n} razy za mną."
+  },
+  "more": {
+   "you": "Długość godzinnego śladu wyścigowego ślimaka za tobą, i to z nawiązką.",
+   "me": "Długość godzinnego śladu wyścigowego ślimaka za mną, i to z nawiązką."
+  },
+  "more_multiple": {
+   "you": "Długość godzinnego śladu wyścigowego ślimaka: ponad {n} razy za tobą.",
+   "me": "Długość godzinnego śladu wyścigowego ślimaka: ponad {n} razy za mną."
+  },
+  "detail": "Wyścigowe ślimaki wyciągają 2,4 mm na sekundę. Przez godzinę to 8,64 m. Śmig."
+ },
+ "tortoise_ten_minutes": {
+  "exact": {
+   "you": "Długość dziesięciominutowego spaceru żółwia olbrzymiego za tobą.",
+   "me": "Długość dziesięciominutowego spaceru żółwia olbrzymiego za mną."
+  },
+  "almost": {
+   "you": "Długość dziesięciominutowego spaceru żółwia olbrzymiego prawie za tobą.",
+   "me": "Długość dziesięciominutowego spaceru żółwia olbrzymiego prawie za mną."
+  },
+  "multiple": {
+   "you": "Długość dziesięciominutowego spaceru żółwia olbrzymiego: {n} razy za tobą.",
+   "me": "Długość dziesięciominutowego spaceru żółwia olbrzymiego: {n} razy za mną."
+  },
+  "almost_multiple": {
+   "you": "Długość dziesięciominutowego spaceru żółwia olbrzymiego: prawie {n} razy za tobą.",
+   "me": "Długość dziesięciominutowego spaceru żółwia olbrzymiego: prawie {n} razy za mną."
+  },
+  "more": {
+   "you": "Długość dziesięciominutowego spaceru żółwia olbrzymiego za tobą, i to z nawiązką.",
+   "me": "Długość dziesięciominutowego spaceru żółwia olbrzymiego za mną, i to z nawiązką."
+  },
+  "more_multiple": {
+   "you": "Długość dziesięciominutowego spaceru żółwia olbrzymiego: ponad {n} razy za tobą.",
+   "me": "Długość dziesięciominutowego spaceru żółwia olbrzymiego: ponad {n} razy za mną."
+  },
+  "detail": "Żółw olbrzymi z Galapagos przechodzi około 50 m w dziesięć minut. Doborowe towarzystwo."
+ }
+}

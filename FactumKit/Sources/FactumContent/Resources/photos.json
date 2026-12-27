@@ -1965,6 +1965,42 @@
    "licence": "Pexels License",
    "releaseNote": "The Hollywood Sign is a trademark. Check commercial use before release.",
    "overlays": []
+  },
+  {
+   "id": "ostrich",
+   "file": "ostrich.jpg",
+   "width": 933,
+   "height": 1400,
+   "focalPoint": {
+    "x": 0.52,
+    "y": 0.5
+   },
+   "licence": "Pexels License",
+   "overlays": []
+  },
+  {
+   "id": "bowling-lane",
+   "file": "bowling-lane.jpg",
+   "width": 934,
+   "height": 1400,
+   "focalPoint": {
+    "x": 0.6,
+    "y": 0.5
+   },
+   "licence": "Pexels License",
+   "overlays": []
+  },
+  {
+   "id": "basketball-court",
+   "file": "basketball-court.jpg",
+   "width": 927,
+   "height": 1400,
+   "focalPoint": {
+    "x": 0.5,
+    "y": 0.45
+   },
+   "licence": "Pexels License",
+   "overlays": []
   }
  ],
  "roles": {

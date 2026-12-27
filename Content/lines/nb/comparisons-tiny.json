@@ -1,0 +1,245 @@
+{
+ "giraffe_neck_length": {
+  "exact": {
+   "you": "Du har gått lengden av en sjiraffhals.",
+   "me": "Jeg har gått lengden av en sjiraffhals."
+  },
+  "almost": {
+   "you": "Du har nesten gått lengden av en sjiraffhals.",
+   "me": "Jeg har nesten gått lengden av en sjiraffhals."
+  },
+  "multiple": {
+   "you": "Du har gått lengden av en sjiraffhals {n} ganger.",
+   "me": "Jeg har gått lengden av en sjiraffhals {n} ganger."
+  },
+  "almost_multiple": {
+   "you": "Du har nesten gått lengden av en sjiraffhals {n} ganger.",
+   "me": "Jeg har nesten gått lengden av en sjiraffhals {n} ganger."
+  },
+  "more": {
+   "you": "Du har gått lengden av en sjiraffhals, og vel så det.",
+   "me": "Jeg har gått lengden av en sjiraffhals, og vel så det."
+  },
+  "more_multiple": {
+   "you": "Du har gått lengden av en sjiraffhals mer enn {n} ganger.",
+   "me": "Jeg har gått lengden av en sjiraffhals mer enn {n} ganger."
+  },
+  "detail": "Opptil 2,4 m hals, og du kom forbi hele. Stående applaus fra høyt oppe."
+ },
+ "ostrich_stride": {
+  "exact": {
+   "you": "Du har gått lengden av et strutsesteg i full fart.",
+   "me": "Jeg har gått lengden av et strutsesteg i full fart."
+  },
+  "almost": {
+   "you": "Du har nesten gått lengden av et strutsesteg i full fart.",
+   "me": "Jeg har nesten gått lengden av et strutsesteg i full fart."
+  },
+  "multiple": {
+   "you": "Du har gått lengden av et strutsesteg i full fart {n} ganger.",
+   "me": "Jeg har gått lengden av et strutsesteg i full fart {n} ganger."
+  },
+  "almost_multiple": {
+   "you": "Du har nesten gått lengden av et strutsesteg i full fart {n} ganger.",
+   "me": "Jeg har nesten gått lengden av et strutsesteg i full fart {n} ganger."
+  },
+  "more": {
+   "you": "Du har gått lengden av et strutsesteg i full fart, og vel så det.",
+   "me": "Jeg har gått lengden av et strutsesteg i full fart, og vel så det."
+  },
+  "more_multiple": {
+   "you": "Du har gått lengden av et strutsesteg i full fart mer enn {n} ganger.",
+   "me": "Jeg har gått lengden av et strutsesteg i full fart mer enn {n} ganger."
+  },
+  "detail": "I full fart når en struts opptil 5 m på ett steg. Du tok noen flere, det er lov."
+ },
+ "baseball_bat_length": {
+  "exact": {
+   "you": "Du har gått lengden av det lengste tillatte baseballtreet.",
+   "me": "Jeg har gått lengden av det lengste tillatte baseballtreet."
+  },
+  "almost": {
+   "you": "Du har nesten gått lengden av det lengste tillatte baseballtreet.",
+   "me": "Jeg har nesten gått lengden av det lengste tillatte baseballtreet."
+  },
+  "multiple": {
+   "you": "Du har gått lengden av det lengste tillatte baseballtreet {n} ganger.",
+   "me": "Jeg har gått lengden av det lengste tillatte baseballtreet {n} ganger."
+  },
+  "almost_multiple": {
+   "you": "Du har nesten gått lengden av det lengste tillatte baseballtreet {n} ganger.",
+   "me": "Jeg har nesten gått lengden av det lengste tillatte baseballtreet {n} ganger."
+  },
+  "more": {
+   "you": "Du har gått lengden av det lengste tillatte baseballtreet, og vel så det.",
+   "me": "Jeg har gått lengden av det lengste tillatte baseballtreet, og vel så det."
+  },
+  "more_multiple": {
+   "you": "Du har gått lengden av det lengste tillatte baseballtreet mer enn {n} ganger.",
+   "me": "Jeg har gått lengden av det lengste tillatte baseballtreet mer enn {n} ganger."
+  },
+  "detail": "Reglene stopper et balltre på 1,07 m. Ingen stopper deg."
+ },
+ "bowling_lane_length": {
+  "exact": {
+   "you": "Du har gått lengden av en bowlingbane.",
+   "me": "Jeg har gått lengden av en bowlingbane."
+  },
+  "almost": {
+   "you": "Du har nesten gått lengden av en bowlingbane.",
+   "me": "Jeg har nesten gått lengden av en bowlingbane."
+  },
+  "multiple": {
+   "you": "Du har gått lengden av en bowlingbane {n} ganger.",
+   "me": "Jeg har gått lengden av en bowlingbane {n} ganger."
+  },
+  "almost_multiple": {
+   "you": "Du har nesten gått lengden av en bowlingbane {n} ganger.",
+   "me": "Jeg har nesten gått lengden av en bowlingbane {n} ganger."
+  },
+  "more": {
+   "you": "Du har gått lengden av en bowlingbane, og vel så det.",
+   "me": "Jeg har gått lengden av en bowlingbane, og vel så det."
+  },
+  "more_multiple": {
+   "you": "Du har gått lengden av en bowlingbane mer enn {n} ganger.",
+   "me": "Jeg har gått lengden av en bowlingbane mer enn {n} ganger."
+  },
+  "detail": "18,29 m fra overtrampslinjen til fremste kjegle. Ingen renne i sikte."
+ },
+ "nba_court_length": {
+  "exact": {
+   "you": "Du har gått lengden av en NBA-basketballbane.",
+   "me": "Jeg har gått lengden av en NBA-basketballbane."
+  },
+  "almost": {
+   "you": "Du har nesten gått lengden av en NBA-basketballbane.",
+   "me": "Jeg har nesten gått lengden av en NBA-basketballbane."
+  },
+  "multiple": {
+   "you": "Du har gått lengden av en NBA-basketballbane {n} ganger.",
+   "me": "Jeg har gått lengden av en NBA-basketballbane {n} ganger."
+  },
+  "almost_multiple": {
+   "you": "Du har nesten gått lengden av en NBA-basketballbane {n} ganger.",
+   "me": "Jeg har nesten gått lengden av en NBA-basketballbane {n} ganger."
+  },
+  "more": {
+   "you": "Du har gått lengden av en NBA-basketballbane, og vel så det.",
+   "me": "Jeg har gått lengden av en NBA-basketballbane, og vel så det."
+  },
+  "more_multiple": {
+   "you": "Du har gått lengden av en NBA-basketballbane mer enn {n} ganger.",
+   "me": "Jeg har gått lengden av en NBA-basketballbane mer enn {n} ganger."
+  },
+  "detail": "28,65 m fra ende til ende. Dribling ikke nødvendig."
+ },
+ "blue_whale_length": {
+  "exact": {
+   "you": "Du har gått lengden av den lengste blåhvalen som noen gang er målt.",
+   "me": "Jeg har gått lengden av den lengste blåhvalen som noen gang er målt."
+  },
+  "almost": {
+   "you": "Du har nesten gått lengden av den lengste blåhvalen som noen gang er målt.",
+   "me": "Jeg har nesten gått lengden av den lengste blåhvalen som noen gang er målt."
+  },
+  "multiple": {
+   "you": "Du har gått lengden av den lengste blåhvalen som noen gang er målt {n} ganger.",
+   "me": "Jeg har gått lengden av den lengste blåhvalen som noen gang er målt {n} ganger."
+  },
+  "almost_multiple": {
+   "you": "Du har nesten gått lengden av den lengste blåhvalen som noen gang er målt {n} ganger.",
+   "me": "Jeg har nesten gått lengden av den lengste blåhvalen som noen gang er målt {n} ganger."
+  },
+  "more": {
+   "you": "Du har gått lengden av den lengste blåhvalen som noen gang er målt, og vel så det.",
+   "me": "Jeg har gått lengden av den lengste blåhvalen som noen gang er målt, og vel så det."
+  },
+  "more_multiple": {
+   "you": "Du har gått lengden av den lengste blåhvalen som noen gang er målt mer enn {n} ganger.",
+   "me": "Jeg har gått lengden av den lengste blåhvalen som noen gang er målt mer enn {n} ganger."
+  },
+  "detail": "29,9 m fra snute til hale. Det er mye hval."
+ },
+ "jumbo_jet_length": {
+  "exact": {
+   "you": "Du har gått lengden av en jumbojet.",
+   "me": "Jeg har gått lengden av en jumbojet."
+  },
+  "almost": {
+   "you": "Du har nesten gått lengden av en jumbojet.",
+   "me": "Jeg har nesten gått lengden av en jumbojet."
+  },
+  "multiple": {
+   "you": "Du har gått lengden av en jumbojet {n} ganger.",
+   "me": "Jeg har gått lengden av en jumbojet {n} ganger."
+  },
+  "almost_multiple": {
+   "you": "Du har nesten gått lengden av en jumbojet {n} ganger.",
+   "me": "Jeg har nesten gått lengden av en jumbojet {n} ganger."
+  },
+  "more": {
+   "you": "Du har gått lengden av en jumbojet, og vel så det.",
+   "me": "Jeg har gått lengden av en jumbojet, og vel så det."
+  },
+  "more_multiple": {
+   "you": "Du har gått lengden av en jumbojet mer enn {n} ganger.",
+   "me": "Jeg har gått lengden av en jumbojet mer enn {n} ganger."
+  },
+  "detail": "En Boeing 747-8 er 76,25 m lang. Ingen boardingkort nødvendig."
+ },
+ "racing_snail_hour": {
+  "exact": {
+   "you": "Du har gått lengden av en times sneglespor.",
+   "me": "Jeg har gått lengden av en times sneglespor."
+  },
+  "almost": {
+   "you": "Du har nesten gått lengden av en times sneglespor.",
+   "me": "Jeg har nesten gått lengden av en times sneglespor."
+  },
+  "multiple": {
+   "you": "Du har gått lengden av en times sneglespor {n} ganger.",
+   "me": "Jeg har gått lengden av en times sneglespor {n} ganger."
+  },
+  "almost_multiple": {
+   "you": "Du har nesten gått lengden av en times sneglespor {n} ganger.",
+   "me": "Jeg har nesten gått lengden av en times sneglespor {n} ganger."
+  },
+  "more": {
+   "you": "Du har gått lengden av en times sneglespor, og vel så det.",
+   "me": "Jeg har gått lengden av en times sneglespor, og vel så det."
+  },
+  "more_multiple": {
+   "you": "Du har gått lengden av en times sneglespor mer enn {n} ganger.",
+   "me": "Jeg har gått lengden av en times sneglespor mer enn {n} ganger."
+  },
+  "detail": "Veddeløpssnegler klarer 2,4 mm i sekundet. En time gir 8,64 m. Svisj."
+ },
+ "tortoise_ten_minutes": {
+  "exact": {
+   "you": "Du har gått lengden av en kjempeskilpaddes spasertur på ti minutter.",
+   "me": "Jeg har gått lengden av en kjempeskilpaddes spasertur på ti minutter."
+  },
+  "almost": {
+   "you": "Du har nesten gått lengden av en kjempeskilpaddes spasertur på ti minutter.",
+   "me": "Jeg har nesten gått lengden av en kjempeskilpaddes spasertur på ti minutter."
+  },
+  "multiple": {
+   "you": "Du har gått lengden av en kjempeskilpaddes spasertur på ti minutter {n} ganger.",
+   "me": "Jeg har gått lengden av en kjempeskilpaddes spasertur på ti minutter {n} ganger."
+  },
+  "almost_multiple": {
+   "you": "Du har nesten gått lengden av en kjempeskilpaddes spasertur på ti minutter {n} ganger.",
+   "me": "Jeg har nesten gått lengden av en kjempeskilpaddes spasertur på ti minutter {n} ganger."
+  },
+  "more": {
+   "you": "Du har gått lengden av en kjempeskilpaddes spasertur på ti minutter, og vel så det.",
+   "me": "Jeg har gått lengden av en kjempeskilpaddes spasertur på ti minutter, og vel så det."
+  },
+  "more_multiple": {
+   "you": "Du har gått lengden av en kjempeskilpaddes spasertur på ti minutter mer enn {n} ganger.",
+   "me": "Jeg har gått lengden av en kjempeskilpaddes spasertur på ti minutter mer enn {n} ganger."
+  },
+  "detail": "En galapagosskilpadde rusler rundt 50 m på ti minutter. Du er i godt selskap."
+ }
+}

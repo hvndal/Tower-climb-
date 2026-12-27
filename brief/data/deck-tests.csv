@@ -237,30 +237,30 @@ wheelchair days,GB,yes,day,5,15,5161,food,naples_longest_pizza,almost N,3,,,,You
 quiet days,US,no,day,9,1,290,odd,wife_carrying_track,more than N,1,,,,"You covered the length of the wife-carrying world championship track, and then some."
 quiet days,US,no,day,9,2,184,home,lombard_street_crooked_block,N times,1,,,,You covered the length of San Francisco's famous crooked block.
 quiet days,US,no,day,9,3,327,food,neapolitan_pizzas,N times,934,,,,"That's about 934 Neapolitan pizzas, laid edge to edge."
-quiet days,US,no,day,9,4,310,sport,vikersund_hill_record,more than N,1,,,,"You went as far as the longest ski jump at Vikersund, and then some."
+quiet days,US,no,day,9,4,310,sport,home_run,almost N,3,,,,You almost rounded the bases three times.
 quiet days,US,no,day,9,5,232,creatures,red_kangaroo_leap,N times,29,,,,That's 29 red kangaroo leaps.
 quiet days,US,no,day,9,6,282,science,dna_in_one_cell,N times,135,,,,"You covered the length of all the DNA in 135 of your cells, unspooled."
-quiet days,US,no,day,9,7,332,transport,venetian_gondola_length,N times,30,,,,"You covered the length of 30 Venetian gondolas, parked nose to tail."
+quiet days,US,no,day,9,7,332,transport,vizcaya_bridge_length,N times,2,,,,You covered the span of the hanging ferry bridge near Bilbao twice.
 quiet days,US,no,day,9,8,213,places,rundetaarn_spiral_ramp,N times,1,,,,You covered the length of the spiral ramp in Copenhagen's Round Tower.
-quiet days,US,no,day,9,9,202,home,home_run,almost N,2,,,,You almost rounded the bases twice.
+quiet days,US,no,day,9,9,202,home,wright_first_flight,almost N,6,,,,You almost covered the Wright brothers' first flight six times.
 quiet days,US,no,day,9,10,374,deep,sunlight_zone_depth,almost N,2,,,,"Straight down, that's almost the sea's whole sunlit zone, twice over."
 quiet days,US,no,day,9,11,258,space,moonwalk_apollo11,more than N,4,,,,You walked the first Moon landing's farthest trip more than four times.
-quiet days,US,no,day,9,12,232,odd,phone_throw_record,more than N,2,,,,You covered the world record for throwing a mobile phone more than twice.
-quiet days,US,no,day,9,13,149,sport,jp_koshien_centre,more than N,1,,,,"You covered the distance from home plate to the centre-field fence at Koshien, and then some."
-quiet days,US,no,day,9,14,239,home,wright_first_flight,almost N,7,,,,You almost covered the Wright brothers' first flight seven times.
-quiet days,US,no,day,9,15,176,transport,vizcaya_bridge_length,more than N,1,,,,"You covered the full span of the hanging ferry bridge near Bilbao, and then some."
-quiet days,US,no,day,9,16,286,home,wright_fourth_flight,more than N,1,,,,"You covered the Wright Flyer's longest flight, and then some."
+quiet days,US,no,day,9,12,232,odd,moon_golf_shot,more than N,6,,,,You covered the Moon's longest golf shot more than six times.
+quiet days,US,no,day,9,13,149,sport,bowling_lane_length,N times,8,,,,You went the length of a bowling lane eight times.
+quiet days,US,no,day,9,14,239,home,wright_fourth_flight,almost N,1,,,,You almost covered the Wright Flyer's longest flight.
+quiet days,US,no,day,9,15,176,transport,venetian_gondola_length,N times,16,,,,"You covered the length of 16 Venetian gondolas, parked nose to tail."
+quiet days,US,no,day,9,16,286,creatures,blue_whale_length,almost N,10,,,,You almost went the length of the longest blue whale ever measured ten times.
 quiet days,US,no,day,9,17,398,food,shortest_legal_bananas,N times,2842,,,,"That's about 2,800 of the shortest bananas European rules normally allow, laid end to end."
-quiet days,US,no,day,9,18,169,odd,moon_golf_shot,almost N,5,,,,You almost covered the Moon's longest golf shot five times.
+quiet days,US,no,day,9,18,169,sport,jp_koshien_centre,more than N,1,,,,"You covered the distance from home plate to the centre-field fence at Koshien, and then some."
 quiet days,US,no,day,9,19,264,food,longest_baguette,almost N,2,,,,"You almost covered the world's longest baguette twice, end to end."
-quiet days,US,no,day,9,20,252,fallback,lombard_street_crooked_block,more than N,1,,,,"You covered the length of San Francisco's famous crooked block, and then some."
-quiet days,US,no,day,9,21,292,food,mexico_giant_torta,almost N,3,,,,You almost covered the length of Mexico City's giant sandwich three times.
-quiet days,US,no,day,9,22,284,places,tower_bridge_length,almost N,1,,,,You almost crossed Tower Bridge.
-quiet days,US,no,day,9,23,161,food,spaghetti_end_to_end,N times,644,,,,"That's about 644 strands of dry spaghetti, laid end to end."
-quiet days,US,no,day,9,24,288,fallback,wife_carrying_track,more than N,1,,,,"You covered the length of the wife-carrying world championship track, and then some."
-quiet days,US,no,day,9,25,190,fallback,neapolitan_pizzas,N times,542,,,,"That's about 542 Neapolitan pizzas, laid edge to edge."
-quiet days,US,no,day,9,26,186,fallback,red_kangaroo_leap,N times,23,,,,That's 23 red kangaroo leaps.
-quiet days,US,no,day,9,27,336,places,football_pitch_lap,almost N,1,,,,You almost lapped a football pitch.
-quiet days,US,no,day,9,28,315,fallback,vikersund_hill_record,more than N,1,,,,"You went as far as the longest ski jump at Vikersund, and then some."
-quiet days,US,no,day,9,29,151,fallback,dna_in_one_cell,N times,72,,,,"You covered the length of all the DNA in 72 of your cells, unspooled."
-quiet days,US,no,day,9,30,292,fallback,venetian_gondola_length,N times,26,,,,"You covered the length of 26 Venetian gondolas, parked nose to tail."
+quiet days,US,no,day,9,20,252,creatures,tortoise_ten_minutes,N times,5,,,,You went the length of a giant tortoise's ten-minute stroll five times.
+quiet days,US,no,day,9,21,292,places,tower_bridge_length,N times,1,,,,You crossed Tower Bridge.
+quiet days,US,no,day,9,22,284,transport,jumbo_jet_length,almost N,4,,,,You almost went the length of a jumbo jet four times.
+quiet days,US,no,day,9,23,161,odd,phone_throw_record,more than N,1,,,,"You went as far as the world record for throwing a mobile phone, and then some."
+quiet days,US,no,day,9,24,288,food,spaghetti_end_to_end,N times,1152,,,,"That's about 1,200 strands of dry spaghetti, laid end to end."
+quiet days,US,no,day,9,25,190,sport,nba_court_length,almost N,7,,,,You almost went the length of an NBA basketball court seven times.
+quiet days,US,no,day,9,26,186,food,mexico_giant_torta,almost N,2,,,,You almost covered the length of Mexico City's giant sandwich twice.
+quiet days,US,no,day,9,27,336,sport,vikersund_hill_record,more than N,1,,,,"You went as far as the longest ski jump at Vikersund, and then some."
+quiet days,US,no,day,9,28,315,places,football_pitch_lap,almost N,1,,,,You almost lapped a football pitch.
+quiet days,US,no,day,9,29,151,fallback,neapolitan_pizzas,N times,431,,,,"That's about 431 Neapolitan pizzas, laid edge to edge."
+quiet days,US,no,day,9,30,292,fallback,wife_carrying_track,more than N,1,,,,"You covered the length of the wife-carrying world championship track, and then some."

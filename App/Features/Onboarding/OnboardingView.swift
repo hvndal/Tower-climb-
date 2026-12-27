@@ -21,6 +21,7 @@ struct OnboardingView: View {
     @State private var revealDone = false
     @State private var isBusy = false
     @State private var choseExample = false
+    @State private var cheers = 0
     @State private var failed = false
 
     init(onFinish: @escaping () -> Void) {
@@ -39,7 +40,16 @@ struct OnboardingView: View {
         .animation(.easeInOut(duration: effects.movesContent ? Motion.itemDuration : Motion.reducedFade), value: reveal?.key)
         .factumHaptic(.soft, trigger: clock.softHaptics)
         .factumHaptic(.firm, trigger: clock.firmHaptics)
-        .onChange(of: clock.firmHaptics) { FactumSound.reveal.play() }
+        .onChange(of: clock.firmHaptics) {
+            FactumSound.reveal.play()
+            cheers += 1
+        }
+        .overlay {
+            if cheers > 0 {
+                CelebrationOverlay(cheer: L10n.string("celebrate.cheer"))
+                    .id(cheers)
+            }
+        }
     }
 
     // MARK: Welcome

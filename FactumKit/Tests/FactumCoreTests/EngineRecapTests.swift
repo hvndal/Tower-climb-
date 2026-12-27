@@ -68,10 +68,10 @@ private func shown(_ recap: Recap?, _ kind: RecapCardKind) -> ComparisonResult? 
         #expect(assemble(request(day(0))) == nil)
     }
 
-    @Test func under100Metres() {
-        #expect(availability(day(99.9)) == .tooLittle)
-        #expect(assemble(request(day(99.9))) == nil)
-        #expect(assemble(request(day(100))) != nil)
+    @Test func under1Metre() {
+        #expect(availability(day(0.9)) == .tooLittle)
+        #expect(assemble(request(day(0.9))) == nil)
+        #expect(assemble(request(day(1))) != nil)
     }
 
     @Test func smallDayHasThreeCards() {

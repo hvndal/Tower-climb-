@@ -431,5 +431,32 @@
  },
  "space_half": {
   "detail": "Space starts about 100 km up. You have left the weather and the birds behind."
+ },
+ "giraffe_neck_length": {
+  "detail": "Up to 2.4 m of neck, and you got past all of it. A standing ovation from very high up."
+ },
+ "ostrich_stride": {
+  "detail": "At full speed an ostrich covers up to 5 m in one stride. Yours took a few, which is allowed."
+ },
+ "baseball_bat_length": {
+  "detail": "The rulebook stops a bat at 1.07 m. Nobody gets to stop you."
+ },
+ "bowling_lane_length": {
+  "detail": "18.29 m from the foul line to the front pin. No gutter balls in sight."
+ },
+ "nba_court_length": {
+  "detail": "28.65 m from end to end. No dribbling required."
+ },
+ "blue_whale_length": {
+  "detail": "29.9 m from nose to tail. That is a lot of whale."
+ },
+ "jumbo_jet_length": {
+  "detail": "A Boeing 747-8 is 76.25 m nose to tail. No boarding pass needed."
+ },
+ "racing_snail_hour": {
+  "detail": "Racing snails manage 2.4 millimetres a second. Keep that up for an hour and you get 8.64 m. Whoosh."
+ },
+ "tortoise_ten_minutes": {
+  "detail": "A Galápagos giant tortoise ambles about 50 m in ten minutes. You are in excellent company."
  }
 }

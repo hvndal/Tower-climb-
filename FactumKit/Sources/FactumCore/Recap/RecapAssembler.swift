@@ -5,7 +5,7 @@ public enum RecapAvailability: Hashable, Sendable {
     case ready
     /// "No movement data for Thursday." Never "you didn't move".
     case noData
-    /// Under 100 m: "Only a little movement was recorded on Thursday."
+    /// Under 1 m: "Only a little movement was recorded on Thursday."
     case tooLittle
     /// First week with fewer than 3 days of data. The value is the number of days with data.
     case notEnoughDays(Int)
@@ -20,7 +20,7 @@ public enum RecapAvailability: Hashable, Sendable {
 /// Cards of a month (Pro): yourNumber, forComparison, climb, yourType, share.
 /// A card whose data is missing or whose rule does not apply is left out.
 public struct RecapAssembler: RecapAssembling {
-    public static let minimumMetres = 100.0
+    public static let minimumMetres = 1.0
     public static let smallDayMetres = 500.0
     public static let impossibleDayMetres = 150_000.0
     public static let busiestHourShare = 0.25

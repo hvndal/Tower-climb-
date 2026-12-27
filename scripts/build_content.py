@@ -46,9 +46,9 @@ HELD_FOR_TONE = {40: "Salt March", 41: "Montgomery bus boycott", 42: "Selma to M
 # column in feats.txt and the overlays in photos.json win over this table. A specific landmark gets
 # its own photo or a plainly generic one, never a different recognisable landmark.
 PHOTO_ITEMS = {
-    "giraffe": "giraffe_height",
+    "giraffe": "giraffe_height giraffe_neck_length",
     "elephant": "zoo_elephant_day zoo_elephant_week",
-    "whale": "blue_whale_swim",
+    "whale": "blue_whale_swim blue_whale_length",
     "penguins": "emperor_penguin_trek penguin_dive_climb jp_penguin_walk penguin_forage",
     "polar-bear": "polar_bear_day",
     "cheetah": "cheetah_day",
@@ -59,7 +59,7 @@ PHOTO_ITEMS = {
     "butterfly": "monarch_butterfly_day",
     "geese": "highest_bird_flight bar_headed_goose",
     "wildebeest": "wildebeest_day",
-    "tortoise": "tortoise_migration",
+    "tortoise": "tortoise_migration tortoise_ten_minutes",
     "wombat": "wombat_night",
     "lynx": "iberian_lynx_day",
     "reindeer": "poronkusema",
@@ -78,7 +78,7 @@ PHOTO_ITEMS = {
     "cirrus": "cirrus_clouds tropopause_equator",
     "parachute": "highest_parachute_jump",
     "balloon": "weather_balloon_peak",
-    "plane-wing": "a380_height papa_westray_flight",
+    "plane-wing": "a380_height papa_westray_flight jumbo_jet_length",
     "eiffel-tower": (
         "eiffel_tower_height eiffel_top_floor eiffel_base_lap eiffel_first_floor eiffel_second_floor"
     ),
@@ -174,7 +174,7 @@ PHOTO_ITEMS = {
     "race-circuit": "montreal_circuit_lap monaco_lap nordschleife_lap",
     "surf-wave": "nazare_record_wave",
     "rowing": "boat_race",
-    "baseball": "jp_koshien_centre home_run",
+    "baseball": "jp_koshien_centre home_run baseball_bat_length",
     "sumo": "jp_sumo_ring",
     "metro": (
         "seoul_line_2_loop charlevoix_metro_depth jp_roppongi_depth jp_doai_station jp_nippori_gap "
@@ -229,10 +229,13 @@ PHOTO_ITEMS = {
     "alt-sun-runner": (
         "comrades_up heartbreak_hill kyriakides_boston sao_silvestre sao_silvestre_race hakone_leg5"
     ),
-    "snail": "garden_snail_day snail_race_course",
+    "snail": "garden_snail_day snail_race_course racing_snail_hour",
     "space-earth": "iss_altitude iss_one_second",
     "deep-diver": "sunlight_zone_depth great_blue_hole",
     "yamanote-train": "jp_yamanote_loop",
+    "basketball-court": "nba_court_length",
+    "bowling-lane": "bowling_lane_length",
+    "ostrich": "ostrich_stride",
 }
 
 # Same distance as "a marathon", which a week of exactly that distance should be called.

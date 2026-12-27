@@ -47,6 +47,11 @@ struct GoFinishView: View {
                 withoutMap
             }
         }
+        .overlay {
+            if !record.hits.isEmpty {
+                CelebrationOverlay(cheer: L10n.string("celebrate.cheer"))
+            }
+        }
         .task {
             // Start followed straight by End is not a run, and was not saved.
             if record.metres < 10, record.hits.isEmpty {
@@ -61,10 +66,12 @@ struct GoFinishView: View {
 
     private func map(_ bounds: RouteBounds) -> some View {
         // The inset below keeps the framed route clear of the text.
-        Map(initialPosition: .region(bounds.region), interactionModes: [.pan, .zoom]) {
+        Map(initialPosition: .camera(bounds.tiltedCamera), interactionModes: [.pan, .zoom, .rotate, .pitch]) {
             RouteLine(summary.route)
             ForEach(summary.pins) { pin in
-                RoutePin(pin.location, label: GoText.standaloneName(pin.featID), isNewest: pin.isLast)
+                RoutePin(
+                    pin.location, label: GoText.standaloneName(pin.featID), isNewest: pin.isLast,
+                    photo: model.goPhoto(featID: pin.featID)?.image)
             }
         }
         .factumMapStyle()

@@ -1,0 +1,245 @@
+{
+ "giraffe_neck_length": {
+  "exact": {
+   "you": "Percorreste o comprimento de um pescoço de girafa.",
+   "me": "Percorri o comprimento de um pescoço de girafa."
+  },
+  "almost": {
+   "you": "Quase percorreste o comprimento de um pescoço de girafa.",
+   "me": "Quase percorri o comprimento de um pescoço de girafa."
+  },
+  "multiple": {
+   "you": "Percorreste o comprimento de um pescoço de girafa {n} vezes.",
+   "me": "Percorri o comprimento de um pescoço de girafa {n} vezes."
+  },
+  "almost_multiple": {
+   "you": "Quase percorreste o comprimento de um pescoço de girafa {n} vezes.",
+   "me": "Quase percorri o comprimento de um pescoço de girafa {n} vezes."
+  },
+  "more": {
+   "you": "Percorreste o comprimento de um pescoço de girafa, e ainda sobrou.",
+   "me": "Percorri o comprimento de um pescoço de girafa, e ainda sobrou."
+  },
+  "more_multiple": {
+   "you": "Percorreste o comprimento de um pescoço de girafa mais de {n} vezes.",
+   "me": "Percorri o comprimento de um pescoço de girafa mais de {n} vezes."
+  },
+  "detail": "Até 2,4 m de pescoço, e passaste por ele todo. Uma ovação de pé lá do alto."
+ },
+ "ostrich_stride": {
+  "exact": {
+   "you": "Percorreste o comprimento de uma passada de avestruz a correr.",
+   "me": "Percorri o comprimento de uma passada de avestruz a correr."
+  },
+  "almost": {
+   "you": "Quase percorreste o comprimento de uma passada de avestruz a correr.",
+   "me": "Quase percorri o comprimento de uma passada de avestruz a correr."
+  },
+  "multiple": {
+   "you": "Percorreste o comprimento de uma passada de avestruz a correr {n} vezes.",
+   "me": "Percorri o comprimento de uma passada de avestruz a correr {n} vezes."
+  },
+  "almost_multiple": {
+   "you": "Quase percorreste o comprimento de uma passada de avestruz a correr {n} vezes.",
+   "me": "Quase percorri o comprimento de uma passada de avestruz a correr {n} vezes."
+  },
+  "more": {
+   "you": "Percorreste o comprimento de uma passada de avestruz a correr, e ainda sobrou.",
+   "me": "Percorri o comprimento de uma passada de avestruz a correr, e ainda sobrou."
+  },
+  "more_multiple": {
+   "you": "Percorreste o comprimento de uma passada de avestruz a correr mais de {n} vezes.",
+   "me": "Percorri o comprimento de uma passada de avestruz a correr mais de {n} vezes."
+  },
+  "detail": "A toda a velocidade, uma avestruz faz até 5 m numa passada. Tu usaste algumas, e pode ser."
+ },
+ "baseball_bat_length": {
+  "exact": {
+   "you": "Percorreste o comprimento do taco de basebol mais comprido permitido.",
+   "me": "Percorri o comprimento do taco de basebol mais comprido permitido."
+  },
+  "almost": {
+   "you": "Quase percorreste o comprimento do taco de basebol mais comprido permitido.",
+   "me": "Quase percorri o comprimento do taco de basebol mais comprido permitido."
+  },
+  "multiple": {
+   "you": "Percorreste o comprimento do taco de basebol mais comprido permitido {n} vezes.",
+   "me": "Percorri o comprimento do taco de basebol mais comprido permitido {n} vezes."
+  },
+  "almost_multiple": {
+   "you": "Quase percorreste o comprimento do taco de basebol mais comprido permitido {n} vezes.",
+   "me": "Quase percorri o comprimento do taco de basebol mais comprido permitido {n} vezes."
+  },
+  "more": {
+   "you": "Percorreste o comprimento do taco de basebol mais comprido permitido, e ainda sobrou.",
+   "me": "Percorri o comprimento do taco de basebol mais comprido permitido, e ainda sobrou."
+  },
+  "more_multiple": {
+   "you": "Percorreste o comprimento do taco de basebol mais comprido permitido mais de {n} vezes.",
+   "me": "Percorri o comprimento do taco de basebol mais comprido permitido mais de {n} vezes."
+  },
+  "detail": "As regras travam o taco nos 1,07 m. A ti ninguém te trava."
+ },
+ "bowling_lane_length": {
+  "exact": {
+   "you": "Percorreste o comprimento de uma pista de bowling.",
+   "me": "Percorri o comprimento de uma pista de bowling."
+  },
+  "almost": {
+   "you": "Quase percorreste o comprimento de uma pista de bowling.",
+   "me": "Quase percorri o comprimento de uma pista de bowling."
+  },
+  "multiple": {
+   "you": "Percorreste o comprimento de uma pista de bowling {n} vezes.",
+   "me": "Percorri o comprimento de uma pista de bowling {n} vezes."
+  },
+  "almost_multiple": {
+   "you": "Quase percorreste o comprimento de uma pista de bowling {n} vezes.",
+   "me": "Quase percorri o comprimento de uma pista de bowling {n} vezes."
+  },
+  "more": {
+   "you": "Percorreste o comprimento de uma pista de bowling, e ainda sobrou.",
+   "me": "Percorri o comprimento de uma pista de bowling, e ainda sobrou."
+  },
+  "more_multiple": {
+   "you": "Percorreste o comprimento de uma pista de bowling mais de {n} vezes.",
+   "me": "Percorri o comprimento de uma pista de bowling mais de {n} vezes."
+  },
+  "detail": "18,29 m da linha de falta ao primeiro pino. Nem uma calha à vista."
+ },
+ "nba_court_length": {
+  "exact": {
+   "you": "Percorreste o comprimento de um campo de basquetebol da NBA.",
+   "me": "Percorri o comprimento de um campo de basquetebol da NBA."
+  },
+  "almost": {
+   "you": "Quase percorreste o comprimento de um campo de basquetebol da NBA.",
+   "me": "Quase percorri o comprimento de um campo de basquetebol da NBA."
+  },
+  "multiple": {
+   "you": "Percorreste o comprimento de um campo de basquetebol da NBA {n} vezes.",
+   "me": "Percorri o comprimento de um campo de basquetebol da NBA {n} vezes."
+  },
+  "almost_multiple": {
+   "you": "Quase percorreste o comprimento de um campo de basquetebol da NBA {n} vezes.",
+   "me": "Quase percorri o comprimento de um campo de basquetebol da NBA {n} vezes."
+  },
+  "more": {
+   "you": "Percorreste o comprimento de um campo de basquetebol da NBA, e ainda sobrou.",
+   "me": "Percorri o comprimento de um campo de basquetebol da NBA, e ainda sobrou."
+  },
+  "more_multiple": {
+   "you": "Percorreste o comprimento de um campo de basquetebol da NBA mais de {n} vezes.",
+   "me": "Percorri o comprimento de um campo de basquetebol da NBA mais de {n} vezes."
+  },
+  "detail": "28,65 m de ponta a ponta. Sem precisar de driblar."
+ },
+ "blue_whale_length": {
+  "exact": {
+   "you": "Percorreste o comprimento da maior baleia-azul alguma vez medida.",
+   "me": "Percorri o comprimento da maior baleia-azul alguma vez medida."
+  },
+  "almost": {
+   "you": "Quase percorreste o comprimento da maior baleia-azul alguma vez medida.",
+   "me": "Quase percorri o comprimento da maior baleia-azul alguma vez medida."
+  },
+  "multiple": {
+   "you": "Percorreste o comprimento da maior baleia-azul alguma vez medida {n} vezes.",
+   "me": "Percorri o comprimento da maior baleia-azul alguma vez medida {n} vezes."
+  },
+  "almost_multiple": {
+   "you": "Quase percorreste o comprimento da maior baleia-azul alguma vez medida {n} vezes.",
+   "me": "Quase percorri o comprimento da maior baleia-azul alguma vez medida {n} vezes."
+  },
+  "more": {
+   "you": "Percorreste o comprimento da maior baleia-azul alguma vez medida, e ainda sobrou.",
+   "me": "Percorri o comprimento da maior baleia-azul alguma vez medida, e ainda sobrou."
+  },
+  "more_multiple": {
+   "you": "Percorreste o comprimento da maior baleia-azul alguma vez medida mais de {n} vezes.",
+   "me": "Percorri o comprimento da maior baleia-azul alguma vez medida mais de {n} vezes."
+  },
+  "detail": "29,9 m do focinho à cauda. É muita baleia."
+ },
+ "jumbo_jet_length": {
+  "exact": {
+   "you": "Percorreste o comprimento de um avião jumbo.",
+   "me": "Percorri o comprimento de um avião jumbo."
+  },
+  "almost": {
+   "you": "Quase percorreste o comprimento de um avião jumbo.",
+   "me": "Quase percorri o comprimento de um avião jumbo."
+  },
+  "multiple": {
+   "you": "Percorreste o comprimento de um avião jumbo {n} vezes.",
+   "me": "Percorri o comprimento de um avião jumbo {n} vezes."
+  },
+  "almost_multiple": {
+   "you": "Quase percorreste o comprimento de um avião jumbo {n} vezes.",
+   "me": "Quase percorri o comprimento de um avião jumbo {n} vezes."
+  },
+  "more": {
+   "you": "Percorreste o comprimento de um avião jumbo, e ainda sobrou.",
+   "me": "Percorri o comprimento de um avião jumbo, e ainda sobrou."
+  },
+  "more_multiple": {
+   "you": "Percorreste o comprimento de um avião jumbo mais de {n} vezes.",
+   "me": "Percorri o comprimento de um avião jumbo mais de {n} vezes."
+  },
+  "detail": "Um Boeing 747-8 mede 76,25 m. Sem cartão de embarque."
+ },
+ "racing_snail_hour": {
+  "exact": {
+   "you": "Percorreste o comprimento de uma hora de rasto de um caracol de corrida.",
+   "me": "Percorri o comprimento de uma hora de rasto de um caracol de corrida."
+  },
+  "almost": {
+   "you": "Quase percorreste o comprimento de uma hora de rasto de um caracol de corrida.",
+   "me": "Quase percorri o comprimento de uma hora de rasto de um caracol de corrida."
+  },
+  "multiple": {
+   "you": "Percorreste o comprimento de uma hora de rasto de um caracol de corrida {n} vezes.",
+   "me": "Percorri o comprimento de uma hora de rasto de um caracol de corrida {n} vezes."
+  },
+  "almost_multiple": {
+   "you": "Quase percorreste o comprimento de uma hora de rasto de um caracol de corrida {n} vezes.",
+   "me": "Quase percorri o comprimento de uma hora de rasto de um caracol de corrida {n} vezes."
+  },
+  "more": {
+   "you": "Percorreste o comprimento de uma hora de rasto de um caracol de corrida, e ainda sobrou.",
+   "me": "Percorri o comprimento de uma hora de rasto de um caracol de corrida, e ainda sobrou."
+  },
+  "more_multiple": {
+   "you": "Percorreste o comprimento de uma hora de rasto de um caracol de corrida mais de {n} vezes.",
+   "me": "Percorri o comprimento de uma hora de rasto de um caracol de corrida mais de {n} vezes."
+  },
+  "detail": "Os caracóis de corrida fazem 2,4 mm por segundo. Numa hora dá 8,64 m. Vruum."
+ },
+ "tortoise_ten_minutes": {
+  "exact": {
+   "you": "Percorreste o comprimento de um passeio de dez minutos de uma tartaruga-gigante.",
+   "me": "Percorri o comprimento de um passeio de dez minutos de uma tartaruga-gigante."
+  },
+  "almost": {
+   "you": "Quase percorreste o comprimento de um passeio de dez minutos de uma tartaruga-gigante.",
+   "me": "Quase percorri o comprimento de um passeio de dez minutos de uma tartaruga-gigante."
+  },
+  "multiple": {
+   "you": "Percorreste o comprimento de um passeio de dez minutos de uma tartaruga-gigante {n} vezes.",
+   "me": "Percorri o comprimento de um passeio de dez minutos de uma tartaruga-gigante {n} vezes."
+  },
+  "almost_multiple": {
+   "you": "Quase percorreste o comprimento de um passeio de dez minutos de uma tartaruga-gigante {n} vezes.",
+   "me": "Quase percorri o comprimento de um passeio de dez minutos de uma tartaruga-gigante {n} vezes."
+  },
+  "more": {
+   "you": "Percorreste o comprimento de um passeio de dez minutos de uma tartaruga-gigante, e ainda sobrou.",
+   "me": "Percorri o comprimento de um passeio de dez minutos de uma tartaruga-gigante, e ainda sobrou."
+  },
+  "more_multiple": {
+   "you": "Percorreste o comprimento de um passeio de dez minutos de uma tartaruga-gigante mais de {n} vezes.",
+   "me": "Percorri o comprimento de um passeio de dez minutos de uma tartaruga-gigante mais de {n} vezes."
+  },
+  "detail": "Uma tartaruga-gigante das Galápagos passeia uns 50 m em dez minutos. Estás em ótima companhia."
+ }
+}

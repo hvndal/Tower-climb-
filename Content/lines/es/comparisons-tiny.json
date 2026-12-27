@@ -1,0 +1,245 @@
+{
+ "giraffe_neck_length": {
+  "exact": {
+   "you": "Has recorrido la longitud de un cuello de jirafa.",
+   "me": "He recorrido la longitud de un cuello de jirafa."
+  },
+  "almost": {
+   "you": "Casi has recorrido la longitud de un cuello de jirafa.",
+   "me": "Casi he recorrido la longitud de un cuello de jirafa."
+  },
+  "multiple": {
+   "you": "Has recorrido {n} veces la longitud de un cuello de jirafa.",
+   "me": "He recorrido {n} veces la longitud de un cuello de jirafa."
+  },
+  "almost_multiple": {
+   "you": "Casi has recorrido {n} veces la longitud de un cuello de jirafa.",
+   "me": "Casi he recorrido {n} veces la longitud de un cuello de jirafa."
+  },
+  "more": {
+   "you": "Has recorrido la longitud de un cuello de jirafa y algo más.",
+   "me": "He recorrido la longitud de un cuello de jirafa y algo más."
+  },
+  "more_multiple": {
+   "you": "Has recorrido más de {n} veces la longitud de un cuello de jirafa.",
+   "me": "He recorrido más de {n} veces la longitud de un cuello de jirafa."
+  },
+  "detail": "Hasta 2,4 m de cuello, y lo has pasado entero. Ovación en pie desde muy arriba."
+ },
+ "ostrich_stride": {
+  "exact": {
+   "you": "Has recorrido la longitud de una zancada de avestruz a la carrera.",
+   "me": "He recorrido la longitud de una zancada de avestruz a la carrera."
+  },
+  "almost": {
+   "you": "Casi has recorrido la longitud de una zancada de avestruz a la carrera.",
+   "me": "Casi he recorrido la longitud de una zancada de avestruz a la carrera."
+  },
+  "multiple": {
+   "you": "Has recorrido {n} veces la longitud de una zancada de avestruz a la carrera.",
+   "me": "He recorrido {n} veces la longitud de una zancada de avestruz a la carrera."
+  },
+  "almost_multiple": {
+   "you": "Casi has recorrido {n} veces la longitud de una zancada de avestruz a la carrera.",
+   "me": "Casi he recorrido {n} veces la longitud de una zancada de avestruz a la carrera."
+  },
+  "more": {
+   "you": "Has recorrido la longitud de una zancada de avestruz a la carrera y algo más.",
+   "me": "He recorrido la longitud de una zancada de avestruz a la carrera y algo más."
+  },
+  "more_multiple": {
+   "you": "Has recorrido más de {n} veces la longitud de una zancada de avestruz a la carrera.",
+   "me": "He recorrido más de {n} veces la longitud de una zancada de avestruz a la carrera."
+  },
+  "detail": "A toda velocidad, un avestruz cubre hasta 5 m por zancada. Tú has usado unas cuantas, y vale."
+ },
+ "baseball_bat_length": {
+  "exact": {
+   "you": "Has recorrido la longitud del bate de béisbol más largo permitido.",
+   "me": "He recorrido la longitud del bate de béisbol más largo permitido."
+  },
+  "almost": {
+   "you": "Casi has recorrido la longitud del bate de béisbol más largo permitido.",
+   "me": "Casi he recorrido la longitud del bate de béisbol más largo permitido."
+  },
+  "multiple": {
+   "you": "Has recorrido {n} veces la longitud del bate de béisbol más largo permitido.",
+   "me": "He recorrido {n} veces la longitud del bate de béisbol más largo permitido."
+  },
+  "almost_multiple": {
+   "you": "Casi has recorrido {n} veces la longitud del bate de béisbol más largo permitido.",
+   "me": "Casi he recorrido {n} veces la longitud del bate de béisbol más largo permitido."
+  },
+  "more": {
+   "you": "Has recorrido la longitud del bate de béisbol más largo permitido y algo más.",
+   "me": "He recorrido la longitud del bate de béisbol más largo permitido y algo más."
+  },
+  "more_multiple": {
+   "you": "Has recorrido más de {n} veces la longitud del bate de béisbol más largo permitido.",
+   "me": "He recorrido más de {n} veces la longitud del bate de béisbol más largo permitido."
+  },
+  "detail": "El reglamento para el bate en 1,07 m. A ti no te para nadie."
+ },
+ "bowling_lane_length": {
+  "exact": {
+   "you": "Has recorrido la longitud de una pista de bolos.",
+   "me": "He recorrido la longitud de una pista de bolos."
+  },
+  "almost": {
+   "you": "Casi has recorrido la longitud de una pista de bolos.",
+   "me": "Casi he recorrido la longitud de una pista de bolos."
+  },
+  "multiple": {
+   "you": "Has recorrido {n} veces la longitud de una pista de bolos.",
+   "me": "He recorrido {n} veces la longitud de una pista de bolos."
+  },
+  "almost_multiple": {
+   "you": "Casi has recorrido {n} veces la longitud de una pista de bolos.",
+   "me": "Casi he recorrido {n} veces la longitud de una pista de bolos."
+  },
+  "more": {
+   "you": "Has recorrido la longitud de una pista de bolos y algo más.",
+   "me": "He recorrido la longitud de una pista de bolos y algo más."
+  },
+  "more_multiple": {
+   "you": "Has recorrido más de {n} veces la longitud de una pista de bolos.",
+   "me": "He recorrido más de {n} veces la longitud de una pista de bolos."
+  },
+  "detail": "18,29 m desde la línea de falta hasta el primer bolo. Ni un canalón a la vista."
+ },
+ "nba_court_length": {
+  "exact": {
+   "you": "Has recorrido la longitud de una cancha de baloncesto de la NBA.",
+   "me": "He recorrido la longitud de una cancha de baloncesto de la NBA."
+  },
+  "almost": {
+   "you": "Casi has recorrido la longitud de una cancha de baloncesto de la NBA.",
+   "me": "Casi he recorrido la longitud de una cancha de baloncesto de la NBA."
+  },
+  "multiple": {
+   "you": "Has recorrido {n} veces la longitud de una cancha de baloncesto de la NBA.",
+   "me": "He recorrido {n} veces la longitud de una cancha de baloncesto de la NBA."
+  },
+  "almost_multiple": {
+   "you": "Casi has recorrido {n} veces la longitud de una cancha de baloncesto de la NBA.",
+   "me": "Casi he recorrido {n} veces la longitud de una cancha de baloncesto de la NBA."
+  },
+  "more": {
+   "you": "Has recorrido la longitud de una cancha de baloncesto de la NBA y algo más.",
+   "me": "He recorrido la longitud de una cancha de baloncesto de la NBA y algo más."
+  },
+  "more_multiple": {
+   "you": "Has recorrido más de {n} veces la longitud de una cancha de baloncesto de la NBA.",
+   "me": "He recorrido más de {n} veces la longitud de una cancha de baloncesto de la NBA."
+  },
+  "detail": "28,65 m de un extremo a otro. Sin necesidad de botar el balón."
+ },
+ "blue_whale_length": {
+  "exact": {
+   "you": "Has recorrido la longitud de la ballena azul más larga jamás medida.",
+   "me": "He recorrido la longitud de la ballena azul más larga jamás medida."
+  },
+  "almost": {
+   "you": "Casi has recorrido la longitud de la ballena azul más larga jamás medida.",
+   "me": "Casi he recorrido la longitud de la ballena azul más larga jamás medida."
+  },
+  "multiple": {
+   "you": "Has recorrido {n} veces la longitud de la ballena azul más larga jamás medida.",
+   "me": "He recorrido {n} veces la longitud de la ballena azul más larga jamás medida."
+  },
+  "almost_multiple": {
+   "you": "Casi has recorrido {n} veces la longitud de la ballena azul más larga jamás medida.",
+   "me": "Casi he recorrido {n} veces la longitud de la ballena azul más larga jamás medida."
+  },
+  "more": {
+   "you": "Has recorrido la longitud de la ballena azul más larga jamás medida y algo más.",
+   "me": "He recorrido la longitud de la ballena azul más larga jamás medida y algo más."
+  },
+  "more_multiple": {
+   "you": "Has recorrido más de {n} veces la longitud de la ballena azul más larga jamás medida.",
+   "me": "He recorrido más de {n} veces la longitud de la ballena azul más larga jamás medida."
+  },
+  "detail": "29,9 m del morro a la cola. Eso es mucha ballena."
+ },
+ "jumbo_jet_length": {
+  "exact": {
+   "you": "Has recorrido la longitud de un avión jumbo.",
+   "me": "He recorrido la longitud de un avión jumbo."
+  },
+  "almost": {
+   "you": "Casi has recorrido la longitud de un avión jumbo.",
+   "me": "Casi he recorrido la longitud de un avión jumbo."
+  },
+  "multiple": {
+   "you": "Has recorrido {n} veces la longitud de un avión jumbo.",
+   "me": "He recorrido {n} veces la longitud de un avión jumbo."
+  },
+  "almost_multiple": {
+   "you": "Casi has recorrido {n} veces la longitud de un avión jumbo.",
+   "me": "Casi he recorrido {n} veces la longitud de un avión jumbo."
+  },
+  "more": {
+   "you": "Has recorrido la longitud de un avión jumbo y algo más.",
+   "me": "He recorrido la longitud de un avión jumbo y algo más."
+  },
+  "more_multiple": {
+   "you": "Has recorrido más de {n} veces la longitud de un avión jumbo.",
+   "me": "He recorrido más de {n} veces la longitud de un avión jumbo."
+  },
+  "detail": "Un Boeing 747-8 mide 76,25 m. Sin tarjeta de embarque."
+ },
+ "racing_snail_hour": {
+  "exact": {
+   "you": "Has recorrido la longitud de una hora de rastro de un caracol de carreras.",
+   "me": "He recorrido la longitud de una hora de rastro de un caracol de carreras."
+  },
+  "almost": {
+   "you": "Casi has recorrido la longitud de una hora de rastro de un caracol de carreras.",
+   "me": "Casi he recorrido la longitud de una hora de rastro de un caracol de carreras."
+  },
+  "multiple": {
+   "you": "Has recorrido {n} veces la longitud de una hora de rastro de un caracol de carreras.",
+   "me": "He recorrido {n} veces la longitud de una hora de rastro de un caracol de carreras."
+  },
+  "almost_multiple": {
+   "you": "Casi has recorrido {n} veces la longitud de una hora de rastro de un caracol de carreras.",
+   "me": "Casi he recorrido {n} veces la longitud de una hora de rastro de un caracol de carreras."
+  },
+  "more": {
+   "you": "Has recorrido la longitud de una hora de rastro de un caracol de carreras y algo más.",
+   "me": "He recorrido la longitud de una hora de rastro de un caracol de carreras y algo más."
+  },
+  "more_multiple": {
+   "you": "Has recorrido más de {n} veces la longitud de una hora de rastro de un caracol de carreras.",
+   "me": "He recorrido más de {n} veces la longitud de una hora de rastro de un caracol de carreras."
+  },
+  "detail": "Los caracoles de carreras llegan a 2,4 mm por segundo. En una hora son 8,64 m. ¡Zas!"
+ },
+ "tortoise_ten_minutes": {
+  "exact": {
+   "you": "Has recorrido la longitud de un paseo de diez minutos de una tortuga gigante.",
+   "me": "He recorrido la longitud de un paseo de diez minutos de una tortuga gigante."
+  },
+  "almost": {
+   "you": "Casi has recorrido la longitud de un paseo de diez minutos de una tortuga gigante.",
+   "me": "Casi he recorrido la longitud de un paseo de diez minutos de una tortuga gigante."
+  },
+  "multiple": {
+   "you": "Has recorrido {n} veces la longitud de un paseo de diez minutos de una tortuga gigante.",
+   "me": "He recorrido {n} veces la longitud de un paseo de diez minutos de una tortuga gigante."
+  },
+  "almost_multiple": {
+   "you": "Casi has recorrido {n} veces la longitud de un paseo de diez minutos de una tortuga gigante.",
+   "me": "Casi he recorrido {n} veces la longitud de un paseo de diez minutos de una tortuga gigante."
+  },
+  "more": {
+   "you": "Has recorrido la longitud de un paseo de diez minutos de una tortuga gigante y algo más.",
+   "me": "He recorrido la longitud de un paseo de diez minutos de una tortuga gigante y algo más."
+  },
+  "more_multiple": {
+   "you": "Has recorrido más de {n} veces la longitud de un paseo de diez minutos de una tortuga gigante.",
+   "me": "He recorrido más de {n} veces la longitud de un paseo de diez minutos de una tortuga gigante."
+  },
+  "detail": "Una tortuga gigante de Galápagos pasea unos 50 m en diez minutos. Estás en excelente compañía."
+ }
+}

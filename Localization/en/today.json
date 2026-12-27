@@ -17,7 +17,7 @@
   },
   "today.toolittle": {
     "en": "Only a little movement was recorded on %@.",
-    "comment": "Calm message on the Today screen (large headline type) and in an alert, when under 100 metres was recorded today. %@ is the weekday name, such as 'Thursday'. Never reads as failure. Max about 60 characters."
+    "comment": "Calm message on the Today screen (large headline type) and in an alert, when under 1 metre was recorded today. %@ is the weekday name, such as 'Thursday'. Never reads as failure. Max about 60 characters."
   },
   "today.paused": {
     "en": "Recaps are paused. Turn them back on in Settings.",
@@ -65,7 +65,7 @@
   },
   "today.week.toolittle": {
     "en": "Only a little movement has been recorded this week.",
-    "comment": "Alert after tapping 'Your week' when under 100 metres was recorded this week. Never reads as failure. Max about 70 characters."
+    "comment": "Alert after tapping 'Your week' when under 1 metre was recorded this week. Never reads as failure. Max about 70 characters."
   },
   "today.week.notenough": {
     "en": "Your first week needs three days of movement. It will be ready soon.",
@@ -77,7 +77,7 @@
   },
   "today.month.toolittle": {
     "en": "Only a little movement has been recorded this month.",
-    "comment": "Alert after tapping 'Your month' when under 100 metres was recorded this month. Never reads as failure. Max about 70 characters."
+    "comment": "Alert after tapping 'Your month' when under 1 metre was recorded this month. Never reads as failure. Max about 70 characters."
   },
   "today.month.notenough": {
     "en": "Your month needs a few more days of movement. It will be ready soon.",
@@ -138,5 +138,6 @@
   "today.notifications.title": {
     "en": "Your day, in the evening",
     "comment": "Title of an alert shown on the Today screen after the person's first own reveal, if notifications were never asked about. The message under it explains the one daily notification, and its only button, 'Continue', brings up the system permission prompt. Max about 30 characters."
-  }
+  },
+  "celebrate.cheer": {"en": "Woo-hoo!", "comment": "A joyful shout on a lime badge with confetti, shown when a comparison lands or a feat is passed. Very short, max about 10 characters."}
 }

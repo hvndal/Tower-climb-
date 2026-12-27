@@ -1,0 +1,245 @@
+{
+ "giraffe_neck_length": {
+  "exact": {
+   "you": "Bạn đã đi hết chiều dài cổ hươu cao cổ.",
+   "me": "Mình đã đi hết chiều dài cổ hươu cao cổ."
+  },
+  "almost": {
+   "you": "Bạn gần như đã đi hết chiều dài cổ hươu cao cổ.",
+   "me": "Mình gần như đã đi hết chiều dài cổ hươu cao cổ."
+  },
+  "multiple": {
+   "you": "Bạn đã đi hết chiều dài cổ hươu cao cổ {n} lần.",
+   "me": "Mình đã đi hết chiều dài cổ hươu cao cổ {n} lần."
+  },
+  "almost_multiple": {
+   "you": "Bạn gần như đã đi hết chiều dài cổ hươu cao cổ {n} lần.",
+   "me": "Mình gần như đã đi hết chiều dài cổ hươu cao cổ {n} lần."
+  },
+  "more": {
+   "you": "Bạn đã đi hết chiều dài cổ hươu cao cổ, còn hơn thế.",
+   "me": "Mình đã đi hết chiều dài cổ hươu cao cổ, còn hơn thế."
+  },
+  "more_multiple": {
+   "you": "Bạn đã đi hết chiều dài cổ hươu cao cổ hơn {n} lần.",
+   "me": "Mình đã đi hết chiều dài cổ hươu cao cổ hơn {n} lần."
+  },
+  "detail": "Cổ dài tới 2,4 m, và bạn đã vượt qua hết. Một tràng pháo tay từ trên cao."
+ },
+ "ostrich_stride": {
+  "exact": {
+   "you": "Bạn đã đi hết chiều dài một sải chân đà điểu đang chạy.",
+   "me": "Mình đã đi hết chiều dài một sải chân đà điểu đang chạy."
+  },
+  "almost": {
+   "you": "Bạn gần như đã đi hết chiều dài một sải chân đà điểu đang chạy.",
+   "me": "Mình gần như đã đi hết chiều dài một sải chân đà điểu đang chạy."
+  },
+  "multiple": {
+   "you": "Bạn đã đi hết chiều dài một sải chân đà điểu đang chạy {n} lần.",
+   "me": "Mình đã đi hết chiều dài một sải chân đà điểu đang chạy {n} lần."
+  },
+  "almost_multiple": {
+   "you": "Bạn gần như đã đi hết chiều dài một sải chân đà điểu đang chạy {n} lần.",
+   "me": "Mình gần như đã đi hết chiều dài một sải chân đà điểu đang chạy {n} lần."
+  },
+  "more": {
+   "you": "Bạn đã đi hết chiều dài một sải chân đà điểu đang chạy, còn hơn thế.",
+   "me": "Mình đã đi hết chiều dài một sải chân đà điểu đang chạy, còn hơn thế."
+  },
+  "more_multiple": {
+   "you": "Bạn đã đi hết chiều dài một sải chân đà điểu đang chạy hơn {n} lần.",
+   "me": "Mình đã đi hết chiều dài một sải chân đà điểu đang chạy hơn {n} lần."
+  },
+  "detail": "Chạy hết tốc lực, đà điểu sải tới 5 m một bước. Bạn bước vài bước cũng được."
+ },
+ "baseball_bat_length": {
+  "exact": {
+   "you": "Bạn đã đi hết chiều dài cây gậy bóng chày dài nhất được phép.",
+   "me": "Mình đã đi hết chiều dài cây gậy bóng chày dài nhất được phép."
+  },
+  "almost": {
+   "you": "Bạn gần như đã đi hết chiều dài cây gậy bóng chày dài nhất được phép.",
+   "me": "Mình gần như đã đi hết chiều dài cây gậy bóng chày dài nhất được phép."
+  },
+  "multiple": {
+   "you": "Bạn đã đi hết chiều dài cây gậy bóng chày dài nhất được phép {n} lần.",
+   "me": "Mình đã đi hết chiều dài cây gậy bóng chày dài nhất được phép {n} lần."
+  },
+  "almost_multiple": {
+   "you": "Bạn gần như đã đi hết chiều dài cây gậy bóng chày dài nhất được phép {n} lần.",
+   "me": "Mình gần như đã đi hết chiều dài cây gậy bóng chày dài nhất được phép {n} lần."
+  },
+  "more": {
+   "you": "Bạn đã đi hết chiều dài cây gậy bóng chày dài nhất được phép, còn hơn thế.",
+   "me": "Mình đã đi hết chiều dài cây gậy bóng chày dài nhất được phép, còn hơn thế."
+  },
+  "more_multiple": {
+   "you": "Bạn đã đi hết chiều dài cây gậy bóng chày dài nhất được phép hơn {n} lần.",
+   "me": "Mình đã đi hết chiều dài cây gậy bóng chày dài nhất được phép hơn {n} lần."
+  },
+  "detail": "Luật giới hạn gậy ở 1,07 m. Còn bạn thì chẳng ai giới hạn."
+ },
+ "bowling_lane_length": {
+  "exact": {
+   "you": "Bạn đã đi hết chiều dài một đường ném bowling.",
+   "me": "Mình đã đi hết chiều dài một đường ném bowling."
+  },
+  "almost": {
+   "you": "Bạn gần như đã đi hết chiều dài một đường ném bowling.",
+   "me": "Mình gần như đã đi hết chiều dài một đường ném bowling."
+  },
+  "multiple": {
+   "you": "Bạn đã đi hết chiều dài một đường ném bowling {n} lần.",
+   "me": "Mình đã đi hết chiều dài một đường ném bowling {n} lần."
+  },
+  "almost_multiple": {
+   "you": "Bạn gần như đã đi hết chiều dài một đường ném bowling {n} lần.",
+   "me": "Mình gần như đã đi hết chiều dài một đường ném bowling {n} lần."
+  },
+  "more": {
+   "you": "Bạn đã đi hết chiều dài một đường ném bowling, còn hơn thế.",
+   "me": "Mình đã đi hết chiều dài một đường ném bowling, còn hơn thế."
+  },
+  "more_multiple": {
+   "you": "Bạn đã đi hết chiều dài một đường ném bowling hơn {n} lần.",
+   "me": "Mình đã đi hết chiều dài một đường ném bowling hơn {n} lần."
+  },
+  "detail": "18,29 m từ vạch phạm lỗi đến ky đầu tiên. Không lọt rãnh chút nào."
+ },
+ "nba_court_length": {
+  "exact": {
+   "you": "Bạn đã đi hết chiều dài một sân bóng rổ NBA.",
+   "me": "Mình đã đi hết chiều dài một sân bóng rổ NBA."
+  },
+  "almost": {
+   "you": "Bạn gần như đã đi hết chiều dài một sân bóng rổ NBA.",
+   "me": "Mình gần như đã đi hết chiều dài một sân bóng rổ NBA."
+  },
+  "multiple": {
+   "you": "Bạn đã đi hết chiều dài một sân bóng rổ NBA {n} lần.",
+   "me": "Mình đã đi hết chiều dài một sân bóng rổ NBA {n} lần."
+  },
+  "almost_multiple": {
+   "you": "Bạn gần như đã đi hết chiều dài một sân bóng rổ NBA {n} lần.",
+   "me": "Mình gần như đã đi hết chiều dài một sân bóng rổ NBA {n} lần."
+  },
+  "more": {
+   "you": "Bạn đã đi hết chiều dài một sân bóng rổ NBA, còn hơn thế.",
+   "me": "Mình đã đi hết chiều dài một sân bóng rổ NBA, còn hơn thế."
+  },
+  "more_multiple": {
+   "you": "Bạn đã đi hết chiều dài một sân bóng rổ NBA hơn {n} lần.",
+   "me": "Mình đã đi hết chiều dài một sân bóng rổ NBA hơn {n} lần."
+  },
+  "detail": "28,65 m từ đầu này đến đầu kia. Không cần dẫn bóng."
+ },
+ "blue_whale_length": {
+  "exact": {
+   "you": "Bạn đã đi hết chiều dài con cá voi xanh dài nhất từng được đo.",
+   "me": "Mình đã đi hết chiều dài con cá voi xanh dài nhất từng được đo."
+  },
+  "almost": {
+   "you": "Bạn gần như đã đi hết chiều dài con cá voi xanh dài nhất từng được đo.",
+   "me": "Mình gần như đã đi hết chiều dài con cá voi xanh dài nhất từng được đo."
+  },
+  "multiple": {
+   "you": "Bạn đã đi hết chiều dài con cá voi xanh dài nhất từng được đo {n} lần.",
+   "me": "Mình đã đi hết chiều dài con cá voi xanh dài nhất từng được đo {n} lần."
+  },
+  "almost_multiple": {
+   "you": "Bạn gần như đã đi hết chiều dài con cá voi xanh dài nhất từng được đo {n} lần.",
+   "me": "Mình gần như đã đi hết chiều dài con cá voi xanh dài nhất từng được đo {n} lần."
+  },
+  "more": {
+   "you": "Bạn đã đi hết chiều dài con cá voi xanh dài nhất từng được đo, còn hơn thế.",
+   "me": "Mình đã đi hết chiều dài con cá voi xanh dài nhất từng được đo, còn hơn thế."
+  },
+  "more_multiple": {
+   "you": "Bạn đã đi hết chiều dài con cá voi xanh dài nhất từng được đo hơn {n} lần.",
+   "me": "Mình đã đi hết chiều dài con cá voi xanh dài nhất từng được đo hơn {n} lần."
+  },
+  "detail": "29,9 m từ mõm đến đuôi. Quả là nhiều cá voi."
+ },
+ "jumbo_jet_length": {
+  "exact": {
+   "you": "Bạn đã đi hết chiều dài một chiếc máy bay phản lực khổng lồ.",
+   "me": "Mình đã đi hết chiều dài một chiếc máy bay phản lực khổng lồ."
+  },
+  "almost": {
+   "you": "Bạn gần như đã đi hết chiều dài một chiếc máy bay phản lực khổng lồ.",
+   "me": "Mình gần như đã đi hết chiều dài một chiếc máy bay phản lực khổng lồ."
+  },
+  "multiple": {
+   "you": "Bạn đã đi hết chiều dài một chiếc máy bay phản lực khổng lồ {n} lần.",
+   "me": "Mình đã đi hết chiều dài một chiếc máy bay phản lực khổng lồ {n} lần."
+  },
+  "almost_multiple": {
+   "you": "Bạn gần như đã đi hết chiều dài một chiếc máy bay phản lực khổng lồ {n} lần.",
+   "me": "Mình gần như đã đi hết chiều dài một chiếc máy bay phản lực khổng lồ {n} lần."
+  },
+  "more": {
+   "you": "Bạn đã đi hết chiều dài một chiếc máy bay phản lực khổng lồ, còn hơn thế.",
+   "me": "Mình đã đi hết chiều dài một chiếc máy bay phản lực khổng lồ, còn hơn thế."
+  },
+  "more_multiple": {
+   "you": "Bạn đã đi hết chiều dài một chiếc máy bay phản lực khổng lồ hơn {n} lần.",
+   "me": "Mình đã đi hết chiều dài một chiếc máy bay phản lực khổng lồ hơn {n} lần."
+  },
+  "detail": "Boeing 747-8 dài 76,25 m. Không cần thẻ lên máy bay."
+ },
+ "racing_snail_hour": {
+  "exact": {
+   "you": "Bạn đã đi hết chiều dài một giờ bò của ốc sên đua.",
+   "me": "Mình đã đi hết chiều dài một giờ bò của ốc sên đua."
+  },
+  "almost": {
+   "you": "Bạn gần như đã đi hết chiều dài một giờ bò của ốc sên đua.",
+   "me": "Mình gần như đã đi hết chiều dài một giờ bò của ốc sên đua."
+  },
+  "multiple": {
+   "you": "Bạn đã đi hết chiều dài một giờ bò của ốc sên đua {n} lần.",
+   "me": "Mình đã đi hết chiều dài một giờ bò của ốc sên đua {n} lần."
+  },
+  "almost_multiple": {
+   "you": "Bạn gần như đã đi hết chiều dài một giờ bò của ốc sên đua {n} lần.",
+   "me": "Mình gần như đã đi hết chiều dài một giờ bò của ốc sên đua {n} lần."
+  },
+  "more": {
+   "you": "Bạn đã đi hết chiều dài một giờ bò của ốc sên đua, còn hơn thế.",
+   "me": "Mình đã đi hết chiều dài một giờ bò của ốc sên đua, còn hơn thế."
+  },
+  "more_multiple": {
+   "you": "Bạn đã đi hết chiều dài một giờ bò của ốc sên đua hơn {n} lần.",
+   "me": "Mình đã đi hết chiều dài một giờ bò của ốc sên đua hơn {n} lần."
+  },
+  "detail": "Ốc sên đua đạt 2,4 mm mỗi giây. Một giờ là 8,64 m. Vèo."
+ },
+ "tortoise_ten_minutes": {
+  "exact": {
+   "you": "Bạn đã đi hết chiều dài mười phút dạo bộ của rùa khổng lồ.",
+   "me": "Mình đã đi hết chiều dài mười phút dạo bộ của rùa khổng lồ."
+  },
+  "almost": {
+   "you": "Bạn gần như đã đi hết chiều dài mười phút dạo bộ của rùa khổng lồ.",
+   "me": "Mình gần như đã đi hết chiều dài mười phút dạo bộ của rùa khổng lồ."
+  },
+  "multiple": {
+   "you": "Bạn đã đi hết chiều dài mười phút dạo bộ của rùa khổng lồ {n} lần.",
+   "me": "Mình đã đi hết chiều dài mười phút dạo bộ của rùa khổng lồ {n} lần."
+  },
+  "almost_multiple": {
+   "you": "Bạn gần như đã đi hết chiều dài mười phút dạo bộ của rùa khổng lồ {n} lần.",
+   "me": "Mình gần như đã đi hết chiều dài mười phút dạo bộ của rùa khổng lồ {n} lần."
+  },
+  "more": {
+   "you": "Bạn đã đi hết chiều dài mười phút dạo bộ của rùa khổng lồ, còn hơn thế.",
+   "me": "Mình đã đi hết chiều dài mười phút dạo bộ của rùa khổng lồ, còn hơn thế."
+  },
+  "more_multiple": {
+   "you": "Bạn đã đi hết chiều dài mười phút dạo bộ của rùa khổng lồ hơn {n} lần.",
+   "me": "Mình đã đi hết chiều dài mười phút dạo bộ của rùa khổng lồ hơn {n} lần."
+  },
+  "detail": "Rùa khổng lồ Galápagos thong thả khoảng 50 m trong mười phút. Bạn có bạn đồng hành tuyệt vời."
+ }
+}

@@ -19142,5 +19142,797 @@
  "cmp.space_half.detail": {
   "en": "Space starts about 62 miles up. You have left the weather and the birds behind.",
   "comment": "Small detail line under the comparison: space_half, halfway to space. Recorded fact. Keep it under 130 characters."
+ },
+ "cmp.giraffe_neck_length.exact.you": {
+  "comment": "Comparison sentence: giraffe_neck_length, a giraffe's neck; reached once. Said to the person ('You'). One whole sentence.",
+  "en": "You went the length of a giraffe's neck."
+ },
+ "cmp.giraffe_neck_length.exact.me": {
+  "comment": "Comparison sentence: giraffe_neck_length, a giraffe's neck; reached once. Share card, first person ('I'). One whole sentence.",
+  "en": "I went the length of a giraffe's neck."
+ },
+ "cmp.giraffe_neck_length.almost.you": {
+  "comment": "Comparison sentence: giraffe_neck_length, a giraffe's neck; almost reached once (90 percent or more). Said to the person ('You'). One whole sentence.",
+  "en": "You almost went the length of a giraffe's neck."
+ },
+ "cmp.giraffe_neck_length.almost.me": {
+  "comment": "Comparison sentence: giraffe_neck_length, a giraffe's neck; almost reached once (90 percent or more). Share card, first person ('I'). One whole sentence.",
+  "en": "I almost went the length of a giraffe's neck."
+ },
+ "cmp.giraffe_neck_length.multiple.you": {
+  "comment": "Comparison sentence: giraffe_neck_length, a giraffe's neck; reached several times. Said to the person ('You'). One whole sentence. %2$@ is the count in words or digits; keep it under 100 characters.",
+  "plural": {
+   "arg": 1,
+   "selectorOnly": true,
+   "one": "You went the length of a giraffe's neck %2$@.",
+   "other": "You went the length of a giraffe's neck %2$@."
+  },
+  "en": "You went the length of a giraffe's neck %2$@."
+ },
+ "cmp.giraffe_neck_length.multiple.me": {
+  "comment": "Comparison sentence: giraffe_neck_length, a giraffe's neck; reached several times. Share card, first person ('I'). One whole sentence. %2$@ is the count in words or digits; keep it under 100 characters.",
+  "plural": {
+   "arg": 1,
+   "selectorOnly": true,
+   "one": "I went the length of a giraffe's neck %2$@.",
+   "other": "I went the length of a giraffe's neck %2$@."
+  },
+  "en": "I went the length of a giraffe's neck %2$@."
+ },
+ "cmp.giraffe_neck_length.almost_multiple.you": {
+  "comment": "Comparison sentence: giraffe_neck_length, a giraffe's neck; almost several times. Said to the person ('You'). One whole sentence. %2$@ is the count in words or digits; keep it under 100 characters.",
+  "plural": {
+   "arg": 1,
+   "selectorOnly": true,
+   "one": "You almost went the length of a giraffe's neck %2$@.",
+   "other": "You almost went the length of a giraffe's neck %2$@."
+  },
+  "en": "You almost went the length of a giraffe's neck %2$@."
+ },
+ "cmp.giraffe_neck_length.almost_multiple.me": {
+  "comment": "Comparison sentence: giraffe_neck_length, a giraffe's neck; almost several times. Share card, first person ('I'). One whole sentence. %2$@ is the count in words or digits; keep it under 100 characters.",
+  "plural": {
+   "arg": 1,
+   "selectorOnly": true,
+   "one": "I almost went the length of a giraffe's neck %2$@.",
+   "other": "I almost went the length of a giraffe's neck %2$@."
+  },
+  "en": "I almost went the length of a giraffe's neck %2$@."
+ },
+ "cmp.giraffe_neck_length.more.you": {
+  "comment": "Comparison sentence: giraffe_neck_length, a giraffe's neck; clearly more than once. Said to the person ('You'). One whole sentence.",
+  "en": "You went the length of a giraffe's neck, and then some."
+ },
+ "cmp.giraffe_neck_length.more.me": {
+  "comment": "Comparison sentence: giraffe_neck_length, a giraffe's neck; clearly more than once. Share card, first person ('I'). One whole sentence.",
+  "en": "I went the length of a giraffe's neck, and then some."
+ },
+ "cmp.giraffe_neck_length.more_multiple.you": {
+  "comment": "Comparison sentence: giraffe_neck_length, a giraffe's neck; more than several times. Said to the person ('You'). One whole sentence. %2$@ is the count in words or digits; keep it under 100 characters.",
+  "plural": {
+   "arg": 1,
+   "selectorOnly": true,
+   "one": "You went the length of a giraffe's neck more than %2$@.",
+   "other": "You went the length of a giraffe's neck more than %2$@."
+  },
+  "en": "You went the length of a giraffe's neck more than %2$@."
+ },
+ "cmp.giraffe_neck_length.more_multiple.me": {
+  "comment": "Comparison sentence: giraffe_neck_length, a giraffe's neck; more than several times. Share card, first person ('I'). One whole sentence. %2$@ is the count in words or digits; keep it under 100 characters.",
+  "plural": {
+   "arg": 1,
+   "selectorOnly": true,
+   "one": "I went the length of a giraffe's neck more than %2$@.",
+   "other": "I went the length of a giraffe's neck more than %2$@."
+  },
+  "en": "I went the length of a giraffe's neck more than %2$@."
+ },
+ "cmp.giraffe_neck_length.detail": {
+  "en": "Up to 8 feet of neck, and you got past all of it. A standing ovation from very high up.",
+  "comment": "Small detail line under the comparison: giraffe_neck_length, a giraffe's neck. Recorded fact. Keep it under 130 characters."
+ },
+ "cmp.ostrich_stride.exact.you": {
+  "comment": "Comparison sentence: ostrich_stride, an ostrich's running stride; reached once. Said to the person ('You'). One whole sentence.",
+  "en": "You went the length of an ostrich's running stride."
+ },
+ "cmp.ostrich_stride.exact.me": {
+  "comment": "Comparison sentence: ostrich_stride, an ostrich's running stride; reached once. Share card, first person ('I'). One whole sentence.",
+  "en": "I went the length of an ostrich's running stride."
+ },
+ "cmp.ostrich_stride.almost.you": {
+  "comment": "Comparison sentence: ostrich_stride, an ostrich's running stride; almost reached once (90 percent or more). Said to the person ('You'). One whole sentence.",
+  "en": "You almost went the length of an ostrich's running stride."
+ },
+ "cmp.ostrich_stride.almost.me": {
+  "comment": "Comparison sentence: ostrich_stride, an ostrich's running stride; almost reached once (90 percent or more). Share card, first person ('I'). One whole sentence.",
+  "en": "I almost went the length of an ostrich's running stride."
+ },
+ "cmp.ostrich_stride.multiple.you": {
+  "comment": "Comparison sentence: ostrich_stride, an ostrich's running stride; reached several times. Said to the person ('You'). One whole sentence. %2$@ is the count in words or digits; keep it under 100 characters.",
+  "plural": {
+   "arg": 1,
+   "selectorOnly": true,
+   "one": "You went the length of an ostrich's running stride %2$@.",
+   "other": "You went the length of an ostrich's running stride %2$@."
+  },
+  "en": "You went the length of an ostrich's running stride %2$@."
+ },
+ "cmp.ostrich_stride.multiple.me": {
+  "comment": "Comparison sentence: ostrich_stride, an ostrich's running stride; reached several times. Share card, first person ('I'). One whole sentence. %2$@ is the count in words or digits; keep it under 100 characters.",
+  "plural": {
+   "arg": 1,
+   "selectorOnly": true,
+   "one": "I went the length of an ostrich's running stride %2$@.",
+   "other": "I went the length of an ostrich's running stride %2$@."
+  },
+  "en": "I went the length of an ostrich's running stride %2$@."
+ },
+ "cmp.ostrich_stride.almost_multiple.you": {
+  "comment": "Comparison sentence: ostrich_stride, an ostrich's running stride; almost several times. Said to the person ('You'). One whole sentence. %2$@ is the count in words or digits; keep it under 100 characters.",
+  "plural": {
+   "arg": 1,
+   "selectorOnly": true,
+   "one": "You almost went the length of an ostrich's running stride %2$@.",
+   "other": "You almost went the length of an ostrich's running stride %2$@."
+  },
+  "en": "You almost went the length of an ostrich's running stride %2$@."
+ },
+ "cmp.ostrich_stride.almost_multiple.me": {
+  "comment": "Comparison sentence: ostrich_stride, an ostrich's running stride; almost several times. Share card, first person ('I'). One whole sentence. %2$@ is the count in words or digits; keep it under 100 characters.",
+  "plural": {
+   "arg": 1,
+   "selectorOnly": true,
+   "one": "I almost went the length of an ostrich's running stride %2$@.",
+   "other": "I almost went the length of an ostrich's running stride %2$@."
+  },
+  "en": "I almost went the length of an ostrich's running stride %2$@."
+ },
+ "cmp.ostrich_stride.more.you": {
+  "comment": "Comparison sentence: ostrich_stride, an ostrich's running stride; clearly more than once. Said to the person ('You'). One whole sentence.",
+  "en": "You went the length of an ostrich's running stride, and then some."
+ },
+ "cmp.ostrich_stride.more.me": {
+  "comment": "Comparison sentence: ostrich_stride, an ostrich's running stride; clearly more than once. Share card, first person ('I'). One whole sentence.",
+  "en": "I went the length of an ostrich's running stride, and then some."
+ },
+ "cmp.ostrich_stride.more_multiple.you": {
+  "comment": "Comparison sentence: ostrich_stride, an ostrich's running stride; more than several times. Said to the person ('You'). One whole sentence. %2$@ is the count in words or digits; keep it under 100 characters.",
+  "plural": {
+   "arg": 1,
+   "selectorOnly": true,
+   "one": "You went the length of an ostrich's running stride more than %2$@.",
+   "other": "You went the length of an ostrich's running stride more than %2$@."
+  },
+  "en": "You went the length of an ostrich's running stride more than %2$@."
+ },
+ "cmp.ostrich_stride.more_multiple.me": {
+  "comment": "Comparison sentence: ostrich_stride, an ostrich's running stride; more than several times. Share card, first person ('I'). One whole sentence. %2$@ is the count in words or digits; keep it under 100 characters.",
+  "plural": {
+   "arg": 1,
+   "selectorOnly": true,
+   "one": "I went the length of an ostrich's running stride more than %2$@.",
+   "other": "I went the length of an ostrich's running stride more than %2$@."
+  },
+  "en": "I went the length of an ostrich's running stride more than %2$@."
+ },
+ "cmp.ostrich_stride.detail": {
+  "en": "At full speed an ostrich covers up to 16 feet in one stride. Yours took a few, which is allowed.",
+  "comment": "Small detail line under the comparison: ostrich_stride, an ostrich's running stride. Recorded fact. Keep it under 130 characters."
+ },
+ "cmp.baseball_bat_length.exact.you": {
+  "comment": "Comparison sentence: baseball_bat_length, the longest baseball bat allowed; reached once. Said to the person ('You'). One whole sentence.",
+  "en": "You went the length of the longest baseball bat allowed."
+ },
+ "cmp.baseball_bat_length.exact.me": {
+  "comment": "Comparison sentence: baseball_bat_length, the longest baseball bat allowed; reached once. Share card, first person ('I'). One whole sentence.",
+  "en": "I went the length of the longest baseball bat allowed."
+ },
+ "cmp.baseball_bat_length.almost.you": {
+  "comment": "Comparison sentence: baseball_bat_length, the longest baseball bat allowed; almost reached once (90 percent or more). Said to the person ('You'). One whole sentence.",
+  "en": "You almost went the length of the longest baseball bat allowed."
+ },
+ "cmp.baseball_bat_length.almost.me": {
+  "comment": "Comparison sentence: baseball_bat_length, the longest baseball bat allowed; almost reached once (90 percent or more). Share card, first person ('I'). One whole sentence.",
+  "en": "I almost went the length of the longest baseball bat allowed."
+ },
+ "cmp.baseball_bat_length.multiple.you": {
+  "comment": "Comparison sentence: baseball_bat_length, the longest baseball bat allowed; reached several times. Said to the person ('You'). One whole sentence. %2$@ is the count in words or digits; keep it under 100 characters.",
+  "plural": {
+   "arg": 1,
+   "selectorOnly": true,
+   "one": "You went the length of the longest baseball bat allowed %2$@.",
+   "other": "You went the length of the longest baseball bat allowed %2$@."
+  },
+  "en": "You went the length of the longest baseball bat allowed %2$@."
+ },
+ "cmp.baseball_bat_length.multiple.me": {
+  "comment": "Comparison sentence: baseball_bat_length, the longest baseball bat allowed; reached several times. Share card, first person ('I'). One whole sentence. %2$@ is the count in words or digits; keep it under 100 characters.",
+  "plural": {
+   "arg": 1,
+   "selectorOnly": true,
+   "one": "I went the length of the longest baseball bat allowed %2$@.",
+   "other": "I went the length of the longest baseball bat allowed %2$@."
+  },
+  "en": "I went the length of the longest baseball bat allowed %2$@."
+ },
+ "cmp.baseball_bat_length.almost_multiple.you": {
+  "comment": "Comparison sentence: baseball_bat_length, the longest baseball bat allowed; almost several times. Said to the person ('You'). One whole sentence. %2$@ is the count in words or digits; keep it under 100 characters.",
+  "plural": {
+   "arg": 1,
+   "selectorOnly": true,
+   "one": "You almost went the length of the longest baseball bat allowed %2$@.",
+   "other": "You almost went the length of the longest baseball bat allowed %2$@."
+  },
+  "en": "You almost went the length of the longest baseball bat allowed %2$@."
+ },
+ "cmp.baseball_bat_length.almost_multiple.me": {
+  "comment": "Comparison sentence: baseball_bat_length, the longest baseball bat allowed; almost several times. Share card, first person ('I'). One whole sentence. %2$@ is the count in words or digits; keep it under 100 characters.",
+  "plural": {
+   "arg": 1,
+   "selectorOnly": true,
+   "one": "I almost went the length of the longest baseball bat allowed %2$@.",
+   "other": "I almost went the length of the longest baseball bat allowed %2$@."
+  },
+  "en": "I almost went the length of the longest baseball bat allowed %2$@."
+ },
+ "cmp.baseball_bat_length.more.you": {
+  "comment": "Comparison sentence: baseball_bat_length, the longest baseball bat allowed; clearly more than once. Said to the person ('You'). One whole sentence.",
+  "en": "You went the length of the longest baseball bat allowed, and then some."
+ },
+ "cmp.baseball_bat_length.more.me": {
+  "comment": "Comparison sentence: baseball_bat_length, the longest baseball bat allowed; clearly more than once. Share card, first person ('I'). One whole sentence.",
+  "en": "I went the length of the longest baseball bat allowed, and then some."
+ },
+ "cmp.baseball_bat_length.more_multiple.you": {
+  "comment": "Comparison sentence: baseball_bat_length, the longest baseball bat allowed; more than several times. Said to the person ('You'). One whole sentence. %2$@ is the count in words or digits; keep it under 100 characters.",
+  "plural": {
+   "arg": 1,
+   "selectorOnly": true,
+   "one": "You went the length of the longest baseball bat allowed more than %2$@.",
+   "other": "You went the length of the longest baseball bat allowed more than %2$@."
+  },
+  "en": "You went the length of the longest baseball bat allowed more than %2$@."
+ },
+ "cmp.baseball_bat_length.more_multiple.me": {
+  "comment": "Comparison sentence: baseball_bat_length, the longest baseball bat allowed; more than several times. Share card, first person ('I'). One whole sentence. %2$@ is the count in words or digits; keep it under 100 characters.",
+  "plural": {
+   "arg": 1,
+   "selectorOnly": true,
+   "one": "I went the length of the longest baseball bat allowed more than %2$@.",
+   "other": "I went the length of the longest baseball bat allowed more than %2$@."
+  },
+  "en": "I went the length of the longest baseball bat allowed more than %2$@."
+ },
+ "cmp.baseball_bat_length.detail": {
+  "en": "The rulebook stops a bat at 42 inches. Nobody gets to stop you.",
+  "comment": "Small detail line under the comparison: baseball_bat_length, the longest baseball bat allowed. Recorded fact. Keep it under 130 characters."
+ },
+ "cmp.bowling_lane_length.exact.you": {
+  "comment": "Comparison sentence: bowling_lane_length, a bowling lane; reached once. Said to the person ('You'). One whole sentence.",
+  "en": "You went the length of a bowling lane."
+ },
+ "cmp.bowling_lane_length.exact.me": {
+  "comment": "Comparison sentence: bowling_lane_length, a bowling lane; reached once. Share card, first person ('I'). One whole sentence.",
+  "en": "I went the length of a bowling lane."
+ },
+ "cmp.bowling_lane_length.almost.you": {
+  "comment": "Comparison sentence: bowling_lane_length, a bowling lane; almost reached once (90 percent or more). Said to the person ('You'). One whole sentence.",
+  "en": "You almost went the length of a bowling lane."
+ },
+ "cmp.bowling_lane_length.almost.me": {
+  "comment": "Comparison sentence: bowling_lane_length, a bowling lane; almost reached once (90 percent or more). Share card, first person ('I'). One whole sentence.",
+  "en": "I almost went the length of a bowling lane."
+ },
+ "cmp.bowling_lane_length.multiple.you": {
+  "comment": "Comparison sentence: bowling_lane_length, a bowling lane; reached several times. Said to the person ('You'). One whole sentence. %2$@ is the count in words or digits; keep it under 100 characters.",
+  "plural": {
+   "arg": 1,
+   "selectorOnly": true,
+   "one": "You went the length of a bowling lane %2$@.",
+   "other": "You went the length of a bowling lane %2$@."
+  },
+  "en": "You went the length of a bowling lane %2$@."
+ },
+ "cmp.bowling_lane_length.multiple.me": {
+  "comment": "Comparison sentence: bowling_lane_length, a bowling lane; reached several times. Share card, first person ('I'). One whole sentence. %2$@ is the count in words or digits; keep it under 100 characters.",
+  "plural": {
+   "arg": 1,
+   "selectorOnly": true,
+   "one": "I went the length of a bowling lane %2$@.",
+   "other": "I went the length of a bowling lane %2$@."
+  },
+  "en": "I went the length of a bowling lane %2$@."
+ },
+ "cmp.bowling_lane_length.almost_multiple.you": {
+  "comment": "Comparison sentence: bowling_lane_length, a bowling lane; almost several times. Said to the person ('You'). One whole sentence. %2$@ is the count in words or digits; keep it under 100 characters.",
+  "plural": {
+   "arg": 1,
+   "selectorOnly": true,
+   "one": "You almost went the length of a bowling lane %2$@.",
+   "other": "You almost went the length of a bowling lane %2$@."
+  },
+  "en": "You almost went the length of a bowling lane %2$@."
+ },
+ "cmp.bowling_lane_length.almost_multiple.me": {
+  "comment": "Comparison sentence: bowling_lane_length, a bowling lane; almost several times. Share card, first person ('I'). One whole sentence. %2$@ is the count in words or digits; keep it under 100 characters.",
+  "plural": {
+   "arg": 1,
+   "selectorOnly": true,
+   "one": "I almost went the length of a bowling lane %2$@.",
+   "other": "I almost went the length of a bowling lane %2$@."
+  },
+  "en": "I almost went the length of a bowling lane %2$@."
+ },
+ "cmp.bowling_lane_length.more.you": {
+  "comment": "Comparison sentence: bowling_lane_length, a bowling lane; clearly more than once. Said to the person ('You'). One whole sentence.",
+  "en": "You went the length of a bowling lane, and then some."
+ },
+ "cmp.bowling_lane_length.more.me": {
+  "comment": "Comparison sentence: bowling_lane_length, a bowling lane; clearly more than once. Share card, first person ('I'). One whole sentence.",
+  "en": "I went the length of a bowling lane, and then some."
+ },
+ "cmp.bowling_lane_length.more_multiple.you": {
+  "comment": "Comparison sentence: bowling_lane_length, a bowling lane; more than several times. Said to the person ('You'). One whole sentence. %2$@ is the count in words or digits; keep it under 100 characters.",
+  "plural": {
+   "arg": 1,
+   "selectorOnly": true,
+   "one": "You went the length of a bowling lane more than %2$@.",
+   "other": "You went the length of a bowling lane more than %2$@."
+  },
+  "en": "You went the length of a bowling lane more than %2$@."
+ },
+ "cmp.bowling_lane_length.more_multiple.me": {
+  "comment": "Comparison sentence: bowling_lane_length, a bowling lane; more than several times. Share card, first person ('I'). One whole sentence. %2$@ is the count in words or digits; keep it under 100 characters.",
+  "plural": {
+   "arg": 1,
+   "selectorOnly": true,
+   "one": "I went the length of a bowling lane more than %2$@.",
+   "other": "I went the length of a bowling lane more than %2$@."
+  },
+  "en": "I went the length of a bowling lane more than %2$@."
+ },
+ "cmp.bowling_lane_length.detail": {
+  "en": "60 feet from the foul line to the front pin. No gutter balls in sight.",
+  "comment": "Small detail line under the comparison: bowling_lane_length, a bowling lane. Recorded fact. Keep it under 130 characters."
+ },
+ "cmp.nba_court_length.exact.you": {
+  "comment": "Comparison sentence: nba_court_length, an nba basketball court; reached once. Said to the person ('You'). One whole sentence.",
+  "en": "You went the length of an NBA basketball court."
+ },
+ "cmp.nba_court_length.exact.me": {
+  "comment": "Comparison sentence: nba_court_length, an nba basketball court; reached once. Share card, first person ('I'). One whole sentence.",
+  "en": "I went the length of an NBA basketball court."
+ },
+ "cmp.nba_court_length.almost.you": {
+  "comment": "Comparison sentence: nba_court_length, an nba basketball court; almost reached once (90 percent or more). Said to the person ('You'). One whole sentence.",
+  "en": "You almost went the length of an NBA basketball court."
+ },
+ "cmp.nba_court_length.almost.me": {
+  "comment": "Comparison sentence: nba_court_length, an nba basketball court; almost reached once (90 percent or more). Share card, first person ('I'). One whole sentence.",
+  "en": "I almost went the length of an NBA basketball court."
+ },
+ "cmp.nba_court_length.multiple.you": {
+  "comment": "Comparison sentence: nba_court_length, an nba basketball court; reached several times. Said to the person ('You'). One whole sentence. %2$@ is the count in words or digits; keep it under 100 characters.",
+  "plural": {
+   "arg": 1,
+   "selectorOnly": true,
+   "one": "You went the length of an NBA basketball court %2$@.",
+   "other": "You went the length of an NBA basketball court %2$@."
+  },
+  "en": "You went the length of an NBA basketball court %2$@."
+ },
+ "cmp.nba_court_length.multiple.me": {
+  "comment": "Comparison sentence: nba_court_length, an nba basketball court; reached several times. Share card, first person ('I'). One whole sentence. %2$@ is the count in words or digits; keep it under 100 characters.",
+  "plural": {
+   "arg": 1,
+   "selectorOnly": true,
+   "one": "I went the length of an NBA basketball court %2$@.",
+   "other": "I went the length of an NBA basketball court %2$@."
+  },
+  "en": "I went the length of an NBA basketball court %2$@."
+ },
+ "cmp.nba_court_length.almost_multiple.you": {
+  "comment": "Comparison sentence: nba_court_length, an nba basketball court; almost several times. Said to the person ('You'). One whole sentence. %2$@ is the count in words or digits; keep it under 100 characters.",
+  "plural": {
+   "arg": 1,
+   "selectorOnly": true,
+   "one": "You almost went the length of an NBA basketball court %2$@.",
+   "other": "You almost went the length of an NBA basketball court %2$@."
+  },
+  "en": "You almost went the length of an NBA basketball court %2$@."
+ },
+ "cmp.nba_court_length.almost_multiple.me": {
+  "comment": "Comparison sentence: nba_court_length, an nba basketball court; almost several times. Share card, first person ('I'). One whole sentence. %2$@ is the count in words or digits; keep it under 100 characters.",
+  "plural": {
+   "arg": 1,
+   "selectorOnly": true,
+   "one": "I almost went the length of an NBA basketball court %2$@.",
+   "other": "I almost went the length of an NBA basketball court %2$@."
+  },
+  "en": "I almost went the length of an NBA basketball court %2$@."
+ },
+ "cmp.nba_court_length.more.you": {
+  "comment": "Comparison sentence: nba_court_length, an nba basketball court; clearly more than once. Said to the person ('You'). One whole sentence.",
+  "en": "You went the length of an NBA basketball court, and then some."
+ },
+ "cmp.nba_court_length.more.me": {
+  "comment": "Comparison sentence: nba_court_length, an nba basketball court; clearly more than once. Share card, first person ('I'). One whole sentence.",
+  "en": "I went the length of an NBA basketball court, and then some."
+ },
+ "cmp.nba_court_length.more_multiple.you": {
+  "comment": "Comparison sentence: nba_court_length, an nba basketball court; more than several times. Said to the person ('You'). One whole sentence. %2$@ is the count in words or digits; keep it under 100 characters.",
+  "plural": {
+   "arg": 1,
+   "selectorOnly": true,
+   "one": "You went the length of an NBA basketball court more than %2$@.",
+   "other": "You went the length of an NBA basketball court more than %2$@."
+  },
+  "en": "You went the length of an NBA basketball court more than %2$@."
+ },
+ "cmp.nba_court_length.more_multiple.me": {
+  "comment": "Comparison sentence: nba_court_length, an nba basketball court; more than several times. Share card, first person ('I'). One whole sentence. %2$@ is the count in words or digits; keep it under 100 characters.",
+  "plural": {
+   "arg": 1,
+   "selectorOnly": true,
+   "one": "I went the length of an NBA basketball court more than %2$@.",
+   "other": "I went the length of an NBA basketball court more than %2$@."
+  },
+  "en": "I went the length of an NBA basketball court more than %2$@."
+ },
+ "cmp.nba_court_length.detail": {
+  "en": "94 feet from end to end. No dribbling required.",
+  "comment": "Small detail line under the comparison: nba_court_length, an nba basketball court. Recorded fact. Keep it under 130 characters."
+ },
+ "cmp.blue_whale_length.exact.you": {
+  "comment": "Comparison sentence: blue_whale_length, the longest blue whale ever measured; reached once. Said to the person ('You'). One whole sentence.",
+  "en": "You went the length of the longest blue whale ever measured."
+ },
+ "cmp.blue_whale_length.exact.me": {
+  "comment": "Comparison sentence: blue_whale_length, the longest blue whale ever measured; reached once. Share card, first person ('I'). One whole sentence.",
+  "en": "I went the length of the longest blue whale ever measured."
+ },
+ "cmp.blue_whale_length.almost.you": {
+  "comment": "Comparison sentence: blue_whale_length, the longest blue whale ever measured; almost reached once (90 percent or more). Said to the person ('You'). One whole sentence.",
+  "en": "You almost went the length of the longest blue whale ever measured."
+ },
+ "cmp.blue_whale_length.almost.me": {
+  "comment": "Comparison sentence: blue_whale_length, the longest blue whale ever measured; almost reached once (90 percent or more). Share card, first person ('I'). One whole sentence.",
+  "en": "I almost went the length of the longest blue whale ever measured."
+ },
+ "cmp.blue_whale_length.multiple.you": {
+  "comment": "Comparison sentence: blue_whale_length, the longest blue whale ever measured; reached several times. Said to the person ('You'). One whole sentence. %2$@ is the count in words or digits; keep it under 100 characters.",
+  "plural": {
+   "arg": 1,
+   "selectorOnly": true,
+   "one": "You went the length of the longest blue whale ever measured %2$@.",
+   "other": "You went the length of the longest blue whale ever measured %2$@."
+  },
+  "en": "You went the length of the longest blue whale ever measured %2$@."
+ },
+ "cmp.blue_whale_length.multiple.me": {
+  "comment": "Comparison sentence: blue_whale_length, the longest blue whale ever measured; reached several times. Share card, first person ('I'). One whole sentence. %2$@ is the count in words or digits; keep it under 100 characters.",
+  "plural": {
+   "arg": 1,
+   "selectorOnly": true,
+   "one": "I went the length of the longest blue whale ever measured %2$@.",
+   "other": "I went the length of the longest blue whale ever measured %2$@."
+  },
+  "en": "I went the length of the longest blue whale ever measured %2$@."
+ },
+ "cmp.blue_whale_length.almost_multiple.you": {
+  "comment": "Comparison sentence: blue_whale_length, the longest blue whale ever measured; almost several times. Said to the person ('You'). One whole sentence. %2$@ is the count in words or digits; keep it under 100 characters.",
+  "plural": {
+   "arg": 1,
+   "selectorOnly": true,
+   "one": "You almost went the length of the longest blue whale ever measured %2$@.",
+   "other": "You almost went the length of the longest blue whale ever measured %2$@."
+  },
+  "en": "You almost went the length of the longest blue whale ever measured %2$@."
+ },
+ "cmp.blue_whale_length.almost_multiple.me": {
+  "comment": "Comparison sentence: blue_whale_length, the longest blue whale ever measured; almost several times. Share card, first person ('I'). One whole sentence. %2$@ is the count in words or digits; keep it under 100 characters.",
+  "plural": {
+   "arg": 1,
+   "selectorOnly": true,
+   "one": "I almost went the length of the longest blue whale ever measured %2$@.",
+   "other": "I almost went the length of the longest blue whale ever measured %2$@."
+  },
+  "en": "I almost went the length of the longest blue whale ever measured %2$@."
+ },
+ "cmp.blue_whale_length.more.you": {
+  "comment": "Comparison sentence: blue_whale_length, the longest blue whale ever measured; clearly more than once. Said to the person ('You'). One whole sentence.",
+  "en": "You went the length of the longest blue whale ever measured, and then some."
+ },
+ "cmp.blue_whale_length.more.me": {
+  "comment": "Comparison sentence: blue_whale_length, the longest blue whale ever measured; clearly more than once. Share card, first person ('I'). One whole sentence.",
+  "en": "I went the length of the longest blue whale ever measured, and then some."
+ },
+ "cmp.blue_whale_length.more_multiple.you": {
+  "comment": "Comparison sentence: blue_whale_length, the longest blue whale ever measured; more than several times. Said to the person ('You'). One whole sentence. %2$@ is the count in words or digits; keep it under 100 characters.",
+  "plural": {
+   "arg": 1,
+   "selectorOnly": true,
+   "one": "You went the length of the longest blue whale ever measured more than %2$@.",
+   "other": "You went the length of the longest blue whale ever measured more than %2$@."
+  },
+  "en": "You went the length of the longest blue whale ever measured more than %2$@."
+ },
+ "cmp.blue_whale_length.more_multiple.me": {
+  "comment": "Comparison sentence: blue_whale_length, the longest blue whale ever measured; more than several times. Share card, first person ('I'). One whole sentence. %2$@ is the count in words or digits; keep it under 100 characters.",
+  "plural": {
+   "arg": 1,
+   "selectorOnly": true,
+   "one": "I went the length of the longest blue whale ever measured more than %2$@.",
+   "other": "I went the length of the longest blue whale ever measured more than %2$@."
+  },
+  "en": "I went the length of the longest blue whale ever measured more than %2$@."
+ },
+ "cmp.blue_whale_length.detail": {
+  "en": "98 feet from nose to tail. That is a lot of whale.",
+  "comment": "Small detail line under the comparison: blue_whale_length, the longest blue whale ever measured. Recorded fact. Keep it under 130 characters."
+ },
+ "cmp.jumbo_jet_length.exact.you": {
+  "comment": "Comparison sentence: jumbo_jet_length, a jumbo jet; reached once. Said to the person ('You'). One whole sentence.",
+  "en": "You went the length of a jumbo jet."
+ },
+ "cmp.jumbo_jet_length.exact.me": {
+  "comment": "Comparison sentence: jumbo_jet_length, a jumbo jet; reached once. Share card, first person ('I'). One whole sentence.",
+  "en": "I went the length of a jumbo jet."
+ },
+ "cmp.jumbo_jet_length.almost.you": {
+  "comment": "Comparison sentence: jumbo_jet_length, a jumbo jet; almost reached once (90 percent or more). Said to the person ('You'). One whole sentence.",
+  "en": "You almost went the length of a jumbo jet."
+ },
+ "cmp.jumbo_jet_length.almost.me": {
+  "comment": "Comparison sentence: jumbo_jet_length, a jumbo jet; almost reached once (90 percent or more). Share card, first person ('I'). One whole sentence.",
+  "en": "I almost went the length of a jumbo jet."
+ },
+ "cmp.jumbo_jet_length.multiple.you": {
+  "comment": "Comparison sentence: jumbo_jet_length, a jumbo jet; reached several times. Said to the person ('You'). One whole sentence. %2$@ is the count in words or digits; keep it under 100 characters.",
+  "plural": {
+   "arg": 1,
+   "selectorOnly": true,
+   "one": "You went the length of a jumbo jet %2$@.",
+   "other": "You went the length of a jumbo jet %2$@."
+  },
+  "en": "You went the length of a jumbo jet %2$@."
+ },
+ "cmp.jumbo_jet_length.multiple.me": {
+  "comment": "Comparison sentence: jumbo_jet_length, a jumbo jet; reached several times. Share card, first person ('I'). One whole sentence. %2$@ is the count in words or digits; keep it under 100 characters.",
+  "plural": {
+   "arg": 1,
+   "selectorOnly": true,
+   "one": "I went the length of a jumbo jet %2$@.",
+   "other": "I went the length of a jumbo jet %2$@."
+  },
+  "en": "I went the length of a jumbo jet %2$@."
+ },
+ "cmp.jumbo_jet_length.almost_multiple.you": {
+  "comment": "Comparison sentence: jumbo_jet_length, a jumbo jet; almost several times. Said to the person ('You'). One whole sentence. %2$@ is the count in words or digits; keep it under 100 characters.",
+  "plural": {
+   "arg": 1,
+   "selectorOnly": true,
+   "one": "You almost went the length of a jumbo jet %2$@.",
+   "other": "You almost went the length of a jumbo jet %2$@."
+  },
+  "en": "You almost went the length of a jumbo jet %2$@."
+ },
+ "cmp.jumbo_jet_length.almost_multiple.me": {
+  "comment": "Comparison sentence: jumbo_jet_length, a jumbo jet; almost several times. Share card, first person ('I'). One whole sentence. %2$@ is the count in words or digits; keep it under 100 characters.",
+  "plural": {
+   "arg": 1,
+   "selectorOnly": true,
+   "one": "I almost went the length of a jumbo jet %2$@.",
+   "other": "I almost went the length of a jumbo jet %2$@."
+  },
+  "en": "I almost went the length of a jumbo jet %2$@."
+ },
+ "cmp.jumbo_jet_length.more.you": {
+  "comment": "Comparison sentence: jumbo_jet_length, a jumbo jet; clearly more than once. Said to the person ('You'). One whole sentence.",
+  "en": "You went the length of a jumbo jet, and then some."
+ },
+ "cmp.jumbo_jet_length.more.me": {
+  "comment": "Comparison sentence: jumbo_jet_length, a jumbo jet; clearly more than once. Share card, first person ('I'). One whole sentence.",
+  "en": "I went the length of a jumbo jet, and then some."
+ },
+ "cmp.jumbo_jet_length.more_multiple.you": {
+  "comment": "Comparison sentence: jumbo_jet_length, a jumbo jet; more than several times. Said to the person ('You'). One whole sentence. %2$@ is the count in words or digits; keep it under 100 characters.",
+  "plural": {
+   "arg": 1,
+   "selectorOnly": true,
+   "one": "You went the length of a jumbo jet more than %2$@.",
+   "other": "You went the length of a jumbo jet more than %2$@."
+  },
+  "en": "You went the length of a jumbo jet more than %2$@."
+ },
+ "cmp.jumbo_jet_length.more_multiple.me": {
+  "comment": "Comparison sentence: jumbo_jet_length, a jumbo jet; more than several times. Share card, first person ('I'). One whole sentence. %2$@ is the count in words or digits; keep it under 100 characters.",
+  "plural": {
+   "arg": 1,
+   "selectorOnly": true,
+   "one": "I went the length of a jumbo jet more than %2$@.",
+   "other": "I went the length of a jumbo jet more than %2$@."
+  },
+  "en": "I went the length of a jumbo jet more than %2$@."
+ },
+ "cmp.jumbo_jet_length.detail": {
+  "en": "A Boeing 747-8 is 250 feet nose to tail. No boarding pass needed.",
+  "comment": "Small detail line under the comparison: jumbo_jet_length, a jumbo jet. Recorded fact. Keep it under 130 characters."
+ },
+ "cmp.racing_snail_hour.exact.you": {
+  "comment": "Comparison sentence: racing_snail_hour, a racing snail's hour-long trail; reached once. Said to the person ('You'). One whole sentence.",
+  "en": "You went the length of a racing snail's hour-long trail."
+ },
+ "cmp.racing_snail_hour.exact.me": {
+  "comment": "Comparison sentence: racing_snail_hour, a racing snail's hour-long trail; reached once. Share card, first person ('I'). One whole sentence.",
+  "en": "I went the length of a racing snail's hour-long trail."
+ },
+ "cmp.racing_snail_hour.almost.you": {
+  "comment": "Comparison sentence: racing_snail_hour, a racing snail's hour-long trail; almost reached once (90 percent or more). Said to the person ('You'). One whole sentence.",
+  "en": "You almost went the length of a racing snail's hour-long trail."
+ },
+ "cmp.racing_snail_hour.almost.me": {
+  "comment": "Comparison sentence: racing_snail_hour, a racing snail's hour-long trail; almost reached once (90 percent or more). Share card, first person ('I'). One whole sentence.",
+  "en": "I almost went the length of a racing snail's hour-long trail."
+ },
+ "cmp.racing_snail_hour.multiple.you": {
+  "comment": "Comparison sentence: racing_snail_hour, a racing snail's hour-long trail; reached several times. Said to the person ('You'). One whole sentence. %2$@ is the count in words or digits; keep it under 100 characters.",
+  "plural": {
+   "arg": 1,
+   "selectorOnly": true,
+   "one": "You went the length of a racing snail's hour-long trail %2$@.",
+   "other": "You went the length of a racing snail's hour-long trail %2$@."
+  },
+  "en": "You went the length of a racing snail's hour-long trail %2$@."
+ },
+ "cmp.racing_snail_hour.multiple.me": {
+  "comment": "Comparison sentence: racing_snail_hour, a racing snail's hour-long trail; reached several times. Share card, first person ('I'). One whole sentence. %2$@ is the count in words or digits; keep it under 100 characters.",
+  "plural": {
+   "arg": 1,
+   "selectorOnly": true,
+   "one": "I went the length of a racing snail's hour-long trail %2$@.",
+   "other": "I went the length of a racing snail's hour-long trail %2$@."
+  },
+  "en": "I went the length of a racing snail's hour-long trail %2$@."
+ },
+ "cmp.racing_snail_hour.almost_multiple.you": {
+  "comment": "Comparison sentence: racing_snail_hour, a racing snail's hour-long trail; almost several times. Said to the person ('You'). One whole sentence. %2$@ is the count in words or digits; keep it under 100 characters.",
+  "plural": {
+   "arg": 1,
+   "selectorOnly": true,
+   "one": "You almost went the length of a racing snail's hour-long trail %2$@.",
+   "other": "You almost went the length of a racing snail's hour-long trail %2$@."
+  },
+  "en": "You almost went the length of a racing snail's hour-long trail %2$@."
+ },
+ "cmp.racing_snail_hour.almost_multiple.me": {
+  "comment": "Comparison sentence: racing_snail_hour, a racing snail's hour-long trail; almost several times. Share card, first person ('I'). One whole sentence. %2$@ is the count in words or digits; keep it under 100 characters.",
+  "plural": {
+   "arg": 1,
+   "selectorOnly": true,
+   "one": "I almost went the length of a racing snail's hour-long trail %2$@.",
+   "other": "I almost went the length of a racing snail's hour-long trail %2$@."
+  },
+  "en": "I almost went the length of a racing snail's hour-long trail %2$@."
+ },
+ "cmp.racing_snail_hour.more.you": {
+  "comment": "Comparison sentence: racing_snail_hour, a racing snail's hour-long trail; clearly more than once. Said to the person ('You'). One whole sentence.",
+  "en": "You went the length of a racing snail's hour-long trail, and then some."
+ },
+ "cmp.racing_snail_hour.more.me": {
+  "comment": "Comparison sentence: racing_snail_hour, a racing snail's hour-long trail; clearly more than once. Share card, first person ('I'). One whole sentence.",
+  "en": "I went the length of a racing snail's hour-long trail, and then some."
+ },
+ "cmp.racing_snail_hour.more_multiple.you": {
+  "comment": "Comparison sentence: racing_snail_hour, a racing snail's hour-long trail; more than several times. Said to the person ('You'). One whole sentence. %2$@ is the count in words or digits; keep it under 100 characters.",
+  "plural": {
+   "arg": 1,
+   "selectorOnly": true,
+   "one": "You went the length of a racing snail's hour-long trail more than %2$@.",
+   "other": "You went the length of a racing snail's hour-long trail more than %2$@."
+  },
+  "en": "You went the length of a racing snail's hour-long trail more than %2$@."
+ },
+ "cmp.racing_snail_hour.more_multiple.me": {
+  "comment": "Comparison sentence: racing_snail_hour, a racing snail's hour-long trail; more than several times. Share card, first person ('I'). One whole sentence. %2$@ is the count in words or digits; keep it under 100 characters.",
+  "plural": {
+   "arg": 1,
+   "selectorOnly": true,
+   "one": "I went the length of a racing snail's hour-long trail more than %2$@.",
+   "other": "I went the length of a racing snail's hour-long trail more than %2$@."
+  },
+  "en": "I went the length of a racing snail's hour-long trail more than %2$@."
+ },
+ "cmp.racing_snail_hour.detail": {
+  "en": "Racing snails manage about a tenth of an inch a second. Keep that up for an hour and you get 28 feet. Whoosh.",
+  "comment": "Small detail line under the comparison: racing_snail_hour, a racing snail's hour-long trail. Recorded fact. Keep it under 130 characters."
+ },
+ "cmp.tortoise_ten_minutes.exact.you": {
+  "comment": "Comparison sentence: tortoise_ten_minutes, a giant tortoise's ten-minute stroll; reached once. Said to the person ('You'). One whole sentence.",
+  "en": "You went the length of a giant tortoise's ten-minute stroll."
+ },
+ "cmp.tortoise_ten_minutes.exact.me": {
+  "comment": "Comparison sentence: tortoise_ten_minutes, a giant tortoise's ten-minute stroll; reached once. Share card, first person ('I'). One whole sentence.",
+  "en": "I went the length of a giant tortoise's ten-minute stroll."
+ },
+ "cmp.tortoise_ten_minutes.almost.you": {
+  "comment": "Comparison sentence: tortoise_ten_minutes, a giant tortoise's ten-minute stroll; almost reached once (90 percent or more). Said to the person ('You'). One whole sentence.",
+  "en": "You almost went the length of a giant tortoise's ten-minute stroll."
+ },
+ "cmp.tortoise_ten_minutes.almost.me": {
+  "comment": "Comparison sentence: tortoise_ten_minutes, a giant tortoise's ten-minute stroll; almost reached once (90 percent or more). Share card, first person ('I'). One whole sentence.",
+  "en": "I almost went the length of a giant tortoise's ten-minute stroll."
+ },
+ "cmp.tortoise_ten_minutes.multiple.you": {
+  "comment": "Comparison sentence: tortoise_ten_minutes, a giant tortoise's ten-minute stroll; reached several times. Said to the person ('You'). One whole sentence. %2$@ is the count in words or digits; keep it under 100 characters.",
+  "plural": {
+   "arg": 1,
+   "selectorOnly": true,
+   "one": "You went the length of a giant tortoise's ten-minute stroll %2$@.",
+   "other": "You went the length of a giant tortoise's ten-minute stroll %2$@."
+  },
+  "en": "You went the length of a giant tortoise's ten-minute stroll %2$@."
+ },
+ "cmp.tortoise_ten_minutes.multiple.me": {
+  "comment": "Comparison sentence: tortoise_ten_minutes, a giant tortoise's ten-minute stroll; reached several times. Share card, first person ('I'). One whole sentence. %2$@ is the count in words or digits; keep it under 100 characters.",
+  "plural": {
+   "arg": 1,
+   "selectorOnly": true,
+   "one": "I went the length of a giant tortoise's ten-minute stroll %2$@.",
+   "other": "I went the length of a giant tortoise's ten-minute stroll %2$@."
+  },
+  "en": "I went the length of a giant tortoise's ten-minute stroll %2$@."
+ },
+ "cmp.tortoise_ten_minutes.almost_multiple.you": {
+  "comment": "Comparison sentence: tortoise_ten_minutes, a giant tortoise's ten-minute stroll; almost several times. Said to the person ('You'). One whole sentence. %2$@ is the count in words or digits; keep it under 100 characters.",
+  "plural": {
+   "arg": 1,
+   "selectorOnly": true,
+   "one": "You almost went the length of a giant tortoise's ten-minute stroll %2$@.",
+   "other": "You almost went the length of a giant tortoise's ten-minute stroll %2$@."
+  },
+  "en": "You almost went the length of a giant tortoise's ten-minute stroll %2$@."
+ },
+ "cmp.tortoise_ten_minutes.almost_multiple.me": {
+  "comment": "Comparison sentence: tortoise_ten_minutes, a giant tortoise's ten-minute stroll; almost several times. Share card, first person ('I'). One whole sentence. %2$@ is the count in words or digits; keep it under 100 characters.",
+  "plural": {
+   "arg": 1,
+   "selectorOnly": true,
+   "one": "I almost went the length of a giant tortoise's ten-minute stroll %2$@.",
+   "other": "I almost went the length of a giant tortoise's ten-minute stroll %2$@."
+  },
+  "en": "I almost went the length of a giant tortoise's ten-minute stroll %2$@."
+ },
+ "cmp.tortoise_ten_minutes.more.you": {
+  "comment": "Comparison sentence: tortoise_ten_minutes, a giant tortoise's ten-minute stroll; clearly more than once. Said to the person ('You'). One whole sentence.",
+  "en": "You went the length of a giant tortoise's ten-minute stroll, and then some."
+ },
+ "cmp.tortoise_ten_minutes.more.me": {
+  "comment": "Comparison sentence: tortoise_ten_minutes, a giant tortoise's ten-minute stroll; clearly more than once. Share card, first person ('I'). One whole sentence.",
+  "en": "I went the length of a giant tortoise's ten-minute stroll, and then some."
+ },
+ "cmp.tortoise_ten_minutes.more_multiple.you": {
+  "comment": "Comparison sentence: tortoise_ten_minutes, a giant tortoise's ten-minute stroll; more than several times. Said to the person ('You'). One whole sentence. %2$@ is the count in words or digits; keep it under 100 characters.",
+  "plural": {
+   "arg": 1,
+   "selectorOnly": true,
+   "one": "You went the length of a giant tortoise's ten-minute stroll more than %2$@.",
+   "other": "You went the length of a giant tortoise's ten-minute stroll more than %2$@."
+  },
+  "en": "You went the length of a giant tortoise's ten-minute stroll more than %2$@."
+ },
+ "cmp.tortoise_ten_minutes.more_multiple.me": {
+  "comment": "Comparison sentence: tortoise_ten_minutes, a giant tortoise's ten-minute stroll; more than several times. Share card, first person ('I'). One whole sentence. %2$@ is the count in words or digits; keep it under 100 characters.",
+  "plural": {
+   "arg": 1,
+   "selectorOnly": true,
+   "one": "I went the length of a giant tortoise's ten-minute stroll more than %2$@.",
+   "other": "I went the length of a giant tortoise's ten-minute stroll more than %2$@."
+  },
+  "en": "I went the length of a giant tortoise's ten-minute stroll more than %2$@."
+ },
+ "cmp.tortoise_ten_minutes.detail": {
+  "en": "A Galápagos giant tortoise ambles about 164 feet in ten minutes. You are in excellent company.",
+  "comment": "Small detail line under the comparison: tortoise_ten_minutes, a giant tortoise's ten-minute stroll. Recorded fact. Keep it under 130 characters."
  }
 }

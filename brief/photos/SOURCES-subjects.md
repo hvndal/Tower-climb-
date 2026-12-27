@@ -119,3 +119,6 @@ wheelchair-race is also cropped at the top.
 - mailbox: https://www.pexels.com/photo/classic-u-s-mailbox-in-a-green-garden-setting-33839270/ (id 33839270, author: Wolfgang Vrede)
 - cloud-gate: https://www.pexels.com/photo/cloud-gate-in-chicago-9667455/ (id 9667455, author: Alberto Chavez)
 - hollywood-sign: https://www.pexels.com/photo/hollywood-sign-in-hollywood-california-28316097/ (id 28316097, author: Thomas Balabaud)
+- ostrich: https://www.pexels.com/photo/ostrich-running-on-grassland-7341703 (id 7341703, author: David Desrocher)
+- bowling-lane: https://www.pexels.com/photo/bowling-alley-9821621 (id 9821621, author: Anastasia Shuraeva)
+- basketball-court: https://www.pexels.com/photo/empty-dark-basketball-court-5549509 (id 5549509, author: Karl Solano)

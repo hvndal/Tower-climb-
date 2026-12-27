@@ -1,0 +1,245 @@
+{
+ "giraffe_neck_length": {
+  "exact": {
+   "you": "Megtetted egy zsiráfnyak hosszát.",
+   "me": "Megtettem egy zsiráfnyak hosszát."
+  },
+  "almost": {
+   "you": "Majdnem megtetted egy zsiráfnyak hosszát.",
+   "me": "Majdnem megtettem egy zsiráfnyak hosszát."
+  },
+  "multiple": {
+   "you": "{n} alkalommal tetted meg egy zsiráfnyak hosszát.",
+   "me": "{n} alkalommal tettem meg egy zsiráfnyak hosszát."
+  },
+  "almost_multiple": {
+   "you": "Majdnem {n} alkalommal tetted meg egy zsiráfnyak hosszát.",
+   "me": "Majdnem {n} alkalommal tettem meg egy zsiráfnyak hosszát."
+  },
+  "more": {
+   "you": "Megtetted egy zsiráfnyak hosszát, sőt még azon is túl.",
+   "me": "Megtettem egy zsiráfnyak hosszát, sőt még azon is túl."
+  },
+  "more_multiple": {
+   "you": "Több mint {n} alkalommal tetted meg egy zsiráfnyak hosszát.",
+   "me": "Több mint {n} alkalommal tettem meg egy zsiráfnyak hosszát."
+  },
+  "detail": "Akár 2,4 m nyak, és te az egészen túljutottál. Vastaps a magasból."
+ },
+ "ostrich_stride": {
+  "exact": {
+   "you": "Megtetted egy vágtázó strucc lépésének hosszát.",
+   "me": "Megtettem egy vágtázó strucc lépésének hosszát."
+  },
+  "almost": {
+   "you": "Majdnem megtetted egy vágtázó strucc lépésének hosszát.",
+   "me": "Majdnem megtettem egy vágtázó strucc lépésének hosszát."
+  },
+  "multiple": {
+   "you": "{n} alkalommal tetted meg egy vágtázó strucc lépésének hosszát.",
+   "me": "{n} alkalommal tettem meg egy vágtázó strucc lépésének hosszát."
+  },
+  "almost_multiple": {
+   "you": "Majdnem {n} alkalommal tetted meg egy vágtázó strucc lépésének hosszát.",
+   "me": "Majdnem {n} alkalommal tettem meg egy vágtázó strucc lépésének hosszát."
+  },
+  "more": {
+   "you": "Megtetted egy vágtázó strucc lépésének hosszát, sőt még azon is túl.",
+   "me": "Megtettem egy vágtázó strucc lépésének hosszát, sőt még azon is túl."
+  },
+  "more_multiple": {
+   "you": "Több mint {n} alkalommal tetted meg egy vágtázó strucc lépésének hosszát.",
+   "me": "Több mint {n} alkalommal tettem meg egy vágtázó strucc lépésének hosszát."
+  },
+  "detail": "Teljes sebességnél a strucc akár 5 métert is lép egyszerre. Neked több lépés is szabad."
+ },
+ "baseball_bat_length": {
+  "exact": {
+   "you": "Megtetted a leghosszabb szabályos baseballütő hosszát.",
+   "me": "Megtettem a leghosszabb szabályos baseballütő hosszát."
+  },
+  "almost": {
+   "you": "Majdnem megtetted a leghosszabb szabályos baseballütő hosszát.",
+   "me": "Majdnem megtettem a leghosszabb szabályos baseballütő hosszát."
+  },
+  "multiple": {
+   "you": "{n} alkalommal tetted meg a leghosszabb szabályos baseballütő hosszát.",
+   "me": "{n} alkalommal tettem meg a leghosszabb szabályos baseballütő hosszát."
+  },
+  "almost_multiple": {
+   "you": "Majdnem {n} alkalommal tetted meg a leghosszabb szabályos baseballütő hosszát.",
+   "me": "Majdnem {n} alkalommal tettem meg a leghosszabb szabályos baseballütő hosszát."
+  },
+  "more": {
+   "you": "Megtetted a leghosszabb szabályos baseballütő hosszát, sőt még azon is túl.",
+   "me": "Megtettem a leghosszabb szabályos baseballütő hosszát, sőt még azon is túl."
+  },
+  "more_multiple": {
+   "you": "Több mint {n} alkalommal tetted meg a leghosszabb szabályos baseballütő hosszát.",
+   "me": "Több mint {n} alkalommal tettem meg a leghosszabb szabályos baseballütő hosszát."
+  },
+  "detail": "A szabályok 1,07 méternél megállítják az ütőt. Téged senki nem állít meg."
+ },
+ "bowling_lane_length": {
+  "exact": {
+   "you": "Megtetted egy bowlingpálya hosszát.",
+   "me": "Megtettem egy bowlingpálya hosszát."
+  },
+  "almost": {
+   "you": "Majdnem megtetted egy bowlingpálya hosszát.",
+   "me": "Majdnem megtettem egy bowlingpálya hosszát."
+  },
+  "multiple": {
+   "you": "{n} alkalommal tetted meg egy bowlingpálya hosszát.",
+   "me": "{n} alkalommal tettem meg egy bowlingpálya hosszát."
+  },
+  "almost_multiple": {
+   "you": "Majdnem {n} alkalommal tetted meg egy bowlingpálya hosszát.",
+   "me": "Majdnem {n} alkalommal tettem meg egy bowlingpálya hosszát."
+  },
+  "more": {
+   "you": "Megtetted egy bowlingpálya hosszát, sőt még azon is túl.",
+   "me": "Megtettem egy bowlingpálya hosszát, sőt még azon is túl."
+  },
+  "more_multiple": {
+   "you": "Több mint {n} alkalommal tetted meg egy bowlingpálya hosszát.",
+   "me": "Több mint {n} alkalommal tettem meg egy bowlingpálya hosszát."
+  },
+  "detail": "18,29 m a belépővonaltól az első bábuig. Sehol egy csatorna."
+ },
+ "nba_court_length": {
+  "exact": {
+   "you": "Megtetted egy NBA-kosárlabdapálya hosszát.",
+   "me": "Megtettem egy NBA-kosárlabdapálya hosszát."
+  },
+  "almost": {
+   "you": "Majdnem megtetted egy NBA-kosárlabdapálya hosszát.",
+   "me": "Majdnem megtettem egy NBA-kosárlabdapálya hosszát."
+  },
+  "multiple": {
+   "you": "{n} alkalommal tetted meg egy NBA-kosárlabdapálya hosszát.",
+   "me": "{n} alkalommal tettem meg egy NBA-kosárlabdapálya hosszát."
+  },
+  "almost_multiple": {
+   "you": "Majdnem {n} alkalommal tetted meg egy NBA-kosárlabdapálya hosszát.",
+   "me": "Majdnem {n} alkalommal tettem meg egy NBA-kosárlabdapálya hosszát."
+  },
+  "more": {
+   "you": "Megtetted egy NBA-kosárlabdapálya hosszát, sőt még azon is túl.",
+   "me": "Megtettem egy NBA-kosárlabdapálya hosszát, sőt még azon is túl."
+  },
+  "more_multiple": {
+   "you": "Több mint {n} alkalommal tetted meg egy NBA-kosárlabdapálya hosszát.",
+   "me": "Több mint {n} alkalommal tettem meg egy NBA-kosárlabdapálya hosszát."
+  },
+  "detail": "28,65 m egyik végétől a másikig. Labdát vezetni nem kellett."
+ },
+ "blue_whale_length": {
+  "exact": {
+   "you": "Megtetted a valaha mért leghosszabb kék bálna hosszát.",
+   "me": "Megtettem a valaha mért leghosszabb kék bálna hosszát."
+  },
+  "almost": {
+   "you": "Majdnem megtetted a valaha mért leghosszabb kék bálna hosszát.",
+   "me": "Majdnem megtettem a valaha mért leghosszabb kék bálna hosszát."
+  },
+  "multiple": {
+   "you": "{n} alkalommal tetted meg a valaha mért leghosszabb kék bálna hosszát.",
+   "me": "{n} alkalommal tettem meg a valaha mért leghosszabb kék bálna hosszát."
+  },
+  "almost_multiple": {
+   "you": "Majdnem {n} alkalommal tetted meg a valaha mért leghosszabb kék bálna hosszát.",
+   "me": "Majdnem {n} alkalommal tettem meg a valaha mért leghosszabb kék bálna hosszát."
+  },
+  "more": {
+   "you": "Megtetted a valaha mért leghosszabb kék bálna hosszát, sőt még azon is túl.",
+   "me": "Megtettem a valaha mért leghosszabb kék bálna hosszát, sőt még azon is túl."
+  },
+  "more_multiple": {
+   "you": "Több mint {n} alkalommal tetted meg a valaha mért leghosszabb kék bálna hosszát.",
+   "me": "Több mint {n} alkalommal tettem meg a valaha mért leghosszabb kék bálna hosszát."
+  },
+  "detail": "29,9 m az orrától a farkáig. Ez aztán sok bálna."
+ },
+ "jumbo_jet_length": {
+  "exact": {
+   "you": "Megtetted egy óriás utasszállító hosszát.",
+   "me": "Megtettem egy óriás utasszállító hosszát."
+  },
+  "almost": {
+   "you": "Majdnem megtetted egy óriás utasszállító hosszát.",
+   "me": "Majdnem megtettem egy óriás utasszállító hosszát."
+  },
+  "multiple": {
+   "you": "{n} alkalommal tetted meg egy óriás utasszállító hosszát.",
+   "me": "{n} alkalommal tettem meg egy óriás utasszállító hosszát."
+  },
+  "almost_multiple": {
+   "you": "Majdnem {n} alkalommal tetted meg egy óriás utasszállító hosszát.",
+   "me": "Majdnem {n} alkalommal tettem meg egy óriás utasszállító hosszát."
+  },
+  "more": {
+   "you": "Megtetted egy óriás utasszállító hosszát, sőt még azon is túl.",
+   "me": "Megtettem egy óriás utasszállító hosszát, sőt még azon is túl."
+  },
+  "more_multiple": {
+   "you": "Több mint {n} alkalommal tetted meg egy óriás utasszállító hosszát.",
+   "me": "Több mint {n} alkalommal tettem meg egy óriás utasszállító hosszát."
+  },
+  "detail": "Egy Boeing 747-8 hossza 76,25 m. Beszállókártya sem kellett."
+ },
+ "racing_snail_hour": {
+  "exact": {
+   "you": "Megtetted egy versenycsiga egyórás útjának hosszát.",
+   "me": "Megtettem egy versenycsiga egyórás útjának hosszát."
+  },
+  "almost": {
+   "you": "Majdnem megtetted egy versenycsiga egyórás útjának hosszát.",
+   "me": "Majdnem megtettem egy versenycsiga egyórás útjának hosszát."
+  },
+  "multiple": {
+   "you": "{n} alkalommal tetted meg egy versenycsiga egyórás útjának hosszát.",
+   "me": "{n} alkalommal tettem meg egy versenycsiga egyórás útjának hosszát."
+  },
+  "almost_multiple": {
+   "you": "Majdnem {n} alkalommal tetted meg egy versenycsiga egyórás útjának hosszát.",
+   "me": "Majdnem {n} alkalommal tettem meg egy versenycsiga egyórás útjának hosszát."
+  },
+  "more": {
+   "you": "Megtetted egy versenycsiga egyórás útjának hosszát, sőt még azon is túl.",
+   "me": "Megtettem egy versenycsiga egyórás útjának hosszát, sőt még azon is túl."
+  },
+  "more_multiple": {
+   "you": "Több mint {n} alkalommal tetted meg egy versenycsiga egyórás útjának hosszát.",
+   "me": "Több mint {n} alkalommal tettem meg egy versenycsiga egyórás útjának hosszát."
+  },
+  "detail": "A versenycsigák 2,4 mm-t tesznek meg másodpercenként. Egy óra alatt ez 8,64 m. Huss."
+ },
+ "tortoise_ten_minutes": {
+  "exact": {
+   "you": "Megtetted egy óriásteknős tízperces sétájának hosszát.",
+   "me": "Megtettem egy óriásteknős tízperces sétájának hosszát."
+  },
+  "almost": {
+   "you": "Majdnem megtetted egy óriásteknős tízperces sétájának hosszát.",
+   "me": "Majdnem megtettem egy óriásteknős tízperces sétájának hosszát."
+  },
+  "multiple": {
+   "you": "{n} alkalommal tetted meg egy óriásteknős tízperces sétájának hosszát.",
+   "me": "{n} alkalommal tettem meg egy óriásteknős tízperces sétájának hosszát."
+  },
+  "almost_multiple": {
+   "you": "Majdnem {n} alkalommal tetted meg egy óriásteknős tízperces sétájának hosszát.",
+   "me": "Majdnem {n} alkalommal tettem meg egy óriásteknős tízperces sétájának hosszát."
+  },
+  "more": {
+   "you": "Megtetted egy óriásteknős tízperces sétájának hosszát, sőt még azon is túl.",
+   "me": "Megtettem egy óriásteknős tízperces sétájának hosszát, sőt még azon is túl."
+  },
+  "more_multiple": {
+   "you": "Több mint {n} alkalommal tetted meg egy óriásteknős tízperces sétájának hosszát.",
+   "me": "Több mint {n} alkalommal tettem meg egy óriásteknős tízperces sétájának hosszát."
+  },
+  "detail": "A galápagosi óriásteknős tíz perc alatt kb. 50 métert ballag. Jó társaságban vagy."
+ }
+}

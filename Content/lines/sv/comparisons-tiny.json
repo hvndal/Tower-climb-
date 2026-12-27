@@ -1,0 +1,245 @@
+{
+ "giraffe_neck_length": {
+  "exact": {
+   "you": "Du har gått längden av en giraffhals.",
+   "me": "Jag har gått längden av en giraffhals."
+  },
+  "almost": {
+   "you": "Du har nästan gått längden av en giraffhals.",
+   "me": "Jag har nästan gått längden av en giraffhals."
+  },
+  "multiple": {
+   "you": "Du har gått längden av en giraffhals {n} gånger.",
+   "me": "Jag har gått längden av en giraffhals {n} gånger."
+  },
+  "almost_multiple": {
+   "you": "Du har nästan gått längden av en giraffhals {n} gånger.",
+   "me": "Jag har nästan gått längden av en giraffhals {n} gånger."
+  },
+  "more": {
+   "you": "Du har gått längden av en giraffhals, och lite till.",
+   "me": "Jag har gått längden av en giraffhals, och lite till."
+  },
+  "more_multiple": {
+   "you": "Du har gått längden av en giraffhals mer än {n} gånger.",
+   "me": "Jag har gått längden av en giraffhals mer än {n} gånger."
+  },
+  "detail": "Upp till 2,4 m hals, och du tog dig förbi hela. Stående ovationer från hög höjd."
+ },
+ "ostrich_stride": {
+  "exact": {
+   "you": "Du har gått längden av ett strutssteg i full fart.",
+   "me": "Jag har gått längden av ett strutssteg i full fart."
+  },
+  "almost": {
+   "you": "Du har nästan gått längden av ett strutssteg i full fart.",
+   "me": "Jag har nästan gått längden av ett strutssteg i full fart."
+  },
+  "multiple": {
+   "you": "Du har gått längden av ett strutssteg i full fart {n} gånger.",
+   "me": "Jag har gått längden av ett strutssteg i full fart {n} gånger."
+  },
+  "almost_multiple": {
+   "you": "Du har nästan gått längden av ett strutssteg i full fart {n} gånger.",
+   "me": "Jag har nästan gått längden av ett strutssteg i full fart {n} gånger."
+  },
+  "more": {
+   "you": "Du har gått längden av ett strutssteg i full fart, och lite till.",
+   "me": "Jag har gått längden av ett strutssteg i full fart, och lite till."
+  },
+  "more_multiple": {
+   "you": "Du har gått längden av ett strutssteg i full fart mer än {n} gånger.",
+   "me": "Jag har gått längden av ett strutssteg i full fart mer än {n} gånger."
+  },
+  "detail": "I full fart når en struts upp till 5 m per steg. Du tog några fler, och det går bra."
+ },
+ "baseball_bat_length": {
+  "exact": {
+   "you": "Du har gått längden av det längsta tillåtna basebollträet.",
+   "me": "Jag har gått längden av det längsta tillåtna basebollträet."
+  },
+  "almost": {
+   "you": "Du har nästan gått längden av det längsta tillåtna basebollträet.",
+   "me": "Jag har nästan gått längden av det längsta tillåtna basebollträet."
+  },
+  "multiple": {
+   "you": "Du har gått längden av det längsta tillåtna basebollträet {n} gånger.",
+   "me": "Jag har gått längden av det längsta tillåtna basebollträet {n} gånger."
+  },
+  "almost_multiple": {
+   "you": "Du har nästan gått längden av det längsta tillåtna basebollträet {n} gånger.",
+   "me": "Jag har nästan gått längden av det längsta tillåtna basebollträet {n} gånger."
+  },
+  "more": {
+   "you": "Du har gått längden av det längsta tillåtna basebollträet, och lite till.",
+   "me": "Jag har gått längden av det längsta tillåtna basebollträet, och lite till."
+  },
+  "more_multiple": {
+   "you": "Du har gått längden av det längsta tillåtna basebollträet mer än {n} gånger.",
+   "me": "Jag har gått längden av det längsta tillåtna basebollträet mer än {n} gånger."
+  },
+  "detail": "Reglerna stoppar ett slagträ vid 1,07 m. Dig stoppar ingen."
+ },
+ "bowling_lane_length": {
+  "exact": {
+   "you": "Du har gått längden av en bowlingbana.",
+   "me": "Jag har gått längden av en bowlingbana."
+  },
+  "almost": {
+   "you": "Du har nästan gått längden av en bowlingbana.",
+   "me": "Jag har nästan gått längden av en bowlingbana."
+  },
+  "multiple": {
+   "you": "Du har gått längden av en bowlingbana {n} gånger.",
+   "me": "Jag har gått längden av en bowlingbana {n} gånger."
+  },
+  "almost_multiple": {
+   "you": "Du har nästan gått längden av en bowlingbana {n} gånger.",
+   "me": "Jag har nästan gått längden av en bowlingbana {n} gånger."
+  },
+  "more": {
+   "you": "Du har gått längden av en bowlingbana, och lite till.",
+   "me": "Jag har gått längden av en bowlingbana, och lite till."
+  },
+  "more_multiple": {
+   "you": "Du har gått längden av en bowlingbana mer än {n} gånger.",
+   "me": "Jag har gått längden av en bowlingbana mer än {n} gånger."
+  },
+  "detail": "18,29 m från övertrampslinjen till främsta käglan. Ingen ränna i sikte."
+ },
+ "nba_court_length": {
+  "exact": {
+   "you": "Du har gått längden av en NBA-basketplan.",
+   "me": "Jag har gått längden av en NBA-basketplan."
+  },
+  "almost": {
+   "you": "Du har nästan gått längden av en NBA-basketplan.",
+   "me": "Jag har nästan gått längden av en NBA-basketplan."
+  },
+  "multiple": {
+   "you": "Du har gått längden av en NBA-basketplan {n} gånger.",
+   "me": "Jag har gått längden av en NBA-basketplan {n} gånger."
+  },
+  "almost_multiple": {
+   "you": "Du har nästan gått längden av en NBA-basketplan {n} gånger.",
+   "me": "Jag har nästan gått längden av en NBA-basketplan {n} gånger."
+  },
+  "more": {
+   "you": "Du har gått längden av en NBA-basketplan, och lite till.",
+   "me": "Jag har gått längden av en NBA-basketplan, och lite till."
+  },
+  "more_multiple": {
+   "you": "Du har gått längden av en NBA-basketplan mer än {n} gånger.",
+   "me": "Jag har gått längden av en NBA-basketplan mer än {n} gånger."
+  },
+  "detail": "28,65 m från ände till ände. Ingen dribbling krävdes."
+ },
+ "blue_whale_length": {
+  "exact": {
+   "you": "Du har gått längden av den längsta blåval som någonsin mätts.",
+   "me": "Jag har gått längden av den längsta blåval som någonsin mätts."
+  },
+  "almost": {
+   "you": "Du har nästan gått längden av den längsta blåval som någonsin mätts.",
+   "me": "Jag har nästan gått längden av den längsta blåval som någonsin mätts."
+  },
+  "multiple": {
+   "you": "Du har gått längden av den längsta blåval som någonsin mätts {n} gånger.",
+   "me": "Jag har gått längden av den längsta blåval som någonsin mätts {n} gånger."
+  },
+  "almost_multiple": {
+   "you": "Du har nästan gått längden av den längsta blåval som någonsin mätts {n} gånger.",
+   "me": "Jag har nästan gått längden av den längsta blåval som någonsin mätts {n} gånger."
+  },
+  "more": {
+   "you": "Du har gått längden av den längsta blåval som någonsin mätts, och lite till.",
+   "me": "Jag har gått längden av den längsta blåval som någonsin mätts, och lite till."
+  },
+  "more_multiple": {
+   "you": "Du har gått längden av den längsta blåval som någonsin mätts mer än {n} gånger.",
+   "me": "Jag har gått längden av den längsta blåval som någonsin mätts mer än {n} gånger."
+  },
+  "detail": "29,9 m från nos till stjärt. Det är mycket val."
+ },
+ "jumbo_jet_length": {
+  "exact": {
+   "you": "Du har gått längden av en jumbojet.",
+   "me": "Jag har gått längden av en jumbojet."
+  },
+  "almost": {
+   "you": "Du har nästan gått längden av en jumbojet.",
+   "me": "Jag har nästan gått längden av en jumbojet."
+  },
+  "multiple": {
+   "you": "Du har gått längden av en jumbojet {n} gånger.",
+   "me": "Jag har gått längden av en jumbojet {n} gånger."
+  },
+  "almost_multiple": {
+   "you": "Du har nästan gått längden av en jumbojet {n} gånger.",
+   "me": "Jag har nästan gått längden av en jumbojet {n} gånger."
+  },
+  "more": {
+   "you": "Du har gått längden av en jumbojet, och lite till.",
+   "me": "Jag har gått längden av en jumbojet, och lite till."
+  },
+  "more_multiple": {
+   "you": "Du har gått längden av en jumbojet mer än {n} gånger.",
+   "me": "Jag har gått längden av en jumbojet mer än {n} gånger."
+  },
+  "detail": "En Boeing 747-8 är 76,25 m lång. Inget boardingkort behövs."
+ },
+ "racing_snail_hour": {
+  "exact": {
+   "you": "Du har gått längden av en timmes snigelspår.",
+   "me": "Jag har gått längden av en timmes snigelspår."
+  },
+  "almost": {
+   "you": "Du har nästan gått längden av en timmes snigelspår.",
+   "me": "Jag har nästan gått längden av en timmes snigelspår."
+  },
+  "multiple": {
+   "you": "Du har gått längden av en timmes snigelspår {n} gånger.",
+   "me": "Jag har gått längden av en timmes snigelspår {n} gånger."
+  },
+  "almost_multiple": {
+   "you": "Du har nästan gått längden av en timmes snigelspår {n} gånger.",
+   "me": "Jag har nästan gått längden av en timmes snigelspår {n} gånger."
+  },
+  "more": {
+   "you": "Du har gått längden av en timmes snigelspår, och lite till.",
+   "me": "Jag har gått längden av en timmes snigelspår, och lite till."
+  },
+  "more_multiple": {
+   "you": "Du har gått längden av en timmes snigelspår mer än {n} gånger.",
+   "me": "Jag har gått längden av en timmes snigelspår mer än {n} gånger."
+  },
+  "detail": "Racersniglar klarar 2,4 mm i sekunden. En timme blir 8,64 m. Svisch."
+ },
+ "tortoise_ten_minutes": {
+  "exact": {
+   "you": "Du har gått längden av en jättesköldpaddas tiominuterspromenad.",
+   "me": "Jag har gått längden av en jättesköldpaddas tiominuterspromenad."
+  },
+  "almost": {
+   "you": "Du har nästan gått längden av en jättesköldpaddas tiominuterspromenad.",
+   "me": "Jag har nästan gått längden av en jättesköldpaddas tiominuterspromenad."
+  },
+  "multiple": {
+   "you": "Du har gått längden av en jättesköldpaddas tiominuterspromenad {n} gånger.",
+   "me": "Jag har gått längden av en jättesköldpaddas tiominuterspromenad {n} gånger."
+  },
+  "almost_multiple": {
+   "you": "Du har nästan gått längden av en jättesköldpaddas tiominuterspromenad {n} gånger.",
+   "me": "Jag har nästan gått längden av en jättesköldpaddas tiominuterspromenad {n} gånger."
+  },
+  "more": {
+   "you": "Du har gått längden av en jättesköldpaddas tiominuterspromenad, och lite till.",
+   "me": "Jag har gått längden av en jättesköldpaddas tiominuterspromenad, och lite till."
+  },
+  "more_multiple": {
+   "you": "Du har gått längden av en jättesköldpaddas tiominuterspromenad mer än {n} gånger.",
+   "me": "Jag har gått längden av en jättesköldpaddas tiominuterspromenad mer än {n} gånger."
+  },
+  "detail": "En galapagossköldpadda lunkar omkring 50 m på tio minuter. Du är i gott sällskap."
+ }
+}

@@ -8,7 +8,7 @@ import Testing
     @Test func bundledCatalogLoadsWithUniqueIDs() throws {
         let catalog = try BundledCatalog.load(language: "en")
         #expect(catalog.version >= 1)
-        #expect(catalog.comparisons.count == 246)
+        #expect(catalog.comparisons.count == 255)
         #expect(catalog.feats.count >= 150)
         #expect(Set(catalog.comparisons.map(\.id)).count == catalog.comparisons.count)
         #expect(Set(catalog.feats.map(\.id)).count == catalog.feats.count)
@@ -133,11 +133,35 @@ import Testing
     }
 
     @Test func aLanguageWithoutItsOwnLinesGetsEveryRow() throws {
-        #expect(try BundledCatalog.load(language: "en-GB").comparisons.count == 246)
-        #expect(try BundledCatalog.load(language: "xx").comparisons.count == 246)
+        #expect(try BundledCatalog.load(language: "en-GB").comparisons.count == 255)
+        #expect(try BundledCatalog.load(language: "xx").comparisons.count == 255)
         for (language, ids) in try BundledCatalog.lineLanguages() {
             #expect(try BundledCatalog.load(language: language).comparisons.map(\.id).sorted() == ids.sorted())
         }
+    }
+
+    /// A 30 m day still gets a comparison, and its sentence reads properly.
+    @Test(arguments: [UInt64(0), 1, 2, 3, 4, 5, 6, 7])
+    func aTinyDayGetsAComparison(seed: UInt64) throws {
+        let catalog = try BundledCatalog.load(language: "en")
+        let snapshot = ActivitySnapshot(period: .day(DayStamp(year: 2026, month: 12, day: 22)), walkingRunningMetres: 30, steps: 40)
+        var history = DeckHistory()
+        let recap = RecapAssembler().recap(
+            RecapRequest(
+                type: .day, snapshot: snapshot, calendar: CalendarContext(), installSeed: seed, region: "US",
+                now: Date(timeIntervalSinceReferenceDate: 800_000_000)),
+            catalog: catalog, history: &history)
+        let result = try #require(recap?.card(.forComparison)?.payload.comparisonResult)
+        let row = try #require(catalog.comparisons.first { $0.id == result.comparisonID })
+        let sentence = try #require(ComparisonText.english(row, verdict: result.verdict))
+        #expect(sentence.hasPrefix("You ") && sentence.hasSuffix("."), "\(sentence)")
+        #expect(!sentence.contains("{") && !sentence.contains("%"), "\(sentence)")
+    }
+
+    @Test func thirtyMetresIsAboutABlueWhale() throws {
+        let row = try #require(try BundledCatalog.load(language: "en").comparisons.first { $0.id == "blue_whale_length" })
+        let verdict = ComparisonEvaluator().verdict(for: row, covered: LengthRange(personMetres: 30))
+        #expect(ComparisonText.english(row, verdict: verdict) == "You went the length of the longest blue whale ever measured.")
     }
 
     @Test func photosExistAndCoverEveryReference() throws {

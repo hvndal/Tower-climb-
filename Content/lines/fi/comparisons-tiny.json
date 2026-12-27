@@ -1,0 +1,245 @@
+{
+ "giraffe_neck_length": {
+  "exact": {
+   "you": "Kuljit kirahvin kaulan pituuden.",
+   "me": "Kuljin kirahvin kaulan pituuden."
+  },
+  "almost": {
+   "you": "Kuljit melkein kirahvin kaulan pituuden.",
+   "me": "Kuljin melkein kirahvin kaulan pituuden."
+  },
+  "multiple": {
+   "you": "Kuljit kirahvin kaulan pituuden {n} kertaa.",
+   "me": "Kuljin kirahvin kaulan pituuden {n} kertaa."
+  },
+  "almost_multiple": {
+   "you": "Kuljit kirahvin kaulan pituuden melkein {n} kertaa.",
+   "me": "Kuljin kirahvin kaulan pituuden melkein {n} kertaa."
+  },
+  "more": {
+   "you": "Kuljit kirahvin kaulan pituuden ja vähän päälle.",
+   "me": "Kuljin kirahvin kaulan pituuden ja vähän päälle."
+  },
+  "more_multiple": {
+   "you": "Kuljit kirahvin kaulan pituuden yli {n} kertaa.",
+   "me": "Kuljin kirahvin kaulan pituuden yli {n} kertaa."
+  },
+  "detail": "Kaulaa on jopa 2,4 m, ja ohitit sen kokonaan. Seisovat aplodit korkeuksista."
+ },
+ "ostrich_stride": {
+  "exact": {
+   "you": "Kuljit strutsin juoksuaskelen pituuden.",
+   "me": "Kuljin strutsin juoksuaskelen pituuden."
+  },
+  "almost": {
+   "you": "Kuljit melkein strutsin juoksuaskelen pituuden.",
+   "me": "Kuljin melkein strutsin juoksuaskelen pituuden."
+  },
+  "multiple": {
+   "you": "Kuljit strutsin juoksuaskelen pituuden {n} kertaa.",
+   "me": "Kuljin strutsin juoksuaskelen pituuden {n} kertaa."
+  },
+  "almost_multiple": {
+   "you": "Kuljit strutsin juoksuaskelen pituuden melkein {n} kertaa.",
+   "me": "Kuljin strutsin juoksuaskelen pituuden melkein {n} kertaa."
+  },
+  "more": {
+   "you": "Kuljit strutsin juoksuaskelen pituuden ja vähän päälle.",
+   "me": "Kuljin strutsin juoksuaskelen pituuden ja vähän päälle."
+  },
+  "more_multiple": {
+   "you": "Kuljit strutsin juoksuaskelen pituuden yli {n} kertaa.",
+   "me": "Kuljin strutsin juoksuaskelen pituuden yli {n} kertaa."
+  },
+  "detail": "Täydessä vauhdissa strutsi ottaa jopa 5 metrin askelia. Sinä otit muutaman, ja se on sallittua."
+ },
+ "baseball_bat_length": {
+  "exact": {
+   "you": "Kuljit pisimmän sallitun baseballmailan pituuden.",
+   "me": "Kuljin pisimmän sallitun baseballmailan pituuden."
+  },
+  "almost": {
+   "you": "Kuljit melkein pisimmän sallitun baseballmailan pituuden.",
+   "me": "Kuljin melkein pisimmän sallitun baseballmailan pituuden."
+  },
+  "multiple": {
+   "you": "Kuljit pisimmän sallitun baseballmailan pituuden {n} kertaa.",
+   "me": "Kuljin pisimmän sallitun baseballmailan pituuden {n} kertaa."
+  },
+  "almost_multiple": {
+   "you": "Kuljit pisimmän sallitun baseballmailan pituuden melkein {n} kertaa.",
+   "me": "Kuljin pisimmän sallitun baseballmailan pituuden melkein {n} kertaa."
+  },
+  "more": {
+   "you": "Kuljit pisimmän sallitun baseballmailan pituuden ja vähän päälle.",
+   "me": "Kuljin pisimmän sallitun baseballmailan pituuden ja vähän päälle."
+  },
+  "more_multiple": {
+   "you": "Kuljit pisimmän sallitun baseballmailan pituuden yli {n} kertaa.",
+   "me": "Kuljin pisimmän sallitun baseballmailan pituuden yli {n} kertaa."
+  },
+  "detail": "Säännöt pysäyttävät mailan 1,07 metriin. Sinua ei pysäytä kukaan."
+ },
+ "bowling_lane_length": {
+  "exact": {
+   "you": "Kuljit keilaradan pituuden.",
+   "me": "Kuljin keilaradan pituuden."
+  },
+  "almost": {
+   "you": "Kuljit melkein keilaradan pituuden.",
+   "me": "Kuljin melkein keilaradan pituuden."
+  },
+  "multiple": {
+   "you": "Kuljit keilaradan pituuden {n} kertaa.",
+   "me": "Kuljin keilaradan pituuden {n} kertaa."
+  },
+  "almost_multiple": {
+   "you": "Kuljit keilaradan pituuden melkein {n} kertaa.",
+   "me": "Kuljin keilaradan pituuden melkein {n} kertaa."
+  },
+  "more": {
+   "you": "Kuljit keilaradan pituuden ja vähän päälle.",
+   "me": "Kuljin keilaradan pituuden ja vähän päälle."
+  },
+  "more_multiple": {
+   "you": "Kuljit keilaradan pituuden yli {n} kertaa.",
+   "me": "Kuljin keilaradan pituuden yli {n} kertaa."
+  },
+  "detail": "18,29 m virheviivalta etummaiseen keilaan. Kourua ei näy."
+ },
+ "nba_court_length": {
+  "exact": {
+   "you": "Kuljit NBA-koripallokentän pituuden.",
+   "me": "Kuljin NBA-koripallokentän pituuden."
+  },
+  "almost": {
+   "you": "Kuljit melkein NBA-koripallokentän pituuden.",
+   "me": "Kuljin melkein NBA-koripallokentän pituuden."
+  },
+  "multiple": {
+   "you": "Kuljit NBA-koripallokentän pituuden {n} kertaa.",
+   "me": "Kuljin NBA-koripallokentän pituuden {n} kertaa."
+  },
+  "almost_multiple": {
+   "you": "Kuljit NBA-koripallokentän pituuden melkein {n} kertaa.",
+   "me": "Kuljin NBA-koripallokentän pituuden melkein {n} kertaa."
+  },
+  "more": {
+   "you": "Kuljit NBA-koripallokentän pituuden ja vähän päälle.",
+   "me": "Kuljin NBA-koripallokentän pituuden ja vähän päälle."
+  },
+  "more_multiple": {
+   "you": "Kuljit NBA-koripallokentän pituuden yli {n} kertaa.",
+   "me": "Kuljin NBA-koripallokentän pituuden yli {n} kertaa."
+  },
+  "detail": "28,65 m päästä päähän. Pomputtelua ei vaadittu."
+ },
+ "blue_whale_length": {
+  "exact": {
+   "you": "Kuljit pisimmän koskaan mitatun sinivalaan pituuden.",
+   "me": "Kuljin pisimmän koskaan mitatun sinivalaan pituuden."
+  },
+  "almost": {
+   "you": "Kuljit melkein pisimmän koskaan mitatun sinivalaan pituuden.",
+   "me": "Kuljin melkein pisimmän koskaan mitatun sinivalaan pituuden."
+  },
+  "multiple": {
+   "you": "Kuljit pisimmän koskaan mitatun sinivalaan pituuden {n} kertaa.",
+   "me": "Kuljin pisimmän koskaan mitatun sinivalaan pituuden {n} kertaa."
+  },
+  "almost_multiple": {
+   "you": "Kuljit pisimmän koskaan mitatun sinivalaan pituuden melkein {n} kertaa.",
+   "me": "Kuljin pisimmän koskaan mitatun sinivalaan pituuden melkein {n} kertaa."
+  },
+  "more": {
+   "you": "Kuljit pisimmän koskaan mitatun sinivalaan pituuden ja vähän päälle.",
+   "me": "Kuljin pisimmän koskaan mitatun sinivalaan pituuden ja vähän päälle."
+  },
+  "more_multiple": {
+   "you": "Kuljit pisimmän koskaan mitatun sinivalaan pituuden yli {n} kertaa.",
+   "me": "Kuljin pisimmän koskaan mitatun sinivalaan pituuden yli {n} kertaa."
+  },
+  "detail": "29,9 m kuonosta pyrstöön. Siinä on paljon valasta."
+ },
+ "jumbo_jet_length": {
+  "exact": {
+   "you": "Kuljit jumbojetin pituuden.",
+   "me": "Kuljin jumbojetin pituuden."
+  },
+  "almost": {
+   "you": "Kuljit melkein jumbojetin pituuden.",
+   "me": "Kuljin melkein jumbojetin pituuden."
+  },
+  "multiple": {
+   "you": "Kuljit jumbojetin pituuden {n} kertaa.",
+   "me": "Kuljin jumbojetin pituuden {n} kertaa."
+  },
+  "almost_multiple": {
+   "you": "Kuljit jumbojetin pituuden melkein {n} kertaa.",
+   "me": "Kuljin jumbojetin pituuden melkein {n} kertaa."
+  },
+  "more": {
+   "you": "Kuljit jumbojetin pituuden ja vähän päälle.",
+   "me": "Kuljin jumbojetin pituuden ja vähän päälle."
+  },
+  "more_multiple": {
+   "you": "Kuljit jumbojetin pituuden yli {n} kertaa.",
+   "me": "Kuljin jumbojetin pituuden yli {n} kertaa."
+  },
+  "detail": "Boeing 747-8 on 76,25 m pitkä. Tarkastuskorttia ei tarvittu."
+ },
+ "racing_snail_hour": {
+  "exact": {
+   "you": "Kuljit kilpaetanan tunnin matkan pituuden.",
+   "me": "Kuljin kilpaetanan tunnin matkan pituuden."
+  },
+  "almost": {
+   "you": "Kuljit melkein kilpaetanan tunnin matkan pituuden.",
+   "me": "Kuljin melkein kilpaetanan tunnin matkan pituuden."
+  },
+  "multiple": {
+   "you": "Kuljit kilpaetanan tunnin matkan pituuden {n} kertaa.",
+   "me": "Kuljin kilpaetanan tunnin matkan pituuden {n} kertaa."
+  },
+  "almost_multiple": {
+   "you": "Kuljit kilpaetanan tunnin matkan pituuden melkein {n} kertaa.",
+   "me": "Kuljin kilpaetanan tunnin matkan pituuden melkein {n} kertaa."
+  },
+  "more": {
+   "you": "Kuljit kilpaetanan tunnin matkan pituuden ja vähän päälle.",
+   "me": "Kuljin kilpaetanan tunnin matkan pituuden ja vähän päälle."
+  },
+  "more_multiple": {
+   "you": "Kuljit kilpaetanan tunnin matkan pituuden yli {n} kertaa.",
+   "me": "Kuljin kilpaetanan tunnin matkan pituuden yli {n} kertaa."
+  },
+  "detail": "Kilpaetanat pystyvät 2,4 millimetriin sekunnissa. Tunnissa kertyy 8,64 m. Viuh."
+ },
+ "tortoise_ten_minutes": {
+  "exact": {
+   "you": "Kuljit jättiläiskilpikonnan kymmenen minuutin kävelyn pituuden.",
+   "me": "Kuljin jättiläiskilpikonnan kymmenen minuutin kävelyn pituuden."
+  },
+  "almost": {
+   "you": "Kuljit melkein jättiläiskilpikonnan kymmenen minuutin kävelyn pituuden.",
+   "me": "Kuljin melkein jättiläiskilpikonnan kymmenen minuutin kävelyn pituuden."
+  },
+  "multiple": {
+   "you": "Kuljit jättiläiskilpikonnan kymmenen minuutin kävelyn pituuden {n} kertaa.",
+   "me": "Kuljin jättiläiskilpikonnan kymmenen minuutin kävelyn pituuden {n} kertaa."
+  },
+  "almost_multiple": {
+   "you": "Kuljit jättiläiskilpikonnan kymmenen minuutin kävelyn pituuden melkein {n} kertaa.",
+   "me": "Kuljin jättiläiskilpikonnan kymmenen minuutin kävelyn pituuden melkein {n} kertaa."
+  },
+  "more": {
+   "you": "Kuljit jättiläiskilpikonnan kymmenen minuutin kävelyn pituuden ja vähän päälle.",
+   "me": "Kuljin jättiläiskilpikonnan kymmenen minuutin kävelyn pituuden ja vähän päälle."
+  },
+  "more_multiple": {
+   "you": "Kuljit jättiläiskilpikonnan kymmenen minuutin kävelyn pituuden yli {n} kertaa.",
+   "me": "Kuljin jättiläiskilpikonnan kymmenen minuutin kävelyn pituuden yli {n} kertaa."
+  },
+  "detail": "Galapagosinjättiläiskilpikonna köpöttelee noin 50 m kymmenessä minuutissa. Hyvässä seurassa."
+ }
+}
