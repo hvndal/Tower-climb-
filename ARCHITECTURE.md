@@ -16,7 +16,7 @@ Widgets/           iPhone widgets and Live Activity
 Shared/Code/App/   the app model: app and watch only
 Shared/Code/Extension/  also compiled into both widget extensions (must be extension safe)
 Shared/Intents/    app and iPhone widgets
-Shared/Resources/  fonts, asset catalog, privacy manifest, Localizable.xcstrings (generated)
+Shared/Resources/  fonts, asset catalog, privacy manifest, Localizable.xcstrings (generated, committed)
 Localization/<lang>/<area>.json
 AppTests/  UITests/  Config/  scripts/  .github/workflows/
 ```

@@ -1,6 +1,8 @@
 # XcodeGen project. Generate with:
 #   python3 scripts/build_strings.py && xcodegen generate
-# Factum.xcodeproj, Config/Generated/ and the *.xcstrings files are build products: never commit them.
+# Factum.xcodeproj, Config/Generated/ and the *.xcstrings files are generated from here and from
+# Localization/. They are committed so a clone builds; regenerate them after changing either, never
+# edit them by hand. The build workflow regenerates them on every run.
 name: Factum
 
 options:

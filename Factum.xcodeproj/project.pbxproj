@@ -1,0 +1,1834 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		02E61F4A1402F149400AECB3 /* RecapCardView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 74DEDCB27F2F2AFB78BA10D7 /* RecapCardView.swift */; };
+		04188E766E68E963D7F9F98B /* FactumSystem in Frameworks */ = {isa = PBXBuildFile; productRef = 2419D9669C463798CD883ABF /* FactumSystem */; };
+		049E1E0996D3F2E27D08B30E /* WatchSummaryView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 396612907C241802450153A9 /* WatchSummaryView.swift */; };
+		09C59CE9D4B324911FBEEB9D /* colosseum-from-above.jpg in Resources */ = {isa = PBXBuildFile; fileRef = 9EDFBCBFA3001D968D8E0C6B /* colosseum-from-above.jpg */; };
+		09F6DD10C379B724303D11CA /* Formatting.swift in Sources */ = {isa = PBXBuildFile; fileRef = E4603F931C00C50C9F7DCB4F /* Formatting.swift */; };
+		0B77F397835F834309C70609 /* Formatting.swift in Sources */ = {isa = PBXBuildFile; fileRef = E4603F931C00C50C9F7DCB4F /* Formatting.swift */; };
+		0DF202EDA6AC77E68684EFD9 /* RunActivityModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = B49C2C5E7BC8B53B4FB0FD11 /* RunActivityModel.swift */; };
+		0F4341CC78EF87C818A88F28 /* OFL.txt in Resources */ = {isa = PBXBuildFile; fileRef = F32D1158F89CF537988AA57D /* OFL.txt */; };
+		10DF44C811F5A8534A051E15 /* ShareLayout.swift in Sources */ = {isa = PBXBuildFile; fileRef = F68E8377B6E4C028FB122C9D /* ShareLayout.swift */; };
+		11C39646705CFCE57A3061D1 /* FactumDesign in Frameworks */ = {isa = PBXBuildFile; productRef = 8280C437F5B5AC40AE22BC45 /* FactumDesign */; };
+		128031CBBF6DB6FA0F63DF66 /* TodayWidgetViews.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1783CA88A6C8C25F4D83DD0C /* TodayWidgetViews.swift */; };
+		15913C551626CAF34F5058C4 /* Names.swift in Sources */ = {isa = PBXBuildFile; fileRef = 97ECDF9D4177C3177A5949D5 /* Names.swift */; };
+		16A59E8187B3857D96BD7806 /* PrivacyInfo.xcprivacy in Resources */ = {isa = PBXBuildFile; fileRef = A41E2B339F5C6517D9DF5A28 /* PrivacyInfo.xcprivacy */; };
+		16E871FE9FE074CE218A4442 /* OFL.txt in Resources */ = {isa = PBXBuildFile; fileRef = F32D1158F89CF537988AA57D /* OFL.txt */; };
+		16FA42984F610C5DD6893188 /* PurchaseTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3BFA33CFF4AACA895C3E65BD /* PurchaseTests.swift */; };
+		180B87A05D0BDAAD332A8D83 /* TodayContent.swift in Sources */ = {isa = PBXBuildFile; fileRef = 90DB369FD24E64D9D25CA85E /* TodayContent.swift */; };
+		188A60163F3039FA4443E762 /* PrivacyInfo.xcprivacy in Resources */ = {isa = PBXBuildFile; fileRef = A41E2B339F5C6517D9DF5A28 /* PrivacyInfo.xcprivacy */; };
+		1B4D6582EAD799CEF18AC36C /* Formatting.swift in Sources */ = {isa = PBXBuildFile; fileRef = E4603F931C00C50C9F7DCB4F /* Formatting.swift */; };
+		1B6840E09E0153DFA6B6A6AE /* FactumWidgets.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = A92C49B9062BD8B8A6DBB8CD /* FactumWidgets.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		1C0C15B41292C98A0F2642B1 /* AppModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 019770E4E95D05E5A2AC9EC5 /* AppModel.swift */; };
+		1DC4E8EE9B9A6529B4AE2D0F /* FactumContent in Frameworks */ = {isa = PBXBuildFile; productRef = 16DFA52FA07073A9DB62D69F /* FactumContent */; };
+		20E98E10D1CFDF5B5A77B53B /* snail.jpg in Resources */ = {isa = PBXBuildFile; fileRef = 39AAA907192B1DF86F1A406E /* snail.jpg */; };
+		261CAD20EB8B0A2EA0BD5054 /* RecapNameView.swift in Sources */ = {isa = PBXBuildFile; fileRef = C400447B9E73147ED10148C0 /* RecapNameView.swift */; };
+		27B85CFBB26283865B416E2C /* daily-number-stairs.jpg in Resources */ = {isa = PBXBuildFile; fileRef = F53A107D9390EED3DF0EF907 /* daily-number-stairs.jpg */; };
+		29CD077FD61B01EE4D3C9F46 /* alt-tunnel-runner.jpg in Resources */ = {isa = PBXBuildFile; fileRef = 5DD4DC4A716F252F2BC18CCD /* alt-tunnel-runner.jpg */; };
+		2A3F0FA769499017AC720C53 /* han-river-bridge.jpg in Resources */ = {isa = PBXBuildFile; fileRef = FAA5BDAA0BDDBEB45B97A36A /* han-river-bridge.jpg */; };
+		2AC9B14B81F3291CA50B183A /* watch-daily-number-stairs.jpg in Resources */ = {isa = PBXBuildFile; fileRef = 86B2B6EFAD295475B20FC960 /* watch-daily-number-stairs.jpg */; };
+		2CB458553769A93D64149093 /* Names.swift in Sources */ = {isa = PBXBuildFile; fileRef = 97ECDF9D4177C3177A5949D5 /* Names.swift */; };
+		2F48A6A0ED2A067D135CDA7A /* GoMedia.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6981FE5BCCCE100DF143FAD2 /* GoMedia.swift */; };
+		2FBC0F54ED00CB13226657DD /* ShareData.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6C18AB2B7340E207A2C412DA /* ShareData.swift */; };
+		322B6C5C6989FD9DE8AFFEAA /* watch-colosseum-from-above.jpg in Resources */ = {isa = PBXBuildFile; fileRef = 0DF56C1BA6973CA0D18FF54D /* watch-colosseum-from-above.jpg */; };
+		3267CC059849B30CCD258641 /* FactumIntents.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1D5F74C6DDF8CCA34715A50C /* FactumIntents.swift */; };
+		33263EADDADE9FA05DC79433 /* space-earth.jpg in Resources */ = {isa = PBXBuildFile; fileRef = 448B818E8E2A2AF1C797DF20 /* space-earth.jpg */; };
+		33CBF8B17637FA990214B1E2 /* WatchRootView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F64205A4A2E609A80EAB5AE6 /* WatchRootView.swift */; };
+		34E6EE2CDDAA3852FFCE9732 /* FactumIntents.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1D5F74C6DDF8CCA34715A50C /* FactumIntents.swift */; };
+		3923D583D5F9B36B98BFA3FB /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = F365E29B7C7AAEA53D06F68A /* Assets.xcassets */; };
+		3AF73B3CEA0EB240D483B04B /* feat-golden-gate.jpg in Resources */ = {isa = PBXBuildFile; fileRef = DCD00E08AA7D0FE8FE3A9798 /* feat-golden-gate.jpg */; };
+		3F7C71027B597D506A7E4BDD /* FactumDesign in Frameworks */ = {isa = PBXBuildFile; productRef = 486E9B40D9F99F895C70AC13 /* FactumDesign */; };
+		3FB9894FD7E20EBEE796679A /* StickerViews.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1590BF22F69EE51E55AD1ED7 /* StickerViews.swift */; };
+		3FE870B217F1DCBE494BB7FF /* RootView.swift in Sources */ = {isa = PBXBuildFile; fileRef = D7825901EC9639C347BD36CB /* RootView.swift */; };
+		41122F9D6B5EF74F9F287B85 /* FactumSystem in Frameworks */ = {isa = PBXBuildFile; productRef = E174AE29B480741D2267D5AA /* FactumSystem */; };
+		42600A429E8030CCCCF1C71D /* alt-orange-runner.jpg in Resources */ = {isa = PBXBuildFile; fileRef = 3D2A5DA1C5EFB85959999C86 /* alt-orange-runner.jpg */; };
+		4357B2F5B59B7084FE4ACA17 /* FactumContent in Frameworks */ = {isa = PBXBuildFile; productRef = C626BA4CE97651AB70E2D211 /* FactumContent */; };
+		4421D76DBCB7333185A96E77 /* ShareEditView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 121C96D7B3E7903817B886EE /* ShareEditView.swift */; };
+		44A33782024F041F9A96B135 /* GoLogic.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5F7707033F3D364A01F503F4 /* GoLogic.swift */; };
+		4620AB8B2A92798E97B7E5F4 /* ShareImaging.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2672D5A235054F9F803B68C5 /* ShareImaging.swift */; };
+		47BE4E75076A306CAE04E721 /* TodayWidgetState.swift in Sources */ = {isa = PBXBuildFile; fileRef = 95F9B42CDF12397970922AA6 /* TodayWidgetState.swift */; };
+		497259A75E5DBE2632D678BF /* AppFlowTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 99343406DE6EAAF7321AFDAC /* AppFlowTests.swift */; };
+		4C071A501C0AA72D3F0DA263 /* FactumWatch.app in Embed Watch Content */ = {isa = PBXBuildFile; fileRef = CD2FBAECBEC23E4BA61AB863 /* FactumWatch.app */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		4E2140A5EBA9AB1C01E5CC79 /* FactumApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = A31D848A1E475C27D0D337F7 /* FactumApp.swift */; };
+		4EC5ED3C7FF7ED7C49FCC03A /* OnboardingView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 663B457FB82FEC19850C8882 /* OnboardingView.swift */; };
+		4ECBFE75EB53451931451EB7 /* FactumUITests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8B5419E87F6266C52D1C3BF5 /* FactumUITests.swift */; };
+		4F913C2F5CE7F44136F9DD1C /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = F365E29B7C7AAEA53D06F68A /* Assets.xcassets */; };
+		511798EDCBEA1036034D8CE3 /* WatchBackdrop.swift in Sources */ = {isa = PBXBuildFile; fileRef = E2FAB0D8EF02DC3FDE0222E8 /* WatchBackdrop.swift */; };
+		5461270497294024450D3620 /* FactumRun in Frameworks */ = {isa = PBXBuildFile; productRef = 199F73F3212D67176D9E3DD9 /* FactumRun */; };
+		54C2EB391B4B8FECE702B24F /* watch-deep-diver.jpg in Resources */ = {isa = PBXBuildFile; fileRef = DBD040D3EDAD52C47841E22F /* watch-deep-diver.jpg */; };
+		56FDD4C05CC22C4D40881A6A /* ShareText.swift in Sources */ = {isa = PBXBuildFile; fileRef = 68AD040ACEB36433AB1C78F6 /* ShareText.swift */; };
+		573AE1770BE65ABF01113AA0 /* Localizable.xcstrings in Resources */ = {isa = PBXBuildFile; fileRef = C7BD8C677D1441585704CAF1 /* Localizable.xcstrings */; };
+		57FAC98C25E34AC44CC424A1 /* SharePlan.swift in Sources */ = {isa = PBXBuildFile; fileRef = 63B146496947DC1182BFE29A /* SharePlan.swift */; };
+		5A1FB3E74B2F34055272C9A6 /* watch-feat-golden-gate.jpg in Resources */ = {isa = PBXBuildFile; fileRef = D8D8381ACFD480C05DFA3303 /* watch-feat-golden-gate.jpg */; };
+		5A716F66C293256E47F3FE6A /* AppServices.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2AB0C6F790EE24E9C560A239 /* AppServices.swift */; };
+		5C13B120511B250DC2DA2622 /* PaywallAndPricingTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1A94892AB8B2C44E3637A89E /* PaywallAndPricingTests.swift */; };
+		5C44C7A1672B13A077FF7319 /* LanguageScreenshotTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = E3C115CB462A59C7252A2347 /* LanguageScreenshotTests.swift */; };
+		5E5BB58911D4D6F8F7311B3A /* ShareSystem.swift in Sources */ = {isa = PBXBuildFile; fileRef = 14FA81052C84E35EAE452101 /* ShareSystem.swift */; };
+		60185219C665860FD6A0AB17 /* FactumSystem in Frameworks */ = {isa = PBXBuildFile; productRef = 308FDA47B0EFDC2FF9859C32 /* FactumSystem */; };
+		6084B1655BEA33B24C2C2085 /* RecapPlayerView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6A33474A8B10FAAF6C3148C2 /* RecapPlayerView.swift */; };
+		640676D638801ABF7ED50125 /* InfoPlist.xcstrings in Resources */ = {isa = PBXBuildFile; fileRef = ECEC1F947406CBA3A4C32141 /* InfoPlist.xcstrings */; };
+		64A606F7113A7FDC0D3A2175 /* TodayContent.swift in Sources */ = {isa = PBXBuildFile; fileRef = 90DB369FD24E64D9D25CA85E /* TodayContent.swift */; };
+		64C1A036750BB719DF77264C /* watch-alt-tunnel-runner.jpg in Resources */ = {isa = PBXBuildFile; fileRef = 973D7FB072F0793FD1766B2C /* watch-alt-tunnel-runner.jpg */; };
+		656E28D1C9E6B4EC22FAB26A /* WatchLogic.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5283DC66AF87644DD7CC5127 /* WatchLogic.swift */; };
+		67FB84FF2324170924C519F7 /* TodayContent.swift in Sources */ = {isa = PBXBuildFile; fileRef = 90DB369FD24E64D9D25CA85E /* TodayContent.swift */; };
+		6A3ABE1F292E6C411136190D /* WatchHandoffViews.swift in Sources */ = {isa = PBXBuildFile; fileRef = BCF491B8CC9271A580EDBA03 /* WatchHandoffViews.swift */; };
+		6B1BE956379C4578EC8456F4 /* FactumCore in Frameworks */ = {isa = PBXBuildFile; productRef = 0A26E3541541D9B54DDE4B97 /* FactumCore */; };
+		6EFC187D53B7C22A3B3F253F /* FactumWatchApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 66FEBC450551226FA77D9AB0 /* FactumWatchApp.swift */; };
+		70CE7DDAB79D5B2EDB025461 /* FactumWatchWidgets.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = 7C191A5EA2C985CA8D3A3F82 /* FactumWatchWidgets.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		71F29BFEB94E36EF33A5D8CD /* TodayView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B810B4C442D17ABB51EA1EE0 /* TodayView.swift */; };
+		73AFF9BD89837D9E80E87A09 /* PrivacyInfo.xcprivacy in Resources */ = {isa = PBXBuildFile; fileRef = A41E2B339F5C6517D9DF5A28 /* PrivacyInfo.xcprivacy */; };
+		73B2F59CA8A8D619622B1153 /* AppIcon.icon in Resources */ = {isa = PBXBuildFile; fileRef = DA70C7C43695770A369E50E4 /* AppIcon.icon */; };
+		7655665A0F09112ABA6A30EA /* watch-alt-sun-runner.jpg in Resources */ = {isa = PBXBuildFile; fileRef = A17E4AC7E6BF5D759A908BA1 /* watch-alt-sun-runner.jpg */; };
+		774152510FEC7B9AB5BA052B /* GoView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 806E4EAC3C7DA55387F426DE /* GoView.swift */; };
+		7882F3131BB06A2CF551EA3A /* watch-space-earth.jpg in Resources */ = {isa = PBXBuildFile; fileRef = 178362F6832E20355E6116E9 /* watch-space-earth.jpg */; };
+		78D6BAA05AFCA29BF15D5D4F /* Archivo-Variable.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 2AF3F00F5091031E28D7D011 /* Archivo-Variable.ttf */; };
+		7A5F22B011B2AEA604DBBCF8 /* WatchGoPage.swift in Sources */ = {isa = PBXBuildFile; fileRef = CF046FA64A9D2261F73A3C10 /* WatchGoPage.swift */; };
+		7B290576ECAAADA8D59CF819 /* WatchConnectPage.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4214507C6446B9C2C2ECBA5C /* WatchConnectPage.swift */; };
+		7C251435FE2AD2E7400CAF69 /* Factum-JPN.storekit in Resources */ = {isa = PBXBuildFile; fileRef = 522802807A2410E06D9E1A77 /* Factum-JPN.storekit */; };
+		7D7003C5AF615BFE7E2D59C0 /* InfoPlist.xcstrings in Resources */ = {isa = PBXBuildFile; fileRef = 7EC9E05796B0E7BE74C08B34 /* InfoPlist.xcstrings */; };
+		7E499B5C27C1494041E4ED33 /* OFL.txt in Resources */ = {isa = PBXBuildFile; fileRef = F32D1158F89CF537988AA57D /* OFL.txt */; };
+		7FF3B0C9B08BABC7251529DB /* Localizable.xcstrings in Resources */ = {isa = PBXBuildFile; fileRef = C7BD8C677D1441585704CAF1 /* Localizable.xcstrings */; };
+		88147089EAD13F87A19F8082 /* TodayRevealPhase.swift in Sources */ = {isa = PBXBuildFile; fileRef = 217272E583408BF06DE7C04F /* TodayRevealPhase.swift */; };
+		88668F8F6AF27E4CA566B181 /* GoLiveBar.swift in Sources */ = {isa = PBXBuildFile; fileRef = B6AA33A16474B3C6D4751A0C /* GoLiveBar.swift */; };
+		898C02780ACBAB0793D21ACD /* GoTargetSheet.swift in Sources */ = {isa = PBXBuildFile; fileRef = 88A9AC36F361B85021648982 /* GoTargetSheet.swift */; };
+		8A7C179A9E50F2C3ED4DBC11 /* deep-diver.jpg in Resources */ = {isa = PBXBuildFile; fileRef = 0EC3FE1BFB738AE5314C0518 /* deep-diver.jpg */; };
+		8BBDD0D35D931806564AC70D /* PaywallView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B42004BCA91BE9D0C7BC2807 /* PaywallView.swift */; };
+		8DAC378AD2F69F5C00724A12 /* watch-yamanote-train.jpg in Resources */ = {isa = PBXBuildFile; fileRef = 618A365D27FFECEEAC05FB85 /* watch-yamanote-train.jpg */; };
+		8E2B730B737225275A1B1BB9 /* RecapScene.swift in Sources */ = {isa = PBXBuildFile; fileRef = D6A6656A74FE949020A1D809 /* RecapScene.swift */; };
+		8EF80DBF4BFFE0A1DD3984E7 /* ShareMaker.swift in Sources */ = {isa = PBXBuildFile; fileRef = 845B732AB20E7D2A7E2CD9D6 /* ShareMaker.swift */; };
+		90916DEDAB3B0F1CC3F5B019 /* Archivo-Variable.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 2AF3F00F5091031E28D7D011 /* Archivo-Variable.ttf */; };
+		9144889505F2AF8B18350F61 /* FactumContent in Frameworks */ = {isa = PBXBuildFile; productRef = CC6A65AA59E62307E4A876D3 /* FactumContent */; };
+		93C1E00A6FA75C06BA1B5A19 /* FactumComplications.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3A63D7FEC7441C23D08F4264 /* FactumComplications.swift */; };
+		94622518DFF9B66E30413ED2 /* FactumRun in Frameworks */ = {isa = PBXBuildFile; productRef = 7679849729A9CF84CA65FFC5 /* FactumRun */; };
+		94CBD16A55E991F2553833E5 /* Support.swift in Sources */ = {isa = PBXBuildFile; fileRef = 80CE6EE70ABFBE5A5307129A /* Support.swift */; };
+		9582AF343980786E9FFEA34B /* RunLiveActivity.swift in Sources */ = {isa = PBXBuildFile; fileRef = 33A65DDA28D15E18D5B3591A /* RunLiveActivity.swift */; };
+		95890C3B6EA7FBAB438B8090 /* deep-diver.jpg in Resources */ = {isa = PBXBuildFile; fileRef = 0EC3FE1BFB738AE5314C0518 /* deep-diver.jpg */; };
+		96C99FD6512B54993D98F5C8 /* TodayReveal.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8730086C1B6FBA970DF25D53 /* TodayReveal.swift */; };
+		977139943FEB36022CC1BAE8 /* ShareCardView.swift in Sources */ = {isa = PBXBuildFile; fileRef = CFF7F5FD346CDC01E79B79DE /* ShareCardView.swift */; };
+		9775FDE60010C274337C74BA /* watch-feat-colosseum.jpg in Resources */ = {isa = PBXBuildFile; fileRef = 6E15236D3A55516031297690 /* watch-feat-colosseum.jpg */; };
+		99032434B891C61B965DB77E /* ProLegalLinks.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6390EC4250B75E5C1E3A881A /* ProLegalLinks.swift */; };
+		9B1F0E165A442C858E2A9EEB /* FactumContent in Frameworks */ = {isa = PBXBuildFile; productRef = 5F00A5AE44AA606BED39E8BC /* FactumContent */; };
+		9C50DB256325F1E2155ACC7B /* Factum.storekit in Resources */ = {isa = PBXBuildFile; fileRef = D6175C4B77279B81CAED1A58 /* Factum.storekit */; };
+		9DD2D1B8BF90E8AE891C38F9 /* yamanote-train.jpg in Resources */ = {isa = PBXBuildFile; fileRef = 5FCBB4E624F564DABEE38B12 /* yamanote-train.jpg */; };
+		9E482E00B3687EB3B8F11FFE /* onboarding-teal-runner.jpg in Resources */ = {isa = PBXBuildFile; fileRef = B1DDAE3358313587FD5E92DA /* onboarding-teal-runner.jpg */; };
+		9F3D8443444BA38140B5BB0D /* DemoData.swift in Sources */ = {isa = PBXBuildFile; fileRef = 03F6FBA71650B9F42C6C662C /* DemoData.swift */; };
+		A48170CB4A1C83CCA44DB6A1 /* Archivo-Variable.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 2AF3F00F5091031E28D7D011 /* Archivo-Variable.ttf */; };
+		A5BA1C6875EA360BE387A0D7 /* Localizable.xcstrings in Resources */ = {isa = PBXBuildFile; fileRef = C7BD8C677D1441585704CAF1 /* Localizable.xcstrings */; };
+		A6D86396CBD23698F07CC97F /* ShareViews.swift in Sources */ = {isa = PBXBuildFile; fileRef = 41767A67FE9F01C98E425907 /* ShareViews.swift */; };
+		A8AE11C77D97779FB9D3A589 /* feat-colosseum.jpg in Resources */ = {isa = PBXBuildFile; fileRef = 7A23AF85AAAAA4B70E1FCEE4 /* feat-colosseum.jpg */; };
+		A95BB0464250E74EE9B92E9A /* GoRunAccessory.swift in Sources */ = {isa = PBXBuildFile; fileRef = CE62ADFB5E15D012B20D9011 /* GoRunAccessory.swift */; };
+		A9F5424A8BAE232031417956 /* FactumWidgetsBundle.swift in Sources */ = {isa = PBXBuildFile; fileRef = 227992604E25A8041AB57300 /* FactumWidgetsBundle.swift */; };
+		AA146DA9DEB1A6D768304A0F /* RecapStory.swift in Sources */ = {isa = PBXBuildFile; fileRef = 50B683328E946DC95B9074D8 /* RecapStory.swift */; };
+		AA73F0FECA56A0B7F7DF2808 /* FactumShortcuts.swift in Sources */ = {isa = PBXBuildFile; fileRef = B05886C5253E4073721835D9 /* FactumShortcuts.swift */; };
+		ABE1DE0CF038F8296905F6EB /* Names.swift in Sources */ = {isa = PBXBuildFile; fileRef = 97ECDF9D4177C3177A5949D5 /* Names.swift */; };
+		AC10FCE3AB1027F9AD520FC2 /* GoFinishView.swift in Sources */ = {isa = PBXBuildFile; fileRef = D5C6A798D5EB7B2BA859F01C /* GoFinishView.swift */; };
+		AD4F3802DDBB2F2042C4E7E8 /* TodayRevealClock.swift in Sources */ = {isa = PBXBuildFile; fileRef = D63A493EA983CB83D51299AB /* TodayRevealClock.swift */; };
+		AD5C27791BAACB196A48CBFB /* ShareImageTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1A3CD89C05C07A4BB7C22DA4 /* ShareImageTests.swift */; };
+		AF26E12AA20AAA395D3666A8 /* alt-orange-runner.jpg in Resources */ = {isa = PBXBuildFile; fileRef = 3D2A5DA1C5EFB85959999C86 /* alt-orange-runner.jpg */; };
+		B5D134F00123D8213B0BFA32 /* FactumTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = F253CC7D2F5A2CB570C410EE /* FactumTests.swift */; };
+		B7411D5D5D27EE176E5A26E9 /* FactumCore in Frameworks */ = {isa = PBXBuildFile; productRef = 4C331A2464B9921385A25ED8 /* FactumCore */; };
+		B746B90295B2FD447C7493D1 /* RecapWriter.swift in Sources */ = {isa = PBXBuildFile; fileRef = DF688A990EB6AA5797B90B14 /* RecapWriter.swift */; };
+		B7DF73142F87CFFF73D1A105 /* GoLiveView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 99029D45A23CBB87157DC7E3 /* GoLiveView.swift */; };
+		BA78223E47AE6189CEF58EA2 /* FactumCore in Frameworks */ = {isa = PBXBuildFile; productRef = 99ABC3958554165B50033422 /* FactumCore */; };
+		BC6F43B93A23A31C36EB6CC5 /* PrivacyInfo.xcprivacy in Resources */ = {isa = PBXBuildFile; fileRef = A41E2B339F5C6517D9DF5A28 /* PrivacyInfo.xcprivacy */; };
+		BCA6BB606DD32DFADF564AE7 /* WatchRunView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8BAC2353089F3639C2FDFAC5 /* WatchRunView.swift */; };
+		BCCC9112B16A21E45689AC91 /* daily-number-stairs.jpg in Resources */ = {isa = PBXBuildFile; fileRef = F53A107D9390EED3DF0EF907 /* daily-number-stairs.jpg */; };
+		BF339DE26332923CCAB205C7 /* space-earth.jpg in Resources */ = {isa = PBXBuildFile; fileRef = 448B818E8E2A2AF1C797DF20 /* space-earth.jpg */; };
+		BFC47DF07A416A02CE47F292 /* TodayBackground.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6A40AB9946FBCCA3CC635E42 /* TodayBackground.swift */; };
+		C0AE6A3EFC7EFDD0D016E7F7 /* GoStartView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A5DF717541A311435FE1B1B0 /* GoStartView.swift */; };
+		C0FE517F9BCC19A09D61875C /* FactumCore in Frameworks */ = {isa = PBXBuildFile; productRef = C85150A01D31931E634E24D5 /* FactumCore */; };
+		C36E208245D70A06032713FC /* watch-han-river-bridge.jpg in Resources */ = {isa = PBXBuildFile; fileRef = 0CBBFDD1C22CD5EAD7DBE3E4 /* watch-han-river-bridge.jpg */; };
+		C3ADDFF037307BC44BEC9756 /* alt-sun-runner.jpg in Resources */ = {isa = PBXBuildFile; fileRef = 3E5BBA231675EE8B04D6D5F5 /* alt-sun-runner.jpg */; };
+		C72BC3C15CDDAC742016D019 /* colosseum-from-above.jpg in Resources */ = {isa = PBXBuildFile; fileRef = 9EDFBCBFA3001D968D8E0C6B /* colosseum-from-above.jpg */; };
+		C839055E04500649D8F7ACF9 /* PaywallPlans.swift in Sources */ = {isa = PBXBuildFile; fileRef = FB461E1DB05DBA89793EDC15 /* PaywallPlans.swift */; };
+		C8AB71B74E7DF20BFD8E4104 /* tokyo-tower.jpg in Resources */ = {isa = PBXBuildFile; fileRef = 62163E8332EC331A44197AE2 /* tokyo-tower.jpg */; };
+		C8F97908F98B6D2AC5835CF1 /* ComplicationState.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2ECBB9530FDB39BDA35F9210 /* ComplicationState.swift */; };
+		CBC0089F8B94F3254F76700C /* OFL.txt in Resources */ = {isa = PBXBuildFile; fileRef = F32D1158F89CF537988AA57D /* OFL.txt */; };
+		CEF9F4FA62A512B3C500FD3A /* watch-onboarding-teal-runner.jpg in Resources */ = {isa = PBXBuildFile; fileRef = A1CEDE2BDA4CEADC660BEE56 /* watch-onboarding-teal-runner.jpg */; };
+		D037D1729EBBF2FFF8E55FBB /* alt-tunnel-runner.jpg in Resources */ = {isa = PBXBuildFile; fileRef = 5DD4DC4A716F252F2BC18CCD /* alt-tunnel-runner.jpg */; };
+		D0F6F26980A46251D6F8E057 /* CollectionPhoto.swift in Sources */ = {isa = PBXBuildFile; fileRef = 89F37321CE9AAB1DDF9EDA9E /* CollectionPhoto.swift */; };
+		D202E1E2AC35736F03561D74 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = F365E29B7C7AAEA53D06F68A /* Assets.xcassets */; };
+		D49256AF5FE1894F563F6735 /* snail.jpg in Resources */ = {isa = PBXBuildFile; fileRef = 39AAA907192B1DF86F1A406E /* snail.jpg */; };
+		D60D588ABFE6B38805E0D493 /* han-river-bridge.jpg in Resources */ = {isa = PBXBuildFile; fileRef = FAA5BDAA0BDDBEB45B97A36A /* han-river-bridge.jpg */; };
+		D739E2956337BF339FC43229 /* AppIcon.icon in Resources */ = {isa = PBXBuildFile; fileRef = 8F8B0714B0240A63E9EFFD1E /* AppIcon.icon */; };
+		DAD17A1FE1B3CAAE57E2FD46 /* FactumContent in Frameworks */ = {isa = PBXBuildFile; productRef = B05F57E98D4A5E3AA33527B5 /* FactumContent */; };
+		DB5C0F5AA191E9F259BB267A /* Archivo-Variable.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 2AF3F00F5091031E28D7D011 /* Archivo-Variable.ttf */; };
+		DDD3D4E4D8D28CE5E8E75F38 /* feat-golden-gate.jpg in Resources */ = {isa = PBXBuildFile; fileRef = DCD00E08AA7D0FE8FE3A9798 /* feat-golden-gate.jpg */; };
+		E0BDA11D7BA28C1114B19832 /* DemoData.swift in Sources */ = {isa = PBXBuildFile; fileRef = 03F6FBA71650B9F42C6C662C /* DemoData.swift */; };
+		E18F9B5EEEED4837A1EB4DF7 /* watch-alt-orange-runner.jpg in Resources */ = {isa = PBXBuildFile; fileRef = E1F3C69B836791F3FF61B701 /* watch-alt-orange-runner.jpg */; };
+		E236D3AD2205682D86973D8E /* CollectionDetailView.swift in Sources */ = {isa = PBXBuildFile; fileRef = D30E286EFBC72253DD68C8E9 /* CollectionDetailView.swift */; };
+		E2756BEAA7DDF80990BF3D9D /* FactumCore in Frameworks */ = {isa = PBXBuildFile; productRef = DEE95180BCE933DAD3016B5E /* FactumCore */; };
+		E404E3622B202B9B532AE3B2 /* onboarding-teal-runner.jpg in Resources */ = {isa = PBXBuildFile; fileRef = B1DDAE3358313587FD5E92DA /* onboarding-teal-runner.jpg */; };
+		E42DBB7B42EAFA240AC76E49 /* TodayStory.swift in Sources */ = {isa = PBXBuildFile; fileRef = 841484EE7DC749128490DB47 /* TodayStory.swift */; };
+		E6294D8330A0F6F571E28DFA /* CollectionShelf.swift in Sources */ = {isa = PBXBuildFile; fileRef = CD891A04971A8DDFB2AD3045 /* CollectionShelf.swift */; };
+		E68E33F434CB6DE219C4DAC9 /* yamanote-train.jpg in Resources */ = {isa = PBXBuildFile; fileRef = 5FCBB4E624F564DABEE38B12 /* yamanote-train.jpg */; };
+		E6D6453EE6BE34A288D2B100 /* RecapArtwork.swift in Sources */ = {isa = PBXBuildFile; fileRef = B37CCFAEEA10C779CF56428C /* RecapArtwork.swift */; };
+		E75B153C19F670B8A48C4F21 /* AppServices.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2AB0C6F790EE24E9C560A239 /* AppServices.swift */; };
+		E81EDC327071C232F6419B5B /* feat-colosseum.jpg in Resources */ = {isa = PBXBuildFile; fileRef = 7A23AF85AAAAA4B70E1FCEE4 /* feat-colosseum.jpg */; };
+		E91C748E45EE9CAA2D0C08C3 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = F365E29B7C7AAEA53D06F68A /* Assets.xcassets */; };
+		EB23E443357220C4E45324FE /* TodayWidget.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6C88ECABAE5DE9CD7D50D9F5 /* TodayWidget.swift */; };
+		ED412773964EB094891DBF15 /* CollectionView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F1196071381B91EE67E0EDB3 /* CollectionView.swift */; };
+		EEC31C21F9731708CB798973 /* TodayContent.swift in Sources */ = {isa = PBXBuildFile; fileRef = 90DB369FD24E64D9D25CA85E /* TodayContent.swift */; };
+		F12C8A21CDFA8D7F28E5E568 /* FactumSystem in Frameworks */ = {isa = PBXBuildFile; productRef = BF8E963B1CE13C2C63BE38B6 /* FactumSystem */; };
+		F18740F19BED210A64F48397 /* AppModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 019770E4E95D05E5A2AC9EC5 /* AppModel.swift */; };
+		F1CC0CC26F039F9CE63E9D07 /* AppShortcuts.xcstrings in Resources */ = {isa = PBXBuildFile; fileRef = 6D1B74B601C9671DF0CCF0E1 /* AppShortcuts.xcstrings */; };
+		F384EE1462259F9626A0DCD6 /* watch-snail.jpg in Resources */ = {isa = PBXBuildFile; fileRef = 290C319960221CBFE3A8F4B8 /* watch-snail.jpg */; };
+		F55337E5F9F1A0512EBB984A /* IDENTIFIERS.md in Resources */ = {isa = PBXBuildFile; fileRef = C96ACCD6575886E353416F5D /* IDENTIFIERS.md */; };
+		F707103A9BD2B4B2E0E743F6 /* Formatting.swift in Sources */ = {isa = PBXBuildFile; fileRef = E4603F931C00C50C9F7DCB4F /* Formatting.swift */; };
+		F743F2B818B4EC1956890723 /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4CDAA797B414829CABD9C65C /* SettingsView.swift */; };
+		F7467498A6EC85FD45F97105 /* tokyo-tower.jpg in Resources */ = {isa = PBXBuildFile; fileRef = 62163E8332EC331A44197AE2 /* tokyo-tower.jpg */; };
+		F7CFF05CCF96159756091FCC /* FactumDesign in Frameworks */ = {isa = PBXBuildFile; productRef = 548776994BE41C0D13367B5F /* FactumDesign */; };
+		F8A51F284BE303DE8E460096 /* Factum-BRA.storekit in Resources */ = {isa = PBXBuildFile; fileRef = 8EB9DFD5BB8C053954D22702 /* Factum-BRA.storekit */; };
+		F9038D4A2A1E75A1986EF2D9 /* Localizable.xcstrings in Resources */ = {isa = PBXBuildFile; fileRef = C7BD8C677D1441585704CAF1 /* Localizable.xcstrings */; };
+		FA3002B753C32EA292492A5F /* FactumDesign in Frameworks */ = {isa = PBXBuildFile; productRef = 0C77EB093E41F3B8B3ACFE6C /* FactumDesign */; };
+		FAA2499DB8AFA030D8DFDF94 /* watch-tokyo-tower.jpg in Resources */ = {isa = PBXBuildFile; fileRef = F142355E33D69EF0CAFF6915 /* watch-tokyo-tower.jpg */; };
+		FB653D956E7BD65FE824A8B9 /* Names.swift in Sources */ = {isa = PBXBuildFile; fileRef = 97ECDF9D4177C3177A5949D5 /* Names.swift */; };
+		FB98B42DD0F0BE755713C9B3 /* SettingsPages.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9F41C564AEE184884377FD60 /* SettingsPages.swift */; };
+		FD37E73AB275067D80297725 /* alt-sun-runner.jpg in Resources */ = {isa = PBXBuildFile; fileRef = 3E5BBA231675EE8B04D6D5F5 /* alt-sun-runner.jpg */; };
+		FED71BD810281D7B74D96884 /* WatchTodayPages.swift in Sources */ = {isa = PBXBuildFile; fileRef = BAE8FAE69D6EFC242A8B2B90 /* WatchTodayPages.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		421FDE69614A09C0D1305E92 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 1F4850D60319F0F60A865FEB /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 774D6466D1E16B9D4D58AB61;
+			remoteInfo = FactumWidgets;
+		};
+		73B70281D462907744E911F7 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 1F4850D60319F0F60A865FEB /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 4C800FCB744FC0426C78AE2C;
+			remoteInfo = Factum;
+		};
+		8DF9955F5B1BD65D7FCE0232 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 1F4850D60319F0F60A865FEB /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 7E50B46608E4385BD010137B;
+			remoteInfo = FactumWatchWidgets;
+		};
+		967AD6ED5F7900F24BC14D48 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 1F4850D60319F0F60A865FEB /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = E1A4B4733BF820FF19A9E3AB;
+			remoteInfo = FactumWatch;
+		};
+		A02A6A1D6B4529942F12D832 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 1F4850D60319F0F60A865FEB /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 4C800FCB744FC0426C78AE2C;
+			remoteInfo = Factum;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		28891FDC6C6163B1C1078E62 /* Embed Foundation Extensions */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 13;
+			files = (
+				1B6840E09E0153DFA6B6A6AE /* FactumWidgets.appex in Embed Foundation Extensions */,
+			);
+			name = "Embed Foundation Extensions";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		550AB05C5B968541396B4C78 /* Embed Foundation Extensions */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 13;
+			files = (
+				70CE7DDAB79D5B2EDB025461 /* FactumWatchWidgets.appex in Embed Foundation Extensions */,
+			);
+			name = "Embed Foundation Extensions";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		AF02DFF347676300EE76C55D /* Embed Watch Content */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "$(CONTENTS_FOLDER_PATH)/Watch";
+			dstSubfolderSpec = 16;
+			files = (
+				4C071A501C0AA72D3F0DA263 /* FactumWatch.app in Embed Watch Content */,
+			);
+			name = "Embed Watch Content";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
+/* Begin PBXFileReference section */
+		019770E4E95D05E5A2AC9EC5 /* AppModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppModel.swift; sourceTree = "<group>"; };
+		03F6FBA71650B9F42C6C662C /* DemoData.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DemoData.swift; sourceTree = "<group>"; };
+		0CBBFDD1C22CD5EAD7DBE3E4 /* watch-han-river-bridge.jpg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = "watch-han-river-bridge.jpg"; sourceTree = "<group>"; };
+		0DF56C1BA6973CA0D18FF54D /* watch-colosseum-from-above.jpg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = "watch-colosseum-from-above.jpg"; sourceTree = "<group>"; };
+		0EC3FE1BFB738AE5314C0518 /* deep-diver.jpg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = "deep-diver.jpg"; sourceTree = "<group>"; };
+		121C96D7B3E7903817B886EE /* ShareEditView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ShareEditView.swift; sourceTree = "<group>"; };
+		14FA81052C84E35EAE452101 /* ShareSystem.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ShareSystem.swift; sourceTree = "<group>"; };
+		1590BF22F69EE51E55AD1ED7 /* StickerViews.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StickerViews.swift; sourceTree = "<group>"; };
+		178362F6832E20355E6116E9 /* watch-space-earth.jpg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = "watch-space-earth.jpg"; sourceTree = "<group>"; };
+		1783CA88A6C8C25F4D83DD0C /* TodayWidgetViews.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TodayWidgetViews.swift; sourceTree = "<group>"; };
+		1A3CD89C05C07A4BB7C22DA4 /* ShareImageTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ShareImageTests.swift; sourceTree = "<group>"; };
+		1A94892AB8B2C44E3637A89E /* PaywallAndPricingTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PaywallAndPricingTests.swift; sourceTree = "<group>"; };
+		1D5F74C6DDF8CCA34715A50C /* FactumIntents.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FactumIntents.swift; sourceTree = "<group>"; };
+		217272E583408BF06DE7C04F /* TodayRevealPhase.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TodayRevealPhase.swift; sourceTree = "<group>"; };
+		227992604E25A8041AB57300 /* FactumWidgetsBundle.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FactumWidgetsBundle.swift; sourceTree = "<group>"; };
+		2672D5A235054F9F803B68C5 /* ShareImaging.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ShareImaging.swift; sourceTree = "<group>"; };
+		290C319960221CBFE3A8F4B8 /* watch-snail.jpg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = "watch-snail.jpg"; sourceTree = "<group>"; };
+		2AB0C6F790EE24E9C560A239 /* AppServices.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppServices.swift; sourceTree = "<group>"; };
+		2AF3F00F5091031E28D7D011 /* Archivo-Variable.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "Archivo-Variable.ttf"; sourceTree = "<group>"; };
+		2ECBB9530FDB39BDA35F9210 /* ComplicationState.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ComplicationState.swift; sourceTree = "<group>"; };
+		33A65DDA28D15E18D5B3591A /* RunLiveActivity.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RunLiveActivity.swift; sourceTree = "<group>"; };
+		396612907C241802450153A9 /* WatchSummaryView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WatchSummaryView.swift; sourceTree = "<group>"; };
+		39AAA907192B1DF86F1A406E /* snail.jpg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = snail.jpg; sourceTree = "<group>"; };
+		3A63D7FEC7441C23D08F4264 /* FactumComplications.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FactumComplications.swift; sourceTree = "<group>"; };
+		3BFA33CFF4AACA895C3E65BD /* PurchaseTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PurchaseTests.swift; sourceTree = "<group>"; };
+		3D2A5DA1C5EFB85959999C86 /* alt-orange-runner.jpg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = "alt-orange-runner.jpg"; sourceTree = "<group>"; };
+		3E5BBA231675EE8B04D6D5F5 /* alt-sun-runner.jpg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = "alt-sun-runner.jpg"; sourceTree = "<group>"; };
+		41767A67FE9F01C98E425907 /* ShareViews.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ShareViews.swift; sourceTree = "<group>"; };
+		4214507C6446B9C2C2ECBA5C /* WatchConnectPage.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WatchConnectPage.swift; sourceTree = "<group>"; };
+		448B818E8E2A2AF1C797DF20 /* space-earth.jpg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = "space-earth.jpg"; sourceTree = "<group>"; };
+		48D1C07E097EFBA30B7418AE /* FactumUITests.xctest */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.cfbundle; path = FactumUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		4CDAA797B414829CABD9C65C /* SettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsView.swift; sourceTree = "<group>"; };
+		50B683328E946DC95B9074D8 /* RecapStory.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RecapStory.swift; sourceTree = "<group>"; };
+		522802807A2410E06D9E1A77 /* Factum-JPN.storekit */ = {isa = PBXFileReference; path = "Factum-JPN.storekit"; sourceTree = "<group>"; };
+		5283DC66AF87644DD7CC5127 /* WatchLogic.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WatchLogic.swift; sourceTree = "<group>"; };
+		599981657C753AACD2C402B9 /* FactumTests.xctest */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.cfbundle; path = FactumTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		5DD4DC4A716F252F2BC18CCD /* alt-tunnel-runner.jpg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = "alt-tunnel-runner.jpg"; sourceTree = "<group>"; };
+		5F7707033F3D364A01F503F4 /* GoLogic.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GoLogic.swift; sourceTree = "<group>"; };
+		5FCBB4E624F564DABEE38B12 /* yamanote-train.jpg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = "yamanote-train.jpg"; sourceTree = "<group>"; };
+		618A365D27FFECEEAC05FB85 /* watch-yamanote-train.jpg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = "watch-yamanote-train.jpg"; sourceTree = "<group>"; };
+		62163E8332EC331A44197AE2 /* tokyo-tower.jpg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = "tokyo-tower.jpg"; sourceTree = "<group>"; };
+		6390EC4250B75E5C1E3A881A /* ProLegalLinks.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProLegalLinks.swift; sourceTree = "<group>"; };
+		63B146496947DC1182BFE29A /* SharePlan.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SharePlan.swift; sourceTree = "<group>"; };
+		663B457FB82FEC19850C8882 /* OnboardingView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OnboardingView.swift; sourceTree = "<group>"; };
+		66FEBC450551226FA77D9AB0 /* FactumWatchApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FactumWatchApp.swift; sourceTree = "<group>"; };
+		68AD040ACEB36433AB1C78F6 /* ShareText.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ShareText.swift; sourceTree = "<group>"; };
+		6981FE5BCCCE100DF143FAD2 /* GoMedia.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GoMedia.swift; sourceTree = "<group>"; };
+		6A33474A8B10FAAF6C3148C2 /* RecapPlayerView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RecapPlayerView.swift; sourceTree = "<group>"; };
+		6A40AB9946FBCCA3CC635E42 /* TodayBackground.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TodayBackground.swift; sourceTree = "<group>"; };
+		6C18AB2B7340E207A2C412DA /* ShareData.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ShareData.swift; sourceTree = "<group>"; };
+		6C88ECABAE5DE9CD7D50D9F5 /* TodayWidget.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TodayWidget.swift; sourceTree = "<group>"; };
+		6D1B74B601C9671DF0CCF0E1 /* AppShortcuts.xcstrings */ = {isa = PBXFileReference; lastKnownFileType = text.json.xcstrings; path = AppShortcuts.xcstrings; sourceTree = "<group>"; };
+		6E15236D3A55516031297690 /* watch-feat-colosseum.jpg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = "watch-feat-colosseum.jpg"; sourceTree = "<group>"; };
+		74DEDCB27F2F2AFB78BA10D7 /* RecapCardView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RecapCardView.swift; sourceTree = "<group>"; };
+		7A23AF85AAAAA4B70E1FCEE4 /* feat-colosseum.jpg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = "feat-colosseum.jpg"; sourceTree = "<group>"; };
+		7C191A5EA2C985CA8D3A3F82 /* FactumWatchWidgets.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = FactumWatchWidgets.appex; sourceTree = BUILT_PRODUCTS_DIR; };
+		7EC9E05796B0E7BE74C08B34 /* InfoPlist.xcstrings */ = {isa = PBXFileReference; lastKnownFileType = text.json.xcstrings; path = InfoPlist.xcstrings; sourceTree = "<group>"; };
+		806E4EAC3C7DA55387F426DE /* GoView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GoView.swift; sourceTree = "<group>"; };
+		80CE6EE70ABFBE5A5307129A /* Support.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Support.swift; sourceTree = "<group>"; };
+		841484EE7DC749128490DB47 /* TodayStory.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TodayStory.swift; sourceTree = "<group>"; };
+		845B732AB20E7D2A7E2CD9D6 /* ShareMaker.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ShareMaker.swift; sourceTree = "<group>"; };
+		86B2B6EFAD295475B20FC960 /* watch-daily-number-stairs.jpg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = "watch-daily-number-stairs.jpg"; sourceTree = "<group>"; };
+		8730086C1B6FBA970DF25D53 /* TodayReveal.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TodayReveal.swift; sourceTree = "<group>"; };
+		88A9AC36F361B85021648982 /* GoTargetSheet.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GoTargetSheet.swift; sourceTree = "<group>"; };
+		89F37321CE9AAB1DDF9EDA9E /* CollectionPhoto.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CollectionPhoto.swift; sourceTree = "<group>"; };
+		8B5419E87F6266C52D1C3BF5 /* FactumUITests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FactumUITests.swift; sourceTree = "<group>"; };
+		8BAC2353089F3639C2FDFAC5 /* WatchRunView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WatchRunView.swift; sourceTree = "<group>"; };
+		8EB9DFD5BB8C053954D22702 /* Factum-BRA.storekit */ = {isa = PBXFileReference; path = "Factum-BRA.storekit"; sourceTree = "<group>"; };
+		8F8B0714B0240A63E9EFFD1E /* AppIcon.icon */ = {isa = PBXFileReference; lastKnownFileType = wrapper.icon; path = AppIcon.icon; sourceTree = "<group>"; };
+		90DB369FD24E64D9D25CA85E /* TodayContent.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TodayContent.swift; sourceTree = "<group>"; };
+		95F9B42CDF12397970922AA6 /* TodayWidgetState.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TodayWidgetState.swift; sourceTree = "<group>"; };
+		973D7FB072F0793FD1766B2C /* watch-alt-tunnel-runner.jpg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = "watch-alt-tunnel-runner.jpg"; sourceTree = "<group>"; };
+		97ECDF9D4177C3177A5949D5 /* Names.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Names.swift; sourceTree = "<group>"; };
+		99029D45A23CBB87157DC7E3 /* GoLiveView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GoLiveView.swift; sourceTree = "<group>"; };
+		99343406DE6EAAF7321AFDAC /* AppFlowTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppFlowTests.swift; sourceTree = "<group>"; };
+		9EDFBCBFA3001D968D8E0C6B /* colosseum-from-above.jpg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = "colosseum-from-above.jpg"; sourceTree = "<group>"; };
+		9F3A8DB91FCF6CFF70138D44 /* FactumKit */ = {isa = PBXFileReference; lastKnownFileType = folder; name = FactumKit; path = FactumKit; sourceTree = SOURCE_ROOT; };
+		9F41C564AEE184884377FD60 /* SettingsPages.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsPages.swift; sourceTree = "<group>"; };
+		A17E4AC7E6BF5D759A908BA1 /* watch-alt-sun-runner.jpg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = "watch-alt-sun-runner.jpg"; sourceTree = "<group>"; };
+		A1CEDE2BDA4CEADC660BEE56 /* watch-onboarding-teal-runner.jpg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = "watch-onboarding-teal-runner.jpg"; sourceTree = "<group>"; };
+		A31D848A1E475C27D0D337F7 /* FactumApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FactumApp.swift; sourceTree = "<group>"; };
+		A41E2B339F5C6517D9DF5A28 /* PrivacyInfo.xcprivacy */ = {isa = PBXFileReference; path = PrivacyInfo.xcprivacy; sourceTree = "<group>"; };
+		A5DF717541A311435FE1B1B0 /* GoStartView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GoStartView.swift; sourceTree = "<group>"; };
+		A92C49B9062BD8B8A6DBB8CD /* FactumWidgets.appex */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = "wrapper.app-extension"; path = FactumWidgets.appex; sourceTree = BUILT_PRODUCTS_DIR; };
+		B05886C5253E4073721835D9 /* FactumShortcuts.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FactumShortcuts.swift; sourceTree = "<group>"; };
+		B1DDAE3358313587FD5E92DA /* onboarding-teal-runner.jpg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = "onboarding-teal-runner.jpg"; sourceTree = "<group>"; };
+		B37CCFAEEA10C779CF56428C /* RecapArtwork.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RecapArtwork.swift; sourceTree = "<group>"; };
+		B42004BCA91BE9D0C7BC2807 /* PaywallView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PaywallView.swift; sourceTree = "<group>"; };
+		B49C2C5E7BC8B53B4FB0FD11 /* RunActivityModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RunActivityModel.swift; sourceTree = "<group>"; };
+		B6AA33A16474B3C6D4751A0C /* GoLiveBar.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GoLiveBar.swift; sourceTree = "<group>"; };
+		B810B4C442D17ABB51EA1EE0 /* TodayView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TodayView.swift; sourceTree = "<group>"; };
+		BAE8FAE69D6EFC242A8B2B90 /* WatchTodayPages.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WatchTodayPages.swift; sourceTree = "<group>"; };
+		BCF491B8CC9271A580EDBA03 /* WatchHandoffViews.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WatchHandoffViews.swift; sourceTree = "<group>"; };
+		C400447B9E73147ED10148C0 /* RecapNameView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RecapNameView.swift; sourceTree = "<group>"; };
+		C7BD8C677D1441585704CAF1 /* Localizable.xcstrings */ = {isa = PBXFileReference; lastKnownFileType = text.json.xcstrings; path = Localizable.xcstrings; sourceTree = "<group>"; };
+		C96ACCD6575886E353416F5D /* IDENTIFIERS.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = IDENTIFIERS.md; sourceTree = "<group>"; };
+		CD2FBAECBEC23E4BA61AB863 /* FactumWatch.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = FactumWatch.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		CD891A04971A8DDFB2AD3045 /* CollectionShelf.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CollectionShelf.swift; sourceTree = "<group>"; };
+		CE62ADFB5E15D012B20D9011 /* GoRunAccessory.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GoRunAccessory.swift; sourceTree = "<group>"; };
+		CF046FA64A9D2261F73A3C10 /* WatchGoPage.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WatchGoPage.swift; sourceTree = "<group>"; };
+		CFF7F5FD346CDC01E79B79DE /* ShareCardView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ShareCardView.swift; sourceTree = "<group>"; };
+		D30E286EFBC72253DD68C8E9 /* CollectionDetailView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CollectionDetailView.swift; sourceTree = "<group>"; };
+		D5C6A798D5EB7B2BA859F01C /* GoFinishView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GoFinishView.swift; sourceTree = "<group>"; };
+		D6175C4B77279B81CAED1A58 /* Factum.storekit */ = {isa = PBXFileReference; path = Factum.storekit; sourceTree = "<group>"; };
+		D63A493EA983CB83D51299AB /* TodayRevealClock.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TodayRevealClock.swift; sourceTree = "<group>"; };
+		D6A6656A74FE949020A1D809 /* RecapScene.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RecapScene.swift; sourceTree = "<group>"; };
+		D7825901EC9639C347BD36CB /* RootView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RootView.swift; sourceTree = "<group>"; };
+		D8D8381ACFD480C05DFA3303 /* watch-feat-golden-gate.jpg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = "watch-feat-golden-gate.jpg"; sourceTree = "<group>"; };
+		DA70C7C43695770A369E50E4 /* AppIcon.icon */ = {isa = PBXFileReference; lastKnownFileType = wrapper.icon; path = AppIcon.icon; sourceTree = "<group>"; };
+		DBD040D3EDAD52C47841E22F /* watch-deep-diver.jpg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = "watch-deep-diver.jpg"; sourceTree = "<group>"; };
+		DCD00E08AA7D0FE8FE3A9798 /* feat-golden-gate.jpg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = "feat-golden-gate.jpg"; sourceTree = "<group>"; };
+		DF688A990EB6AA5797B90B14 /* RecapWriter.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RecapWriter.swift; sourceTree = "<group>"; };
+		E1F3C69B836791F3FF61B701 /* watch-alt-orange-runner.jpg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = "watch-alt-orange-runner.jpg"; sourceTree = "<group>"; };
+		E2FAB0D8EF02DC3FDE0222E8 /* WatchBackdrop.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WatchBackdrop.swift; sourceTree = "<group>"; };
+		E3C115CB462A59C7252A2347 /* LanguageScreenshotTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LanguageScreenshotTests.swift; sourceTree = "<group>"; };
+		E4603F931C00C50C9F7DCB4F /* Formatting.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Formatting.swift; sourceTree = "<group>"; };
+		ECEC1F947406CBA3A4C32141 /* InfoPlist.xcstrings */ = {isa = PBXFileReference; lastKnownFileType = text.json.xcstrings; path = InfoPlist.xcstrings; sourceTree = "<group>"; };
+		F1196071381B91EE67E0EDB3 /* CollectionView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CollectionView.swift; sourceTree = "<group>"; };
+		F142355E33D69EF0CAFF6915 /* watch-tokyo-tower.jpg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = "watch-tokyo-tower.jpg"; sourceTree = "<group>"; };
+		F253CC7D2F5A2CB570C410EE /* FactumTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FactumTests.swift; sourceTree = "<group>"; };
+		F32D1158F89CF537988AA57D /* OFL.txt */ = {isa = PBXFileReference; lastKnownFileType = text; path = OFL.txt; sourceTree = "<group>"; };
+		F365E29B7C7AAEA53D06F68A /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		F53A107D9390EED3DF0EF907 /* daily-number-stairs.jpg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = "daily-number-stairs.jpg"; sourceTree = "<group>"; };
+		F64205A4A2E609A80EAB5AE6 /* WatchRootView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WatchRootView.swift; sourceTree = "<group>"; };
+		F68E8377B6E4C028FB122C9D /* ShareLayout.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ShareLayout.swift; sourceTree = "<group>"; };
+		FAA5BDAA0BDDBEB45B97A36A /* han-river-bridge.jpg */ = {isa = PBXFileReference; lastKnownFileType = image.jpeg; path = "han-river-bridge.jpg"; sourceTree = "<group>"; };
+		FB461E1DB05DBA89793EDC15 /* PaywallPlans.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PaywallPlans.swift; sourceTree = "<group>"; };
+		FF9749E2D40CFB12F4E10EEE /* Factum.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = Factum.app; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		48AFFAFD4B0CA3F2C5D51DA5 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				6B1BE956379C4578EC8456F4 /* FactumCore in Frameworks */,
+				9144889505F2AF8B18350F61 /* FactumContent in Frameworks */,
+				FA3002B753C32EA292492A5F /* FactumDesign in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		5EFA7ED36349F276C785003B /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				BA78223E47AE6189CEF58EA2 /* FactumCore in Frameworks */,
+				4357B2F5B59B7084FE4ACA17 /* FactumContent in Frameworks */,
+				F7CFF05CCF96159756091FCC /* FactumDesign in Frameworks */,
+				60185219C665860FD6A0AB17 /* FactumSystem in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		801372011175E9C58780EC0A /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				E2756BEAA7DDF80990BF3D9D /* FactumCore in Frameworks */,
+				1DC4E8EE9B9A6529B4AE2D0F /* FactumContent in Frameworks */,
+				41122F9D6B5EF74F9F287B85 /* FactumSystem in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		A5659136C88BC70A03C8A041 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				C0FE517F9BCC19A09D61875C /* FactumCore in Frameworks */,
+				94622518DFF9B66E30413ED2 /* FactumRun in Frameworks */,
+				9B1F0E165A442C858E2A9EEB /* FactumContent in Frameworks */,
+				11C39646705CFCE57A3061D1 /* FactumDesign in Frameworks */,
+				04188E766E68E963D7F9F98B /* FactumSystem in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		CF70EAB4FC0390B6BCC8AF0E /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				B7411D5D5D27EE176E5A26E9 /* FactumCore in Frameworks */,
+				5461270497294024450D3620 /* FactumRun in Frameworks */,
+				DAD17A1FE1B3CAAE57E2FD46 /* FactumContent in Frameworks */,
+				3F7C71027B597D506A7E4BDD /* FactumDesign in Frameworks */,
+				F12C8A21CDFA8D7F28E5E568 /* FactumSystem in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		0000753B95FD8F2B3586C436 /* Onboarding */ = {
+			isa = PBXGroup;
+			children = (
+				663B457FB82FEC19850C8882 /* OnboardingView.swift */,
+			);
+			path = Onboarding;
+			sourceTree = "<group>";
+		};
+		0B2094E7D47F5C78043D78BB /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				F365E29B7C7AAEA53D06F68A /* Assets.xcassets */,
+				C7BD8C677D1441585704CAF1 /* Localizable.xcstrings */,
+				A41E2B339F5C6517D9DF5A28 /* PrivacyInfo.xcprivacy */,
+				572715848B7ECF76DB2AC273 /* Fonts */,
+			);
+			path = Resources;
+			sourceTree = "<group>";
+		};
+		1B5BCE8C6DC7CE5A89DB56BF /* App */ = {
+			isa = PBXGroup;
+			children = (
+				DA70C7C43695770A369E50E4 /* AppIcon.icon */,
+				A31D848A1E475C27D0D337F7 /* FactumApp.swift */,
+				D7825901EC9639C347BD36CB /* RootView.swift */,
+				71BCF9D0DF552712067FA711 /* Features */,
+				A83554153519F59E2B7965B1 /* Intents */,
+				29BBCAA6E9B44A39091FAD7B /* Resources */,
+			);
+			path = App;
+			sourceTree = "<group>";
+		};
+		29BBCAA6E9B44A39091FAD7B /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				6D1B74B601C9671DF0CCF0E1 /* AppShortcuts.xcstrings */,
+				ECEC1F947406CBA3A4C32141 /* InfoPlist.xcstrings */,
+			);
+			path = Resources;
+			sourceTree = "<group>";
+		};
+		400C9EFC0FF86BC30F815173 /* AppTests */ = {
+			isa = PBXGroup;
+			children = (
+				99343406DE6EAAF7321AFDAC /* AppFlowTests.swift */,
+				F253CC7D2F5A2CB570C410EE /* FactumTests.swift */,
+				1A94892AB8B2C44E3637A89E /* PaywallAndPricingTests.swift */,
+				3BFA33CFF4AACA895C3E65BD /* PurchaseTests.swift */,
+			);
+			path = AppTests;
+			sourceTree = "<group>";
+		};
+		46378A2A1567F5529A93EAB1 /* Today */ = {
+			isa = PBXGroup;
+			children = (
+				8730086C1B6FBA970DF25D53 /* TodayReveal.swift */,
+				D63A493EA983CB83D51299AB /* TodayRevealClock.swift */,
+				217272E583408BF06DE7C04F /* TodayRevealPhase.swift */,
+				841484EE7DC749128490DB47 /* TodayStory.swift */,
+				B810B4C442D17ABB51EA1EE0 /* TodayView.swift */,
+			);
+			path = Today;
+			sourceTree = "<group>";
+		};
+		572715848B7ECF76DB2AC273 /* Fonts */ = {
+			isa = PBXGroup;
+			children = (
+				2AF3F00F5091031E28D7D011 /* Archivo-Variable.ttf */,
+				F32D1158F89CF537988AA57D /* OFL.txt */,
+			);
+			path = Fonts;
+			sourceTree = "<group>";
+		};
+		62EC27B91C93E8E1566CA80E /* Go */ = {
+			isa = PBXGroup;
+			children = (
+				D5C6A798D5EB7B2BA859F01C /* GoFinishView.swift */,
+				B6AA33A16474B3C6D4751A0C /* GoLiveBar.swift */,
+				99029D45A23CBB87157DC7E3 /* GoLiveView.swift */,
+				5F7707033F3D364A01F503F4 /* GoLogic.swift */,
+				6981FE5BCCCE100DF143FAD2 /* GoMedia.swift */,
+				CE62ADFB5E15D012B20D9011 /* GoRunAccessory.swift */,
+				A5DF717541A311435FE1B1B0 /* GoStartView.swift */,
+				88A9AC36F361B85021648982 /* GoTargetSheet.swift */,
+				806E4EAC3C7DA55387F426DE /* GoView.swift */,
+			);
+			path = Go;
+			sourceTree = "<group>";
+		};
+		69C8A47DB08F16F0F3A75D00 /* Photos */ = {
+			isa = PBXGroup;
+			children = (
+				3D2A5DA1C5EFB85959999C86 /* alt-orange-runner.jpg */,
+				3E5BBA231675EE8B04D6D5F5 /* alt-sun-runner.jpg */,
+				5DD4DC4A716F252F2BC18CCD /* alt-tunnel-runner.jpg */,
+				9EDFBCBFA3001D968D8E0C6B /* colosseum-from-above.jpg */,
+				F53A107D9390EED3DF0EF907 /* daily-number-stairs.jpg */,
+				0EC3FE1BFB738AE5314C0518 /* deep-diver.jpg */,
+				7A23AF85AAAAA4B70E1FCEE4 /* feat-colosseum.jpg */,
+				DCD00E08AA7D0FE8FE3A9798 /* feat-golden-gate.jpg */,
+				FAA5BDAA0BDDBEB45B97A36A /* han-river-bridge.jpg */,
+				B1DDAE3358313587FD5E92DA /* onboarding-teal-runner.jpg */,
+				39AAA907192B1DF86F1A406E /* snail.jpg */,
+				448B818E8E2A2AF1C797DF20 /* space-earth.jpg */,
+				62163E8332EC331A44197AE2 /* tokyo-tower.jpg */,
+				5FCBB4E624F564DABEE38B12 /* yamanote-train.jpg */,
+			);
+			path = Photos;
+			sourceTree = "<group>";
+		};
+		6C6245380E2A3314A58F02F3 /* Widgets */ = {
+			isa = PBXGroup;
+			children = (
+				227992604E25A8041AB57300 /* FactumWidgetsBundle.swift */,
+				B49C2C5E7BC8B53B4FB0FD11 /* RunActivityModel.swift */,
+				33A65DDA28D15E18D5B3591A /* RunLiveActivity.swift */,
+				6A40AB9946FBCCA3CC635E42 /* TodayBackground.swift */,
+				6C88ECABAE5DE9CD7D50D9F5 /* TodayWidget.swift */,
+				95F9B42CDF12397970922AA6 /* TodayWidgetState.swift */,
+				1783CA88A6C8C25F4D83DD0C /* TodayWidgetViews.swift */,
+			);
+			path = Widgets;
+			sourceTree = "<group>";
+		};
+		71BCF9D0DF552712067FA711 /* Features */ = {
+			isa = PBXGroup;
+			children = (
+				E0B76F724D8D341A01B4EFF0 /* Collection */,
+				62EC27B91C93E8E1566CA80E /* Go */,
+				0000753B95FD8F2B3586C436 /* Onboarding */,
+				F73C0C7A3E2CCA14AA10D76F /* Paywall */,
+				7E1FDC7D1922CCFA5538D4AE /* Recap */,
+				D432A264A02A888F6D23216E /* Settings */,
+				8C5C036025AA6DC8607C7EF4 /* Share */,
+				46378A2A1567F5529A93EAB1 /* Today */,
+			);
+			path = Features;
+			sourceTree = "<group>";
+		};
+		7E1FDC7D1922CCFA5538D4AE /* Recap */ = {
+			isa = PBXGroup;
+			children = (
+				B37CCFAEEA10C779CF56428C /* RecapArtwork.swift */,
+				74DEDCB27F2F2AFB78BA10D7 /* RecapCardView.swift */,
+				C400447B9E73147ED10148C0 /* RecapNameView.swift */,
+				6A33474A8B10FAAF6C3148C2 /* RecapPlayerView.swift */,
+				D6A6656A74FE949020A1D809 /* RecapScene.swift */,
+				50B683328E946DC95B9074D8 /* RecapStory.swift */,
+				DF688A990EB6AA5797B90B14 /* RecapWriter.swift */,
+			);
+			path = Recap;
+			sourceTree = "<group>";
+		};
+		84EB0CC924EB15914B0FACEB /* Photos */ = {
+			isa = PBXGroup;
+			children = (
+				E1F3C69B836791F3FF61B701 /* watch-alt-orange-runner.jpg */,
+				A17E4AC7E6BF5D759A908BA1 /* watch-alt-sun-runner.jpg */,
+				973D7FB072F0793FD1766B2C /* watch-alt-tunnel-runner.jpg */,
+				0DF56C1BA6973CA0D18FF54D /* watch-colosseum-from-above.jpg */,
+				86B2B6EFAD295475B20FC960 /* watch-daily-number-stairs.jpg */,
+				DBD040D3EDAD52C47841E22F /* watch-deep-diver.jpg */,
+				6E15236D3A55516031297690 /* watch-feat-colosseum.jpg */,
+				D8D8381ACFD480C05DFA3303 /* watch-feat-golden-gate.jpg */,
+				0CBBFDD1C22CD5EAD7DBE3E4 /* watch-han-river-bridge.jpg */,
+				A1CEDE2BDA4CEADC660BEE56 /* watch-onboarding-teal-runner.jpg */,
+				290C319960221CBFE3A8F4B8 /* watch-snail.jpg */,
+				178362F6832E20355E6116E9 /* watch-space-earth.jpg */,
+				F142355E33D69EF0CAFF6915 /* watch-tokyo-tower.jpg */,
+				618A365D27FFECEEAC05FB85 /* watch-yamanote-train.jpg */,
+			);
+			path = Photos;
+			sourceTree = "<group>";
+		};
+		8C5C036025AA6DC8607C7EF4 /* Share */ = {
+			isa = PBXGroup;
+			children = (
+				CFF7F5FD346CDC01E79B79DE /* ShareCardView.swift */,
+				6C18AB2B7340E207A2C412DA /* ShareData.swift */,
+				121C96D7B3E7903817B886EE /* ShareEditView.swift */,
+				2672D5A235054F9F803B68C5 /* ShareImaging.swift */,
+				F68E8377B6E4C028FB122C9D /* ShareLayout.swift */,
+				845B732AB20E7D2A7E2CD9D6 /* ShareMaker.swift */,
+				63B146496947DC1182BFE29A /* SharePlan.swift */,
+				14FA81052C84E35EAE452101 /* ShareSystem.swift */,
+				68AD040ACEB36433AB1C78F6 /* ShareText.swift */,
+				41767A67FE9F01C98E425907 /* ShareViews.swift */,
+				1590BF22F69EE51E55AD1ED7 /* StickerViews.swift */,
+			);
+			path = Share;
+			sourceTree = "<group>";
+		};
+		8E56C44154577C549EBF89E2 /* App */ = {
+			isa = PBXGroup;
+			children = (
+				019770E4E95D05E5A2AC9EC5 /* AppModel.swift */,
+				2AB0C6F790EE24E9C560A239 /* AppServices.swift */,
+				03F6FBA71650B9F42C6C662C /* DemoData.swift */,
+			);
+			path = App;
+			sourceTree = "<group>";
+		};
+		94AA093576F44D97B5916C0D = {
+			isa = PBXGroup;
+			children = (
+				1B5BCE8C6DC7CE5A89DB56BF /* App */,
+				400C9EFC0FF86BC30F815173 /* AppTests */,
+				9806A3DF000A67103C32BA33 /* Config */,
+				C5595077000A3D7DD6732B72 /* Packages */,
+				CEE08CCFAE4C16A1B7EB5A1C /* Shared */,
+				FBCC7B4F1B2C4656EF24A678 /* UITests */,
+				F943C767172C7E77A07C89F9 /* Watch */,
+				C4B8526A542BE5E65637E511 /* WatchWidgets */,
+				6C6245380E2A3314A58F02F3 /* Widgets */,
+				9994EC6726BBE0A73E11A334 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		9806A3DF000A67103C32BA33 /* Config */ = {
+			isa = PBXGroup;
+			children = (
+				8EB9DFD5BB8C053954D22702 /* Factum-BRA.storekit */,
+				522802807A2410E06D9E1A77 /* Factum-JPN.storekit */,
+				D6175C4B77279B81CAED1A58 /* Factum.storekit */,
+			);
+			path = Config;
+			sourceTree = "<group>";
+		};
+		9994EC6726BBE0A73E11A334 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				FF9749E2D40CFB12F4E10EEE /* Factum.app */,
+				599981657C753AACD2C402B9 /* FactumTests.xctest */,
+				48D1C07E097EFBA30B7418AE /* FactumUITests.xctest */,
+				CD2FBAECBEC23E4BA61AB863 /* FactumWatch.app */,
+				7C191A5EA2C985CA8D3A3F82 /* FactumWatchWidgets.appex */,
+				A92C49B9062BD8B8A6DBB8CD /* FactumWidgets.appex */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		A83554153519F59E2B7965B1 /* Intents */ = {
+			isa = PBXGroup;
+			children = (
+				B05886C5253E4073721835D9 /* FactumShortcuts.swift */,
+			);
+			path = Intents;
+			sourceTree = "<group>";
+		};
+		B7FCBBE6D1FDB794B0F25563 /* Intents */ = {
+			isa = PBXGroup;
+			children = (
+				1D5F74C6DDF8CCA34715A50C /* FactumIntents.swift */,
+			);
+			path = Intents;
+			sourceTree = "<group>";
+		};
+		C4B8526A542BE5E65637E511 /* WatchWidgets */ = {
+			isa = PBXGroup;
+			children = (
+				2ECBB9530FDB39BDA35F9210 /* ComplicationState.swift */,
+				3A63D7FEC7441C23D08F4264 /* FactumComplications.swift */,
+			);
+			path = WatchWidgets;
+			sourceTree = "<group>";
+		};
+		C5595077000A3D7DD6732B72 /* Packages */ = {
+			isa = PBXGroup;
+			children = (
+				9F3A8DB91FCF6CFF70138D44 /* FactumKit */,
+			);
+			name = Packages;
+			sourceTree = "<group>";
+		};
+		C7B1A195CF7D35C4697C48AE /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				7EC9E05796B0E7BE74C08B34 /* InfoPlist.xcstrings */,
+			);
+			path = Resources;
+			sourceTree = "<group>";
+		};
+		CB99F391932DD39838022192 /* Code */ = {
+			isa = PBXGroup;
+			children = (
+				8E56C44154577C549EBF89E2 /* App */,
+				CFBF719BDC84CF2BE7590B80 /* Extension */,
+			);
+			path = Code;
+			sourceTree = "<group>";
+		};
+		CEE08CCFAE4C16A1B7EB5A1C /* Shared */ = {
+			isa = PBXGroup;
+			children = (
+				CB99F391932DD39838022192 /* Code */,
+				B7FCBBE6D1FDB794B0F25563 /* Intents */,
+				69C8A47DB08F16F0F3A75D00 /* Photos */,
+				0B2094E7D47F5C78043D78BB /* Resources */,
+			);
+			path = Shared;
+			sourceTree = "<group>";
+		};
+		CFBF719BDC84CF2BE7590B80 /* Extension */ = {
+			isa = PBXGroup;
+			children = (
+				E4603F931C00C50C9F7DCB4F /* Formatting.swift */,
+				97ECDF9D4177C3177A5949D5 /* Names.swift */,
+				90DB369FD24E64D9D25CA85E /* TodayContent.swift */,
+			);
+			path = Extension;
+			sourceTree = "<group>";
+		};
+		D432A264A02A888F6D23216E /* Settings */ = {
+			isa = PBXGroup;
+			children = (
+				9F41C564AEE184884377FD60 /* SettingsPages.swift */,
+				4CDAA797B414829CABD9C65C /* SettingsView.swift */,
+			);
+			path = Settings;
+			sourceTree = "<group>";
+		};
+		E0B76F724D8D341A01B4EFF0 /* Collection */ = {
+			isa = PBXGroup;
+			children = (
+				D30E286EFBC72253DD68C8E9 /* CollectionDetailView.swift */,
+				89F37321CE9AAB1DDF9EDA9E /* CollectionPhoto.swift */,
+				CD891A04971A8DDFB2AD3045 /* CollectionShelf.swift */,
+				F1196071381B91EE67E0EDB3 /* CollectionView.swift */,
+			);
+			path = Collection;
+			sourceTree = "<group>";
+		};
+		F73C0C7A3E2CCA14AA10D76F /* Paywall */ = {
+			isa = PBXGroup;
+			children = (
+				FB461E1DB05DBA89793EDC15 /* PaywallPlans.swift */,
+				B42004BCA91BE9D0C7BC2807 /* PaywallView.swift */,
+				6390EC4250B75E5C1E3A881A /* ProLegalLinks.swift */,
+			);
+			path = Paywall;
+			sourceTree = "<group>";
+		};
+		F943C767172C7E77A07C89F9 /* Watch */ = {
+			isa = PBXGroup;
+			children = (
+				8F8B0714B0240A63E9EFFD1E /* AppIcon.icon */,
+				66FEBC450551226FA77D9AB0 /* FactumWatchApp.swift */,
+				E2FAB0D8EF02DC3FDE0222E8 /* WatchBackdrop.swift */,
+				4214507C6446B9C2C2ECBA5C /* WatchConnectPage.swift */,
+				CF046FA64A9D2261F73A3C10 /* WatchGoPage.swift */,
+				BCF491B8CC9271A580EDBA03 /* WatchHandoffViews.swift */,
+				5283DC66AF87644DD7CC5127 /* WatchLogic.swift */,
+				F64205A4A2E609A80EAB5AE6 /* WatchRootView.swift */,
+				8BAC2353089F3639C2FDFAC5 /* WatchRunView.swift */,
+				396612907C241802450153A9 /* WatchSummaryView.swift */,
+				BAE8FAE69D6EFC242A8B2B90 /* WatchTodayPages.swift */,
+				84EB0CC924EB15914B0FACEB /* Photos */,
+				C7B1A195CF7D35C4697C48AE /* Resources */,
+			);
+			path = Watch;
+			sourceTree = "<group>";
+		};
+		FBCC7B4F1B2C4656EF24A678 /* UITests */ = {
+			isa = PBXGroup;
+			children = (
+				8B5419E87F6266C52D1C3BF5 /* FactumUITests.swift */,
+				C96ACCD6575886E353416F5D /* IDENTIFIERS.md */,
+				E3C115CB462A59C7252A2347 /* LanguageScreenshotTests.swift */,
+				1A3CD89C05C07A4BB7C22DA4 /* ShareImageTests.swift */,
+				80CE6EE70ABFBE5A5307129A /* Support.swift */,
+			);
+			path = UITests;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		0C8BE5321BFC9941DC5E5279 /* FactumUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = DEE42BCE0C6D76164359FCF4 /* Build configuration list for PBXNativeTarget "FactumUITests" */;
+			buildPhases = (
+				3EEDBC3A1EC4C8CBE6BCEF2E /* Sources */,
+				CA1342FF316E01A79604255F /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				8A3228049B28D3BE9A3FAB12 /* PBXTargetDependency */,
+			);
+			name = FactumUITests;
+			packageProductDependencies = (
+			);
+			productName = FactumUITests;
+			productReference = 48D1C07E097EFBA30B7418AE /* FactumUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+		2D34AC360E15A2306CF0707C /* FactumTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 5461DFB93909E85CC7D2DEBD /* Build configuration list for PBXNativeTarget "FactumTests" */;
+			buildPhases = (
+				7469CAAC03668EE49E2CAE80 /* Sources */,
+				DD429B878639D5E911DF0D0B /* Resources */,
+				801372011175E9C58780EC0A /* Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				46D20070746627477005181F /* PBXTargetDependency */,
+			);
+			name = FactumTests;
+			packageProductDependencies = (
+				DEE95180BCE933DAD3016B5E /* FactumCore */,
+				16DFA52FA07073A9DB62D69F /* FactumContent */,
+				E174AE29B480741D2267D5AA /* FactumSystem */,
+			);
+			productName = FactumTests;
+			productReference = 599981657C753AACD2C402B9 /* FactumTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		4C800FCB744FC0426C78AE2C /* Factum */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = F8171E5D677E183D0795A1E5 /* Build configuration list for PBXNativeTarget "Factum" */;
+			buildPhases = (
+				C8CD728EC55EE1CA144245CD /* Sources */,
+				F40DA2DD08A3482B3E491414 /* Resources */,
+				CF70EAB4FC0390B6BCC8AF0E /* Frameworks */,
+				28891FDC6C6163B1C1078E62 /* Embed Foundation Extensions */,
+				AF02DFF347676300EE76C55D /* Embed Watch Content */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				8D88703ED2D24782166F323B /* PBXTargetDependency */,
+				0129E1AD93B68764EAC595A9 /* PBXTargetDependency */,
+			);
+			name = Factum;
+			packageProductDependencies = (
+				4C331A2464B9921385A25ED8 /* FactumCore */,
+				199F73F3212D67176D9E3DD9 /* FactumRun */,
+				B05F57E98D4A5E3AA33527B5 /* FactumContent */,
+				486E9B40D9F99F895C70AC13 /* FactumDesign */,
+				BF8E963B1CE13C2C63BE38B6 /* FactumSystem */,
+			);
+			productName = Factum;
+			productReference = FF9749E2D40CFB12F4E10EEE /* Factum.app */;
+			productType = "com.apple.product-type.application";
+		};
+		774D6466D1E16B9D4D58AB61 /* FactumWidgets */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 8702C01E0905E1AC420B45DB /* Build configuration list for PBXNativeTarget "FactumWidgets" */;
+			buildPhases = (
+				3184F9DC76B72C4600BB6D48 /* Sources */,
+				24C8C910B7203F43E9317728 /* Resources */,
+				5EFA7ED36349F276C785003B /* Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = FactumWidgets;
+			packageProductDependencies = (
+				99ABC3958554165B50033422 /* FactumCore */,
+				C626BA4CE97651AB70E2D211 /* FactumContent */,
+				548776994BE41C0D13367B5F /* FactumDesign */,
+				308FDA47B0EFDC2FF9859C32 /* FactumSystem */,
+			);
+			productName = FactumWidgets;
+			productReference = A92C49B9062BD8B8A6DBB8CD /* FactumWidgets.appex */;
+			productType = "com.apple.product-type.app-extension";
+		};
+		7E50B46608E4385BD010137B /* FactumWatchWidgets */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = F760B63E7EB1B0063FC0671B /* Build configuration list for PBXNativeTarget "FactumWatchWidgets" */;
+			buildPhases = (
+				5861E02C48D04B72BEB5508D /* Sources */,
+				26FE073B18F6EE35CADF9668 /* Resources */,
+				48AFFAFD4B0CA3F2C5D51DA5 /* Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = FactumWatchWidgets;
+			packageProductDependencies = (
+				0A26E3541541D9B54DDE4B97 /* FactumCore */,
+				CC6A65AA59E62307E4A876D3 /* FactumContent */,
+				0C77EB093E41F3B8B3ACFE6C /* FactumDesign */,
+			);
+			productName = FactumWatchWidgets;
+			productReference = 7C191A5EA2C985CA8D3A3F82 /* FactumWatchWidgets.appex */;
+			productType = "com.apple.product-type.app-extension";
+		};
+		E1A4B4733BF820FF19A9E3AB /* FactumWatch */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 83F63CE2B43F280A800BA942 /* Build configuration list for PBXNativeTarget "FactumWatch" */;
+			buildPhases = (
+				F2A6680A45EB38FF74A5B96F /* Sources */,
+				AB74019998D75ADB2713217B /* Resources */,
+				A5659136C88BC70A03C8A041 /* Frameworks */,
+				550AB05C5B968541396B4C78 /* Embed Foundation Extensions */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				F99518091795B8232C863601 /* PBXTargetDependency */,
+			);
+			name = FactumWatch;
+			packageProductDependencies = (
+				C85150A01D31931E634E24D5 /* FactumCore */,
+				7679849729A9CF84CA65FFC5 /* FactumRun */,
+				5F00A5AE44AA606BED39E8BC /* FactumContent */,
+				8280C437F5B5AC40AE22BC45 /* FactumDesign */,
+				2419D9669C463798CD883ABF /* FactumSystem */,
+			);
+			productName = FactumWatch;
+			productReference = CD2FBAECBEC23E4BA61AB863 /* FactumWatch.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		1F4850D60319F0F60A865FEB /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1600;
+				TargetAttributes = {
+					0C8BE5321BFC9941DC5E5279 = {
+						TestTargetID = 4C800FCB744FC0426C78AE2C;
+					};
+				};
+			};
+			buildConfigurationList = EE744160CD7A06A54F82D7AC /* Build configuration list for PBXProject "Factum" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				ar,
+				bn,
+				ca,
+				cs,
+				da,
+				de,
+				el,
+				en,
+				"en-AU",
+				"en-CA",
+				"en-GB",
+				es,
+				"es-MX",
+				fi,
+				fr,
+				"fr-CA",
+				gu,
+				he,
+				hi,
+				hr,
+				hu,
+				id,
+				it,
+				ja,
+				kn,
+				ko,
+				ml,
+				mr,
+				ms,
+				nb,
+				nl,
+				or,
+				pa,
+				pl,
+				"pt-BR",
+				"pt-PT",
+				ro,
+				ru,
+				sk,
+				sl,
+				sv,
+				ta,
+				te,
+				th,
+				tr,
+				uk,
+				ur,
+				vi,
+				"zh-Hans",
+				"zh-Hant",
+			);
+			mainGroup = 94AA093576F44D97B5916C0D;
+			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				46C13067842B79AFBD954F2D /* XCLocalSwiftPackageReference "FactumKit" */,
+			);
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 9994EC6726BBE0A73E11A334 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				4C800FCB744FC0426C78AE2C /* Factum */,
+				774D6466D1E16B9D4D58AB61 /* FactumWidgets */,
+				E1A4B4733BF820FF19A9E3AB /* FactumWatch */,
+				7E50B46608E4385BD010137B /* FactumWatchWidgets */,
+				2D34AC360E15A2306CF0707C /* FactumTests */,
+				0C8BE5321BFC9941DC5E5279 /* FactumUITests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		24C8C910B7203F43E9317728 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				DB5C0F5AA191E9F259BB267A /* Archivo-Variable.ttf in Resources */,
+				3923D583D5F9B36B98BFA3FB /* Assets.xcassets in Resources */,
+				573AE1770BE65ABF01113AA0 /* Localizable.xcstrings in Resources */,
+				0F4341CC78EF87C818A88F28 /* OFL.txt in Resources */,
+				188A60163F3039FA4443E762 /* PrivacyInfo.xcprivacy in Resources */,
+				42600A429E8030CCCCF1C71D /* alt-orange-runner.jpg in Resources */,
+				FD37E73AB275067D80297725 /* alt-sun-runner.jpg in Resources */,
+				D037D1729EBBF2FFF8E55FBB /* alt-tunnel-runner.jpg in Resources */,
+				09C59CE9D4B324911FBEEB9D /* colosseum-from-above.jpg in Resources */,
+				27B85CFBB26283865B416E2C /* daily-number-stairs.jpg in Resources */,
+				8A7C179A9E50F2C3ED4DBC11 /* deep-diver.jpg in Resources */,
+				E81EDC327071C232F6419B5B /* feat-colosseum.jpg in Resources */,
+				3AF73B3CEA0EB240D483B04B /* feat-golden-gate.jpg in Resources */,
+				D60D588ABFE6B38805E0D493 /* han-river-bridge.jpg in Resources */,
+				E404E3622B202B9B532AE3B2 /* onboarding-teal-runner.jpg in Resources */,
+				20E98E10D1CFDF5B5A77B53B /* snail.jpg in Resources */,
+				BF339DE26332923CCAB205C7 /* space-earth.jpg in Resources */,
+				F7467498A6EC85FD45F97105 /* tokyo-tower.jpg in Resources */,
+				E68E33F434CB6DE219C4DAC9 /* yamanote-train.jpg in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		26FE073B18F6EE35CADF9668 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				90916DEDAB3B0F1CC3F5B019 /* Archivo-Variable.ttf in Resources */,
+				E91C748E45EE9CAA2D0C08C3 /* Assets.xcassets in Resources */,
+				A5BA1C6875EA360BE387A0D7 /* Localizable.xcstrings in Resources */,
+				7E499B5C27C1494041E4ED33 /* OFL.txt in Resources */,
+				BC6F43B93A23A31C36EB6CC5 /* PrivacyInfo.xcprivacy in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		AB74019998D75ADB2713217B /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				D739E2956337BF339FC43229 /* AppIcon.icon in Resources */,
+				A48170CB4A1C83CCA44DB6A1 /* Archivo-Variable.ttf in Resources */,
+				4F913C2F5CE7F44136F9DD1C /* Assets.xcassets in Resources */,
+				7D7003C5AF615BFE7E2D59C0 /* InfoPlist.xcstrings in Resources */,
+				7FF3B0C9B08BABC7251529DB /* Localizable.xcstrings in Resources */,
+				CBC0089F8B94F3254F76700C /* OFL.txt in Resources */,
+				73AFF9BD89837D9E80E87A09 /* PrivacyInfo.xcprivacy in Resources */,
+				E18F9B5EEEED4837A1EB4DF7 /* watch-alt-orange-runner.jpg in Resources */,
+				7655665A0F09112ABA6A30EA /* watch-alt-sun-runner.jpg in Resources */,
+				64C1A036750BB719DF77264C /* watch-alt-tunnel-runner.jpg in Resources */,
+				322B6C5C6989FD9DE8AFFEAA /* watch-colosseum-from-above.jpg in Resources */,
+				2AC9B14B81F3291CA50B183A /* watch-daily-number-stairs.jpg in Resources */,
+				54C2EB391B4B8FECE702B24F /* watch-deep-diver.jpg in Resources */,
+				9775FDE60010C274337C74BA /* watch-feat-colosseum.jpg in Resources */,
+				5A1FB3E74B2F34055272C9A6 /* watch-feat-golden-gate.jpg in Resources */,
+				C36E208245D70A06032713FC /* watch-han-river-bridge.jpg in Resources */,
+				CEF9F4FA62A512B3C500FD3A /* watch-onboarding-teal-runner.jpg in Resources */,
+				F384EE1462259F9626A0DCD6 /* watch-snail.jpg in Resources */,
+				7882F3131BB06A2CF551EA3A /* watch-space-earth.jpg in Resources */,
+				FAA2499DB8AFA030D8DFDF94 /* watch-tokyo-tower.jpg in Resources */,
+				8DAC378AD2F69F5C00724A12 /* watch-yamanote-train.jpg in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		CA1342FF316E01A79604255F /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				F55337E5F9F1A0512EBB984A /* IDENTIFIERS.md in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		DD429B878639D5E911DF0D0B /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				F8A51F284BE303DE8E460096 /* Factum-BRA.storekit in Resources */,
+				7C251435FE2AD2E7400CAF69 /* Factum-JPN.storekit in Resources */,
+				9C50DB256325F1E2155ACC7B /* Factum.storekit in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		F40DA2DD08A3482B3E491414 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				73B2F59CA8A8D619622B1153 /* AppIcon.icon in Resources */,
+				F1CC0CC26F039F9CE63E9D07 /* AppShortcuts.xcstrings in Resources */,
+				78D6BAA05AFCA29BF15D5D4F /* Archivo-Variable.ttf in Resources */,
+				D202E1E2AC35736F03561D74 /* Assets.xcassets in Resources */,
+				640676D638801ABF7ED50125 /* InfoPlist.xcstrings in Resources */,
+				F9038D4A2A1E75A1986EF2D9 /* Localizable.xcstrings in Resources */,
+				16E871FE9FE074CE218A4442 /* OFL.txt in Resources */,
+				16A59E8187B3857D96BD7806 /* PrivacyInfo.xcprivacy in Resources */,
+				AF26E12AA20AAA395D3666A8 /* alt-orange-runner.jpg in Resources */,
+				C3ADDFF037307BC44BEC9756 /* alt-sun-runner.jpg in Resources */,
+				29CD077FD61B01EE4D3C9F46 /* alt-tunnel-runner.jpg in Resources */,
+				C72BC3C15CDDAC742016D019 /* colosseum-from-above.jpg in Resources */,
+				BCCC9112B16A21E45689AC91 /* daily-number-stairs.jpg in Resources */,
+				95890C3B6EA7FBAB438B8090 /* deep-diver.jpg in Resources */,
+				A8AE11C77D97779FB9D3A589 /* feat-colosseum.jpg in Resources */,
+				DDD3D4E4D8D28CE5E8E75F38 /* feat-golden-gate.jpg in Resources */,
+				2A3F0FA769499017AC720C53 /* han-river-bridge.jpg in Resources */,
+				9E482E00B3687EB3B8F11FFE /* onboarding-teal-runner.jpg in Resources */,
+				D49256AF5FE1894F563F6735 /* snail.jpg in Resources */,
+				33263EADDADE9FA05DC79433 /* space-earth.jpg in Resources */,
+				C8AB71B74E7DF20BFD8E4104 /* tokyo-tower.jpg in Resources */,
+				9DD2D1B8BF90E8AE891C38F9 /* yamanote-train.jpg in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		3184F9DC76B72C4600BB6D48 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				3267CC059849B30CCD258641 /* FactumIntents.swift in Sources */,
+				A9F5424A8BAE232031417956 /* FactumWidgetsBundle.swift in Sources */,
+				1B4D6582EAD799CEF18AC36C /* Formatting.swift in Sources */,
+				FB653D956E7BD65FE824A8B9 /* Names.swift in Sources */,
+				0DF202EDA6AC77E68684EFD9 /* RunActivityModel.swift in Sources */,
+				9582AF343980786E9FFEA34B /* RunLiveActivity.swift in Sources */,
+				BFC47DF07A416A02CE47F292 /* TodayBackground.swift in Sources */,
+				64A606F7113A7FDC0D3A2175 /* TodayContent.swift in Sources */,
+				EB23E443357220C4E45324FE /* TodayWidget.swift in Sources */,
+				47BE4E75076A306CAE04E721 /* TodayWidgetState.swift in Sources */,
+				128031CBBF6DB6FA0F63DF66 /* TodayWidgetViews.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		3EEDBC3A1EC4C8CBE6BCEF2E /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				4ECBFE75EB53451931451EB7 /* FactumUITests.swift in Sources */,
+				5C44C7A1672B13A077FF7319 /* LanguageScreenshotTests.swift in Sources */,
+				AD5C27791BAACB196A48CBFB /* ShareImageTests.swift in Sources */,
+				94CBD16A55E991F2553833E5 /* Support.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		5861E02C48D04B72BEB5508D /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				C8F97908F98B6D2AC5835CF1 /* ComplicationState.swift in Sources */,
+				93C1E00A6FA75C06BA1B5A19 /* FactumComplications.swift in Sources */,
+				0B77F397835F834309C70609 /* Formatting.swift in Sources */,
+				2CB458553769A93D64149093 /* Names.swift in Sources */,
+				180B87A05D0BDAAD332A8D83 /* TodayContent.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		7469CAAC03668EE49E2CAE80 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				497259A75E5DBE2632D678BF /* AppFlowTests.swift in Sources */,
+				B5D134F00123D8213B0BFA32 /* FactumTests.swift in Sources */,
+				5C13B120511B250DC2DA2622 /* PaywallAndPricingTests.swift in Sources */,
+				16FA42984F610C5DD6893188 /* PurchaseTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		C8CD728EC55EE1CA144245CD /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				F18740F19BED210A64F48397 /* AppModel.swift in Sources */,
+				5A716F66C293256E47F3FE6A /* AppServices.swift in Sources */,
+				E236D3AD2205682D86973D8E /* CollectionDetailView.swift in Sources */,
+				D0F6F26980A46251D6F8E057 /* CollectionPhoto.swift in Sources */,
+				E6294D8330A0F6F571E28DFA /* CollectionShelf.swift in Sources */,
+				ED412773964EB094891DBF15 /* CollectionView.swift in Sources */,
+				9F3D8443444BA38140B5BB0D /* DemoData.swift in Sources */,
+				4E2140A5EBA9AB1C01E5CC79 /* FactumApp.swift in Sources */,
+				34E6EE2CDDAA3852FFCE9732 /* FactumIntents.swift in Sources */,
+				AA73F0FECA56A0B7F7DF2808 /* FactumShortcuts.swift in Sources */,
+				09F6DD10C379B724303D11CA /* Formatting.swift in Sources */,
+				AC10FCE3AB1027F9AD520FC2 /* GoFinishView.swift in Sources */,
+				88668F8F6AF27E4CA566B181 /* GoLiveBar.swift in Sources */,
+				B7DF73142F87CFFF73D1A105 /* GoLiveView.swift in Sources */,
+				44A33782024F041F9A96B135 /* GoLogic.swift in Sources */,
+				2F48A6A0ED2A067D135CDA7A /* GoMedia.swift in Sources */,
+				A95BB0464250E74EE9B92E9A /* GoRunAccessory.swift in Sources */,
+				C0AE6A3EFC7EFDD0D016E7F7 /* GoStartView.swift in Sources */,
+				898C02780ACBAB0793D21ACD /* GoTargetSheet.swift in Sources */,
+				774152510FEC7B9AB5BA052B /* GoView.swift in Sources */,
+				ABE1DE0CF038F8296905F6EB /* Names.swift in Sources */,
+				4EC5ED3C7FF7ED7C49FCC03A /* OnboardingView.swift in Sources */,
+				C839055E04500649D8F7ACF9 /* PaywallPlans.swift in Sources */,
+				8BBDD0D35D931806564AC70D /* PaywallView.swift in Sources */,
+				99032434B891C61B965DB77E /* ProLegalLinks.swift in Sources */,
+				E6D6453EE6BE34A288D2B100 /* RecapArtwork.swift in Sources */,
+				02E61F4A1402F149400AECB3 /* RecapCardView.swift in Sources */,
+				261CAD20EB8B0A2EA0BD5054 /* RecapNameView.swift in Sources */,
+				6084B1655BEA33B24C2C2085 /* RecapPlayerView.swift in Sources */,
+				8E2B730B737225275A1B1BB9 /* RecapScene.swift in Sources */,
+				AA146DA9DEB1A6D768304A0F /* RecapStory.swift in Sources */,
+				B746B90295B2FD447C7493D1 /* RecapWriter.swift in Sources */,
+				3FE870B217F1DCBE494BB7FF /* RootView.swift in Sources */,
+				FB98B42DD0F0BE755713C9B3 /* SettingsPages.swift in Sources */,
+				F743F2B818B4EC1956890723 /* SettingsView.swift in Sources */,
+				977139943FEB36022CC1BAE8 /* ShareCardView.swift in Sources */,
+				2FBC0F54ED00CB13226657DD /* ShareData.swift in Sources */,
+				4421D76DBCB7333185A96E77 /* ShareEditView.swift in Sources */,
+				4620AB8B2A92798E97B7E5F4 /* ShareImaging.swift in Sources */,
+				10DF44C811F5A8534A051E15 /* ShareLayout.swift in Sources */,
+				8EF80DBF4BFFE0A1DD3984E7 /* ShareMaker.swift in Sources */,
+				57FAC98C25E34AC44CC424A1 /* SharePlan.swift in Sources */,
+				5E5BB58911D4D6F8F7311B3A /* ShareSystem.swift in Sources */,
+				56FDD4C05CC22C4D40881A6A /* ShareText.swift in Sources */,
+				A6D86396CBD23698F07CC97F /* ShareViews.swift in Sources */,
+				3FB9894FD7E20EBEE796679A /* StickerViews.swift in Sources */,
+				67FB84FF2324170924C519F7 /* TodayContent.swift in Sources */,
+				96C99FD6512B54993D98F5C8 /* TodayReveal.swift in Sources */,
+				AD4F3802DDBB2F2042C4E7E8 /* TodayRevealClock.swift in Sources */,
+				88147089EAD13F87A19F8082 /* TodayRevealPhase.swift in Sources */,
+				E42DBB7B42EAFA240AC76E49 /* TodayStory.swift in Sources */,
+				71F29BFEB94E36EF33A5D8CD /* TodayView.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		F2A6680A45EB38FF74A5B96F /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				1C0C15B41292C98A0F2642B1 /* AppModel.swift in Sources */,
+				E75B153C19F670B8A48C4F21 /* AppServices.swift in Sources */,
+				E0BDA11D7BA28C1114B19832 /* DemoData.swift in Sources */,
+				6EFC187D53B7C22A3B3F253F /* FactumWatchApp.swift in Sources */,
+				F707103A9BD2B4B2E0E743F6 /* Formatting.swift in Sources */,
+				15913C551626CAF34F5058C4 /* Names.swift in Sources */,
+				EEC31C21F9731708CB798973 /* TodayContent.swift in Sources */,
+				511798EDCBEA1036034D8CE3 /* WatchBackdrop.swift in Sources */,
+				7B290576ECAAADA8D59CF819 /* WatchConnectPage.swift in Sources */,
+				7A5F22B011B2AEA604DBBCF8 /* WatchGoPage.swift in Sources */,
+				6A3ABE1F292E6C411136190D /* WatchHandoffViews.swift in Sources */,
+				656E28D1C9E6B4EC22FAB26A /* WatchLogic.swift in Sources */,
+				33CBF8B17637FA990214B1E2 /* WatchRootView.swift in Sources */,
+				BCA6BB606DD32DFADF564AE7 /* WatchRunView.swift in Sources */,
+				049E1E0996D3F2E27D08B30E /* WatchSummaryView.swift in Sources */,
+				FED71BD810281D7B74D96884 /* WatchTodayPages.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		0129E1AD93B68764EAC595A9 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = E1A4B4733BF820FF19A9E3AB /* FactumWatch */;
+			targetProxy = 967AD6ED5F7900F24BC14D48 /* PBXContainerItemProxy */;
+		};
+		46D20070746627477005181F /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 4C800FCB744FC0426C78AE2C /* Factum */;
+			targetProxy = 73B70281D462907744E911F7 /* PBXContainerItemProxy */;
+		};
+		8A3228049B28D3BE9A3FAB12 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 4C800FCB744FC0426C78AE2C /* Factum */;
+			targetProxy = A02A6A1D6B4529942F12D832 /* PBXContainerItemProxy */;
+		};
+		8D88703ED2D24782166F323B /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 774D6466D1E16B9D4D58AB61 /* FactumWidgets */;
+			targetProxy = 421FDE69614A09C0D1305E92 /* PBXContainerItemProxy */;
+		};
+		F99518091795B8232C863601 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 7E50B46608E4385BD010137B /* FactumWatchWidgets */;
+			targetProxy = 8DF9955F5B1BD65D7FCE0232 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		0967A3B6AD60E7D60ABF41CD /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = Config/Generated/Factum.entitlements;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				INFOPLIST_FILE = "Config/Generated/Factum-Info.plist";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = app.factum;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+		12DC05C9169D3AEB0B2E9E13 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = Config/Generated/FactumWatch.entitlements;
+				INFOPLIST_FILE = "Config/Generated/FactumWatch-Info.plist";
+				PRODUCT_BUNDLE_IDENTIFIER = app.factum.watchkitapp;
+				SDKROOT = watchos;
+				SKIP_INSTALL = YES;
+				TARGETED_DEVICE_FAMILY = 4;
+			};
+			name = Release;
+		};
+		313B2B8DF65B41EDEBA8AE34 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = app.factum.tests;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Factum.app/Factum";
+			};
+			name = Release;
+		};
+		4E6D47831124FF24598E2543 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_ENTITLEMENTS = Config/Generated/FactumWidgets.entitlements;
+				INFOPLIST_FILE = "Config/Generated/FactumWidgets-Info.plist";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = app.factum.widgets;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+		53D5E3D36C8F1BF548F319CA /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = app.factum.tests;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Factum.app/Factum";
+			};
+			name = Debug;
+		};
+		7BBA979EB3661F773D5693FD /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = Config/Generated/FactumWatch.entitlements;
+				INFOPLIST_FILE = "Config/Generated/FactumWatch-Info.plist";
+				PRODUCT_BUNDLE_IDENTIFIER = app.factum.watchkitapp;
+				SDKROOT = watchos;
+				SKIP_INSTALL = YES;
+				TARGETED_DEVICE_FAMILY = 4;
+			};
+			name = Debug;
+		};
+		851CE6EBB9BFC0991D119A90 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = app.factum.uitests;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = Factum;
+			};
+			name = Debug;
+		};
+		8F5F805200A05BB8AA71B44A /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = Config/Generated/Factum.entitlements;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				INFOPLIST_FILE = "Config/Generated/Factum-Info.plist";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = app.factum;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+		91A4C38B427EABB20CDEBE23 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_ENTITLEMENTS = Config/Generated/FactumWatchWidgets.entitlements;
+				INFOPLIST_FILE = "Config/Generated/FactumWatchWidgets-Info.plist";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = app.factum.watchkitapp.widgets;
+				SDKROOT = watchos;
+				SKIP_INSTALL = YES;
+				TARGETED_DEVICE_FAMILY = 4;
+			};
+			name = Debug;
+		};
+		B8E3E2A29014E16BAF142CA3 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_ENTITLEMENTS = Config/Generated/FactumWidgets.entitlements;
+				INFOPLIST_FILE = "Config/Generated/FactumWidgets-Info.plist";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = app.factum.widgets;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+		C73787573F98AD8AA75356D7 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = app.factum.uitests;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = Factum;
+			};
+			name = Release;
+		};
+		E18ABC2872AFEF81E07EB1C0 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 1;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.0;
+				MARKETING_VERSION = 1.0.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_STRICT_CONCURRENCY = complete;
+				SWIFT_VERSION = 6.0;
+				WATCHOS_DEPLOYMENT_TARGET = 26.0;
+			};
+			name = Release;
+		};
+		F608DE854A3936FDAC6AF7DD /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_ENTITLEMENTS = Config/Generated/FactumWatchWidgets.entitlements;
+				INFOPLIST_FILE = "Config/Generated/FactumWatchWidgets-Info.plist";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = app.factum.watchkitapp.widgets;
+				SDKROOT = watchos;
+				SKIP_INSTALL = YES;
+				TARGETED_DEVICE_FAMILY = 4;
+			};
+			name = Release;
+		};
+		F7A894BFDFB59814F86C029D /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 1;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.0;
+				MARKETING_VERSION = 1.0.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_STRICT_CONCURRENCY = complete;
+				SWIFT_VERSION = 6.0;
+				WATCHOS_DEPLOYMENT_TARGET = 26.0;
+			};
+			name = Debug;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		5461DFB93909E85CC7D2DEBD /* Build configuration list for PBXNativeTarget "FactumTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				53D5E3D36C8F1BF548F319CA /* Debug */,
+				313B2B8DF65B41EDEBA8AE34 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		83F63CE2B43F280A800BA942 /* Build configuration list for PBXNativeTarget "FactumWatch" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				7BBA979EB3661F773D5693FD /* Debug */,
+				12DC05C9169D3AEB0B2E9E13 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		8702C01E0905E1AC420B45DB /* Build configuration list for PBXNativeTarget "FactumWidgets" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				4E6D47831124FF24598E2543 /* Debug */,
+				B8E3E2A29014E16BAF142CA3 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		DEE42BCE0C6D76164359FCF4 /* Build configuration list for PBXNativeTarget "FactumUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				851CE6EBB9BFC0991D119A90 /* Debug */,
+				C73787573F98AD8AA75356D7 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		EE744160CD7A06A54F82D7AC /* Build configuration list for PBXProject "Factum" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				F7A894BFDFB59814F86C029D /* Debug */,
+				E18ABC2872AFEF81E07EB1C0 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		F760B63E7EB1B0063FC0671B /* Build configuration list for PBXNativeTarget "FactumWatchWidgets" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				91A4C38B427EABB20CDEBE23 /* Debug */,
+				F608DE854A3936FDAC6AF7DD /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		F8171E5D677E183D0795A1E5 /* Build configuration list for PBXNativeTarget "Factum" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				8F5F805200A05BB8AA71B44A /* Debug */,
+				0967A3B6AD60E7D60ABF41CD /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+
+/* Begin XCLocalSwiftPackageReference section */
+		46C13067842B79AFBD954F2D /* XCLocalSwiftPackageReference "FactumKit" */ = {
+			isa = XCLocalSwiftPackageReference;
+			relativePath = FactumKit;
+		};
+/* End XCLocalSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		0A26E3541541D9B54DDE4B97 /* FactumCore */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = FactumCore;
+		};
+		0C77EB093E41F3B8B3ACFE6C /* FactumDesign */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = FactumDesign;
+		};
+		16DFA52FA07073A9DB62D69F /* FactumContent */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = FactumContent;
+		};
+		199F73F3212D67176D9E3DD9 /* FactumRun */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = FactumRun;
+		};
+		2419D9669C463798CD883ABF /* FactumSystem */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = FactumSystem;
+		};
+		308FDA47B0EFDC2FF9859C32 /* FactumSystem */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = FactumSystem;
+		};
+		486E9B40D9F99F895C70AC13 /* FactumDesign */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = FactumDesign;
+		};
+		4C331A2464B9921385A25ED8 /* FactumCore */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = FactumCore;
+		};
+		548776994BE41C0D13367B5F /* FactumDesign */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = FactumDesign;
+		};
+		5F00A5AE44AA606BED39E8BC /* FactumContent */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = FactumContent;
+		};
+		7679849729A9CF84CA65FFC5 /* FactumRun */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = FactumRun;
+		};
+		8280C437F5B5AC40AE22BC45 /* FactumDesign */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = FactumDesign;
+		};
+		99ABC3958554165B50033422 /* FactumCore */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = FactumCore;
+		};
+		B05F57E98D4A5E3AA33527B5 /* FactumContent */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = FactumContent;
+		};
+		BF8E963B1CE13C2C63BE38B6 /* FactumSystem */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = FactumSystem;
+		};
+		C626BA4CE97651AB70E2D211 /* FactumContent */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = FactumContent;
+		};
+		C85150A01D31931E634E24D5 /* FactumCore */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = FactumCore;
+		};
+		CC6A65AA59E62307E4A876D3 /* FactumContent */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = FactumContent;
+		};
+		DEE95180BCE933DAD3016B5E /* FactumCore */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = FactumCore;
+		};
+		E174AE29B480741D2267D5AA /* FactumSystem */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = FactumSystem;
+		};
+/* End XCSwiftPackageProductDependency section */
+	};
+	rootObject = 1F4850D60319F0F60A865FEB /* Project object */;
+}

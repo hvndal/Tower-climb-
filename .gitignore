@@ -1,7 +1,5 @@
-# Build products
-Factum.xcodeproj/
-Config/Generated/
-*.xcstrings
+# Build products. Factum.xcodeproj, Config/Generated/ and the *.xcstrings files are generated too,
+# but committed so that a clone opens and builds in Xcode without any tool.
 build/
 .build/
 .swiftpm/

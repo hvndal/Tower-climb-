@@ -1,0 +1,1842 @@
+{
+  "sourceLanguage": "en",
+  "strings": {
+    "CFBundleDisplayName": {
+      "comment": "App name under the icon. Never translate or transliterate.",
+      "extractionState": "manual",
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Factum"
+          }
+        },
+        "bn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Factum"
+          }
+        },
+        "ca": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Factum"
+          }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Factum"
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Factum"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Factum"
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Factum"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Factum"
+          }
+        },
+        "en-AU": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Factum"
+          }
+        },
+        "en-CA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Factum"
+          }
+        },
+        "en-GB": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Factum"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Factum"
+          }
+        },
+        "es-MX": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Factum"
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Factum"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Factum"
+          }
+        },
+        "fr-CA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Factum"
+          }
+        },
+        "gu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Factum"
+          }
+        },
+        "he": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Factum"
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Factum"
+          }
+        },
+        "hr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Factum"
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Factum"
+          }
+        },
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Factum"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Factum"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Factum"
+          }
+        },
+        "kn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Factum"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Factum"
+          }
+        },
+        "ml": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Factum"
+          }
+        },
+        "mr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Factum"
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Factum"
+          }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Factum"
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Factum"
+          }
+        },
+        "or": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Factum"
+          }
+        },
+        "pa": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Factum"
+          }
+        },
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Factum"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Factum"
+          }
+        },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Factum"
+          }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Factum"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Factum"
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Factum"
+          }
+        },
+        "sl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Factum"
+          }
+        },
+        "sv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Factum"
+          }
+        },
+        "ta": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Factum"
+          }
+        },
+        "te": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Factum"
+          }
+        },
+        "th": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Factum"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Factum"
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Factum"
+          }
+        },
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Factum"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Factum"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Factum"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Factum"
+          }
+        }
+      }
+    },
+    "NSHealthShareUsageDescription": {
+      "comment": "iOS permission sheet: why the app reads Health. Factum is the app name. Plain and honest.",
+      "extractionState": "manual",
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "يقرأ Factum خطواتك والمسافة والطوابق التي صعدتها ليُظهر ما يعادله يومك. تبقى بيانات صحتك على جهازك."
+          }
+        },
+        "bn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "আপনার দিনটা কীসের সমান তা দেখাতে Factum আপনার পদক্ষেপ, দূরত্ব ও ওঠা তলার সংখ্যা পড়ে। আপনার হেলথ ডেটা আপনার ডিভাইসেই থাকে।"
+          }
+        },
+        "ca": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Factum llegeix els teus passos, la distància i els pisos pujats per mostrar-te a què equival el teu dia. Les dades de Salut no surten del dispositiu."
+          }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Factum čte kroky, vzdálenost a vystoupaná patra, aby ukázal, čemu tvůj den odpovídá. Data ze Zdraví zůstávají v tvém zařízení."
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Factum læser dine skridt, din afstand og etager op for at vise, hvad din dag svarer til. Dine sundhedsdata bliver på din enhed."
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Factum liest deine Schritte, Distanz und Stockwerke, um zu zeigen, was dein Tag ergibt. Deine Health-Daten bleiben auf deinem Gerät."
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Το Factum διαβάζει τα βήματα, την απόσταση και τους ορόφους σου για να δείξει με τι ισοδυναμεί η μέρα σου. Τα δεδομένα Υγείας μένουν στη συσκευή σου."
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Factum reads your steps, distance and flights climbed to show what your day adds up to. Your Health data stays on your device."
+          }
+        },
+        "en-AU": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Factum reads your steps, distance and flights climbed to show what your day adds up to. Your Health data stays on your device."
+          }
+        },
+        "en-CA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Factum reads your steps, distance and flights climbed to show what your day adds up to. Your Health data stays on your device."
+          }
+        },
+        "en-GB": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Factum reads your steps, distance and flights climbed to show what your day adds up to. Your Health data stays on your device."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Factum lee tus pasos, distancia y pisos subidos para mostrar a qué equivale tu día. Tus datos de Salud no salen de tu dispositivo."
+          }
+        },
+        "es-MX": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Factum lee tus pasos, distancia y pisos subidos para mostrar a qué equivale tu día. Tus datos de Salud no salen de tu dispositivo."
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Factum lukee askeleesi, matkasi ja kiivetyt kerrokset näyttääkseen, mitä päiväsi vastaa. Terveystietosi pysyvät laitteessasi."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Factum lit tes pas, ta distance et tes étages montés pour montrer ce que représente ta journée. Tes données Santé restent sur ton appareil."
+          }
+        },
+        "fr-CA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Factum lit tes pas, ta distance et tes étages montés pour montrer ce que représente ta journée. Tes données Santé restent sur ton appareil."
+          }
+        },
+        "gu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "તમારા દિવસનો સરવાળો બતાવવા Factum તમારાં પગલાં, અંતર અને ચઢેલા માળ વાંચે છે. તમારો Health ડેટા તમારા ઉપકરણ પર જ રહે છે."
+          }
+        },
+        "he": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Factum קורא את הצעדים, המרחק והקומות שלכם כדי להראות במה מסתכם היום שלכם. נתוני הבריאות נשארים במכשיר."
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Factum आपके क़दम, दूरी और चढ़ी मंज़िलें पढ़ता है, ताकि बता सके कि आपका दिन किसके बराबर रहा। आपका सेहत डेटा आपके डिवाइस पर ही रहता है।"
+          }
+        },
+        "hr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Factum čita tvoje korake, udaljenost i prijeđene katove da pokaže čemu odgovara tvoj dan. Podaci iz Zdravlja ostaju na tvom uređaju."
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "A Factum beolvassa a lépéseidet, a távot és a megmászott emeleteket, hogy megmutassa, mivel ér fel a napod. Az egészségadataid az eszközödön maradnak."
+          }
+        },
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Factum membaca langkah, jarak, dan lantai tangga yang kamu naiki untuk menunjukkan setara apa harimu. Data Kesehatanmu tetap di perangkatmu."
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Factum legge passi, distanza e piani saliti per mostrare a cosa equivale la tua giornata. I dati di Salute restano sul tuo dispositivo."
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Factumは、歩数・距離・上った階数を読み取り、あなたの1日がどれくらいになるかをお見せします。ヘルスケアのデータはデバイス内に保存されます。"
+          }
+        },
+        "kn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ನಿಮ್ಮ ದಿನ ಯಾವುದಕ್ಕೆ ಸಮ ಎಂದು ತೋರಿಸಲು Factum ನಿಮ್ಮ ಹೆಜ್ಜೆ, ದೂರ ಮತ್ತು ಹತ್ತಿದ ಮಹಡಿಗಳನ್ನು ಓದುತ್ತದೆ. ನಿಮ್ಮ Health ಡೇಟಾ ನಿಮ್ಮ ಸಾಧನದಲ್ಲೇ ಇರುತ್ತದೆ."
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Factum은 하루의 움직임이 어느 정도인지 보여주기 위해 걸음 수, 거리, 오른 층수를 읽어요. 건강 데이터는 기기에만 남아요."
+          }
+        },
+        "ml": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "നിങ്ങളുടെ ദിവസം എത്രത്തോളം എന്ന് കാണിക്കാൻ Factum ചുവടുകളും ദൂരവും കയറിയ നിലകളും വായിക്കുന്നു. ഹെൽത്ത് ഡാറ്റ നിങ്ങളുടെ ഉപകരണത്തിൽ തന്നെ തുടരും."
+          }
+        },
+        "mr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "तुमचा दिवस किती भरला हे दाखवण्यासाठी Factum तुमची पावलं, अंतर आणि चढलेले मजले वाचते. तुमचा आरोग्य डेटा तुमच्या डिव्हाइसवरच राहतो."
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Factum membaca langkah, jarak dan tingkat tangga anda untuk menunjukkan maknanya bagi hari anda. Data Kesihatan anda kekal pada peranti anda."
+          }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Factum leser skritt, distanse og etasjer for å vise hva dagen din tilsvarer. Helsedataene dine blir på enheten din."
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Factum leest je stappen, afstand en beklommen trappen om te laten zien waar je dag op uitkomt. Je gezondheidsgegevens blijven op je apparaat."
+          }
+        },
+        "or": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ଆପଣଙ୍କ ଦିନର ହିସାବ ଦେଖାଇବାକୁ Factum ଆପଣଙ୍କ ପାଦ, ଦୂରତା ଓ ଚଢ଼ିଥିବା ମହଲା ପଢ଼େ। ଆପଣଙ୍କ Health ତଥ୍ୟ ଆପଣଙ୍କ ଡିଭାଇସ୍‌ରେ ରହେ।"
+          }
+        },
+        "pa": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Factum ਤੁਹਾਡੇ ਕਦਮ, ਦੂਰੀ ਅਤੇ ਚੜ੍ਹੀਆਂ ਮੰਜ਼ਿਲਾਂ ਪੜ੍ਹਦਾ ਹੈ ਤਾਂ ਜੋ ਦਿਖਾ ਸਕੇ ਕਿ ਤੁਹਾਡਾ ਦਿਨ ਕਿਸ ਦੇ ਬਰਾਬਰ ਰਿਹਾ। ਤੁਹਾਡਾ Health ਡਾਟਾ ਤੁਹਾਡੀ ਡਿਵਾਈਸ 'ਤੇ ਹੀ ਰਹਿੰਦਾ ਹੈ।"
+          }
+        },
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Factum odczytuje kroki, dystans i pokonane piętra, aby pokazać, czemu odpowiada twój dzień. Dane ze Zdrowia zostają na twoim urządzeniu."
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "O Factum lê seus passos, distância e lances de escada para mostrar o que o seu dia representa. Seus dados de saúde ficam no seu aparelho."
+          }
+        },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "O Factum lê os teus passos, distância e lanços de escadas para mostrar o que o teu dia representa. Os teus dados de saúde ficam no teu dispositivo."
+          }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Factum citește pașii, distanța și etajele urcate ca să arate la cât se adună ziua ta. Datele din Sănătate rămân pe dispozitiv."
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Factum читает ваши шаги, расстояние и пройденные этажи, чтобы показать, что значит ваш день. Данные «Здоровья» остаются на устройстве."
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Factum číta vaše kroky, vzdialenosť a vystúpané poschodia, aby ukázal, čo váš deň dokopy dáva. Údaje zo Zdravia zostávajú vo vašom zariadení."
+          }
+        },
+        "sl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Factum bere tvoje korake, razdaljo in prehojena nadstropja, da pokaže, kaj se je nabralo v dnevu. Zdravstveni podatki ostanejo v tvoji napravi."
+          }
+        },
+        "sv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Factum läser dina steg, din sträcka och dina trappor för att visa vad din dag motsvarar. Hälsodatan stannar på din enhet."
+          }
+        },
+        "ta": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "உங்கள் நாள் எதற்குச் சமம் என்று காட்ட, Factum உங்கள் அடிகள், தூரம், ஏறிய மாடிப்படிகளைப் படிக்கிறது. Health தரவு உங்கள் சாதனத்திலேயே இருக்கும்."
+          }
+        },
+        "te": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "మీ రోజు దేనికి సమానమో చూపడానికి Factum మీ అడుగులు, దూరం, ఎక్కిన అంతస్తులను చదువుతుంది. మీ ఆరోగ్య డేటా మీ పరికరంలోనే ఉంటుంది."
+          }
+        },
+        "th": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Factum อ่านจำนวนก้าว ระยะทาง และจำนวนชั้นที่ขึ้น เพื่อแสดงว่าวันของคุณรวมแล้วเท่ากับอะไร ข้อมูลสุขภาพของคุณอยู่ในอุปกรณ์ของคุณเท่านั้น"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Factum, gününün neye denk geldiğini göstermek için adımlarını, mesafeni ve çıktığın katları okur. Sağlık verilerin aygıtında kalır."
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Factum читає ваші кроки, відстань і пройдені поверхи, щоб показати, що набралося за день. Дані «Здоров’я» залишаються на пристрої."
+          }
+        },
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Factum آپ کے قدم، فاصلہ اور چڑھی ہوئی منزلیں پڑھتا ہے تاکہ دکھا سکے کہ آپ کا دن کس کے برابر رہا۔ آپ کا Health ڈیٹا آپ کے آلے پر ہی رہتا ہے۔"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Factum đọc số bước, quãng đường và số tầng bạn đã leo để cho thấy cả ngày của bạn cộng lại thành gì. Dữ liệu Sức khỏe của bạn ở lại trên thiết bị."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Factum 读取你的步数、距离和爬楼层数，以呈现你一天的累积成果。你的健康数据只保存在你的设备上。"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Factum 讀取你的步數、距離和爬樓層數，以呈現你一天的累積成果。你的健康資料只儲存在你的裝置上。"
+          }
+        }
+      }
+    },
+    "NSHealthUpdateUsageDescription": {
+      "comment": "iOS permission sheet: why the app writes to Health.",
+      "extractionState": "manual",
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "يحفظ Factum جولات الجري والمشي مع مساراتها في تطبيق صحتي."
+          }
+        },
+        "bn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Factum আপনার দৌড় ও হাঁটা, রুটসহ, হেলথ অ্যাপে সেভ করে।"
+          }
+        },
+        "ca": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Factum desa a Salut les teves curses i caminades, amb la ruta."
+          }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Factum ukládá tvé běhy a chůze i s trasou do aplikace Zdraví."
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Factum gemmer dine løbe- og gåture med rute i Sundhed."
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Factum sichert deine Läufe und Spaziergänge samt Route in Health."
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Το Factum αποθηκεύει τα τρεξίματα και τα περπατήματά σου, με τη διαδρομή τους, στην Υγεία."
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Factum saves your runs and walks, with their route, to Health."
+          }
+        },
+        "en-AU": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Factum saves your runs and walks, with their route, to Health."
+          }
+        },
+        "en-CA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Factum saves your runs and walks, with their route, to Health."
+          }
+        },
+        "en-GB": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Factum saves your runs and walks, with their route, to Health."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Factum guarda tus carreras y caminatas, con su recorrido, en Salud."
+          }
+        },
+        "es-MX": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Factum guarda tus carreras y caminatas, con su recorrido, en Salud."
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Factum tallentaa juoksusi ja kävelysi reitteineen Terveys-appiin."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Factum enregistre tes courses et tes marches, avec leur itinéraire, dans Santé."
+          }
+        },
+        "fr-CA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Factum enregistre tes courses et tes marches, avec leur itinéraire, dans Santé."
+          }
+        },
+        "gu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Factum તમારી દોડ અને વૉક, તેના રૂટ સાથે, Health માં સાચવે છે."
+          }
+        },
+        "he": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Factum שומר את הריצות וההליכות שלכם, כולל המסלול, ב״בריאות״."
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Factum आपकी दौड़ और सैर, उनके रास्ते के साथ, सेहत में सेव करता है।"
+          }
+        },
+        "hr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Factum sprema tvoja trčanja i šetnje, s rutom, u Zdravlje."
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "A Factum az Egészség appba menti a futásaidat és sétáidat, az útvonallal együtt."
+          }
+        },
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Factum menyimpan lari dan jalanmu, beserta rutenya, ke Kesehatan."
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Factum salva in Salute le tue corse e camminate, con il percorso."
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Factumは、ランとウォークをルートと一緒にヘルスケアに保存します。"
+          }
+        },
+        "kn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Factum ನಿಮ್ಮ ಓಟ ಮತ್ತು ನಡಿಗೆಗಳನ್ನು ಅವುಗಳ ಮಾರ್ಗದೊಂದಿಗೆ Health ನಲ್ಲಿ ಉಳಿಸುತ್ತದೆ."
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Factum은 달리기와 걷기를 경로와 함께 건강 앱에 저장해요."
+          }
+        },
+        "ml": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Factum നിങ്ങളുടെ ഓട്ടങ്ങളും നടത്തങ്ങളും അവയുടെ വഴിയും ഹെൽത്തിൽ സേവ് ചെയ്യുന്നു."
+          }
+        },
+        "mr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Factum तुमच्या धावा आणि फेऱ्या मार्गासह आरोग्य ॲपमध्ये जतन करते."
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Factum menyimpan larian dan perjalanan anda, bersama laluannya, ke Kesihatan."
+          }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Factum arkiverer løpe- og gåturene dine, med rute, i Helse."
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Factum bewaart je runs en wandelingen, met de route, in Gezondheid."
+          }
+        },
+        "or": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Factum ଆପଣଙ୍କ ଦୌଡ଼ ଓ ପଦଚାରଣାକୁ ତାହାର ରାସ୍ତା ସହ Health ରେ ସେଭ୍ କରେ।"
+          }
+        },
+        "pa": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Factum ਤੁਹਾਡੀਆਂ ਦੌੜਾਂ ਅਤੇ ਸੈਰਾਂ, ਰਸਤੇ ਸਮੇਤ, Health ਵਿੱਚ ਸਾਂਭਦਾ ਹੈ।"
+          }
+        },
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Factum zapisuje twoje biegi i spacery wraz z trasą w aplikacji Zdrowie."
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "O Factum salva no app Saúde suas corridas e caminhadas, com o trajeto."
+          }
+        },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "O Factum guarda na app Saúde as tuas corridas e caminhadas, com o trajeto."
+          }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Factum salvează alergările și plimbările tale, cu traseul lor, în Sănătate."
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Factum сохраняет ваши пробежки и прогулки с маршрутом в «Здоровье»."
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Factum ukladá vaše behy a chôdze aj s trasou do apky Zdravie."
+          }
+        },
+        "sl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Factum shranjuje tvoje teke in sprehode, skupaj s potjo, v aplikacijo Health."
+          }
+        },
+        "sv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Factum sparar dina löprundor och promenader, med rutten, i Hälsa."
+          }
+        },
+        "ta": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Factum உங்கள் ஓட்டங்களையும் நடைகளையும், அவற்றின் பாதையுடன், Health-இல் சேமிக்கிறது."
+          }
+        },
+        "te": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Factum మీ పరుగులు, నడకలను వాటి మార్గంతో సహా Health యాప్‌లో సేవ్ చేస్తుంది."
+          }
+        },
+        "th": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Factum บันทึกการวิ่งและการเดินของคุณพร้อมเส้นทางลงในแอปสุขภาพ"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Factum, koşu ve yürüyüşlerini rotalarıyla birlikte Sağlık’a kaydeder."
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Factum зберігає ваші пробіжки й прогулянки разом із маршрутом у «Здоров’я»."
+          }
+        },
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Factum آپ کی دوڑیں اور واک، راستے سمیت، Health میں محفوظ کرتا ہے۔"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Factum lưu các buổi chạy và đi bộ, kèm lộ trình, vào Sức khỏe."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Factum 会将你的跑步和步行记录连同路线存入“健康”App。"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Factum 會將你的跑步和步行紀錄連同路線存入「健康」App。"
+          }
+        }
+      }
+    },
+    "NSLocationWhenInUseUsageDescription": {
+      "comment": "iOS permission sheet: why the app needs location. Make clear it is only during a run.",
+      "extractionState": "manual",
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "يستخدم Factum موقعك فقط أثناء جري أو مشي تبدؤه، لقياس المسافة ورسم مسارك."
+          }
+        },
+        "bn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "দূরত্ব মাপতে ও রুট আঁকতে Factum কেবল আপনার শুরু করা দৌড় বা হাঁটার সময় লোকেশন ব্যবহার করে।"
+          }
+        },
+        "ca": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Factum fa servir la localització només durant una cursa o caminada que comencis, per mesurar la distància i dibuixar la ruta."
+          }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Factum používá polohu jen během běhu nebo chůze, které spustíš, k měření vzdálenosti a zakreslení trasy."
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Factum bruger kun din lokalitet under en løbe- eller gåtur, du starter, til at måle afstand og tegne din rute."
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Factum nutzt deinen Standort nur während eines Laufs oder Spaziergangs, den du startest, um die Distanz zu messen und die Route zu zeichnen."
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Το Factum χρησιμοποιεί την τοποθεσία σου μόνο όσο κρατά τρέξιμο ή περπάτημα που ξεκινάς, για να μετρήσει απόσταση και να σχεδιάσει τη διαδρομή."
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Factum uses your location only during a run or walk you start, to measure distance and draw your route."
+          }
+        },
+        "en-AU": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Factum uses your location only during a run or walk you start, to measure distance and draw your route."
+          }
+        },
+        "en-CA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Factum uses your location only during a run or walk you start, to measure distance and draw your route."
+          }
+        },
+        "en-GB": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Factum uses your location only during a run or walk you start, to measure distance and draw your route."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Factum usa tu ubicación solo durante una carrera o caminata que inicies, para medir la distancia y dibujar el recorrido."
+          }
+        },
+        "es-MX": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Factum usa tu ubicación solo durante una carrera o caminata que inicies, para medir la distancia y dibujar el recorrido."
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Factum käyttää sijaintiasi vain aloittamasi juoksun tai kävelyn aikana matkan mittaamiseen ja reitin piirtämiseen."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Factum utilise ta position uniquement pendant une course ou une marche que tu démarres, pour mesurer la distance et tracer ton itinéraire."
+          }
+        },
+        "fr-CA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Factum utilise ta position uniquement pendant une course ou une marche que tu démarres, pour mesurer la distance et tracer ton itinéraire."
+          }
+        },
+        "gu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Factum તમારું લોકેશન માત્ર તમે શરૂ કરેલી દોડ કે વૉક દરમિયાન, અંતર માપવા અને રૂટ દોરવા વાપરે છે."
+          }
+        },
+        "he": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Factum משתמש במיקום רק בזמן ריצה או הליכה שהתחלתם, כדי למדוד מרחק ולשרטט את המסלול."
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Factum आपकी लोकेशन का इस्तेमाल सिर्फ़ आपकी शुरू की गई दौड़ या सैर के दौरान, दूरी नापने और रास्ता बनाने के लिए करता है।"
+          }
+        },
+        "hr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Factum koristi tvoju lokaciju samo tijekom trčanja ili šetnje koju pokreneš, za mjerenje udaljenosti i crtanje rute."
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "A Factum csak az általad indított futás vagy séta alatt használja a helyzetedet, a táv méréséhez és az útvonal rajzolásához."
+          }
+        },
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Factum memakai lokasimu hanya selama lari atau jalan yang kamu mulai, untuk mengukur jarak dan menggambar rute."
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Factum usa la tua posizione solo durante una corsa o camminata che avvii, per misurare la distanza e disegnare il percorso."
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Factumは、あなたが開始したランやウォークの間だけ位置情報を使い、距離の計測とルートの描画を行います。"
+          }
+        },
+        "kn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ನೀವು ಶುರುಮಾಡಿದ ಓಟ ಅಥವಾ ನಡಿಗೆಯ ಸಮಯದಲ್ಲಿ ಮಾತ್ರ, ದೂರ ಅಳೆಯಲು ಮತ್ತು ಮಾರ್ಗ ಬಿಡಿಸಲು Factum ನಿಮ್ಮ ಸ್ಥಳ ಬಳಸುತ್ತದೆ."
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Factum은 내가 시작한 달리기나 걷기 중에만 위치를 사용해 거리를 재고 경로를 그려요."
+          }
+        },
+        "ml": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ദൂരം അളക്കാനും വഴി വരയ്ക്കാനും, നിങ്ങൾ തുടങ്ങുന്ന ഓട്ടത്തിലോ നടത്തത്തിലോ മാത്രം Factum ലൊക്കേഷൻ ഉപയോഗിക്കുന്നു."
+          }
+        },
+        "mr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "अंतर मोजण्यासाठी आणि मार्ग काढण्यासाठी Factum फक्त तुम्ही सुरू केलेल्या धावेत किंवा फेरीतच लोकेशन वापरते."
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Factum menggunakan lokasi anda hanya semasa larian atau perjalanan yang anda mulakan, untuk mengukur jarak dan melukis laluan anda."
+          }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Factum bruker posisjonen din bare under en løpe- eller gåtur du starter, for å måle distanse og tegne ruten."
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Factum gebruikt je locatie alleen tijdens een run of wandeling die je start, om de afstand te meten en je route te tekenen."
+          }
+        },
+        "or": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ଦୂରତା ମାପିବା ଓ ରାସ୍ତା ଆଙ୍କିବା ପାଇଁ Factum କେବଳ ଆପଣ ଆରମ୍ଭ କରିଥିବା ଦୌଡ଼ କିମ୍ବା ପଦଚାରଣା ସମୟରେ ଆପଣଙ୍କ ଲୋକେସନ୍ ବ୍ୟବହାର କରେ।"
+          }
+        },
+        "pa": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Factum ਤੁਹਾਡਾ ਟਿਕਾਣਾ ਸਿਰਫ਼ ਤੁਹਾਡੇ ਸ਼ੁਰੂ ਕੀਤੀ ਦੌੜ ਜਾਂ ਸੈਰ ਦੌਰਾਨ ਵਰਤਦਾ ਹੈ, ਦੂਰੀ ਮਾਪਣ ਅਤੇ ਰਸਤਾ ਉਲੀਕਣ ਲਈ।"
+          }
+        },
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Factum używa lokalizacji tylko podczas biegu lub spaceru, który rozpoczniesz, aby mierzyć dystans i rysować trasę."
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "O Factum usa sua localização somente durante uma corrida ou caminhada iniciada por você, para medir a distância e desenhar o trajeto."
+          }
+        },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "O Factum usa a tua localização apenas durante uma corrida ou caminhada iniciada por ti, para medir a distância e desenhar o trajeto."
+          }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Factum folosește localizarea doar într-o alergare sau plimbare pornită de tine, pentru distanță și traseu."
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Factum использует геопозицию только во время тренировки, которую вы начали, чтобы измерить расстояние и нарисовать маршрут."
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Factum používa vašu polohu len počas behu alebo chôdze, ktorú spustíte, na meranie vzdialenosti a nakreslenie trasy."
+          }
+        },
+        "sl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Factum uporablja tvojo lokacijo samo med tekom ali sprehodom, ki ga začneš, za merjenje razdalje in risanje poti."
+          }
+        },
+        "sv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Factum använder din plats bara under en löprunda eller promenad som du startar, för att mäta sträckan och rita din rutt."
+          }
+        },
+        "ta": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "நீங்கள் தொடங்கும் ஓட்டம் அல்லது நடையின்போது மட்டுமே, தூரத்தை அளக்கவும் பாதையை வரையவும் Factum உங்கள் இருப்பிடத்தைப் பயன்படுத்துகிறது."
+          }
+        },
+        "te": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "దూరాన్ని కొలిచి మీ మార్గాన్ని గీయడానికి, మీరు ప్రారంభించిన పరుగు లేదా నడక సమయంలో మాత్రమే Factum మీ లొకేషన్‌ను ఉపయోగిస్తుంది."
+          }
+        },
+        "th": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Factum ใช้ตำแหน่งของคุณเฉพาะระหว่างการวิ่งหรือเดินที่คุณเริ่ม เพื่อวัดระยะทางและวาดเส้นทาง"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Factum konumunu yalnızca senin başlattığın koşu veya yürüyüş sırasında, mesafeyi ölçmek ve rotanı çizmek için kullanır."
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Factum використовує геопозицію лише під час розпочатого вами бігу чи ходьби, щоб міряти відстань і малювати маршрут."
+          }
+        },
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Factum آپ کی لوکیشن صرف آپ کی شروع کی ہوئی دوڑ یا واک کے دوران استعمال کرتا ہے، فاصلہ ناپنے اور راستہ بنانے کے لیے۔"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Factum chỉ dùng vị trí của bạn trong buổi chạy hoặc đi bộ do bạn bắt đầu, để đo quãng đường và vẽ lộ trình."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Factum 仅在你开始的跑步或步行过程中使用你的位置，用于测量距离并绘制路线。"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Factum 僅在你開始的跑步或步行過程中使用你的位置，用於測量距離並繪製路線。"
+          }
+        }
+      }
+    },
+    "NSMotionUsageDescription": {
+      "comment": "iOS permission sheet: why the app reads motion and fitness data.",
+      "extractionState": "manual",
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "يعدّ Factum خطواتك لتقدير المسافة عندما لا يتوفر GPS."
+          }
+        },
+        "bn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "GPS না থাকলে দূরত্ব আন্দাজ করতে Factum আপনার পদক্ষেপ গোনে।"
+          }
+        },
+        "ca": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Factum compta els teus passos per estimar la distància quan no hi ha GPS."
+          }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Factum počítá kroky, aby odhadl vzdálenost, když není dostupné GPS."
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Factum tæller dine skridt for at anslå afstanden, når GPS ikke er tilgængelig."
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Factum zählt deine Schritte, um die Distanz zu schätzen, wenn kein GPS verfügbar ist."
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Το Factum μετρά τα βήματά σου για να υπολογίσει την απόσταση όταν δεν υπάρχει GPS."
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Factum counts your steps to estimate distance when GPS is not available."
+          }
+        },
+        "en-AU": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Factum counts your steps to estimate distance when GPS is not available."
+          }
+        },
+        "en-CA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Factum counts your steps to estimate distance when GPS is not available."
+          }
+        },
+        "en-GB": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Factum counts your steps to estimate distance when GPS is not available."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Factum cuenta tus pasos para estimar la distancia cuando no hay GPS."
+          }
+        },
+        "es-MX": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Factum cuenta tus pasos para estimar la distancia cuando no hay GPS."
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Factum laskee askeleesi arvioidakseen matkan, kun GPS ei ole käytettävissä."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Factum compte tes pas pour estimer la distance quand le GPS n’est pas disponible."
+          }
+        },
+        "fr-CA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Factum compte tes pas pour estimer la distance quand le GPS n’est pas disponible."
+          }
+        },
+        "gu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "GPS ઉપલબ્ધ ન હોય ત્યારે અંતરનો અંદાજ લગાવવા Factum તમારાં પગલાં ગણે છે."
+          }
+        },
+        "he": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Factum סופר את הצעדים כדי להעריך מרחק כשאין GPS."
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "GPS न होने पर दूरी का अंदाज़ा लगाने के लिए Factum आपके क़दम गिनता है।"
+          }
+        },
+        "hr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Factum broji korake za procjenu udaljenosti kad GPS nije dostupan."
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "A Factum a lépéseidet számolja a táv becsléséhez, amikor nincs GPS."
+          }
+        },
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Factum menghitung langkahmu untuk memperkirakan jarak saat GPS tidak tersedia."
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Factum conta i tuoi passi per stimare la distanza quando il GPS non è disponibile."
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Factumは、GPSが使えないときに距離を推定するため、歩数をカウントします。"
+          }
+        },
+        "kn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "GPS ಲಭ್ಯವಿಲ್ಲದಾಗ ದೂರ ಅಂದಾಜಿಸಲು Factum ನಿಮ್ಮ ಹೆಜ್ಜೆಗಳನ್ನು ಎಣಿಸುತ್ತದೆ."
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Factum은 GPS를 쓸 수 없을 때 거리를 추정하려고 걸음 수를 세요."
+          }
+        },
+        "ml": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "GPS ലഭ്യമല്ലാത്തപ്പോൾ ദൂരം കണക്കാക്കാൻ Factum ചുവടുകൾ എണ്ണുന്നു."
+          }
+        },
+        "mr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "GPS उपलब्ध नसताना अंतराचा अंदाज घेण्यासाठी Factum तुमची पावलं मोजते."
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Factum mengira langkah anda untuk menganggar jarak apabila GPS tidak tersedia."
+          }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Factum teller skrittene dine for å anslå distansen når GPS ikke er tilgjengelig."
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Factum telt je stappen om de afstand te schatten als er geen gps is."
+          }
+        },
+        "or": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "GPS ଉପଲବ୍ଧ ନଥିଲେ ଦୂରତା ଆକଳନ ପାଇଁ Factum ଆପଣଙ୍କ ପାଦ ଗଣେ।"
+          }
+        },
+        "pa": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "GPS ਨਾ ਹੋਣ 'ਤੇ Factum ਦੂਰੀ ਦਾ ਅੰਦਾਜ਼ਾ ਲਾਉਣ ਲਈ ਤੁਹਾਡੇ ਕਦਮ ਗਿਣਦਾ ਹੈ।"
+          }
+        },
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Factum liczy kroki, aby szacować dystans, gdy GPS jest niedostępny."
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "O Factum conta seus passos para estimar a distância quando o GPS não está disponível."
+          }
+        },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "O Factum conta os teus passos para estimar a distância quando o GPS não está disponível."
+          }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Factum îți numără pașii ca să estimeze distanța când GPS nu e disponibil."
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Factum считает шаги, чтобы оценить расстояние, когда GPS недоступен."
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Factum ráta vaše kroky, aby odhadol vzdialenosť, keď GPS nie je k dispozícii."
+          }
+        },
+        "sl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Factum šteje tvoje korake za oceno razdalje, ko GPS ni na voljo."
+          }
+        },
+        "sv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Factum räknar dina steg för att uppskatta sträckan när GPS inte är tillgängligt."
+          }
+        },
+        "ta": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "GPS இல்லாதபோது தூரத்தைக் கணிக்க Factum உங்கள் அடிகளை எண்ணுகிறது."
+          }
+        },
+        "te": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "GPS అందుబాటులో లేనప్పుడు దూరాన్ని అంచనా వేయడానికి Factum మీ అడుగులను లెక్కిస్తుంది."
+          }
+        },
+        "th": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Factum นับก้าวของคุณเพื่อประมาณระยะทางเมื่อใช้ GPS ไม่ได้"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Factum, GPS yokken mesafeyi tahmin etmek için adımlarını sayar."
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Factum рахує ваші кроки, щоб оцінити відстань, коли GPS недоступний."
+          }
+        },
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "GPS دستیاب نہ ہو تو Factum فاصلے کا اندازہ لگانے کے لیے آپ کے قدم گنتا ہے۔"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Factum đếm bước chân để ước tính quãng đường khi không có GPS."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "当无法使用 GPS 时，Factum 会根据你的步数估算距离。"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "當無法使用 GPS 時，Factum 會根據你的步數估算距離。"
+          }
+        }
+      }
+    },
+    "NSPhotoLibraryAddUsageDescription": {
+      "comment": "iOS permission sheet: why the app adds photos to the library.",
+      "extractionState": "manual",
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "يحفظ Factum صورة في مكتبة صورك عند النقر على «حفظ»."
+          }
+        },
+        "bn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "আপনি সেভ-এ ট্যাপ করলে Factum আপনার ফটো লাইব্রেরিতে ছবি সেভ করে।"
+          }
+        },
+        "ca": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Factum desa una imatge a la teva fototeca quan toques Desar."
+          }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Factum uloží obrázek do knihovny fotek, když klepneš na Uložit."
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Factum gemmer et billede i dit fotobibliotek, når du trykker på Arkiver."
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Factum sichert ein Bild in deiner Fotomediathek, wenn du auf „Sichern“ tippst."
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Το Factum αποθηκεύει μια εικόνα στη συλλογή φωτογραφιών σου όταν πατάς Αποθήκευση."
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Factum saves a picture to your photo library when you tap Save."
+          }
+        },
+        "en-AU": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Factum saves a picture to your photo library when you tap Save."
+          }
+        },
+        "en-CA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Factum saves a picture to your photo library when you tap Save."
+          }
+        },
+        "en-GB": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Factum saves a picture to your photo library when you tap Save."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Factum guarda una imagen en tu fototeca cuando tocas Guardar."
+          }
+        },
+        "es-MX": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Factum guarda una imagen en tu fototeca cuando tocas Guardar."
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Factum tallentaa kuvan kuvakirjastoosi, kun napautat Tallenna."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Factum enregistre une image dans ta photothèque quand tu touches « Garder »."
+          }
+        },
+        "fr-CA": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Factum enregistre une image dans ta photothèque quand tu touches « Garder »."
+          }
+        },
+        "gu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "તમે સાચવો પર ટૅપ કરો ત્યારે Factum તમારી ફોટો લાઇબ્રેરીમાં ચિત્ર સાચવે છે."
+          }
+        },
+        "he": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Factum שומר תמונה בספריית התמונות כשמקישים על שמירה."
+          }
+        },
+        "hi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "जब आप सेव पर टैप करते हैं, तो Factum आपकी फ़ोटो लाइब्रेरी में तस्वीर सेव करता है।"
+          }
+        },
+        "hr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Factum sprema sliku u tvoju fototeku kad dodirneš Spremi."
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "A Factum képet ment a fotótáradba, amikor a Mentés gombra koppintasz."
+          }
+        },
+        "id": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Factum menyimpan gambar ke perpustakaan fotomu saat kamu mengetuk Simpan."
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Factum salva un’immagine nella tua libreria foto quando tocchi Salva."
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Factumは、「保存」をタップしたときに写真ライブラリに画像を保存します。"
+          }
+        },
+        "kn": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ನೀವು ಉಳಿಸು ಒತ್ತಿದಾಗ Factum ಚಿತ್ರವನ್ನು ನಿಮ್ಮ ಫೋಟೊ ಲೈಬ್ರರಿಯಲ್ಲಿ ಉಳಿಸುತ್ತದೆ."
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Factum은 ‘저장’을 탭하면 사진 보관함에 이미지를 저장해요."
+          }
+        },
+        "ml": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "നിങ്ങൾ സേവ് ടാപ്പ് ചെയ്യുമ്പോൾ Factum ചിത്രം ഫോട്ടോ ലൈബ്രറിയിൽ സേവ് ചെയ്യുന്നു."
+          }
+        },
+        "mr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "तुम्ही जतन करा वर टॅप केल्यावर Factum तुमच्या फोटो संग्रहात चित्र जतन करते."
+          }
+        },
+        "ms": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Factum menyimpan gambar ke pustaka foto anda apabila anda ketik Simpan."
+          }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Factum arkiverer et bilde i bildebiblioteket når du trykker på Arkiver."
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Factum bewaart een afbeelding in je fotobibliotheek als je op Bewaar tikt."
+          }
+        },
+        "or": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ଆପଣ 'ସେଭ୍' ଟାପ୍ କଲେ Factum ଆପଣଙ୍କ ଫଟୋ ଲାଇବ୍ରେରୀରେ ଛବି ସେଭ୍ କରେ।"
+          }
+        },
+        "pa": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ਜਦੋਂ ਤੁਸੀਂ 'ਸਾਂਭੋ' 'ਤੇ ਟੈਪ ਕਰਦੇ ਹੋ, Factum ਤੁਹਾਡੀ ਫੋਟੋ ਲਾਇਬ੍ਰੇਰੀ ਵਿੱਚ ਤਸਵੀਰ ਸਾਂਭਦਾ ਹੈ।"
+          }
+        },
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Factum zapisuje obrazek w twojej bibliotece zdjęć, gdy stukniesz „Zachowaj”."
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "O Factum salva uma imagem na sua fototeca quando você toca em Salvar."
+          }
+        },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "O Factum guarda uma imagem na tua fototeca quando tocas em Guardar."
+          }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Factum salvează o imagine în biblioteca foto când apeși Salvează."
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Factum сохраняет картинку в вашу медиатеку, когда вы нажимаете «Сохранить»."
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Factum uloží obrázok do vašej knižnice fotiek, keď klepnete na Uložiť."
+          }
+        },
+        "sl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Factum ob dotiku gumba Shrani doda sliko v tvojo knjižnico fotografij."
+          }
+        },
+        "sv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Factum sparar en bild i ditt bildbibliotek när du trycker på Spara."
+          }
+        },
+        "ta": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "நீங்கள் சேமி என்பதைத் தட்டும்போது Factum ஒரு படத்தை உங்கள் புகைப்படத் தொகுப்பில் சேமிக்கிறது."
+          }
+        },
+        "te": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "మీరు సేవ్ నొక్కినప్పుడు Factum ఒక చిత్రాన్ని మీ ఫోటో లైబ్రరీలో సేవ్ చేస్తుంది."
+          }
+        },
+        "th": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Factum บันทึกรูปลงคลังรูปภาพของคุณเมื่อคุณแตะบันทึก"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kaydet’e dokunduğunda Factum fotoğraf arşivine bir görsel kaydeder."
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Factum зберігає картинку у вашу медіатеку, коли ви торкаєтеся «Зберегти»."
+          }
+        },
+        "ur": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "جب آپ محفوظ کریں پر تھپتھپاتے ہیں تو Factum تصویر آپ کی فوٹو لائبریری میں محفوظ کرتا ہے۔"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Factum lưu ảnh vào thư viện ảnh khi bạn chạm Lưu."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "当你轻点“存储”时，Factum 会将图片保存到你的照片图库。"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "當你點一下「儲存」時，Factum 會將圖片儲存到你的照片圖庫。"
+          }
+        }
+      }
+    }
+  },
+  "version": "1.0"
+}

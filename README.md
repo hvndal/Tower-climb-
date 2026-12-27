@@ -7,9 +7,13 @@ An iPhone and Apple Watch app that tells you which real-world feat your walk, ru
 Needs Xcode 27.
 
 ```
-brew install xcodegen
-python3 scripts/build_strings.py && xcodegen generate
 open Factum.xcodeproj
+```
+
+The project and the string catalogs are committed. After adding or removing files, or changing `project.yml` or `Localization/`, regenerate them (`brew install xcodegen` once):
+
+```
+python3 scripts/build_strings.py && xcodegen generate
 ```
 
 Choose the **Factum** scheme and press Run. In the simulator, add the launch argument `-factum.demo` to get sample Health data. If the build reports a missing Metal toolchain: `xcodebuild -downloadComponent MetalToolchain`.
