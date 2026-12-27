@@ -17,14 +17,20 @@ struct PaywallView: View {
     @Environment(\.purchase) private var purchaseAction
     @Environment(\.dynamicTypeSize) private var typeSize
     @Environment(\.accessibilityReduceTransparency) private var reduceTransparency
+    @FactumEffects private var effects
+    /// The selected plan's border, which glides from card to card.
+    @Namespace private var planBorder
 
     @State private var selection: ProPlan?
     @State private var isLoading = true
     @State private var isWorking = false
+    @State private var isRestoring = false
     @State private var message: String?
     @State private var showsManage = false
     @State private var showsPrivacy = false
     @State private var picture: UIImage?
+    @State private var result = ActionResult()
+    @State private var buyFailures = 0
 
     private var plans: PaywallPlans { PaywallPlans(offers: model.offers) }
 
@@ -44,11 +50,16 @@ struct PaywallView: View {
                         VStack(alignment: .leading, spacing: 20) {
                             LimeHeadline(L10n.string("paywall.headline"), highlight: "Factum Pro", spec: .restHeadline.sized(38))
                             features
-                            if model.isPro { activeSection } else { offerSection }
+                            // One place, so that what stands in it can crossfade.
+                            ZStack(alignment: .topLeading) {
+                                if model.isPro { activeSection } else { offerSection }
+                            }
+                            .animation(Motion.fade, value: offerPhase)
                             if let message {
                                 Text(message)
                                     .font(.subheadline.weight(.semibold))
                                     .foregroundStyle(Color.factumTextPrimary)
+                                    .transition(.opacity)
                             }
                             links
                         }
@@ -56,6 +67,7 @@ struct PaywallView: View {
                         .padding(.top, proxy.size.height * 0.12)
                         .padding(.bottom, 16)
                         .frame(maxWidth: .infinity, alignment: .leading)
+                        .animation(Motion.fade, value: message)
                     }
                 }
             }
@@ -71,6 +83,7 @@ struct PaywallView: View {
         .tint(.factumTextPrimary)
         .accessibilityElement(children: .contain)
         .accessibilityIdentifier("paywall.screen")
+        .factumHaptic(trigger: result) { _, new in new.haptic }
         .manageSubscriptionsSheet(isPresented: $showsManage)
         .sheet(isPresented: $showsPrivacy) {
             NavigationStack {
@@ -88,7 +101,9 @@ struct PaywallView: View {
         .task { await load() }
         .task(id: photo?.id) {
             guard let photo else { return }
-            picture = await CollectionPhotoCache.shared.image(file: photo.file, maxPixel: 2400, graded: false)
+            let loaded = await CollectionPhotoCache.shared.image(file: photo.file, maxPixel: 2400, graded: false)
+            guard !Task.isCancelled else { return }
+            withAnimation(Motion.reduced) { picture = loaded }
         }
     }
 
@@ -98,6 +113,7 @@ struct PaywallView: View {
             PhotoBackdrop(
                 image: Image(uiImage: picture), imageSize: picture.size, focalPoint: photo.focalPoint,
                 anchor: CGPoint(x: 0.5, y: 0.26), fade: BackdropFade(topShade: 0.6, clearUntil: 0.27, solidFrom: 0.45))
+            .transition(.opacity)
         } else {
             FactumGradientBackdrop()
         }
@@ -134,24 +150,31 @@ struct PaywallView: View {
 
     // MARK: Plans
 
+    /// Which of Pro, the plans, the skeleton and the unavailable note is showing.
+    private var offerPhase: Int { model.isPro ? 0 : !plans.rows.isEmpty ? 1 : isLoading ? 2 : 3 }
+
     @ViewBuilder
     private var offerSection: some View {
         if !plans.rows.isEmpty {
-            VStack(spacing: 10) {
-                ForEach(plans.rows) { planButton($0) }
+            VStack(alignment: .leading, spacing: 20) {
+                VStack(spacing: 10) {
+                    ForEach(plans.rows) { planButton($0) }
+                }
+                if let offer = plans.offer(selected) { buyBlock(offer) }
             }
-            if let offer = plans.offer(selected) { buyBlock(offer) }
         } else if isLoading {
             VStack(spacing: 10) {
                 ForEach(0..<3, id: \.self) { _ in SkeletonBlock(cornerRadius: 20).frame(height: 76) }
             }
         } else {
             // Offline, or the store is not answering.
-            Text(L10n.string("paywall.unavailable"))
-                .font(.subheadline)
-                .foregroundStyle(Color.factumTextPrimary)
-            Button(L10n.string("paywall.retry")) { Task { await load() } }
-                .buttonStyle(.factumGlassSecondary)
+            VStack(alignment: .leading, spacing: 20) {
+                Text(L10n.string("paywall.unavailable"))
+                    .font(.subheadline)
+                    .foregroundStyle(Color.factumTextPrimary)
+                Button(L10n.string("paywall.retry")) { Task { await load() } }
+                    .buttonStyle(.factumGlassSecondary)
+            }
         }
     }
 
@@ -163,11 +186,12 @@ struct PaywallView: View {
             ? AnyLayout(VStackLayout(alignment: .leading, spacing: 8))
             : AnyLayout(HStackLayout(alignment: .center, spacing: 12))
         return Button {
-            selection = offer.plan
+            // The border glides and the check turns over to the new plan. Reduce Motion: both fade.
+            withAnimation(effects.movesContent ? Motion.snappy : Motion.reduced) { selection = offer.plan }
         } label: {
             layout {
                 Image(systemName: isSelected ? "checkmark.circle.fill" : "circle")
-                    .contentTransition(.symbolEffect(.replace))
+                    .contentTransition(effects.movesContent ? .symbolEffect(.replace) : .opacity)
                     .font(.title3)
                     .accessibilityHidden(true)
                 VStack(alignment: .leading, spacing: 3) {
@@ -214,13 +238,26 @@ struct PaywallView: View {
                 in: .rect(cornerRadius: 20, style: .continuous))
             .overlay {
                 RoundedRectangle(cornerRadius: 20, style: .continuous)
-                    .strokeBorder(Color.white.opacity(isSelected ? 1 : 0.24), lineWidth: isSelected ? 2 : 1)
+                    .strokeBorder(Color.white.opacity(0.24), lineWidth: 1)
             }
+            .overlay { if isSelected { selectedBorder } }
             .contentShape(.rect(cornerRadius: 20, style: .continuous))
         }
         .buttonStyle(FactumPressStyle())
+        // Over the other cards while the border arrives from one of them.
+        .zIndex(isSelected ? 1 : 0)
         .accessibilityAddTraits(isSelected ? .isSelected : [])
         .accessibilityIdentifier("paywall.plan.\(offer.plan.rawValue)")
+    }
+
+    @ViewBuilder
+    private var selectedBorder: some View {
+        let border = RoundedRectangle(cornerRadius: 20, style: .continuous).strokeBorder(Color.white, lineWidth: 2)
+        if effects.movesContent {
+            border.matchedGeometryEffect(id: "selectedPlan", in: planBorder)
+        } else {
+            border.transition(.opacity)
+        }
     }
 
     private func planName(_ plan: ProPlan) -> String {
@@ -239,8 +276,10 @@ struct PaywallView: View {
                 Text(offer.trialDays == nil ? L10n.string("paywall.cta.subscribe") : L10n.string("paywall.cta.trial"))
             }
             .buttonStyle(.factumLime)
-            .factumBusy(isWorking)
+            // While restoring, the loader is on the Restore link instead.
+            .factumBusy(isWorking && !isRestoring)
             .disabled(isWorking)
+            .factumShake(trigger: buyFailures)
             .accessibilityIdentifier("paywall.buy")
 
             Group {
@@ -290,7 +329,11 @@ struct PaywallView: View {
         Button {
             restore()
         } label: {
-            Text(L10n.string("paywall.restore")).linkTarget()
+            Text(L10n.string("paywall.restore"))
+                .opacity(isRestoring ? 0 : 1)
+                .overlay { if isRestoring { FactumLoader(height: 12).transition(.opacity) } }
+                .animation(Motion.fade, value: isRestoring)
+                .linkTarget()
         }
         .disabled(isWorking)
         .accessibilityIdentifier("paywall.restore")
@@ -322,24 +365,45 @@ struct PaywallView: View {
             let outcome = await model.purchase(plan, using: purchaseAction)
             isWorking = false
             switch outcome {
-            case .success: dismiss()
-            case .pending: message = L10n.string("paywall.pending")
+            case .success:
+                result.report(.success)
+                dismiss()
+            case .pending:
+                result.report(.warning)
+                message = L10n.string("paywall.pending")
             case .cancelled: break
-            case .failed: message = L10n.string("paywall.failed")
+            case .failed:
+                result.report(.error)
+                buyFailures += 1
+                message = L10n.string("paywall.failed")
             }
         }
     }
 
     private func restore() {
         isWorking = true
+        isRestoring = true
         message = nil
         Task {
             let reached = await model.restorePurchases()
             isWorking = false
+            isRestoring = false
+            result.report(!reached ? .error : model.isPro ? .success : .warning)
             message = !reached
                 ? L10n.string("paywall.restore.failed")
                 : model.isPro ? L10n.string("paywall.restore.done") : L10n.string("paywall.restore.none")
         }
+    }
+}
+
+/// How something that was asked for ended. Counted, so the same end twice is felt twice.
+struct ActionResult: Equatable {
+    private(set) var haptic: FactumHaptic?
+    private var count = 0
+
+    mutating func report(_ haptic: FactumHaptic) {
+        self.haptic = haptic
+        count += 1
     }
 }
 

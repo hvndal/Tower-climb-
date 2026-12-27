@@ -2,6 +2,7 @@ import FactumCore
 import Foundation
 import Testing
 
+import FactumRun
 @testable import FactumSystem
 
 @Suite struct HealthSnapshotTests {
@@ -71,6 +72,16 @@ import Testing
         let data = try JSONEncoder().encode(state)
         #expect(try JSONDecoder().decode(LocalState.self, from: data) == state)
     }
+
+    @Test func deletingEverythingKeepsOnlyWhatWasAskedAndWhen() throws {
+        var history = ReviewHistory()
+        _ = history.recordWin("a")
+        let state = LocalState(revealedKey: "day|x", review: history, tappedNoticeDay: Fixtures.today)
+        let date = Fixtures.date(Fixtures.today, hour: 9)
+        let cleared = state.reset(at: date)
+        #expect(cleared == LocalState(review: history, resetAt: date))
+        #expect(try JSONDecoder().decode(LocalState.self, from: JSONEncoder().encode(cleared)) == cleared)
+    }
 }
 
 @Suite struct PurchaseTests {
@@ -109,5 +120,15 @@ import Testing
         #expect(merged.installSeed == 42 && merged.units == .imperial && merged.wheelchairOverride == true)
         #expect(merged.revealCount == 2 && !merged.onboardingDone)
         #expect(payload.todayRecap == ExampleData.dayRecap())
+    }
+
+    @Test func theWatchDeletesOnceForEachDeleteOnTheIPhone() throws {
+        let date = now.addingTimeInterval(0.25)
+        let sent = SyncPayload(settings: UserSettings(), todayRecap: nil, resetAt: date)
+        let payload = try JSONDecoder().decode(SyncPayload.self, from: JSONEncoder().encode(sent))
+        #expect(payload.asksForReset(after: nil))
+        #expect(payload.asksForReset(after: date.addingTimeInterval(-60)))
+        #expect(!payload.asksForReset(after: payload.resetAt))
+        #expect(!SyncPayload(settings: UserSettings(), todayRecap: nil).asksForReset(after: nil))
     }
 }

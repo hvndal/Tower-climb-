@@ -1,16 +1,15 @@
 {
  "photos": [
   {
-   "id": "colosseum-from-above",
-   "file": "colosseum-from-above.jpg",
+   "id": "track-from-above",
+   "file": "track-from-above.jpg",
    "width": 3556,
    "height": 2000,
    "focalPoint": {
-    "x": 0.505,
-    "y": 0.66
+    "x": 0.5,
+    "y": 0.5
    },
    "licence": "Pexels License",
-   "releaseNote": "Italy can require permission and a fee for commercial images of the Colosseum.",
    "overlays": [
     {
      "kind": "ring",
@@ -19,237 +18,27 @@
      ],
      "ring": {
       "center": [
-       0.50455,
-       0.75239
+       0.5,
+       0.5
       ],
       "radiusX": 0.26446,
-      "radiusY": 0.13731,
-      "step": 0.00702
+      "radiusY": 0.26478,
+      "step": 0.0037
      },
-     "occluder": [
-      [
-       0.25207,
-       0.54225
-      ],
-      [
-       0.26198,
-       0.78472
-      ],
-      [
-       0.27264,
-       0.79514
-      ],
-      [
-       0.28394,
-       0.80511
-      ],
-      [
-       0.29588,
-       0.81461
-      ],
-      [
-       0.30847,
-       0.82366
-      ],
-      [
-       0.32171,
-       0.83225
-      ],
-      [
-       0.33559,
-       0.84037
-      ],
-      [
-       0.35012,
-       0.84804
-      ],
-      [
-       0.36529,
-       0.85525
-      ],
-      [
-       0.38182,
-       0.85941
-      ],
-      [
-       0.39835,
-       0.86306
-      ],
-      [
-       0.41488,
-       0.86621
-      ],
-      [
-       0.4314,
-       0.86885
-      ],
-      [
-       0.44793,
-       0.87098
-      ],
-      [
-       0.46446,
-       0.87261
-      ],
-      [
-       0.48099,
-       0.87374
-      ],
-      [
-       0.49752,
-       0.87436
-      ],
-      [
-       0.51599,
-       0.87367
-      ],
-      [
-       0.53419,
-       0.87234
-      ],
-      [
-       0.55214,
-       0.87036
-      ],
-      [
-       0.56983,
-       0.86774
-      ],
-      [
-       0.58727,
-       0.86448
-      ],
-      [
-       0.60444,
-       0.86058
-      ],
-      [
-       0.62136,
-       0.85603
-      ],
-      [
-       0.63802,
-       0.85084
-      ],
-      [
-       0.65312,
-       0.84269
-      ],
-      [
-       0.66746,
-       0.83367
-      ],
-      [
-       0.68102,
-       0.82377
-      ],
-      [
-       0.6938,
-       0.81301
-      ],
-      [
-       0.70581,
-       0.80136
-      ],
-      [
-       0.71705,
-       0.78885
-      ],
-      [
-       0.72751,
-       0.77546
-      ],
-      [
-       0.73719,
-       0.7612
-      ],
-      [
-       0.74016,
-       0.74266
-      ],
-      [
-       0.74287,
-       0.7201
-      ],
-      [
-       0.74533,
-       0.69353
-      ],
-      [
-       0.74752,
-       0.66293
-      ],
-      [
-       0.74946,
-       0.62832
-      ],
-      [
-       0.75114,
-       0.58969
-      ],
-      [
-       0.75256,
-       0.54704
-      ],
-      [
-       0.75372,
-       0.50037
-      ],
-      [
-       0.74132,
-       0.49082
-      ],
-      [
-       0.7124,
-       0.53343
-      ],
-      [
-       0.67521,
-       0.52021
-      ],
-      [
-       0.57397,
-       0.51727
-      ],
-      [
-       0.50372,
-       0.53343
-      ],
-      [
-       0.48926,
-       0.5158
-      ],
-      [
-       0.43967,
-       0.52168
-      ],
-      [
-       0.4314,
-       0.53343
-      ],
-      [
-       0.31364,
-       0.57017
-      ],
-      [
-       0.29298,
-       0.57017
-      ]
-     ]
+     "occluder": []
     }
    ]
   },
   {
-   "id": "feat-colosseum",
-   "file": "feat-colosseum.jpg",
-   "width": 2667,
+   "id": "stone-arch",
+   "file": "stone-arch.jpg",
+   "width": 1333,
    "height": 2000,
    "focalPoint": {
-    "x": 0.42,
-    "y": 0.55
+    "x": 0.6,
+    "y": 0.5
    },
    "licence": "Pexels License",
-   "releaseNote": "Italy can require permission and a fee for commercial images of the Colosseum.",
    "overlays": [
     {
      "kind": "vertical",
@@ -258,82 +47,28 @@
      ],
      "points": [
       [
-       0.708,
-       0.665
+       0.62,
+       0.77
       ],
       [
-       0.708,
-       0.33
+       0.62,
+       0.3
       ]
      ]
     }
    ]
   },
   {
-   "id": "feat-golden-gate",
-   "file": "feat-golden-gate.jpg",
-   "width": 3000,
-   "height": 2000,
+   "id": "bridge-cables",
+   "file": "bridge-cables.jpg",
+   "width": 933,
+   "height": 1400,
    "focalPoint": {
-    "x": 0.4,
-    "y": 0.5
+    "x": 0.5,
+    "y": 0.4
    },
    "licence": "Pexels License",
    "overlays": [
-    {
-     "kind": "line",
-     "itemIDs": [
-      "golden_gate_length"
-     ],
-     "points": [
-      [
-       0.09,
-       0.965
-      ],
-      [
-       0.25,
-       0.875
-      ],
-      [
-       0.358,
-       0.83
-      ],
-      [
-       0.5,
-       0.737
-      ],
-      [
-       0.667,
-       0.643
-      ],
-      [
-       0.792,
-       0.588
-      ],
-      [
-       0.904,
-       0.553
-      ]
-     ],
-     "occluder": [
-      [
-       0.3225,
-       0.6
-      ],
-      [
-       0.362,
-       0.6
-      ],
-      [
-       0.362,
-       0.872
-      ],
-      [
-       0.3245,
-       0.872
-      ]
-     ]
-    },
     {
      "kind": "level",
      "itemIDs": [
@@ -342,43 +77,12 @@
      ],
      "points": [
       [
-       0.232,
-       0.054
-      ],
-      [
        0.39,
-       0.054
-      ]
-     ]
-    }
-   ]
-  },
-  {
-   "id": "tokyo-tower",
-   "file": "tokyo-tower.jpg",
-   "width": 1133,
-   "height": 1700,
-   "focalPoint": {
-    "x": 0.5,
-    "y": 0.45
-   },
-   "licence": "Pexels License",
-   "releaseNote": "Check commercial rights for Tokyo Tower before release.",
-   "overlays": [
-    {
-     "kind": "vertical",
-     "itemIDs": [
-      "tokyo_tower_height",
-      "tokyo_tower"
-     ],
-     "points": [
-      [
-       0.853,
-       0.752
+       0.14
       ],
       [
-       0.853,
-       0.127
+       0.61,
+       0.14
       ]
      ]
     }
@@ -447,13 +151,13 @@
   {
    "id": "space-earth",
    "file": "space-earth.jpg",
-   "width": 1700,
-   "height": 3022,
+   "width": 1278,
+   "height": 1920,
    "focalPoint": {
     "x": 0.5,
-    "y": 0.28
+    "y": 0.33
    },
-   "licence": "Pexels License",
+   "licence": "Public domain (NASA)",
    "overlays": [
     {
      "kind": "vertical",
@@ -470,29 +174,16 @@
      "points": [
       [
        0.526,
-       0.246
+       0.305
       ],
       [
        0.526,
-       0.034
+       0.045
       ]
      ],
      "scaleTopMetres": 100000
     }
    ]
-  },
-  {
-   "id": "yamanote-train",
-   "file": "yamanote-train.jpg",
-   "width": 2550,
-   "height": 1700,
-   "focalPoint": {
-    "x": 0.34,
-    "y": 0.55
-   },
-   "licence": "Pexels License",
-   "releaseNote": "Line name, livery and operator sign are visible. Ask before commercial use.",
-   "overlays": []
   },
   {
    "id": "snail",
@@ -502,18 +193,6 @@
    "focalPoint": {
     "x": 0.52,
     "y": 0.55
-   },
-   "licence": "Pexels License",
-   "overlays": []
-  },
-  {
-   "id": "alt-orange-runner",
-   "file": "alt-orange-runner.jpg",
-   "width": 1333,
-   "height": 2000,
-   "focalPoint": {
-    "x": 0.5,
-    "y": 0.6
    },
    "licence": "Pexels License",
    "overlays": []
@@ -531,33 +210,20 @@
    "overlays": []
   },
   {
-   "id": "alt-tunnel-runner",
-   "file": "alt-tunnel-runner.jpg",
-   "width": 1467,
-   "height": 2200,
-   "focalPoint": {
-    "x": 0.54,
-    "y": 0.55
-   },
-   "licence": "Pexels License",
-   "releaseNote": "Part of a face is visible.",
-   "overlays": []
-  },
-  {
    "id": "daily-number-stairs",
    "file": "daily-number-stairs.jpg",
    "width": 1333,
    "height": 2000,
    "focalPoint": {
-    "x": 0.46,
-    "y": 0.5
+    "x": 0.5,
+    "y": 0.55
    },
    "licence": "Pexels License",
    "overlays": []
   },
   {
-   "id": "onboarding-teal-runner",
-   "file": "onboarding-teal-runner.jpg",
+   "id": "runner-dawn",
+   "file": "runner-dawn.jpg",
    "width": 1600,
    "height": 2000,
    "focalPoint": {
@@ -565,7 +231,6 @@
     "y": 0.52
    },
    "licence": "Pexels License",
-   "releaseNote": "Retouch the wall posters and the shirt logo before release.",
    "overlays": []
   },
   {
@@ -869,18 +534,6 @@
    "overlays": []
   },
   {
-   "id": "balloon",
-   "file": "balloon.jpg",
-   "width": 933,
-   "height": 1400,
-   "focalPoint": {
-    "x": 0.6,
-    "y": 0.45
-   },
-   "licence": "Pexels License",
-   "overlays": []
-  },
-  {
    "id": "plane-wing",
    "file": "plane-wing.jpg",
    "width": 1051,
@@ -893,61 +546,13 @@
    "overlays": []
   },
   {
-   "id": "eiffel-tower",
-   "file": "eiffel-tower.jpg",
-   "width": 933,
-   "height": 1400,
+   "id": "steel-lattice",
+   "file": "steel-lattice.jpg",
+   "width": 1400,
+   "height": 1054,
    "focalPoint": {
     "x": 0.5,
-    "y": 0.4
-   },
-   "licence": "Pexels License",
-   "overlays": []
-  },
-  {
-   "id": "arc-de-triomphe",
-   "file": "arc-de-triomphe.jpg",
-   "width": 928,
-   "height": 1400,
-   "focalPoint": {
-    "x": 0.5,
-    "y": 0.45
-   },
-   "licence": "Pexels License",
-   "overlays": []
-  },
-  {
-   "id": "pisa",
-   "file": "pisa.jpg",
-   "width": 933,
-   "height": 1400,
-   "focalPoint": {
-    "x": 0.4,
-    "y": 0.45
-   },
-   "licence": "Pexels License",
-   "overlays": []
-  },
-  {
-   "id": "burj-khalifa",
-   "file": "burj-khalifa.jpg",
-   "width": 933,
-   "height": 1400,
-   "focalPoint": {
-    "x": 0.55,
-    "y": 0.4
-   },
-   "licence": "Pexels License",
-   "overlays": []
-  },
-  {
-   "id": "taipei-101",
-   "file": "taipei-101.jpg",
-   "width": 1050,
-   "height": 1400,
-   "focalPoint": {
-    "x": 0.5,
-    "y": 0.45
+    "y": 0.5
    },
    "licence": "Pexels License",
    "overlays": []
@@ -965,18 +570,6 @@
    "overlays": []
   },
   {
-   "id": "tower-bridge",
-   "file": "tower-bridge.jpg",
-   "width": 1400,
-   "height": 934,
-   "focalPoint": {
-    "x": 0.5,
-    "y": 0.5
-   },
-   "licence": "Pexels License",
-   "overlays": []
-  },
-  {
    "id": "sydney-bridge",
    "file": "sydney-bridge.jpg",
    "width": 675,
@@ -984,30 +577,6 @@
    "focalPoint": {
     "x": 0.5,
     "y": 0.4
-   },
-   "licence": "Pexels License",
-   "overlays": []
-  },
-  {
-   "id": "pyramid",
-   "file": "pyramid.jpg",
-   "width": 1400,
-   "height": 930,
-   "focalPoint": {
-    "x": 0.55,
-    "y": 0.5
-   },
-   "licence": "Pexels License",
-   "overlays": []
-  },
-  {
-   "id": "sphinx",
-   "file": "sphinx.jpg",
-   "width": 933,
-   "height": 1400,
-   "focalPoint": {
-    "x": 0.5,
-    "y": 0.45
    },
    "licence": "Pexels License",
    "overlays": []
@@ -1085,18 +654,6 @@
    "overlays": []
   },
   {
-   "id": "torii-gates",
-   "file": "torii-gates.jpg",
-   "width": 900,
-   "height": 1200,
-   "focalPoint": {
-    "x": 0.55,
-    "y": 0.55
-   },
-   "licence": "Pexels License",
-   "overlays": []
-  },
-  {
    "id": "waterfall",
    "file": "waterfall.jpg",
    "width": 933,
@@ -1169,25 +726,13 @@
    "overlays": []
   },
   {
-   "id": "temple-columns",
-   "file": "temple-columns.jpg",
-   "width": 1200,
-   "height": 900,
-   "focalPoint": {
-    "x": 0.4,
-    "y": 0.45
-   },
-   "licence": "Pexels License",
-   "overlays": []
-  },
-  {
    "id": "old-alley",
    "file": "old-alley.jpg",
-   "width": 800,
-   "height": 1200,
+   "width": 762,
+   "height": 1500,
    "focalPoint": {
     "x": 0.5,
-    "y": 0.5
+    "y": 0.55
    },
    "licence": "Pexels License",
    "overlays": []
@@ -1217,25 +762,13 @@
    "overlays": []
   },
   {
-   "id": "manhattan",
-   "file": "manhattan.jpg",
-   "width": 1200,
-   "height": 800,
-   "focalPoint": {
-    "x": 0.45,
-    "y": 0.45
-   },
-   "licence": "Pexels License",
-   "overlays": []
-  },
-  {
    "id": "boulevard",
    "file": "boulevard.jpg",
-   "width": 933,
+   "width": 997,
    "height": 1400,
    "focalPoint": {
-    "x": 0.55,
-    "y": 0.6
+    "x": 0.52,
+    "y": 0.55
    },
    "licence": "Pexels License",
    "overlays": []
@@ -1243,10 +776,10 @@
   {
    "id": "arcade",
    "file": "arcade.jpg",
-   "width": 1400,
-   "height": 874,
+   "width": 933,
+   "height": 1400,
    "focalPoint": {
-    "x": 0.5,
+    "x": 0.55,
     "y": 0.5
    },
    "licence": "Pexels License",
@@ -1298,7 +831,44 @@
     "y": 0.6
    },
    "licence": "Pexels License",
-   "overlays": []
+   "overlays": [
+    {
+     "kind": "line",
+     "itemIDs": [
+      "golden_gate_length"
+     ],
+     "points": [
+      [
+       0.061,
+       0.681
+      ],
+      [
+       0.2,
+       0.677
+      ],
+      [
+       0.375,
+       0.672
+      ],
+      [
+       0.5,
+       0.632
+      ],
+      [
+       0.643,
+       0.594
+      ],
+      [
+       0.786,
+       0.562
+      ],
+      [
+       0.999,
+       0.516
+      ]
+     ]
+    }
+   ]
   },
   {
    "id": "pier",
@@ -1436,10 +1006,10 @@
    "id": "running-track",
    "file": "running-track.jpg",
    "width": 1400,
-   "height": 934,
+   "height": 933,
    "focalPoint": {
-    "x": 0.5,
-    "y": 0.55
+    "x": 0.4,
+    "y": 0.65
    },
    "licence": "Pexels License",
    "overlays": []
@@ -1447,10 +1017,10 @@
   {
    "id": "football-pitch",
    "file": "football-pitch.jpg",
-   "width": 960,
-   "height": 1200,
+   "width": 1400,
+   "height": 788,
    "focalPoint": {
-    "x": 0.45,
+    "x": 0.56,
     "y": 0.45
    },
    "licence": "Pexels License",
@@ -1464,43 +1034,6 @@
    "focalPoint": {
     "x": 0.5,
     "y": 0.6
-   },
-   "licence": "Pexels License",
-   "overlays": []
-  },
-  {
-   "id": "wheelchair-court",
-   "file": "wheelchair-court.jpg",
-   "width": 1200,
-   "height": 960,
-   "focalPoint": {
-    "x": 0.5,
-    "y": 0.45
-   },
-   "licence": "Pexels License",
-   "overlays": []
-  },
-  {
-   "id": "wheelchair-race",
-   "file": "wheelchair-race.jpg",
-   "width": 1400,
-   "height": 1260,
-   "focalPoint": {
-    "x": 0.5,
-    "y": 0.7
-   },
-   "licence": "Pexels License",
-   "releaseNote": "Race numbers and some sponsor banners are still visible at the edge.",
-   "overlays": []
-  },
-  {
-   "id": "cyclist",
-   "file": "cyclist.jpg",
-   "width": 933,
-   "height": 1400,
-   "focalPoint": {
-    "x": 0.5,
-    "y": 0.65
    },
    "licence": "Pexels License",
    "overlays": []
@@ -1566,18 +1099,6 @@
    "overlays": []
   },
   {
-   "id": "rowing",
-   "file": "rowing.jpg",
-   "width": 1200,
-   "height": 800,
-   "focalPoint": {
-    "x": 0.5,
-    "y": 0.5
-   },
-   "licence": "Pexels License",
-   "overlays": []
-  },
-  {
    "id": "baseball",
    "file": "baseball.jpg",
    "width": 1050,
@@ -1592,24 +1113,23 @@
   {
    "id": "sumo",
    "file": "sumo.jpg",
-   "width": 1200,
-   "height": 900,
+   "width": 1400,
+   "height": 934,
    "focalPoint": {
     "x": 0.5,
-    "y": 0.55
+    "y": 0.5
    },
    "licence": "Pexels License",
-   "releaseNote": "Spectators are in the frame; faces are small.",
    "overlays": []
   },
   {
    "id": "metro",
    "file": "metro.jpg",
-   "width": 933,
+   "width": 1120,
    "height": 1400,
    "focalPoint": {
-    "x": 0.5,
-    "y": 0.5
+    "x": 0.55,
+    "y": 0.55
    },
    "licence": "Pexels License",
    "overlays": []
@@ -1618,10 +1138,10 @@
    "id": "fast-train",
    "file": "fast-train.jpg",
    "width": 1400,
-   "height": 934,
+   "height": 933,
    "focalPoint": {
-    "x": 0.5,
-    "y": 0.5
+    "x": 0.52,
+    "y": 0.6
    },
    "licence": "Pexels License",
    "overlays": []
@@ -1629,11 +1149,11 @@
   {
    "id": "cable-car",
    "file": "cable-car.jpg",
-   "width": 1400,
-   "height": 934,
+   "width": 1191,
+   "height": 1400,
    "focalPoint": {
-    "x": 0.45,
-    "y": 0.5
+    "x": 0.55,
+    "y": 0.6
    },
    "licence": "Pexels License",
    "overlays": []
@@ -1641,35 +1161,10 @@
   {
    "id": "tram",
    "file": "tram.jpg",
-   "width": 800,
-   "height": 1200,
+   "width": 1400,
+   "height": 933,
    "focalPoint": {
-    "x": 0.5,
-    "y": 0.6
-   },
-   "licence": "Pexels License",
-   "overlays": []
-  },
-  {
-   "id": "red-bus",
-   "file": "red-bus.jpg",
-   "width": 929,
-   "height": 1300,
-   "focalPoint": {
-    "x": 0.5,
-    "y": 0.6
-   },
-   "licence": "Pexels License",
-   "releaseNote": "A London bus design and route sign are visible.",
-   "overlays": []
-  },
-  {
-   "id": "ferry-ship",
-   "file": "ferry-ship.jpg",
-   "width": 933,
-   "height": 1400,
-   "focalPoint": {
-    "x": 0.5,
+    "x": 0.62,
     "y": 0.5
    },
    "licence": "Pexels License",
@@ -1683,18 +1178,6 @@
    "focalPoint": {
     "x": 0.5,
     "y": 0.5
-   },
-   "licence": "Pexels License",
-   "overlays": []
-  },
-  {
-   "id": "vintage-car",
-   "file": "vintage-car.jpg",
-   "width": 933,
-   "height": 1400,
-   "focalPoint": {
-    "x": 0.5,
-    "y": 0.55
    },
    "licence": "Pexels License",
    "overlays": []
@@ -1745,19 +1228,6 @@
     "y": 0.45
    },
    "licence": "Pexels License",
-   "overlays": []
-  },
-  {
-   "id": "night-market",
-   "file": "night-market.jpg",
-   "width": 900,
-   "height": 1200,
-   "focalPoint": {
-    "x": 0.5,
-    "y": 0.5
-   },
-   "licence": "Pexels License",
-   "releaseNote": "Shop signs are visible.",
    "overlays": []
   },
   {
@@ -1883,11 +1353,11 @@
   {
    "id": "cricket",
    "file": "cricket.jpg",
-   "width": 867,
-   "height": 1300,
+   "width": 933,
+   "height": 1400,
    "focalPoint": {
-    "x": 0.5,
-    "y": 0.55
+    "x": 0.52,
+    "y": 0.6
    },
    "licence": "Pexels License",
    "overlays": []
@@ -1926,44 +1396,48 @@
     "y": 0.4
    },
    "licence": "Pexels License",
-   "overlays": []
+   "overlays": [
+    {
+     "kind": "vertical",
+     "itemIDs": [
+      "tokyo_tower_height",
+      "tokyo_tower"
+     ],
+     "points": [
+      [
+       0.78,
+       0.885
+      ],
+      [
+       0.78,
+       0.23
+      ]
+     ]
+    }
+   ]
   },
   {
    "id": "mailbox",
    "file": "mailbox.jpg",
    "width": 1400,
-   "height": 934,
+   "height": 933,
+   "focalPoint": {
+    "x": 0.17,
+    "y": 0.48
+   },
+   "licence": "Pexels License",
+   "overlays": []
+  },
+  {
+   "id": "steel-pipes",
+   "file": "steel-pipes.jpg",
+   "width": 1400,
+   "height": 1051,
    "focalPoint": {
     "x": 0.45,
-    "y": 0.55
+    "y": 0.45
    },
    "licence": "Pexels License",
-   "overlays": []
-  },
-  {
-   "id": "cloud-gate",
-   "file": "cloud-gate.jpg",
-   "width": 1200,
-   "height": 900,
-   "focalPoint": {
-    "x": 0.5,
-    "y": 0.55
-   },
-   "licence": "Pexels License",
-   "releaseNote": "Cloud Gate is a copyrighted artwork. Check commercial use before release.",
-   "overlays": []
-  },
-  {
-   "id": "hollywood-sign",
-   "file": "hollywood-sign.jpg",
-   "width": 933,
-   "height": 1400,
-   "focalPoint": {
-    "x": 0.55,
-    "y": 0.3
-   },
-   "licence": "Pexels License",
-   "releaseNote": "The Hollywood Sign is a trademark. Check commercial use before release.",
    "overlays": []
   },
   {
@@ -1981,11 +1455,11 @@
   {
    "id": "bowling-lane",
    "file": "bowling-lane.jpg",
-   "width": 934,
+   "width": 815,
    "height": 1400,
    "focalPoint": {
-    "x": 0.6,
-    "y": 0.5
+    "x": 0.55,
+    "y": 0.55
    },
    "licence": "Pexels License",
    "overlays": []
@@ -2004,12 +1478,12 @@
   }
  ],
  "roles": {
-  "onboarding": "onboarding-teal-runner",
-  "go": "onboarding-teal-runner",
+  "onboarding": "runner-dawn",
+  "go": "runner-dawn",
   "dailyNumber": "daily-number-stairs",
-  "weeklyNumber": "onboarding-teal-runner",
+  "weeklyNumber": "runner-dawn",
   "weeklyType": "alt-sun-runner",
-  "weeklyMarathon": "alt-orange-runner",
-  "alternativeRunner": "alt-tunnel-runner"
+  "weeklyMarathon": "alt-sun-runner",
+  "alternativeRunner": "alt-sun-runner"
  }
 }

@@ -6,13 +6,16 @@ import HealthKit
 
 /// The system workout: `HKWorkoutSession` with its live builder and route. On the Watch and on
 /// iPhone alike (iOS 26).
-public actor HealthWorkoutRecorder: WorkoutRecording {
+public actor HealthWorkoutRecorder: InterruptibleWorkoutRecording {
     private let store: HKHealthStore
     private var session: HKWorkoutSession?
     private var builder: HKLiveWorkoutBuilder?
     private var route: HKWorkoutRouteBuilder?
     private var routeCount = 0
     private var usesWheelchair = false
+    /// The session's delegate, which the session does not keep alive.
+    private var monitor: SessionMonitor?
+    private var onInterrupted: (@Sendable () async -> Void)?
 
     public init(store: HKHealthStore) {
         self.store = store
@@ -20,6 +23,8 @@ public actor HealthWorkoutRecorder: WorkoutRecording {
 
     /// Set before `start`: wheelchair workouts have their own activity types.
     public func setUsesWheelchair(_ value: Bool) { usesWheelchair = value }
+
+    public func setInterruptionHandler(_ handler: @escaping @Sendable () async -> Void) { onInterrupted = handler }
 
     public func start(_ activity: RunActivity, at date: Date) async throws {
         guard HKHealthStore.isHealthDataAvailable() else { throw CocoaError(.featureUnsupported) }
@@ -106,13 +111,29 @@ public actor HealthWorkoutRecorder: WorkoutRecording {
     private func attach(_ session: HKWorkoutSession, configuration: HKWorkoutConfiguration) {
         let builder = session.associatedWorkoutBuilder()
         builder.dataSource = HKLiveWorkoutDataSource(healthStore: store, workoutConfiguration: configuration)
+        let id = ObjectIdentifier(session)
+        let monitor = SessionMonitor { [weak self] date in
+            Task { await self?.sessionEnded(id, at: date) }
+        }
+        session.delegate = monitor
+        self.monitor = monitor
         self.session = session
         self.builder = builder
         route = builder.seriesBuilder(for: HKSeriesType.workoutRoute()) as? HKWorkoutRouteBuilder
         routeCount = 0
     }
 
+    /// The system ended the session, or it failed. Our own `end` and `discard` let go of the session
+    /// first, so they do not come here.
+    private func sessionEnded(_ id: ObjectIdentifier, at date: Date) async {
+        guard let session, ObjectIdentifier(session) == id else { return }
+        if let onInterrupted { Task { await onInterrupted() } }
+        // Saves what was collected up to now.
+        try? await end(at: date)
+    }
+
     private func clear() {
+        monitor = nil
         session = nil
         builder = nil
         route = nil
@@ -124,6 +145,27 @@ public actor HealthWorkoutRecorder: WorkoutRecording {
         case .run: usesWheelchair ? .wheelchairRunPace : .running
         case .walk: usesWheelchair ? .wheelchairWalkPace : .walking
         }
+    }
+}
+
+/// Listens to the workout session, which calls its delegate on a queue of its own.
+private final class SessionMonitor: NSObject, HKWorkoutSessionDelegate, Sendable {
+    private let onEnd: @Sendable (Date) -> Void
+
+    init(onEnd: @escaping @Sendable (Date) -> Void) {
+        self.onEnd = onEnd
+        super.init()
+    }
+
+    func workoutSession(
+        _ workoutSession: HKWorkoutSession, didChangeTo toState: HKWorkoutSessionState,
+        from fromState: HKWorkoutSessionState, date: Date
+    ) {
+        if toState == .stopped || toState == .ended { onEnd(date) }
+    }
+
+    func workoutSession(_ workoutSession: HKWorkoutSession, didFailWithError error: any Error) {
+        onEnd(Date())
     }
 }
 #endif

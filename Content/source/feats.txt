@@ -10,7 +10,7 @@
 # Text uses only the wording of the source. No living athletes. No jokes about sacred places.
 
 # Places and crossings
-golden_gate_length|d|2737|R|places|US|165|the Golden Gate Bridge|len|It runs {km:2.737} end to end, and its towers stand {m:227} above the water.|feat-golden-gate
+golden_gate_length|d|2737|R|places|US|165|the Golden Gate Bridge|len|It runs {km:2.737} end to end, and its towers stand {m:227} above the water.|long-bridge
 champs_elysees_length|d|1910|R|places|FR|140|the Champs-Élysées|len|The Paris avenue is {m:1910} long and {m:70} wide.|
 york_city_walls|d|3400|R|places|GB|145|York's city walls|len|The trail along the walls runs {km:3.4}, past five gateways and 45 towers.|
 corinth_canal|d|6343|R|places|GR|133|the Corinth Canal|len|The operator puts the canal at {m:6343} long. At its deepest, the cutting is {m:79}.|
@@ -26,7 +26,7 @@ selaron_steps_length|d|125|R|places|BR|167|the Selarón Steps|len|Rio's Escadari
 sphinx_length|d|73|R|history|EG|155|the Great Sphinx|You covered the length of the Great Sphinx.|The Sphinx at Giza is {m:20} high and {m:73} long.|
 great_zimbabwe_wall|d|250|R|history|ZA|154|the Great Enclosure at Great Zimbabwe|You walked the length of the wall round the Great Enclosure.|Its outer wall is about {m:250} around and up to {m:11} high.|
 roe_river|d|61|D|nature|US|173|the Roe River|len|Montana's Roe River is {m:61} long. It was once listed as the shortest river in the world.|
-jp_yamanote_loop|d|=|R|places|JP|cmp:jp_yamanote_loop|Tokyo's Yamanote Line|lap|The loop line circles central Tokyo.|yamanote-train
+jp_yamanote_loop|d|=|R|places|JP|cmp:jp_yamanote_loop|Tokyo's Yamanote Line|lap|The loop line circles central Tokyo.|metro
 jp_tenjinbashisuji|d|=|R|places|JP|cmp:jp_tenjinbashisuji|the Tenjinbashisuji arcade|len|Certified as Japan's longest shopping arcade.|
 seoul_line_2_loop|d|=|R|places|KR|cmp:seoul_line_2_loop|Seoul's Line 2 loop|lap|The loop line ends exactly where it starts.|
 han_river_swim|s|=|R|sport|KR|cmp:han_river_swim|the Han River swim|You swam the Han River swim course.|Seoul's supervised summer festival swim is {km:1} long.|han-river-bridge
@@ -86,7 +86,7 @@ berlin_wall_trail|d|160000|R|history|DE|338|the Berlin Wall Trail|len|About {km:
 ino_survey|d|3244000|R|history|JP|354|Ino Tadataka's first survey|c|He began surveying Japan on foot at 55. His first survey covered {km:3244}.|
 
 # Races and sport
-marathon|d|42195|R|race||cmp:marathon|a marathon|You covered a marathon.|The full {km:42.195}, however you split it.|alt-orange-runner
+marathon|d|42195|R|race||cmp:marathon|a marathon|You covered a marathon.|The full {km:42.195}, however you split it.|alt-sun-runner
 half_marathon|d|21097.5|R|race||cmp:half_marathon|a half marathon|You covered a half marathon.|Half the classic distance.|
 bikila_rome|d|42195|R|race|IT|343|Bikila's Rome marathon|You covered the distance Bikila ran barefoot in Rome.|Abebe Bikila won the 1960 Olympic marathon barefoot, finishing at the Arch of Constantine.|
 kyriakides_boston|d|42195|R|race|GR US|346|Kyriakides' Boston marathon|You covered the distance Kyriakides ran in Boston.|His 1946 win helped raise aid for a famine-struck Greece.|
@@ -142,7 +142,7 @@ cat_day|d|=|R|creatures||cmp:cat_day|a house cat's day outdoors|c|The middle res
 bar_headed_goose|c|7290|R|creatures|IN|180|a bar-headed goose's flight|You climbed as high as the geese fly.|Tracked geese have flown as high as {m:7290}.|
 
 # Heights: monuments
-colosseum_height|c|48.5|D|history|IT|123|the Colosseum|h|About {m:48.5} high, counting its cornices and attic.|feat-colosseum
+colosseum_height|c|48.5|D|history|IT|123|the Colosseum|h|About {m:48.5} high, counting its cornices and attic.|stone-arch
 arc_de_triomphe_height|c|50|R|places|FR|138|the Arc de Triomphe|h|About {m:50} high, with 284 steps.|
 atomium_height|c|102|R|places|BE|add:atomium|the Atomium|h|Brussels built it for the 1958 world's fair, {m:102} tall.|
 bruges_belfry|c|83|R|history|BE|add:bruges_belfry|the Belfry of Bruges|h|{m:83} high, with 366 steps to the top.|
@@ -175,7 +175,7 @@ qutub_minar|c|72.5|R|history|IN|157|the Qutub Minar|h|The Delhi minaret is {m:72
 charminar|c|56|D|history|IN|158|the Charminar|h|Hyderabad's monument, with 149 steps inside each minaret.|
 statue_of_liberty|c|93|R|places|US|163|the Statue of Liberty and its pedestal|h|The statue is {m:46.05} tall on a pedestal of {m:46.93}.|
 cape_hatteras|c|60.4|R|job|US|164|Cape Hatteras Lighthouse|h|257 steps, which keepers climbed carrying fuel.|
-golden_gate_tower|c|227|R|places|US|165|a Golden Gate tower|h|Each tower stands {m:227} above the water.|feat-golden-gate
+golden_gate_tower|c|227|R|places|US|165|a Golden Gate tower|h|Each tower stands {m:227} above the water.|bridge-cables
 empire_run_up|c|320|R|race|US|328|the Empire State Building Run-Up|You climbed the Empire State Building Run-Up.|1,576 steps, about {m:320} of climbing.|
 torre_latino|c|=|R|places|MX|cmp:torre_latino_height|the Torre Latinoamericana|h|The Mexico City tower, without its antenna.|
 sugarloaf|c|=|R|nature|BR|cmp:sugarloaf_height|Sugarloaf Mountain|h|Measured from the harbour in Rio.|
@@ -185,7 +185,7 @@ taipei_101|c|=|R|places|TW|cmp:taipei_101_height|Taipei 101|h|Its height include
 yushan|c|3952|R|nature|TW|add:yushan|Yushan|h|Taiwan's highest mountain, {m:3952}.|
 victoria_peak|c|552|R|nature|HK|add:victoria_peak|Victoria Peak|h|The highest point on Hong Kong Island.|
 mid_levels_escalator|c|=|R|places|HK|cmp:mid_levels_escalator_climb|the Mid-Levels escalator|h|The covered escalators climb about {m:135} in all.|
-tokyo_tower|c|=|R|places|JP|cmp:tokyo_tower_height|Tokyo Tower|h|{m:333} to the tip of the antenna.|tokyo-tower
+tokyo_tower|c|=|R|places|JP|cmp:tokyo_tower_height|Tokyo Tower|h|{m:333} to the tip of the antenna.|observation-tower
 tokyo_skytree|c|=|R|places|JP|cmp:skytree_height|Tokyo Skytree|h|Its height runs to the very tip.|
 mount_inari|c|233|R|history|JP|161|Mount Inari|h|The summit is {m:233} up.|
 fuji_yoshida|c|1450|R|nature|JP|353|Mount Fuji's Yoshida trail|You climbed as much as the Yoshida trail up Fuji.|About {m:1450} of climbing from the trailhead.|

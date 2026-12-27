@@ -77,10 +77,20 @@ public struct HeroNumber: View {
     private let spec: TypeSpec
 
     private let rolls: Bool
+    private let countsDown: Bool
+    @FactumEffects private var effects
 
-    /// `value` and `unit` come from the system formatters. `rolls` animates the digits on a change.
-    public init(_ value: String, unit: String? = nil, spec: TypeSpec = .hero, rolls: Bool = true) {
+    /// `value` and `unit` come from the system formatters. `rolls` animates the digits on a change,
+    /// upwards, or downwards with `countsDown`. Reduce Motion: they crossfade.
+    public init(
+        _ value: String,
+        unit: String? = nil,
+        spec: TypeSpec = .hero,
+        rolls: Bool = true,
+        countsDown: Bool = false
+    ) {
         self.rolls = rolls
+        self.countsDown = countsDown
         self.value = value
         self.unit = unit
         self.spec = spec
@@ -91,8 +101,8 @@ public struct HeroNumber: View {
             Text(value)
                 .monospacedDigit()
                 // Digits roll when the number changes.
-                .contentTransition(.numericText())
-                .animation(rolls ? .snappy(duration: 0.3) : nil, value: value)
+                .contentTransition(effects.movesContent ? .numericText(countsDown: countsDown) : .opacity)
+                .animation(rolls ? (effects.movesContent ? Motion.snappy : Motion.reduced) : nil, value: value)
                 .factumType(spec, for: value, scales: false)
                 .lineLimit(1)
                 .minimumScaleFactor(0.2)

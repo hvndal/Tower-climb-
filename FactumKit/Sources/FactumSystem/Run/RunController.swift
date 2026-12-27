@@ -3,6 +3,12 @@ import FactumRun
 import Foundation
 import Observation
 
+/// A recorder whose workout the system can end by itself, for example when another app starts one.
+public protocol InterruptibleWorkoutRecording: WorkoutRecording {
+    /// Called when the workout ended without being asked to. What it had collected is kept.
+    func setInterruptionHandler(_ handler: @escaping @Sendable () async -> Void) async
+}
+
 /// The live run as the screens see it. It joins `RunTracker` to location, steps and the workout
 /// recorder. Screens call `pause`, `resume`, `end` and `discard`, and read `state`.
 ///
@@ -27,7 +33,8 @@ public final class RunController {
     @ObservationIgnored public var onEvent: (@MainActor (RunEvent, RunState) -> Void)?
     /// Called after every change of `state`, and about once a second while running.
     @ObservationIgnored public var onChange: (@MainActor (RunState) -> Void)?
-    /// Called once per run when it ends, before `end` returns.
+    /// Called once per run when it ends, before `end` returns. The saved run is cleared only after
+    /// this returns.
     @ObservationIgnored public var onFinish: (@MainActor (RunRecord) async -> Void)?
     /// Saves the run in progress for crash recovery; nil means there is none.
     @ObservationIgnored public var persist: (@MainActor (RunState?) -> Void)?
@@ -42,6 +49,8 @@ public final class RunController {
     @ObservationIgnored private var latestSample: Date?
     @ObservationIgnored private var ticks = 0
     @ObservationIgnored private var isStarting = false
+    /// The last run is still being saved.
+    @ObservationIgnored private var isEnding = false
 
     public init(
         location: any LocationSource, steps: any StepDistanceSource, recorder: any WorkoutRecording,
@@ -57,9 +66,9 @@ public final class RunController {
     public var isActive: Bool { state?.phase == .running || state?.phase == .paused }
 
     /// Starts a run over `chain`. Asks for When In Use location the first time. Does nothing when a
-    /// run is already going.
+    /// run is already going or the last one is still being saved.
     public func start(chain: [ChainLink], activity: RunActivity, targetFeatID: String? = nil) async {
-        guard !isActive, !isStarting else { return }
+        guard !isActive, !isStarting, !isEnding else { return }
         isStarting = true
         defer { isStarting = false }
 
@@ -68,6 +77,7 @@ public final class RunController {
         locationAuthorization = authorization
 
         reset()
+        await watchForInterruptions()
         // Before the clock starts: the first run may show the Health sheet here.
         do {
             try await recorder.start(activity, at: now())
@@ -82,6 +92,8 @@ public final class RunController {
         self.tracker = tracker
         publish(events)
         await startSensors(from: startDate)
+        // Ended while the sensors were still coming on.
+        if !isActive { await stopSensors() }
     }
 
     public func pause() async {
@@ -90,8 +102,9 @@ public final class RunController {
         guard !events.isEmpty else { return }
         self.tracker = tracker
         publish(events)
-        await flushRoute()
+        // The recorder first: a quick Resume must not overtake it.
         await recorder.pause()
+        await flushRoute()
     }
 
     public func resume() async {
@@ -106,26 +119,30 @@ public final class RunController {
     /// Ends the run, stops location, saves the workout and returns the record.
     @discardableResult
     public func end() async -> RunRecord? {
-        guard var tracker, isActive else { return nil }
+        guard var tracker, isActive, !isEnding else { return nil }
         let endDate = moment()
         let events = tracker.end(at: endDate)
         self.tracker = tracker
         guard case .ended(let record)? = events.last else { return nil }
+        isEnding = true
+        defer { isEnding = false }
         // Location goes off first, before anything that could take a while.
         await stopSensors()
         publish(events)
+        // Saved as ended until the record is stored, so a crash while saving loses nothing.
+        persist?(tracker.state)
+        await onFinish?(record)
         persist?(nil)
         await flushRoute()
         try? await recorder.end(at: endDate)
         isWorkoutRecording = false
         finished = record
-        await onFinish?(record)
         return record
     }
 
     /// Ends the run and keeps nothing.
     public func discard() async {
-        guard tracker != nil, isActive else { return }
+        guard tracker != nil, isActive, !isEnding else { return }
         await stopSensors()
         await recorder.discard()
         persist?(nil)
@@ -134,34 +151,36 @@ public final class RunController {
 
     /// The finish screen was closed.
     public func dismissSummary() {
-        guard !isActive else { return }
+        guard !isActive, !isEnding else { return }
         reset()
     }
 
     /// Call once at launch with the run saved before a crash, if any. Carries the run on when the
-    /// workout session survived. Otherwise what was saved is kept as a finished run.
-    /// Returns true when a run is running again.
+    /// workout session survived. Otherwise, or when it had already ended, what was saved is kept as a
+    /// finished run. Returns true when a run is running again.
     @discardableResult
     public func recover(saved: RunState?) async -> Bool {
-        guard !isActive, !isStarting else { return false }
+        guard !isActive, !isStarting, !isEnding else { return false }
         isStarting = true
         defer { isStarting = false }
+        await watchForInterruptions()
         let survivingActivity = await recorder.recover()
-        guard let saved, saved.phase == .running || saved.phase == .paused else {
+        guard let saved, saved.phase != .ready else {
             // A session with nothing saved about it: close it so it is not left running.
             if survivingActivity != nil { try? await recorder.end(at: now()) }
             persist?(nil)
             return false
         }
-        guard survivingActivity != nil else {
-            persist?(nil)
-            if saved.metres >= 10, let started = saved.startedAt {
+        guard survivingActivity != nil, saved.phase != .ended else {
+            let endedAt = saved.startedAt?.addingTimeInterval(saved.elapsed)
+            if saved.metres >= 10, let started = saved.startedAt, let endedAt {
                 await onFinish?(
                     RunRecord(
-                        id: saved.id, activity: saved.activity, startedAt: started,
-                        endedAt: started.addingTimeInterval(saved.elapsed), movingSeconds: saved.elapsed,
-                        metres: saved.metres, hits: saved.hits, route: []))
+                        id: saved.id, activity: saved.activity, startedAt: started, endedAt: endedAt,
+                        movingSeconds: saved.elapsed, metres: saved.metres, hits: saved.hits, route: []))
             }
+            persist?(nil)
+            if survivingActivity != nil { try? await recorder.end(at: endedAt ?? now()) }
             return false
         }
         locationAuthorization = await location.authorization()
@@ -187,6 +206,18 @@ public final class RunController {
             persist?(tracker.state)
             Task { await self.flushRoute() }
         }
+    }
+
+    // MARK: Recorder
+
+    private func watchForInterruptions() async {
+        guard let recorder = recorder as? any InterruptibleWorkoutRecording else { return }
+        await recorder.setInterruptionHandler { [weak self] in await self?.workoutInterrupted() }
+    }
+
+    /// The system ended the workout. The run goes on, but no more of it is recorded.
+    private func workoutInterrupted() {
+        isWorkoutRecording = false
     }
 
     // MARK: Sensors

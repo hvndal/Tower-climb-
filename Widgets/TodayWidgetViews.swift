@@ -81,6 +81,7 @@ private struct HomeTodayView: View {
         case .sentence(let sentence):
             if let distance = state.distance {
                 Text(L10n.string("widget.today.distance", distance))
+                    .rollingDigits()
                     .font(.footnote.weight(.semibold))
                     .foregroundStyle(Color.factumLime)
                     .lineLimit(1)
@@ -163,6 +164,7 @@ private struct CircularTodayView: View {
                         .widgetAccentable()
                     if let distance = state.distance {
                         Text(distance)
+                            .rollingDigits()
                             .font(.system(.headline, design: .rounded))
                             .lineLimit(1)
                             .minimumScaleFactor(0.5)

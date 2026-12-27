@@ -25,7 +25,7 @@ final class TodayRevealClock {
         /// Which reveal this is, so the same one is not started twice.
         var key: String
         var hasComparison: Bool
-        /// The target was passed: a clean flash and a firm haptic instead of the soft one.
+        /// The target was passed: a clean flash and the success haptic instead of the settling one.
         var reached: Bool
         /// False at accessibility text sizes, where only a tap moves on.
         var automatic: Bool
@@ -35,9 +35,9 @@ final class TodayRevealClock {
 
     private(set) var frame = TodayRevealFrame.rest
     private(set) var key: String?
-    /// Change these to play the soft and the firm haptic.
-    private(set) var softHaptics = 0
-    private(set) var firmHaptics = 0
+    /// Change these to play the haptic of a reveal that came to rest short, or reached its target.
+    private(set) var settles = 0
+    private(set) var successes = 0
 
     @ObservationIgnored private var plan: Plan?
     @ObservationIgnored private var task: Task<Void, Never>?
@@ -64,12 +64,13 @@ final class TodayRevealClock {
         }
     }
 
-    /// Straight to rest, without a reveal: VoiceOver, or the screen going away.
-    func finish() {
+    /// Straight to rest, without a reveal: VoiceOver, or the screen going away. `silently` for the
+    /// latter, where there is nothing to feel.
+    func finish(silently: Bool = false) {
         task?.cancel()
         guard isPlaying else { return }
-        if !frame.landed { softHaptics += 1 }
-        withAnimation(plan?.animates == false ? .linear(duration: Motion.reducedFade) : .easeOut(duration: Motion.itemDuration)) {
+        if !frame.landed, !silently { settles += 1 }
+        withAnimation(plan?.animates == false ? Motion.reduced : Motion.smooth) {
             frame = .rest
         }
         let finished = onFinished
@@ -79,11 +80,11 @@ final class TodayRevealClock {
 
     private func light(_ plan: Plan) {
         if plan.animates {
-            withAnimation(.easeInOut(duration: Motion.itemDuration)) { frame.phase = .comparison }
+            withAnimation(Motion.smooth) { frame.phase = .comparison }
             withAnimation(.easeOut(duration: Motion.revealDuration)) { frame.lit = 1 }
             withAnimation(.timingCurve(0.12, 0.72, 0.18, 1, duration: TodayRevealPhase.raceDuration)) { frame.drawn = 1 }
         } else {
-            withAnimation(.linear(duration: Motion.reducedFade)) {
+            withAnimation(Motion.reduced) {
                 frame.phase = .comparison
                 frame.lit = 1
                 frame.drawn = 1
@@ -97,15 +98,15 @@ final class TodayRevealClock {
     }
 
     private func land(_ plan: Plan) {
-        withAnimation(.easeOut(duration: plan.animates ? Motion.itemDuration : Motion.reducedFade)) { frame.landed = true }
+        withAnimation(plan.animates ? Motion.smooth : Motion.reduced) { frame.landed = true }
         if plan.reached {
-            firmHaptics += 1
+            successes += 1
             if plan.animates {
                 withAnimation(.easeOut(duration: 0.12)) { frame.flash = 1 }
                 withAnimation(.easeIn(duration: 0.5).delay(0.12)) { frame.flash = 0 }
             }
         } else {
-            softHaptics += 1
+            settles += 1
         }
         after(TodayRevealPhase.landedDuration)
     }

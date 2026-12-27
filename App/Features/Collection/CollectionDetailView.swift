@@ -52,7 +52,9 @@ struct CollectionDetailView: View {
         .accessibilityIdentifier("collection.detail")
         .task(id: item.photoID) {
             guard let photo else { return }
-            image = await CollectionPhotoCache.shared.image(file: photo.file, maxPixel: 2400, graded: false)
+            let loaded = await CollectionPhotoCache.shared.image(file: photo.file, maxPixel: 2400, graded: false)
+            guard !Task.isCancelled else { return }
+            withAnimation(Motion.reduced) { image = loaded }
         }
     }
 
@@ -62,6 +64,7 @@ struct CollectionDetailView: View {
             PhotoBackdrop(
                 image: Image(uiImage: image), imageSize: image.size, focalPoint: photo.focalPoint,
                 fade: .tall, drifts: true)
+            .transition(.opacity)
         } else if let photo, photo.isCutout == true {
             CollectionPhoto(photo: photo, anchor: CGPoint(x: 0.5, y: 0.34))
                 .overlay { InkFade(.tall) }

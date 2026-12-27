@@ -106,8 +106,8 @@ import Testing
         #expect(PhotoLayout.aspectFill(image: .zero, container: container) == .zero)
     }
 
-    @Test func colosseumGeometryLoadsAndSitsWhereDesigned() throws {
-        let geometry = try #require(HeroGeometry.load(photoID: "colosseum-from-above"))
+    @Test func trackGeometryLoadsAndSitsWhereDesigned() throws {
+        let geometry = try #require(HeroGeometry.load(photoID: "track-from-above"))
         let container = CGSize(width: 393, height: 852)
         let frame = geometry.frame(in: container)
         let center = PhotoLayout.point(geometry.ring.center.cgPoint, in: frame)
@@ -115,8 +115,8 @@ import Testing
         #expect(abs(center.y - 372.9) < 1)
         // 640 crop units at 0.268 pt each.
         #expect(abs(geometry.ring.radiusX * Double(frame.width) - 171.5) < 1)
-        #expect(geometry.occluder.count > 10 && geometry.frontHidden.count > 10)
-        #expect((geometry.occluder + geometry.frontHidden).allSatisfy { (0...1).contains($0.x) && (0...1).contains($0.y) })
+        // A flat track has nothing for the rings to pass behind.
+        #expect(geometry.occluder.isEmpty && geometry.frontHidden.isEmpty)
         #expect(HeroGeometry.load(photoID: "no-such-photo") == nil)
         let again = try HeroGeometry.decode(JSONEncoder().encode(geometry))
         #expect(again == geometry)

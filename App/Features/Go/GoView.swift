@@ -33,10 +33,22 @@ struct GoView: View {
     @Environment(AppModel.self) private var model
     @Environment(\.goMinimize) private var minimize
     @State private var celebration: GoCelebration?
-    /// Goes up on start, on every hit and on end.
-    @State private var hapticCount = 0
+    /// Goes up on every hit.
+    @State private var hapticHits = 0
 
     private enum Screen: Hashable { case start, live, finish }
+
+    /// What the haptics of starting, ending and discarding follow.
+    private struct RunMoment: Equatable {
+        var phase: RunPhase?
+        /// Not a Start followed straight by End.
+        var isKept: Bool
+    }
+
+    private var runMoment: RunMoment {
+        let state = model.run.state
+        return RunMoment(phase: state?.phase, isKept: state.map { $0.metres >= 10 || !$0.hits.isEmpty } ?? false)
+    }
 
     private var screen: Screen {
         if model.run.finished != nil { return .finish }
@@ -65,11 +77,21 @@ struct GoView: View {
                 }
             }
         }
-        .animation(.easeInOut(duration: Motion.itemDuration), value: screen)
+        .animation(Motion.smooth, value: screen)
         .toolbarVisibility(screen == .live && minimize != nil ? .hidden : .automatic, for: .tabBar)
-        .factumHaptic(.firm, trigger: hapticCount)
+        .factumHaptic(.success, trigger: hapticHits)
+        .factumHaptic(trigger: runMoment) { old, new in
+            guard old.phase != new.phase else { return nil }
+            return switch new.phase {
+            // Not the soft tap the Start button gave as it went down.
+            case .running where old.phase != .paused: .firm
+            case .ended where new.isKept: .success
+            // Gone without ending: discarded.
+            case nil where old.phase == .running || old.phase == .paused: .warning
+            default: nil
+            }
+        }
         .onChange(of: model.run.isActive) {
-            hapticCount += 1
             celebration = nil
             if model.run.isActive { FactumSound.start.play() }
         }
@@ -91,7 +113,7 @@ struct GoView: View {
             guard celebration != nil else { return }
             try? await Task.sleep(for: .seconds(RunRules.hitDisplaySeconds))
             guard !Task.isCancelled else { return }
-            withAnimation(.easeInOut(duration: Motion.itemDuration)) { celebration = nil }
+            withAnimation(Motion.smooth) { celebration = nil }
         }
     }
 
@@ -99,10 +121,10 @@ struct GoView: View {
         guard model.run.isActive, let state = model.run.state, let hit = state.hits.last,
             GoLogic.isFresh(hit, elapsed: state.elapsed)
         else { return }
-        withAnimation(.easeInOut(duration: Motion.itemDuration)) {
+        withAnimation(Motion.smooth) {
             celebration = GoCelebration(featID: hit.featID, ordinal: state.hits.count)
         }
-        hapticCount += 1
+        hapticHits += 1
         FactumSound.hit.play()
         AccessibilityNotification.Announcement(
             GoText.hit(hit.featID, activity: state.activity, wheelchair: model.usesWheelchair)

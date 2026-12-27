@@ -15,7 +15,13 @@ struct WatchRootView: View {
                 WatchSummaryView(record: record)
             } else if let state = model.run.state {
                 if state.phase == .ended {
-                    ProgressView(L10n.string("watch.run.saving"))
+                    VStack(spacing: 8) {
+                        FactumLogoLoader()
+                            .frame(width: 68)
+                        Text(L10n.string("watch.run.saving"))
+                            .multilineTextAlignment(.center)
+                    }
+                    .accessibilityElement(children: .combine)
                 } else {
                     WatchRunView(state: state)
                 }

@@ -2,7 +2,7 @@
 const {chromium}=require('playwright'),fs=require('fs'),path=require('path');
 const R=path.resolve(process.argv[2]),OUT=path.resolve(process.argv[3]),only=process.argv.slice(4);
 const b64=f=>'data:image/jpeg;base64,'+fs.readFileSync(f).toString('base64');
-const shots={ A:{src:`${R}/brief/photos/search-subway-steps.jpg`,pos:.5,dx:0,z:1}, B:{src:`${R}/brief/photos/search-red-stairs.jpg`,pos:.66,dx:600,z:1.34} };
+const shots={ A:{src:`${R}/brief/photos/search-subway-steps.jpg`,pos:.5,dx:0,z:1}, B:{src:`${R}/brief/photos/search-silhouette-stairs.jpg`,pos:.32,dx:600,z:1.34} };
 const head=l=>{const m=fs.readFileSync(`${R}/STORE/${l}.md`,'utf8').split('## Screenshot headlines')[1].match(/^1\.\s*(.+)$/m);return m[1].trim()};
 const locales=fs.readdirSync(`${R}/STORE`).filter(f=>f.endsWith('.md')&&f!=='events-and-pages.md').map(f=>f.slice(0,-3));
 const page=(shot,text,lang)=>{const rtl=/^(ar|he|ur)/.test(lang);return `<!doctype html><html lang="${lang}"><meta charset=utf-8><style>

@@ -39,8 +39,10 @@ struct AppServices {
             photos: try? PhotoManifest.load())
     }
 
-    /// `onNotificationTap` runs when the person taps a recap notification.
-    static func make(options: LaunchOptions, onNotificationTap: @escaping @Sendable (RecapType) -> Void) -> AppServices {
+    /// `onNotificationTap` runs when the person taps a recap notification, with when it was delivered.
+    static func make(
+        options: LaunchOptions, onNotificationTap: @escaping @Sendable (RecapType, Date) -> Void
+    ) -> AppServices {
         if options.isDemo { return demo(options: options) }
         var services = demo(options: options)
         #if os(iOS) || os(watchOS)

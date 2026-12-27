@@ -45,9 +45,10 @@ Things only you can do. Tick them as you go.
 
 ### Legal and photos
 - [ ] Check the licence or permission for every photo (`Content/PHOTO-LIST.md`).
+- [ ] Open each link in `brief/photos/SOURCES-replacements.md` and confirm the author and licence shown there.
+- [ ] Confirm you own the Factum running mark: who drew it, and on what terms.
 - [ ] Get `Content/needs-legal-review.json` reviewed.
 - [ ] Check `Content/CONTENT-GAPS.md` for facts still to confirm.
-- [ ] Finish the retouch of the teal runner photo.
 - [ ] Check TikTok and Meta rules before posting share images with the watermark as ads.
 
 ### Languages

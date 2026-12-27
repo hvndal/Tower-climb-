@@ -18,6 +18,8 @@ struct TodayView: View {
     @State private var isVisible = false
     @State private var sheet: Sheet? = nil
     @State private var isConnecting = false
+    /// Goes up with each failed attempt to connect.
+    @State private var connectFailures = 0
     /// Goes up each time a reveal lands.
     @State private var cheers = 0
     @State private var cover: Recap? = nil
@@ -37,7 +39,7 @@ struct TodayView: View {
         var title: String
         var message: String
         /// Set for an impossible looking distance: the recap to confirm.
-        var confirm: RecapType? = nil
+        var confirm: (type: RecapType, day: DayStamp)? = nil
         /// Explains notifications before the system asks. One button, as the guidelines ask.
         var asksNotifications = false
         var id: String { title + message }
@@ -56,7 +58,8 @@ struct TodayView: View {
                 }
                 .tint(Color.factumLime)
             }
-            .fullScreenCover(item: $cover) { recap in
+            // A reveal that became due under the story plays once it closes.
+            .fullScreenCover(item: $cover, onDismiss: { startRevealIfNeeded() }) { recap in
                 RecapPlayerView(recap: recap)
                     .tint(Color.factumLime)
             }
@@ -67,8 +70,8 @@ struct TodayView: View {
                     Button(L10n.string("onboarding.continue")) {
                         Task { await model.requestNotificationPermission() }
                     }
-                } else if let type = notice.confirm {
-                    Button(L10n.string("today.confirm.yes")) { confirm(type) }
+                } else if let asked = notice.confirm {
+                    Button(L10n.string("today.confirm.yes")) { confirm(asked.type, day: asked.day) }
                     Button(L10n.string("today.confirm.no"), role: .cancel) {}
                 } else {
                     Button(L10n.string("today.notice.ok"), role: .cancel) {}
@@ -84,9 +87,9 @@ struct TodayView: View {
 
     private var observed: some View {
         screen
-            .factumHaptic(.soft, trigger: clock.softHaptics)
-            .factumHaptic(.firm, trigger: clock.firmHaptics)
-            .onChange(of: clock.firmHaptics) {
+            .factumHaptic(.settle, trigger: clock.settles)
+            .factumHaptic(.success, trigger: clock.successes)
+            .onChange(of: clock.successes) {
                 FactumSound.reveal.play()
                 cheers += 1
             }
@@ -98,7 +101,7 @@ struct TodayView: View {
             }
             .onDisappear {
                 isVisible = false
-                clock.finish()
+                clock.finish(silently: true)
             }
             .onChange(of: pendingKey) { startRevealIfNeeded() }
             .onChange(of: scenePhase) { startRevealIfNeeded() }
@@ -181,6 +184,7 @@ struct TodayView: View {
             }
             Color.factumInk.opacity(0.85 * storyShade).ignoresSafeArea()
         }
+        .animation(Motion.fade, value: stateKind)
         .allowsHitTesting(false)
     }
 
@@ -190,32 +194,60 @@ struct TodayView: View {
             if model.isExample {
                 exampleRow
             }
-            switch model.todayState {
-            case .loading:
-                quiet(title: L10n.string("today.loading"))
-                    .factumSkeleton(true)
-            case .noData:
-                quiet(title: L10n.string("today.empty", weekday))
-                    .accessibilityIdentifier("today.empty")
-            case .tooLittle:
-                quiet(title: L10n.string("today.toolittle", weekday))
-                    .accessibilityIdentifier("today.empty")
-            case .paused(let snapshot):
-                paused(metres: snapshot.headlineMetres)
-            case .confirm(_, _, let metres):
-                bigNumber(metres: metres)
-            case .ready:
-                if let content {
-                    TodayRevealText(content: content, frame: revealFrame)
-                        .accessibilityElement(children: voiceOver ? .combine : .contain)
+            // One over the other, so that a change of kind crossfades in place.
+            ZStack(alignment: .bottomLeading) {
+                switch model.todayState {
+                case .loading:
+                    loading
+                case .noData:
+                    quiet(title: L10n.string("today.empty", weekday(model.today)))
+                        .accessibilityIdentifier("today.empty")
+                case .tooLittle:
+                    quiet(title: L10n.string("today.toolittle", weekday(model.today)))
+                        .accessibilityIdentifier("today.empty")
+                case .paused(let snapshot):
+                    paused(metres: snapshot.headlineMetres)
+                case .confirm(_, _, let metres):
+                    bigNumber(metres: metres)
+                case .ready:
+                    if let content {
+                        TodayRevealText(content: content, frame: revealFrame)
+                            .accessibilityElement(children: voiceOver ? .combine : .contain)
+                    }
                 }
             }
+            .animation(Motion.fade, value: stateKind)
         }
         .padding(.bottom, 24)
     }
 
-    private var weekday: String {
-        model.today.startDate(timeZone: .current).formatted(.dateTime.weekday(.wide))
+    /// Which kind of screen it is: new numbers on the same kind do not fade.
+    private var stateKind: Int {
+        switch model.todayState {
+        case .loading: 0
+        case .noData: 1
+        case .tooLittle: 2
+        case .paused: 3
+        case .confirm: 4
+        case .ready: 5
+        }
+    }
+
+    /// The shape of the resting screen: the number and two lines. The digits are never seen.
+    private var loading: some View {
+        VStack(alignment: .leading, spacing: 14) {
+            HeroNumber("0000", spec: .heroDaily, rolls: false)
+            DetailText("000000 000 00000000")
+            DetailText("000000 0000")
+        }
+        .padding(.horizontal, Metrics.textMargin)
+        .factumSkeleton(true)
+        .accessibilityElement()
+        .accessibilityLabel(Text(L10n.string("today.loading")))
+    }
+
+    private func weekday(_ day: DayStamp) -> String {
+        day.startDate(timeZone: .current).formatted(.dateTime.weekday(.wide))
     }
 
     private var exampleRow: some View {
@@ -246,17 +278,20 @@ struct TodayView: View {
             guard !isConnecting else { return }
             isConnecting = true
             Task {
-                _ = await model.connectHealth()
+                if !(await model.connectHealth()) { connectFailures += 1 }
                 isConnecting = false
             }
         } label: {
             Text(L10n.string("today.example.connect"))
                 .opacity(isConnecting ? 0 : 1)
-                .overlay { if isConnecting { ProgressView() } }
+                .overlay { if isConnecting { FactumLoader().transition(.opacity) } }
+                .animation(Motion.fade, value: isConnecting)
         }
         .factumPressHaptic(isConnecting)
         .buttonStyle(.glass)
         .controlSize(.large)
+        .factumShake(trigger: connectFailures)
+        .factumHaptic(.error, trigger: connectFailures)
     }
 
     /// A calm screen with one sentence.
@@ -280,7 +315,7 @@ struct TodayView: View {
             LimeHeadline(
                 L10n.string("today.confirm.title", FactumFormat.distance(metres, units: model.settings.units)),
                 spec: .restHeadline)
-            Button(L10n.string("today.confirm.yes")) { confirm(.day) }
+            Button(L10n.string("today.confirm.yes")) { confirm(.day, day: model.today) }
                 .buttonStyle(.factumGlassSecondary)
         }
         .padding(.horizontal, Metrics.textMargin)
@@ -395,32 +430,35 @@ struct TodayView: View {
         guard let type = router.recapRequest else { return }
         router.recapRequest = nil
         sheet = nil
-        open(type)
+        // A tapped notification can be opened after its day.
+        open(type, day: model.takeRecapDay())
     }
 
-    private func open(_ type: RecapType) {
-        clock.finish()
-        Task { handle(await model.recap(type, containing: model.today), type: type) }
+    /// The recap of the period that holds `day`, today unless said otherwise.
+    private func open(_ type: RecapType, day: DayStamp? = nil) {
+        clock.finish(silently: true)
+        let day = day ?? model.today
+        Task { handle(await model.recap(type, containing: day), type: type, day: day) }
     }
 
-    private func confirm(_ type: RecapType) {
+    private func confirm(_ type: RecapType, day: DayStamp) {
         Task {
-            let outcome = await model.confirmBigNumber(type, containing: model.today)
+            let outcome = await model.confirmBigNumber(type, containing: day)
             // For today the confirmed comparison shows here, with its reveal.
-            if type != .day || outcome.recap == nil { handle(outcome, type: type) }
+            if type != .day || day != model.today || outcome.recap == nil { handle(outcome, type: type, day: day) }
         }
     }
 
-    private func handle(_ outcome: RecapOutcome, type: RecapType) {
+    private func handle(_ outcome: RecapOutcome, type: RecapType, day: DayStamp) {
         switch outcome {
         case .recap(let recap, _):
             Task { await model.markRecapOpened(recap) }
             cover = recap
         case .needsConfirmation(_, let metres):
             let distance = FactumFormat.distance(metres, units: model.settings.units)
-            notice = Notice(title: L10n.string("today.confirm.title", distance), message: "", confirm: type)
+            notice = Notice(title: L10n.string("today.confirm.title", distance), message: "", confirm: (type, day))
         case .unavailable(let reason):
-            notice = unavailable(reason, type: type)
+            notice = unavailable(reason, type: type, day: day)
         case .paused:
             notice = Notice(title: title(type), message: L10n.string("today.paused"))
         case .locked(let feature):
@@ -436,14 +474,14 @@ struct TodayView: View {
         }
     }
 
-    private func unavailable(_ reason: RecapAvailability, type: RecapType) -> Notice {
+    private func unavailable(_ reason: RecapAvailability, type: RecapType, day: DayStamp) -> Notice {
         let empty: String
         let little: String
         let early: String
         switch type {
         case .day:
-            empty = L10n.string("today.empty", weekday)
-            little = L10n.string("today.toolittle", weekday)
+            empty = L10n.string("today.empty", weekday(day))
+            little = L10n.string("today.toolittle", weekday(day))
             early = empty
         case .week:
             empty = L10n.string("today.week.empty")

@@ -119,6 +119,8 @@ final class AppModel {
     @ObservationIgnored private var lastWinAt: Date?
     @ObservationIgnored private var lastPaywallAt: Date?
     @ObservationIgnored private var paywallsOnScreen = 0
+    /// The day of the notification behind the last pending action. Read with `takeRecapDay`.
+    @ObservationIgnored private var recapDay: DayStamp?
     #if os(iOS)
     @ObservationIgnored private var promotedOffer: Product.SubscriptionOffer?
     @ObservationIgnored private var purchaseIntentTask: Task<Void, Never>?
@@ -131,7 +133,7 @@ final class AppModel {
 
     init(options: LaunchOptions = .current, services injected: AppServices? = nil) {
         let relay = TapRelay()
-        let services = injected ?? AppServices.make(options: options) { recap in relay.send(recap) }
+        let services = injected ?? AppServices.make(options: options) { recap, date in relay.send(recap, date) }
         let calendar = CalendarContext(calendar: .current)
         self.services = services
         self.options = options
@@ -147,7 +149,7 @@ final class AppModel {
         self.run = RunController(
             location: services.location, steps: services.steps, recorder: services.recorder, now: services.now)
 
-        relay.handler = { [weak self] recap in self?.notificationTapped(recap) }
+        relay.handler = { [weak self] recap, date in self?.notificationTapped(recap, deliveredAt: date) }
         connectRun()
         #if os(iOS) || os(watchOS)
         if !options.isDemo, injected == nil { connectWatch() }
@@ -203,6 +205,10 @@ final class AppModel {
             await background.setUpdateHandler { [weak self] in await self?.healthDataChanged() }
         }
         await run.recover(saved: services.localState.load().activeRun)
+        #if os(iOS)
+        // A run that was too short to keep, or ended by the crash, can still be on the Lock Screen.
+        if !run.isActive { await RunLiveActivityController.endAll() }
+        #endif
         await reloadCollectionNow()
         isReady = true
     }
@@ -221,6 +227,10 @@ final class AppModel {
         entitlement = await services.entitlements.current()
         notificationPermission = await services.notifications.permission()
         healthAccessRequestNeeded = await health.authorizationRequestNeeded()
+        // A locked phone can have stopped the listening for new data.
+        if !options.isDemo, let background = services.health as? any BackgroundHealthSource {
+            await background.restartUpdates()
+        }
         await applyWheelchair()
         await scheduleTrialReminder()
         await loadToday()
@@ -532,6 +542,7 @@ final class AppModel {
         change(&new)
         let old = settings
         guard new != old else { return }
+        if new.onboardingDone, !old.onboardingDone { dropPendingRun() }
         settings = new
         try? await services.store.save(new)
         if new.wheelchairOverride != old.wheelchairOverride { await applyWheelchair() }
@@ -580,8 +591,8 @@ final class AppModel {
         await RunLiveActivityController.endAll()
         #endif
         try? await services.store.deleteAll()
-        // What was already asked stays, so that nobody is asked again for starting over.
-        services.localState.save(LocalState(review: services.localState.load().review))
+        // The time of the delete goes to the Watch, which then deletes its own.
+        services.localState.save(services.localState.load().reset(at: services.now()))
         shared.setTodaySummary(nil)
         reloadWidgets()
         await services.notifications.cancel([NoticeID.recap, NoticeID.trial])
@@ -648,8 +659,11 @@ final class AppModel {
         #endif
     }
 
-    private func notificationTapped(_ recap: RecapType) {
+    private func notificationTapped(_ recap: RecapType, deliveredAt date: Date) {
         let action: SharedStore.PendingAction = recap == .week ? .showWeek : .showDay
+        var local = services.localState.load()
+        local.tappedNoticeDay = calendar.day(of: date)
+        services.localState.save(local)
         shared.setPendingAction(action)
         pendingAction = action
     }
@@ -658,7 +672,31 @@ final class AppModel {
     func consumePendingAction() -> SharedStore.PendingAction? {
         let action = shared.takePendingAction() ?? pendingAction
         pendingAction = nil
+        if action != nil {
+            var local = services.localState.load()
+            recapDay = local.tappedNoticeDay
+            local.tappedNoticeDay = nil
+            services.localState.save(local)
+        }
         return action
+    }
+
+    /// The next recap asked for is about `day`, as on a Watch handed over to the iPhone.
+    func askForRecap(of day: DayStamp) {
+        recapDay = day
+    }
+
+    /// The day the recap being asked for is about, once: the day of a tapped notification, which
+    /// may be opened later, else today.
+    func takeRecapDay() -> DayStamp {
+        defer { recapDay = nil }
+        return recapDay ?? today
+    }
+
+    /// A run asked for before onboarding was over does not start on its own afterwards.
+    private func dropPendingRun() {
+        if pendingAction == .startRun { pendingAction = nil }
+        if let action = shared.takePendingAction(), action != .startRun { shared.setPendingAction(action) }
     }
 
     // MARK: Pro
@@ -933,7 +971,12 @@ final class AppModel {
         #endif
         // A tap on Start followed straight by End is not a run.
         guard record.metres >= 10 || !record.hits.isEmpty else { return }
-        try? await services.store.save(record)
+        // A run recovered after a crash has no route. It must not replace one already stored.
+        var isStored = false
+        if record.route.isEmpty {
+            isStored = ((try? await services.store.runs()) ?? []).contains { $0.id == record.id }
+        }
+        if !isStored { try? await services.store.save(record) }
         for hit in record.hits {
             let day = options.today ?? (options.isDemo ? today : calendar.day(of: hit.date))
             let entry = CollectionEntry(
@@ -962,7 +1005,8 @@ final class AppModel {
     private func sendToWatch() {
         #if os(iOS)
         guard !isExample else { return }
-        watchSync?.send(SyncPayload(settings: settings, todayRecap: todayState.recap))
+        let resetAt = services.localState.load().resetAt
+        watchSync?.send(SyncPayload(settings: settings, todayRecap: todayState.recap, resetAt: resetAt))
         #endif
     }
 
@@ -970,6 +1014,9 @@ final class AppModel {
         #if os(watchOS)
         await start()
         guard let payload = try? JSONDecoder().decode(SyncPayload.self, from: data) else { return }
+        if let resetAt = payload.resetAt, payload.asksForReset(after: services.localState.load().resetAt) {
+            await deleteWatchData(before: resetAt)
+        }
         if let recap = payload.todayRecap, !isExample { try? await services.store.save(recap) }
         let merged = payload.merged(into: settings)
         if merged != settings {
@@ -981,14 +1028,40 @@ final class AppModel {
         if sceneActive { await loadToday() } else { await updateInBackground() }
         #endif
     }
+
+    #if os(watchOS)
+    /// "Delete All Data" was used on the iPhone at `date`. A run recorded here since then stays, and
+    /// so does a run in progress.
+    private func deleteWatchData(before date: Date) async {
+        let local = services.localState.load()
+        var cleared = local.reset(at: date)
+        cleared.activeRun = local.activeRun
+        // Saved before the first await, so the same delete is not started twice.
+        services.localState.save(cleared)
+        let later = ((try? await services.store.runs()) ?? []).filter { $0.startedAt > date }
+        try? await services.store.deleteAll()
+        var fresh = UserSettings()
+        fresh.onboardingDone = settings.onboardingDone
+        settings = fresh
+        try? await services.store.save(fresh)
+        for record in later { await saveRun(record) }
+        if let finished = run.finished, finished.startedAt <= date { run.dismissSummary() }
+        shared.setTodaySummary(nil)
+        reloadWidgets()
+        todayState = .loading
+        revealPending = false
+        await applyWheelchair()
+        await reloadCollectionNow()
+    }
+    #endif
 }
 
 /// Carries a notification tap, which can arrive on any thread, to the model.
 @MainActor
 private final class TapRelay {
-    var handler: ((RecapType) -> Void)?
+    var handler: ((RecapType, Date) -> Void)?
 
-    nonisolated func send(_ recap: RecapType) {
-        Task { @MainActor in self.handler?(recap) }
+    nonisolated func send(_ recap: RecapType, _ date: Date) {
+        Task { @MainActor in self.handler?(recap, date) }
     }
 }

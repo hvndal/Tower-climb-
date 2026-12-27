@@ -167,6 +167,10 @@ public actor HealthKitDataSource: BackgroundHealthSource, WheelchairAwareHealthS
 
     private func remove(_ id: UUID) { continuations[id] = nil }
 
+    public func restartUpdates() async {
+        if handler != nil || !continuations.isEmpty { await startObserving() }
+    }
+
     private func startObserving() async {
         guard isAvailable, observer == nil else { return }
         let descriptors = Self.quantities.map { HKQueryDescriptor(sampleType: HKQuantityType($0), predicate: nil) }

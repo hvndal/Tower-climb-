@@ -71,13 +71,14 @@ struct StickerEditorView: View {
     @Environment(\.dismiss) private var dismiss
     @Environment(\.layoutDirection) private var direction
     @Environment(\.locale) private var locale
+    @Environment(\.dynamicTypeSize) private var typeSize
     @State private var photo: ShareBitmap
     @State private var style: ShareStyle
     @State private var content: ShareCardContent?
     @State private var placement = StickerPlacement()
     @State private var item: PhotosPickerItem?
     @State private var isPickingPhoto = false
-    @State private var isBusy = false
+    @State private var busy: ShareJob?
     @State private var notice: ShareNotice?
     @GestureState private var drag = CGSize.zero
     @GestureState private var zoom: CGFloat = 1
@@ -95,18 +96,14 @@ struct StickerEditorView: View {
 
     var body: some View {
         NavigationStack {
-            VStack(spacing: 14) {
-                canvas
-                    .frame(maxWidth: .infinity, maxHeight: .infinity)
-                Text(L10n.string("share.photo.hint"))
-                    .font(.footnote)
-                    .foregroundStyle(Color.factumTextSecondary)
-                    .multilineTextAlignment(.center)
-                ShareStylePicker(style: $style)
-                buttons
+            Group {
+                // At the largest text sizes the words and buttons would squeeze the photo away.
+                if typeSize.isAccessibilitySize {
+                    ScrollView { editor }
+                } else {
+                    editor
+                }
             }
-            .padding(.horizontal, Metrics.buttonMargin)
-            .padding(.bottom, 12)
             .background(Color.factumInk.ignoresSafeArea())
             .navigationTitle(L10n.string("share.photo.title"))
             .navigationBarTitleDisplayMode(.inline)
@@ -137,49 +134,76 @@ struct StickerEditorView: View {
         }
     }
 
+    private var editor: some View {
+        VStack(spacing: 14) {
+            if typeSize.isAccessibilitySize {
+                canvas
+                    .frame(maxWidth: .infinity)
+                    .containerRelativeFrame(.vertical) { height, _ in height * 0.6 }
+            } else {
+                canvas
+                    .frame(maxWidth: .infinity, maxHeight: .infinity)
+            }
+            Text(L10n.string("share.photo.hint"))
+                .font(.footnote)
+                .foregroundStyle(Color.factumTextSecondary)
+                .multilineTextAlignment(.center)
+            ShareStylePicker(style: $style)
+            buttons
+        }
+        .padding(.horizontal, Metrics.buttonMargin)
+        .padding(.bottom, 12)
+    }
+
     // MARK: Canvas
 
-    @ViewBuilder
     private var canvas: some View {
-        if let content {
+        ZStack {
             let size = ShareLayout.canvas(.sticker, photoWidth: photo.size.width, photoHeight: photo.size.height)
-            GeometryReader { proxy in
-                let scale = min(proxy.size.width / size.width, proxy.size.height / size.height)
-                let shown = CGSize(width: size.width * scale, height: size.height * scale)
-                StickerCanvasView(
-                    photo: photo, content: content, placement: live(in: shown),
-                    showMark: model.settings.showMarkOnShares, direction: direction,
-                    style: maker.current(ShareOptions(style: style)).style, onTapMark: toggleMark
-                )
-                .scaleEffect(scale)
-                .frame(width: shown.width, height: shown.height)
-                .clipShape(.rect(cornerRadius: 18, style: .continuous))
-                .contentShape(.rect)
-                .gesture(dragging(in: shown))
-                .simultaneousGesture(pinching)
-                .simultaneousGesture(turning)
-                .accessibilityElement(children: .ignore)
-                .accessibilityLabel(Text(L10n.string("share.photo.sticker")))
-                .accessibilityValue(Text(content.headline))
-                .accessibilityAdjustableAction { change in
-                    placement = placement.zoomed(by: change == .increment ? 1.1 : 0.9)
-                }
-                .accessibilityActions {
-                    Button(L10n.string("share.photo.move.up")) { placement = placement.moved(dx: 0, dy: -0.08) }
-                    Button(L10n.string("share.photo.move.down")) { placement = placement.moved(dx: 0, dy: 0.08) }
-                    Button(L10n.string("share.photo.move.left")) { placement = placement.moved(dx: -0.08, dy: 0) }
-                    Button(L10n.string("share.photo.move.right")) { placement = placement.moved(dx: 0.08, dy: 0) }
-                    Button(L10n.string("share.photo.turn.left")) { placement = placement.turned(by: -5) }
-                    Button(L10n.string("share.photo.turn.right")) { placement = placement.turned(by: 5) }
-                    Button(model.settings.showMarkOnShares
-                        ? L10n.string("share.mark.hide") : L10n.string("share.mark.show")) { toggleMark() }
-                }
-                // Finger movements are physical, so this never mirrors.
-                .environment(\.layoutDirection, .leftToRight)
-                .frame(width: proxy.size.width, height: proxy.size.height)
+            if let content {
+                stickerCanvas(content, size: size)
+            } else {
+                SharePlaceholder(size: size, cornerRadius: 18)
             }
-        } else {
-            ProgressView()
+        }
+        .animation(Motion.fade, value: content == nil)
+    }
+
+    private func stickerCanvas(_ content: ShareCardContent, size: CGSize) -> some View {
+        GeometryReader { proxy in
+            let scale = min(proxy.size.width / size.width, proxy.size.height / size.height)
+            let shown = CGSize(width: size.width * scale, height: size.height * scale)
+            StickerCanvasView(
+                photo: photo, content: content, placement: live(in: shown),
+                showMark: model.settings.showMarkOnShares, direction: direction,
+                style: maker.current(ShareOptions(style: style)).style, onTapMark: toggleMark
+            )
+            .scaleEffect(scale)
+            .frame(width: shown.width, height: shown.height)
+            .clipShape(.rect(cornerRadius: 18, style: .continuous))
+            .contentShape(.rect)
+            .gesture(dragging(in: shown))
+            .simultaneousGesture(pinching)
+            .simultaneousGesture(turning)
+            .accessibilityElement(children: .ignore)
+            .accessibilityLabel(Text(L10n.string("share.photo.sticker")))
+            .accessibilityValue(Text(content.headline))
+            .accessibilityAdjustableAction { change in
+                placement = placement.zoomed(by: change == .increment ? 1.1 : 0.9)
+            }
+            .accessibilityActions {
+                Button(L10n.string("share.photo.move.up")) { placement = placement.moved(dx: 0, dy: -0.08) }
+                Button(L10n.string("share.photo.move.down")) { placement = placement.moved(dx: 0, dy: 0.08) }
+                Button(L10n.string("share.photo.move.left")) { placement = placement.moved(dx: -0.08, dy: 0) }
+                Button(L10n.string("share.photo.move.right")) { placement = placement.moved(dx: 0.08, dy: 0) }
+                Button(L10n.string("share.photo.turn.left")) { placement = placement.turned(by: -5) }
+                Button(L10n.string("share.photo.turn.right")) { placement = placement.turned(by: 5) }
+                Button(model.settings.showMarkOnShares
+                    ? L10n.string("share.mark.hide") : L10n.string("share.mark.show")) { toggleMark() }
+            }
+            // Finger movements are physical, so this never mirrors.
+            .environment(\.layoutDirection, .leftToRight)
+            .frame(width: proxy.size.width, height: proxy.size.height)
         }
     }
 
@@ -221,16 +245,18 @@ struct StickerEditorView: View {
                 Button(L10n.string("share.photo.change")) { isPickingPhoto = true }
                     .buttonStyle(.factumGlassSecondary)
                 Button(L10n.string("share.action.save")) {
-                    run { await ShareActions.save(await picture()) }
+                    run(.save) { await ShareActions.save(await picture()) }
                 }
                 .buttonStyle(.factumGlassSecondary)
+                .factumBusy(busy == .save)
             }
             Button(L10n.string("share.action.share")) {
-                run { await ShareActions.share(await picture()) }
+                run(.share) { await ShareActions.share(await picture()) }
             }
             .buttonStyle(.factumLime)
+            .factumBusy(busy == .share)
         }
-        .disabled(isBusy || content == nil)
+        .disabled(busy != nil || content == nil)
     }
 
     private func toggleMark() {
@@ -244,12 +270,12 @@ struct StickerEditorView: View {
         return picture.map { [$0] } ?? []
     }
 
-    private func run(_ work: @escaping @MainActor () async -> ShareNotice?) {
-        guard !isBusy else { return }
-        isBusy = true
+    private func run(_ job: ShareJob, _ work: @escaping @MainActor () async -> ShareNotice?) {
+        guard busy == nil else { return }
+        busy = job
         Task {
             notice = await work()
-            isBusy = false
+            busy = nil
         }
     }
 }

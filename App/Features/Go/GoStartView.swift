@@ -17,6 +17,10 @@ struct GoStartView: View {
     @State private var showsPaywall = false
     /// Why something could not be switched on.
     @State private var note: String?
+    /// Goes up each time a button could not do what it was asked.
+    @State private var targetRefusals = 0
+    @State private var spokenRefusals = 0
+    @FactumEffects private var effects
 
     private var activity: RunActivity { RunActivity(rawValue: activityName) ?? .run }
     private var target: Feat? { targetID.flatMap { model.catalog.feat(id: $0) } }
@@ -37,9 +41,9 @@ struct GoStartView: View {
         // Again on every return to the app: the person may have changed it in Settings.
         .task(id: scenePhase) { authorization = await model.location.authorization() }
         .sheet(isPresented: $showsTargets) { GoTargetSheet(selection: $targetID) }
-        .sensoryFeedback(.selection, trigger: activityName)
-        .sensoryFeedback(.selection, trigger: model.settings.spokenCountdownEnabled)
-        .sensoryFeedback(.selection, trigger: targetID)
+        .factumHaptic(.selection, trigger: activityName)
+        .factumHaptic(.selection, trigger: targetID)
+        .factumHaptic(.warning, trigger: targetRefusals + spokenRefusals)
         .sheet(isPresented: $showsPaywall) { PaywallView() }
     }
 
@@ -52,7 +56,10 @@ struct GoStartView: View {
             .padding(.horizontal, Metrics.textMargin - Metrics.buttonMargin)
 
             if authorization == .denied || authorization == .restricted { locationNotice }
-            if let note { DetailText(note, size: 15) }
+            if let note {
+                DetailText(note, size: 15)
+                    .transition(.opacity.animation(Motion.fade))
+            }
 
             Picker(L10n.string("go.activity.label"), selection: $activityName) {
                 Text(L10n.string(model.usesWheelchair ? "go.activity.run.wheel" : "go.activity.run"))
@@ -64,7 +71,9 @@ struct GoStartView: View {
 
             HStack(spacing: 10) {
                 targetButton
+                    .factumShake(trigger: targetRefusals, amplitude: 5)
                 spokenButton
+                    .factumShake(trigger: spokenRefusals, amplitude: 5)
             }
 
             Button {
@@ -80,6 +89,8 @@ struct GoStartView: View {
         .padding(.horizontal, Metrics.buttonMargin)
         .padding(.top, 16)
         .padding(.bottom, 16)
+        // The headline makes room for the note.
+        .animation(effects.movesContent ? Motion.snappy : nil, value: note)
     }
 
     private var headline: String {
@@ -123,7 +134,7 @@ struct GoStartView: View {
             .contentShape(.capsule)
             .factumGlass(in: Capsule())
         }
-        .buttonStyle(.plain)
+        .buttonStyle(FactumPressStyle())
         .accessibilityHint(Text(L10n.string("go.target.button.hint")))
     }
 
@@ -133,14 +144,15 @@ struct GoStartView: View {
             toggleSpoken(isOn: isOn)
         } label: {
             Image(systemName: isOn ? "speaker.wave.2.fill" : "speaker.slash.fill")
-                .contentTransition(.symbolEffect(.replace))
+                .contentTransition(effects.movesContent ? .symbolEffect(.replace) : .opacity)
+                .animation(Motion.snappy, value: isOn)
                 .font(.body.weight(.semibold))
                 .foregroundStyle(Color.factumTextPrimary)
                 .frame(width: 52, height: 52)
                 .contentShape(.circle)
                 .factumGlass(in: Circle())
         }
-        .buttonStyle(.plain)
+        .buttonStyle(FactumPressStyle())
         .accessibilityLabel(Text(L10n.string("go.spoken.label")))
         .accessibilityValue(Text(L10n.string(isOn ? "go.spoken.on" : "go.spoken.off")))
     }
@@ -153,6 +165,7 @@ struct GoStartView: View {
             showsPaywall = true
         } else {
             note = L10n.string("go.target.locked")
+            targetRefusals += 1
         }
     }
 
@@ -163,12 +176,14 @@ struct GoStartView: View {
                 showsPaywall = true
             } else {
                 note = L10n.string("go.spoken.locked")
+                spokenRefusals += 1
             }
             return
         }
         // Never read one language with another language's voice.
         if !isOn, !Self.hasVoice(language: GoText.language) {
             note = L10n.string("go.spoken.noVoice")
+            spokenRefusals += 1
             return
         }
         Task { await model.updateSettings { $0.spokenCountdownEnabled = !isOn } }

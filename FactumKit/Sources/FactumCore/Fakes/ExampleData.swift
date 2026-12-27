@@ -46,7 +46,7 @@ public enum ExampleData {
             .more: "You circled the Colosseum, and then some.",
             .moreMultiple: "You circled the Colosseum more than {n} times.",
         ],
-        regions: ["IT"], vivid: 3, photoID: "colosseum-from-above"
+        regions: ["IT"], vivid: 3, photoID: "track-from-above"
     )
 
     public static let colosseumHeight = Comparison(
@@ -88,7 +88,7 @@ public enum ExampleData {
     public static let chainFeats: [Feat] = [
         Feat(id: "apollo11_whole_walk", value: 1006, kind: "space", photoID: nil),
         Feat(id: "champs_elysees_length", value: 1910, kind: "places", regions: ["FR"]),
-        Feat(id: "golden_gate_length", value: 2737, kind: "places", regions: ["US"], photoID: "feat-golden-gate"),
+        Feat(id: "golden_gate_length", value: 2737, kind: "places", regions: ["US"], photoID: "long-bridge"),
         Feat(id: "york_city_walls", value: 3400, kind: "places", regions: ["GB"]),
         Feat(id: "zoo_elephant_day", value: 5300, kind: "creatures"),
         Feat(id: "corinth_canal", value: 6343, kind: "places", regions: ["GR"]),

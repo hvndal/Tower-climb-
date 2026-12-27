@@ -89,4 +89,71 @@ import Testing
         #expect(run.state == nil)
         #expect(await location.isActive == false)
     }
+
+    @Test func theSavedRunIsClearedOnlyOnceTheRecordIsStored() async {
+        let (run, _) = make()
+        var saved: RunState?
+        var savedWhileStoring: RunState?
+        run.persist = { saved = $0 }
+        run.onFinish = { _ in savedWhileStoring = saved }
+        await run.start(chain: chain, activity: .run)
+        await run.end()
+        #expect(savedWhileStoring?.phase == .ended)
+        #expect(saved == nil)
+    }
+
+    @Test func aRunThatHadEndedIsStoredAndNotCarriedOn() async {
+        let surviving = NoopWorkoutRecorder(recoverable: .run)
+        let (run, location) = make(recorder: surviving)
+        var stored: [RunRecord] = []
+        run.onFinish = { stored.append($0) }
+        let state = RunState(phase: .ended, startedAt: start, elapsed: 500, metres: 1500, chain: chain)
+        #expect(await run.recover(saved: state) == false)
+        #expect(stored.map(\.id) == [state.id])
+        #expect(run.state == nil)
+        #expect(await location.isActive == false)
+        #expect(await surviving.savedCount == 1)
+    }
+
+    @Test func noRunStartsWhileTheLastOneIsBeingSaved() async {
+        let (run, location) = make()
+        let chain = chain
+        run.onFinish = { _ in
+            await run.start(chain: chain, activity: .walk)
+            run.dismissSummary()
+        }
+        await run.start(chain: chain, activity: .run)
+        let record = await run.end()
+        #expect(run.state?.phase == .ended)
+        #expect(run.finished == record)
+        #expect(await location.isActive == false)
+    }
+
+    @Test func aWorkoutTheSystemEndsStopsCountingAsRecorded() async {
+        let recorder = EndingRecorder()
+        let location = SimulatedLocationSource(timeScale: 5000, samples: [], authorization: .whenInUse)
+        let start = start
+        let run = RunController(location: location, steps: NoStepDistanceSource(), recorder: recorder, now: { start })
+        await run.start(chain: chain, activity: .run)
+        #expect(run.isWorkoutRecording)
+        await recorder.endBySystem()
+        #expect(!run.isWorkoutRecording)
+        #expect(run.state?.phase == .running)
+        await run.discard()
+    }
+}
+
+/// A workout that another app can end.
+private actor EndingRecorder: InterruptibleWorkoutRecording {
+    private var handler: (@Sendable () async -> Void)?
+
+    func setInterruptionHandler(_ handler: @escaping @Sendable () async -> Void) { self.handler = handler }
+    func endBySystem() async { await handler?() }
+    func start(_ activity: RunActivity, at date: Date) {}
+    func pause() {}
+    func resume() {}
+    func addRoute(_ samples: [LocationSample]) {}
+    func end(at date: Date) {}
+    func discard() {}
+    func recover() -> RunActivity? { nil }
 }

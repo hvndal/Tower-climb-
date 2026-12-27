@@ -26,6 +26,7 @@ struct RecapCardShareButton: View {
                 share()
             }
             .accessibilityIdentifier("recap.share.card")
+            .symbolEffect(.pulse, isActive: isBusy)
             .disabled(isBusy)
             .shareNotice($notice)
         }
@@ -58,7 +59,8 @@ struct RecapShareBar: View {
     @State private var options = ShareOptions()
     @State private var isEditing = false
     @State private var isPickingPhoto = false
-    @State private var isBusy = false
+    /// The item being worked on: its symbol pulses.
+    @State private var busy: ShareJob?
     @State private var notice: ShareNotice?
 
     private var maker: ShareMaker { ShareMaker(model: model, direction: direction, locale: locale) }
@@ -67,16 +69,18 @@ struct RecapShareBar: View {
         if let index = SharePlan.mainCardIndex(recap) {
             ShareBar {
                 ShareBarItem(title: L10n.string("share.action.share"), systemImage: "square.and.arrow.up", isPrimary: true) {
-                    run { await ShareActions.share(await onePicture(index)) }
+                    run(.share) { await ShareActions.share(await onePicture(index)) }
                 }
+                .symbolEffect(.pulse, isActive: busy == .share)
                 .accessibilityIdentifier("share.share")
                 // The share sheet's own "Save Images" saves them all; so does holding the button.
                 ShareBarItem(title: L10n.string("share.action.shareAll"), systemImage: "square.on.square") {
-                    run { await ShareActions.share(await maker.allPictures(recap: recap, options: options)) }
+                    run(.shareAll) { await ShareActions.share(await maker.allPictures(recap: recap, options: options)) }
                 }
+                .symbolEffect(.pulse, isActive: busy == .shareAll)
                 .contextMenu {
                     Button(L10n.string("share.all.save"), systemImage: "arrow.down.to.line") {
-                        run { await ShareActions.save(await maker.allPictures(recap: recap, options: options)) }
+                        run(.shareAll) { await ShareActions.save(await maker.allPictures(recap: recap, options: options)) }
                     }
                 }
                 .accessibilityIdentifier("share.all")
@@ -85,16 +89,16 @@ struct RecapShareBar: View {
                 }
                 .accessibilityIdentifier("share.myPhoto")
                 ShareBarItem(title: L10n.string("share.action.save"), systemImage: "arrow.down.to.line") {
-                    run { await ShareActions.save(await onePicture(index)) }
+                    run(.save) { await ShareActions.save(await onePicture(index)) }
                 }
+                .symbolEffect(.pulse, isActive: busy == .save)
                 .accessibilityIdentifier("share.save")
                 ShareBarItem(title: L10n.string("share.action.edit"), systemImage: "slider.horizontal.3") {
                     isEditing = true
                 }
                 .accessibilityIdentifier("share.edit")
             }
-            .disabled(isBusy)
-            .overlay { if isBusy { ProgressView().tint(.white) } }
+            .disabled(busy != nil)
             .sheet(isPresented: $isEditing) {
                 ShareEditView(recap: recap, cardIndex: index, options: $options)
                     .environment(model)
@@ -108,13 +112,32 @@ struct RecapShareBar: View {
         await maker.picture(recap: recap, cardIndex: index, options: options).map { [$0] } ?? []
     }
 
-    private func run(_ work: @escaping @MainActor () async -> ShareNotice?) {
-        guard !isBusy else { return }
-        isBusy = true
+    private func run(_ job: ShareJob, _ work: @escaping @MainActor () async -> ShareNotice?) {
+        guard busy == nil else { return }
+        busy = job
         Task {
             notice = await work()
-            isBusy = false
+            busy = nil
         }
+    }
+}
+
+/// What a share button set going, so that it alone shows it.
+enum ShareJob {
+    case share, shareAll, save
+}
+
+/// The picture's own shape, held while it is drawn.
+struct SharePlaceholder: View {
+    let size: CGSize
+    let cornerRadius: CGFloat
+
+    var body: some View {
+        SkeletonBlock(cornerRadius: cornerRadius)
+            .aspectRatio(size.width / size.height, contentMode: .fit)
+            // VoiceOver hears the system's own "in progress".
+            .accessibilityRepresentation { ProgressView() }
+            .transition(.opacity)
     }
 }
 
@@ -148,6 +171,10 @@ enum ShareNotice: Equatable {
         case .photoFailed: L10n.string("share.photo.failed")
         }
     }
+
+    var haptic: FactumHaptic {
+        if case .saved = self { .success } else { .error }
+    }
 }
 
 private struct ShareNoticeAlert: ViewModifier {
@@ -155,22 +182,24 @@ private struct ShareNoticeAlert: ViewModifier {
     @Environment(\.openURL) private var openURL
 
     func body(content: Content) -> some View {
-        content.alert(
-            notice?.title ?? "",
-            isPresented: Binding(get: { notice != nil }, set: { if !$0 { notice = nil } }),
-            presenting: notice
-        ) { shown in
-            if shown == .denied {
-                Button(L10n.string("share.save.openSettings")) {
-                    if let url = URL(string: UIApplication.openSettingsURLString) { openURL(url) }
+        content
+            .factumHaptic(trigger: notice) { _, new in new?.haptic }
+            .alert(
+                notice?.title ?? "",
+                isPresented: Binding(get: { notice != nil }, set: { if !$0 { notice = nil } }),
+                presenting: notice
+            ) { shown in
+                if shown == .denied {
+                    Button(L10n.string("share.save.openSettings")) {
+                        if let url = URL(string: UIApplication.openSettingsURLString) { openURL(url) }
+                    }
+                    Button(L10n.string("share.cancel"), role: .cancel) {}
+                } else {
+                    Button(L10n.string("share.ok")) {}
                 }
-                Button(L10n.string("share.cancel"), role: .cancel) {}
-            } else {
-                Button(L10n.string("share.ok")) {}
+            } message: { shown in
+                if shown == .denied { Text(L10n.string("share.save.denied.message")) }
             }
-        } message: { shown in
-            if shown == .denied { Text(L10n.string("share.save.denied.message")) }
-        }
     }
 }
 

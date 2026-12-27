@@ -12,6 +12,7 @@ struct GoLiveBar: View {
     let end: () -> Void
 
     @Namespace private var glass
+    @FactumEffects private var effects
 
     // Written out: with Xcode 27's @State macro the memberwise initializer may not be synthesized.
     init(
@@ -38,7 +39,7 @@ struct GoLiveBar: View {
         }
         // Controls grow with Dynamic Type only so far; the numbers above are what gets read.
         .dynamicTypeSize(...DynamicTypeSize.accessibility1)
-        .animation(.smooth(duration: 0.35), value: state.phase)
+        .animation(effects.movesContent ? Motion.smooth : Motion.reduced, value: state.phase)
     }
 
     private var runningBar: some View {
@@ -92,7 +93,8 @@ struct GoLiveBar: View {
 
     private var savingBar: some View {
         HStack(spacing: 10) {
-            ProgressView()
+            FactumLoader()
+                .foregroundStyle(Color.factumTextPrimary)
             Text(L10n.string("go.saving"))
                 .font(.callout.weight(.semibold))
                 .foregroundStyle(Color.factumTextPrimary)
@@ -124,8 +126,9 @@ struct GoLiveBar: View {
         Text(value)
             .font(.callout.weight(.semibold))
             .monospacedDigit()
-            .contentTransition(.numericText())
-            .animation(.snappy(duration: 0.3), value: value)
+            // These change every second, so with Reduce Motion they just change.
+            .contentTransition(effects.movesContent ? .numericText() : .identity)
+            .animation(effects.movesContent ? Motion.snappy : nil, value: value)
             .foregroundStyle(Color.factumTextPrimary)
             .lineLimit(1)
             .fixedSize()
@@ -217,6 +220,7 @@ struct GoHoldToEndButton: View {
 /// The thin lime line towards the next feat. Fills from the leading edge.
 struct GoProgressLine: View {
     let fraction: Double
+    @Environment(\.accessibilityReduceMotion) private var reduceMotion
 
     var body: some View {
         GeometryReader { proxy in
@@ -229,7 +233,7 @@ struct GoProgressLine: View {
             }
         }
         .frame(height: 6)
-        .animation(.linear(duration: 1), value: fraction)
+        .animation(reduceMotion ? nil : .linear(duration: 1), value: fraction)
         .accessibilityHidden(true)
     }
 }

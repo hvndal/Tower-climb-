@@ -21,6 +21,7 @@ struct RunLiveActivity: Widget {
                     Text(text.distance)
                         .font(.title2.weight(.heavy))
                         .monospacedDigit()
+                        .rollingDigits()
                         .foregroundStyle(Color.factumTextPrimary)
                         .lineLimit(1)
                         .minimumScaleFactor(0.6)
@@ -46,6 +47,7 @@ struct RunLiveActivity: Widget {
                 Text(text.countdown ?? text.distance)
                     .font(.body.weight(.bold))
                     .monospacedDigit()
+                    .rollingDigits(countsDown: text.countdown != nil)
                     .foregroundStyle(text.countdown == nil ? Color.factumTextPrimary : Color.factumLime)
                     .lineLimit(1)
                     .minimumScaleFactor(0.6)
@@ -54,6 +56,7 @@ struct RunLiveActivity: Widget {
                     Text(countdown)
                         .font(.caption2.weight(.heavy))
                         .monospacedDigit()
+                        .rollingDigits(countsDown: true)
                         .foregroundStyle(Color.factumLime)
                         .lineLimit(1)
                         .minimumScaleFactor(0.5)
@@ -65,6 +68,22 @@ struct RunLiveActivity: Widget {
         }
         // The watch's Smart Stack and CarPlay.
         .supplementalActivityFamilies([.small])
+    }
+}
+
+/// Digits roll when a widget or the Live Activity gets a new number. Reduce Motion: a crossfade.
+private struct RollingDigits: ViewModifier {
+    let countsDown: Bool
+    @Environment(\.accessibilityReduceMotion) private var reduceMotion
+
+    func body(content: Content) -> some View {
+        content.contentTransition(reduceMotion ? .opacity : .numericText(countsDown: countsDown))
+    }
+}
+
+extension View {
+    func rollingDigits(countsDown: Bool = false) -> some View {
+        modifier(RollingDigits(countsDown: countsDown))
     }
 }
 
@@ -110,6 +129,7 @@ private struct RunActivityView: View {
             }
             Text(text.distance)
                 .monospacedDigit()
+                .rollingDigits()
                 .factumType(.heroLive.sized(36), for: text.distance, scales: false)
                 .foregroundStyle(Color.factumTextPrimary)
                 .lineLimit(1)
@@ -131,6 +151,7 @@ private struct RunActivityView: View {
                 Text(text.countdown ?? text.distance)
                     .font(.title3.weight(.heavy))
                     .monospacedDigit()
+                    .rollingDigits(countsDown: text.countdown != nil)
                     .foregroundStyle(Color.factumTextPrimary)
                     .lineLimit(1)
                     .minimumScaleFactor(0.6)

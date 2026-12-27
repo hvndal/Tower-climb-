@@ -38,6 +38,7 @@ struct GoTargetSheet: View {
                     }
                 }
             }
+            .scrollDismissesKeyboard(.interactively)
             .searchable(text: $search, prompt: Text(L10n.string("go.target.search")))
             .navigationTitle(Text(L10n.string("go.target.title")))
             .navigationBarTitleDisplayMode(.inline)

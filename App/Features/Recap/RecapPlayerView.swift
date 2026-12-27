@@ -96,7 +96,7 @@ struct RecapPlayerView: View {
         }
         .task(id: "\(stage)|\(page?.id ?? "")") { await arrived() }
         .task(id: TimerKey(page: page?.id ?? "", runs: runsByItself)) { await runTimer() }
-        .sensoryFeedback(.selection, trigger: turns)
+        .factumHaptic(.selection, trigger: turns)
         .onChange(of: isPressing) { _, pressing in
             // Also when the system takes the touch away.
             if !pressing { pressStart = nil }
@@ -150,6 +150,8 @@ struct RecapPlayerView: View {
         .ignoresSafeArea()
         .offset(y: pull)
         .scaleEffect(effects.movesContent ? 1 - min(pull, 300) / 3000 : 1)
+        // A pull that was let go springs back instead of jumping.
+        .animation(effects.movesContent ? Motion.snappy : Motion.reduced, value: pull == 0)
     }
 
     /// Everything that is not a button: tap, hold and swipe.
@@ -228,11 +230,13 @@ struct RecapPlayerView: View {
                         .frame(minHeight: Metrics.minimumHitTarget)
                         .contentShape(.rect)
                 }
-                .buttonStyle(.plain)
+                .buttonStyle(FactumPressStyle())
                 .padding(.leading, Metrics.textMargin)
                 .accessibilityIdentifier("recap.updated")
+                .transition(.opacity)
             }
         }
+        .animation(Motion.fade, value: hasUpdate)
         .padding(.top, top + 2)
     }
 
@@ -268,7 +272,7 @@ struct RecapPlayerView: View {
     private func go(to target: Int) {
         clock.reset()
         isSharing = false
-        withAnimation(effects.movesContent ? .easeOut(duration: 0.28) : .linear(duration: Motion.reducedFade)) {
+        withAnimation(effects.movesContent ? Motion.snappy : Motion.reduced) {
             index = target
         }
     }
@@ -363,7 +367,7 @@ struct RecapPlayerView: View {
     }
 
     private func saveName(_ name: String?) {
-        stage = .story
+        withAnimation(effects.movesContent ? Motion.smooth : Motion.reduced) { stage = .story }
         Task {
             await model.updateSettings {
                 $0.name = name
@@ -421,5 +425,7 @@ private struct RecapProgress: View {
             // The last card waits, so its line is simply full.
             progress: index >= count - 1 ? 1 : clock.progress,
             accessibilityText: L10n.string("recap.a11y.position", Int64(index + 1), Int64(count)))
+            // Fills in between the timer's 30 ms steps. A new card starts at once.
+            .animation(clock.progress > 0 ? .linear(duration: 0.03) : nil, value: clock.progress)
     }
 }

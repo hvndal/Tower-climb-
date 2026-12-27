@@ -2,8 +2,8 @@
 import SwiftUI
 
 /// Runs the "almost" gesture: the light races and slows to the true fraction, holds half a
-/// second, then the headline lands with one soft haptic. A reached target closes with one clean
-/// flash and a firm haptic. With Reduce Motion, Low Power Mode or export it appears finished.
+/// second, then the headline lands with one light haptic. A reached target closes with one clean
+/// flash and the success haptic. With Reduce Motion, Low Power Mode or export it appears finished.
 public struct AlmostGestureView<Content: View>: View {
     private let gesture: AlmostGesture
     private let isActive: Bool
@@ -12,8 +12,8 @@ public struct AlmostGestureView<Content: View>: View {
     @State private var drawn: Double = 0
     @State private var landed = false
     @State private var flash: Double = 0
-    @State private var softTrigger = 0
-    @State private var firmTrigger = 0
+    @State private var settleTrigger = 0
+    @State private var successTrigger = 0
     @FactumEffects private var effects
 
     /// - Parameters:
@@ -35,8 +35,8 @@ public struct AlmostGestureView<Content: View>: View {
             effects.animatesDrawings ? landed : true,
             flash
         )
-        .factumHaptic(.soft, trigger: softTrigger)
-        .factumHaptic(.firm, trigger: firmTrigger)
+        .factumHaptic(.settle, trigger: settleTrigger)
+        .factumHaptic(.success, trigger: successTrigger)
         .task(id: isActive) { await run() }
     }
 
@@ -56,13 +56,13 @@ public struct AlmostGestureView<Content: View>: View {
         } catch {
             return
         }
-        withAnimation(.easeOut(duration: Motion.itemDuration)) { landed = true }
+        withAnimation(Motion.smooth) { landed = true }
         if gesture.reached {
-            firmTrigger += 1
+            successTrigger += 1
             withAnimation(.easeOut(duration: 0.12)) { flash = 1 }
             withAnimation(.easeIn(duration: 0.5).delay(0.12)) { flash = 0 }
         } else {
-            softTrigger += 1
+            settleTrigger += 1
         }
     }
 }

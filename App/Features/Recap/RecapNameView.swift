@@ -52,7 +52,8 @@ struct RecapNameView: View {
                 .padding(.vertical, 16)
             }
             .defaultScrollAnchor(.bottom)
-            .scrollBounceBehavior(.basedOnSize)
+            // It bounces even when everything fits, so that a drag can pull the keyboard down.
+            .scrollDismissesKeyboard(.interactively)
             GlassCircleButton(systemImage: "xmark", label: L10n.string("recap.a11y.close"), action: close)
                 .padding(.trailing, 16)
                 .padding(.top, 8)

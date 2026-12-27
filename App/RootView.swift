@@ -56,7 +56,7 @@ struct RootView: View {
                     .transition(.opacity)
             }
         }
-        .animation(.easeOut(duration: 0.2), value: model.isReady)
+        .animation(Motion.smooth, value: model.isReady)
         .environment(router)
         .onChange(of: scenePhase, initial: true) { _, phase in
             Task {
@@ -87,6 +87,9 @@ struct RootView: View {
             if activity.userInfo?["type"] as? String == "pro" {
                 router.paywallRequest = .watchApp
             } else {
+                if let day = (activity.userInfo?["day"] as? String).flatMap(DayStamp.init(iso:)) {
+                    model.askForRecap(of: day)
+                }
                 router.recapRequest = .day
             }
         }
@@ -155,10 +158,23 @@ private struct MainTabs: View {
     @Environment(AppModel.self) private var model
     @Environment(AppRouter.self) private var router
     @Environment(\.requestReview) private var requestReview
+    /// Tabs picked by hand. The app moving itself to another tab does not tick.
+    @State private var tabTaps = 0
+
+    // Written out: Xcode 27's @State macro stops the compiler synthesizing this one.
+    init() {}
+
+    private var selection: Binding<AppTab> {
+        Binding(
+            get: { router.selection },
+            set: { tab in
+                if tab != router.selection { tabTaps += 1 }
+                router.selection = tab
+            })
+    }
 
     var body: some View {
-        @Bindable var bindable = router
-        TabView(selection: $bindable.selection) {
+        TabView(selection: selection) {
             Tab(L10n.string("tab.today"), systemImage: "sun.max", value: AppTab.today) {
                 TodayView()
             }
@@ -181,7 +197,7 @@ private struct MainTabs: View {
             .accessibilityIdentifier("tab.go")
         }
         .tint(.factumLime)
-        .sensoryFeedback(.selection, trigger: router.selection)
+        .factumHaptic(.selection, trigger: tabTaps)
         // A card shared from any screen is one win a day.
         .onReceive(NotificationCenter.default.publisher(for: .factumCardShared)) { _ in
             model.recordWin("share:\(model.today.dayNumber)")

@@ -51,6 +51,9 @@ struct SettingsSourcesView: View {
                 }
             } header: {
                 Text(L10n.string("settings.sources.photos"))
+            } footer: {
+                // Credits are names, so they are the same in every language.
+                Text(verbatim: "Archivo © 2020 The Archivo Project Authors · SIL Open Font License 1.1")
             }
             Section {
                 ForEach(hosts, id: \.self) { host in

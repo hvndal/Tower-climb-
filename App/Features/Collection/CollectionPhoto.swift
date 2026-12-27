@@ -10,10 +10,24 @@ import UIKit
 actor CollectionPhotoCache {
     static let shared = CollectionPhotoCache()
 
-    private let cache = NSCache<NSString, UIImage>()
+    /// `NSCache` is safe to use from any thread, so a picture already read can be had at once.
+    private nonisolated(unsafe) let cache: NSCache<NSString, UIImage> = {
+        let cache = NSCache<NSString, UIImage>()
+        // Bytes of decoded pixels: a couple of dozen list pictures.
+        cache.totalCostLimit = 128 * 1_048_576
+        return cache
+    }()
+
+    nonisolated func cached(file: String, maxPixel: Int, graded: Bool) -> UIImage? {
+        cache.object(forKey: Self.key(file, maxPixel, graded))
+    }
+
+    private static func key(_ file: String, _ maxPixel: Int, _ graded: Bool) -> NSString {
+        "\(file)|\(maxPixel)|\(graded)" as NSString
+    }
 
     func image(file: String, maxPixel: Int, graded: Bool) -> UIImage? {
-        let key = "\(file)|\(maxPixel)|\(graded)" as NSString
+        let key = Self.key(file, maxPixel, graded)
         if let cached = cache.object(forKey: key) { return cached }
         guard let url = Bundle.main.url(forResource: file, withExtension: nil),
             let source = CGImageSourceCreateWithURL(url as CFURL, nil)
@@ -27,7 +41,7 @@ actor CollectionPhotoCache {
         guard var picture = CGImageSourceCreateThumbnailAtIndex(source, 0, options as CFDictionary) else { return nil }
         if graded, let baked = BakedPhoto.graded(picture, grain: 0) { picture = baked }
         let image = UIImage(cgImage: picture)
-        cache.setObject(image, forKey: key)
+        cache.setObject(image, forKey: key, cost: picture.bytesPerRow * picture.height)
         return image
     }
 }
@@ -65,14 +79,25 @@ struct CollectionPhoto: View {
             }
         }
         .accessibilityHidden(true)
+        // Back on screen: a cached picture is there from the first frame, with no second fade.
+        .onAppear {
+            guard image == nil, let photo else { return }
+            image = CollectionPhotoCache.shared.cached(
+                file: photo.file, maxPixel: Self.maxPixel, graded: photo.isCutout != true)
+        }
+        // Off screen only the cache holds the picture, so it can be let go.
+        .onDisappear { image = nil }
         .task(id: photo?.id) {
             guard let photo else {
                 image = nil
                 return
             }
             let loaded = await CollectionPhotoCache.shared.image(
-                file: photo.file, maxPixel: 1400, graded: photo.isCutout != true)
-            withAnimation(.easeOut(duration: Motion.reducedFade)) { image = loaded }
+                file: photo.file, maxPixel: Self.maxPixel, graded: photo.isCutout != true)
+            guard !Task.isCancelled, loaded !== image else { return }
+            withAnimation(Motion.reduced) { image = loaded }
         }
     }
+
+    private static let maxPixel = 1400
 }

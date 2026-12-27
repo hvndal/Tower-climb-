@@ -16,7 +16,7 @@ struct ShareEditView: View {
     @State private var content: ShareCardContent?
     @State private var assets = ShareAssets()
     @State private var isPickingPhoto = false
-    @State private var isBusy = false
+    @State private var busy: ShareJob?
     @State private var notice: ShareNotice?
 
     private var maker: ShareMaker { ShareMaker(model: model, direction: direction, locale: locale) }
@@ -74,26 +74,28 @@ struct ShareEditView: View {
         assets = pictures
     }
 
-    @ViewBuilder
     private var preview: some View {
-        if let content {
+        ZStack {
             let size = ShareLayout.canvas(format)
-            GeometryReader { proxy in
-                let scale = min(proxy.size.width / size.width, proxy.size.height / size.height)
-                ShareCardView(
-                    content: content, format: format, showMark: model.settings.showMarkOnShares,
-                    assets: maker.current(options).style == .classic ? assets : ShareAssets(),
-                    style: maker.current(options).style,
-                    onTapMark: { setMark(!model.settings.showMarkOnShares) }
-                )
-                .scaleEffect(scale)
-                .frame(width: size.width * scale, height: size.height * scale)
-                .clipShape(.rect(cornerRadius: 14, style: .continuous))
-                .frame(width: proxy.size.width, height: proxy.size.height)
+            if let content {
+                GeometryReader { proxy in
+                    let scale = min(proxy.size.width / size.width, proxy.size.height / size.height)
+                    ShareCardView(
+                        content: content, format: format, showMark: model.settings.showMarkOnShares,
+                        assets: maker.current(options).style == .classic ? assets : ShareAssets(),
+                        style: maker.current(options).style,
+                        onTapMark: { setMark(!model.settings.showMarkOnShares) }
+                    )
+                    .scaleEffect(scale)
+                    .frame(width: size.width * scale, height: size.height * scale)
+                    .clipShape(.rect(cornerRadius: 14, style: .continuous))
+                    .frame(width: proxy.size.width, height: proxy.size.height)
+                }
+            } else {
+                SharePlaceholder(size: size, cornerRadius: 14)
             }
-        } else {
-            ProgressView()
         }
+        .animation(Motion.fade, value: content == nil)
     }
 
     @ViewBuilder
@@ -119,17 +121,19 @@ struct ShareEditView: View {
     private var buttons: some View {
         HStack(spacing: 12) {
             Button(L10n.string("share.action.save")) {
-                run { await ShareActions.save(await onePicture()) }
+                run(.save) { await ShareActions.save(await onePicture()) }
             }
             .buttonStyle(.factumGlassSecondary)
+            .factumBusy(busy == .save)
             Button(L10n.string("share.action.share")) {
-                run { await ShareActions.share(await onePicture()) }
+                run(.share) { await ShareActions.share(await onePicture()) }
             }
             .buttonStyle(.factumLime)
+            .factumBusy(busy == .share)
         }
         .padding(.horizontal, Metrics.buttonMargin)
         .padding(.vertical, 12)
-        .disabled(isBusy || content == nil)
+        .disabled(busy != nil || content == nil)
     }
 
     /// Choosing "My photo" opens the picker and leaves the designed format as it was.
@@ -149,12 +153,12 @@ struct ShareEditView: View {
         await maker.picture(recap: recap, cardIndex: cardIndex, options: options).map { [$0] } ?? []
     }
 
-    private func run(_ work: @escaping @MainActor () async -> ShareNotice?) {
-        guard !isBusy else { return }
-        isBusy = true
+    private func run(_ job: ShareJob, _ work: @escaping @MainActor () async -> ShareNotice?) {
+        guard busy == nil else { return }
+        busy = job
         Task {
             notice = await work()
-            isBusy = false
+            busy = nil
         }
     }
 }

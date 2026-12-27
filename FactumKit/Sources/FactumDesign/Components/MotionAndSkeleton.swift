@@ -18,36 +18,39 @@ private struct AppearEffect: ViewModifier {
             .offset(y: shown || !effects.movesContent ? 0 : Motion.itemRise)
             .onAppear {
                 let animation: Animation = effects.movesContent
-                    ? .easeOut(duration: Motion.itemDuration).delay(Motion.delay(forItem: index))
-                    : .linear(duration: Motion.reducedFade)
+                    ? Motion.smooth.delay(Motion.delay(forItem: index))
+                    : Motion.reduced
                 withAnimation(animation) { shown = true }
             }
     }
 }
 
-/// A quiet placeholder in the final layout, so nothing shifts when content arrives.
+/// A quiet placeholder in the final layout, so nothing shifts when content arrives. A light crosses
+/// it while it waits, and the content fades in over it. Reduce Motion: it holds still.
 private struct SkeletonEffect: ViewModifier {
     let isLoading: Bool
-    @State private var dimmed = false
-    @FactumEffects private var effects
-
-    init(isLoading: Bool) {
-        self.isLoading = isLoading
-    }
 
     func body(content: Content) -> some View {
-        if isLoading {
-            content
-                .redacted(reason: .placeholder)
-                .animation(dimmed ? .easeInOut(duration: 1.4).repeatForever(autoreverses: true) : nil) {
-                    $0.opacity(dimmed ? 0.35 : 0.6)
-                }
-                .allowsHitTesting(false)
-                .accessibilityHidden(true)
-                .onAppear { dimmed = effects.animatesDrawings }
-        } else {
-            content
+        ZStack {
+            if isLoading {
+                content
+                    .redacted(reason: .placeholder)
+                    .opacity(0.5)
+                    // The same shapes at full strength, seen only where the light is.
+                    .overlay {
+                        content
+                            .redacted(reason: .placeholder)
+                            .mask { FactumShimmer(peak: 1) }
+                    }
+                    .allowsHitTesting(false)
+                    .accessibilityHidden(true)
+                    .transition(.opacity)
+            } else {
+                content
+                    .transition(.opacity)
+            }
         }
+        .animation(Motion.fade, value: isLoading)
     }
 }
 
@@ -68,17 +71,28 @@ public struct SkeletonBlock: View {
     }
 }
 
-/// The two haptics of the app.
+/// The haptics of the app, named for what happened. None for scrolling or minor links.
 public enum FactumHaptic: Sendable {
-    /// When the light hits or a headline lands.
-    case soft
-    /// Start, End, and a reached target.
+    /// A run starting.
     case firm
+    /// A button going down under the finger.
+    case tap
+    /// Another choice picked.
+    case selection
+    /// Something came to rest, short of its target.
+    case settle
+    /// What was asked for worked, needs attention, or failed.
+    case success, warning, error
 
     var feedback: SensoryFeedback {
         switch self {
-        case .soft: .impact(flexibility: .soft, intensity: 0.7)
         case .firm: .impact(flexibility: .rigid, intensity: 1)
+        case .tap: .impact(flexibility: .soft, intensity: 0.6)
+        case .selection: .selection
+        case .settle: .impact(weight: .light, intensity: 0.7)
+        case .success: .success
+        case .warning: .warning
+        case .error: .error
         }
     }
 }
@@ -91,6 +105,14 @@ extension View {
     /// Plays once each time `trigger` changes.
     public func factumHaptic(_ haptic: FactumHaptic, trigger: some Equatable) -> some View {
         sensoryFeedback(haptic.feedback, trigger: trigger)
+    }
+
+    /// For a result: `choose` gets the old and new value of `trigger` and may stay silent with nil.
+    public func factumHaptic<Value: Equatable>(
+        trigger: Value,
+        _ choose: @escaping (Value, Value) -> FactumHaptic?
+    ) -> some View {
+        sensoryFeedback(trigger: trigger) { old, new in choose(old, new)?.feedback }
     }
 }
 

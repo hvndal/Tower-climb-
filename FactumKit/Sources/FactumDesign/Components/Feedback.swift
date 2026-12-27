@@ -48,14 +48,19 @@ extension EnvironmentValues {
 }
 
 extension View {
-    /// Shows a spinner in place of a Factum button's label and ignores taps while `busy`.
+    /// Shows `FactumLoader` in place of a Factum button's label and ignores taps while `busy`.
     public func factumBusy(_ busy: Bool) -> some View {
         environment(\.factumIsBusy, busy).allowsHitTesting(!busy)
     }
 
     /// A tap under the finger as the button goes down.
     public func factumPressHaptic(_ isPressed: Bool) -> some View {
-        sensoryFeedback(.impact(flexibility: .soft, intensity: 0.6), trigger: isPressed) { _, pressed in pressed }
+        sensoryFeedback(FactumHaptic.tap.feedback, trigger: isPressed) { _, pressed in pressed }
+    }
+
+    /// Shakes sideways each time `trigger` changes, for an action that failed. Reduce Motion: a flash.
+    public func factumShake(trigger: some Equatable & SendableMetatype, amplitude: CGFloat = 8) -> some View {
+        modifier(ShakeEffect(trigger: trigger, amplitude: amplitude))
     }
 }
 
@@ -73,52 +78,41 @@ public struct FactumPressStyle: ButtonStyle {
 
         var body: some View {
             configuration.label
-                .scaleEffect(configuration.isPressed && effects.movesContent ? 0.96 : 1)
+                .scaleEffect(configuration.isPressed && effects.movesContent ? Motion.smallPressScale : 1)
                 .opacity(configuration.isPressed ? 0.8 : 1)
-                .animation(.smooth(duration: 0.14), value: configuration.isPressed)
+                .animation(Motion.snappy, value: configuration.isPressed)
                 .factumPressHaptic(configuration.isPressed)
         }
     }
 }
 
-/// The screen while the app is reading what it stored: the mark inside a turning lime arc.
-public struct FactumLoadingView: View {
-    @State private var turning = false
-    /// A fast launch shows the mark alone.
-    @State private var isSlow = false
+/// Loops wait out the UI tests, which wait for the screen to come to rest.
+enum MotionUnderTest {
+    static let isOn = ProcessInfo.processInfo.arguments.contains { $0.hasPrefix("-factum.") }
+}
+
+private struct ShakeEffect<Trigger: Equatable & SendableMetatype>: ViewModifier {
+    let trigger: Trigger
+    let amplitude: CGFloat
     @FactumEffects private var effects
 
-    public init() {}
+    init(trigger: Trigger, amplitude: CGFloat) {
+        self.trigger = trigger
+        self.amplitude = amplitude
+    }
 
-    public var body: some View {
-        ZStack {
-            Color.factumInk.ignoresSafeArea()
-            ZStack {
-                Circle().stroke(Color.white.opacity(0.08), lineWidth: 3)
-                Circle()
-                    .trim(from: 0, to: 0.28)
-                    .stroke(Color.factumLime, style: StrokeStyle(lineWidth: 3, lineCap: .round))
-                    .animation(turning ? .linear(duration: 0.9).repeatForever(autoreverses: false) : nil) {
-                        $0.rotationEffect(.degrees(turning ? 360 : 0))
-                    }
-                    .opacity(isSlow && effects.animatesDrawings ? 1 : 0)
-                FactumLogo(.markOnDark, decorative: true).padding(22)
-            }
-            .frame(width: 112, height: 112)
-            // Without motion the arc would look frozen, so the system's indicator stands in.
-            .overlay(alignment: .bottom) {
-                if isSlow, !effects.animatesDrawings {
-                    ProgressView().tint(Color.factumLime).offset(y: 40)
-                }
-            }
-        }
-        .accessibilityElement()
-        .accessibilityLabel(Text(verbatim: "Factum"))
-        .accessibilityAddTraits(.updatesFrequently)
-        .onAppear { turning = effects.animatesDrawings }
-        .task {
-            try? await Task.sleep(for: .milliseconds(200))
-            isSlow = true
+    func body(content: Content) -> some View {
+        // Copies: the animator's closure may run off the main actor.
+        let moves = effects.movesContent
+        let amplitude = amplitude
+        content.keyframeAnimator(initialValue: 0.0, trigger: trigger) { view, phase in
+            view
+                .offset(x: moves ? amplitude * CGFloat(Shake.offset(at: phase)) : 0)
+                .opacity(moves ? 1 : Shake.opacity(at: phase))
+        } keyframes: { _ in
+            // The animator rests where the last shake ended, so each one starts over.
+            MoveKeyframe(0.0)
+            LinearKeyframe(1.0, duration: Shake.duration)
         }
     }
 }
@@ -128,12 +122,22 @@ public struct FactumShimmer: View {
     @State private var across = false
     @State private var isSlow = false
     @FactumEffects private var effects
+    private let peak: Double
 
-    public init() {}
+    public init() {
+        peak = 0.12
+    }
+
+    /// `peak` is the strength at the middle of the band: 1 when it is used as a mask.
+    init(peak: Double) {
+        self.peak = peak
+    }
+
+    private var runs: Bool { effects.animatesDrawings && !MotionUnderTest.isOn }
 
     public var body: some View {
         GeometryReader { proxy in
-            LinearGradient(colors: [.clear, .white.opacity(0.12), .clear], startPoint: .leading, endPoint: .trailing)
+            LinearGradient(colors: [.clear, .white.opacity(peak), .clear], startPoint: .leading, endPoint: .trailing)
                 .frame(width: proxy.size.width * 0.6)
                 .animation(across ? .linear(duration: 1.1).repeatForever(autoreverses: false) : nil) {
                     $0.offset(x: across ? proxy.size.width : -proxy.size.width * 0.6)
@@ -143,8 +147,11 @@ public struct FactumShimmer: View {
         .allowsHitTesting(false)
         .accessibilityHidden(true)
         // A picture that is already cached arrives before this shows.
-        .opacity(isSlow && effects.animatesDrawings ? 1 : 0)
-        .onAppear { across = effects.animatesDrawings }
+        .opacity(isSlow && runs ? 1 : 0)
+        .animation(Motion.fade, value: isSlow)
+        .onAppear { across = runs }
+        // Reduce Motion or Low Power Mode turned on or off while it is on screen.
+        .onChange(of: runs) { _, runs in across = runs }
         .task {
             try? await Task.sleep(for: .milliseconds(200))
             isSlow = true
@@ -153,17 +160,17 @@ public struct FactumShimmer: View {
 }
 
 /// A very slow push into a photo and back, so a still picture breathes. Off with Reduce Motion, Low
-/// Power Mode, in exports, and under the UI tests, which wait for the screen to come to rest.
+/// Power Mode, in exports, and under the UI tests.
 private struct DriftEffect: ViewModifier {
     let isOn: Bool
     @State private var isIn = false
     @FactumEffects private var effects
 
-    private static let isTesting = ProcessInfo.processInfo.arguments.contains { $0.hasPrefix("-factum.") }
-
     init(isOn: Bool) {
         self.isOn = isOn
     }
+
+    private var moves: Bool { isOn && effects.animatesDrawings && !MotionUnderTest.isOn }
 
     func body(content: Content) -> some View {
         content
@@ -171,7 +178,8 @@ private struct DriftEffect: ViewModifier {
             .animation(isIn ? .easeInOut(duration: 14).repeatForever(autoreverses: true) : nil) {
                 $0.scaleEffect(isIn ? 1.08 : 1)
             }
-            .onAppear { isIn = isOn && effects.animatesDrawings && !Self.isTesting }
+            .onAppear { isIn = moves }
+            .onChange(of: moves) { _, moves in isIn = moves }
     }
 }
 

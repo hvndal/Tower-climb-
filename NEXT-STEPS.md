@@ -64,7 +64,8 @@ Last updated: December 27, 2026
 - [ ] **China mainland (`CHN`):** if distributing in China later, file the required **Security Assessment**, **AIGC Services Declaration**, and **ICP Filing Number** under App Compliance, then re-enable `CHN` (`175/175`) on the app, all 3 subscriptions (+ `CHN` 7d trial), and IAE.
 
 ### 4. Legal, Content & Localization Review
-- [ ] Clear commercial monument/logo notes for 6 Pexels photos in `brief/photos/SOURCES-recap.md` & `Content/PHOTO-LIST.md` (`colosseum-from-above`, `feat-colosseum`, `tokyo-tower`, `yamanote-train`, `alt-tunnel-runner` face, `onboarding-teal-runner` shirt logo/wall posters).
+- [ ] Open each link in `brief/photos/SOURCES-replacements.md` and confirm the author and licence shown there (the pages were not opened when the photos were chosen). Pexels gives no model or property releases.
+- [ ] Confirm you own the Factum running mark: who drew it, and on what terms.
 - [ ] Review `Content/needs-legal-review.json` (41 unshipped entries) and confirm `"Factum"` trademark clearance.
 - [ ] Native speaker review of translations — start with `Localization/NATIVE-REVIEW-NOTES.md`.
 - [ ] If using `gh` CLI locally: run `gh auth login -h github.com` (previous token returned `HTTP 401: Bad credentials`).

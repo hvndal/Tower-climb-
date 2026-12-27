@@ -7,9 +7,10 @@ import Foundation
 /// while the app launches and keep it.
 public final class SystemNotificationScheduler: NSObject, NotificationScheduling, UNUserNotificationCenterDelegate, Sendable {
     private static let recapKey = "factum.recap"
-    private let onTap: @Sendable (RecapType) -> Void
+    private let onTap: @Sendable (RecapType, Date) -> Void
 
-    public init(onTap: @escaping @Sendable (RecapType) -> Void = { _ in }) {
+    /// `onTap` also gets when the notification was delivered: the day it was about.
+    public init(onTap: @escaping @Sendable (RecapType, Date) -> Void = { _, _ in }) {
         self.onTap = onTap
         super.init()
         UNUserNotificationCenter.current().delegate = self
@@ -54,7 +55,7 @@ public final class SystemNotificationScheduler: NSObject, NotificationScheduling
     ) {
         if let raw = response.notification.request.content.userInfo[Self.recapKey] as? String,
             let recap = RecapType(rawValue: raw) {
-            onTap(recap)
+            onTap(recap, response.notification.date)
         }
         completionHandler()
     }

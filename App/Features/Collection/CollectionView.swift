@@ -50,6 +50,7 @@ struct CollectionView: View {
         }
         // Lime is for the person's own numbers and the Go button, not for this screen's controls.
         .tint(.factumTextPrimary)
+        .factumHaptic(.selection, trigger: kind)
         .sheet(isPresented: $showsSettings) { SettingsView() }
         .sheet(isPresented: $showsPaywall) { PaywallView() }
         .task { await model.reloadCollection() }
@@ -79,6 +80,7 @@ struct CollectionView: View {
                 }
             }
         } else {
+            let moves = effects.movesContent
             ScrollView {
                 LazyVStack(spacing: 16) {
                     ForEach(shown) { item in
@@ -88,7 +90,7 @@ struct CollectionView: View {
                         .buttonStyle(FactumPressStyle())
                         .scrollTransition { [movesContent = effects.movesContent] card, phase in
                             card
-                                .scaleEffect(movesContent && !phase.isIdentity ? 0.93 : 1)
+                                .scaleEffect(movesContent && !phase.isIdentity ? 0.97 : 1)
                                 .opacity(phase.isIdentity ? 1 : 0.6)
                         }
                         .matchedTransitionSource(id: item.id, in: zoom)
@@ -99,7 +101,14 @@ struct CollectionView: View {
                 .padding(.horizontal, 16)
                 .padding(.vertical, 8)
                 // Filtering moves the cards to their new places.
-                .animation(effects.movesContent ? .snappy : nil, value: shown.map(\.id))
+                .animation(moves ? Motion.smooth : nil, value: shown.map(\.id))
+            }
+            // Reduce Motion: no card travels, the new list fades in where it is.
+            .keyframeAnimator(initialValue: 1.0, trigger: shown.map(\.id)) { list, opacity in
+                list.opacity(moves ? 1 : opacity)
+            } keyframes: { _ in
+                MoveKeyframe(0.0)
+                LinearKeyframe(1.0, duration: Motion.reducedFade)
             }
         }
     }

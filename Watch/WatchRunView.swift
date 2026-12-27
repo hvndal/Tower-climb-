@@ -31,23 +31,38 @@ struct WatchRunMetrics: View {
     @Environment(AppModel.self) private var model
 
     var body: some View {
-        VStack(alignment: .leading, spacing: 5) {
-            Spacer(minLength: 0)
-            switch state.display {
-            case .cruising:
-                cruising
-            case .soClose(let featID, let remaining):
-                soClose(featID, remaining: remaining)
-            case .hit(let featID):
-                hit(featID)
+        // Stacked, so the old state fades out over the new one without pushing it about.
+        ZStack(alignment: .bottomLeading) {
+            VStack(alignment: .leading, spacing: 5) {
+                Spacer(minLength: 0)
+                switch state.display {
+                case .cruising:
+                    cruising
+                case .soClose(let featID, let remaining):
+                    soClose(featID, remaining: remaining)
+                case .hit(let featID):
+                    hit(featID)
+                }
             }
+            .id(displayKind)
+            .transition(.opacity)
         }
+        .animation(Motion.smooth, value: displayKind)
         .frame(maxWidth: .infinity, maxHeight: .infinity, alignment: .bottomLeading)
         .padding(.horizontal, 4)
         .containerBackground(for: .tabView) { backdrop }
     }
 
     // MARK: States
+
+    /// Which of the three is showing, whatever its numbers.
+    private var displayKind: Int {
+        switch state.display {
+        case .cruising: 0
+        case .soClose: 1
+        case .hit: 2
+        }
+    }
 
     @ViewBuilder
     private var cruising: some View {
@@ -74,7 +89,8 @@ struct WatchRunMetrics: View {
         let units = model.settings.units
         let featName = name(featID)
         VStack(alignment: .leading, spacing: 2) {
-            HeroNumber(FactumFormat.countdown(remaining, units: units), spec: .heroLive.sized(58))
+            HeroNumber(
+                FactumFormat.countdown(remaining, units: units), spec: .heroLive.sized(58), countsDown: true)
             LimeHeadline(L10n.string("watch.run.to", featName), highlight: featName, spec: .goalLine.sized(17))
                 .lineLimit(2)
         }

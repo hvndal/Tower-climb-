@@ -9,6 +9,7 @@ struct GoRunAccessory: View {
     let open: () -> Void
 
     @Environment(AppModel.self) private var model
+    @FactumEffects private var effects
 
     init(open: @escaping () -> Void) {
         self.open = open
@@ -36,7 +37,7 @@ struct GoRunAccessory: View {
                     .frame(maxWidth: .infinity, minHeight: Metrics.minimumHitTarget)
                     .contentShape(.rect)
                 }
-                .buttonStyle(.plain)
+                .buttonStyle(FactumPressStyle())
                 .accessibilityHint(Text(L10n.string("go.accessory.open")))
 
                 let paused = state.phase == .paused
@@ -46,6 +47,8 @@ struct GoRunAccessory: View {
                     }
                 } label: {
                     Image(systemName: paused ? "play.fill" : "pause.fill")
+                        .contentTransition(effects.movesContent ? .symbolEffect(.replace) : .opacity)
+                        .animation(Motion.snappy, value: paused)
                         .frame(width: Metrics.minimumHitTarget, height: Metrics.minimumHitTarget)
                         .contentShape(.rect)
                 }

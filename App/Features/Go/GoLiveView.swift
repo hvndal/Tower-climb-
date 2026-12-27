@@ -14,7 +14,7 @@ struct GoLiveView: View {
     @Environment(AppModel.self) private var model
     @Environment(\.goMinimize) private var minimize
     @Environment(\.openURL) private var openURL
-    @Environment(\.accessibilityReduceMotion) private var reduceMotion
+    @FactumEffects private var effects
     @State private var showsMap = false
     @State private var camera: MapCameraPosition = .automatic
     @State private var confirmsDiscard = false
@@ -125,7 +125,7 @@ struct GoLiveView: View {
                     label: L10n.string(showsMap ? "go.live.map.hide" : "go.live.map.show")
                 ) {
                     camera = .automatic
-                    withAnimation(.easeOut(duration: Motion.reducedFade)) { showsMap.toggle() }
+                    withAnimation(Motion.smooth) { showsMap.toggle() }
                 }
             }
             if isPaused {
@@ -173,22 +173,26 @@ struct GoLiveView: View {
     private var notices: some View {
         VStack(alignment: .leading, spacing: 6) {
             ForEach(currentNotices) { notice in
-                if notice.opensSettings {
-                    Button {
-                        if let url = URL(string: UIApplication.openSettingsURLString) { openURL(url) }
-                    } label: {
-                        noticeLabel(L10n.string(notice.id), systemImage: "location.slash")
+                Group {
+                    if notice.opensSettings {
+                        Button {
+                            if let url = URL(string: UIApplication.openSettingsURLString) { openURL(url) }
+                        } label: {
+                            noticeLabel(L10n.string(notice.id), systemImage: "location.slash")
+                        }
+                        .buttonStyle(FactumPressStyle())
+                        .accessibilityHint(Text(L10n.string("go.location.openSettings")))
+                    } else {
+                        noticeLabel(L10n.string(notice.id), systemImage: "info.circle")
                     }
-                    .buttonStyle(.plain)
-                    .accessibilityHint(Text(L10n.string("go.location.openSettings")))
-                } else {
-                    noticeLabel(L10n.string(notice.id), systemImage: "info.circle")
                 }
+                .transition(.opacity)
             }
         }
         .frame(maxWidth: .infinity, alignment: .leading)
         .padding(.horizontal, Metrics.buttonMargin - 4)
         .padding(.top, 8)
+        .animation(Motion.fade, value: currentNotices.map(\.id))
     }
 
     private func noticeLabel(_ text: String, systemImage: String) -> some View {
@@ -213,6 +217,7 @@ struct GoLiveView: View {
             if isPaused {
                 DetailText(L10n.string("go.paused"))
                     .padding(.horizontal, 8)
+                    .transition(.opacity)
             }
             // The huge number flips from distance run to distance left.
             ZStack(alignment: .bottomLeading) {
@@ -242,7 +247,8 @@ struct GoLiveView: View {
             .padding(.horizontal, 8)
         }
         // On the whole block, so the number and the lines under it move together and never overlap.
-        .animation(reduceMotion ? .linear(duration: Motion.reducedFade) : .easeOut(duration: 0.55), value: isSoClose)
+        .animation(effects.movesContent ? Motion.smooth : Motion.reduced, value: isSoClose)
+        .animation(Motion.fade, value: isPaused)
     }
 
     private var distance: some View {
@@ -255,15 +261,13 @@ struct GoLiveView: View {
         let remaining = state.remainingMetres ?? 0
         let text = FactumFormat.countdown(remaining, units: units)
         let parts = GoLogic.split(quantity: text)
-        return HeroNumber(parts.number, unit: parts.unit, spec: .heroLive)
-            .contentTransition(reduceMotion ? .identity : .numericText(countsDown: true))
-            .animation(.smooth(duration: 0.3), value: text)
+        return HeroNumber(parts.number, unit: parts.unit, spec: .heroLive, countsDown: true)
             .accessibilityLabel(Text(FactumFormat.countdown(remaining, units: units, spoken: true)))
             .accessibilityIdentifier("go.countdown")
     }
 
     private var flip: AnyTransition {
-        guard !reduceMotion else { return .opacity }
+        guard effects.movesContent else { return .opacity }
         return .asymmetric(
             insertion: .modifier(active: GoFlip(degrees: -90), identity: GoFlip(degrees: 0)),
             removal: .modifier(active: GoFlip(degrees: 90), identity: GoFlip(degrees: 0)))

@@ -107,7 +107,13 @@ struct WatchNumberPage: View {
 
     var body: some View {
         WatchCardScroll {
-            content
+            // The numbers fade in over their placeholder. Stacked, so neither moves the other.
+            ZStack(alignment: .bottomLeading) {
+                VStack(alignment: .leading, spacing: 5) { content }
+                    .id(isLoading)
+                    .transition(.opacity)
+            }
+            .animation(Motion.fade, value: isLoading)
             if model.isExample, !model.options.isDemo {
                 WatchConnectButton()
             }
@@ -115,6 +121,10 @@ struct WatchNumberPage: View {
         .containerBackground(for: .tabView) {
             WatchBackdrop(photo: model.photo(role: "dailyNumber"))
         }
+    }
+
+    private var isLoading: Bool {
+        if case .loading = model.todayState { true } else { false }
     }
 
     @ViewBuilder

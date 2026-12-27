@@ -5,6 +5,8 @@ import FactumCore
 /// stays awake while it works. Call once, at launch.
 public protocol BackgroundHealthSource: HealthDataSource {
     func setUpdateHandler(_ handler: @escaping @Sendable () async -> Void) async
+    /// Starts listening again if an error stopped it. Does nothing while it is listening.
+    func restartUpdates() async
 }
 
 /// A `HealthDataSource` whose wheelchair flag can be overridden from Settings.

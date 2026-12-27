@@ -71,33 +71,26 @@ PHOTO_ITEMS = {
     ),
     "red-desert": (
         "curiosity_total curiosity_climb spirit_rover_total spirit_rover perseverance_total "
-        "opportunity_total ingenuity_total olympus_mons_height"
+        "opportunity_total ingenuity_total olympus_mons_height sphinx_length hollywood_sign_height"
     ),
     "starry-sky": "neutron_star_width earth_orbit_one_second earth_spin_one_second noctilucent_clouds",
     "lightning": "light_microsecond sound_one_second",
-    "cirrus": "cirrus_clouds tropopause_equator",
+    "cirrus": "cirrus_clouds tropopause_equator weather_balloon_peak",
     "parachute": "highest_parachute_jump",
-    "balloon": "weather_balloon_peak",
     "plane-wing": "a380_height papa_westray_flight jumbo_jet_length",
-    "eiffel-tower": (
-        "eiffel_tower_height eiffel_top_floor eiffel_base_lap eiffel_first_floor eiffel_second_floor"
+    "steel-lattice": (
+        "eiffel_tower_height eiffel_top_floor eiffel_base_lap eiffel_first_floor "
+        "eiffel_second_floor"
     ),
-    "arc-de-triomphe": "arc_de_triomphe_height champs_elysees_length",
-    "pisa": "pisa_height",
-    "burj-khalifa": "burj_khalifa burj_khalifa_height",
-    "taipei-101": "taipei_101 taipei_101_height",
+    "stone-arch": "arc_de_triomphe_height",
     "brooklyn-bridge": "brooklyn_bridge_length",
-    "tower-bridge": "tower_bridge_length",
     "sydney-bridge": "sydney_harbour_bridge_length sydney_bridge_summit",
-    "pyramid": "great_pyramid_height great_pyramid_lap",
-    "sphinx": "sphinx_length",
     "brandenburg-gate": "brandenburg_gate brandenburg_gate_height",
     "statue-of-liberty": "statue_of_liberty",
     "mount-fuji": "fuji_yoshida jp_kawaguchiko_ride basho_journey",
     "everest": "hillary_last_day everest_height_as_distance",
     "grand-canyon": "grand_canyon_climb",
     "niagara": "niagara_horseshoe horseshoe_falls",
-    "torii-gates": "fushimi_inari_loop mount_inari",
     "waterfall": "angel_falls montmorency_falls montmorency_falls_height",
     "mountain-peak": (
         "grossglockner halti yushan lycabettus victoria_peak vaalserberg vaalserberg_height "
@@ -116,33 +109,45 @@ PHOTO_ITEMS = {
         "seoul_city_wall seoul_city_wall_lap seoul_naksan_section great_zimbabwe_wall "
         "berlin_wall_trail"
     ),
-    "temple-columns": "olympia_stadion athens_sparta euchidas_run acropolis_rock",
     "old-alley": "via_dolorosa royal_mile_length",
     "church-silhouette": (
         "cologne_cathedral ulm_minster stephansdom_tower giotto_campanile bruges_belfry "
         "st_peters_dome"
     ),
-    "desert-dunes": "sai_seven_laps hajj_walk taharqa_race dune_du_pilat_height",
-    "manhattan": "manhattan_lap empire_run_up",
+    "desert-dunes": (
+        "sai_seven_laps hajj_walk taharqa_race dune_du_pilat_height great_pyramid_height "
+        "great_pyramid_lap"
+    ),
     "boulevard": (
         "unter_den_linden unter_den_linden_length la_rambla_length reforma reforma_length "
         "avenida_paulista avenida_paulista_length sapucai_parade_length stroget_length jp_route_174 "
-        "lombard_street_crooked_block thessaloniki_waterfront versailles_march jp_shibuya_scramble"
+        "lombard_street_crooked_block thessaloniki_waterfront versailles_march jp_shibuya_scramble "
+        "champs_elysees_length"
     ),
     "arcade": "jp_tenjinbashisuji montreal_reso montreal_reso_length hall_of_mirrors_length",
     "spiral-stairs": (
         "rundetaarn rundetaarn_spiral_ramp angel_independencia_height jp_keiyo_transfer "
-        "monument_london qutub_minar galata_tower koutoubia_minaret nelsons_column charminar"
+        "monument_london qutub_minar galata_tower koutoubia_minaret nelsons_column charminar "
+        "pisa_height empire_run_up"
     ),
-    "stone-steps": "selaron_steps_length niesen_stairs jp_stair_road_339 lions_mound borobudur_path",
+    "stone-steps": (
+        "selaron_steps_length niesen_stairs jp_stair_road_339 lions_mound borobudur_path "
+        "fushimi_inari_loop mount_inari acropolis_rock"
+    ),
     "footbridge": "arouca_516 arouca_516_bridge jp_horai_bridge",
     "long-bridge": (
         "afsluitdijk afsluitdijk_length vasco_da_gama_bridge erasmus_bridge erasmus_bridge_length "
-        "nescio_bridge vizcaya_bridge_length atlantic_ocean_road charles_bridge charles_bridge_length "
-        "dom_luis_bridge dom_luis_bridge_length oresund_bridge oresund_bridge_length"
+        "nescio_bridge vizcaya_bridge_length atlantic_ocean_road charles_bridge "
+        "charles_bridge_length dom_luis_bridge dom_luis_bridge_length oresund_bridge "
+        "oresund_bridge_length tower_bridge_length manhattan_lap"
     ),
-    "pier": "busselton_jetty busselton_jetty_length southend_pier_length little_mermaid_stack",
-    "beach": "copacabana copacabana_length rimini_beach_length transpraia_beach_train aztec_fish_relay",
+    "pier": (
+        "busselton_jetty busselton_jetty_length southend_pier_length little_mermaid_stack "
+        "titanic_height"
+    ),
+    "beach": (
+        "copacabana copacabana_length rimini_beach_length transpraia_beach_train aztec_fish_relay"
+    ),
     "lighthouse": "cape_hatteras tower_of_hercules",
     "windmill": "de_noord_windmill",
     "ferris-wheel": "riesenrad wiener_riesenrad_height",
@@ -152,51 +157,49 @@ PHOTO_ITEMS = {
     "open-water": (
         "channel_swim channel_width hellespont_swim bosphorus_narrowest dardanelles_narrowest "
         "alcatraz_swim christiansborg_swim santa_clara_island_swim jp_kinko_bay_swim "
-        "full_triathlon_swim pier_to_pub_swim sun_moon_lake sun_moon_lake_swim vansbrosimningen"
+        "full_triathlon_swim pier_to_pub_swim sun_moon_lake sun_moon_lake_swim vansbrosimningen "
+        "boat_race"
     ),
     "pool": "pool_length",
     "dead-sea": "dead_sea_climb zuidplaspolder_to_sea_level",
     "running-track": (
         "running_track_lap wheel_track_lap milkha_400 bannister_mile tewanima_10000 backyard_loop "
-        "helsinki_tower helsinki_stadium_tower"
+        "helsinki_tower helsinki_stadium_tower olympia_stadion"
     ),
     "football-pitch": (
         "football_pitch_lap wheel_pitch_lap midfielder_match midfielder_benchmark referee_match "
         "rugby_womens_match"
     ),
     "tennis-court": "tennis_match",
-    "wheelchair-court": "wheel_basketball_court wheel_basketball_game wheelchair_rugby_match",
-    "wheelchair-race": "wheel_marathon",
-    "cyclist": "ecopista_do_dao_ride jp_shimanami_ride penny_farthing_hour",
-    "mountain-road": "alpe_dhuez_ride alpe_dhuez_climb stelvio_ride ventoux_ride",
+    "mountain-road": (
+        "alpe_dhuez_ride alpe_dhuez_climb stelvio_ride ventoux_ride ecopista_do_dao_ride "
+        "jp_shimanami_ride penny_farthing_hour"
+    ),
     "ski": "vasaloppet vasaloppet_first_soup birkebeiner_race vikersund_hill_record",
     "ice-skates": "rideau_skateway rideau_canal_skateway ice_resurfacer_trip",
     "race-circuit": "montreal_circuit_lap monaco_lap nordschleife_lap",
     "surf-wave": "nazare_record_wave",
-    "rowing": "boat_race",
     "baseball": "jp_koshien_centre home_run baseball_bat_length",
     "sumo": "jp_sumo_ring",
     "metro": (
         "seoul_line_2_loop charlevoix_metro_depth jp_roppongi_depth jp_doai_station jp_nippori_gap "
         "jp_shibayama_railway wuppertal_schwebebahn jp_kanmon_tunnel angel_escalator "
-        "mid_levels_escalator mid_levels_escalator_climb jp_puchicalator"
+        "mid_levels_escalator mid_levels_escalator_climb jp_puchicalator jp_shinkansen_second "
+        "gotthard_tunnel miniatur_wunderland_track jp_yamanote_loop"
     ),
-    "fast-train": "jp_shinkansen_second gotthard_tunnel miniatur_wunderland_track",
+    # A road at night: nothing on rails.
+    "fast-train": "routemaster_line",
     "cable-car": (
         "maokong_gondola namsan_cable_car cablebus_line2_length montmartre_funicular_climb "
         "duquesne_incline_climb santa_justa santa_justa_height elevador_lacerda "
         "elevador_lacerda_height"
     ),
     "tram": "hong_kong_tram hong_kong_tram_line",
-    "red-bus": "routemaster_line",
-    "ferry-ship": "titanic_height",
     "biplane": "wright_first_flight wright_fourth_flight",
-    "vintage-car": "london_brighton",
     "pizza": "naples_longest_pizza neapolitan_pizzas",
     "baguette": "baguette_stack longest_baguette mexico_giant_torta",
     "bananas": "shortest_legal_bananas",
-    "noodles": "jp_nagashi_somen jp_cup_noodles spaghetti_end_to_end",
-    "night-market": "raohe_night_market",
+    "noodles": "jp_nagashi_somen jp_cup_noodles spaghetti_end_to_end raohe_night_market",
     "gimbap": "goheung_gimbap",
     "disc": "cd_spiral_track",
     "cells": "dna_in_one_cell",
@@ -209,7 +212,8 @@ PHOTO_ITEMS = {
     "country-road": (
         "camino_last_100 darwin_sandwalk dickens_day dickens_gads_hill ino_survey kaihogyo_day "
         "norwegian_mil salt_march_day1 selma_montgomery vegetius_march wife_carrying "
-        "wife_carrying_track central_park_loop tokaido_courier imperial_palace_lap"
+        "wife_carrying_track central_park_loop tokaido_courier imperial_palace_lap athens_sparta "
+        "euchidas_run wheel_marathon london_brighton"
     ),
     "cricket": "big_bash_bowler",
     "drill-rig": "deepest_borehole",
@@ -217,23 +221,20 @@ PHOTO_ITEMS = {
     "observation-tower": (
         "tokyo_skytree skytree_height n_seoul_tower n_seoul_tower_height berlin_tv_tower "
         "berlin_tv_tower_height cn_tower_deck atomium_height torre_latino torre_latino_height "
-        "turning_torso turning_torso_height lotte_world_tower lotte_world_tower_height"
+        "turning_torso turning_torso_height lotte_world_tower lotte_world_tower_height burj_khalifa "
+        "burj_khalifa_height taipei_101 taipei_101_height"
     ),
     "mailbox": "mail_round mail_carrier_day",
-    "cloud-gate": "cloud_gate_height",
-    "hollywood-sign": "hollywood_sign_height",
-    "alt-orange-runner": (
+    "steel-pipes": "cloud_gate_height",
+    "alt-sun-runner": (
+        "comrades_up heartbreak_hill kyriakides_boston sao_silvestre sao_silvestre_race hakone_leg5 "
         "marathon bikila_rome cliff_young_race half_marathon marathon_legend hakone_ekiden "
         "hakone_outbound"
-    ),
-    "alt-sun-runner": (
-        "comrades_up heartbreak_hill kyriakides_boston sao_silvestre sao_silvestre_race hakone_leg5"
     ),
     "snail": "garden_snail_day snail_race_course racing_snail_hour",
     "space-earth": "iss_altitude iss_one_second",
     "deep-diver": "sunlight_zone_depth great_blue_hole",
-    "yamanote-train": "jp_yamanote_loop",
-    "basketball-court": "nba_court_length",
+    "basketball-court": "nba_court_length wheel_basketball_court wheel_basketball_game wheelchair_rugby_match",
     "bowling-lane": "bowling_lane_length",
     "ostrich": "ostrich_stride",
 }

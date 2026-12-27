@@ -1,6 +1,6 @@
 import Foundation
 
-/// Calm, slow, never bouncy. Durations in seconds.
+/// Taut and quiet: nothing bounces. Durations in seconds.
 public enum Motion {
     public static let itemDuration = 0.38
     public static let itemStagger = 0.05
@@ -14,6 +14,14 @@ public enum Motion {
     public static let raceDuration = 1.8
     public static let headlineHold = 0.5
     public static let cardMinimumDuration = 4.0
+    /// The settling time of the two springs and of the quick fade.
+    public static let snappyDuration = 0.28
+    public static let smoothDuration = 0.45
+    public static let fadeDuration = 0.15
+    /// How far a full-width button dips under the finger.
+    public static let pressScale = 0.97
+    /// Smaller controls and cards dip a little further, or it would not be seen.
+    public static let smallPressScale = 0.96
 
     /// Delay before the item at `index` of a staggered group starts.
     public static func delay(forItem index: Int) -> Double {
@@ -56,3 +64,18 @@ public struct AlmostGesture: Hashable, Sendable {
         return Motion.easeOut(time / raceDuration, power: 3.4)
     }
 }
+
+#if os(iOS) || os(watchOS)
+import SwiftUI
+
+extension Motion {
+    /// Presses, toggles and whatever else answers a finger. A spring takes over mid-flight.
+    public static var snappy: Animation { .spring(duration: snappyDuration, bounce: 0) }
+    /// Content arriving and screens changing.
+    public static var smooth: Animation { .spring(duration: smoothDuration, bounce: 0) }
+    /// A state swapped in place, such as a label for its loader.
+    public static var fade: Animation { .easeOut(duration: fadeDuration) }
+    /// What stands in for movement with Reduce Motion.
+    public static var reduced: Animation { .linear(duration: reducedFade) }
+}
+#endif

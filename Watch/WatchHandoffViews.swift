@@ -2,6 +2,7 @@ import FactumCore
 import FactumDesign
 import Foundation
 import SwiftUI
+import WatchKit
 
 extension WatchHandoff {
     /// Fills the activity the iPhone picks up. Handoff also needs both apps to be signed by the
@@ -66,15 +67,18 @@ struct WatchProView: View {
                     Task { await restore() }
                 }
                 .buttonStyle(.factumGlassSecondary)
+                .factumBusy(isRestoring)
                 .disabled(isRestoring)
                 if let message {
                     Text(message)
                         .font(.footnote)
                         .foregroundStyle(Color.factumTextDetail)
+                        .transition(.opacity)
                 }
             }
             .multilineTextAlignment(.center)
             .frame(maxWidth: .infinity)
+            .animation(Motion.fade, value: message)
         }
         .userActivity(WatchHandoff.activityType, isActive: offersHandoff) { WatchHandoff.pro.describe($0) }
     }
@@ -87,9 +91,12 @@ struct WatchProView: View {
         await model.loadToday()
         isRestoring = false
         if model.isAllowed(.watchApp) {
+            // Played straight away: the sheet is about to go.
+            WKInterfaceDevice.current().play(.success)
             dismiss()
         } else {
             message = reached ? L10n.string("watch.pro.none") : L10n.string("watch.pro.unreachable")
+            WKInterfaceDevice.current().play(.failure)
         }
     }
 }

@@ -22,6 +22,8 @@ struct SettingsView: View {
     @State private var restoreMessage: String?
     @State private var isRestoring = false
     @State private var isConnecting = false
+    @State private var connectFailed = false
+    @State private var restoreResult = ActionResult()
     @State private var showsWidgetGuide = false
     @AppStorage(FactumSound.enabledKey) private var soundsOn = true
 
@@ -37,6 +39,7 @@ struct SettingsView: View {
                 aboutSection
                 deleteSection
             }
+            .scrollDismissesKeyboard(.interactively)
             .navigationTitle(L10n.string("settings.title"))
             .navigationBarTitleDisplayMode(.inline)
             .toolbar {
@@ -67,11 +70,14 @@ struct SettingsView: View {
     private func busyRow(_ title: String, busy: Bool) -> some View {
         HStack {
             Text(title)
-            if busy {
-                Spacer()
-                ProgressView()
+            Spacer()
+            ZStack {
+                if busy { FactumLoader().transition(.opacity) }
             }
+            // Held, so the row does not move when the loader arrives.
+            .frame(width: 17, height: 16)
         }
+        .animation(Motion.fade, value: busy)
     }
 
     // MARK: Sections
@@ -97,6 +103,7 @@ struct SettingsView: View {
                 busyRow(L10n.string("paywall.restore"), busy: isRestoring)
             }
             .disabled(isRestoring)
+            .factumHaptic(trigger: restoreResult) { _, new in new.haptic }
         }
         .alert(
             restoreMessage ?? "",
@@ -205,14 +212,22 @@ struct SettingsView: View {
             if model.healthAccessRequestNeeded || (model.isExample && !model.options.isDemo) {
                 Button {
                     isConnecting = true
+                    connectFailed = false
                     Task {
-                        _ = await model.connectHealth()
+                        let connected = await model.connectHealth()
+                        withAnimation(Motion.fade) { connectFailed = !connected }
                         isConnecting = false
                     }
                 } label: {
                     busyRow(L10n.string("settings.health.connect"), busy: isConnecting)
                 }
                 .disabled(isConnecting)
+                .factumHaptic(trigger: connectFailed) { _, failed in failed ? .error : nil }
+                if connectFailed {
+                    Text(L10n.string("onboarding.connect.failed"))
+                        .font(.footnote)
+                        .foregroundStyle(.secondary)
+                }
             } else {
                 LabeledContent(L10n.string("settings.health"), value: L10n.string("settings.health.asked"))
             }
@@ -248,6 +263,7 @@ struct SettingsView: View {
     private var deleteSection: some View {
         Section {
             Button(L10n.string("settings.delete"), role: .destructive) { confirmsDelete = true }
+                .factumHaptic(trigger: confirmsDelete) { _, asked in asked ? .warning : nil }
                 .confirmationDialog(
                     L10n.string("settings.delete.title"), isPresented: $confirmsDelete, titleVisibility: .visible
                 ) {
@@ -332,6 +348,7 @@ struct SettingsView: View {
         Task {
             let reached = await model.restorePurchases()
             isRestoring = false
+            restoreResult.report(!reached ? .error : model.isPro ? .success : .warning)
             restoreMessage = !reached
                 ? L10n.string("paywall.restore.failed")
                 : model.isPro ? L10n.string("paywall.restore.done") : L10n.string("paywall.restore.none")

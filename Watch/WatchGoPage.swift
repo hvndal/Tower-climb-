@@ -6,20 +6,20 @@ import SwiftUI
 struct WatchGoPage: View {
     @Environment(AppModel.self) private var model
     @State private var showsPro = false
-    @State private var isStarting = false
+    /// The kind of run being started.
+    @State private var starting: RunActivity?
 
     var body: some View {
         WatchCardScroll {
             LimeHeadline(L10n.string("watch.go.title"), spec: .cardHeadline.sized(22))
-            if isStarting {
-                ProgressView()
-                    .frame(maxWidth: .infinity)
-            } else {
-                Button(L10n.string("watch.go.run")) { start(.run) }
-                    .buttonStyle(.factumLime)
-                Button(L10n.string("watch.go.walk")) { start(.walk) }
-                    .buttonStyle(.factumGlassSecondary)
-            }
+            Button(L10n.string("watch.go.run")) { start(.run) }
+                .buttonStyle(.factumLime)
+                .factumBusy(starting == .run)
+                .disabled(starting != nil)
+            Button(L10n.string("watch.go.walk")) { start(.walk) }
+                .buttonStyle(.factumGlassSecondary)
+                .factumBusy(starting == .walk)
+                .disabled(starting != nil)
             if model.isAllowed(.watchApp) {
                 Toggle(L10n.string("watch.go.spoken"), isOn: spokenCountdown)
                     .font(.footnote)
@@ -46,12 +46,12 @@ struct WatchGoPage: View {
             showsPro = true
             return
         }
-        guard !isStarting else { return }
-        isStarting = true
+        guard starting == nil else { return }
+        starting = activity
         Task {
             // Asks for location the first time.
             await model.startRun(activity: activity)
-            isStarting = false
+            starting = nil
         }
     }
 }

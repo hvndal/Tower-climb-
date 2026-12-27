@@ -172,7 +172,7 @@ function headerHtml() {
     @font-face{font-family:Ar;src:url(data:font/ttf;base64,${archivoB64}) format('truetype');font-weight:100 900;font-stretch:62% 125%}
     *{box-sizing:border-box;margin:0}
     body{width:3840px;height:1646px;overflow:hidden;position:relative;background:${INK};font-family:Ar,'Noto Sans',sans-serif;color:#fff;-webkit-font-smoothing:antialiased}
-    .bg{position:absolute;inset:0;background:url(${photoUrl('feat-golden-gate.jpg')}) center 58%/cover;filter:saturate(.9) brightness(.55)}
+    .bg{position:absolute;inset:0;background:url(${photoUrl('long-bridge.jpg')}) center 58%/cover;filter:saturate(.9) brightness(.55)}
     .vig{position:absolute;inset:0;background:radial-gradient(ellipse 1650px 920px at 50% 50%,rgba(5,14,20,.94),rgba(5,14,20,.45))}
     .center{position:absolute;left:1097px;top:493px;width:1646px;height:661px;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;z-index:10}
     .mark{height:170px;width:auto;margin-bottom:28px;filter:drop-shadow(0 8px 30px rgba(198,255,61,.25))}
@@ -248,7 +248,7 @@ function iaeCardHtml() {
     @font-face{font-family:Ar;src:url(data:font/ttf;base64,${archivoB64}) format('truetype');font-weight:100 900;font-stretch:62% 125%}
     *{box-sizing:border-box;margin:0}
     body{width:1920px;height:1080px;overflow:hidden;position:relative;background:${INK};font-family:Ar,'Noto Sans',sans-serif;color:#fff}
-    .bg{position:absolute;inset:0;background:url(${photoUrl('feat-colosseum.jpg')}) center 42%/cover;filter:brightness(.72) contrast(1.08)}
+    .bg{position:absolute;inset:0;background:url(${photoUrl('stone-arch.jpg')}) center 42%/cover;filter:brightness(.72) contrast(1.08)}
     .vig{position:absolute;inset:0;background:linear-gradient(180deg,rgba(5,14,20,.65) 0%,rgba(5,14,20,.25) 45%,rgba(5,14,20,.96) 86%,${INK} 100%)}
     .left{position:absolute;left:110px;top:92px;width:960px;z-index:5}
     .pill{display:inline-block;padding:12px 26px;border-radius:99px;background:${LIME};color:${INK};font-weight:900;font-size:28px;letter-spacing:.06em;text-transform:uppercase;margin-bottom:28px}
@@ -271,7 +271,7 @@ function iaeDetailHtml() {
     @font-face{font-family:Ar;src:url(data:font/ttf;base64,${archivoB64}) format('truetype');font-weight:100 900;font-stretch:62% 125%}
     *{box-sizing:border-box;margin:0}
     body{width:1080px;height:1920px;overflow:hidden;position:relative;background:${INK};font-family:Ar,'Noto Sans',sans-serif;color:#fff;text-align:center}
-    .bg{position:absolute;inset:0;background:url(${photoUrl('feat-colosseum.jpg')}) center 35%/cover;filter:blur(10px) brightness(.45)}
+    .bg{position:absolute;inset:0;background:url(${photoUrl('stone-arch.jpg')}) center 35%/cover;filter:blur(10px) brightness(.45)}
     .vig{position:absolute;inset:0;background:linear-gradient(180deg,rgba(5,14,20,.88) 0%,rgba(5,14,20,.38) 45%,rgba(5,14,20,.96) 72%,${INK} 100%)}
     .top{position:absolute;left:70px;right:70px;top:96px;z-index:5}
     .mark{height:96px;margin-bottom:26px}
@@ -339,19 +339,19 @@ async function renderHtml(page, html, w, h, outPath, afterFn = null) {
   if (want('cpp')) {
     const cpps = {
       '1-run-tracking': [
-        ['onboarding-teal-runner.jpg', '50% 40%', 'Count down to the <span class="lime">next feat</span>', 'en-default-41-cruising.png'],
-        ['feat-golden-gate.jpg', '36% 50%', 'Reach landmarks <span class="lime">mid-run</span>', 'en-default-43-hit-3.png'],
-        ['alt-tunnel-runner.jpg', '50% 50%', 'See your <span class="lime">route map</span> after', 'en-default-45-finish.png'],
+        ['runner-dawn.jpg', '50% 40%', 'Count down to the <span class="lime">next feat</span>', 'en-default-41-cruising.png'],
+        ['long-bridge.jpg', '36% 50%', 'Reach landmarks <span class="lime">mid-run</span>', 'en-default-43-hit-3.png'],
+        ['mountain-trail.jpg', '50% 50%', 'See your <span class="lime">route map</span> after', 'en-default-45-finish.png'],
       ],
       '2-step-counting': [
         ['daily-number-stairs.jpg', '50% 30%', 'Your <span class="lime">steps and miles</span> today', 'en-default-11-day-yourNumber.png'],
         ['alt-sun-runner.jpg', '50% 90%', 'A <span class="lime">weekly recap</span> in real scale', 'en-default-22-week-forComparison.png'],
-        ['feat-colosseum.jpg', '40% 60%', 'Numbers that <span class="lime">mean something</span>', 'en-default-07-reveal-comparison.png'],
+        ['stone-arch.jpg', '40% 60%', 'Numbers that <span class="lime">mean something</span>', 'en-default-07-reveal-comparison.png'],
       ],
       '3-stairs-landmarks': [
-        ['feat-colosseum.jpg', '40% 60%', '16 flights? You did a <span class="lime">Colosseum.</span>', 'en-default-07-reveal-comparison.png'],
-        ['colosseum-from-above.jpg', '50% 40%', 'Every feat shows its <span class="lime">real source</span>', 'en-default-53-collection-detail.png'],
-        ['tokyo-tower.jpg', '50% 40%', 'Keep every <span class="lime">height you match</span>', 'en-default-51-collection.png'],
+        ['stone-arch.jpg', '40% 60%', '16 flights? You did a <span class="lime">Colosseum.</span>', 'en-default-07-reveal-comparison.png'],
+        ['track-from-above.jpg', '50% 40%', 'Every feat shows its <span class="lime">real source</span>', 'en-default-53-collection-detail.png'],
+        ['observation-tower.jpg', '50% 40%', 'Keep every <span class="lime">height you match</span>', 'en-default-51-collection.png'],
       ],
     };
     for (const [dir, items] of Object.entries(cpps)) {
@@ -367,33 +367,33 @@ async function renderHtml(page, html, w, h, outPath, afterFn = null) {
   if (want('screenshots')) {
     const enExtras = {
       'en-US': [
-        ['alt-tunnel-runner.jpg', '50% 50%', 'Five landmarks in <span class="lime">one route map</span>', 'en-default-45-finish.png'],
-        ['alt-orange-runner.jpg', '50% 40%', 'Your weekly recap, <span class="lime">in real scale</span>', 'en-default-22-week-forComparison.png'],
-        ['colosseum-from-above.jpg', '50% 50%', 'Every feat cited. <span class="lime">Zero tracking.</span>', 'en-default-53-collection-detail.png'],
+        ['mountain-trail.jpg', '50% 50%', 'Five landmarks in <span class="lime">one route map</span>', 'en-default-45-finish.png'],
+        ['alt-sun-runner.jpg', '50% 40%', 'Your weekly recap, <span class="lime">in real scale</span>', 'en-default-22-week-forComparison.png'],
+        ['track-from-above.jpg', '50% 50%', 'Every feat cited. <span class="lime">Zero tracking.</span>', 'en-default-53-collection-detail.png'],
       ],
       'en-GB': [
-        ['alt-tunnel-runner.jpg', '50% 50%', 'One run, <span class="lime">five landmark feats</span>', 'en-default-45-finish.png'],
-        ['alt-orange-runner.jpg', '50% 40%', 'Your week of steps, <span class="lime">to scale</span>', 'en-default-22-week-forComparison.png'],
-        ['colosseum-from-above.jpg', '50% 50%', 'Sources cited. <span class="lime">No ads or tracking.</span>', 'en-default-53-collection-detail.png'],
+        ['mountain-trail.jpg', '50% 50%', 'One run, <span class="lime">five landmark feats</span>', 'en-default-45-finish.png'],
+        ['alt-sun-runner.jpg', '50% 40%', 'Your week of steps, <span class="lime">to scale</span>', 'en-default-22-week-forComparison.png'],
+        ['track-from-above.jpg', '50% 50%', 'Sources cited. <span class="lime">No ads or tracking.</span>', 'en-default-53-collection-detail.png'],
       ],
       'en-CA': [
-        ['alt-tunnel-runner.jpg', '50% 50%', 'GPS trail map <span class="lime">with every feat</span>', 'en-default-45-finish.png'],
-        ['alt-orange-runner.jpg', '50% 40%', 'See your whole week <span class="lime">at a glance</span>', 'en-default-22-week-forComparison.png'],
-        ['colosseum-from-above.jpg', '50% 50%', 'Verified facts. <span class="lime">Private on device.</span>', 'en-default-53-collection-detail.png'],
+        ['mountain-trail.jpg', '50% 50%', 'GPS trail map <span class="lime">with every feat</span>', 'en-default-45-finish.png'],
+        ['alt-sun-runner.jpg', '50% 40%', 'See your whole week <span class="lime">at a glance</span>', 'en-default-22-week-forComparison.png'],
+        ['track-from-above.jpg', '50% 50%', 'Verified facts. <span class="lime">Private on device.</span>', 'en-default-53-collection-detail.png'],
       ],
       'en-AU': [
-        ['alt-tunnel-runner.jpg', '50% 50%', 'Track every run <span class="lime">on a live map</span>', 'en-default-45-finish.png'],
-        ['alt-orange-runner.jpg', '50% 40%', 'Your weekly kilometres, <span class="lime">visualised</span>', 'en-default-22-week-forComparison.png'],
-        ['colosseum-from-above.jpg', '50% 50%', 'Real sources. <span class="lime">No account needed.</span>', 'en-default-53-collection-detail.png'],
+        ['mountain-trail.jpg', '50% 50%', 'Track every run <span class="lime">on a live map</span>', 'en-default-45-finish.png'],
+        ['alt-sun-runner.jpg', '50% 40%', 'Your weekly kilometres, <span class="lime">visualised</span>', 'en-default-22-week-forComparison.png'],
+        ['track-from-above.jpg', '50% 50%', 'Real sources. <span class="lime">No account needed.</span>', 'en-default-53-collection-detail.png'],
       ],
     };
 
     for (const loc of locales) {
       const hs = readHeadlines(loc);
       const primaryShots = [
-        ['feat-colosseum.jpg', '50% 58%', highlightLastPhrase(hs[0], loc), 'en-default-07-reveal-comparison.png'],
-        ['onboarding-teal-runner.jpg', '50% 35%', highlightLastPhrase(hs[1], loc), 'en-default-41-cruising.png'],
-        ['colosseum-from-above.jpg', '50% 50%', highlightLastPhrase(hs[2], loc), 'en-default-51-collection.png'],
+        ['stone-arch.jpg', '50% 58%', highlightLastPhrase(hs[0], loc), 'en-default-07-reveal-comparison.png'],
+        ['runner-dawn.jpg', '50% 35%', highlightLastPhrase(hs[1], loc), 'en-default-41-cruising.png'],
+        ['track-from-above.jpg', '50% 50%', highlightLastPhrase(hs[2], loc), 'en-default-51-collection.png'],
       ];
       for (let i = 0; i < 3; i++) {
         const [bg, pos, hl, shot] = primaryShots[i];
@@ -425,7 +425,7 @@ async function renderHtml(page, html, w, h, outPath, afterFn = null) {
 
   if (want('search') && !skipSearch) {
     const cfgA = { file: 'search-subway-steps.jpg', pos: 0.5, dx: 0, z: 1 };
-    const cfgB = { file: 'search-red-stairs.jpg', pos: 0.66, dx: 600, z: 1.34 };
+    const cfgB = { file: 'search-silhouette-stairs.jpg', pos: 0.32, dx: 600, z: 1.34 };
     for (const loc of locales) {
       const hs = readHeadlines(loc);
       await renderHtml(page, searchFilmHtml(cfgA, hs[0], loc), 3840, 2560, path.join(OUT, 'search', `search-${loc}.jpg`), () => window.go());

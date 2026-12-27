@@ -157,16 +157,26 @@ struct GoFinishView: View {
             .buttonStyle(.factumGlassSecondary)
             .accessibilityIdentifier("go.summary.done")
 
-            // The picture never has the route or a location on it.
-            if let shareImage {
-                ShareLink(
-                    item: shareImage,
-                    preview: SharePreview(LocalizedStringResource("go.summary.share.preview"), image: shareImage)
-                ) {
-                    Text(L10n.string("go.summary.share"))
+            // The picture never has the route or a location on it. Its place is held while it is
+            // drawn, so Done does not change width.
+            ZStack {
+                if let shareImage {
+                    ShareLink(
+                        item: shareImage,
+                        preview: SharePreview(LocalizedStringResource("go.summary.share.preview"), image: shareImage)
+                    ) {
+                        Text(L10n.string("go.summary.share"))
+                    }
+                    .buttonStyle(.factumLime)
+                    .transition(.opacity)
+                } else {
+                    Button(L10n.string("go.summary.share")) {}
+                        .buttonStyle(.factumLime)
+                        .disabled(true)
+                        .transition(.opacity)
                 }
-                .buttonStyle(.factumLime)
             }
+            .animation(Motion.fade, value: shareImage == nil)
         }
     }
 }

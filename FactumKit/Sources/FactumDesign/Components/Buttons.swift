@@ -20,7 +20,8 @@ private struct LimeButtonBody: View {
     var body: some View {
         configuration.label
             .opacity(isBusy ? 0 : 1)
-            .overlay { if isBusy { ProgressView().tint(Color.factumTextOnLime) } }
+            .overlay { if isBusy { FactumLoader().transition(.opacity) } }
+            .animation(Motion.fade, value: isBusy)
             .font(.body.weight(.bold))
             .foregroundStyle(Color.factumTextOnLime)
             .multilineTextAlignment(.center)
@@ -29,8 +30,8 @@ private struct LimeButtonBody: View {
             .background(Color.factumLime, in: .capsule)
             .contentShape(.capsule)
             .opacity(isEnabled || isBusy ? (configuration.isPressed ? 0.85 : 1) : 0.45)
-            .scaleEffect(configuration.isPressed && effects.movesContent ? 0.97 : 1)
-            .animation(.smooth(duration: 0.15), value: configuration.isPressed)
+            .scaleEffect(configuration.isPressed && effects.movesContent ? Motion.pressScale : 1)
+            .animation(Motion.snappy, value: configuration.isPressed)
             .factumPressHaptic(configuration.isPressed)
     }
 }
@@ -69,11 +70,13 @@ public struct GlassSecondaryButtonStyle: ButtonStyle {
 private struct GlassSecondaryBody: View {
     let configuration: ButtonStyleConfiguration
     @Environment(\.factumIsBusy) private var isBusy
+    @FactumEffects private var effects
 
     var body: some View {
         configuration.label
             .opacity(isBusy ? 0 : 1)
-            .overlay { if isBusy { ProgressView().tint(Color.factumTextPrimary) } }
+            .overlay { if isBusy { FactumLoader().transition(.opacity) } }
+            .animation(Motion.fade, value: isBusy)
             .font(.body.weight(.semibold))
             .foregroundStyle(Color.factumTextPrimary)
             .multilineTextAlignment(.center)
@@ -82,6 +85,8 @@ private struct GlassSecondaryBody: View {
             .contentShape(.capsule)
             .factumGlass(in: Capsule())
             .opacity(configuration.isPressed ? 0.85 : 1)
+            .scaleEffect(configuration.isPressed && effects.movesContent ? Motion.pressScale : 1)
+            .animation(Motion.snappy, value: configuration.isPressed)
             .factumPressHaptic(configuration.isPressed)
     }
 }

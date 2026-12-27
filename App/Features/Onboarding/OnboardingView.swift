@@ -23,6 +23,8 @@ struct OnboardingView: View {
     @State private var choseExample = false
     @State private var cheers = 0
     @State private var failed = false
+    /// Goes up with each failed attempt to connect.
+    @State private var failures = 0
 
     init(onFinish: @escaping () -> Void) {
         self.onFinish = onFinish
@@ -37,10 +39,10 @@ struct OnboardingView: View {
                 welcome.transition(.opacity)
             }
         }
-        .animation(.easeInOut(duration: effects.movesContent ? Motion.itemDuration : Motion.reducedFade), value: reveal?.key)
-        .factumHaptic(.soft, trigger: clock.softHaptics)
-        .factumHaptic(.firm, trigger: clock.firmHaptics)
-        .onChange(of: clock.firmHaptics) {
+        .animation(effects.movesContent ? Motion.smooth : Motion.reduced, value: reveal?.key)
+        .factumHaptic(.settle, trigger: clock.settles)
+        .factumHaptic(.success, trigger: clock.successes)
+        .onChange(of: clock.successes) {
             FactumSound.reveal.play()
             cheers += 1
         }
@@ -63,17 +65,19 @@ struct OnboardingView: View {
                         .frame(height: 48)
                         .padding(.horizontal, Metrics.textMargin)
                         .padding(.top, 16)
+                        .factumAppear(0)
                     Spacer(minLength: 24)
                     LimeHeadline(
                         L10n.string("onboarding.welcome.headline"),
                         highlight: L10n.string("onboarding.welcome.highlight"), spec: .restHeadline)
                         .padding(.leading, Metrics.textMargin)
                         .padding(.trailing, Metrics.headlineTrailing)
-                        .factumAppear(0)
+                        .factumAppear(1)
                     if failed {
                         DetailText(L10n.string("onboarding.connect.failed"), size: 15)
                             .padding(.horizontal, Metrics.textMargin)
                             .padding(.top, 14)
+                            .transition(.opacity)
                     }
                     VStack(spacing: 12) {
                         Button {
@@ -84,6 +88,8 @@ struct OnboardingView: View {
                         .buttonStyle(.factumLime)
                         .factumBusy(isBusy && !choseExample)
                         .accessibilityIdentifier("onboarding.connect")
+                        .factumShake(trigger: failures)
+                        .factumHaptic(.error, trigger: failures)
                         Button {
                             notNow()
                         } label: {
@@ -97,8 +103,9 @@ struct OnboardingView: View {
                     .padding(.horizontal, Metrics.buttonMargin)
                     .padding(.top, 36)
                     .padding(.bottom, 8)
-                    .factumAppear(1)
+                    .factumAppear(2)
                 }
+                .animation(Motion.fade, value: failed)
             }
         }
     }
@@ -116,7 +123,7 @@ struct OnboardingView: View {
         ]
     }
 
-    /// Version C of the design: the teal runner, shifted down under a deep teal top.
+    /// Version C of the design: the runner, shifted down under a deep teal top.
     private var welcomePhoto: some View {
         GeometryReader { proxy in
             ZStack(alignment: .top) {
@@ -128,8 +135,7 @@ struct OnboardingView: View {
                     Image(uiImage: photo.image)
                         .resizable()
                         .frame(width: frame.width, height: frame.height)
-                        .saturation(1.5)
-                        .contrast(1.08)
+                        .factumDrift()
                         .offset(y: proxy.size.height * 52 / Metrics.artboardHeight)
                         .frame(width: proxy.size.width, height: proxy.size.height, alignment: .top)
                         .clipped()
@@ -210,6 +216,7 @@ struct OnboardingView: View {
         Task {
             guard await model.connectHealth() else {
                 failed = true
+                failures += 1
                 isBusy = false
                 return
             }
