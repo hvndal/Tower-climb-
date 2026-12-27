@@ -96,12 +96,12 @@ public struct FactumLoadingView: View {
             ZStack {
                 Circle().stroke(Color.white.opacity(0.08), lineWidth: 3)
                 Circle()
-                    .opacity(isSlow && effects.animatesDrawings ? 1 : 0)
                     .trim(from: 0, to: 0.28)
                     .stroke(Color.factumLime, style: StrokeStyle(lineWidth: 3, lineCap: .round))
                     .animation(turning ? .linear(duration: 0.9).repeatForever(autoreverses: false) : nil) {
                         $0.rotationEffect(.degrees(turning ? 360 : 0))
                     }
+                    .opacity(isSlow && effects.animatesDrawings ? 1 : 0)
                 FactumLogo(.markOnDark, decorative: true).padding(22)
             }
             .frame(width: 112, height: 112)
