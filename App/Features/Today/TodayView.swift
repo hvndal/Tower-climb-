@@ -46,7 +46,7 @@ struct TodayView: View {
     // Split in three so the type checker never has to take it all at once.
     var body: some View {
         observed
-            .sheet(item: $sheet) { sheet in
+            .sheet(item: $sheet, onDismiss: { startRevealIfNeeded() }) { sheet in
                 Group {
                     switch sheet {
                     case .settings: SettingsView()
@@ -361,7 +361,10 @@ struct TodayView: View {
                 !UserDefaults.standard.bool(forKey: Self.widgetOfferedKey),
                 !model.shouldShowPaywall(.afterReveal(revealCount: model.settings.revealCount)) {
                 try? await Task.sleep(for: .seconds(3.5))
-                guard isVisible, cover == nil, sheet == nil else { return }
+                // Not over an alert, the story or the guide someone already opened.
+                guard isVisible, cover == nil, sheet == nil, notice == nil, storyShade == 0,
+                    !UserDefaults.standard.bool(forKey: Self.widgetOfferedKey)
+                else { return }
                 UserDefaults.standard.set(true, forKey: Self.widgetOfferedKey)
                 sheet = .widget
                 return

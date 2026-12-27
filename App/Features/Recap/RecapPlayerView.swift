@@ -24,6 +24,8 @@ struct RecapPlayerView: View {
     @State private var replacement: Recap?
     @State private var stage = Stage.opening
     @State private var index = 0
+    /// Cards the person turned themselves, for the tap under the finger.
+    @State private var turns = 0
     @State private var clock = RecapClock()
     /// For the charts, which need more than the stored recap holds.
     @State private var snapshot: ActivitySnapshot?
@@ -94,7 +96,7 @@ struct RecapPlayerView: View {
         }
         .task(id: "\(stage)|\(page?.id ?? "")") { await arrived() }
         .task(id: TimerKey(page: page?.id ?? "", runs: runsByItself)) { await runTimer() }
-        .sensoryFeedback(.selection, trigger: index)
+        .sensoryFeedback(.selection, trigger: turns)
         .onChange(of: isPressing) { _, pressing in
             // Also when the system takes the touch away.
             if !pressing { pressStart = nil }
@@ -266,16 +268,22 @@ struct RecapPlayerView: View {
     private func go(to target: Int) {
         clock.reset()
         isSharing = false
-        withAnimation(effects.movesContent ? .easeInOut(duration: 0.45) : .linear(duration: Motion.reducedFade)) {
+        withAnimation(effects.movesContent ? .easeOut(duration: 0.28) : .linear(duration: Motion.reducedFade)) {
             index = target
         }
     }
 
     private func next() {
+        turns += 1
+        advance()
+    }
+
+    private func advance() {
         if index < pages.count - 1 { go(to: index + 1) }
     }
 
     private func previous() {
+        turns += 1
         if index > 0 { go(to: index - 1) } else { clock.reset() }
     }
 
@@ -293,7 +301,7 @@ struct RecapPlayerView: View {
             clock.advance(by: (now - last) / .seconds(1), of: duration)
             last = now
         }
-        next()
+        advance()
     }
 
     // MARK: Model

@@ -45,6 +45,7 @@ struct RootView: View {
         Group {
             if !model.isReady {
                 FactumLoadingView()
+                    .transition(.opacity)
             } else if !model.settings.onboardingDone {
                 OnboardingView {
                     router.selection = .today
@@ -52,8 +53,10 @@ struct RootView: View {
                 }
             } else {
                 MainTabs()
+                    .transition(.opacity)
             }
         }
+        .animation(.easeOut(duration: 0.2), value: model.isReady)
         .environment(router)
         .onChange(of: scenePhase, initial: true) { _, phase in
             Task {

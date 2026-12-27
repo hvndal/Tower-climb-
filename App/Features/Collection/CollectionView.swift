@@ -7,6 +7,7 @@ import SwiftUI
 /// completion count: only what they have had.
 struct CollectionView: View {
     @Environment(AppModel.self) private var model
+    @Environment(AppRouter.self) private var router
     @State private var recaps: [Recap] = []
     @State private var kind: String?
     @State private var showsSettings = false
@@ -68,6 +69,9 @@ struct CollectionView: View {
                             .foregroundStyle(Color.factumTextPrimary)
                             .multilineTextAlignment(.center)
                             .accessibilityIdentifier("collection.empty")
+                        // Somewhere to go from an empty shelf.
+                        Button(L10n.string("tab.go")) { router.selection = .go }
+                            .buttonStyle(.factumGlassSecondary)
                         if model.lockedCollectionCount > 0 { olderNote }
                     }
                     .padding(.horizontal, Metrics.textMargin)

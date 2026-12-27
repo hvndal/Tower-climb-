@@ -29,8 +29,8 @@ private struct LimeButtonBody: View {
             .background(Color.factumLime, in: .capsule)
             .contentShape(.capsule)
             .opacity(isEnabled || isBusy ? (configuration.isPressed ? 0.85 : 1) : 0.45)
-            .scaleEffect(configuration.isPressed && effects.movesContent ? 0.98 : 1)
-            .animation(.smooth(duration: 0.25), value: configuration.isPressed)
+            .scaleEffect(configuration.isPressed && effects.movesContent ? 0.97 : 1)
+            .animation(.smooth(duration: 0.15), value: configuration.isPressed)
             .factumPressHaptic(configuration.isPressed)
     }
 }

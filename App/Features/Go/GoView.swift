@@ -71,7 +71,12 @@ struct GoView: View {
         .onChange(of: model.run.isActive) {
             hapticCount += 1
             celebration = nil
-            (model.run.isActive ? FactumSound.start : .finish).play()
+            if model.run.isActive { FactumSound.start.play() }
+        }
+        // Only for a run that is kept: not for a discarded one or a Start followed by End.
+        .onChange(of: model.run.finished?.id) {
+            guard let record = model.run.finished, record.metres >= 10 || !record.hits.isEmpty else { return }
+            FactumSound.finish.play()
         }
         .onChange(of: model.run.state?.hits.count ?? 0) { old, new in
             if new > old { celebrate() }

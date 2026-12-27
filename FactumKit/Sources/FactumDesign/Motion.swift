@@ -9,6 +9,8 @@ public enum Motion {
     public static let reducedFade = 0.2
     public static let revealDuration = 1.8
     public static let countUpDuration = 0.75
+    /// A big number turning up from zero like a dial, slow enough to watch.
+    public static let dialDuration = 2.2
     public static let raceDuration = 1.8
     public static let headlineHold = 0.5
     public static let cardMinimumDuration = 4.0

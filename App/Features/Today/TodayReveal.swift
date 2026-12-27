@@ -140,6 +140,7 @@ struct TodayRevealText: View {
     let content: TodayRevealContent
     let frame: TodayRevealFrame
     @Environment(AppModel.self) private var model
+    @FactumEffects private var effects
 
     var body: some View {
         let copy = TodayCopy(content: content, model: model)
@@ -210,7 +211,7 @@ struct TodayRevealText: View {
                 .accessibilityIdentifier("today.distance")
         }
         .opacity(frame.landed ? 1 : 0)
-        .offset(y: frame.landed ? 0 : Motion.itemRise)
+        .offset(y: frame.landed || !effects.movesContent ? 0 : Motion.itemRise)
     }
 }
 

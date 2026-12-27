@@ -38,6 +38,7 @@ struct GoStartView: View {
         .task(id: scenePhase) { authorization = await model.location.authorization() }
         .sheet(isPresented: $showsTargets) { GoTargetSheet(selection: $targetID) }
         .sensoryFeedback(.selection, trigger: activityName)
+        .sensoryFeedback(.selection, trigger: model.settings.spokenCountdownEnabled)
         .sensoryFeedback(.selection, trigger: targetID)
         .sheet(isPresented: $showsPaywall) { PaywallView() }
     }

@@ -76,8 +76,11 @@ public struct HeroNumber: View {
     private let unit: String?
     private let spec: TypeSpec
 
-    /// `value` and `unit` come from the system formatters.
-    public init(_ value: String, unit: String? = nil, spec: TypeSpec = .hero) {
+    private let rolls: Bool
+
+    /// `value` and `unit` come from the system formatters. `rolls` animates the digits on a change.
+    public init(_ value: String, unit: String? = nil, spec: TypeSpec = .hero, rolls: Bool = true) {
+        self.rolls = rolls
         self.value = value
         self.unit = unit
         self.spec = spec
@@ -89,7 +92,7 @@ public struct HeroNumber: View {
                 .monospacedDigit()
                 // Digits roll when the number changes.
                 .contentTransition(.numericText())
-                .animation(.snappy(duration: 0.3), value: value)
+                .animation(rolls ? .snappy(duration: 0.3) : nil, value: value)
                 .factumType(spec, for: value, scales: false)
                 .lineLimit(1)
                 .minimumScaleFactor(0.2)
@@ -106,7 +109,7 @@ public struct HeroNumber: View {
     }
 }
 
-/// A hero number that counts up in under 0.8 s. Shows the final value at once with Reduce Motion.
+/// A hero number that turns up from zero like a dial. Shows the final value at once with Reduce Motion.
 public struct CountingNumber: View {
     private let value: Double
     private let unit: String?
@@ -114,6 +117,9 @@ public struct CountingNumber: View {
     private let format: @Sendable (Double) -> String
     @State private var shown: Double = 0
     @FactumEffects private var effects
+
+    /// "1 m" has nothing to dial through, so it rolls in instead of sitting on zero.
+    private var isTiny: Bool { value > 0 && value < 10 && format(0.5) == format(0) }
 
     public init(
         value: Double,
@@ -128,11 +134,14 @@ public struct CountingNumber: View {
     }
 
     public var body: some View {
-        CountingBody(value: effects.countsUp ? shown : value, unit: unit, spec: spec, format: format)
+        CountingBody(value: effects.countsUp ? shown : value, unit: unit, spec: spec, format: format, rolls: isTiny)
             .accessibilityElement(children: .ignore)
             .accessibilityLabel(Text(verbatim: [format(value), unit].compactMap(\.self).joined(separator: " ")))
             .onChange(of: value, initial: true) { _, new in
-                withAnimation(.easeOut(duration: Motion.countUpDuration)) { shown = new }
+                // Fast at first, then settling onto the last digits.
+                withAnimation(
+                    .timingCurve(0.2, 0.6, 0.1, 1, duration: isTiny ? Motion.countUpDuration : Motion.dialDuration)
+                ) { shown = new }
             }
     }
 }
@@ -142,6 +151,7 @@ private struct CountingBody: View, Animatable {
     let unit: String?
     let spec: TypeSpec
     let format: @Sendable (Double) -> String
+    let rolls: Bool
 
     nonisolated var animatableData: Double {
         get { value }
@@ -149,7 +159,8 @@ private struct CountingBody: View, Animatable {
     }
 
     var body: some View {
-        HeroNumber(format(value), unit: unit, spec: spec)
+        // The dial supplies the motion: rolling each of its frames as well would smear the digits.
+        HeroNumber(format(value), unit: unit, spec: spec, rolls: rolls)
     }
 }
 

@@ -197,6 +197,7 @@ struct GoHoldToEndButton: View {
                     isPressing = pressing
                 }
             }
+            .factumPressHaptic(isPressing)
             .accessibilityElement(children: .ignore)
             .accessibilityLabel(Text(L10n.string(isWalk ? "go.end.label.walk" : "go.end.label.run")))
             .accessibilityAddTraits(.isButton)

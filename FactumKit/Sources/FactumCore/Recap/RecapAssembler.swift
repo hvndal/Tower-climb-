@@ -113,7 +113,10 @@ public struct RecapAssembler: RecapAssembling {
         func kept(_ kind: RecapCardKind, _ metric: ComparisonMetric, _ covered: LengthRange, almostAllowed: Bool) -> (Comparison, ComparisonResult)? {
             guard let id = existing?.card(kind)?.payload.comparisonResult?.comparisonID,
                 let row = rows.first(where: { $0.id == id }),
-                SurpriseDeck.allows(row, metric: metric, recapType: type, region: request.region, usesWheelchair: wheelchair)
+                SurpriseDeck.allows(row, metric: metric, recapType: type, region: request.region, usesWheelchair: wheelchair),
+                // A tiny morning's "so many bananas" must not stay once the day has grown.
+                !(row.use == .multiples && (existing?.number.metres ?? 0) < Self.smallDayMetres
+                    && snapshot.headlineMetres >= Self.smallDayMetres)
             else { return nil }
             let verdict = evaluator.verdict(for: row, covered: covered)
             guard verdict.isTrue, almostAllowed || verdict.kind != .almost else { return nil }

@@ -44,6 +44,8 @@ struct TodayStory: View {
             .padding(.top, 8)
             Button {
                 showsWidgetGuide = true
+                // Found it on their own, so it is not offered again.
+                UserDefaults.standard.set(true, forKey: "factum.widgetOffered")
             } label: {
                 Label(L10n.string("widgetguide.row"), systemImage: "plus.square.on.square")
             }

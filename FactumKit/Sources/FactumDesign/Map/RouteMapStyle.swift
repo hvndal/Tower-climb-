@@ -84,7 +84,8 @@ public struct RoutePin: MapContent {
                         // Map labels stay small: larger ones cover each other and the route.
                         // VoiceOver reads the name either way.
                         .dynamicTypeSize(...DynamicTypeSize.xLarge)
-                        .offset(y: photo == nil ? -20 : -24)
+                        // Clear above the picture.
+                        .offset(y: photo == nil ? -20 : -(pictureSide + 4))
                 }
                 .accessibilityElement(children: .ignore)
                 .accessibilityLabel(Text(label))
@@ -94,13 +95,14 @@ public struct RoutePin: MapContent {
         .annotationTitles(.hidden)
     }
 
+    private var pictureSide: CGFloat { isNewest ? 54 : 40 }
+
     @ViewBuilder private var marker: some View {
         if let photo {
-            let side: CGFloat = isNewest ? 54 : 40
             photo
                 .resizable()
                 .scaledToFill()
-                .frame(width: side, height: side)
+                .frame(width: pictureSide, height: pictureSide)
                 .clipShape(.circle)
                 .overlay(Circle().stroke(isNewest ? Color.factumLime : Color.white, lineWidth: 3))
                 .shadow(color: .black.opacity(0.5), radius: 6, y: 3)

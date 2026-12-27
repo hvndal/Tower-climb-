@@ -49,7 +49,7 @@ struct GoRunAccessory: View {
                         .frame(width: Metrics.minimumHitTarget, height: Metrics.minimumHitTarget)
                         .contentShape(.rect)
                 }
-                .buttonStyle(.plain)
+                .buttonStyle(FactumPressStyle())
                 .accessibilityLabel(Text(L10n.string(paused ? "go.resume" : "go.pause")))
             }
             .foregroundStyle(Color.factumTextPrimary)

@@ -8,6 +8,7 @@ import SwiftUI
 struct WidgetGuideView: View {
     @Environment(AppModel.self) private var model
     @Environment(\.dismiss) private var dismiss
+    @ScaledMetric(relativeTo: .footnote) private var badge = 24.0
 
     var body: some View {
         NavigationStack {
@@ -81,7 +82,7 @@ struct WidgetGuideView: View {
                     Text((index + 1).formatted())
                         .font(.footnote.weight(.bold))
                         .foregroundStyle(Color.factumTextOnLime)
-                        .frame(width: 24, height: 24)
+                        .frame(width: badge, height: badge)
                         .background(Color.factumLime, in: .circle)
                     Text(L10n.string(key))
                         .font(.body)

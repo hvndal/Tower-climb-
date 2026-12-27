@@ -167,6 +167,7 @@ struct PaywallView: View {
         } label: {
             layout {
                 Image(systemName: isSelected ? "checkmark.circle.fill" : "circle")
+                    .contentTransition(.symbolEffect(.replace))
                     .font(.title3)
                     .accessibilityHidden(true)
                 VStack(alignment: .leading, spacing: 3) {
@@ -217,7 +218,7 @@ struct PaywallView: View {
             }
             .contentShape(.rect(cornerRadius: 20, style: .continuous))
         }
-        .buttonStyle(.plain)
+        .buttonStyle(FactumPressStyle())
         .accessibilityAddTraits(isSelected ? .isSelected : [])
         .accessibilityIdentifier("paywall.plan.\(offer.plan.rawValue)")
     }

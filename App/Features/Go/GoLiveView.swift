@@ -83,8 +83,10 @@ struct GoLiveView: View {
             .factumMapStyle()
             .overlay { MapInkShade() }
             .ignoresSafeArea()
+            .transition(.opacity)
         } else {
             photos
+                .transition(.opacity)
         }
     }
 
@@ -123,7 +125,7 @@ struct GoLiveView: View {
                     label: L10n.string(showsMap ? "go.live.map.hide" : "go.live.map.show")
                 ) {
                     camera = .automatic
-                    showsMap.toggle()
+                    withAnimation(.easeOut(duration: Motion.reducedFade)) { showsMap.toggle() }
                 }
             }
             if isPaused {

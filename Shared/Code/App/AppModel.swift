@@ -378,10 +378,12 @@ final class AppModel {
     /// last seven days. Nil when there is nothing at all.
     func firstRevealDay() async -> DayStamp? {
         await start()
-        if let snapshot = await snapshot(for: .day(today)), snapshot.headlineMetres >= RecapAssembler.minimumMetres {
-            return today
-        }
+        let todayMetres = await snapshot(for: .day(today))?.headlineMetres ?? 0
+        // A few metres this morning should not stand in front of a good day this week.
+        if todayMetres >= RecapAssembler.smallDayMetres { return today }
         let best = try? await health.bestRecentDay(endingOn: today.adding(days: -1), days: 7, calendar: calendar)
+        if let best, best.headlineMetres >= RecapAssembler.smallDayMetres { return best.period.first }
+        if todayMetres >= RecapAssembler.minimumMetres { return today }
         guard let best, best.headlineMetres >= RecapAssembler.minimumMetres else { return nil }
         return best.period.first
     }

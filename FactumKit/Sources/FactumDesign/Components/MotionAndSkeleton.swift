@@ -39,13 +39,12 @@ private struct SkeletonEffect: ViewModifier {
         if isLoading {
             content
                 .redacted(reason: .placeholder)
-                .opacity(dimmed ? 0.35 : 0.6)
+                .animation(dimmed ? .easeInOut(duration: 1.4).repeatForever(autoreverses: true) : nil) {
+                    $0.opacity(dimmed ? 0.35 : 0.6)
+                }
                 .allowsHitTesting(false)
                 .accessibilityHidden(true)
-                .onAppear {
-                    guard effects.animatesDrawings else { return }
-                    withAnimation(.easeInOut(duration: 1.4).repeatForever(autoreverses: true)) { dimmed = true }
-                }
+                .onAppear { dimmed = effects.animatesDrawings }
         } else {
             content
         }
@@ -63,6 +62,8 @@ public struct SkeletonBlock: View {
     public var body: some View {
         RoundedRectangle(cornerRadius: cornerRadius, style: .continuous)
             .fill(Color.white.opacity(0.08))
+            .overlay { FactumShimmer() }
+            .clipShape(RoundedRectangle(cornerRadius: cornerRadius, style: .continuous))
             .accessibilityHidden(true)
     }
 }
