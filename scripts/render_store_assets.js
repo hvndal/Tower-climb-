@@ -206,7 +206,7 @@ function searchFilmHtml(shotCfg, text, lang) {
   return `<!doctype html><html lang="${lang}"><meta charset="utf-8"><style>
     @font-face{font-family:Ar;src:url(data:font/ttf;base64,${archivoB64}) format('truetype');font-weight:100 900;font-stretch:62% 125%}
     body{margin:0;width:3840px;height:2560px;overflow:hidden;background:#000}canvas{display:block}
-    #t{position:absolute;left:880px;bottom:855px;width:1360px;font-family:${finalFam};font-weight:850;font-stretch:110%;font-size:184px;line-height:${lh};letter-spacing:${ls};color:#fff4e2;text-wrap:balance;text-shadow:0 0 40px rgba(255,190,110,.28),0 4px 30px rgba(0,0,0,.85);direction:${rtl ? 'rtl' : 'ltr'};text-align:${rtl ? 'right' : 'left'}}
+    #t{position:absolute;${rtl ? 'right:880px;left:auto;' : 'left:880px;'}bottom:855px;width:1360px;font-family:${finalFam};font-weight:850;font-stretch:110%;font-size:184px;line-height:${lh};letter-spacing:${ls};color:#fff4e2;text-wrap:balance;text-shadow:0 0 40px rgba(255,190,110,.28),0 4px 30px rgba(0,0,0,.85);direction:${rtl ? 'rtl' : 'ltr'};text-align:${rtl ? 'right' : 'left'}}
     #r{position:absolute;${rtl ? 'right:886px' : 'left:886px'};bottom:780px;width:220px;height:14px;background:${LIME};border-radius:7px}
   </style>
   <canvas id="c" width="3840" height="2560"></canvas>
