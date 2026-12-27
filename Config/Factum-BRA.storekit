@@ -27,7 +27,7 @@
               "locale": "en_US"
             }
           ],
-          "productID": "app.factum.pro.monthly",
+          "productID": "tech.mander.factum.pro.monthly",
           "recurringSubscriptionPeriod": "P1M",
           "referenceName": "Pro Monthly",
           "subscriptionGroupID": "21500000",
@@ -49,7 +49,7 @@
               "locale": "en_US"
             }
           ],
-          "productID": "app.factum.pro.sixmonths",
+          "productID": "tech.mander.factum.pro.sixmonths",
           "recurringSubscriptionPeriod": "P6M",
           "referenceName": "Pro 6 Months",
           "subscriptionGroupID": "21500000",
@@ -76,7 +76,7 @@
               "locale": "en_US"
             }
           ],
-          "productID": "app.factum.pro.yearly",
+          "productID": "tech.mander.factum.pro.yearly",
           "recurringSubscriptionPeriod": "P1Y",
           "referenceName": "Pro Yearly",
           "subscriptionGroupID": "21500000",

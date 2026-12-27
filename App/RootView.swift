@@ -79,7 +79,7 @@ struct RootView: View {
         // An App Intent that ran while the app was already in front.
         .onReceive(NotificationCenter.default.publisher(for: .factumPendingAction)) { _ in openPendingAction() }
         // The Watch hands a recap over for sharing, or the person on to the subscription.
-        .onContinueUserActivity("app.factum.recap") { activity in
+        .onContinueUserActivity("tech.mander.factum.recap") { activity in
             router.selection = .today
             if activity.userInfo?["type"] as? String == "pro" {
                 router.paywallRequest = .watchApp

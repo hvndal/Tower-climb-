@@ -6,7 +6,7 @@
 name: Factum
 
 options:
-  bundleIdPrefix: app.factum
+  bundleIdPrefix: tech.mander.factum
   developmentLanguage: en
   createIntermediateGroups: true
   deploymentTarget:
@@ -39,7 +39,7 @@ targets:
       - Shared/Photos
     settings:
       base:
-        PRODUCT_BUNDLE_IDENTIFIER: app.factum
+        PRODUCT_BUNDLE_IDENTIFIER: tech.mander.factum
         TARGETED_DEVICE_FAMILY: "1"
         ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
     info:
@@ -62,10 +62,10 @@ targets:
           - audio
         NSSupportsLiveActivities: true
         NSUserActivityTypes:
-          - app.factum.recap
+          - tech.mander.factum.recap
         # factum:// links from In-App Events and Custom Product Pages (FactumCore's DeepLink).
         CFBundleURLTypes:
-          - CFBundleURLName: app.factum
+          - CFBundleURLName: tech.mander.factum
             CFBundleTypeRole: Viewer
             CFBundleURLSchemes:
               - factum
@@ -114,7 +114,7 @@ targets:
       - Shared/Photos
     settings:
       base:
-        PRODUCT_BUNDLE_IDENTIFIER: app.factum.widgets
+        PRODUCT_BUNDLE_IDENTIFIER: tech.mander.factum.widgets
         TARGETED_DEVICE_FAMILY: "1"
     info:
       path: Config/Generated/FactumWidgets-Info.plist
@@ -150,7 +150,7 @@ targets:
       - Shared/Resources
     settings:
       base:
-        PRODUCT_BUNDLE_IDENTIFIER: app.factum.watchkitapp
+        PRODUCT_BUNDLE_IDENTIFIER: tech.mander.factum.watchkitapp
         ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
     info:
       path: Config/Generated/FactumWatch-Info.plist
@@ -159,7 +159,7 @@ targets:
         CFBundleShortVersionString: $(MARKETING_VERSION)
         CFBundleVersion: $(CURRENT_PROJECT_VERSION)
         WKApplication: true
-        WKCompanionAppBundleIdentifier: app.factum
+        WKCompanionAppBundleIdentifier: tech.mander.factum
         UIAppFonts:
           - Archivo-Variable.ttf
         WKBackgroundModes:
@@ -168,7 +168,7 @@ targets:
           - location
           - audio
         NSUserActivityTypes:
-          - app.factum.recap
+          - tech.mander.factum.recap
         NSHealthShareUsageDescription: "Factum reads your steps, distance and flights climbed to show what your day adds up to. Your Health data stays on your device."
         NSHealthUpdateUsageDescription: "Factum saves your runs and walks, with their route, to Health."
         NSLocationWhenInUseUsageDescription: "Factum uses your location only during a run or walk you start, to measure distance and draw your route."
@@ -206,7 +206,7 @@ targets:
       - Shared/Resources
     settings:
       base:
-        PRODUCT_BUNDLE_IDENTIFIER: app.factum.watchkitapp.widgets
+        PRODUCT_BUNDLE_IDENTIFIER: tech.mander.factum.watchkitapp.widgets
     info:
       path: Config/Generated/FactumWatchWidgets-Info.plist
       properties:
@@ -244,7 +244,7 @@ targets:
         buildPhase: resources
     settings:
       base:
-        PRODUCT_BUNDLE_IDENTIFIER: app.factum.tests
+        PRODUCT_BUNDLE_IDENTIFIER: tech.mander.factum.tests
         GENERATE_INFOPLIST_FILE: YES
     dependencies:
       - target: Factum
@@ -262,7 +262,7 @@ targets:
       - UITests
     settings:
       base:
-        PRODUCT_BUNDLE_IDENTIFIER: app.factum.uitests
+        PRODUCT_BUNDLE_IDENTIFIER: tech.mander.factum.uitests
         GENERATE_INFOPLIST_FILE: YES
         TEST_TARGET_NAME: Factum
     dependencies:

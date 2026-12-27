@@ -32,11 +32,11 @@ Things only you can do. Tick them as you go.
 - [ ] Join the Apple Developer Program and sign the Paid Apps Agreement, with bank and tax details.
 - [ ] Apply to the App Store Small Business Program.
 - [ ] Check the name "Factum" for trademark clashes.
-- [ ] Choose your bundle ID if `app.factum` is taken. It is also used in the App Group (`group.app.factum.shared`) and product IDs.
+- [ ] Choose your bundle ID if `tech.mander.factum` is taken. It is also used in the App Group (`group.app.factum.shared`) and product IDs.
 
 ### App Store Connect
 - [ ] Create the app, then put its App ID in the code so the Rate button shows.
-- [ ] Create the subscriptions: `app.factum.pro.monthly`, `app.factum.pro.sixmonths`, `app.factum.pro.yearly` (7-day trial on yearly).
+- [ ] Create the subscriptions: `tech.mander.factum.pro.monthly`, `tech.mander.factum.pro.sixmonths`, `tech.mander.factum.pro.yearly` (7-day trial on yearly).
 - [ ] Set country prices from `PRICING.csv`.
 - [ ] Publish a privacy policy and a support page, and add both links. In code, set `ProLegalLinks.privacyPolicy`.
 - [ ] Fill in the App Privacy answers and the age rating. The ASO playbook gives 12 January 2027 as the age-rating deadline.

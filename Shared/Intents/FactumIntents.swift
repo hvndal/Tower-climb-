@@ -5,7 +5,7 @@ import Foundation
 extension Notification.Name {
     /// Posted on the main thread after an intent stored a `SharedStore.PendingAction`, for when the
     /// app is already in front and its scene phase does not change.
-    static let factumPendingAction = Notification.Name("app.factum.pendingAction")
+    static let factumPendingAction = Notification.Name("tech.mander.factum.pendingAction")
 }
 
 /// "What did I do today in Factum": today's distance and the stored sentence. It reads only what the

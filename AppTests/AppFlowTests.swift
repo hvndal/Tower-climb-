@@ -14,7 +14,7 @@ import Testing
         let options = LaunchOptions(arguments: arguments)
         var services = AppServices.demo(options: options)
         // Its own defaults: the host app and other suites write to the app group too.
-        services.shared = SharedStore(suiteName: "app.factum.tests.flow")
+        services.shared = SharedStore(suiteName: "tech.mander.factum.tests.flow")
         let model = AppModel(options: options, services: services)
         await model.start()
         return model

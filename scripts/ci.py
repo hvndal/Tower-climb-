@@ -140,7 +140,7 @@ def watch(products: str, output: str) -> int:
     folder.mkdir(parents=True, exist_ok=True)
     simctl("bootstatus", udid, "-b")
     simctl("install", udid, str(apps[0]))
-    simctl("launch", udid, "app.factum.watchkitapp", "-factum.demo", "-factum.skipOnboarding")
+    simctl("launch", udid, "tech.mander.factum.watchkitapp", "-factum.demo", "-factum.skipOnboarding")
     # The first launch is slow and the reveal takes a few seconds.
     for name, delay in (("watch-first", 6), ("watch-rest", 14)):
         time.sleep(delay)

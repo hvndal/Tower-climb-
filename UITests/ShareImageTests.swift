@@ -111,7 +111,7 @@ final class ShareImageTests: FactumUITestCase {
             let metadata = container.appendingPathComponent(".com.apple.mobile_container_manager.metadata.plist")
             guard let data = try? Data(contentsOf: metadata),
                 let plist = try? PropertyListSerialization.propertyList(from: data, format: nil) as? [String: Any],
-                plist["MCMMetadataIdentifier"] as? String == "app.factum"
+                plist["MCMMetadataIdentifier"] as? String == "tech.mander.factum"
             else { continue }
             for folder in ["tmp", "Library/Caches"] {
                 let root = container.appendingPathComponent(folder)

@@ -189,7 +189,7 @@ struct ComplicationView: View {
 
 struct TodayComplication: Widget {
     var body: some WidgetConfiguration {
-        StaticConfiguration(kind: "app.factum.complication.today", provider: ComplicationProvider()) { entry in
+        StaticConfiguration(kind: "tech.mander.factum.complication.today", provider: ComplicationProvider()) { entry in
             ComplicationView(state: entry.state)
         }
         .configurationDisplayName(Text(L10n.string("watch.complication.name")))

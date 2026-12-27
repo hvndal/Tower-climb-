@@ -69,7 +69,7 @@ struct TodayProvider: TimelineProvider {
 /// rectangular and inline on the Lock Screen.
 struct TodayWidget: Widget {
     var body: some WidgetConfiguration {
-        StaticConfiguration(kind: "app.factum.today", provider: TodayProvider()) { entry in
+        StaticConfiguration(kind: "tech.mander.factum.today", provider: TodayProvider()) { entry in
             TodayWidgetView(entry: entry)
         }
         .configurationDisplayName(Text("widget.today.name"))

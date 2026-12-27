@@ -5,7 +5,7 @@ import UIKit
 
 extension Notification.Name {
     /// Posted on the main thread when the share sheet reports that a card was shared or saved there.
-    static let factumCardShared = Notification.Name("app.factum.cardShared")
+    static let factumCardShared = Notification.Name("tech.mander.factum.cardShared")
 }
 
 /// Presents `UIActivityViewController` with JPEG files only: no caption, link or message, because

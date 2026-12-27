@@ -30,7 +30,7 @@
 	<string>Factum counts your steps to estimate distance when GPS is not available.</string>
 	<key>NSUserActivityTypes</key>
 	<array>
-		<string>app.factum.recap</string>
+		<string>tech.mander.factum.recap</string>
 	</array>
 	<key>UIAppFonts</key>
 	<array>
@@ -48,6 +48,6 @@
 		<string>workout-processing</string>
 	</array>
 	<key>WKCompanionAppBundleIdentifier</key>
-	<string>app.factum</string>
+	<string>tech.mander.factum</string>
 </dict>
 </plist>

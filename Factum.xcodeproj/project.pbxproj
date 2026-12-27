@@ -1360,7 +1360,7 @@
 					"$(inherited)",
 					"@executable_path/Frameworks",
 				);
-				PRODUCT_BUNDLE_IDENTIFIER = app.factum;
+				PRODUCT_BUNDLE_IDENTIFIER = tech.mander.factum;
 				SDKROOT = iphoneos;
 				TARGETED_DEVICE_FAMILY = 1;
 			};
@@ -1372,7 +1372,7 @@
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				CODE_SIGN_ENTITLEMENTS = Config/Generated/FactumWatch.entitlements;
 				INFOPLIST_FILE = "Config/Generated/FactumWatch-Info.plist";
-				PRODUCT_BUNDLE_IDENTIFIER = app.factum.watchkitapp;
+				PRODUCT_BUNDLE_IDENTIFIER = tech.mander.factum.watchkitapp;
 				SDKROOT = watchos;
 				SKIP_INSTALL = YES;
 				TARGETED_DEVICE_FAMILY = 4;
@@ -1389,7 +1389,7 @@
 					"@executable_path/Frameworks",
 					"@loader_path/Frameworks",
 				);
-				PRODUCT_BUNDLE_IDENTIFIER = app.factum.tests;
+				PRODUCT_BUNDLE_IDENTIFIER = tech.mander.factum.tests;
 				SDKROOT = iphoneos;
 				TARGETED_DEVICE_FAMILY = "1,2";
 				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Factum.app/Factum";
@@ -1406,7 +1406,7 @@
 					"@executable_path/Frameworks",
 					"@executable_path/../../Frameworks",
 				);
-				PRODUCT_BUNDLE_IDENTIFIER = app.factum.widgets;
+				PRODUCT_BUNDLE_IDENTIFIER = tech.mander.factum.widgets;
 				SDKROOT = iphoneos;
 				TARGETED_DEVICE_FAMILY = 1;
 			};
@@ -1422,7 +1422,7 @@
 					"@executable_path/Frameworks",
 					"@loader_path/Frameworks",
 				);
-				PRODUCT_BUNDLE_IDENTIFIER = app.factum.tests;
+				PRODUCT_BUNDLE_IDENTIFIER = tech.mander.factum.tests;
 				SDKROOT = iphoneos;
 				TARGETED_DEVICE_FAMILY = "1,2";
 				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Factum.app/Factum";
@@ -1435,7 +1435,7 @@
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				CODE_SIGN_ENTITLEMENTS = Config/Generated/FactumWatch.entitlements;
 				INFOPLIST_FILE = "Config/Generated/FactumWatch-Info.plist";
-				PRODUCT_BUNDLE_IDENTIFIER = app.factum.watchkitapp;
+				PRODUCT_BUNDLE_IDENTIFIER = tech.mander.factum.watchkitapp;
 				SDKROOT = watchos;
 				SKIP_INSTALL = YES;
 				TARGETED_DEVICE_FAMILY = 4;
@@ -1452,7 +1452,7 @@
 					"@executable_path/Frameworks",
 					"@loader_path/Frameworks",
 				);
-				PRODUCT_BUNDLE_IDENTIFIER = app.factum.uitests;
+				PRODUCT_BUNDLE_IDENTIFIER = tech.mander.factum.uitests;
 				SDKROOT = iphoneos;
 				TARGETED_DEVICE_FAMILY = "1,2";
 				TEST_TARGET_NAME = Factum;
@@ -1470,7 +1470,7 @@
 					"$(inherited)",
 					"@executable_path/Frameworks",
 				);
-				PRODUCT_BUNDLE_IDENTIFIER = app.factum;
+				PRODUCT_BUNDLE_IDENTIFIER = tech.mander.factum;
 				SDKROOT = iphoneos;
 				TARGETED_DEVICE_FAMILY = 1;
 			};
@@ -1486,7 +1486,7 @@
 					"@executable_path/Frameworks",
 					"@executable_path/../../Frameworks",
 				);
-				PRODUCT_BUNDLE_IDENTIFIER = app.factum.watchkitapp.widgets;
+				PRODUCT_BUNDLE_IDENTIFIER = tech.mander.factum.watchkitapp.widgets;
 				SDKROOT = watchos;
 				SKIP_INSTALL = YES;
 				TARGETED_DEVICE_FAMILY = 4;
@@ -1503,7 +1503,7 @@
 					"@executable_path/Frameworks",
 					"@executable_path/../../Frameworks",
 				);
-				PRODUCT_BUNDLE_IDENTIFIER = app.factum.widgets;
+				PRODUCT_BUNDLE_IDENTIFIER = tech.mander.factum.widgets;
 				SDKROOT = iphoneos;
 				TARGETED_DEVICE_FAMILY = 1;
 			};
@@ -1519,7 +1519,7 @@
 					"@executable_path/Frameworks",
 					"@loader_path/Frameworks",
 				);
-				PRODUCT_BUNDLE_IDENTIFIER = app.factum.uitests;
+				PRODUCT_BUNDLE_IDENTIFIER = tech.mander.factum.uitests;
 				SDKROOT = iphoneos;
 				TARGETED_DEVICE_FAMILY = "1,2";
 				TEST_TARGET_NAME = Factum;
@@ -1597,7 +1597,7 @@
 					"@executable_path/Frameworks",
 					"@executable_path/../../Frameworks",
 				);
-				PRODUCT_BUNDLE_IDENTIFIER = app.factum.watchkitapp.widgets;
+				PRODUCT_BUNDLE_IDENTIFIER = tech.mander.factum.watchkitapp.widgets;
 				SDKROOT = watchos;
 				SKIP_INSTALL = YES;
 				TARGETED_DEVICE_FAMILY = 4;

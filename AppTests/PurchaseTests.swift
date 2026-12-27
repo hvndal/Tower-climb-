@@ -70,7 +70,7 @@ struct PurchaseTests {
         services.entitlements = StoreKitEntitlementSource()
         services.notifications = notifications
         // Its own defaults, so tests running beside this one see nothing of it.
-        services.shared = SharedStore(suiteName: "app.factum.tests.purchases")
+        services.shared = SharedStore(suiteName: "tech.mander.factum.tests.purchases")
         return AppModel(options: options, services: services)
     }
 

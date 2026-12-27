@@ -3,7 +3,7 @@ name: TestFlight
 # Manual only. Builds a signed App Store archive (iPhone + Apple Watch + widgets) on the
 # Xcode 27 runner and uploads it to TestFlight using automatic cloud signing.
 # Required repository secrets: ASC_KEY_ID, ASC_ISSUER_ID, ASC_KEY_P8, APPLE_TEAM_ID.
-# One-time App Store Connect prerequisite: create the app record for bundle ID `app.factum`
+# One-time App Store Connect prerequisite: create the app record for bundle ID `tech.mander.factum`
 # (plus App Group `group.app.factum.shared` and HealthKit capabilities if Xcode asks).
 # Run manually:
 #   gh workflow run testflight.yml -R hvndal/Tower-climb- --ref claude/friendly-cray-5ktlhp

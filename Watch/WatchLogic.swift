@@ -45,7 +45,7 @@ enum WatchHandoff: Equatable, Identifiable {
     case pro
 
     /// Declared in the iPhone app's `NSUserActivityTypes`.
-    static let activityType = "app.factum.recap"
+    static let activityType = "tech.mander.factum.recap"
 
     var userInfo: [String: String] {
         switch self {

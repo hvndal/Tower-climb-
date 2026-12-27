@@ -82,13 +82,13 @@ import Testing
         func resolve(_ records: [SubscriptionRecord]) -> Entitlement { EntitlementResolver.resolve(records, now: now) }
 
         #expect(resolve([]) == .free)
-        #expect(resolve([SubscriptionRecord(productID: "app.factum.pro.yearly", expiresAt: later, isTrial: true)])
+        #expect(resolve([SubscriptionRecord(productID: "tech.mander.factum.pro.yearly", expiresAt: later, isTrial: true)])
             == Entitlement(plan: .yearly, expiresAt: later, isTrial: true))
-        #expect(resolve([SubscriptionRecord(productID: "app.factum.pro.monthly", expiresAt: earlier)]) == .free)
-        #expect(resolve([SubscriptionRecord(productID: "app.factum.pro.monthly", expiresAt: later, revokedAt: earlier)]) == .free)
-        #expect(resolve([SubscriptionRecord(productID: "app.factum.pro.monthly", expiresAt: later, isUpgraded: true)]) == .free)
+        #expect(resolve([SubscriptionRecord(productID: "tech.mander.factum.pro.monthly", expiresAt: earlier)]) == .free)
+        #expect(resolve([SubscriptionRecord(productID: "tech.mander.factum.pro.monthly", expiresAt: later, revokedAt: earlier)]) == .free)
+        #expect(resolve([SubscriptionRecord(productID: "tech.mander.factum.pro.monthly", expiresAt: later, isUpgraded: true)]) == .free)
         #expect(resolve([SubscriptionRecord(productID: "someone.else", expiresAt: later)]) == .free)
-        let grace = resolve([SubscriptionRecord(productID: "app.factum.pro.monthly", expiresAt: earlier, isInGracePeriod: true)])
+        let grace = resolve([SubscriptionRecord(productID: "tech.mander.factum.pro.monthly", expiresAt: earlier, isInGracePeriod: true)])
         #expect(grace.isPro(at: now) && grace.isInGracePeriod)
     }
 

@@ -5,9 +5,9 @@ public enum ProPlan: String, Hashable, Sendable, Codable, CaseIterable {
 
     public var productID: String {
         switch self {
-        case .monthly: "app.factum.pro.monthly"
-        case .sixMonths: "app.factum.pro.sixmonths"
-        case .yearly: "app.factum.pro.yearly"
+        case .monthly: "tech.mander.factum.pro.monthly"
+        case .sixMonths: "tech.mander.factum.pro.sixmonths"
+        case .yearly: "tech.mander.factum.pro.yearly"
         }
     }
 

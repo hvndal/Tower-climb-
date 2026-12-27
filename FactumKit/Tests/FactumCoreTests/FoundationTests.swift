@@ -108,7 +108,7 @@ import Testing
         #expect(Entitlement(plan: .yearly, expiresAt: now.addingTimeInterval(1)).isPro(at: now))
         #expect(!Entitlement(plan: .yearly, expiresAt: now).isPro(at: now))
         #expect(Entitlement(plan: .monthly, expiresAt: now, isInGracePeriod: true).isPro(at: now))
-        #expect(ProPlan(productID: "app.factum.pro.sixmonths") == .sixMonths)
+        #expect(ProPlan(productID: "tech.mander.factum.pro.sixmonths") == .sixMonths)
     }
 }
 
