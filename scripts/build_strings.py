@@ -319,7 +319,8 @@ def plural_localization(forms: dict[str, str], argument: int, expected: dict[int
 
 def catalog(strings: dict) -> str:
     data = {"sourceLanguage": "en", "strings": dict(sorted(strings.items())), "version": "1.0"}
-    return json.dumps(data, indent=2, ensure_ascii=False) + "\n"
+    # No indentation: with every language the pretty-printed catalog is near GitHub's 100 MB limit.
+    return json.dumps(data, ensure_ascii=False, separators=(",", ":")) + "\n"
 
 
 def english_value(area: str, entry: dict):
