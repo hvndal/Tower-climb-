@@ -188,8 +188,20 @@ struct RecapCardView: View {
         .offset(y: shown || !effects.movesContent ? 0 : Motion.itemRise)
     }
 
+    /// Above the comparison, on its own card and on the one to share.
+    private var kicker: String? {
+        guard page.kind == .forComparison || page.kind == .share,
+            let result = recap.card(.forComparison)?.payload.comparisonResult
+        else { return nil }
+        return Awe.key(
+            result.verdict, metres: recap.number.metres, itemID: result.comparisonID,
+            day: recap.period.first.dayNumber
+        ).map { L10n.string($0) }
+    }
+
     private func sentence(drawn: Double) -> some View {
         VStack(alignment: .leading, spacing: 14) {
+            if let kicker { AweLine(kicker) }
             if let hero = words.hero {
                 number(hero)
             } else {

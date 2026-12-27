@@ -57,7 +57,7 @@ struct GoLiveView: View {
         }
         .overlay {
             if let celebration {
-                CelebrationOverlay(cheer: L10n.string("celebrate.cheer"))
+                CelebrationOverlay()
                     .id(celebration)
             }
         }
@@ -272,7 +272,10 @@ struct GoLiveView: View {
     private func hitBlock(_ celebration: GoCelebration) -> some View {
         let sentence = GoText.hit(celebration.featID, activity: state.activity, wheelchair: model.usesWheelchair)
         let name = GoText.highlight(celebration.featID)
+        let kicker = Awe.key(
+            Verdict(kind: .times, count: 1), metres: state.metres, itemID: celebration.featID, day: celebration.ordinal)
         return VStack(alignment: .leading, spacing: 18) {
+            if let kicker { AweLine(L10n.string(kicker)).factumAppear(0) }
             // The full stop is lime too, when the sentence ends with the name.
             LimeHeadline(
                 sentence, highlight: sentence.hasSuffix(name + ".") ? name + "." : name, spec: .restHeadline

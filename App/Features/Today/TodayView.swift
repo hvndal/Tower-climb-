@@ -138,7 +138,7 @@ struct TodayView: View {
                     skipButton
                 }
                 if cheers > 0 {
-                    CelebrationOverlay(cheer: L10n.string("celebrate.cheer"))
+                    CelebrationOverlay()
                         .id(cheers)
                 }
             }

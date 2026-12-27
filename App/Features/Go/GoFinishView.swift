@@ -49,7 +49,7 @@ struct GoFinishView: View {
         }
         .overlay {
             if !record.hits.isEmpty {
-                CelebrationOverlay(cheer: L10n.string("celebrate.cheer"))
+                CelebrationOverlay()
             }
         }
         .task {

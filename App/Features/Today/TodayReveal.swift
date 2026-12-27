@@ -58,6 +58,15 @@ struct TodayCopy {
         words(.forComparison).flatMap { $0.headline.isEmpty ? nil : $0 }
     }
 
+    /// The line above the comparison.
+    var kicker: String? {
+        content.comparison.flatMap {
+            Awe.key(
+                $0.verdict, metres: content.recap.number.metres, itemID: $0.comparisonID,
+                day: content.recap.period.first.dayNumber)
+        }.map { L10n.string($0) }
+    }
+
     /// The line under the comparison once Today rests: "5.2 km on foot today."
     var restDetail: String {
         let distance = FactumFormat.distance(content.recap.number.metres, units: model.settings.units)
@@ -188,6 +197,9 @@ struct TodayRevealText: View {
         _ words: RecapWords, route: (fraction: Double, start: String, end: String)?, restDetail: String
     ) -> some View {
         VStack(alignment: .leading, spacing: 14) {
+            if let kicker = TodayCopy(content: content, model: model).kicker {
+                AweLine(kicker)
+            }
             LimeHeadline(words.headline, highlight: frame.phase == .comparison ? words.lime : nil, spec: .restHeadline)
                 .accessibilityIdentifier("today.headline")
             if let route {
@@ -218,5 +230,21 @@ struct TodayRevealHeader: View {
             .padding(.horizontal, Metrics.textMargin)
             .padding(.top, 16)
             .allowsHitTesting(false)
+    }
+}
+
+/// The short line of awe above a result.
+struct AweLine: View {
+    private let text: String
+
+    init(_ text: String) {
+        self.text = text
+    }
+
+    var body: some View {
+        Text(text)
+            .font(.system(.title2, design: .rounded).weight(.heavy))
+            .foregroundStyle(Color.factumLime)
+            .fixedSize(horizontal: false, vertical: true)
     }
 }

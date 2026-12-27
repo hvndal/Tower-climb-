@@ -46,7 +46,7 @@ struct OnboardingView: View {
         }
         .overlay {
             if cheers > 0 {
-                CelebrationOverlay(cheer: L10n.string("celebrate.cheer"))
+                CelebrationOverlay()
                     .id(cheers)
             }
         }

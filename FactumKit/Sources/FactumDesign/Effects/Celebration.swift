@@ -1,55 +1,36 @@
 #if os(iOS) || os(watchOS)
 import SwiftUI
 
-/// A burst of confetti and a cheer, once, when something was reached. It removes itself, never takes
-/// a touch, and with Reduce Motion or Low Power Mode shows the cheer alone.
+/// A burst of confetti, once, when something was reached. It removes itself, never takes a touch, and
+/// stays away with Reduce Motion or Low Power Mode. The words on the screen do the talking.
 public struct CelebrationOverlay: View {
-    private let cheer: String
     @State private var startedAt: Date?
     @State private var isOver = false
     @FactumEffects private var effects
 
     private static let seconds = 2.8
 
-    public init(cheer: String) {
-        self.cheer = cheer
-    }
+    public init() {}
 
     public var body: some View {
-        ZStack(alignment: .top) {
-            if !isOver {
-                if effects.animatesDrawings, let startedAt {
-                    TimelineView(.animation) { timeline in
-                        Canvas { context, size in
-                            Self.draw(context, size: size, at: timeline.date.timeIntervalSince(startedAt))
-                        }
+        ZStack {
+            if !isOver, effects.animatesDrawings, let startedAt {
+                TimelineView(.animation) { timeline in
+                    Canvas { context, size in
+                        Self.draw(context, size: size, at: timeline.date.timeIntervalSince(startedAt))
                     }
-                    .ignoresSafeArea()
                 }
-                Text(cheer)
-                    .font(.system(.largeTitle, design: .rounded).weight(.black))
-                    .foregroundStyle(Color.factumTextOnLime)
-                    .padding(.horizontal, 22)
-                    .padding(.vertical, 10)
-                    .background(Color.factumLime, in: .capsule)
-                    .shadow(color: Color.factumLime.opacity(0.5), radius: 18)
-                    .scaleEffect(startedAt == nil && effects.movesContent ? 0.3 : 1)
-                    .rotationEffect(.degrees(effects.movesContent ? -4 : 0))
-                    .padding(.top, 72)
-                    .dynamicTypeSize(...DynamicTypeSize.accessibility1)
+                .ignoresSafeArea()
             }
         }
-        .frame(maxWidth: .infinity, maxHeight: .infinity, alignment: .top)
+        .frame(maxWidth: .infinity, maxHeight: .infinity)
         .allowsHitTesting(false)
         .accessibilityHidden(true)
-        .transition(.opacity)
         .task {
-            withAnimation(effects.movesContent ? .spring(duration: 0.5, bounce: 0.55) : .linear(duration: 0.2)) {
-                startedAt = .now
-            }
+            startedAt = .now
             try? await Task.sleep(for: .seconds(Self.seconds))
             guard !Task.isCancelled else { return }
-            withAnimation(.easeOut(duration: 0.3)) { isOver = true }
+            isOver = true
         }
     }
 
