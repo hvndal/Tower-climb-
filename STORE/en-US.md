@@ -1,6 +1,5 @@
 # en-US — English (U.S.)
 
-Terms of Use and Privacy links must be added to the description or the App Store Connect fields before submission.
 
 Shown in: US
 
@@ -32,6 +31,13 @@ FREE: today's feat, GPS runs and walks with live countdown and route, your week,
 FACTUM PRO (auto-renewing subscription: monthly, 6 months or yearly): full history, month and year feats, target feats, spoken countdowns, the full Apple Watch app with complications, all widgets and more share styles. Renews until you cancel in Settings.
 
 PRIVATE: no account, no ads, no tracking. Your Health data stays on your devices. Wheelchair mode counts pushes.
+
+SUBSCRIPTION TERMS: Factum Pro (Monthly, 6 Months, or Yearly) is an auto-renewable subscription. Payment is charged to your Apple Account at confirmation of purchase (or after any eligible free trial ends). Subscriptions automatically renew unless canceled at least 24 hours before the end of the current period. Manage or cancel anytime in App Store Account Settings.
+
+Terms of Use (EULA): https://www.apple.com/legal/internet-services/itunes/dev/stdeula/
+Privacy Policy: https://www.mander.tech/apps/factum/privacy
+Terms: https://www.mander.tech/apps/factum/terms
+Support: https://www.mander.tech/apps/factum/support
 
 ## Screenshot headlines
 1. Your step count, as a real feat

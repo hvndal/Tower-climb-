@@ -37,6 +37,13 @@ Factum Pro(자동 갱신 구독: 1개월, 6개월, 1년): 전체 기록, 월간�
 
 개인정보: 계정, 광고, 추적이 없습니다. 데이터는 기기에만 남습니다.
 
+SUBSCRIPTION TERMS: Factum Pro (Monthly, 6 Months, or Yearly) is an auto-renewable subscription. Payment is charged to your Apple Account at confirmation of purchase (or after any eligible free trial ends). Subscriptions automatically renew unless canceled at least 24 hours before the end of the current period. Manage or cancel anytime in App Store Account Settings.
+
+Terms of Use (EULA): https://www.apple.com/legal/internet-services/itunes/dev/stdeula/
+Privacy Policy: https://www.mander.tech/apps/factum/privacy
+Terms: https://www.mander.tech/apps/factum/terms
+Support: https://www.mander.tech/apps/factum/support
+
 ## Screenshot headlines
 1. 내 걸음이 진짜 위업이 됩니다
 2. GPS 러닝, 다음 명소까지 카운트다운

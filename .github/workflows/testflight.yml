@@ -1,0 +1,138 @@
+name: TestFlight
+
+# Manual only. Builds a signed App Store archive (iPhone + Apple Watch + widgets) on the
+# Xcode 27 runner and uploads it to TestFlight using automatic cloud signing.
+# Required repository secrets: ASC_KEY_ID, ASC_ISSUER_ID, ASC_KEY_P8, APPLE_TEAM_ID.
+# One-time App Store Connect prerequisite: create the app record for bundle ID `app.factum`
+# (plus App Group `group.app.factum.shared` and HealthKit capabilities if Xcode asks).
+# Run manually:
+#   gh workflow run testflight.yml -R hvndal/Tower-climb- --ref claude/friendly-cray-5ktlhp
+
+on:
+  workflow_dispatch:
+
+concurrency:
+  group: testflight
+  cancel-in-progress: false
+
+jobs:
+  upload:
+    runs-on: xcode-27
+    timeout-minutes: 60
+    env:
+      ASC_KEY_ID: ${{ secrets.ASC_KEY_ID }}
+      ASC_ISSUER_ID: ${{ secrets.ASC_ISSUER_ID }}
+      ASC_KEY_P8: ${{ secrets.ASC_KEY_P8 }}
+      APPLE_TEAM_ID: ${{ secrets.APPLE_TEAM_ID }}
+    steps:
+      - uses: actions/checkout@v7
+
+      - name: Check secrets are set
+        run: |
+          missing=0
+          for v in ASC_KEY_ID ASC_ISSUER_ID ASC_KEY_P8 APPLE_TEAM_ID; do
+            if [ -z "${!v}" ]; then echo "::error::Missing repository secret $v"; missing=1; fi
+          done
+          exit $missing
+
+      - name: Select Xcode 27.2
+        run: |
+          sudo xcode-select -s /Applications/Xcode_27.2.app
+          mkdir -p build/logs build/keys
+          xcodebuild -version
+          swift --version
+
+      - name: Install XcodeGen binary and generate project
+        run: |
+          curl -fsSL https://github.com/yonaskolb/XcodeGen/releases/download/2.44.1/xcodegen.zip -o "$RUNNER_TEMP/xcodegen.zip"
+          unzip -q "$RUNNER_TEMP/xcodegen.zip" -d "$RUNNER_TEMP"
+          python3 scripts/build_strings.py
+          "$RUNNER_TEMP/xcodegen/bin/xcodegen" generate
+
+      - name: Metal toolchain
+        run: |
+          xcrun --sdk iphoneos metal --version > build/logs/metal.log 2>&1 ||
+            xcodebuild -downloadComponent MetalToolchain >> build/logs/metal.log 2>&1 ||
+            tail -20 build/logs/metal.log
+
+      - name: Write App Store Connect API key
+        run: |
+          KEY_PATH="$RUNNER_TEMP/AuthKey_${ASC_KEY_ID}.p8"
+          if printf '%s' "$ASC_KEY_P8" | grep -q "BEGIN PRIVATE KEY"; then
+            body="$(printf '%b' "$ASC_KEY_P8" | sed -e 's/-----BEGIN PRIVATE KEY-----//' -e 's/-----END PRIVATE KEY-----//' | tr -d '[:space:]')"
+            { echo "-----BEGIN PRIVATE KEY-----"; printf '%s\n' "$body" | fold -w 64; echo "-----END PRIVATE KEY-----"; } > "$KEY_PATH"
+          else
+            printf '%s' "$ASC_KEY_P8" | tr -d '[:space:]' | base64 -D > "$KEY_PATH" 2>/dev/null \
+              || printf '%s' "$ASC_KEY_P8" | tr -d '[:space:]' | base64 --decode > "$KEY_PATH"
+          fi
+          chmod 600 "$KEY_PATH"
+          grep -q "BEGIN PRIVATE KEY" "$KEY_PATH"
+          echo "KEY_PATH=$KEY_PATH" >> "$GITHUB_ENV"
+
+      - name: Archive (unsigned)
+        run: |
+          set -o pipefail
+          BUILD_NUMBER="$(date -u +%y%m%d%H%M)"
+          echo "BUILD_NUMBER=$BUILD_NUMBER" >> "$GITHUB_ENV"
+          echo "== Archiving Factum build $BUILD_NUMBER"
+          xcodebuild archive \
+            -project Factum.xcodeproj \
+            -scheme Factum \
+            -configuration Release \
+            -destination "generic/platform=iOS" \
+            -archivePath "$RUNNER_TEMP/Factum.xcarchive" \
+            -derivedDataPath build/DerivedData \
+            DEVELOPMENT_TEAM="$APPLE_TEAM_ID" \
+            CODE_SIGN_STYLE=Automatic \
+            CURRENT_PROJECT_VERSION="$BUILD_NUMBER" \
+            CODE_SIGNING_ALLOWED=NO \
+            > build/logs/archive.log 2>&1
+          grep -E "error:|\*\* ARCHIVE" build/logs/archive.log | sort -u | head -200 || true
+          if ! grep -q "ARCHIVE SUCCEEDED" build/logs/archive.log; then
+            tail -80 build/logs/archive.log
+            exit 1
+          fi
+
+      - name: Export and upload to TestFlight
+        run: |
+          cat > "$RUNNER_TEMP/ExportOptions.plist" <<PLIST
+          <?xml version="1.0" encoding="UTF-8"?>
+          <!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+          <plist version="1.0">
+          <dict>
+            <key>method</key><string>app-store-connect</string>
+            <key>destination</key><string>upload</string>
+            <key>teamID</key><string>${APPLE_TEAM_ID}</string>
+            <key>signingStyle</key><string>automatic</string>
+            <key>uploadSymbols</key><true/>
+            <key>manageAppVersionAndBuildNumber</key><false/>
+          </dict>
+          </plist>
+          PLIST
+          set -o pipefail
+          xcodebuild -exportArchive \
+            -archivePath "$RUNNER_TEMP/Factum.xcarchive" \
+            -exportOptionsPlist "$RUNNER_TEMP/ExportOptions.plist" \
+            -exportPath "$RUNNER_TEMP/export" \
+            -allowProvisioningUpdates \
+            -authenticationKeyPath "$KEY_PATH" \
+            -authenticationKeyID "$ASC_KEY_ID" \
+            -authenticationKeyIssuerID "$ASC_ISSUER_ID" \
+            > build/logs/export.log 2>&1
+          export_status=$?
+          grep -E "error:|\*\* EXPORT|Upload|upload" build/logs/export.log | sort -u | head -100 || true
+          rm -f "$KEY_PATH"
+          if [ "$export_status" -ne 0 ] || ! grep -q "EXPORT SUCCEEDED" build/logs/export.log; then
+            tail -80 build/logs/export.log
+            exit 1
+          fi
+          echo "== Uploaded Factum build $BUILD_NUMBER to TestFlight"
+
+      - name: Upload logs
+        if: always()
+        uses: actions/upload-artifact@v7
+        with:
+          name: testflight-logs
+          path: |
+            build/logs/*
+          if-no-files-found: ignore

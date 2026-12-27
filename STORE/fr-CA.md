@@ -35,6 +35,13 @@ FACTUM PRO (abonnement renouvelé automatiquement : mensuel, 6 mois ou annuel) :
 
 CONFIDENTIEL : aucun compte, aucune publicité, aucun suivi. Vos données restent sur vos appareils.
 
+SUBSCRIPTION TERMS: Factum Pro (Monthly, 6 Months, or Yearly) is an auto-renewable subscription. Payment is charged to your Apple Account at confirmation of purchase (or after any eligible free trial ends). Subscriptions automatically renew unless canceled at least 24 hours before the end of the current period. Manage or cancel anytime in App Store Account Settings.
+
+Terms of Use (EULA): https://www.apple.com/legal/internet-services/itunes/dev/stdeula/
+Privacy Policy: https://www.mander.tech/apps/factum/privacy
+Terms: https://www.mander.tech/apps/factum/terms
+Support: https://www.mander.tech/apps/factum/support
+
 ## Screenshot headlines
 1. Chaque pas compte pour un exploit réel
 2. Courez avec GPS vers le prochain monument

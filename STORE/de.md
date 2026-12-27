@@ -35,6 +35,13 @@ FACTUM PRO (Abo mit automatischer Verlängerung: monatlich, 6 Monate oder jährl
 
 PRIVAT: kein Konto, keine Werbung, kein Tracking. Deine Daten bleiben auf deinen Geräten.
 
+SUBSCRIPTION TERMS: Factum Pro (Monthly, 6 Months, or Yearly) is an auto-renewable subscription. Payment is charged to your Apple Account at confirmation of purchase (or after any eligible free trial ends). Subscriptions automatically renew unless canceled at least 24 hours before the end of the current period. Manage or cancel anytime in App Store Account Settings.
+
+Terms of Use (EULA): https://www.apple.com/legal/internet-services/itunes/dev/stdeula/
+Privacy Policy: https://www.mander.tech/apps/factum/privacy
+Terms: https://www.mander.tech/apps/factum/terms
+Support: https://www.mander.tech/apps/factum/support
+
 ## Screenshot headlines
 1. Deine Schritte als echte Leistung
 2. GPS-Lauf mit Countdown zum Wahrzeichen

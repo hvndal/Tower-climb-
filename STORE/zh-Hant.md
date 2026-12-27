@@ -37,6 +37,13 @@ Factum Pro（自動續訂：1 個月、6 個月或 1 年）：完整紀錄、月
 
 隱私：不需帳號，沒有廣告與追蹤，資料只留在你的裝置上。
 
+SUBSCRIPTION TERMS: Factum Pro (Monthly, 6 Months, or Yearly) is an auto-renewable subscription. Payment is charged to your Apple Account at confirmation of purchase (or after any eligible free trial ends). Subscriptions automatically renew unless canceled at least 24 hours before the end of the current period. Manage or cancel anytime in App Store Account Settings.
+
+Terms of Use (EULA): https://www.apple.com/legal/internet-services/itunes/dev/stdeula/
+Privacy Policy: https://www.mander.tech/apps/factum/privacy
+Terms: https://www.mander.tech/apps/factum/terms
+Support: https://www.mander.tech/apps/factum/support
+
 ## Screenshot headlines
 1. 步數化為真實壯舉
 2. GPS 跑步，倒數到下一個地標

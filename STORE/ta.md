@@ -35,6 +35,13 @@ Factum Pro (தானாகப் புதுப்பிக்கும் ச
 
 தனியுரிமை: கணக்கு, விளம்பரம், கண்காணிப்பு இல்லை. தரவு உங்கள் சாதனத்திலேயே இருக்கும்.
 
+SUBSCRIPTION TERMS: Factum Pro (Monthly, 6 Months, or Yearly) is an auto-renewable subscription. Payment is charged to your Apple Account at confirmation of purchase (or after any eligible free trial ends). Subscriptions automatically renew unless canceled at least 24 hours before the end of the current period. Manage or cancel anytime in App Store Account Settings.
+
+Terms of Use (EULA): https://www.apple.com/legal/internet-services/itunes/dev/stdeula/
+Privacy Policy: https://www.mander.tech/apps/factum/privacy
+Terms: https://www.mander.tech/apps/factum/terms
+Support: https://www.mander.tech/apps/factum/support
+
 ## Screenshot headlines
 1. உங்கள் அடிகள் ஒரு உண்மையான சாதனை
 2. GPS ஓட்டத்தில் அடுத்த இலக்குக்கு கவுண்ட்டவுன்
