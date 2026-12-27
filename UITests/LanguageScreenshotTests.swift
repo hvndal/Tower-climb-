@@ -20,6 +20,8 @@ final class LanguageScreenshotTests: FactumUITestCase {
 
         launch(onboarding: true, history: false, locale: locale)
         if require("onboarding.connect", timeout: 30) {
+            // The words and buttons fade in.
+            wait(2)
             shot("01-onboarding")
             assertNoEnglish("onboarding")
             auditText("01-onboarding")

@@ -156,6 +156,8 @@ struct TodayRevealText: View {
                         LimeHeadline(hero.before, spec: .cardHeadline.sized(44))
                     }
                     counting(hero)
+                        // The tail of a decimal comma hangs below the number.
+                        .padding(.bottom, hero.decimals > 0 && Locale.current.decimalSeparator == "," ? 14 : 0)
                     if !hero.after.isEmpty {
                         LimeHeadline(hero.after, spec: .cardHeadline.sized(44))
                     }

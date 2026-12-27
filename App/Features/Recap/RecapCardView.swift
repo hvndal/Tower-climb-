@@ -170,6 +170,20 @@ struct RecapCardView: View {
         .padding(.leading, Metrics.textMargin)
         .padding(.trailing, Metrics.headlineTrailing)
         .frame(maxWidth: .infinity, alignment: .leading)
+        // Above the share bar the words can reach up into the drawing, so they bring their own shade.
+        .background {
+            if isShare {
+                LinearGradient(
+                    stops: [
+                        .init(color: Color.factumInk.opacity(0), location: 0),
+                        .init(color: Color.factumInk.opacity(0.75), location: 0.3),
+                        .init(color: Color.factumInk.opacity(0.75), location: 1),
+                    ],
+                    startPoint: .top, endPoint: .bottom)
+                .padding(.top, -48)
+                .allowsHitTesting(false)
+            }
+        }
         .opacity(shown ? 1 : 0)
         .offset(y: shown || !effects.movesContent ? 0 : Motion.itemRise)
     }
@@ -217,6 +231,8 @@ struct RecapCardView: View {
             ) { current in
                 RecapHero.text(current, decimals: decimals, locale: language)
             }
+            // The tail of a decimal comma hangs below the number.
+            .padding(.bottom, decimals > 0 && locale.decimalSeparator == "," ? 14 : 0)
             if !hero.after.isEmpty {
                 LimeHeadline(hero.after, spec: spec)
                     .lineLimit(4)

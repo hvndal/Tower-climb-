@@ -139,6 +139,11 @@ public struct ShareBarItem: View {
             .contentShape(.rect)
         }
         .buttonStyle(.plain)
+        // Like a tab bar: larger labels would break inside words. A long press shows them large.
+        .dynamicTypeSize(...DynamicTypeSize.xxLarge)
+        .accessibilityShowsLargeContentViewer {
+            Label(title, systemImage: systemImage)
+        }
     }
 }
 

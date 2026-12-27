@@ -6,6 +6,7 @@ public struct LimeHeadline: View {
     private let text: String
     private let highlight: String?
     private let spec: TypeSpec
+    @Environment(\.dynamicTypeSize) private var typeSize
 
     /// - Parameters:
     ///   - text: The whole localized sentence.
@@ -29,8 +30,10 @@ public struct LimeHeadline: View {
     /// Languages written without spaces wrap anywhere and keep their size.
     private var fittedSpec: TypeSpec {
         let longest = text.split(whereSeparator: { $0.isWhitespace || $0 == "-" }).map(\.count).max() ?? 0
-        guard text.contains(" "), longest > 12, longest <= 24 else { return spec }
-        return spec.sized(spec.size * max(12 / Double(longest), 0.65))
+        // Fewer letters fit on a line once the text is at an accessibility size.
+        let fits = typeSize.isAccessibilitySize ? 10 : 12
+        guard text.contains(" "), longest > fits, longest <= 24 else { return spec }
+        return spec.sized(spec.size * max(Double(fits) / Double(longest), 0.6))
     }
 
     private var attributed: AttributedString {

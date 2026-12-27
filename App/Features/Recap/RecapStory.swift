@@ -186,7 +186,17 @@ enum RecapStory {
             punctuation.append(next)
             rest = rest.dropFirst()
         }
-        return (before, punctuation, rest.trimmingCharacters(in: .whitespacesAndNewlines))
+        var after = rest.trimmingCharacters(in: .whitespacesAndNewlines)
+        // A stop left on its own, such as a danda or a full stop behind a direction mark, stays with
+        // the number instead of taking a line to itself.
+        if after.allSatisfy({
+            $0.isPunctuation || $0.isWhitespace
+                || $0.unicodeScalars.allSatisfy(\.properties.isDefaultIgnorableCodePoint)
+        }) {
+            punctuation += after.filter(\.isPunctuation)
+            after = ""
+        }
+        return (before, punctuation, after)
     }
 
     /// The lime part of a comparison sentence: from the first of `names` found in it to the end,

@@ -217,7 +217,12 @@ struct TodayView: View {
     private var exampleLabel: some View {
         Text(L10n.string("today.example.label"))
             .font(.subheadline.weight(.semibold))
-            .foregroundStyle(Color.factumTextSecondary)
+            .foregroundStyle(Color.factumTextPrimary)
+            .padding(.horizontal, 12)
+            .padding(.vertical, 6)
+            // It can sit on a bright part of the photo.
+            .background(Color.factumInk.opacity(0.6), in: Capsule())
+            .padding(.leading, -12)
             .accessibilityIdentifier("today.exampleLabel")
     }
 

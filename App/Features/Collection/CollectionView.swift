@@ -129,6 +129,7 @@ struct CollectionView: View {
 /// One full width photo frame with the feat and when it happened.
 struct CollectionFrame: View {
     @Environment(AppModel.self) private var model
+    @Environment(\.dynamicTypeSize) private var typeSize
     let item: CollectionShelf.Item
 
     var body: some View {
@@ -156,6 +157,8 @@ struct CollectionFrame: View {
                         ],
                         startPoint: .top, endPoint: .bottom)
                 }
+                // Large words cover the whole picture, bright sky included.
+                .overlay(Color.factumInk.opacity(typeSize.isAccessibilitySize ? 0.5 : 0))
         }
         .clipShape(.rect(cornerRadius: 24, style: .continuous))
         .contentShape(.rect(cornerRadius: 24, style: .continuous))

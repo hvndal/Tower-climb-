@@ -214,6 +214,7 @@ public struct VerticalScaleView: View, Animatable {
                 with: .color(.white.opacity(0.28)),
                 lineWidth: 2
             )
+            var labelled: [CGFloat] = []
             for mark in marks {
                 let y = LineMath.height(of: mark.value, maximum: maximum, from: from, to: to)
                 context.stroke(
@@ -221,6 +222,9 @@ public struct VerticalScaleView: View, Animatable {
                     with: .color(.white.opacity(0.75)),
                     style: StrokeStyle(lineWidth: 2, lineCap: .round)
                 )
+                // Two marks close together keep both ticks and one name, so names never overprint.
+                guard !labelled.contains(where: { abs($0 - y) < 20 }) else { continue }
+                labelled.append(y)
                 let text = context.resolve(
                     Text(mark.label).font(.footnote.weight(.semibold)).foregroundStyle(Color.factumTextTertiary)
                 )
