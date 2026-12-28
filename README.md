@@ -18,50 +18,41 @@ python3 scripts/build_strings.py && xcodegen generate
 
 Choose the **Factum** scheme and press Run. In the simulator, add the launch argument `-factum.demo` to get sample Health data. If the build reports a missing Metal toolchain: `xcodebuild -downloadComponent MetalToolchain`.
 
+## Where it stands (28 December 2026)
+
+- **Factum 1.0 is waiting for App Store review** (build `2612280818`), with the Factum Pro subscriptions and three custom product pages.
+- The listing is in 50 languages, with screenshots and search banners for each. The app screens in the pictures are English.
+- Translated fact lines use metric units. No translation has had a native speaker yet.
+
+## App Store jobs
+
+The `asc-factum-*.yml` workflows talk to App Store Connect with the repository's `ASC_*` secrets. Each runs when its own file changes on the branch. `submit` and `withdraw` change what Apple reviews, so run them on purpose. The older `media`, `setup-core` and `creative-iae` jobs do not know the eleven newest language codes; use `update` and `cpp`.
+
 ## Your to-do list
 
-Things only you can do. Tick them as you go.
+### Once 1.0 is approved
+- [ ] Add search keywords to the three custom product pages (groups per language in `STORE/custom-pages.json`).
+- [ ] Set up subscription retention messages.
+- [ ] Give the In-App Event something dated in the app before submitting it.
 
 ### Try it
-- [ ] Run it in the simulator, then on a real iPhone and Apple Watch.
-- [ ] On a device, pick your team under Signing & Capabilities for every app and widget target.
+- [ ] Run it on a real iPhone and Apple Watch, and check the haptics, sounds and animations.
 - [ ] Walk or run outside with GPS on, screen locked, and compare the distance with another tracker.
-- [ ] Buy each plan with the local StoreKit file (`Config/Factum.storekit`), then in sandbox.
-
-### Accounts and names
-- [ ] Join the Apple Developer Program and sign the Paid Apps Agreement, with bank and tax details.
-- [ ] Apply to the App Store Small Business Program.
-- [ ] Check the name "Factum" for trademark clashes.
-- [ ] Choose your bundle ID if `tech.mander.factum` is taken. It is also used in the App Group (`group.app.factum.shared`) and product IDs.
-
-### App Store Connect
-- [ ] Create the app, then put its App ID in the code so the Rate button shows.
-- [ ] Create the subscriptions: `tech.mander.factum.pro.monthly`, `tech.mander.factum.pro.sixmonths`, `tech.mander.factum.pro.yearly` (7-day trial on yearly).
-- [ ] Set country prices from `PRICING.csv`.
-- [ ] Publish a privacy policy and a support page, and add both links. In code, set `ProLegalLinks.privacyPolicy`.
-- [ ] Fill in the App Privacy answers and the age rating. The ASO playbook gives 12 January 2027 as the age-rating deadline.
-- [ ] Declare your EU trader status.
-- [ ] Leave China mainland unticked for now (it needs an ICP filing).
+- [ ] Buy each plan in sandbox or TestFlight.
 
 ### Legal and photos
-- [ ] Check the licence or permission for every photo (`Content/PHOTO-LIST.md`).
 - [ ] Open each link in `brief/photos/SOURCES-replacements.md` and confirm the author and licence shown there.
-- [ ] Get `Content/needs-legal-review.json` reviewed.
-- [ ] Check `Content/CONTENT-GAPS.md` for facts still to confirm.
+- [ ] Check the name "Factum" for trademark clashes.
+- [ ] Get `Content/needs-legal-review.json` reviewed, and check `Content/CONTENT-GAPS.md`.
 - [ ] Check TikTok and Meta rules before posting share images with the watermark as ads.
 
 ### Languages
-- [ ] Translations are in for every language. None has had a native speaker yet; start with `Localization/NATIVE-REVIEW-NOTES.md`.
-- [ ] Decide on units: most translated fact sentences still use miles and feet.
+- [ ] Have native speakers check the translations; start with `Localization/NATIVE-REVIEW-NOTES.md`.
 
 ### Growth
-- [ ] Check keywords in an ASO tool (Astro, AppTweak, AppFollow or Appfigures).
-- [ ] Record screenshots from the finished app.
-- [ ] Set up In-App Events, Custom Product Pages and promoted purchases.
-- [ ] Set up subscription retention messages.
+- [ ] Check keywords in an ASO tool, and review ranks every 3 to 4 weeks.
 - [ ] Prepare iPhone Duo screenshots (the ASO playbook gives April 2027).
 - [ ] Before spending on Apple Ads, set up install tracking (AdServices).
-- [ ] Review keyword ranks every 3 to 4 weeks.
 
 ## More
 
