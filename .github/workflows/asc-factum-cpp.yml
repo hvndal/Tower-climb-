@@ -229,6 +229,37 @@ jobs:
                   if ok != 3:
                       failures.append(f"{name} {code}: {ok}/3 pictures")
 
+          # Read the version back: what is attached, and whether every picture finished processing.
+          ver = get_all(f"/v1/apps/{APP_ID}/appStoreVersions?filter[platform]=IOS&limit=5")[0]
+          build = req("GET", f"/v1/appStoreVersions/{ver['id']}/build").get("data") or {}
+          print("AUDIT version", ver["attributes"]["appStoreState"], "build", build.get("attributes", {}).get("version"))
+          locs = get_all(f"/v1/appStoreVersions/{ver['id']}/appStoreVersionLocalizations?limit=100")
+          shots, banners, headers, odd = 0, 0, 0, []
+          for l in locs:
+              code, lid = l["attributes"]["locale"], l["id"]
+              for st in get_all(f"/v1/appStoreVersionLocalizations/{lid}/appScreenshotSets?limit=30"):
+                  if st["attributes"]["screenshotDisplayType"] != "APP_IPHONE_67":
+                      continue
+                  got = [(h["attributes"].get("assetDeliveryState") or {}).get("state")
+                         for h in get_all(f"/v1/appScreenshotSets/{st['id']}/appScreenshots?limit=20")]
+                  shots += got.count("COMPLETE")
+                  if got != ["COMPLETE"] * 6:
+                      odd.append(f"{code} screenshots {got}")
+              for p in get_all(f"/v1/appStoreVersionLocalizations/{lid}/placements?include=image&limit=50"):
+                  kind = p["attributes"].get("placementType")
+                  if kind not in ("APP_STORE_SEARCH_RESULTS_ASSET", "PRODUCT_PAGE_HEADER_ASSET"):
+                      continue
+                  image = (p["relationships"].get("image", {}).get("data") or {}).get("id")
+                  state = req("GET", f"/v1/appAssetLibraryImages/{image}")["data"]["attributes"].get("state")
+                  if state == "FAILED":
+                      odd.append(f"{code} {kind} image FAILED")
+                  elif kind == "APP_STORE_SEARCH_RESULTS_ASSET":
+                      banners += 1
+                  else:
+                      headers += 1
+          print(f"AUDIT languages {len(locs)} screenshots {shots} search banners {banners} headers {headers}")
+          for line in odd[:40]:
+              print("AUDIT odd", line)
           print(f"Done. {len(failures)} problem(s).")
           for f in failures:
               print("  -", f)
