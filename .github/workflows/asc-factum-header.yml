@@ -1,0 +1,231 @@
+name: ASC Factum Page Header
+
+# Puts the header picture on the four English listings of the editable version.
+# Submits nothing for review.
+on:
+  workflow_dispatch:
+  push:
+    branches:
+      - claude/friendly-cray-5ktlhp
+    paths:
+      - .github/workflows/asc-factum-header.yml
+
+permissions:
+  contents: read
+  actions: read
+
+jobs:
+  header:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    env:
+      ASC_KEY_ID: ${{ secrets.ASC_KEY_ID }}
+      ASC_ISSUER_ID: ${{ secrets.ASC_ISSUER_ID }}
+      ASC_KEY_P8: ${{ secrets.ASC_KEY_P8 }}
+      GH_TOKEN: ${{ github.token }}
+      APP_ID: "6852703518"
+      CI_SHOTS_RUN_ID: "52201146818"
+      BUILD_NUMBER: "2612280818"
+      PYTHONUNBUFFERED: "1"
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Install Noto fonts & Python deps
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq fonts-noto-core fonts-noto-cjk >/dev/null
+          pip install --quiet pyjwt==2.* cryptography
+
+      - name: Install Playwright & Chromium
+        run: |
+          npm install --no-save playwright >/dev/null
+          npx playwright install chromium >/dev/null
+          npx playwright install-deps chromium >/dev/null 2>&1 || true
+
+      - name: Download simulator screenshots
+        run: |
+          mkdir -p "$RUNNER_TEMP/ci-shots"
+          gh run download "$CI_SHOTS_RUN_ID" -R "${{ github.repository }}" -n screenshots-default -D "$RUNNER_TEMP/ci-shots"
+
+      - name: Render the header
+        run: |
+          pip install --quiet pillow
+          NODE_PATH="$PWD/node_modules" node scripts/render_store_assets.js . "$RUNNER_TEMP/ci-shots" "$RUNNER_TEMP/store-assets" --parts header
+          python3 -c "from PIL import Image;p='$RUNNER_TEMP/store-assets/header/header-3840x1646';im=Image.open(p+'.jpg').convert('RGB');print(im.size,im.mode);im.save(p+'.png');im.save(p+'-q85.jpg',quality=85,progressive=False,subsampling=0)"
+          ls -la "$RUNNER_TEMP/store-assets/header"
+
+      - name: Upload and place it (NO SUBMIT)
+        run: |
+          python3 - <<'PY'
+          import base64, hashlib, json, os, pathlib, re, time, urllib.error, urllib.request
+          import jwt
+
+          raw = os.environ["ASC_KEY_P8"].strip()
+          pem = raw.replace("\\n", "\n") if "BEGIN" in raw else base64.b64decode(re.sub(r"\s+", "", raw)).decode("utf-8")
+          API = "https://api.appstoreconnect.apple.com"
+          APP_ID = os.environ["APP_ID"]
+          ASSETS = pathlib.Path(os.environ["RUNNER_TEMP"]) / "store-assets"
+          _tok_box = {"tok": "", "exp": 0}
+
+          def token():
+              now = int(time.time())
+              if now >= _tok_box["exp"] - 120:
+                  _tok_box["exp"] = now + 1000
+                  _tok_box["tok"] = jwt.encode(
+                      {"iss": os.environ["ASC_ISSUER_ID"], "iat": now, "exp": _tok_box["exp"], "aud": "appstoreconnect-v1"},
+                      pem, algorithm="ES256", headers={"kid": os.environ["ASC_KEY_ID"], "typ": "JWT"},
+                  )
+              return _tok_box["tok"]
+
+          def req(method, path, body=None, allow_error=False, retries=7):
+              url = path if path.startswith("http") else API + path
+              data = json.dumps(body).encode("utf-8") if body is not None else None
+              for attempt in range(retries):
+                  headers = {"Authorization": "Bearer " + token()}
+                  if data is not None:
+                      headers["Content-Type"] = "application/json"
+                  r = urllib.request.Request(url, data=data, headers=headers, method=method)
+                  try:
+                      with urllib.request.urlopen(r, timeout=90) as resp:
+                          raw_b = resp.read()
+                          return json.loads(raw_b) if raw_b else {}
+                  except urllib.error.HTTPError as e:
+                      msg = e.read().decode("utf-8", "ignore")
+                      if e.code == 429 and attempt < retries - 1:
+                          ra = e.headers.get("Retry-After")
+                          wait = int(ra) + 2 if (ra and ra.isdigit()) else min(65, 10 * (attempt + 1))
+                          print(f"  [429] {method} {path[:70]} sleep {wait}s")
+                          time.sleep(wait)
+                          continue
+                      if e.code in (500, 502, 503, 504) and attempt < retries - 1:
+                          time.sleep(2 ** attempt + 2)
+                          continue
+                      if allow_error:
+                          return {"_error": e.code, "_msg": msg[:600]}
+                      raise RuntimeError(f"{method} {path}: HTTP {e.code} {msg[:900]}")
+                  except Exception as e:
+                      if attempt < retries - 1:
+                          time.sleep(2 ** attempt + 2)
+                          continue
+                      if allow_error:
+                          return {"_error": -1, "_msg": str(e)}
+                      raise
+
+          def get_all(path):
+              out, url = [], path
+              while url:
+                  d = req("GET", url)
+                  out.extend(d.get("data", []))
+                  url = d.get("links", {}).get("next")
+              return out
+
+          def upload_ops(ops, data_bytes):
+              for op in ops:
+                  chunk = data_bytes[op["offset"]:op["offset"] + op["length"]]
+                  hdrs = {h["name"]: h["value"] for h in op.get("requestHeaders", [])}
+                  r = urllib.request.Request(op["url"], data=chunk, headers=hdrs, method=op["method"])
+                  with urllib.request.urlopen(r, timeout=180) as resp:
+                      resp.read()
+
+          def ensure_screenshot_set(parent_rel_key, parent_type, parent_id, display_type, list_url):
+              sets = get_all(list_url)
+              for s in sets:
+                  if s["attributes"]["screenshotDisplayType"] == display_type:
+                      return s["id"]
+              body = {
+                  "data": {
+                      "type": "appScreenshotSets",
+                      "attributes": {"screenshotDisplayType": display_type},
+                      "relationships": {parent_rel_key: {"data": {"type": parent_type, "id": parent_id}}},
+                  }
+              }
+              return req("POST", "/v1/appScreenshotSets", body)["data"]["id"]
+
+          def upload_screenshot_file(set_id, img_path):
+              data_bytes = img_path.read_bytes()
+              md5 = hashlib.md5(data_bytes).hexdigest()
+              res = req("POST", "/v1/appScreenshots", {
+                  "data": {
+                      "type": "appScreenshots",
+                      "attributes": {"fileName": img_path.name, "fileSize": len(data_bytes)},
+                      "relationships": {"appScreenshotSet": {"data": {"type": "appScreenshotSets", "id": set_id}}},
+                  }
+              }, allow_error=True)
+              if "_error" in res:
+                  return False, res
+              sid = res["data"]["id"]
+              upload_ops(res["data"]["attributes"]["uploadOperations"], data_bytes)
+              done = req("PATCH", f"/v1/appScreenshots/{sid}", {
+                  "data": {"type": "appScreenshots", "id": sid, "attributes": {"uploaded": True, "sourceFileChecksum": md5}}
+              }, allow_error=True)
+              return ("_error" not in done), done
+
+          library = req("GET", f"/v1/apps/{APP_ID}/assetLibrary")["data"]["id"]
+          images = get_all(f"/v1/appAssetLibraries/{library}/images?limit=200")
+          for im in images:
+              a = im["attributes"]
+              if "header" in a["referenceName"].lower():
+                  print("library", a["referenceName"], json.dumps({k: v for k, v in a.items() if k not in ("uploadOperations", "imageAsset", "referenceName")})[:700])
+
+          def upload(path):
+              data_bytes = path.read_bytes()
+              name = f"header {path.name} {hashlib.md5(data_bytes).hexdigest()[:8]}"[:60]
+              for im in images:
+                  if im["attributes"]["referenceName"] == name and im["attributes"].get("state") not in ("FAILED",):
+                      return im["id"], im["attributes"]
+              r = req("POST", "/v1/appAssetLibraryImages", {"data": {
+                  "type": "appAssetLibraryImages",
+                  "attributes": {"fileName": path.name, "fileSize": len(data_bytes), "referenceName": name, "category": "CREATIVE_ASSETS"},
+                  "relationships": {"assetLibrary": {"data": {"type": "appAssetLibraries", "id": library}}}}}, allow_error=True)
+              if "_error" in r:
+                  print("create refused", r["_msg"]); return None, {}
+              iid = r["data"]["id"]
+              upload_ops(r["data"]["attributes"]["uploadOperations"], data_bytes)
+              req("PATCH", f"/v1/appAssetLibraryImages/{iid}", {"data": {
+                  "type": "appAssetLibraryImages", "id": iid, "attributes": {"uploaded": True}}})
+              a = {}
+              for _ in range(90):
+                  a = req("GET", f"/v1/appAssetLibraryImages/{iid}")["data"]["attributes"]
+                  seen = a.get("state") or (a.get("assetDeliveryState") or {}).get("state")
+                  if seen not in ("AWAITING_UPLOAD", "UPLOAD_COMPLETE", "PROCESSING"):
+                      break
+                  time.sleep(5)
+              print(path.name, "->", json.dumps({k: v for k, v in a.items() if k not in ("uploadOperations", "imageAsset")})[:900])
+              return iid, a
+
+          ver = get_all(f"/v1/apps/{APP_ID}/appStoreVersions?filter[platform]=IOS&limit=5")[0]
+          locs = {l["attributes"]["locale"]: l["id"] for l in get_all(f"/v1/appStoreVersions/{ver['id']}/appStoreVersionLocalizations?limit=100")}
+          english = ["en-US", "en-GB", "en-CA", "en-AU"]
+
+          def place(image):
+              ok = 0
+              for code in english:
+                  old = get_all(f"/v1/appStoreVersionLocalizations/{locs[code]}/placements?filter[placementType]=PRODUCT_PAGE_HEADER_ASSET&include=image")
+                  for p in old:
+                      req("DELETE", f"/v1/appAssetLibraryPlacements/{p['id']}", allow_error=True)
+                  r = req("POST", "/v1/appAssetLibraryPlacements", {"data": {
+                      "type": "appAssetLibraryPlacements", "attributes": {"placementType": "PRODUCT_PAGE_HEADER_ASSET"},
+                      "relationships": {"image": {"data": {"type": "appAssetLibraryImages", "id": image}},
+                                        "appStoreVersionLocalization": {"data": {"type": "appStoreVersionLocalizations", "id": locs[code]}}}}},
+                      allow_error=True)
+                  if "_error" in r:
+                      print(" ", code, "refused:", r["_msg"][:400])
+                  else:
+                      ok += 1
+              return ok
+
+          root = ASSETS / "header"
+          placed = 0
+          for name in ("header-3840x1646.png", "header-3840x1646-q85.jpg"):
+              iid, attrs = upload(root / name)
+              if iid and attrs.get("state") != "FAILED":
+                  placed = place(iid)
+              if placed == 4:
+                  print("NEW header placed", name); break
+          if placed != 4:
+              old = next((im["id"] for im in images if im["attributes"]["referenceName"] == "Factum Header 21x9"), None)
+              placed = place(old) if old else 0
+              print("RESTORED previous header:", placed, "of 4")
+          print("Done.", placed, "of 4")
+          raise SystemExit(0 if placed == 4 else 1)
+          PY
