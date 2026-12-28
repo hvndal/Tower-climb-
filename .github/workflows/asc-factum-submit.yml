@@ -1,0 +1,174 @@
+name: ASC Factum Submit For Review
+
+# Submits the version with its subscriptions and custom pages. Stops before submitting if a
+# subscription cannot go with it.
+on:
+  workflow_dispatch:
+  push:
+    branches:
+      - claude/friendly-cray-5ktlhp
+    paths:
+      - .github/workflows/asc-factum-submit.yml
+
+permissions:
+  contents: read
+
+jobs:
+  submit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    env:
+      ASC_KEY_ID: ${{ secrets.ASC_KEY_ID }}
+      ASC_ISSUER_ID: ${{ secrets.ASC_ISSUER_ID }}
+      ASC_KEY_P8: ${{ secrets.ASC_KEY_P8 }}
+      APP_ID: "6852703518"
+      GROUP_ID: "22765419"
+      PYTHONUNBUFFERED: "1"
+    steps:
+      - run: pip install --quiet pyjwt==2.* cryptography
+      - name: Submit for review
+        run: |
+          python3 - <<'PY'
+          import base64, hashlib, json, os, pathlib, re, time, urllib.error, urllib.request
+          import jwt
+
+          raw = os.environ["ASC_KEY_P8"].strip()
+          pem = raw.replace("\\n", "\n") if "BEGIN" in raw else base64.b64decode(re.sub(r"\s+", "", raw)).decode("utf-8")
+          API = "https://api.appstoreconnect.apple.com"
+          APP_ID = os.environ["APP_ID"]
+          _tok_box = {"tok": "", "exp": 0}
+
+          def token():
+              now = int(time.time())
+              if now >= _tok_box["exp"] - 120:
+                  _tok_box["exp"] = now + 1000
+                  _tok_box["tok"] = jwt.encode(
+                      {"iss": os.environ["ASC_ISSUER_ID"], "iat": now, "exp": _tok_box["exp"], "aud": "appstoreconnect-v1"},
+                      pem, algorithm="ES256", headers={"kid": os.environ["ASC_KEY_ID"], "typ": "JWT"},
+                  )
+              return _tok_box["tok"]
+
+          def req(method, path, body=None, allow_error=False, retries=7):
+              url = path if path.startswith("http") else API + path
+              data = json.dumps(body).encode("utf-8") if body is not None else None
+              for attempt in range(retries):
+                  headers = {"Authorization": "Bearer " + token()}
+                  if data is not None:
+                      headers["Content-Type"] = "application/json"
+                  r = urllib.request.Request(url, data=data, headers=headers, method=method)
+                  try:
+                      with urllib.request.urlopen(r, timeout=90) as resp:
+                          raw_b = resp.read()
+                          return json.loads(raw_b) if raw_b else {}
+                  except urllib.error.HTTPError as e:
+                      msg = e.read().decode("utf-8", "ignore")
+                      if e.code == 429 and attempt < retries - 1:
+                          ra = e.headers.get("Retry-After")
+                          wait = int(ra) + 2 if (ra and ra.isdigit()) else min(65, 10 * (attempt + 1))
+                          print(f"  [429] {method} {path[:70]} sleep {wait}s")
+                          time.sleep(wait)
+                          continue
+                      if e.code in (500, 502, 503, 504) and attempt < retries - 1:
+                          time.sleep(2 ** attempt + 2)
+                          continue
+                      if allow_error:
+                          return {"_error": e.code, "_msg": msg[:600]}
+                      raise RuntimeError(f"{method} {path}: HTTP {e.code} {msg[:900]}")
+                  except Exception as e:
+                      if attempt < retries - 1:
+                          time.sleep(2 ** attempt + 2)
+                          continue
+                      if allow_error:
+                          return {"_error": -1, "_msg": str(e)}
+                      raise
+
+          def get_all(path):
+              out, url = [], path
+              while url:
+                  d = req("GET", url)
+                  out.extend(d.get("data", []))
+                  url = d.get("links", {}).get("next")
+              return out
+
+          GROUP = os.environ["GROUP_ID"]
+          OPEN = ("PREPARE_FOR_SUBMISSION", "DEVELOPER_REJECTED", "READY_TO_SUBMIT", "READY_FOR_REVIEW", "REJECTED", "METADATA_REJECTED")
+
+          def why(r):
+              try:
+                  out = []
+                  for e in json.loads(r.get("_msg", ""))["errors"]:
+                      out.append(e.get("detail", ""))
+                      for group in (e.get("meta", {}).get("associatedErrors", {}) or {}).values():
+                          out += [x.get("detail", "") for x in group]
+                  return "; ".join(out)[:600]
+              except (ValueError, KeyError):
+                  return r.get("_msg", "")[:600]
+
+          ver = get_all(f"/v1/apps/{APP_ID}/appStoreVersions?filter[platform]=IOS&limit=5")[0]
+          build = req("GET", f"/v1/appStoreVersions/{ver['id']}/build").get("data") or {}
+          print("version", ver["attributes"]["appStoreState"], "build", build.get("attributes", {}).get("version"))
+          if ver["attributes"]["appStoreState"] not in ("PREPARE_FOR_SUBMISSION", "DEVELOPER_REJECTED", "READY_FOR_REVIEW") or not build:
+              raise SystemExit("Version is not ready; nothing changed.")
+
+          def latest_open(path, label):
+              r = req("GET", path, allow_error=True)
+              if "_error" in r:
+                  print(label, "versions unreadable:", why(r)); return None
+              states = [(v["id"], v["attributes"].get("state")) for v in r.get("data", [])]
+              print(label, "versions", [s for _, s in states])
+              return next((i for i, s in states if s in OPEN), None)
+
+          wanted = []  # (label, relationship, type, id, required)
+          gv = latest_open(f"/v1/subscriptionGroups/{GROUP}/versions?limit=10", "group")
+          wanted.append(("subscription group", "subscriptionGroupVersion", "subscriptionGroupVersions", gv, True))
+          for sub in get_all(f"/v1/subscriptionGroups/{GROUP}/subscriptions?limit=20"):
+              a = sub["attributes"]
+              print("subscription", a.get("productId"), a.get("state"))
+              sv = latest_open(f"/v1/subscriptions/{sub['id']}/versions?limit=10", a.get("productId"))
+              wanted.append((a.get("productId"), "subscriptionVersion", "subscriptionVersions", sv, True))
+          wanted.append(("app version 1.0", "appStoreVersion", "appStoreVersions", ver["id"], True))
+          for page in get_all(f"/v1/apps/{APP_ID}/appCustomProductPages?limit=20"):
+              pv = latest_open(f"/v1/appCustomProductPages/{page['id']}/appCustomProductPageVersions?limit=10", page["attributes"]["name"])
+              wanted.append((page["attributes"]["name"], "appCustomProductPageVersion", "appCustomProductPageVersions", pv, False))
+
+          drafts = req("GET", f"/v1/reviewSubmissions?filter[app]={APP_ID}&filter[state]=READY_FOR_REVIEW&filter[platform]=IOS").get("data", [])
+          if drafts:
+              sid = drafts[0]["id"]
+              print("using the draft submission", sid)
+          else:
+              r = req("POST", "/v1/reviewSubmissions", {"data": {"type": "reviewSubmissions", "attributes": {"platform": "IOS"},
+                  "relationships": {"app": {"data": {"type": "apps", "id": APP_ID}}}}})
+              sid = r["data"]["id"]
+              print("new draft submission", sid)
+
+          missing = []
+          for label, rel, kind, item, required in wanted:
+              if not item:
+                  print("  NOT ADDED", label, "- no version open for submission")
+                  if required:
+                      missing.append(label)
+                  continue
+              r = req("POST", "/v1/reviewSubmissionItems", {"data": {"type": "reviewSubmissionItems", "relationships": {
+                  "reviewSubmission": {"data": {"type": "reviewSubmissions", "id": sid}},
+                  rel: {"data": {"type": kind, "id": item}}}}}, allow_error=True)
+              if "_error" in r:
+                  reason = why(r)
+                  already = "already" in reason.lower()
+                  print("  " + ("already in" if already else "NOT ADDED"), label, "-", reason)
+                  if required and not already:
+                      missing.append(label)
+              else:
+                  print("  added", label)
+
+          print("items in the draft:", len(get_all(f"/v1/reviewSubmissions/{sid}/items?limit=50")))
+          if missing:
+              raise SystemExit(f"NOT SUBMITTED: these have to go with the app and could not be added: {missing}")
+          r = req("PATCH", f"/v1/reviewSubmissions/{sid}", {"data": {"type": "reviewSubmissions", "id": sid,
+              "attributes": {"submitted": True}}}, allow_error=True)
+          if "_error" in r:
+              raise SystemExit("NOT SUBMITTED: " + why(r))
+          time.sleep(20)
+          print("submission", req("GET", f"/v1/reviewSubmissions/{sid}")["data"]["attributes"]["state"])
+          print("version", req("GET", f"/v1/appStoreVersions/{ver['id']}")["data"]["attributes"]["appStoreState"])
+          print("SUBMITTED")
+          PY
