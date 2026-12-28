@@ -208,7 +208,7 @@ function searchFilmHtml(shotCfg, text, lang) {
   const useArchivo = !complex && !/^(el|ru|uk|cs|sk|pl|hu|ro|hr|tr|vi|da|fi|no|sv)/.test(lang);
   const finalFam = useArchivo ? `Ar,${fam}` : fam;
   const ls = complex ? '0' : '-.022em';
-  const lh = /^(ar|he|ur|hi|bn|pa|gu|or|ta|te|kn|ml|mr|th)/.test(lang) ? '1.24' : '1.08';
+  const lh = lang === 'ur' ? '1.7' : /^(ar|he|ur|hi|bn|pa|gu|or|ta|te|kn|ml|mr|th)/.test(lang) ? '1.24' : '1.08';
 
   return `<!doctype html><html lang="${lang}"><meta charset="utf-8"><style>
     ${odiaFace}

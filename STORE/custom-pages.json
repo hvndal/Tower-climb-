@@ -1674,12 +1674,15 @@
   },
   "keywords": {
    "run": [
-    "ম্যারাথন",
-    "trail"
+    "running",
+    "jogging",
+    "map"
    ],
    "steps": [
     "পেডোমিটার",
-    "দূরত্ব"
+    "pedometer",
+    "walking",
+    "distance"
    ],
    "stairs": [
     "সিঁড়ি"
@@ -1711,18 +1714,19 @@
   },
   "keywords": {
    "run": [
-    "મેરેથોન",
-    "trail",
-    "pace",
-    "cardio"
+    "running",
+    "jogging",
+    "map"
    ],
    "steps": [
     "પેડોમીટર",
-    "અંતર"
+    "pedometer",
+    "walking",
+    "distance",
+    "kadam"
    ],
    "stairs": [
-    "સીડી",
-    "summit"
+    "સીડી"
    ]
   }
  },
@@ -1751,13 +1755,14 @@
   },
   "keywords": {
    "run": [
-    "ಮ್ಯಾರಥಾನ್",
-    "trail",
-    "pace",
-    "cardio"
+    "running",
+    "jogging"
    ],
    "steps": [
-    "ಪೆಡೋಮೀಟರ್"
+    "ಪೆಡೋಮೀಟರ್",
+    "pedometer",
+    "walking",
+    "distance"
    ],
    "stairs": [
     "ಮೆಟ್ಟಿಲು"
@@ -1789,19 +1794,17 @@
   },
   "keywords": {
    "run": [
-    "മാരത്തൺ",
-    "trail",
-    "pace",
-    "cardio"
+    "running",
+    "jogging"
    ],
    "steps": [
     "പെഡോമീറ്റർ",
-    "ദൂരം"
+    "ദൂരം",
+    "pedometer",
+    "walking",
+    "distance"
    ],
-   "stairs": [
-    "summit",
-    "tower"
-   ]
+   "stairs": []
   }
  },
  "mr": {
@@ -1829,14 +1832,15 @@
   },
   "keywords": {
    "run": [
-    "मॅरेथॉन",
-    "trail",
-    "pace",
-    "cardio"
+    "running",
+    "jogging",
+    "map"
    ],
    "steps": [
     "पेडोमीटर",
-    "अंतर"
+    "pedometer",
+    "walking",
+    "distance"
    ],
    "stairs": [
     "पायऱ्या"
@@ -1868,18 +1872,18 @@
   },
   "keywords": {
    "run": [
-    "ମାରାଥନ",
-    "trail",
-    "pace",
-    "cardio"
+    "running",
+    "jogging",
+    "map"
    ],
    "steps": [
     "ପେଡୋମିଟର",
-    "ଦୂରତା"
+    "pedometer",
+    "walking",
+    "distance"
    ],
    "stairs": [
-    "ପାହାଚ",
-    "summit"
+    "ପାହାଚ"
    ]
   }
  },
@@ -1909,22 +1913,18 @@
   "keywords": {
    "run": [
     "daur",
-    "trail",
-    "pace",
-    "cardio",
-    "outdoor"
+    "running",
+    "jogging",
+    "map"
    ],
    "steps": [
     "pedometer",
     "kadam",
     "sair",
-    "turna",
-    "walk"
+    "walking",
+    "distance"
    ],
-   "stairs": [
-    "summit",
-    "tower"
-   ]
+   "stairs": []
   }
  },
  "sl": {
@@ -1995,14 +1995,16 @@
   },
   "keywords": {
    "run": [
-    "மாரத்தான்",
-    "trail",
-    "pace",
-    "cardio"
+    "running",
+    "jogging",
+    "map",
+    "hike"
    ],
    "steps": [
     "பெடோமீட்டர்",
-    "தூரம்"
+    "pedometer",
+    "walking",
+    "distance"
    ],
    "stairs": []
   }
@@ -2032,14 +2034,15 @@
   },
   "keywords": {
    "run": [
-    "మారథాన్",
-    "trail",
-    "pace",
-    "cardio"
+    "running",
+    "jogging",
+    "map"
    ],
    "steps": [
     "పెడోమీటర్",
-    "దూరం"
+    "pedometer",
+    "walking",
+    "distance"
    ],
    "stairs": [
     "మెట్లు"
@@ -2071,16 +2074,16 @@
   },
   "keywords": {
    "run": [
-    "میراتھن",
-    "راستہ",
-    "trail",
-    "pace",
-    "cardio"
+    "running",
+    "jogging",
+    "map"
    ],
    "steps": [
     "پیڈومیٹر",
     "فاصلہ",
-    "کلومیٹر"
+    "pedometer",
+    "walking",
+    "distance"
    ],
    "stairs": [
     "منزلیں"

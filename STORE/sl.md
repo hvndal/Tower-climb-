@@ -2,8 +2,6 @@
 
 **NEEDS NATIVE REVIEW**
 
-Do not publish until the app itself ships this language (today the app's screens are in English only).
-
 Shown in: Slovenia
 
 ## Name
@@ -16,24 +14,24 @@ Hoja, stopnice, GPS poti
 pedometer,sprehod,razdalja,nadstropja,maraton,kilometri,pohod,zemljevid,znamenitosti,trail,pace
 
 ## Promotional text
-Danes ste naredili nekaj velikega. Poglejte, kateremu resničnemu podvigu ustrezajo vaši koraki, tek ali stopnice.
+Danes ti je uspelo nekaj velikega. Poglej, kateremu resničnemu dosežku ustrezajo tvoji koraki, tek ali stopnice, na primer višini Koloseja.
 
 ## Description
-Danes ste naredili nekaj velikega. Factum vam pove, kaj.
+Danes ti je uspelo nekaj velikega. Factum ti pove, kaj.
 
-Koraki, teki, sprehodi in stopnice postanejo resnični podvigi: povzpnite se 16 nadstropij in naredili ste en Kolosej.
+Tvoje korake, teke, sprehode in vzpone po stopnicah spremeni v resnične dosežke: povzpni se 16 nadstropij in za tabo je višina Koloseja.
 
-DANES: z vašim dovoljenjem Factum bere korake, razdaljo in nadstropja iz Applove aplikacije Zdravje. Nič ni treba zagnati, vsako dejstvo ima vir.
+DANES: s tvojim dovoljenjem Factum iz Applove aplikacije Zdravje prebere korake, razdaljo in prehojena nadstropja. Ničesar ti ni treba zagnati. Vsako dejstvo ima naveden vir.
 
-GREMO: začnite tek ali hojo z GPS in spremljajte odštevanje do naslednjega podviga. Na koncu vidite pot na zemljevidu.
+GREMO: začni tek ali hojo z GPS in med potjo spremljaj odštevanje do naslednjega dosežka. Ko končaš, si oglej pot na zemljevidu.
 
-TEDEN IN ZBIRKA: tedenski pregled, vaši podvigi in slike za deljenje.
+TVOJ TEDEN IN ZBIRKA: prejmi tedenski povzetek, shrani svoje dosežke in jih deli kot slike.
 
-BREZPLAČNO: današnji podvig, GPS aktivnosti z odštevanjem in potjo, vaš teden, 30 dni Zbirke in en pripomoček.
+BREZPLAČNO: današnji dosežek, teki in hoje z GPS z odštevanjem v živo in potjo, tvoj teden, zadnjih 30 dni Zbirke in en pripomoček za domači zaslon.
 
-FACTUM PRO (naročnina s samodejnim podaljšanjem: mesečna, 6-mesečna ali letna): vsa zgodovina, mesec in leto, cilji, glasovno odštevanje, celotna aplikacija za Apple Watch s komplikacijami, vsi pripomočki in dodatni slogi. Prekličete v Nastavitvah.
+FACTUM PRO (naročnina s samodejnim podaljševanjem: mesečna, 6-mesečna ali letna): celotna zgodovina, dosežki meseca in leta, ciljni dosežki, glasovno odštevanje, celotna aplikacija za Apple Watch z dodatki na številčnici, vsi pripomočki in več slogov za deljenje. Podaljšuje se, dokler je ne prekličeš v Nastavitvah.
 
-ZASEBNOST: brez računa, oglasov in sledenja. Podatki ostanejo na vaših napravah.
+ZASEBNOST: brez računa, brez oglasov, brez sledenja. Tvoji podatki iz Zdravja ostanejo na tvojih napravah. V načinu za voziček se štejejo potiski.
 
 SUBSCRIPTION TERMS: Factum Pro (Monthly, 6 Months, or Yearly) is an auto-renewable subscription. Payment is charged to your Apple Account at confirmation of purchase (or after any eligible free trial ends). Subscriptions automatically renew unless canceled at least 24 hours before the end of the current period. Manage or cancel anytime in App Store Account Settings.
 
@@ -43,8 +41,8 @@ Terms: https://www.mander.tech/apps/factum/terms
 Support: https://www.mander.tech/apps/factum/support
 
 ## Screenshot headlines
-1. Vaši koraki kot resničen podvig
-2. Tek z GPS in odštevanjem
-3. Vsake stopnice polnijo Zbirko
+1. Tvoji koraki kot resničen dosežek
+2. Tek z GPS: odštevanje do znamenitosti
+3. Vsak vzpon po stopnicah polni tvojo Zbirko
 
 Shots: 1 = the real Today screen; 2 = a live GPS run on Go; 3 = Collection.
