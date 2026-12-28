@@ -11,7 +11,7 @@
  "go.start.detail.target": "%@ od začetka. Štejejo tudi dosežki na poti.",
  "go.location.denied": "Lokacija je izklopljena, zato ni zemljevida. Razdalja se meri po korakih.",
  "go.location.openSettings": "Odpri Nastavitve",
- "go.target.button.justGo": "Kar tako",
+ "go.target.button.justGo": "Kar začni",
  "go.target.button.hint": "Izberi ciljni dosežek.",
  "go.target.locked": "Izbira ciljnega dosežka je del Factum Pro.",
  "go.target.title": "Ciljni dosežek",

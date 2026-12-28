@@ -132,7 +132,7 @@
  "recap.mark.balloons": "baloane meteo",
  "recap.mark.space": "spațiu",
  "recap.mark.whale": "recordul balenelor",
- "recap.mark.ocean": "adâncimea medie",
+ "recap.mark.ocean": "adâncimea medie a mării",
  "recap.climb.about_height": "circa %@",
  "recap.hour.headline": "Ai prins viață la %@.",
  "recap.hour.lime": "la %@",
@@ -238,7 +238,7 @@
    "other": "împingeri"
   }
  },
- "recap.share.total.bestday": "cea mai bună",
+ "recap.share.total.bestday": "ziua de vârf",
  "recap.share.mark.hide": "Ascunde sigla Factum",
  "recap.share.mark.show": "Arată sigla Factum",
  "recap.name.title": "Cum să-ți spunem?",

@@ -24,7 +24,7 @@
    "you": "Kamu menyeberangi Tower Bridge lebih dari {n} kali.",
    "me": "Aku menyeberangi Tower Bridge lebih dari {n} kali."
   },
-  "detail": "Sekitar 942 kaki, belum termasuk jalan yang menuju ke sana."
+  "detail": "Sekitar 287 meter, belum termasuk jalan yang menuju ke sana."
  },
  "football_pitch_lap": {
   "exact": {
@@ -78,7 +78,7 @@
    "you": "Kamu menyeberangi Jembatan Dom Luís I di Porto lebih dari {n} kali.",
    "me": "Aku menyeberangi Jembatan Dom Luís I di Porto lebih dari {n} kali."
   },
-  "detail": "Itu dek atasnya. Dek bawahnya hanya 564 kaki."
+  "detail": "Itu dek atasnya. Dek bawahnya hanya 172 meter."
  },
  "running_track_lap": {
   "exact": {
@@ -159,7 +159,7 @@
    "you": "Kamu menyeberangi Jembatan Charles di Praha lebih dari {n} kali.",
    "me": "Aku menyeberangi Jembatan Charles di Praha lebih dari {n} kali."
   },
-  "detail": "Sekitar 1.693 kaki melintasi Sungai Vltava di Praha."
+  "detail": "Sekitar 516 meter melintasi Sungai Vltava di Praha."
  },
  "colosseum_lap": {
   "exact": {
@@ -186,7 +186,7 @@
    "you": "Kamu mengelilingi Koloseum lebih dari {n} kali.",
    "me": "Aku mengelilingi Koloseum lebih dari {n} kali."
   },
-  "detail": "Angka yang diterbitkan untuk satu putaran berkisar 1.719 sampai 1.788 kaki."
+  "detail": "Angka yang diterbitkan untuk satu putaran berkisar 524 sampai 545 meter."
  },
  "erasmus_bridge_length": {
   "exact": {
@@ -213,7 +213,7 @@
    "you": "Kamu menyeberangi Jembatan Erasmus di Rotterdam lebih dari {n} kali.",
    "me": "Aku menyeberangi Jembatan Erasmus di Rotterdam lebih dari {n} kali."
   },
-  "detail": "Seluruh jembatan. Bentang utamanya saja 935 kaki."
+  "detail": "Seluruh jembatan. Bentang utamanya saja 285 meter."
  },
  "great_pyramid_lap": {
   "exact": {
@@ -267,7 +267,7 @@
    "you": "Kamu menempuh jarak sepanjang Strøget di Kopenhagen lebih dari {n} kali.",
    "me": "Aku menempuh jarak sepanjang Strøget di Kopenhagen lebih dari {n} kali."
   },
-  "detail": "Kira-kira 0,7 mil jalan pertokoan di Kopenhagen."
+  "detail": "Kira-kira 1,1 km jalan pertokoan di Kopenhagen."
  },
  "sydney_harbour_bridge_length": {
   "exact": {
@@ -294,7 +294,7 @@
    "you": "Kamu menyeberangi Jembatan Pelabuhan Sydney lebih dari {n} kali.",
    "me": "Aku menyeberangi Jembatan Pelabuhan Sydney lebih dari {n} kali."
   },
-  "detail": "Itu seluruh jembatan. Lengkungannya sendiri membentang 1.654 kaki."
+  "detail": "Itu seluruh jembatan. Lengkungannya sendiri membentang 504 meter."
  },
  "la_rambla_length": {
   "exact": {
@@ -375,7 +375,7 @@
    "you": "Kamu menyeberangi Jembatan Brooklyn lebih dari {n} kali.",
    "me": "Aku menyeberangi Jembatan Brooklyn lebih dari {n} kali."
   },
-  "detail": "Sekitar 6.020 kaki, meski beberapa pengukuran dari Centre Street sedikit lebih pendek."
+  "detail": "Sekitar 1.834 meter, meski beberapa pengukuran dari Centre Street sedikit lebih pendek."
  },
  "golden_gate_length": {
   "exact": {
@@ -429,7 +429,7 @@
    "you": "Kamu menyusuri sepanjang Pantai Copacabana lebih dari {n} kali.",
    "me": "Aku menyusuri sepanjang Pantai Copacabana lebih dari {n} kali."
   },
-  "detail": "Termasuk Pantai Leme di sebelahnya. Copacabana sendiri sekitar 1,9 mil."
+  "detail": "Termasuk Pantai Leme di sebelahnya. Copacabana sendiri sekitar 3 km."
  },
  "oresund_bridge_length": {
   "exact": {
@@ -510,7 +510,7 @@
    "you": "Kamu menempuh jarak sepanjang Paseo de la Reforma di Mexico City lebih dari {n} kali.",
    "me": "Aku menempuh jarak sepanjang Paseo de la Reforma di Mexico City lebih dari {n} kali."
   },
-  "detail": "Seluruh jalan rayanya. Proyek pertamanya hanya 2 mil."
+  "detail": "Seluruh jalan rayanya. Proyek pertamanya hanya 3,15 km."
  },
  "seoul_city_wall_lap": {
   "exact": {
@@ -537,7 +537,7 @@
    "you": "Kamu mengelilingi tembok kota lama Seoul lebih dari {n} kali.",
    "me": "Aku mengelilingi tembok kota lama Seoul lebih dari {n} kali."
   },
-  "detail": "Tembok aslinya. Sekitar 9 mil telah dilestarikan atau dipulihkan."
+  "detail": "Tembok aslinya. Sekitar 14,5 km telah dilestarikan atau dipulihkan."
  },
  "afsluitdijk_length": {
   "exact": {
@@ -564,7 +564,7 @@
    "you": "Kamu menyeberangi Afsluitdijk lebih dari {n} kali.",
    "me": "Aku menyeberangi Afsluitdijk lebih dari {n} kali."
   },
-  "detail": "Sekitar 19,9 mil tanggul dan jalan, dengan air di kedua sisinya."
+  "detail": "Sekitar 32 km tanggul dan jalan, dengan air di kedua sisinya."
  },
  "manhattan_lap": {
   "exact": {
@@ -622,7 +622,7 @@
    "you": "Kamu naik kira-kira setinggi Gerbang Brandenburg.",
    "me": "Aku naik kira-kira setinggi Gerbang Brandenburg."
   },
-  "detail": "Sekitar 85 kaki sampai puncaknya. Tingginya saja."
+  "detail": "Sekitar 26 meter sampai puncaknya. Tingginya saja."
  },
  "santa_justa_height": {
   "exact": {
@@ -653,7 +653,7 @@
    "you": "Kamu naik kira-kira setinggi Lift Santa Justa di Lisbon.",
    "me": "Aku naik kira-kira setinggi Lift Santa Justa di Lisbon."
   },
-  "detail": "148 kaki adalah tinggi penuh bangunannya."
+  "detail": "45 meter adalah tinggi penuh bangunannya."
  },
  "pisa_height": {
   "exact": {
@@ -715,7 +715,7 @@
    "you": "Kamu naik kira-kira setinggi Torre Latinoamericana di Mexico City.",
    "me": "Aku naik kira-kira setinggi Torre Latinoamericana di Mexico City."
   },
-  "detail": "597 kaki kalau antenanya ikut dihitung."
+  "detail": "182 meter kalau antenanya ikut dihitung."
  },
  "golden_gate_tower_height": {
   "exact": {
@@ -746,7 +746,7 @@
    "you": "Kamu naik kira-kira setinggi menara Jembatan Golden Gate.",
    "me": "Aku naik kira-kira setinggi menara Jembatan Golden Gate."
   },
-  "detail": "Diukur dari permukaan air. Dari jalan, tingginya 499 kaki."
+  "detail": "Diukur dari permukaan air. Dari jalan, tingginya 152 meter."
  },
  "n_seoul_tower_height": {
   "exact": {
@@ -839,7 +839,7 @@
    "you": "Kamu naik kira-kira setinggi Menara TV Berlin.",
    "me": "Aku naik kira-kira setinggi Menara TV Berlin."
   },
-  "detail": "Termasuk antena. Dek pandangnya ada di 666 kaki."
+  "detail": "Termasuk antena. Dek pandangnya ada di 203 meter."
  },
  "sugarloaf_height": {
   "exact": {
@@ -901,7 +901,7 @@
    "you": "Kamu naik kira-kira setinggi Taipei 101.",
    "me": "Aku naik kira-kira setinggi Taipei 101."
   },
-  "detail": "Termasuk puncak menaranya. Atapnya ada di 1.474 kaki."
+  "detail": "Termasuk puncak menaranya. Atapnya ada di 449,2 meter."
  },
  "preikestolen_height": {
   "exact": {
@@ -963,7 +963,7 @@
    "you": "Kamu naik kira-kira setinggi Burj Khalifa.",
    "me": "Aku naik kira-kira setinggi Burj Khalifa."
   },
-  "detail": "Sekitar 2.720 kaki sampai ujung paling atas."
+  "detail": "Sekitar 830 meter sampai ujung paling atas."
  },
  "sloth_day": {
   "multiple": {
@@ -1051,7 +1051,7 @@
    "you": "Kamu menempuh jarak sejauh lebih dari {n} hari perjalanan cheetah.",
    "me": "Aku menempuh jarak sejauh lebih dari {n} hari perjalanan cheetah."
   },
-  "detail": "Hampir 6,8 mil dari awal sampai akhir dalam satu studi di Kalahari. Jalur sebenarnya lebih panjang."
+  "detail": "Hampir 11 km dari awal sampai akhir dalam satu studi di Kalahari. Jalur sebenarnya lebih panjang."
  },
  "polar_bear_day": {
   "exact": {
@@ -1105,14 +1105,14 @@
    "you": "Kamu menempuh lebih dari {n} perjalanan pendek penguin kaisar.",
    "me": "Aku menempuh lebih dari {n} perjalanan pendek penguin kaisar."
   },
-  "detail": "Satu arah, dan itu versi pendek dari perjalanan yang bisa mencapai 75 mil."
+  "detail": "Satu arah, dan itu versi pendek dari perjalanan yang bisa mencapai 120 km."
  },
  "red_kangaroo_leap": {
   "multiple": {
    "you": "Itu {n} lompatan kanguru merah.",
    "me": "Itu {n} lompatan kanguru merah."
   },
-  "detail": "Kanguru merah besar bisa melompat 26 kaki sekali loncat."
+  "detail": "Kanguru merah besar bisa melompat 8 meter sekali loncat."
  },
  "giraffe_height": {
   "exact": {
@@ -1301,12 +1301,12 @@
  },
  "apollo17_rover": {
   "exact": {
-   "you": "Kamu menempuh setiap mil yang dikendarai Apollo 17 di Bulan.",
-   "me": "Aku menempuh setiap mil yang dikendarai Apollo 17 di Bulan."
+   "you": "Kamu menempuh setiap kilometer yang dikendarai Apollo 17 di Bulan.",
+   "me": "Aku menempuh setiap kilometer yang dikendarai Apollo 17 di Bulan."
   },
   "almost": {
-   "you": "Kamu hampir menempuh setiap mil yang dikendarai Apollo 17 di Bulan.",
-   "me": "Aku hampir menempuh setiap mil yang dikendarai Apollo 17 di Bulan."
+   "you": "Kamu hampir menempuh setiap kilometer yang dikendarai Apollo 17 di Bulan.",
+   "me": "Aku hampir menempuh setiap kilometer yang dikendarai Apollo 17 di Bulan."
   },
   "multiple": {
    "you": "Kamu menempuh seluruh perjalanan Apollo 17 di Bulan {n} kali.",
@@ -1317,8 +1317,8 @@
    "me": "Aku hampir menempuh seluruh perjalanan Apollo 17 di Bulan {n} kali."
   },
   "more": {
-   "you": "Kamu menempuh setiap mil yang dikendarai Apollo 17 di Bulan, bahkan lebih.",
-   "me": "Aku menempuh setiap mil yang dikendarai Apollo 17 di Bulan, bahkan lebih."
+   "you": "Kamu menempuh setiap kilometer yang dikendarai Apollo 17 di Bulan, bahkan lebih.",
+   "me": "Aku menempuh setiap kilometer yang dikendarai Apollo 17 di Bulan, bahkan lebih."
   },
   "more_multiple": {
    "you": "Kamu menempuh seluruh perjalanan Apollo 17 di Bulan lebih dari {n} kali.",
@@ -1567,7 +1567,7 @@
    "you": "Kamu menempuh lebih dari {n} pertandingan sebagai gelandang.",
    "me": "Aku menempuh lebih dari {n} pertandingan sebagai gelandang."
   },
-  "detail": "Rata-rata liga profesional. Bek tengah menempuh sekitar 5,7 mil."
+  "detail": "Rata-rata liga profesional. Bek tengah menempuh sekitar 9,2 km."
  },
  "tennis_match": {
   "exact": {
@@ -1621,7 +1621,7 @@
    "you": "Kamu menyusuri Loch Ness dari ujung ke ujung lebih dari {n} kali.",
    "me": "Aku menyusuri Loch Ness dari ujung ke ujung lebih dari {n} kali."
   },
-  "detail": "Sekitar 22,4 mil dari ujung ke ujung."
+  "detail": "Sekitar 36 km dari ujung ke ujung."
  },
  "channel_width": {
   "exact": {

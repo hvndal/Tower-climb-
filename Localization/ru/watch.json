@@ -66,7 +66,7 @@
  "watch.run.saving": "Сохранение",
  "watch.run.paceKm": "%@ /км",
  "watch.run.paceMi": "%@ /миля",
- "watch.run.noGPS": "Нет GPS. Считаем движение.",
+ "watch.run.noGPS": "Нет GPS. Считаем по движению.",
  "watch.run.precise": "Точная геопозиция выкл.",
  "watch.run.notRecording": "Не сохраняется в «Здоровье».",
  "watch.summary.none.run": "Одна пробежка.",

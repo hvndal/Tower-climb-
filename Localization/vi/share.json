@@ -10,7 +10,7 @@
  "share.ok": "OK",
  "share.save.done": {
   "plural": {
-   "other": "Đã lưu vào Ảnh"
+   "other": "Đã lưu %lld ảnh vào Ảnh"
   }
  },
  "share.save.denied.title": "Factum không thể thêm vào Ảnh",

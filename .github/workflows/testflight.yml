@@ -1,5 +1,6 @@
 name: TestFlight
 
+# Last prepared build: 28 December 2026, reviewed translations and metric figures.
 # Manual only. Builds a signed App Store archive (iPhone + Apple Watch + widgets) on the
 # Xcode 27 runner and uploads it to TestFlight using automatic cloud signing.
 # Required repository secrets: ASC_KEY_ID, ASC_ISSUER_ID, ASC_KEY_P8, APPLE_TEAM_ID.

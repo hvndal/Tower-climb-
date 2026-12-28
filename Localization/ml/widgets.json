@@ -11,7 +11,7 @@
  "widget.locked.short": "Factum Pro",
  "widget.live.run": "ഓട്ടം",
  "widget.live.walk": "നടത്തം",
- "widget.live.paused": "നിർത്തി",
+ "widget.live.paused": "പോസ് ചെയ്തു",
  "widget.live.togo": "%2$@: ഇനി %1$@",
  "widget.live.next": "അടുത്തത്: %1$@, %2$@",
  "widget.live.passed": {

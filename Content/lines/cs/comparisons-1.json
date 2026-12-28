@@ -24,7 +24,7 @@
    "you": "Máš za sebou víc než {n}krát most Tower Bridge.",
    "me": "Mám za sebou víc než {n}krát most Tower Bridge."
   },
-  "detail": "Asi 942 stop, bez přístupových silnic."
+  "detail": "Asi 287 metrů, bez přístupových silnic."
  },
  "football_pitch_lap": {
   "exact": {
@@ -78,7 +78,7 @@
    "you": "Máš za sebou víc než {n}krát most Dom Luís I v Portu.",
    "me": "Mám za sebou víc než {n}krát most Dom Luís I v Portu."
   },
-  "detail": "To je horní patro. Spodní měří jen 564 stop."
+  "detail": "To je horní patro. Spodní měří jen 172 metrů."
  },
  "running_track_lap": {
   "exact": {
@@ -159,7 +159,7 @@
    "you": "Máš za sebou víc než {n}krát Karlův most v Praze.",
    "me": "Mám za sebou víc než {n}krát Karlův most v Praze."
   },
-  "detail": "Asi 1 693 stop přes Vltavu v Praze."
+  "detail": "Asi 516 metrů přes Vltavu v Praze."
  },
  "colosseum_lap": {
   "exact": {
@@ -186,7 +186,7 @@
    "you": "Máš za sebou víc než {n}krát okruh kolem Kolosea.",
    "me": "Mám za sebou víc než {n}krát okruh kolem Kolosea."
   },
-  "detail": "Zveřejněné údaje o obvodu se pohybují od 1 719 do 1 788 stop."
+  "detail": "Zveřejněné údaje o obvodu se pohybují od 524 do 545 metrů."
  },
  "erasmus_bridge_length": {
   "exact": {
@@ -213,7 +213,7 @@
    "you": "Máš za sebou víc než {n}krát Erasmův most v Rotterdamu.",
    "me": "Mám za sebou víc než {n}krát Erasmův most v Rotterdamu."
   },
-  "detail": "Celý most. Samotné hlavní pole má 935 stop."
+  "detail": "Celý most. Samotné hlavní pole má 285 metrů."
  },
  "great_pyramid_lap": {
   "exact": {
@@ -267,7 +267,7 @@
    "you": "Máš za sebou víc než {n}krát délku kodaňské ulice Strøget.",
    "me": "Mám za sebou víc než {n}krát délku kodaňské ulice Strøget."
   },
-  "detail": "Zhruba 0,7 míle kodaňské nákupní ulice."
+  "detail": "Zhruba 1,1 kilometru kodaňské nákupní ulice."
  },
  "sydney_harbour_bridge_length": {
   "exact": {
@@ -294,7 +294,7 @@
    "you": "Máš za sebou víc než {n}krát most Sydney Harbour Bridge.",
    "me": "Mám za sebou víc než {n}krát most Sydney Harbour Bridge."
   },
-  "detail": "To je celý most. Samotný oblouk má rozpětí 1 654 stop."
+  "detail": "To je celý most. Samotný oblouk má rozpětí 504 metrů."
  },
  "la_rambla_length": {
   "exact": {
@@ -375,7 +375,7 @@
    "you": "Máš za sebou víc než {n}krát Brooklynský most.",
    "me": "Mám za sebou víc než {n}krát Brooklynský most."
   },
-  "detail": "Asi 6 020 stop, i když některá měření od Centre Street vycházejí o něco kratší."
+  "detail": "Asi 1 835 metrů, i když některá měření od Centre Street vycházejí o něco kratší."
  },
  "golden_gate_length": {
   "exact": {
@@ -429,7 +429,7 @@
    "you": "Máš za sebou víc než {n}krát délku pláže Copacabana.",
    "me": "Mám za sebou víc než {n}krát délku pláže Copacabana."
   },
-  "detail": "Včetně sousední pláže Leme. Samotná Copacabana má asi 1,9 míle."
+  "detail": "Včetně sousední pláže Leme. Samotná Copacabana má asi 3,1 kilometru."
  },
  "oresund_bridge_length": {
   "exact": {
@@ -510,7 +510,7 @@
    "you": "Máš za sebou víc než {n}krát délku třídy Paseo de la Reforma v Ciudad de México.",
    "me": "Mám za sebou víc než {n}krát délku třídy Paseo de la Reforma v Ciudad de México."
   },
-  "detail": "Celá třída. První projekt měřil jen 2 míle."
+  "detail": "Celá třída. První projekt měřil jen 3,2 kilometru."
  },
  "seoul_city_wall_lap": {
   "exact": {
@@ -537,7 +537,7 @@
    "you": "Máš za sebou víc než {n}krát okruh kolem starých soulských hradeb.",
    "me": "Mám za sebou víc než {n}krát okruh kolem starých soulských hradeb."
   },
-  "detail": "Původní hradby. Zachováno nebo obnoveno je asi 9 mil."
+  "detail": "Původní hradby. Zachováno nebo obnoveno je asi 14 kilometrů."
  },
  "afsluitdijk_length": {
   "exact": {
@@ -564,7 +564,7 @@
    "you": "Máš za sebou víc než {n}krát velkou nizozemskou hráz Afsluitdijk.",
    "me": "Mám za sebou víc než {n}krát velkou nizozemskou hráz Afsluitdijk."
   },
-  "detail": "Asi 19,9 míle hráze a silnice, s vodou na obou stranách."
+  "detail": "Asi 32 kilometrů hráze a silnice, s vodou na obou stranách."
  },
  "manhattan_lap": {
   "exact": {
@@ -622,7 +622,7 @@
    "you": "Máš za sebou zhruba výšku Braniborské brány.",
    "me": "Mám za sebou zhruba výšku Braniborské brány."
   },
-  "detail": "Na vrchol asi 85 stop. Jen výška."
+  "detail": "Na vrchol asi 26 metrů. Jen výška."
  },
  "santa_justa_height": {
   "exact": {
@@ -653,7 +653,7 @@
    "you": "Máš za sebou zhruba výšku lisabonského výtahu Santa Justa.",
    "me": "Mám za sebou zhruba výšku lisabonského výtahu Santa Justa."
   },
-  "detail": "148 stop je celková výška stavby."
+  "detail": "45 metrů je celková výška stavby."
  },
  "pisa_height": {
   "exact": {
@@ -715,7 +715,7 @@
    "you": "Máš za sebou zhruba výšku mrakodrapu Torre Latinoamericana v Ciudad de México.",
    "me": "Mám za sebou zhruba výšku mrakodrapu Torre Latinoamericana v Ciudad de México."
   },
-  "detail": "S anténou 597 stop."
+  "detail": "S anténou 182 metrů."
  },
  "golden_gate_tower_height": {
   "exact": {
@@ -746,7 +746,7 @@
    "you": "Máš za sebou zhruba výšku věže mostu Golden Gate.",
    "me": "Mám za sebou zhruba výšku věže mostu Golden Gate."
   },
-  "detail": "Měřeno od vody. Od vozovky je to 499 stop."
+  "detail": "Měřeno od vody. Od vozovky je to 152 metrů."
  },
  "n_seoul_tower_height": {
   "exact": {
@@ -839,7 +839,7 @@
    "you": "Máš za sebou zhruba výšku berlínské televizní věže.",
    "me": "Mám za sebou zhruba výšku berlínské televizní věže."
   },
-  "detail": "Včetně antény. Vyhlídka je ve výšce 666 stop."
+  "detail": "Včetně antény. Vyhlídka je ve výšce 203 metrů."
  },
  "sugarloaf_height": {
   "exact": {
@@ -901,7 +901,7 @@
    "you": "Máš za sebou zhruba výšku mrakodrapu Taipei 101.",
    "me": "Mám za sebou zhruba výšku mrakodrapu Taipei 101."
   },
-  "detail": "Včetně špičky. Střecha je ve výšce 1 474 stop."
+  "detail": "Včetně špičky. Střecha je ve výšce 449 metrů."
  },
  "preikestolen_height": {
   "exact": {
@@ -963,7 +963,7 @@
    "you": "Máš za sebou zhruba výšku mrakodrapu Burdž Chalífa.",
    "me": "Mám za sebou zhruba výšku mrakodrapu Burdž Chalífa."
   },
-  "detail": "Až k samotné špičce asi 2 720 stop."
+  "detail": "Až k samotné špičce asi 829 metrů."
  },
  "cat_day": {
   "exact": {
@@ -1044,7 +1044,7 @@
    "you": "Máš za sebou víc než {n}krát den geparda v Kalahari.",
    "me": "Mám za sebou víc než {n}krát den geparda v Kalahari."
   },
-  "detail": "V jedné kalaharské studii necelých 6,8 míle od startu do cíle. Skutečná cesta byla delší."
+  "detail": "V jedné kalaharské studii necelých 10,9 kilometru od startu do cíle. Skutečná cesta byla delší."
  },
  "polar_bear_day": {
   "exact": {
@@ -1098,7 +1098,7 @@
    "you": "Máš za sebou víc než {n}krát pochod tučňáka císařského do kolonie, ten kratší.",
    "me": "Mám za sebou víc než {n}krát pochod tučňáka císařského do kolonie, ten kratší."
   },
-  "detail": "Jen jedním směrem, a to ten kratší konec cest, které mohou mít až 75 mil."
+  "detail": "Jen jedním směrem, a to ten kratší konec cest, které mohou mít až 120 kilometrů."
  },
  "giraffe_height": {
   "exact": {

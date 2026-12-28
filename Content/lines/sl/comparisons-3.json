@@ -55,30 +55,30 @@
  },
  "naples_longest_pizza": {
   "exact": {
-   "you": "Za tabo je dolžina miljo dolge pice iz Neaplja.",
-   "me": "Za mano je dolžina miljo dolge pice iz Neaplja."
+   "you": "Za tabo je dolžina 2 km dolge pice iz Neaplja.",
+   "me": "Za mano je dolžina 2 km dolge pice iz Neaplja."
   },
   "almost": {
-   "you": "Za tabo je skoraj dolžina miljo dolge pice iz Neaplja.",
-   "me": "Za mano je skoraj dolžina miljo dolge pice iz Neaplja."
+   "you": "Za tabo je skoraj dolžina 2 km dolge pice iz Neaplja.",
+   "me": "Za mano je skoraj dolžina 2 km dolge pice iz Neaplja."
   },
   "multiple": {
-   "you": "Za tabo je {n}-krat dolžina miljo dolge pice iz Neaplja.",
-   "me": "Za mano je {n}-krat dolžina miljo dolge pice iz Neaplja."
+   "you": "Za tabo je {n}-krat dolžina 2 km dolge pice iz Neaplja.",
+   "me": "Za mano je {n}-krat dolžina 2 km dolge pice iz Neaplja."
   },
   "almost_multiple": {
-   "you": "Za tabo je skoraj {n}-krat dolžina miljo dolge pice iz Neaplja.",
-   "me": "Za mano je skoraj {n}-krat dolžina miljo dolge pice iz Neaplja."
+   "you": "Za tabo je skoraj {n}-krat dolžina 2 km dolge pice iz Neaplja.",
+   "me": "Za mano je skoraj {n}-krat dolžina 2 km dolge pice iz Neaplja."
   },
   "more": {
-   "you": "Za tabo je dolžina miljo dolge pice iz Neaplja in še nekaj več.",
-   "me": "Za mano je dolžina miljo dolge pice iz Neaplja in še nekaj več."
+   "you": "Za tabo je dolžina 2 km dolge pice iz Neaplja in še nekaj več.",
+   "me": "Za mano je dolžina 2 km dolge pice iz Neaplja in še nekaj več."
   },
   "more_multiple": {
-   "you": "Za tabo je več kot {n}-krat dolžina miljo dolge pice iz Neaplja.",
-   "me": "Za mano je več kot {n}-krat dolžina miljo dolge pice iz Neaplja."
+   "you": "Za tabo je več kot {n}-krat dolžina 2 km dolge pice iz Neaplja.",
+   "me": "Za mano je več kot {n}-krat dolžina 2 km dolge pice iz Neaplja."
   },
-  "detail": "Leta 2016 jo je na obali speklo 250 kuharjev. Kalifornija je pozneje naredila 253 čevljev daljšo. Neapelj skorje ni komentiral."
+  "detail": "Leta 2016 jo je na obali speklo 250 kuharjev. Kalifornija je pozneje naredila 77 m daljšo. Neapelj skorje ni komentiral."
  },
  "venetian_gondola_length": {
   "multiple": {
@@ -153,7 +153,7 @@
    "you": "Za tabo je več kot {n}-krat plavalna razdalja do otočka v San Sebastiánu.",
    "me": "Za mano je več kot {n}-krat plavalna razdalja do otočka v San Sebastiánu."
   },
-  "detail": "Plaža na otoku je dolga manj kot 100 čevljev, zato komu prihrani prostor."
+  "detail": "Plaža na otoku je dolga manj kot 30 m, zato komu prihrani prostor."
  },
  "vizcaya_bridge_length": {
   "exact": {
@@ -265,7 +265,7 @@
    "you": "Za tabo je več kot {n}-krat dolžina velikanskega sendviča iz Ciudad de Méxica.",
    "me": "Za mano je več kot {n}-krat dolžina velikanskega sendviča iz Ciudad de Méxica."
   },
-  "detail": "328 čevljev in približno 1,7 tone, narejen leta 2026. Prtiček je bil verjetno zraven."
+  "detail": "100 m in približno 1,5 tone, narejen leta 2026. Prtiček je bil verjetno zraven."
  },
  "cablebus_line2_length": {
   "exact": {
@@ -319,7 +319,7 @@
    "you": "Za tabo je več kot {n}-krat dnevna pot selečega se metulja monarha.",
    "me": "Za mano je več kot {n}-krat dnevna pot selečega se metulja monarha."
   },
-  "detail": "Zmore od 50 do 100 milj na dan, na nektar in brez prtljage."
+  "detail": "Zmore od 80 do 160 km na dan, na nektar in brez prtljage."
  },
  "angel_independencia_height": {
   "exact": {
@@ -377,7 +377,7 @@
    "you": "Za tabo je več kot {n}-krat cela dolžina parade sambe v Riu.",
    "me": "Za mano je več kot {n}-krat cela dolžina parade sambe v Riu."
   },
-  "detail": "Približno 2.300 čevljev avenije. Perje ni obvezno."
+  "detail": "Približno 700 m avenije. Perje ni obvezno."
  },
  "elevador_lacerda_height": {
   "exact": {
@@ -493,7 +493,7 @@
    "you": "Za tabo je približno višina rekordnega vala, presurfanega v Nazaréju.",
    "me": "Za mano je približno višina rekordnega vala, presurfanega v Nazaréju."
   },
-  "detail": "Uradni rekord je 86 čevljev iz leta 2020. Stopnice vsaj mirujejo, kar pomaga."
+  "detail": "Uradni rekord je 26,21 m iz leta 2020. Stopnice vsaj mirujejo, kar pomaga."
  },
  "arouca_516_bridge": {
   "exact": {
@@ -520,7 +520,7 @@
    "you": "Za tabo je več kot {n}-krat dolžina velikanskega visečega mostu v Arouci.",
    "me": "Za mano je več kot {n}-krat dolžina velikanskega visečega mostu v Arouci."
   },
-  "detail": "Visi 574 čevljev nad reko. Imenuje se 516, ker je dolg 516 metrov. Učinkoviti ljudje."
+  "detail": "Visi 175 m nad reko. Imenuje se 516, ker je dolg 516 metrov. Učinkoviti ljudje."
  },
  "transpraia_beach_train": {
   "exact": {
@@ -595,7 +595,7 @@
     }
    }
   },
-  "detail": "Dolga je 13 palcev. Rekord je dve minuti. Solate sploh ni bilo treba."
+  "detail": "Dolga je 33 cm. Rekord je dve minuti. Solate sploh ni bilo treba."
  },
  "papa_westray_flight": {
   "exact": {
@@ -676,7 +676,7 @@
    "you": "Za tabo je več kot {n}-krat pot vombata na veliki nočni rundi.",
    "me": "Za mano je več kot {n}-krat pot vombata na veliki nočni rundi."
   },
-  "detail": "Do 2 milji, večinoma s pašo v temi. Brez obsojanja."
+  "detail": "Do 3 km, večinoma s pašo v temi. Brez obsojanja."
  },
  "busselton_jetty_length": {
   "exact": {
@@ -734,7 +734,7 @@
    "you": "Za tabo je približno višina velikanske betonske ovce v Avstraliji.",
    "me": "Za mano je približno višina velikanske betonske ovce v Avstraliji."
   },
-  "detail": "Big Merino v Goulburnu tehta 107 ton. Striženja ne poskušaj."
+  "detail": "Big Merino v Goulburnu tehta 97 ton. Striženja ne poskušaj."
  },
  "pier_to_pub_swim": {
   "exact": {
@@ -761,7 +761,7 @@
    "you": "Za tabo je več kot {n}-krat plavalna razdalja avstralske tekme Pier to Pub.",
    "me": "Za mano je več kot {n}-krat plavalna razdalja avstralske tekme Pier to Pub."
   },
-  "detail": "Tri četrt milje po morju v Lornu. Morda najjasnejša ciljna črta v športu."
+  "detail": "1,2 km po morju v Lornu. Morda najjasnejša ciljna črta v športu."
  },
  "duquesne_incline_climb": {
   "exact": {
@@ -788,7 +788,7 @@
    "you": "Za tabo je več kot {n}-krat vzpon do vrha vzpenjače Duquesne v Pittsburghu.",
    "me": "Za mano je več kot {n}-krat vzpon do vrha vzpenjače Duquesne v Pittsburghu."
   },
-  "detail": "Odprta leta 1877 in še vedno vozi gor in dol po istih 400 čevljih. Z razgledom je videti zadovoljna."
+  "detail": "Odprta leta 1877 in še vedno vozi gor in dol po istih 122 m. Z razgledom je videti zadovoljna."
  },
  "ice_resurfacer_trip": {
   "exact": {
@@ -815,7 +815,7 @@
    "you": "Za tabo je več kot {n}-krat pot ledne rolbe v enem obhodu.",
    "me": "Za mano je več kot {n}-krat pot ledne rolbe v enem obhodu."
   },
-  "detail": "Vsakič prevozi približno tri četrt milje in nekako ga gledajo vsi."
+  "detail": "Vsakič prevozi približno 1,2 km in nekako ga gledajo vsi."
  },
  "space_karman_line": {
   "exact": {
@@ -826,7 +826,7 @@
    "you": "Tvoja razdalja naravnost navzgor: skoraj vse do vesolja.",
    "me": "Moja razdalja naravnost navzgor: skoraj vse do vesolja."
   },
-  "detail": "Po običajni definiciji se vesolje začne 62 milj visoko. Za marsikoga je morje dlje."
+  "detail": "Po običajni definiciji se vesolje začne 100 km visoko. Za marsikoga je morje dlje."
  },
  "jet_cruise_altitude": {
   "exact": {
@@ -902,7 +902,7 @@
    "you": "Tvoja razdalja naravnost navzgor: več kot {n}-krat višina najvišjega zabeleženega ptičjega poleta.",
    "me": "Moja razdalja naravnost navzgor: več kot {n}-krat višina najvišjega zabeleženega ptičjega poleta."
   },
-  "detail": "Rüppellov jastreb na višini 37.100 čevljev in zelo malo konkurence."
+  "detail": "Rüppellov jastreb na višini 11.300 m in zelo malo konkurence."
  },
  "everest_height_as_distance": {
   "exact": {
@@ -929,7 +929,7 @@
    "you": "Tvoja razdalja, postavljena pokonci: več kot {n}-krat višina Everesta.",
    "me": "Moja razdalja, postavljena pokonci: več kot {n}-krat višina Everesta."
   },
-  "detail": "29.032 čevljev nad morjem, kot sta se leta 2020 dogovorila Nepal in Kitajska."
+  "detail": "8.848,86 m nad morjem, kot sta se leta 2020 dogovorila Nepal in Kitajska."
  },
  "cirrus_clouds": {
   "exact": {
@@ -1023,7 +1023,7 @@
    "you": "Tvoja razdalja naravnost navzdol: več kot {n}-krat ves osončeni pas morja.",
    "me": "Moja razdalja naravnost navzdol: več kot {n}-krat ves osončeni pas morja."
   },
-  "detail": "Pod 660 čevlji je za rastline premalo svetlobe. Vzemi knjigo in svetilko."
+  "detail": "Pod 200 m je za rastline premalo svetlobe. Vzemi knjigo in svetilko."
  },
  "deepest_whale_dive": {
   "exact": {
@@ -1050,7 +1050,7 @@
    "you": "Tvoja razdalja naravnost navzdol: več kot {n}-krat globina najglobljega zabeleženega potopa kita.",
    "me": "Moja razdalja naravnost navzdol: več kot {n}-krat globina najglobljega zabeleženega potopa kita."
   },
-  "detail": "Cuvierjev kljunati kit, en vdih, 9.816 čevljev. Potem se je moral še vrniti."
+  "detail": "Cuvierjev kljunati kit, en vdih, 2.992 m. Potem se je moral še vrniti."
  },
  "average_ocean_depth": {
   "exact": {
@@ -1073,7 +1073,7 @@
    "you": "Tvoja razdalja naravnost navzdol: več kot {n}-krat povprečna globina oceana.",
    "me": "Moja razdalja naravnost navzdol: več kot {n}-krat povprečna globina oceana."
   },
-  "detail": "Noben ocean ni povprečen. A če bi bil, 12.080 čevljev."
+  "detail": "Noben ocean ni povprečen. A če bi bil, 3.682 m."
  },
  "challenger_deep": {
   "exact": {
@@ -1148,7 +1148,7 @@
     }
    }
   },
-  "detail": "Vsaka meri približno 14 palcev, največ po uradnih pravilih. Pravila ne poznajo družinske."
+  "detail": "Vsaka meri približno 35 cm, največ po uradnih pravilih. Pravila ne poznajo družinske."
  },
  "shortest_legal_bananas": {
   "multiple": {
@@ -1169,7 +1169,7 @@
     }
    }
   },
-  "detail": "Vsaka meri 5,5 palca. Ja, za banane obstajajo pravila."
+  "detail": "Vsaka meri 14 cm. Ja, za banane obstajajo pravila."
  },
  "spaghetti_end_to_end": {
   "multiple": {
@@ -1190,7 +1190,7 @@
     }
    }
   },
-  "detail": "Vsak meri 10 palcev in nobeden ni bil prelomljen na pol. Nismo pošasti."
+  "detail": "Vsak meri 25 cm in nobeden ni bil prelomljen na pol. Nismo pošasti."
  },
  "dna_in_one_cell": {
   "multiple": {
@@ -1211,7 +1211,7 @@
     }
    }
   },
-  "detail": "Približno 6,5 čevlja na celico, celic pa imaš na bilijone. Brez naglice."
+  "detail": "Približno 2 m na celico, celic pa imaš na bilijone. Brez naglice."
  },
  "light_microsecond": {
   "multiple": {
@@ -1362,7 +1362,7 @@
    "you": "Za tabo je več kot {n}-krat dolžina ene od Marsovih lun.",
    "me": "Za mano je več kot {n}-krat dolžina ene od Marsovih lun."
   },
-  "detail": "Fobos je dolg 17 milj in ima obliko krompirja. Tako pravi NASA, ne mi."
+  "detail": "Fobos je dolg 27 km in ima obliko krompirja. Tako pravi NASA, ne mi."
  },
  "neutron_star_width": {
   "exact": {
@@ -1411,7 +1411,7 @@
    "you": "Tvoja razdalja naravnost navzgor: skoraj petina poti do vesolja.",
    "me": "Moja razdalja naravnost navzgor: skoraj petina poti do vesolja."
   },
-  "detail": "Vesolje se začne približno 62 milj visoko. Bliže kot večina vikend izletov."
+  "detail": "Vesolje se začne približno 100 km visoko. Bliže kot večina vikend izletov."
  },
  "space_three_quarters": {
   "exact": {
@@ -1422,7 +1422,7 @@
    "you": "Tvoja razdalja naravnost navzgor: skoraj tri četrtine poti do vesolja.",
    "me": "Moja razdalja naravnost navzgor: skoraj tri četrtine poti do vesolja."
   },
-  "detail": "Vesolje se začne približno 62 milj visoko. Od tu je nebo skoraj črno."
+  "detail": "Vesolje se začne približno 100 km visoko. Od tu je nebo skoraj črno."
  },
  "space_tenth": {
   "exact": {
@@ -1433,7 +1433,7 @@
    "you": "Tvoja razdalja naravnost navzgor: skoraj desetina poti do vesolja.",
    "me": "Moja razdalja naravnost navzgor: skoraj desetina poti do vesolja."
   },
-  "detail": "Vesolje se začne približno 62 milj visoko. To je bliže, kot si misliš."
+  "detail": "Vesolje se začne približno 100 km visoko. To je bliže, kot si misliš."
  },
  "space_quarter": {
   "exact": {
@@ -1444,7 +1444,7 @@
    "you": "Tvoja razdalja naravnost navzgor: skoraj četrtina poti do vesolja.",
    "me": "Moja razdalja naravnost navzgor: skoraj četrtina poti do vesolja."
   },
-  "detail": "Vesolje se začne približno 62 milj visoko. Za zdaj brez gneče."
+  "detail": "Vesolje se začne približno 100 km visoko. Za zdaj brez gneče."
  },
  "space_third": {
   "exact": {
@@ -1455,7 +1455,7 @@
    "you": "Tvoja razdalja naravnost navzgor: skoraj tretjina poti do vesolja.",
    "me": "Moja razdalja naravnost navzgor: skoraj tretjina poti do vesolja."
   },
-  "detail": "Vesolje se začne približno 62 milj visoko. Še je čas za obrat."
+  "detail": "Vesolje se začne približno 100 km visoko. Še je čas za obrat."
  },
  "space_half": {
   "exact": {
@@ -1466,6 +1466,6 @@
    "you": "Tvoja razdalja naravnost navzgor: skoraj pol poti do vesolja.",
    "me": "Moja razdalja naravnost navzgor: skoraj pol poti do vesolja."
   },
-  "detail": "Vesolje se začne približno 62 milj visoko. Vreme in ptice so že pod tabo."
+  "detail": "Vesolje se začne približno 100 km visoko. Vreme in ptice so že pod tabo."
  }
 }

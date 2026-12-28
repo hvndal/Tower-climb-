@@ -24,7 +24,7 @@
    "you": "Has travessat el Tower Bridge més de {n} vegades.",
    "me": "He travessat el Tower Bridge més de {n} vegades."
   },
-  "detail": "Uns 942 peus, sense comptar les carreteres que hi porten."
+  "detail": "Uns 287 metres, sense comptar les carreteres que hi porten."
  },
  "football_pitch_lap": {
   "exact": {
@@ -78,7 +78,7 @@
    "you": "Has travessat el pont Dom Luís I de Porto més de {n} vegades.",
    "me": "He travessat el pont Dom Luís I de Porto més de {n} vegades."
   },
-  "detail": "Aquest és el tauler superior. L'inferior només fa 564 peus."
+  "detail": "Aquest és el tauler superior. L'inferior només fa 172 metres."
  },
  "running_track_lap": {
   "exact": {
@@ -159,7 +159,7 @@
    "you": "Has travessat el pont de Carles de Praga més de {n} vegades.",
    "me": "He travessat el pont de Carles de Praga més de {n} vegades."
   },
-  "detail": "Uns 1.693 peus sobre el Moldava, a Praga."
+  "detail": "Uns 516 metres sobre el Moldava, a Praga."
  },
  "colosseum_lap": {
   "exact": {
@@ -186,7 +186,7 @@
    "you": "Has donat la volta al Colosseu més de {n} vegades.",
    "me": "He donat la volta al Colosseu més de {n} vegades."
   },
-  "detail": "Les xifres publicades sobre el perímetre van dels 1.719 als 1.788 peus."
+  "detail": "Les xifres publicades sobre el perímetre van dels 524 als 545 metres."
  },
  "erasmus_bridge_length": {
   "exact": {
@@ -213,7 +213,7 @@
    "you": "Has travessat el pont Erasme de Rotterdam més de {n} vegades.",
    "me": "He travessat el pont Erasme de Rotterdam més de {n} vegades."
   },
-  "detail": "El pont sencer. El tram principal sol fa 935 peus."
+  "detail": "El pont sencer. El tram principal sol fa 285 metres."
  },
  "great_pyramid_lap": {
   "exact": {
@@ -267,7 +267,7 @@
    "you": "Has recorregut tot l'Strøget de Copenhaguen més de {n} vegades.",
    "me": "He recorregut tot l'Strøget de Copenhaguen més de {n} vegades."
   },
-  "detail": "Unes 0,7 milles de carrer comercial a Copenhaguen."
+  "detail": "Uns 1,1 quilòmetres de carrer comercial a Copenhaguen."
  },
  "sydney_harbour_bridge_length": {
   "exact": {
@@ -294,7 +294,7 @@
    "you": "Has travessat el pont de la badia de Sydney més de {n} vegades.",
    "me": "He travessat el pont de la badia de Sydney més de {n} vegades."
   },
-  "detail": "És el pont sencer. L'arc fa 1.654 peus de llum."
+  "detail": "És el pont sencer. L'arc fa 504 metres de llum."
  },
  "la_rambla_length": {
   "exact": {
@@ -375,7 +375,7 @@
    "you": "Has travessat el pont de Brooklyn més de {n} vegades.",
    "me": "He travessat el pont de Brooklyn més de {n} vegades."
   },
-  "detail": "Uns 6.020 peus, tot i que algunes mesures des de Centre Street són una mica més curtes."
+  "detail": "Uns 1.835 metres, tot i que algunes mesures des de Centre Street són una mica més curtes."
  },
  "golden_gate_length": {
   "exact": {
@@ -429,7 +429,7 @@
    "you": "Has recorregut tota la platja de Copacabana més de {n} vegades.",
    "me": "He recorregut tota la platja de Copacabana més de {n} vegades."
   },
-  "detail": "Comptant la platja veïna de Leme. Copacabana sola fa unes 1,9 milles."
+  "detail": "Comptant la platja veïna de Leme. Copacabana sola fa uns 3,1 quilòmetres."
  },
  "oresund_bridge_length": {
   "exact": {
@@ -510,7 +510,7 @@
    "you": "Has recorregut tot el Paseo de la Reforma de Ciutat de Mèxic més de {n} vegades.",
    "me": "He recorregut tot el Paseo de la Reforma de Ciutat de Mèxic més de {n} vegades."
   },
-  "detail": "L'avinguda sencera. El primer projecte només feia 2 milles."
+  "detail": "L'avinguda sencera. El primer projecte només feia 3,2 quilòmetres."
  },
  "seoul_city_wall_lap": {
   "exact": {
@@ -537,7 +537,7 @@
    "you": "Has donat la volta a l'antiga muralla de Seül més de {n} vegades.",
    "me": "He donat la volta a l'antiga muralla de Seül més de {n} vegades."
   },
-  "detail": "La muralla original. S'han conservat o restaurat unes 9 milles."
+  "detail": "La muralla original. S'han conservat o restaurat uns 14 quilòmetres."
  },
  "afsluitdijk_length": {
   "exact": {
@@ -564,7 +564,7 @@
    "you": "Has travessat l'Afsluitdijk més de {n} vegades.",
    "me": "He travessat l'Afsluitdijk més de {n} vegades."
   },
-  "detail": "Unes 19,9 milles de dic i carretera, amb aigua a banda i banda."
+  "detail": "Uns 32 quilòmetres de dic i carretera, amb aigua a banda i banda."
  },
  "manhattan_lap": {
   "exact": {
@@ -622,7 +622,7 @@
    "you": "Has pujat aproximadament l'alçada de la Porta de Brandenburg.",
    "me": "He pujat aproximadament l'alçada de la Porta de Brandenburg."
   },
-  "detail": "Uns 85 peus fins dalt. Només l'alçada."
+  "detail": "Uns 26 metres fins dalt. Només l'alçada."
  },
  "santa_justa_height": {
   "exact": {
@@ -653,7 +653,7 @@
    "you": "Has pujat aproximadament l'alçada de l'ascensor de Santa Justa de Lisboa.",
    "me": "He pujat aproximadament l'alçada de l'ascensor de Santa Justa de Lisboa."
   },
-  "detail": "148 peus és l'alçada total de l'estructura."
+  "detail": "45 metres és l'alçada total de l'estructura."
  },
  "pisa_height": {
   "exact": {
@@ -715,7 +715,7 @@
    "you": "Has pujat aproximadament l'alçada de la Torre Latinoamericana de Ciutat de Mèxic.",
    "me": "He pujat aproximadament l'alçada de la Torre Latinoamericana de Ciutat de Mèxic."
   },
-  "detail": "597 peus si hi comptes l'antena."
+  "detail": "182 metres si hi comptes l'antena."
  },
  "golden_gate_tower_height": {
   "exact": {
@@ -746,7 +746,7 @@
    "you": "Has pujat aproximadament l'alçada d'una torre del Golden Gate.",
    "me": "He pujat aproximadament l'alçada d'una torre del Golden Gate."
   },
-  "detail": "Mesurada des de l'aigua. Des de la calçada són 499 peus."
+  "detail": "Mesurada des de l'aigua. Des de la calçada són 152 metres."
  },
  "n_seoul_tower_height": {
   "exact": {
@@ -839,7 +839,7 @@
    "you": "Has pujat aproximadament l'alçada de la Torre de Televisió de Berlín.",
    "me": "He pujat aproximadament l'alçada de la Torre de Televisió de Berlín."
   },
-  "detail": "Antena inclosa. El mirador és a 666 peus."
+  "detail": "Antena inclosa. El mirador és a 203 metres."
  },
  "sugarloaf_height": {
   "exact": {
@@ -901,7 +901,7 @@
    "you": "Has pujat aproximadament l'alçada del Taipei 101.",
    "me": "He pujat aproximadament l'alçada del Taipei 101."
   },
-  "detail": "Agulla inclosa. El terrat és a 1.474 peus."
+  "detail": "Agulla inclosa. El terrat és a 449 metres."
  },
  "preikestolen_height": {
   "exact": {
@@ -963,7 +963,7 @@
    "you": "Has pujat aproximadament l'alçada del Burj Khalifa.",
    "me": "He pujat aproximadament l'alçada del Burj Khalifa."
   },
-  "detail": "Uns 2.720 peus fins a la punta."
+  "detail": "Uns 829 metres fins a la punta."
  },
  "sloth_day": {
   "multiple": {
@@ -1051,7 +1051,7 @@
    "you": "Has recorregut més de {n} dies de guepard.",
    "me": "He recorregut més de {n} dies de guepard."
   },
-  "detail": "Poc menys de 6,8 milles de principi a fi en un estudi al Kalahari. El camí real era més llarg."
+  "detail": "Poc menys de 10,9 quilòmetres de principi a fi en un estudi al Kalahari. El camí real era més llarg."
  },
  "polar_bear_day": {
   "exact": {
@@ -1105,14 +1105,14 @@
    "you": "Has fet més de {n} caminades curtes de pingüí emperador.",
    "me": "He fet més de {n} caminades curtes de pingüí emperador."
   },
-  "detail": "Només anada, i la més curta d'unes travessies que arriben a les 75 milles."
+  "detail": "Només anada, i la més curta d'unes travessies que arriben als 120 quilòmetres."
  },
  "red_kangaroo_leap": {
   "multiple": {
    "you": "Són {n} salts de cangur vermell.",
    "me": "Són {n} salts de cangur vermell."
   },
-  "detail": "Un cangur vermell gros pot saltar 26 peus d'un sol cop."
+  "detail": "Un cangur vermell gros pot saltar 8 metres d'un sol cop."
  },
  "giraffe_height": {
   "exact": {
@@ -1301,12 +1301,12 @@
  },
  "apollo17_rover": {
   "exact": {
-   "you": "Has recorregut cada milla que l'Apollo 17 va fer en ròver per la Lluna.",
-   "me": "He recorregut cada milla que l'Apollo 17 va fer en ròver per la Lluna."
+   "you": "Has recorregut cada quilòmetre que l'Apollo 17 va fer en ròver per la Lluna.",
+   "me": "He recorregut cada quilòmetre que l'Apollo 17 va fer en ròver per la Lluna."
   },
   "almost": {
-   "you": "Gairebé has recorregut cada milla que l'Apollo 17 va fer en ròver per la Lluna.",
-   "me": "Gairebé he recorregut cada milla que l'Apollo 17 va fer en ròver per la Lluna."
+   "you": "Gairebé has recorregut cada quilòmetre que l'Apollo 17 va fer en ròver per la Lluna.",
+   "me": "Gairebé he recorregut cada quilòmetre que l'Apollo 17 va fer en ròver per la Lluna."
   },
   "multiple": {
    "you": "Has recorregut {n} vegades tot el que l'Apollo 17 va fer en ròver per la Lluna.",
@@ -1317,8 +1317,8 @@
    "me": "Gairebé he recorregut {n} vegades tot el que l'Apollo 17 va fer en ròver per la Lluna."
   },
   "more": {
-   "you": "Has recorregut cada milla que l'Apollo 17 va fer en ròver per la Lluna, i encara més.",
-   "me": "He recorregut cada milla que l'Apollo 17 va fer en ròver per la Lluna, i encara més."
+   "you": "Has recorregut cada quilòmetre que l'Apollo 17 va fer en ròver per la Lluna, i encara més.",
+   "me": "He recorregut cada quilòmetre que l'Apollo 17 va fer en ròver per la Lluna, i encara més."
   },
   "more_multiple": {
    "you": "Has recorregut més de {n} vegades tot el que l'Apollo 17 va fer en ròver per la Lluna.",
@@ -1567,7 +1567,7 @@
    "you": "Has recorregut més de {n} partits al mig del camp.",
    "me": "He recorregut més de {n} partits al mig del camp."
   },
-  "detail": "Mitjana d'una lliga professional. Els centrals feien unes 5,7 milles."
+  "detail": "Mitjana d'una lliga professional. Els centrals feien uns 9,2 quilòmetres."
  },
  "tennis_match": {
   "exact": {
@@ -1621,7 +1621,7 @@
    "you": "Has recorregut el llac Ness més de {n} vegades de punta a punta.",
    "me": "He recorregut el llac Ness més de {n} vegades de punta a punta."
   },
-  "detail": "Unes 22,4 milles de punta a punta."
+  "detail": "Uns 36 quilòmetres de punta a punta."
  },
  "channel_width": {
   "exact": {
@@ -2095,7 +2095,7 @@
    "you": "Has rodat la longitud de més de {n} pistes de bàsquet.",
    "me": "He rodat la longitud de més de {n} pistes de bàsquet."
   },
-  "detail": "Uns 94 peus rodant. Les pistes internacionals fan 92 peus."
+  "detail": "Uns 28,7 metres rodant. Les pistes internacionals fan 28 metres."
  },
  "wheel_track_lap": {
   "exact": {
@@ -2234,7 +2234,7 @@
    "you": "Has pujat aproximadament l'alçada del Colosseu.",
    "me": "He pujat aproximadament l'alçada del Colosseu."
   },
-  "detail": "Les xifres publicades diuen 158, 159 o 164 peus."
+  "detail": "Les xifres publicades diuen 48, 48,5 o 50 metres."
  },
  "eiffel_top_floor": {
   "exact": {
@@ -2261,7 +2261,7 @@
    "you": "Has pujat prou per arribar a l'últim pis de la Torre Eiffel més de {n} vegades.",
    "me": "He pujat prou per arribar a l'últim pis de la Torre Eiffel més de {n} vegades."
   },
-  "detail": "L'últim pis per a visitants, no la punta a 1.083 peus."
+  "detail": "L'últim pis per a visitants, no la punta a 330 metres."
  },
  "apollo11_whole_walk": {
   "exact": {
@@ -2288,7 +2288,7 @@
    "you": "Has recorregut tota la caminada lunar de l'Apollo 11 més de {n} vegades.",
    "me": "He recorregut tota la caminada lunar de l'Apollo 11 més de {n} vegades."
   },
-  "detail": "Unes 0,6 milles, tot el que la tripulació va caminar per la Lluna."
+  "detail": "Aproximadament un quilòmetre, tot el que la tripulació va caminar per la Lluna."
  },
  "zoo_elephant_week": {
   "exact": {
@@ -2303,7 +2303,7 @@
    "you": "Has recorregut tanta distància com un elefant de zoo en una setmana, i encara més.",
    "me": "He recorregut tanta distància com un elefant de zoo en una setmana, i encara més."
   },
-  "detail": "Set dies d'un elefant de zoo a 3,3 milles diàries."
+  "detail": "Set dies d'un elefant de zoo a 5,3 quilòmetres diaris."
  },
  "jp_yamanote_loop": {
   "exact": {
@@ -2361,12 +2361,12 @@
  },
  "jp_shibayama_railway": {
   "exact": {
-   "you": "Has recorregut tota la línia d'una companyia ferroviària. El ferrocarril Shibayama fa 1,4 milles.",
-   "me": "He recorregut tota la línia d'una companyia ferroviària. El ferrocarril Shibayama fa 1,4 milles."
+   "you": "Has recorregut tota la línia d'una companyia ferroviària. El ferrocarril Shibayama fa 2,3 quilòmetres.",
+   "me": "He recorregut tota la línia d'una companyia ferroviària. El ferrocarril Shibayama fa 2,3 quilòmetres."
   },
   "almost": {
-   "you": "Gairebé has recorregut tota la línia d'una companyia ferroviària. El ferrocarril Shibayama fa 1,4 milles.",
-   "me": "Gairebé he recorregut tota la línia d'una companyia ferroviària. El ferrocarril Shibayama fa 1,4 milles."
+   "you": "Gairebé has recorregut tota la línia d'una companyia ferroviària. El ferrocarril Shibayama fa 2,3 quilòmetres.",
+   "me": "Gairebé he recorregut tota la línia d'una companyia ferroviària. El ferrocarril Shibayama fa 2,3 quilòmetres."
   },
   "multiple": {
    "you": "Has recorregut {n} vegades tot el ferrocarril Shibayama.",
@@ -2377,8 +2377,8 @@
    "me": "Gairebé he recorregut {n} vegades tot el ferrocarril Shibayama."
   },
   "more": {
-   "you": "Has recorregut més que tota la línia d'una companyia ferroviària. El ferrocarril Shibayama fa 1,4 milles.",
-   "me": "He recorregut més que tota la línia d'una companyia ferroviària. El ferrocarril Shibayama fa 1,4 milles."
+   "you": "Has recorregut més que tota la línia d'una companyia ferroviària. El ferrocarril Shibayama fa 2,3 quilòmetres.",
+   "me": "He recorregut més que tota la línia d'una companyia ferroviària. El ferrocarril Shibayama fa 2,3 quilòmetres."
   },
   "more_multiple": {
    "you": "Has recorregut més de {n} vegades tot el ferrocarril Shibayama.",
@@ -2519,7 +2519,7 @@
    "you": "Has recorregut la longitud de més de {n} gimbaps, cadascun enrotllat per 1.535 persones.",
    "me": "He recorregut la longitud de més de {n} gimbaps, cadascun enrotllat per 1.535 persones."
   },
-  "detail": "Va existir: 4.409 peus de llarg, fet a Goheung, Corea, el 2015, amb 21.000 fulls d'algues."
+  "detail": "Va existir: 1.344 metres de llarg, fet a Goheung, Corea, el 2015, amb 21.000 fulls d'algues."
  },
  "han_river_swim": {
   "exact": {
@@ -2573,7 +2573,7 @@
    "you": "Has anat prou lluny per recórrer més de {n} vegades el mercat nocturn de Raohe de punta a punta.",
    "me": "He anat prou lluny per recórrer més de {n} vegades el mercat nocturn de Raohe de punta a punta."
   },
-  "detail": "Uns 2.000 peus, si no t'atures a menjar un panet de pebre. T'hi aturaries."
+  "detail": "Uns 600 metres, si no t'atures a menjar un panet de pebre. T'hi aturaries."
  },
  "sun_moon_lake_swim": {
   "exact": {
@@ -2600,7 +2600,7 @@
    "you": "Has nedat més de {n} vegades la distància de la travessia del llac del Sol i la Lluna.",
    "me": "He nedat més de {n} vegades la distància de la travessia del llac del Sol i la Lluna."
   },
-  "detail": "La de debò té plataformes flotants cada 164 peus, amb refrigeris. Potser n'has tingut menys."
+  "detail": "La de debò té plataformes flotants cada 50 metres, amb refrigeris. Potser n'has tingut menys."
  },
  "maokong_gondola": {
   "exact": {
@@ -2793,7 +2793,7 @@
    "you": "Has pujat més de {n} vegades l'alçada del Jet d'Eau de Ginebra.",
    "me": "He pujat més de {n} vegades l'alçada del Jet d'Eau de Ginebra."
   },
-  "detail": "L'aigua surt a 124 mph i després torna a baixar. Tu has tingut més seny."
+  "detail": "L'aigua surt a 200 km/h i després torna a baixar. Tu has tingut més seny."
  },
  "zuidplaspolder_to_sea_level": {
   "exact": {
@@ -2851,7 +2851,7 @@
    "you": "Has pujat aproximadament l'alçada del Vaalserberg, el cim dels Països Baixos continentals.",
    "me": "He pujat aproximadament l'alçada del Vaalserberg, el cim dels Països Baixos continentals."
   },
-  "detail": "1.058 peus. Els neerlandesos en diuen muntanya, i ningú no gosa discutir-ho."
+  "detail": "322 metres. Els neerlandesos en diuen muntanya, i ningú no gosa discutir-ho."
  },
  "nescio_bridge": {
   "exact": {
@@ -2936,7 +2936,7 @@
    "you": "Has nedat més de {n} vegades la distància de la gran travessia fluvial de Suècia.",
    "me": "He nedat més de {n} vegades la distància de la gran travessia fluvial de Suècia."
   },
-  "detail": "La de debò fa unes 1,2 milles a favor del corrent i després 0,6 en contra. Deu ser per compensar."
+  "detail": "La de debò fa uns 1,9 quilòmetres a favor del corrent i després 1 en contra. Deu ser per compensar."
  },
  "avesta_dala_horse": {
   "exact": {
@@ -2967,7 +2967,7 @@
    "you": "Has pujat aproximadament l'alçada del cavall de Dalecàrlia més gros del món.",
    "me": "He pujat aproximadament l'alçada del cavall de Dalecàrlia més gros del món."
   },
-  "detail": "43 peus d'alt i unes 74 tones, sobretot de formigó. No és el que venen a l'aeroport."
+  "detail": "13 metres d'alt i unes 67 tones, sobretot de formigó. No és el que venen a l'aeroport."
  },
  "turning_torso_height": {
   "exact": {
@@ -3025,7 +3025,7 @@
    "you": "Has anat més de {n} vegades prou lluny per a la primera sopa de nabius de la Vasaloppet.",
    "me": "He anat més de {n} vegades prou lluny per a la primera sopa de nabius de la Vasaloppet."
   },
-  "detail": "A 15 milles de la sortida. El control anterior no té sopa, cosa que sembla poc amable."
+  "detail": "A 24 quilòmetres de la sortida. El control anterior no té sopa, cosa que sembla poc amable."
  },
  "norwegian_mil": {
   "exact": {
@@ -3052,7 +3052,7 @@
    "you": "Has fet més de {n} milles noruegues.",
    "me": "He fet més de {n} milles noruegues."
   },
-  "detail": "Són 6,2 milles. Quan un noruec diu que és 'a només una milla', fes preguntes."
+  "detail": "Són 10 quilòmetres. Quan un noruec diu que és 'a només una milla', fes preguntes."
  },
  "vikersund_hill_record": {
   "exact": {
@@ -3079,7 +3079,7 @@
    "you": "Has cobert més de {n} vegades el salt d'esquí més llarg de Vikersund.",
    "me": "He cobert més de {n} vegades el salt d'esquí més llarg de Vikersund."
   },
-  "detail": "832 peus, tots per l'aire. Tu no has deixat de tocar de peus a terra."
+  "detail": "254 metres, tots per l'aire. Tu no has deixat de tocar de peus a terra."
  },
  "floyen_climb": {
   "exact": {
@@ -3164,7 +3164,7 @@
    "you": "Has pujat aproximadament l'alçada de la Muntanya del Cel de Dinamarca.",
    "me": "He pujat aproximadament l'alçada de la Muntanya del Cel de Dinamarca."
   },
-  "detail": "482 peus sobre el nivell del mar. A Dinamarca, això és el cel."
+  "detail": "147 metres sobre el nivell del mar. A Dinamarca, això és el cel."
  },
  "rundetaarn_spiral_ramp": {
   "exact": {
@@ -3191,7 +3191,7 @@
    "you": "Has recorregut més de {n} vegades la rampa en espiral de la Torre Rodona de Copenhaguen.",
    "me": "He recorregut més de {n} vegades la rampa en espiral de la Torre Rodona de Copenhaguen."
   },
-  "detail": "Més de set voltes per pujar una torre de 115 peus. No tenien cap pressa."
+  "detail": "Més de set voltes per pujar una torre de 35 metres. No tenien cap pressa."
  },
  "little_mermaid_stack": {
   "multiple": {
@@ -3252,7 +3252,7 @@
    "you": "Has fet més de {n} poronkusemes. Un és el que camina un ren entre pixada i pixada.",
    "me": "He fet més de {n} poronkusemes. Un és el que camina un ren entre pixada i pixada."
   },
-  "detail": "Una mesura finlandesa antiga de debò: com a molt unes 4,7 milles, menys amb mala neu. No s'ha consultat cap ren per fer aquesta app."
+  "detail": "Una mesura finlandesa antiga de debò: com a molt uns 7,5 quilòmetres, menys amb mala neu. No s'ha consultat cap ren per fer aquesta app."
  },
  "wife_carrying_track": {
   "exact": {
@@ -3279,7 +3279,7 @@
    "you": "Has recorregut més de {n} vegades el circuit del campionat mundial de carregar la parella.",
    "me": "He recorregut més de {n} vegades el circuit del campionat mundial de carregar la parella."
   },
-  "detail": "832 peus i una bassa d'uns 3 peus de fondo, amb passatger. Per a tu, totes dues coses eren opcionals."
+  "detail": "254 metres i una bassa d'aproximadament 1 metre de fondo, amb passatger. Per a tu, totes dues coses eren opcionals."
  },
  "helsinki_stadium_tower": {
   "exact": {
@@ -3310,7 +3310,7 @@
    "you": "Has pujat aproximadament l'alçada de la torre de l'Estadi Olímpic de Hèlsinki.",
    "me": "He pujat aproximadament l'alçada de la torre de l'Estadi Olímpic de Hèlsinki."
   },
-  "detail": "239 peus: el mateix que el llançament de javelina guanyador dels Jocs del 1932. Els finlandesos es prenen la javelina seriosament."
+  "detail": "73 metres: el mateix que el llançament de javelina guanyador dels Jocs del 1932. Els finlandesos es prenen la javelina seriosament."
  },
  "phone_throw_record": {
   "exact": {
@@ -3337,7 +3337,7 @@
    "you": "Has cobert més de {n} vegades el rècord mundial de llançament de mòbil.",
    "me": "He cobert més de {n} vegades el rècord mundial de llançament de mòbil."
   },
-  "detail": "362 peus. L'esport va néixer a Finlàndia el 2000. Tu agafa bé el teu."
+  "detail": "110 metres. L'esport va néixer a Finlàndia el 2000. Tu agafa bé el teu."
  },
  "longest_baguette": {
   "exact": {
@@ -3364,7 +3364,7 @@
    "you": "Has recorregut més de {n} vegades la baguet més llarga del món, de punta a punta.",
    "me": "He recorregut més de {n} vegades la baguet més llarga del món, de punta a punta."
   },
-  "detail": "461 peus, enfornada a Suresnes el 2024. No cap a la cistella de la bici."
+  "detail": "140,5 metres, enfornada a Suresnes el 2024. No cap a la cistella de la bici."
  },
  "montmartre_funicular_climb": {
   "exact": {
@@ -3449,7 +3449,7 @@
    "you": "Has recorregut més de {n} vegades tota la ciutat subterrània de Mont-real.",
    "me": "He recorregut més de {n} vegades tota la ciutat subterrània de Mont-real."
   },
-  "detail": "Unes 20 milles de túnels, fets per gent que coneix el febrer."
+  "detail": "Uns 32 quilòmetres de túnels, fets per gent que coneix el febrer."
  },
  "montreal_circuit_lap": {
   "exact": {
@@ -3507,30 +3507,30 @@
  },
  "naples_longest_pizza": {
   "exact": {
-   "you": "Has recorregut la pizza d'una milla de Nàpols de punta a punta.",
-   "me": "He recorregut la pizza d'una milla de Nàpols de punta a punta."
+   "you": "Has recorregut la pizza d'uns 2 quilòmetres de Nàpols de punta a punta.",
+   "me": "He recorregut la pizza d'uns 2 quilòmetres de Nàpols de punta a punta."
   },
   "almost": {
-   "you": "Gairebé has arribat al final de la pizza d'una milla de Nàpols.",
-   "me": "Gairebé he arribat al final de la pizza d'una milla de Nàpols."
+   "you": "Gairebé has arribat al final de la pizza d'uns 2 quilòmetres de Nàpols.",
+   "me": "Gairebé he arribat al final de la pizza d'uns 2 quilòmetres de Nàpols."
   },
   "multiple": {
-   "you": "Has recorregut {n} vegades la pizza d'una milla de Nàpols.",
-   "me": "He recorregut {n} vegades la pizza d'una milla de Nàpols."
+   "you": "Has recorregut {n} vegades la pizza d'uns 2 quilòmetres de Nàpols.",
+   "me": "He recorregut {n} vegades la pizza d'uns 2 quilòmetres de Nàpols."
   },
   "almost_multiple": {
-   "you": "Gairebé has recorregut {n} vegades la pizza d'una milla de Nàpols.",
-   "me": "Gairebé he recorregut {n} vegades la pizza d'una milla de Nàpols."
+   "you": "Gairebé has recorregut {n} vegades la pizza d'uns 2 quilòmetres de Nàpols.",
+   "me": "Gairebé he recorregut {n} vegades la pizza d'uns 2 quilòmetres de Nàpols."
   },
   "more": {
-   "you": "Has recorregut la pizza d'una milla de Nàpols de punta a punta, i encara més.",
-   "me": "He recorregut la pizza d'una milla de Nàpols de punta a punta, i encara més."
+   "you": "Has recorregut la pizza d'uns 2 quilòmetres de Nàpols de punta a punta, i encara més.",
+   "me": "He recorregut la pizza d'uns 2 quilòmetres de Nàpols de punta a punta, i encara més."
   },
   "more_multiple": {
-   "you": "Has recorregut més de {n} vegades la pizza d'una milla de Nàpols.",
-   "me": "He recorregut més de {n} vegades la pizza d'una milla de Nàpols."
+   "you": "Has recorregut més de {n} vegades la pizza d'uns 2 quilòmetres de Nàpols.",
+   "me": "He recorregut més de {n} vegades la pizza d'uns 2 quilòmetres de Nàpols."
   },
-  "detail": "La van fer 250 cuiners al passeig marítim el 2016. Després Califòrnia en va fer una 253 peus més llarga. Nàpols no ha comentat res sobre la vora."
+  "detail": "La van fer 250 cuiners al passeig marítim el 2016. Després Califòrnia en va fer una 77 metres més llarga. Nàpols no ha comentat res sobre la vora."
  },
  "venetian_gondola_length": {
   "multiple": {
@@ -3591,7 +3591,7 @@
    "you": "Has nedat més de {n} vegades la distància fins a l'illot de Sant Sebastià.",
    "me": "He nedat més de {n} vegades la distància fins a l'illot de Sant Sebastià."
   },
-  "detail": "La platja de l'illot fa menys de 100 peus, així que guarda lloc a algú."
+  "detail": "La platja de l'illot fa menys de 30 metres, així que guarda lloc a algú."
  },
  "vizcaya_bridge_length": {
   "exact": {
@@ -3703,7 +3703,7 @@
    "you": "Has recorregut l'entrepà gegant de Ciutat de Mèxic més de {n} vegades.",
    "me": "He recorregut l'entrepà gegant de Ciutat de Mèxic més de {n} vegades."
   },
-  "detail": "328 peus i unes 1,7 tones, fet el 2026. Suposem que hi havia un tovalló."
+  "detail": "100 metres i unes 1,5 tones, fet el 2026. Suposem que hi havia un tovalló."
  },
  "cablebus_line2_length": {
   "exact": {
@@ -3757,7 +3757,7 @@
    "you": "Has recorregut tanta distància com una papallona monarca migratòria en més de {n} dies.",
    "me": "He recorregut tanta distància com una papallona monarca migratòria en més de {n} dies."
   },
-  "detail": "Pot fer de 50 a 100 milles al dia, a base de nèctar i sense equipatge."
+  "detail": "Pot fer de 80 a 160 quilòmetres al dia, a base de nèctar i sense equipatge."
  },
  "angel_independencia_height": {
   "exact": {
@@ -3815,7 +3815,7 @@
    "you": "Has recorregut tota l'avinguda de les desfilades de samba de Rio més de {n} vegades.",
    "me": "He recorregut tota l'avinguda de les desfilades de samba de Rio més de {n} vegades."
   },
-  "detail": "Uns 2.300 peus d'avinguda. Les plomes són opcionals."
+  "detail": "Uns 700 metres d'avinguda. Les plomes són opcionals."
  },
  "elevador_lacerda_height": {
   "exact": {
@@ -3931,7 +3931,7 @@
    "you": "Has pujat aproximadament l'alçada de l'onada rècord surfejada a Nazaré.",
    "me": "He pujat aproximadament l'alçada de l'onada rècord surfejada a Nazaré."
   },
-  "detail": "El rècord oficial és de 86 peus, fet el 2020. Les escales s'estan quietes, i això ajuda."
+  "detail": "El rècord oficial és de 26 metres, fet el 2020. Les escales s'estan quietes, i això ajuda."
  },
  "arouca_516_bridge": {
   "exact": {
@@ -3958,7 +3958,7 @@
    "you": "Has recorregut més de {n} vegades el pont penjant gegant de Portugal, a Arouca.",
    "me": "He recorregut més de {n} vegades el pont penjant gegant de Portugal, a Arouca."
   },
-  "detail": "Penja a 574 peus sobre el riu. Es diu 516 perquè fa 516 metres. Gent eficient."
+  "detail": "Penja a 175 metres sobre el riu. Es diu 516 perquè fa 516 metres. Gent eficient."
  },
  "transpraia_beach_train": {
   "exact": {
@@ -4019,7 +4019,7 @@
    "you": "Has recorregut unes {n} vegades el circuit del Campionat Mundial de curses de cargols.",
    "me": "He recorregut unes {n} vegades el circuit del Campionat Mundial de curses de cargols."
   },
-  "detail": "Fa 13 polzades. El rècord és de dos minuts. A tu no t'ha calgut ni l'enciam."
+  "detail": "Fa 33 centímetres. El rècord és de dos minuts. A tu no t'ha calgut ni l'enciam."
  },
  "papa_westray_flight": {
   "exact": {
@@ -4100,7 +4100,7 @@
    "you": "Has recorregut tanta distància com un uombat en més de {n} grans nits de festa.",
    "me": "He recorregut tanta distància com un uombat en més de {n} grans nits de festa."
   },
-  "detail": "Fins a 2 milles, sobretot pasturant a les fosques. Sense judicis."
+  "detail": "Fins a 3,2 quilòmetres, sobretot pasturant a les fosques. Sense judicis."
  },
  "busselton_jetty_length": {
   "exact": {
@@ -4158,7 +4158,7 @@
    "you": "Has pujat aproximadament l'alçada de l'ovella gegant de formigó d'Austràlia.",
    "me": "He pujat aproximadament l'alçada de l'ovella gegant de formigó d'Austràlia."
   },
-  "detail": "La Big Merino de Goulburn pesa 107 tones. No intentis esquilar-la."
+  "detail": "La Big Merino de Goulburn pesa 97 tones. No intentis esquilar-la."
  },
  "pier_to_pub_swim": {
   "exact": {
@@ -4185,7 +4185,7 @@
    "you": "Has nedat més de {n} vegades la distància de la cursa australiana Pier to Pub.",
    "me": "He nedat més de {n} vegades la distància de la cursa australiana Pier to Pub."
   },
-  "detail": "Tres quarts de milla al mar, a Lorne. Potser la línia d'arribada més clara de l'esport."
+  "detail": "1,2 quilòmetres al mar, a Lorne. Potser la línia d'arribada més clara de l'esport."
  },
  "duquesne_incline_climb": {
   "exact": {
@@ -4212,7 +4212,7 @@
    "you": "Has igualat més de {n} vegades la pujada del Duquesne Incline de Pittsburgh.",
    "me": "He igualat més de {n} vegades la pujada del Duquesne Incline de Pittsburgh."
   },
-  "detail": "Va obrir el 1877 i encara puja i baixa els mateixos 400 peus. Sembla content amb les vistes."
+  "detail": "Va obrir el 1877 i encara puja i baixa els mateixos 122 metres. Sembla content amb les vistes."
  },
  "ice_resurfacer_trip": {
   "exact": {
@@ -4239,7 +4239,7 @@
    "you": "Has recorregut tanta distància com una màquina de polir gel en més de {n} sortides.",
    "me": "He recorregut tanta distància com una màquina de polir gel en més de {n} sortides."
   },
-  "detail": "Fa uns tres quarts de milla a cada sortida, i no se sap com, tothom s'ho mira."
+  "detail": "Fa uns 1,2 quilòmetres a cada sortida, i no se sap com, tothom s'ho mira."
  },
  "earth_orbit_one_second": {
   "exact": {
@@ -4327,7 +4327,7 @@
    "you": "Has recorregut més de {n} vegades la llargada d'una de les llunes de Mart.",
    "me": "He recorregut més de {n} vegades la llargada d'una de les llunes de Mart."
   },
-  "detail": "Fobos fa 17 milles de llarg i té forma de patata. Ho diu la NASA, no nosaltres."
+  "detail": "Fobos fa 27 quilòmetres de llarg i té forma de patata. Ho diu la NASA, no nosaltres."
  },
  "neutron_star_width": {
   "exact": {
@@ -4372,28 +4372,28 @@
    "you": "Són unes {n} pizzes napolitanes, posades l'una al costat de l'altra.",
    "me": "Són unes {n} pizzes napolitanes, posades l'una al costat de l'altra."
   },
-  "detail": "D'unes 14 polzades cadascuna, el màxim que permeten les normes oficials. Les normes no preveuen mida familiar."
+  "detail": "D'uns 36 centímetres cadascuna, el màxim que permeten les normes oficials. Les normes no preveuen mida familiar."
  },
  "shortest_legal_bananas": {
   "multiple": {
    "you": "Són uns {n} plàtans dels més curts que solen admetre les normes europees, posats en fila.",
    "me": "Són uns {n} plàtans dels més curts que solen admetre les normes europees, posats en fila."
   },
-  "detail": "5,5 polzades cadascun. Sí, hi ha normes per als plàtans."
+  "detail": "14 centímetres cadascun. Sí, hi ha normes per als plàtans."
  },
  "spaghetti_end_to_end": {
   "multiple": {
    "you": "Són uns {n} espaguetis secs posats en fila.",
    "me": "Són uns {n} espaguetis secs posats en fila."
   },
-  "detail": "10 polzades cadascun, i cap trencat per la meitat. No som monstres."
+  "detail": "25 centímetres cadascun, i cap trencat per la meitat. No som monstres."
  },
  "dna_in_one_cell": {
   "multiple": {
    "you": "Has recorregut la longitud de tot l'ADN de {n} cèl·lules teves, desenrotllat.",
    "me": "He recorregut la longitud de tot l'ADN de {n} cèl·lules meves, desenrotllat."
   },
-  "detail": "Uns 6,5 peus per cèl·lula, i en tens bilions. Sense pressa."
+  "detail": "Uns 2 metres per cèl·lula, i en tens bilions. Sense pressa."
  },
  "light_microsecond": {
   "multiple": {
@@ -4425,7 +4425,7 @@
    "you": "En vertical cap amunt, gairebé series a l'espai.",
    "me": "En vertical cap amunt, gairebé seria a l'espai."
   },
-  "detail": "Segons la definició habitual, l'espai comença a 62 milles d'altura. Per a molta gent, el mar queda més lluny."
+  "detail": "Segons la definició habitual, l'espai comença a 100 quilòmetres d'altura. Per a molta gent, el mar queda més lluny."
  },
  "jet_cruise_altitude": {
   "exact": {
@@ -4501,7 +4501,7 @@
    "you": "En vertical cap amunt, això és més de {n} vegades el vol d'ocell més alt mai registrat.",
    "me": "En vertical cap amunt, això és més de {n} vegades el vol d'ocell més alt mai registrat."
   },
-  "detail": "Un voltor de Rüppell, a 37.100 peus, amb molt poca competència."
+  "detail": "Un voltor de Rüppell, a 11.300 metres, amb molt poca competència."
  },
  "cirrus_clouds": {
   "exact": {
@@ -4584,7 +4584,7 @@
    "you": "En vertical cap avall, això és més de {n} vegades tota la zona il·luminada del mar.",
    "me": "En vertical cap avall, això és més de {n} vegades tota la zona il·luminada del mar."
   },
-  "detail": "Per sota dels 660 peus hi ha massa poca llum per a les plantes. Porta un llibre i una llanterna."
+  "detail": "Per sota dels 200 metres hi ha massa poca llum per a les plantes. Porta un llibre i una llanterna."
  },
  "deepest_whale_dive": {
   "exact": {
@@ -4611,7 +4611,7 @@
    "you": "En vertical cap avall, això és més de {n} vegades la immersió de balena més profunda registrada.",
    "me": "En vertical cap avall, això és més de {n} vegades la immersió de balena més profunda registrada."
   },
-  "detail": "Un zifi de Cuvier, amb una sola respiració, 9.816 peus. Després va haver de tornar a pujar."
+  "detail": "Un zifi de Cuvier, amb una sola respiració, 2.992 metres. Després va haver de tornar a pujar."
  },
  "average_ocean_depth": {
   "exact": {
@@ -4634,7 +4634,7 @@
    "you": "En vertical cap avall, això és més de {n} vegades l'oceà mitjà.",
    "me": "En vertical cap avall, això és més de {n} vegades l'oceà mitjà."
   },
-  "detail": "Cap oceà és mitjà, és clar. Però si n'hi hagués un, 12.080 peus."
+  "detail": "Cap oceà és mitjà, és clar. Però si n'hi hagués un, 3.682 metres."
  },
  "challenger_deep": {
   "exact": {
@@ -4699,7 +4699,7 @@
    "you": "En vertical cap amunt, gairebé series a una cinquena part del camí cap a l'espai.",
    "me": "En vertical cap amunt, gairebé seria a una cinquena part del camí cap a l'espai."
   },
-  "detail": "L'espai comença a unes 62 milles d'altura. Més a prop que moltes escapades de cap de setmana."
+  "detail": "L'espai comença a uns 100 quilòmetres d'altura. Més a prop que moltes escapades de cap de setmana."
  },
  "space_three_quarters": {
   "exact": {
@@ -4710,7 +4710,7 @@
    "you": "En vertical cap amunt, gairebé series a tres quartes parts del camí cap a l'espai.",
    "me": "En vertical cap amunt, gairebé seria a tres quartes parts del camí cap a l'espai."
   },
-  "detail": "L'espai comença a unes 62 milles d'altura. Des d'aquí el cel és gairebé negre."
+  "detail": "L'espai comença a uns 100 quilòmetres d'altura. Des d'aquí el cel és gairebé negre."
  },
  "space_tenth": {
   "exact": {
@@ -4721,7 +4721,7 @@
    "you": "En vertical cap amunt, gairebé series a una desena part del camí cap a l'espai.",
    "me": "En vertical cap amunt, gairebé seria a una desena part del camí cap a l'espai."
   },
-  "detail": "L'espai comença a unes 62 milles d'altura. És més a prop del que et penses."
+  "detail": "L'espai comença a uns 100 quilòmetres d'altura. És més a prop del que et penses."
  },
  "space_quarter": {
   "exact": {
@@ -4732,7 +4732,7 @@
    "you": "En vertical cap amunt, gairebé series a una quarta part del camí cap a l'espai.",
    "me": "En vertical cap amunt, gairebé seria a una quarta part del camí cap a l'espai."
   },
-  "detail": "L'espai comença a unes 62 milles d'altura. De moment, sense trànsit."
+  "detail": "L'espai comença a uns 100 quilòmetres d'altura. De moment, sense trànsit."
  },
  "space_third": {
   "exact": {
@@ -4743,7 +4743,7 @@
    "you": "En vertical cap amunt, gairebé series a un terç del camí cap a l'espai.",
    "me": "En vertical cap amunt, gairebé seria a un terç del camí cap a l'espai."
   },
-  "detail": "L'espai comença a unes 62 milles d'altura. Encara ets a temps de fer mitja volta."
+  "detail": "L'espai comença a uns 100 quilòmetres d'altura. Encara ets a temps de fer mitja volta."
  },
  "space_half": {
   "exact": {
@@ -4754,7 +4754,7 @@
    "you": "En vertical cap amunt, gairebé series a mig camí de l'espai.",
    "me": "En vertical cap amunt, gairebé seria a mig camí de l'espai."
   },
-  "detail": "L'espai comença a unes 62 milles d'altura. Has deixat enrere el temps i els ocells."
+  "detail": "L'espai comença a uns 100 quilòmetres d'altura. Has deixat enrere el temps i els ocells."
  },
  "tropopause_equator": {
   "exact": {
@@ -4792,6 +4792,6 @@
    "you": "Posada dreta, la teva distància és més alta que {n} Everests.",
    "me": "Posada dreta, la meva distància és més alta que {n} Everests."
   },
-  "detail": "29.032 peus sobre el nivell del mar, segons van acordar el Nepal i la Xina el 2020."
+  "detail": "8.849 metres sobre el nivell del mar, segons van acordar el Nepal i la Xina el 2020."
  }
 }

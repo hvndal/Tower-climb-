@@ -1,6 +1,6 @@
 {
  "share.action.share": "Bagikan",
- "share.action.shareAll": "Bagi semua",
+ "share.action.shareAll": "Semua kartu",
  "share.action.photo": "Fotoku",
  "share.action.save": "Simpan",
  "share.action.edit": "Edit",
@@ -49,15 +49,15 @@
  "share.image.number.detail.foot": "Berjalan kaki",
  "share.image.number.detail.wheelchair": "Di kursi rodaku",
  "share.image.foot.today": "%@ jalan kaki hari ini",
- "share.image.pushed.today": "%@ didorong hari ini",
+ "share.image.pushed.today": "%@ di kursi roda hari ini",
  "share.image.foot.soFar": "%@ jalan kaki sampai sekarang",
- "share.image.pushed.soFar": "%@ didorong sampai sekarang",
+ "share.image.pushed.soFar": "%@ di kursi roda sejauh ini",
  "share.image.foot.week": "%@ jalan kaki minggu ini",
- "share.image.pushed.week": "%@ didorong minggu ini",
+ "share.image.pushed.week": "%@ di kursi roda minggu ini",
  "share.image.foot.month": "%@ jalan kaki bulan ini",
- "share.image.pushed.month": "%@ didorong bulan ini",
+ "share.image.pushed.month": "%@ di kursi roda bulan ini",
  "share.image.foot.past": "%@ jalan kaki",
- "share.image.pushed.past": "%@ didorong",
+ "share.image.pushed.past": "%@ dengan kursi roda",
  "share.image.flights.today": {
   "plural": {
    "other": "%lld lantai tangga hari ini"
@@ -81,11 +81,11 @@
  "share.image.bestDay.one": "%@ jadi andalanku.",
  "share.image.bestDay.two": "%1$@ dan %2$@ jadi andalanku.",
  "share.image.bestDay.detail.foot": "%@ jalan kaki di hari terbaikku",
- "share.image.bestDay.detail.wheelchair": "%@ didorong di hari terbaikku",
+ "share.image.bestDay.detail.wheelchair": "%@ di kursi roda pada hari terbaikku",
  "share.image.about": "sekitar %@",
  "share.image.start": "mulai",
  "share.image.stat.onFoot": "jalan kaki",
- "share.image.stat.pushed": "didorong",
+ "share.image.stat.pushed": "kursi roda",
  "share.image.stat.bestDay": "hari terbaik",
  "share.image.stat.flights": {
   "plural": {

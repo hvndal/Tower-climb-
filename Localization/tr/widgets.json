@@ -7,12 +7,12 @@
  "widget.today.under": "bugün",
  "widget.today.ready": "Günün hazır.",
  "widget.example": "Örnek gün",
- "widget.locked": "Bu widget Factum Pro ile gelir.",
+ "widget.locked": "Bu araç takımı Factum Pro ile gelir.",
  "widget.locked.short": "Factum Pro",
  "widget.live.run": "Koşu",
  "widget.live.walk": "Yürüyüş",
  "widget.live.paused": "Duraklatıldı",
- "widget.live.togo": "%2$@ için %1$@",
+ "widget.live.togo": "%2$@: %1$@ kaldı",
  "widget.live.next": "Sırada: %1$@, %2$@",
  "widget.live.passed": {
   "plural": {

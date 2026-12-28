@@ -65,17 +65,17 @@
   },
   "recap.number.both": {
     "plural": {
-      "other": "Dengan kaki. %2$@ langkah dan %3$@ tingkat tangga."
+      "other": "Berjalan kaki. %2$@ langkah dan %3$@ tingkat tangga."
     }
   },
   "recap.number.steps": {
     "plural": {
-      "other": "Dengan kaki. %2$@ langkah."
+      "other": "Berjalan kaki. %2$@ langkah."
     }
   },
   "recap.number.flights": {
     "plural": {
-      "other": "Dengan kaki. %2$@ tingkat tangga."
+      "other": "Berjalan kaki. %2$@ tingkat tangga."
     }
   },
   "recap.number.foot": "Berjalan kaki.",
@@ -87,12 +87,12 @@
   "recap.number.wheels": "Jarak dengan kerusi roda.",
   "recap.number.week.both": {
     "plural": {
-      "other": "Dengan kaki. %2$@ langkah dan %3$@ tingkat, dalam tujuh hari."
+      "other": "Berjalan kaki. %2$@ langkah dan %3$@ tingkat, dalam tujuh hari."
     }
   },
   "recap.number.week.steps": {
     "plural": {
-      "other": "Dengan kaki. %2$@ langkah, dalam tujuh hari."
+      "other": "Berjalan kaki. %2$@ langkah, dalam tujuh hari."
     }
   },
   "recap.number.week.pushes": {
@@ -112,7 +112,7 @@
   "recap.mark.balloons": "belon cuaca",
   "recap.mark.space": "angkasa",
   "recap.mark.whale": "selaman paus terdalam",
-  "recap.mark.ocean": "purata dalam lautan",
+  "recap.mark.ocean": "kedalaman lautan purata",
   "recap.climb.about_height": "kira-kira %@",
   "recap.hour.headline": "Anda paling bertenaga pada %@.",
   "recap.hour.lime": "pada %@",
@@ -129,7 +129,7 @@
   },
   "recap.hour.more": {
     "plural": {
-      "other": "%2$@ dalam satu jam. Jam itu sahaja lebih %3$@ pusingan."
+      "other": "%2$@ dalam satu jam. Jam itu sahaja lebih daripada %3$@ pusingan."
     }
   },
   "recap.climb.detail": {
@@ -151,9 +151,9 @@
       "other": "%2$@ tingkat, kira-kira %3$@. Menara itu setinggi %4$@."
     }
   },
-  "recap.twist.colosseum.about": "Anda juga daki kira-kira seluruh tingginya.",
+  "recap.twist.colosseum.about": "Anda juga mendaki kira-kira seluruh tingginya.",
   "recap.twist.colosseum.about.lime": "kira-kira seluruh tingginya.",
-  "recap.twist.colosseum.full": "Anda juga daki seluruh ketinggiannya.",
+  "recap.twist.colosseum.full": "Anda juga mendaki seluruh ketinggiannya.",
   "recap.twist.colosseum.full.lime": "seluruh ketinggiannya.",
   "recap.best.one": "%@ paling banyak menyumbang.",
   "recap.best.two": "%1$@ dan %2$@ paling banyak menyumbang.",

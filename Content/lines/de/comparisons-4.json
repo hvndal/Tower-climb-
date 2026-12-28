@@ -51,7 +51,7 @@
    "you": "Du hast die Erasmusbrücke in Rotterdam mehr als {n}mal überquert.",
    "me": "Ich habe die Erasmusbrücke in Rotterdam mehr als {n}mal überquert."
   },
-  "detail": "Die ganze Brücke. Allein die Hauptspannweite misst 935 Fuß."
+  "detail": "Die ganze Brücke. Allein die Hauptspannweite misst 285 Meter."
  },
  "la_rambla_length": {
   "exact": {
@@ -105,7 +105,7 @@
    "you": "Du hast die Länge der Copacabana mehr als {n}mal geschafft.",
    "me": "Ich habe die Länge der Copacabana mehr als {n}mal geschafft."
   },
-  "detail": "Mit dem Strand Leme nebenan. Die Copacabana allein misst etwa 1,9 Meilen."
+  "detail": "Mit dem Strand Leme nebenan. Die Copacabana allein misst etwa 3,1 Kilometer."
  },
  "seoul_city_wall_lap": {
   "exact": {
@@ -132,7 +132,7 @@
    "you": "Du hast die alte Stadtmauer von Seoul mehr als {n}mal umrundet.",
    "me": "Ich habe die alte Stadtmauer von Seoul mehr als {n}mal umrundet."
   },
-  "detail": "Die ursprüngliche Mauer. Etwa 9 Meilen sind erhalten oder wiederaufgebaut."
+  "detail": "Die ursprüngliche Mauer. Etwa 14 Kilometer sind erhalten oder wiederaufgebaut."
  },
  "santa_justa_height": {
   "exact": {
@@ -163,7 +163,7 @@
    "you": "Du hast etwa die Höhe des Aufzugs Santa Justa in Lissabon erklommen.",
    "me": "Ich habe etwa die Höhe des Aufzugs Santa Justa in Lissabon erklommen."
   },
-  "detail": "148 Fuß ist die volle Höhe des Bauwerks."
+  "detail": "45 Meter ist die volle Höhe des Bauwerks."
  },
  "n_seoul_tower_height": {
   "exact": {
@@ -225,7 +225,7 @@
    "you": "Du hast etwa die Höhe des Taipei 101 erklommen.",
    "me": "Ich habe etwa die Höhe des Taipei 101 erklommen."
   },
-  "detail": "Mit Spitze. Das Dach liegt auf 1.474 Fuß."
+  "detail": "Mit Spitze. Das Dach liegt auf 449 Metern."
  },
  "cat_day": {
   "exact": {
@@ -279,7 +279,7 @@
    "you": "Du hast mehr als {n} kurze Kaiserpinguin-Märsche geschafft.",
    "me": "Ich habe mehr als {n} kurze Kaiserpinguin-Märsche geschafft."
   },
-  "detail": "Nur eine Richtung, und das kurze Ende von Märschen, die bis zu 75 Meilen lang sind."
+  "detail": "Nur eine Richtung, und das kurze Ende von Märschen, die bis zu 120 Kilometer lang sind."
  },
  "moonwalk_apollo11": {
   "exact": {
@@ -314,24 +314,24 @@
    "me": "Ich habe die Strecke aller Flüge des Mars-Helikopters zurückgelegt."
   },
   "almost": {
-   "you": "Du hast fast alle Flüge des Mars-Helikopters zurückgelegt.",
-   "me": "Ich habe fast alle Flüge des Mars-Helikopters zurückgelegt."
+   "you": "Du hast fast die Strecke aller Flüge des Mars-Helikopters zurückgelegt.",
+   "me": "Ich habe fast die Strecke aller Flüge des Mars-Helikopters zurückgelegt."
   },
   "multiple": {
-   "you": "Du hast alle Flüge des Mars-Helikopters {n}mal zurückgelegt.",
-   "me": "Ich habe alle Flüge des Mars-Helikopters {n}mal zurückgelegt."
+   "you": "Du hast die Strecke aller Flüge des Mars-Helikopters {n}mal zurückgelegt.",
+   "me": "Ich habe die Strecke aller Flüge des Mars-Helikopters {n}mal zurückgelegt."
   },
   "almost_multiple": {
-   "you": "Du hast alle Flüge des Mars-Helikopters fast {n}mal zurückgelegt.",
-   "me": "Ich habe alle Flüge des Mars-Helikopters fast {n}mal zurückgelegt."
+   "you": "Du hast die Strecke aller Flüge des Mars-Helikopters fast {n}mal zurückgelegt.",
+   "me": "Ich habe die Strecke aller Flüge des Mars-Helikopters fast {n}mal zurückgelegt."
   },
   "more": {
    "you": "Du hast die Strecke aller Flüge des Mars-Helikopters zurückgelegt und noch etwas mehr.",
    "me": "Ich habe die Strecke aller Flüge des Mars-Helikopters zurückgelegt und noch etwas mehr."
   },
   "more_multiple": {
-   "you": "Du hast alle Flüge des Mars-Helikopters mehr als {n}mal zurückgelegt.",
-   "me": "Ich habe alle Flüge des Mars-Helikopters mehr als {n}mal zurückgelegt."
+   "you": "Du hast die Strecke aller Flüge des Mars-Helikopters mehr als {n}mal zurückgelegt.",
+   "me": "Ich habe die Strecke aller Flüge des Mars-Helikopters mehr als {n}mal zurückgelegt."
   },
   "detail": "Sein Endstand aus 72 Flügen auf dem Mars."
  },
@@ -414,7 +414,7 @@
    "you": "Du hast Loch Ness mehr als {n}mal in voller Länge geschafft.",
    "me": "Ich habe Loch Ness mehr als {n}mal in voller Länge geschafft."
   },
-  "detail": "Etwa 22,4 Meilen von Ende zu Ende."
+  "detail": "Etwa 36 Kilometer von Ende zu Ende."
  },
  "horseshoe_falls": {
   "exact": {
@@ -580,7 +580,7 @@
    "you": "Du bist mehr als {n}mal hoch genug für die oberste Etage des Eiffelturms gestiegen.",
    "me": "Ich bin mehr als {n}mal hoch genug für die oberste Etage des Eiffelturms gestiegen."
   },
-  "detail": "Die oberste Besucheretage, nicht die Spitze auf 1.083 Fuß."
+  "detail": "Die oberste Besucheretage, nicht die Spitze auf 330 Metern."
  },
  "jp_koshien_centre": {
   "exact": {
@@ -661,7 +661,7 @@
    "you": "Du bist mehr als {n}mal weit genug gekommen, um den Nachtmarkt in der Raohe Street von Ende zu Ende abzulaufen.",
    "me": "Ich bin mehr als {n}mal weit genug gekommen, um den Nachtmarkt in der Raohe Street von Ende zu Ende abzulaufen."
   },
-  "detail": "Etwa 2.000 Fuß, wenn du für kein Pfefferbrötchen anhältst. Du würdest anhalten."
+  "detail": "Etwa 600 Meter, wenn du für kein Pfefferbrötchen anhältst. Du würdest anhalten."
  },
  "hong_kong_tram_line": {
   "exact": {
@@ -715,7 +715,7 @@
    "you": "Du hast die Höhe des Jet d’Eau in Genf mehr als {n}mal erklommen.",
    "me": "Ich habe die Höhe des Jet d’Eau in Genf mehr als {n}mal erklommen."
   },
-  "detail": "Das Wasser startet mit 124 Meilen pro Stunde und kommt dann wieder runter. Du warst vernünftiger."
+  "detail": "Das Wasser startet mit 200 Kilometern pro Stunde und kommt dann wieder runter. Du warst vernünftiger."
  },
  "de_noord_windmill": {
   "exact": {
@@ -773,7 +773,7 @@
    "you": "Du bist mehr als {n}mal weit genug für die erste Blaubeersuppe beim Vasaloppet gekommen.",
    "me": "Ich bin mehr als {n}mal weit genug für die erste Blaubeersuppe beim Vasaloppet gekommen."
   },
-  "detail": "Nach 15 Meilen. Am Kontrollpunkt davor gibt es keine Suppe, was unfreundlich wirkt."
+  "detail": "Nach 24 Kilometern. Am Kontrollpunkt davor gibt es keine Suppe, was unfreundlich wirkt."
  },
  "atlantic_ocean_road": {
   "exact": {
@@ -854,7 +854,7 @@
    "you": "Du hast den Weltrekord im Handyweitwurf mehr als {n}mal zurückgelegt.",
    "me": "Ich habe den Weltrekord im Handyweitwurf mehr als {n}mal zurückgelegt."
   },
-  "detail": "362 Fuß. Der Sport begann 2000 in Finnland. Halt deins bitte gut fest."
+  "detail": "110 Meter. Der Sport begann 2000 in Finnland. Halt deins bitte gut fest."
  },
  "montreal_reso_length": {
   "exact": {
@@ -881,7 +881,7 @@
    "you": "Du hast die ganze Länge der unterirdischen Stadt von Montréal mehr als {n}mal geschafft.",
    "me": "Ich habe die ganze Länge der unterirdischen Stadt von Montréal mehr als {n}mal geschafft."
   },
-  "detail": "Etwa 20 Meilen Tunnel, gebaut von Leuten, die den Februar kennen."
+  "detail": "Etwa 32 Kilometer Tunnel, gebaut von Leuten, die den Februar kennen."
  },
  "venetian_gondola_length": {
   "multiple": {
@@ -946,7 +946,7 @@
    "you": "Du hast so viel Strecke geschafft wie ein wandernder Monarchfalter in mehr als {n} Tagen.",
    "me": "Ich habe so viel Strecke geschafft wie ein wandernder Monarchfalter in mehr als {n} Tagen."
   },
-  "detail": "Er schafft 50 bis 100 Meilen am Tag, mit Nektar und ohne Gepäck."
+  "detail": "Er schafft 80 bis 160 Kilometer am Tag, mit Nektar und ohne Gepäck."
  },
  "avenida_paulista_length": {
   "exact": {
@@ -1054,7 +1054,7 @@
    "you": "Du bist die Strecke des australischen Rennens Pier to Pub mehr als {n}mal geschwommen.",
    "me": "Ich bin die Strecke des australischen Rennens Pier to Pub mehr als {n}mal geschwommen."
   },
-  "detail": "Eine Dreiviertelmeile im Meer bei Lorne. Vielleicht die klarste Ziellinie im Sport."
+  "detail": "1,2 Kilometer im Meer bei Lorne. Vielleicht die klarste Ziellinie im Sport."
  },
  "jet_cruise_altitude": {
   "exact": {
@@ -1092,7 +1092,7 @@
    "you": "Hochkant gestellt ist deine Strecke so hoch wie mehr als {n} Mount Everests.",
    "me": "Hochkant gestellt ist meine Strecke so hoch wie mehr als {n} Mount Everests."
   },
-  "detail": "29.032 Fuß über dem Meer, 2020 von Nepal und China gemeinsam festgelegt."
+  "detail": "8.849 Meter über dem Meer, 2020 von Nepal und China gemeinsam festgelegt."
  },
  "iss_altitude": {
   "exact": {
@@ -1126,14 +1126,14 @@
    "you": "Senkrecht nach unten ist das mehr als {n}mal die Tiefe eines durchschnittlichen Ozeans.",
    "me": "Senkrecht nach unten ist das mehr als {n}mal die Tiefe eines durchschnittlichen Ozeans."
   },
-  "detail": "Kein Ozean ist durchschnittlich. Aber wenn, dann 12.080 Fuß."
+  "detail": "Kein Ozean ist durchschnittlich. Aber wenn, dann 3.682 Meter."
  },
  "shortest_legal_bananas": {
   "multiple": {
    "you": "Das sind etwa {n} der kürzesten Bananen, die EU-Regeln normalerweise erlauben, aneinandergereiht.",
    "me": "Das sind etwa {n} der kürzesten Bananen, die EU-Regeln normalerweise erlauben, aneinandergereiht."
   },
-  "detail": "Je 5,5 Zoll. Ja, für Bananen gibt es Regeln."
+  "detail": "Je 14 Zentimeter. Ja, für Bananen gibt es Regeln."
  },
  "sound_one_second": {
   "multiple": {
@@ -1178,7 +1178,7 @@
    "you": "Senkrecht nach oben hättest du fast ein Fünftel des Wegs ins All geschafft.",
    "me": "Senkrecht nach oben hätte ich fast ein Fünftel des Wegs ins All geschafft."
   },
-  "detail": "Der Weltraum beginnt etwa 62 Meilen über uns. Näher als die meisten Wochenendausflüge."
+  "detail": "Der Weltraum beginnt etwa 100 Kilometer über uns. Näher als die meisten Wochenendausflüge."
  },
  "space_third": {
   "exact": {
@@ -1189,6 +1189,6 @@
    "you": "Senkrecht nach oben hättest du fast ein Drittel des Wegs ins All geschafft.",
    "me": "Senkrecht nach oben hätte ich fast ein Drittel des Wegs ins All geschafft."
   },
-  "detail": "Der Weltraum beginnt etwa 62 Meilen über uns. Noch kannst du umkehren."
+  "detail": "Der Weltraum beginnt etwa 100 Kilometer über uns. Noch kannst du umkehren."
  }
 }

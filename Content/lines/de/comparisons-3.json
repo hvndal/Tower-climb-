@@ -24,7 +24,7 @@
    "you": "Du hast die Brücke Dom Luís I in Porto mehr als {n}mal überquert.",
    "me": "Ich habe die Brücke Dom Luís I in Porto mehr als {n}mal überquert."
   },
-  "detail": "Gemeint ist das obere Deck. Das untere ist nur 564 Fuß lang."
+  "detail": "Gemeint ist das obere Deck. Das untere ist nur 172 Meter lang."
  },
  "colosseum_lap": {
   "exact": {
@@ -51,7 +51,7 @@
    "you": "Du hast das Kolosseum mehr als {n}mal umrundet.",
    "me": "Ich habe das Kolosseum mehr als {n}mal umrundet."
   },
-  "detail": "Die veröffentlichten Werte für eine Runde reichen von 1.719 bis 1.788 Fuß."
+  "detail": "Die veröffentlichten Werte für eine Runde reichen von 524 bis 545 Metern."
  },
  "sydney_harbour_bridge_length": {
   "exact": {
@@ -78,7 +78,7 @@
    "you": "Du hast die Sydney Harbour Bridge mehr als {n}mal überquert.",
    "me": "Ich habe die Sydney Harbour Bridge mehr als {n}mal überquert."
   },
-  "detail": "Das ist die ganze Brücke. Der Bogen selbst spannt 1.654 Fuß."
+  "detail": "Das ist die ganze Brücke. Der Bogen selbst spannt 504 Meter."
  },
  "golden_gate_length": {
   "exact": {
@@ -132,7 +132,7 @@
    "you": "Du hast den ganzen Paseo de la Reforma in Mexiko-Stadt mehr als {n}mal geschafft.",
    "me": "Ich habe den ganzen Paseo de la Reforma in Mexiko-Stadt mehr als {n}mal geschafft."
   },
-  "detail": "Die ganze Prachtstraße. Der erste Entwurf war nur 2 Meilen lang."
+  "detail": "Die ganze Prachtstraße. Der erste Entwurf war nur 3,2 Kilometer lang."
  },
  "brandenburg_gate_height": {
   "exact": {
@@ -163,7 +163,7 @@
    "you": "Du hast etwa die Höhe des Brandenburger Tors erklommen.",
    "me": "Ich habe etwa die Höhe des Brandenburger Tors erklommen."
   },
-  "detail": "Etwa 85 Fuß bis ganz oben. Nur die Höhe."
+  "detail": "Etwa 26 Meter bis ganz oben. Nur die Höhe."
  },
  "golden_gate_tower_height": {
   "exact": {
@@ -194,7 +194,7 @@
    "you": "Du hast etwa die Höhe eines Pylons der Golden Gate Bridge erklommen.",
    "me": "Ich habe etwa die Höhe eines Pylons der Golden Gate Bridge erklommen."
   },
-  "detail": "Vom Wasser aus gemessen. Von der Fahrbahn sind es 499 Fuß."
+  "detail": "Vom Wasser aus gemessen. Von der Fahrbahn sind es 152 Meter."
  },
  "sugarloaf_height": {
   "exact": {
@@ -564,7 +564,7 @@
    "you": "Du hast etwa die Höhe des Kolosseums erklommen.",
    "me": "Ich habe etwa die Höhe des Kolosseums erklommen."
   },
-  "detail": "Die Angaben lauten 158, 159 oder 164 Fuß."
+  "detail": "Die Angaben lauten 48, 48,5 oder 50 Meter."
  },
  "jp_yamanote_loop": {
   "exact": {
@@ -823,7 +823,7 @@
    "you": "Du hast etwa die Höhe des Turms am Olympiastadion Helsinki erklommen.",
    "me": "Ich habe etwa die Höhe des Turms am Olympiastadion Helsinki erklommen."
   },
-  "detail": "239 Fuß: so weit wie der Siegerwurf im Speerwurf der Männer bei Olympia 1932. In Finnland nimmt man Speerwurf ernst."
+  "detail": "73 Meter: so weit wie der Siegerwurf im Speerwurf der Männer bei Olympia 1932. In Finnland nimmt man Speerwurf ernst."
  },
  "montmorency_falls_height": {
   "exact": {
@@ -858,30 +858,30 @@
  },
  "naples_longest_pizza": {
   "exact": {
-   "you": "Du hast die meilenlange Pizza von Neapel von Ende zu Ende geschafft.",
-   "me": "Ich habe die meilenlange Pizza von Neapel von Ende zu Ende geschafft."
+   "you": "Du hast die rund 2 Kilometer lange Pizza von Neapel von Ende zu Ende geschafft.",
+   "me": "Ich habe die rund 2 Kilometer lange Pizza von Neapel von Ende zu Ende geschafft."
   },
   "almost": {
-   "you": "Du hast fast die meilenlange Pizza von Neapel von Ende zu Ende geschafft.",
-   "me": "Ich habe fast die meilenlange Pizza von Neapel von Ende zu Ende geschafft."
+   "you": "Du hast fast die rund 2 Kilometer lange Pizza von Neapel von Ende zu Ende geschafft.",
+   "me": "Ich habe fast die rund 2 Kilometer lange Pizza von Neapel von Ende zu Ende geschafft."
   },
   "multiple": {
-   "you": "Du hast die meilenlange Pizza von Neapel {n}mal geschafft.",
-   "me": "Ich habe die meilenlange Pizza von Neapel {n}mal geschafft."
+   "you": "Du hast die rund 2 Kilometer lange Pizza von Neapel {n}mal geschafft.",
+   "me": "Ich habe die rund 2 Kilometer lange Pizza von Neapel {n}mal geschafft."
   },
   "almost_multiple": {
-   "you": "Du hast die meilenlange Pizza von Neapel fast {n}mal geschafft.",
-   "me": "Ich habe die meilenlange Pizza von Neapel fast {n}mal geschafft."
+   "you": "Du hast die rund 2 Kilometer lange Pizza von Neapel fast {n}mal geschafft.",
+   "me": "Ich habe die rund 2 Kilometer lange Pizza von Neapel fast {n}mal geschafft."
   },
   "more": {
-   "you": "Du hast die meilenlange Pizza von Neapel von Ende zu Ende geschafft und noch etwas mehr.",
-   "me": "Ich habe die meilenlange Pizza von Neapel von Ende zu Ende geschafft und noch etwas mehr."
+   "you": "Du hast die rund 2 Kilometer lange Pizza von Neapel von Ende zu Ende geschafft und noch etwas mehr.",
+   "me": "Ich habe die rund 2 Kilometer lange Pizza von Neapel von Ende zu Ende geschafft und noch etwas mehr."
   },
   "more_multiple": {
-   "you": "Du hast die meilenlange Pizza von Neapel mehr als {n}mal geschafft.",
-   "me": "Ich habe die meilenlange Pizza von Neapel mehr als {n}mal geschafft."
+   "you": "Du hast die rund 2 Kilometer lange Pizza von Neapel mehr als {n}mal geschafft.",
+   "me": "Ich habe die rund 2 Kilometer lange Pizza von Neapel mehr als {n}mal geschafft."
   },
-  "detail": "250 Pizzabäcker haben sie 2016 an der Uferpromenade gemacht. Kalifornien machte später eine, die 253 Fuß länger war. Neapel hat sich zum Rand nicht geäußert."
+  "detail": "250 Pizzabäcker haben sie 2016 an der Uferpromenade gemacht. Kalifornien machte später eine, die 77 Meter länger war. Neapel hat sich zum Rand nicht geäußert."
  },
  "vizcaya_bridge_length": {
   "exact": {
@@ -993,7 +993,7 @@
    "you": "Du hast die Länge der riesigen Hängebrücke von Arouca in Portugal mehr als {n}mal geschafft.",
    "me": "Ich habe die Länge der riesigen Hängebrücke von Arouca in Portugal mehr als {n}mal geschafft."
   },
-  "detail": "Sie hängt 574 Fuß über dem Fluss. Sie heißt 516, weil sie 516 Meter lang ist. Effiziente Leute."
+  "detail": "Sie hängt 175 Meter über dem Fluss. Sie heißt 516, weil sie 516 Meter lang ist. Effiziente Leute."
  },
  "papa_westray_flight": {
   "exact": {
@@ -1051,7 +1051,7 @@
    "you": "Du hast etwa die Höhe des riesigen Betonschafs in Australien erklommen.",
    "me": "Ich habe etwa die Höhe des riesigen Betonschafs in Australien erklommen."
   },
-  "detail": "Das Big Merino in Goulburn wiegt 107 Tonnen. Scheren nicht empfohlen."
+  "detail": "Das Big Merino in Goulburn wiegt 97 Tonnen. Scheren nicht empfohlen."
  },
  "space_karman_line": {
   "exact": {
@@ -1062,7 +1062,7 @@
    "you": "Senkrecht nach oben wärst du fast im Weltraum.",
    "me": "Senkrecht nach oben wäre ich fast im Weltraum."
   },
-  "detail": "Nach der üblichen Definition beginnt der Weltraum 62 Meilen über uns. Für viele ist das Meer weiter weg."
+  "detail": "Nach der üblichen Definition beginnt der Weltraum 100 Kilometer über uns. Für viele ist das Meer weiter weg."
  },
  "highest_bird_flight": {
   "exact": {
@@ -1089,7 +1089,7 @@
    "you": "Senkrecht nach oben ist das mehr als {n}mal der höchste je erfasste Vogelflug.",
    "me": "Senkrecht nach oben ist das mehr als {n}mal der höchste je erfasste Vogelflug."
   },
-  "detail": "Ein Sperbergeier in 37.100 Fuß Höhe, mit sehr wenig Konkurrenz."
+  "detail": "Ein Sperbergeier in 11.300 Metern Höhe, mit sehr wenig Konkurrenz."
  },
  "tropopause_equator": {
   "exact": {
@@ -1127,14 +1127,14 @@
    "you": "Senkrecht nach unten ist das mehr als {n}mal der tiefste erfasste Waltauchgang.",
    "me": "Senkrecht nach unten ist das mehr als {n}mal der tiefste erfasste Waltauchgang."
   },
-  "detail": "Ein Cuvier-Schnabelwal, ein Atemzug, 9.816 Fuß. Dann musste er wieder hoch."
+  "detail": "Ein Cuvier-Schnabelwal, ein Atemzug, 2.992 Meter. Dann musste er wieder hoch."
  },
  "neapolitan_pizzas": {
   "multiple": {
    "you": "Das sind etwa {n} neapolitanische Pizzen, Rand an Rand.",
    "me": "Das sind etwa {n} neapolitanische Pizzen, Rand an Rand."
   },
-  "detail": "Jede etwa 14 Zoll, das Maximum nach den offiziellen Regeln. Extragroß kennen die nicht."
+  "detail": "Jede etwa 36 Zentimeter, das Maximum nach den offiziellen Regeln. Extragroß kennen die nicht."
  },
  "light_microsecond": {
   "multiple": {
@@ -1186,6 +1186,6 @@
    "you": "Senkrecht nach oben hättest du fast ein Viertel des Wegs ins All geschafft.",
    "me": "Senkrecht nach oben hätte ich fast ein Viertel des Wegs ins All geschafft."
   },
-  "detail": "Der Weltraum beginnt etwa 62 Meilen über uns. Bisher kein Stau."
+  "detail": "Der Weltraum beginnt etwa 100 Kilometer über uns. Bisher kein Stau."
  }
 }

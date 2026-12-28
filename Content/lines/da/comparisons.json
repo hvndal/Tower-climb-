@@ -24,7 +24,7 @@
    "you": "Du har krydset Tower Bridge over {n} gange.",
    "me": "Jeg har krydset Tower Bridge over {n} gange."
   },
-  "detail": "Cirka 942 fod, uden vejene, der fører op til broen."
+  "detail": "Cirka 287 meter, uden vejene, der fører op til broen."
  },
  "football_pitch_lap": {
   "exact": {
@@ -78,7 +78,7 @@
    "you": "Du har krydset Dom Luís I-broen i Porto over {n} gange.",
    "me": "Jeg har krydset Dom Luís I-broen i Porto over {n} gange."
   },
-  "detail": "Det er det øverste dæk. Det nederste er kun 564 fod."
+  "detail": "Det er det øverste dæk. Det nederste er kun 172 meter."
  },
  "running_track_lap": {
   "exact": {
@@ -159,7 +159,7 @@
    "you": "Du har krydset Karlsbroen i Prag over {n} gange.",
    "me": "Jeg har krydset Karlsbroen i Prag over {n} gange."
   },
-  "detail": "Cirka 1.693 fod over Vltava i Prag."
+  "detail": "Cirka 516 meter over Vltava i Prag."
  },
  "colosseum_lap": {
   "exact": {
@@ -186,7 +186,7 @@
    "you": "Du har været rundt om Colosseum over {n} gange.",
    "me": "Jeg har været rundt om Colosseum over {n} gange."
   },
-  "detail": "Offentliggjorte tal for turen rundt går fra 1.719 til 1.788 fod."
+  "detail": "Offentliggjorte tal for turen rundt går fra 524 til 545 meter."
  },
  "erasmus_bridge_length": {
   "exact": {
@@ -213,7 +213,7 @@
    "you": "Du har krydset Erasmusbroen i Rotterdam over {n} gange.",
    "me": "Jeg har krydset Erasmusbroen i Rotterdam over {n} gange."
   },
-  "detail": "Hele broen. Hovedfaget alene er 935 fod."
+  "detail": "Hele broen. Hovedfaget alene er 285 meter."
  },
  "great_pyramid_lap": {
   "exact": {
@@ -267,7 +267,7 @@
    "you": "Du har tilbagelagt hele Strøget i København over {n} gange.",
    "me": "Jeg har tilbagelagt hele Strøget i København over {n} gange."
   },
-  "detail": "Cirka 0,7 miles københavnsk strøggade."
+  "detail": "Cirka 1,1 kilometer københavnsk strøggade."
  },
  "sydney_harbour_bridge_length": {
   "exact": {
@@ -294,7 +294,7 @@
    "you": "Du har krydset Sydney Harbour Bridge over {n} gange.",
    "me": "Jeg har krydset Sydney Harbour Bridge over {n} gange."
   },
-  "detail": "Det er hele broen. Selve buen spænder over 1.654 fod."
+  "detail": "Det er hele broen. Selve buen spænder over 504 meter."
  },
  "la_rambla_length": {
   "exact": {
@@ -375,7 +375,7 @@
    "you": "Du har krydset Brooklyn Bridge over {n} gange.",
    "me": "Jeg har krydset Brooklyn Bridge over {n} gange."
   },
-  "detail": "Cirka 6.020 fod, selvom nogle mål fra Centre Street er lidt kortere."
+  "detail": "Cirka 1.835 meter, selvom nogle mål fra Centre Street er lidt kortere."
  },
  "golden_gate_length": {
   "exact": {
@@ -429,7 +429,7 @@
    "you": "Du har tilbagelagt hele Copacabana-stranden over {n} gange.",
    "me": "Jeg har tilbagelagt hele Copacabana-stranden over {n} gange."
   },
-  "detail": "Medregnet Leme-stranden ved siden af. Copacabana alene er cirka 1,9 miles."
+  "detail": "Medregnet Leme-stranden ved siden af. Copacabana alene er cirka 3,1 kilometer."
  },
  "oresund_bridge_length": {
   "exact": {
@@ -510,7 +510,7 @@
    "you": "Du har tilbagelagt hele Paseo de la Reforma i Mexico City over {n} gange.",
    "me": "Jeg har tilbagelagt hele Paseo de la Reforma i Mexico City over {n} gange."
   },
-  "detail": "Hele avenuen. Det første projekt var kun 2 miles."
+  "detail": "Hele avenuen. Det første projekt var kun 3,2 kilometer."
  },
  "seoul_city_wall_lap": {
   "exact": {
@@ -537,7 +537,7 @@
    "you": "Du har været rundt om Seouls gamle bymur over {n} gange.",
    "me": "Jeg har været rundt om Seouls gamle bymur over {n} gange."
   },
-  "detail": "Den oprindelige mur. Cirka 9 miles er bevaret eller genopbygget."
+  "detail": "Den oprindelige mur. Cirka 14 kilometer er bevaret eller genopbygget."
  },
  "afsluitdijk_length": {
   "exact": {
@@ -564,7 +564,7 @@
    "you": "Du har krydset Afsluitdijk over {n} gange.",
    "me": "Jeg har krydset Afsluitdijk over {n} gange."
   },
-  "detail": "Cirka 19,9 miles dæmning og vej med vand på begge sider."
+  "detail": "Cirka 32 kilometer dæmning og vej med vand på begge sider."
  },
  "manhattan_lap": {
   "exact": {
@@ -622,7 +622,7 @@
    "you": "Du har klatret cirka lige så højt som Brandenburger Tor.",
    "me": "Jeg har klatret cirka lige så højt som Brandenburger Tor."
   },
-  "detail": "Cirka 85 fod til toppen. Kun højden."
+  "detail": "Cirka 26 meter til toppen. Kun højden."
  },
  "santa_justa_height": {
   "exact": {
@@ -653,7 +653,7 @@
    "you": "Du har klatret cirka lige så højt som Santa Justa-elevatoren i Lissabon.",
    "me": "Jeg har klatret cirka lige så højt som Santa Justa-elevatoren i Lissabon."
   },
-  "detail": "148 fod er hele bygningsværkets højde."
+  "detail": "45 meter er hele bygningsværkets højde."
  },
  "pisa_height": {
   "exact": {
@@ -715,7 +715,7 @@
    "you": "Du har klatret cirka lige så højt som Torre Latinoamericana i Mexico City.",
    "me": "Jeg har klatret cirka lige så højt som Torre Latinoamericana i Mexico City."
   },
-  "detail": "597 fod, hvis antennen tælles med."
+  "detail": "182 meter, hvis antennen tælles med."
  },
  "golden_gate_tower_height": {
   "exact": {
@@ -746,7 +746,7 @@
    "you": "Du har klatret cirka lige så højt som et tårn på Golden Gate-broen.",
    "me": "Jeg har klatret cirka lige så højt som et tårn på Golden Gate-broen."
   },
-  "detail": "Målt fra vandet. Fra kørebanen er det 499 fod."
+  "detail": "Målt fra vandet. Fra kørebanen er det 152 meter."
  },
  "n_seoul_tower_height": {
   "exact": {
@@ -839,7 +839,7 @@
    "you": "Du har klatret cirka lige så højt som TV-tårnet i Berlin.",
    "me": "Jeg har klatret cirka lige så højt som TV-tårnet i Berlin."
   },
-  "detail": "Med antennen. Udsigtsdækket ligger 666 fod oppe."
+  "detail": "Med antennen. Udsigtsdækket ligger 203 meter oppe."
  },
  "sugarloaf_height": {
   "exact": {
@@ -901,7 +901,7 @@
    "you": "Du har klatret cirka lige så højt som Taipei 101.",
    "me": "Jeg har klatret cirka lige så højt som Taipei 101."
   },
-  "detail": "Med spiret. Taget ligger 1.474 fod oppe."
+  "detail": "Med spiret. Taget ligger 449 meter oppe."
  },
  "preikestolen_height": {
   "exact": {
@@ -963,7 +963,7 @@
    "you": "Du har klatret cirka lige så højt som Burj Khalifa.",
    "me": "Jeg har klatret cirka lige så højt som Burj Khalifa."
   },
-  "detail": "Cirka 2.720 fod til den yderste spids."
+  "detail": "Cirka 829 meter til den yderste spids."
  },
  "sloth_day": {
   "multiple": {
@@ -1051,7 +1051,7 @@
    "you": "Du har klaret over {n} geparddage.",
    "me": "Jeg har klaret over {n} geparddage."
   },
-  "detail": "Knap 6,8 miles fra start til slut i en undersøgelse i Kalahari. Den reelle rute var længere."
+  "detail": "Knap 10,9 kilometer fra start til slut i en undersøgelse i Kalahari. Den reelle rute var længere."
  },
  "polar_bear_day": {
   "exact": {
@@ -1105,14 +1105,14 @@
    "you": "Du har gået over {n} korte kejserpingvinture.",
    "me": "Jeg har gået over {n} korte kejserpingvinture."
   },
-  "detail": "Kun den ene vej, og i den korte ende af ture på op til 75 miles."
+  "detail": "Kun den ene vej, og i den korte ende af ture på op til 120 kilometer."
  },
  "red_kangaroo_leap": {
   "multiple": {
    "you": "Det er {n} spring for en rød kæmpekænguru.",
    "me": "Det er {n} spring for en rød kæmpekænguru."
   },
-  "detail": "En stor rød kænguru kan klare 26 fod i ét spring."
+  "detail": "En stor rød kænguru kan klare 8 meter i ét spring."
  },
  "giraffe_height": {
   "exact": {
@@ -1301,12 +1301,12 @@
  },
  "apollo17_rover": {
   "exact": {
-   "you": "Du har tilbagelagt hver eneste mile, Apollo 17 kørte på Månen.",
-   "me": "Jeg har tilbagelagt hver eneste mile, Apollo 17 kørte på Månen."
+   "you": "Du har tilbagelagt hver eneste kilometer, Apollo 17 kørte på Månen.",
+   "me": "Jeg har tilbagelagt hver eneste kilometer, Apollo 17 kørte på Månen."
   },
   "almost": {
-   "you": "Du har næsten tilbagelagt hver eneste mile, Apollo 17 kørte på Månen.",
-   "me": "Jeg har næsten tilbagelagt hver eneste mile, Apollo 17 kørte på Månen."
+   "you": "Du har næsten tilbagelagt hver eneste kilometer, Apollo 17 kørte på Månen.",
+   "me": "Jeg har næsten tilbagelagt hver eneste kilometer, Apollo 17 kørte på Månen."
   },
   "multiple": {
    "you": "Du har tilbagelagt hele Apollo 17's månekørsel {n} gange.",
@@ -1317,8 +1317,8 @@
    "me": "Jeg har næsten tilbagelagt hele Apollo 17's månekørsel {n} gange."
   },
   "more": {
-   "you": "Du har tilbagelagt hver eneste mile, Apollo 17 kørte på Månen, og lidt til.",
-   "me": "Jeg har tilbagelagt hver eneste mile, Apollo 17 kørte på Månen, og lidt til."
+   "you": "Du har tilbagelagt hver eneste kilometer, Apollo 17 kørte på Månen, og lidt til.",
+   "me": "Jeg har tilbagelagt hver eneste kilometer, Apollo 17 kørte på Månen, og lidt til."
   },
   "more_multiple": {
    "you": "Du har tilbagelagt hele Apollo 17's månekørsel over {n} gange.",
@@ -1567,7 +1567,7 @@
    "you": "Du har tilbagelagt over {n} kampe på midtbanen.",
    "me": "Jeg har tilbagelagt over {n} kampe på midtbanen."
   },
-  "detail": "Gennemsnit i en professionel liga. Midterforsvarere løb cirka 5,7 miles."
+  "detail": "Gennemsnit i en professionel liga. Midterforsvarere løb cirka 9,2 kilometer."
  },
  "tennis_match": {
   "exact": {
@@ -1621,7 +1621,7 @@
    "you": "Du har tilbagelagt Loch Ness fra ende til anden over {n} gange.",
    "me": "Jeg har tilbagelagt Loch Ness fra ende til anden over {n} gange."
   },
-  "detail": "Cirka 22,4 miles fra ende til anden."
+  "detail": "Cirka 36 kilometer fra ende til anden."
  },
  "channel_width": {
   "exact": {
@@ -2095,7 +2095,7 @@
    "you": "Du har kørt længden af over {n} basketballbaner.",
    "me": "Jeg har kørt længden af over {n} basketballbaner."
   },
-  "detail": "Cirka 94 fod. Internationale baner er 92 fod lange."
+  "detail": "Cirka 28,7 meter. Internationale baner er 28 meter lange."
  },
  "wheel_track_lap": {
   "exact": {
@@ -2234,7 +2234,7 @@
    "you": "Du har klatret cirka lige så højt som Colosseum.",
    "me": "Jeg har klatret cirka lige så højt som Colosseum."
   },
-  "detail": "Offentliggjorte tal siger 158, 159 eller 164 fod."
+  "detail": "Offentliggjorte tal siger 48, 48,5 eller 50 meter."
  },
  "eiffel_top_floor": {
   "exact": {
@@ -2261,7 +2261,7 @@
    "you": "Du har klatret højt nok til øverste etage i Eiffeltårnet over {n} gange.",
    "me": "Jeg har klatret højt nok til øverste etage i Eiffeltårnet over {n} gange."
   },
-  "detail": "Den øverste etage for gæster, ikke spidsen i 1.083 fod."
+  "detail": "Den øverste etage for gæster, ikke spidsen i 330 meters højde."
  },
  "apollo11_whole_walk": {
   "exact": {
@@ -2288,7 +2288,7 @@
    "you": "Du har tilbagelagt hele månevandringen på Apollo 11 over {n} gange.",
    "me": "Jeg har tilbagelagt hele månevandringen på Apollo 11 over {n} gange."
   },
-  "detail": "Cirka 0,6 miles, alt, hvad besætningen gik på Månen."
+  "detail": "Cirka 1 kilometer, alt, hvad besætningen gik på Månen."
  },
  "zoo_elephant_week": {
   "exact": {
@@ -2303,7 +2303,7 @@
    "you": "Du har tilbagelagt lige så meget terræn, som en elefant i zoo gør på en uge, og lidt til.",
    "me": "Jeg har tilbagelagt lige så meget terræn, som en elefant i zoo gør på en uge, og lidt til."
   },
-  "detail": "Syv dage for en elefant i zoo med 3,3 miles om dagen."
+  "detail": "Syv dage for en elefant i zoo med 5,3 kilometer om dagen."
  },
  "jp_yamanote_loop": {
   "exact": {
@@ -2361,12 +2361,12 @@
  },
  "jp_shibayama_railway": {
   "exact": {
-   "you": "Du har tilbagelagt et helt jernbaneselskabs strækning. Shibayama-banen er 1,4 miles lang.",
-   "me": "Jeg har tilbagelagt et helt jernbaneselskabs strækning. Shibayama-banen er 1,4 miles lang."
+   "you": "Du har tilbagelagt et helt jernbaneselskabs strækning. Shibayama-banen er 2,3 kilometer lang.",
+   "me": "Jeg har tilbagelagt et helt jernbaneselskabs strækning. Shibayama-banen er 2,3 kilometer lang."
   },
   "almost": {
-   "you": "Du har næsten tilbagelagt et helt jernbaneselskabs strækning. Shibayama-banen er 1,4 miles lang.",
-   "me": "Jeg har næsten tilbagelagt et helt jernbaneselskabs strækning. Shibayama-banen er 1,4 miles lang."
+   "you": "Du har næsten tilbagelagt et helt jernbaneselskabs strækning. Shibayama-banen er 2,3 kilometer lang.",
+   "me": "Jeg har næsten tilbagelagt et helt jernbaneselskabs strækning. Shibayama-banen er 2,3 kilometer lang."
   },
   "multiple": {
    "you": "Du har tilbagelagt hele Shibayama-banen {n} gange.",
@@ -2377,8 +2377,8 @@
    "me": "Jeg har næsten tilbagelagt hele Shibayama-banen {n} gange."
   },
   "more": {
-   "you": "Du har tilbagelagt mere end et helt jernbaneselskabs strækning. Shibayama-banen er 1,4 miles lang.",
-   "me": "Jeg har tilbagelagt mere end et helt jernbaneselskabs strækning. Shibayama-banen er 1,4 miles lang."
+   "you": "Du har tilbagelagt mere end et helt jernbaneselskabs strækning. Shibayama-banen er 2,3 kilometer lang.",
+   "me": "Jeg har tilbagelagt mere end et helt jernbaneselskabs strækning. Shibayama-banen er 2,3 kilometer lang."
   },
   "more_multiple": {
    "you": "Du har tilbagelagt hele Shibayama-banen over {n} gange.",
@@ -2519,7 +2519,7 @@
    "you": "Du har tilbagelagt længden af over {n} gimbapruller, hver rullet af 1.535 mennesker.",
    "me": "Jeg har tilbagelagt længden af over {n} gimbapruller, hver rullet af 1.535 mennesker."
   },
-  "detail": "Den fandtes: 4.409 fod lang, lavet i Goheung i Korea i 2015 med 21.000 plader tang."
+  "detail": "Den fandtes: 1.344 meter lang, lavet i Goheung i Korea i 2015 med 21.000 plader tang."
  },
  "han_river_swim": {
   "exact": {
@@ -2573,7 +2573,7 @@
    "you": "Du har bevæget dig langt nok til at klare Raohe-natmarkedet fra ende til anden over {n} gange.",
    "me": "Jeg har bevæget mig langt nok til at klare Raohe-natmarkedet fra ende til anden over {n} gange."
   },
-  "detail": "Cirka 2.000 fod, hvis du ikke stopper op for en peberbolle. Det ville du."
+  "detail": "Cirka 600 meter, hvis du ikke stopper op for en peberbolle. Det ville du."
  },
  "sun_moon_lake_swim": {
   "exact": {
@@ -2600,7 +2600,7 @@
    "you": "Du har svømmet distancen over Sun Moon Lake over {n} gange.",
    "me": "Jeg har svømmet distancen over Sun Moon Lake over {n} gange."
   },
-  "detail": "Den rigtige har flydende platforme for hver 164 fod, med snacks. Du har måske fået færre."
+  "detail": "Den rigtige har flydende platforme for hver 50 meter, med snacks. Du har måske fået færre."
  },
  "maokong_gondola": {
   "exact": {
@@ -2793,7 +2793,7 @@
    "you": "Du har klatret højden på Jet d'Eau i Genève over {n} gange.",
    "me": "Jeg har klatret højden på Jet d'Eau i Genève over {n} gange."
   },
-  "detail": "Vandet skyder af sted med 124 miles i timen og falder så ned igen. Du var mere fornuftig."
+  "detail": "Vandet skyder af sted med 200 kilometer i timen og falder så ned igen. Du var mere fornuftig."
  },
  "zuidplaspolder_to_sea_level": {
   "exact": {
@@ -2851,7 +2851,7 @@
    "you": "Du har klatret cirka lige så højt som Vaalserberg, toppen af det europæiske Holland.",
    "me": "Jeg har klatret cirka lige så højt som Vaalserberg, toppen af det europæiske Holland."
   },
-  "detail": "1.058 fod. Hollænderne kalder det et bjerg, og ingen nænner at sige dem imod."
+  "detail": "322 meter. Hollænderne kalder det et bjerg, og ingen nænner at sige dem imod."
  },
  "nescio_bridge": {
   "exact": {
@@ -2936,7 +2936,7 @@
    "you": "Du har svømmet distancen i Sveriges store flodsvømning over {n} gange.",
    "me": "Jeg har svømmet distancen i Sveriges store flodsvømning over {n} gange."
   },
-  "detail": "Den rigtige er cirka 1,2 miles med strømmen og så 0,6 imod. Vel for balancens skyld."
+  "detail": "Den rigtige er cirka 1,9 kilometer med strømmen og så 1 imod. Vel for balancens skyld."
  },
  "avesta_dala_horse": {
   "exact": {
@@ -2967,7 +2967,7 @@
    "you": "Du har klatret cirka lige så højt som verdens største dalahest.",
    "me": "Jeg har klatret cirka lige så højt som verdens største dalahest."
   },
-  "detail": "43 fod høj og cirka 74 tons, mest beton. Ikke den, de sælger i lufthavnen."
+  "detail": "13 meter høj og cirka 67 ton, mest beton. Ikke den, de sælger i lufthavnen."
  },
  "turning_torso_height": {
   "exact": {
@@ -3025,7 +3025,7 @@
    "you": "Du har bevæget dig langt nok til den første blåbærsuppe i Vasaloppet over {n} gange.",
    "me": "Jeg har bevæget mig langt nok til den første blåbærsuppe i Vasaloppet over {n} gange."
   },
-  "detail": "15 miles inde i løbet. Posten før har ingen suppe, hvilket virker hårdt."
+  "detail": "24 kilometer inde i løbet. Posten før har ingen suppe, hvilket virker hårdt."
  },
  "norwegian_mil": {
   "exact": {
@@ -3052,7 +3052,7 @@
    "you": "Du har tilbagelagt over {n} norske mil.",
    "me": "Jeg har tilbagelagt over {n} norske mil."
   },
-  "detail": "Det er 6,2 miles. Når en nordmand siger \"kun en mil væk\", så spørg nærmere."
+  "detail": "Det er 10 kilometer. Når en nordmand siger \"kun en mil væk\", så spørg nærmere."
  },
  "vikersund_hill_record": {
   "exact": {
@@ -3079,7 +3079,7 @@
    "you": "Du har tilbagelagt det længste skihop i Vikersund over {n} gange.",
    "me": "Jeg har tilbagelagt det længste skihop i Vikersund over {n} gange."
   },
-  "detail": "832 fod, alle sammen i luften. Du holdt fast i jorden."
+  "detail": "254 meter, alle sammen i luften. Du holdt fast i jorden."
  },
  "floyen_climb": {
   "exact": {
@@ -3161,7 +3161,7 @@
    "you": "Du har klatret cirka lige så højt som Himmelbjerget.",
    "me": "Jeg har klatret cirka lige så højt som Himmelbjerget."
   },
-  "detail": "482 fod over havet. I Danmark er det himlen."
+  "detail": "147 meter over havet. I Danmark er det himlen."
  },
  "rundetaarn_spiral_ramp": {
   "exact": {
@@ -3185,7 +3185,7 @@
    "you": "Du har tilbagelagt sneglegangen i Rundetaarn over {n} gange.",
    "me": "Jeg har tilbagelagt sneglegangen i Rundetaarn over {n} gange."
   },
-  "detail": "Mere end syv omgange for at komme op i et tårn på 115 fod. De havde ikke travlt."
+  "detail": "Mere end syv omgange for at komme op i et tårn på 35 meter. De havde ikke travlt."
  },
  "little_mermaid_stack": {
   "multiple": {
@@ -3242,7 +3242,7 @@
    "you": "Du har tilbagelagt over {n} poronkusema. En poronkusema er, hvor langt et rensdyr når mellem to tissepauser.",
    "me": "Jeg har tilbagelagt over {n} poronkusema. En poronkusema er, hvor langt et rensdyr når mellem to tissepauser."
   },
-  "detail": "Et ægte gammelt finsk mål: højst cirka 4,7 miles, mindre i dyb sne. Intet rensdyr er blevet spurgt til denne app."
+  "detail": "Et ægte gammelt finsk mål: højst cirka 7,5 kilometer, mindre i dyb sne. Intet rensdyr er blevet spurgt til denne app."
  },
  "wife_carrying_track": {
   "exact": {
@@ -3269,7 +3269,7 @@
    "you": "Du har tilbagelagt VM-banen i konebæring over {n} gange.",
    "me": "Jeg har tilbagelagt VM-banen i konebæring over {n} gange."
   },
-  "detail": "832 fod og et bassin på cirka 3 fods dybde, med passager. For dig var begge dele valgfrie."
+  "detail": "254 meter og et bassin på cirka 1 meters dybde, med passager. For dig var begge dele valgfrie."
  },
  "helsinki_stadium_tower": {
   "exact": {
@@ -3300,7 +3300,7 @@
    "you": "Du har klatret cirka lige så højt som tårnet ved Helsinkis OL-stadion.",
    "me": "Jeg har klatret cirka lige så højt som tårnet ved Helsinkis OL-stadion."
   },
-  "detail": "239 fod: det samme som vinderkastet i mændenes spydkast ved OL i 1932. Finnerne tager spydkast alvorligt."
+  "detail": "73 meter: det samme som vinderkastet i mændenes spydkast ved OL i 1932. Finnerne tager spydkast alvorligt."
  },
  "phone_throw_record": {
   "exact": {
@@ -3327,7 +3327,7 @@
    "you": "Du har tilbagelagt verdensrekorden i mobiltelefonkast over {n} gange.",
    "me": "Jeg har tilbagelagt verdensrekorden i mobiltelefonkast over {n} gange."
   },
-  "detail": "362 fod. Sporten begyndte i Finland i 2000. Hold endelig fast i din egen."
+  "detail": "110 meter. Sporten begyndte i Finland i 2000. Hold endelig fast i din egen."
  },
  "longest_baguette": {
   "exact": {
@@ -3354,7 +3354,7 @@
    "you": "Du har tilbagelagt verdens længste baguette fra ende til anden over {n} gange.",
    "me": "Jeg har tilbagelagt verdens længste baguette fra ende til anden over {n} gange."
   },
-  "detail": "461 fod, bagt i Suresnes i 2024. Den kan ikke være i cykelkurven."
+  "detail": "140,5 meter, bagt i Suresnes i 2024. Den kan ikke være i cykelkurven."
  },
  "montmartre_funicular_climb": {
   "exact": {
@@ -3439,7 +3439,7 @@
    "you": "Du har tilbagelagt hele Montréals underjordiske by over {n} gange.",
    "me": "Jeg har tilbagelagt hele Montréals underjordiske by over {n} gange."
   },
-  "detail": "Cirka 20 miles tunneller, bygget af folk, der har mødt februar."
+  "detail": "Cirka 32 kilometer tunneller, bygget af folk, der har mødt februar."
  },
  "montreal_circuit_lap": {
   "exact": {
@@ -3497,30 +3497,30 @@
  },
  "naples_longest_pizza": {
   "exact": {
-   "you": "Du har tilbagelagt Napolis milelange pizza fra ende til anden.",
-   "me": "Jeg har tilbagelagt Napolis milelange pizza fra ende til anden."
+   "you": "Du har tilbagelagt Napolis cirka 2 kilometer lange pizza fra ende til anden.",
+   "me": "Jeg har tilbagelagt Napolis cirka 2 kilometer lange pizza fra ende til anden."
   },
   "almost": {
-   "you": "Du har næsten nået enden af Napolis milelange pizza.",
-   "me": "Jeg har næsten nået enden af Napolis milelange pizza."
+   "you": "Du har næsten nået enden af Napolis cirka 2 kilometer lange pizza.",
+   "me": "Jeg har næsten nået enden af Napolis cirka 2 kilometer lange pizza."
   },
   "multiple": {
-   "you": "Du har tilbagelagt Napolis milelange pizza {n} gange.",
-   "me": "Jeg har tilbagelagt Napolis milelange pizza {n} gange."
+   "you": "Du har tilbagelagt Napolis cirka 2 kilometer lange pizza {n} gange.",
+   "me": "Jeg har tilbagelagt Napolis cirka 2 kilometer lange pizza {n} gange."
   },
   "almost_multiple": {
-   "you": "Du har næsten tilbagelagt Napolis milelange pizza {n} gange.",
-   "me": "Jeg har næsten tilbagelagt Napolis milelange pizza {n} gange."
+   "you": "Du har næsten tilbagelagt Napolis cirka 2 kilometer lange pizza {n} gange.",
+   "me": "Jeg har næsten tilbagelagt Napolis cirka 2 kilometer lange pizza {n} gange."
   },
   "more": {
-   "you": "Du har tilbagelagt Napolis milelange pizza fra ende til anden, og lidt til.",
-   "me": "Jeg har tilbagelagt Napolis milelange pizza fra ende til anden, og lidt til."
+   "you": "Du har tilbagelagt Napolis cirka 2 kilometer lange pizza fra ende til anden, og lidt til.",
+   "me": "Jeg har tilbagelagt Napolis cirka 2 kilometer lange pizza fra ende til anden, og lidt til."
   },
   "more_multiple": {
-   "you": "Du har tilbagelagt Napolis milelange pizza over {n} gange.",
-   "me": "Jeg har tilbagelagt Napolis milelange pizza over {n} gange."
+   "you": "Du har tilbagelagt Napolis cirka 2 kilometer lange pizza over {n} gange.",
+   "me": "Jeg har tilbagelagt Napolis cirka 2 kilometer lange pizza over {n} gange."
   },
-  "detail": "250 kokke lavede den på havnefronten i 2016. Californien lavede senere en, der var 253 fod længere. Napoli har ikke kommenteret skorpen."
+  "detail": "250 kokke lavede den på havnefronten i 2016. Californien lavede senere en, der var 77 meter længere. Napoli har ikke kommenteret skorpen."
  },
  "venetian_gondola_length": {
   "multiple": {
@@ -3581,7 +3581,7 @@
    "you": "Du har svømmet distancen til San Sebastiáns lille ø over {n} gange.",
    "me": "Jeg har svømmet distancen til San Sebastiáns lille ø over {n} gange."
   },
-  "detail": "Øens strand er under 100 fod lang, så gem endelig en plads til nogen."
+  "detail": "Øens strand er under 30 meter lang, så gem endelig en plads til nogen."
  },
  "vizcaya_bridge_length": {
   "exact": {
@@ -3693,7 +3693,7 @@
    "you": "Du har tilbagelagt hele Mexico Citys kæmpesandwich over {n} gange.",
    "me": "Jeg har tilbagelagt hele Mexico Citys kæmpesandwich over {n} gange."
   },
-  "detail": "328 fod og cirka 1,7 tons, lavet i 2026. Der var formentlig en serviet involveret."
+  "detail": "100 meter og cirka 1,5 ton, lavet i 2026. Der var formentlig en serviet involveret."
  },
  "cablebus_line2_length": {
   "exact": {
@@ -3747,7 +3747,7 @@
    "you": "Du har tilbagelagt lige så langt, som en trækkende monarksommerfugl gør på over {n} dage.",
    "me": "Jeg har tilbagelagt lige så langt, som en trækkende monarksommerfugl gør på over {n} dage."
   },
-  "detail": "Den kan klare 50 til 100 miles om dagen på nektar og uden bagage."
+  "detail": "Den kan klare 80 til 160 kilometer om dagen på nektar og uden bagage."
  },
  "angel_independencia_height": {
   "exact": {
@@ -3805,7 +3805,7 @@
    "you": "Du har tilbagelagt hele Rios sambaparadegade over {n} gange.",
    "me": "Jeg har tilbagelagt hele Rios sambaparadegade over {n} gange."
   },
-  "detail": "Cirka 2.300 fod gade. Fjerene er valgfrie."
+  "detail": "Cirka 700 meter gade. Fjerene er valgfrie."
  },
  "elevador_lacerda_height": {
   "exact": {
@@ -3921,7 +3921,7 @@
    "you": "Du har klatret cirka lige så højt som den rekordbølge, der er surfet ved Nazaré.",
    "me": "Jeg har klatret cirka lige så højt som den rekordbølge, der er surfet ved Nazaré."
   },
-  "detail": "Den officielle rekord er 86 fod fra 2020. Trapper står stille, hvilket hjælper."
+  "detail": "Den officielle rekord er 26 meter fra 2020. Trapper står stille, hvilket hjælper."
  },
  "arouca_516_bridge": {
   "exact": {
@@ -3948,7 +3948,7 @@
    "you": "Du har tilbagelagt hele Portugals kæmpe hængebro ved Arouca over {n} gange.",
    "me": "Jeg har tilbagelagt hele Portugals kæmpe hængebro ved Arouca over {n} gange."
   },
-  "detail": "Den hænger 574 fod over floden. Den hedder 516, fordi den er 516 meter lang. Effektive folk."
+  "detail": "Den hænger 175 meter over floden. Den hedder 516, fordi den er 516 meter lang. Effektive folk."
  },
  "transpraia_beach_train": {
   "exact": {
@@ -4009,7 +4009,7 @@
    "you": "Du har tilbagelagt banen ved VM i sneglevæddeløb cirka {n} gange.",
    "me": "Jeg har tilbagelagt banen ved VM i sneglevæddeløb cirka {n} gange."
   },
-  "detail": "Den er 13 tommer lang. Rekorden er to minutter. Du havde ikke engang brug for salaten."
+  "detail": "Den er 33 centimeter lang. Rekorden er to minutter. Du havde ikke engang brug for salaten."
  },
  "papa_westray_flight": {
   "exact": {
@@ -4090,7 +4090,7 @@
    "you": "Du har tilbagelagt lige så meget terræn, som en vombat gør på over {n} store byture.",
    "me": "Jeg har tilbagelagt lige så meget terræn, som en vombat gør på over {n} store byture."
   },
-  "detail": "Op til 2 miles, mest med at spise græs i mørket. Ingen domme herfra."
+  "detail": "Op til 3,2 kilometer, mest med at spise græs i mørket. Ingen domme herfra."
  },
  "busselton_jetty_length": {
   "exact": {
@@ -4148,7 +4148,7 @@
    "you": "Du har klatret cirka lige så højt som Australiens kæmpe betonfår.",
    "me": "Jeg har klatret cirka lige så højt som Australiens kæmpe betonfår."
   },
-  "detail": "The Big Merino i Goulburn vejer 107 tons. Forsøg ikke at klippe det."
+  "detail": "The Big Merino i Goulburn vejer 97 ton. Forsøg ikke at klippe det."
  },
  "pier_to_pub_swim": {
   "exact": {
@@ -4175,7 +4175,7 @@
    "you": "Du har svømmet distancen i det australske Pier to Pub-løb over {n} gange.",
    "me": "Jeg har svømmet distancen i det australske Pier to Pub-løb over {n} gange."
   },
-  "detail": "Tre kvart mile i havet ved Lorne. Måske den tydeligste målstreg i sport."
+  "detail": "1,2 kilometer i havet ved Lorne. Måske den tydeligste målstreg i sport."
  },
  "duquesne_incline_climb": {
   "exact": {
@@ -4202,7 +4202,7 @@
    "you": "Du har matchet stigningen på Duquesne Incline i Pittsburgh over {n} gange.",
    "me": "Jeg har matchet stigningen på Duquesne Incline i Pittsburgh over {n} gange."
   },
-  "detail": "Den åbnede i 1877 og kører stadig op og ned ad de samme 400 fod. Den virker tilfreds med udsigten."
+  "detail": "Den åbnede i 1877 og kører stadig op og ned ad de samme 122 meter. Den virker tilfreds med udsigten."
  },
  "ice_resurfacer_trip": {
   "exact": {
@@ -4229,7 +4229,7 @@
    "you": "Du har tilbagelagt lige så meget som en ispræpareringsmaskine på over {n} ture ud.",
    "me": "Jeg har tilbagelagt lige så meget som en ispræpareringsmaskine på over {n} ture ud."
   },
-  "detail": "Den kører cirka tre kvart mile hver tur, og på en eller anden måde ser alle på."
+  "detail": "Den kører cirka 1,2 kilometer hver tur, og på en eller anden måde ser alle på."
  },
  "space_karman_line": {
   "exact": {
@@ -4240,7 +4240,7 @@
    "you": "Lodret op ville du næsten være i rummet.",
    "me": "Lodret op ville jeg næsten være i rummet."
   },
-  "detail": "Efter den sædvanlige definition begynder rummet 62 miles oppe. For mange mennesker er havet længere væk."
+  "detail": "Efter den sædvanlige definition begynder rummet 100 kilometer oppe. For mange mennesker er havet længere væk."
  },
  "jet_cruise_altitude": {
   "exact": {
@@ -4316,7 +4316,7 @@
    "you": "Lodret op svarer det til den højeste fugleflyvning, der er målt, over {n} gange.",
    "me": "Lodret op svarer det til den højeste fugleflyvning, der er målt, over {n} gange."
   },
-  "detail": "En Rüppells grib, 37.100 fod oppe, med meget lidt konkurrence."
+  "detail": "En Rüppells grib, 11.300 meter oppe, med meget lidt konkurrence."
  },
  "everest_height_as_distance": {
   "exact": {
@@ -4343,7 +4343,7 @@
    "you": "Stillet på højkant er din afstand højere end {n} Mount Everest oven på hinanden.",
    "me": "Stillet på højkant er min afstand højere end {n} Mount Everest oven på hinanden."
   },
-  "detail": "29.032 fod over havet, som Nepal og Kina blev enige om i 2020."
+  "detail": "8.849 meter over havet, som Nepal og Kina blev enige om i 2020."
  },
  "cirrus_clouds": {
   "exact": {
@@ -4437,7 +4437,7 @@
    "you": "Lodret ned svarer det til hele havets solbelyste zone over {n} gange.",
    "me": "Lodret ned svarer det til hele havets solbelyste zone over {n} gange."
   },
-  "detail": "Under 660 fod er der for mørkt til planter. Tag en bog og en lommelygte med."
+  "detail": "Under 200 meter er der for mørkt til planter. Tag en bog og en lommelygte med."
  },
  "deepest_whale_dive": {
   "exact": {
@@ -4464,7 +4464,7 @@
    "you": "Lodret ned svarer det til det dybeste hvaldyk, der er målt, over {n} gange.",
    "me": "Lodret ned svarer det til det dybeste hvaldyk, der er målt, over {n} gange."
   },
-  "detail": "En Cuviers næbhval, en indånding, 9.816 fod. Så skulle den op igen."
+  "detail": "En Cuviers næbhval, en indånding, 2.992 meter. Så skulle den op igen."
  },
  "average_ocean_depth": {
   "exact": {
@@ -4487,7 +4487,7 @@
    "you": "Lodret ned svarer det til havets middeldybde over {n} gange.",
    "me": "Lodret ned svarer det til havets middeldybde over {n} gange."
   },
-  "detail": "Intet hav er gennemsnitligt, selvfølgelig. Men hvis et var, så 12.080 fod."
+  "detail": "Intet hav er gennemsnitligt, selvfølgelig. Men hvis et var, så 3.682 meter."
  },
  "challenger_deep": {
   "exact": {
@@ -4548,28 +4548,28 @@
    "you": "Det er cirka {n} napolitanske pizzaer lagt kant mod kant.",
    "me": "Det er cirka {n} napolitanske pizzaer lagt kant mod kant."
   },
-  "detail": "Cirka 14 tommer hver, det største, de officielle regler tillader. Reglerne kender ikke til familiepizza."
+  "detail": "Cirka 36 centimeter hver, det største, de officielle regler tillader. Reglerne kender ikke til familiepizza."
  },
  "shortest_legal_bananas": {
   "multiple": {
    "you": "Det er cirka {n} af de korteste bananer, EU-reglerne normalt tillader, lagt i forlængelse af hinanden.",
    "me": "Det er cirka {n} af de korteste bananer, EU-reglerne normalt tillader, lagt i forlængelse af hinanden."
   },
-  "detail": "5,5 tommer hver. Ja, der er regler for bananer."
+  "detail": "14 centimeter hver. Ja, der er regler for bananer."
  },
  "spaghetti_end_to_end": {
   "multiple": {
    "you": "Det er cirka {n} strå tør spaghetti lagt i forlængelse af hinanden.",
    "me": "Det er cirka {n} strå tør spaghetti lagt i forlængelse af hinanden."
   },
-  "detail": "10 tommer hver, og ingen af dem blev knækket over. Vi er ikke uhyrer."
+  "detail": "25 centimeter hver, og ingen af dem blev knækket over. Vi er ikke uhyrer."
  },
  "dna_in_one_cell": {
   "multiple": {
    "you": "Du har tilbagelagt længden af alt dna i {n} af dine celler, rullet ud.",
    "me": "Jeg har tilbagelagt længden af alt dna i {n} af mine celler, rullet ud."
   },
-  "detail": "Cirka 6,5 fod pr. celle, og du har billioner af celler. Ingen hast."
+  "detail": "Cirka 2 meter pr. celle, og du har billioner af celler. Ingen hast."
  },
  "light_microsecond": {
   "multiple": {
@@ -4678,7 +4678,7 @@
    "you": "Du har tilbagelagt hele en af Mars' måner over {n} gange.",
    "me": "Jeg har tilbagelagt hele en af Mars' måner over {n} gange."
   },
-  "detail": "Phobos er 17 miles lang og formet som en kartoffel. NASA's ord, ikke vores."
+  "detail": "Phobos er 27 kilometer lang og formet som en kartoffel. NASA's ord, ikke vores."
  },
  "neutron_star_width": {
   "exact": {
@@ -4727,7 +4727,7 @@
    "you": "Lodret op ville du næsten være en femtedel af vejen til rummet.",
    "me": "Lodret op ville jeg næsten være en femtedel af vejen til rummet."
   },
-  "detail": "Rummet begynder cirka 62 miles oppe. Tættere på end de fleste weekendture."
+  "detail": "Rummet begynder cirka 100 kilometer oppe. Tættere på end de fleste weekendture."
  },
  "space_three_quarters": {
   "exact": {
@@ -4738,7 +4738,7 @@
    "you": "Lodret op ville du næsten være tre fjerdedele af vejen til rummet.",
    "me": "Lodret op ville jeg næsten være tre fjerdedele af vejen til rummet."
   },
-  "detail": "Rummet begynder cirka 62 miles oppe. Himlen er næsten sort herfra."
+  "detail": "Rummet begynder cirka 100 kilometer oppe. Himlen er næsten sort herfra."
  },
  "space_tenth": {
   "exact": {
@@ -4749,7 +4749,7 @@
    "you": "Lodret op ville du næsten være en tiendedel af vejen til rummet.",
    "me": "Lodret op ville jeg næsten være en tiendedel af vejen til rummet."
   },
-  "detail": "Rummet begynder cirka 62 miles oppe. Det er tættere på, end man skulle tro."
+  "detail": "Rummet begynder cirka 100 kilometer oppe. Det er tættere på, end man skulle tro."
  },
  "space_quarter": {
   "exact": {
@@ -4760,7 +4760,7 @@
    "you": "Lodret op ville du næsten være en fjerdedel af vejen til rummet.",
    "me": "Lodret op ville jeg næsten være en fjerdedel af vejen til rummet."
   },
-  "detail": "Rummet begynder cirka 62 miles oppe. Ingen trafik indtil videre."
+  "detail": "Rummet begynder cirka 100 kilometer oppe. Ingen trafik indtil videre."
  },
  "space_third": {
   "exact": {
@@ -4771,7 +4771,7 @@
    "you": "Lodret op ville du næsten være en tredjedel af vejen til rummet.",
    "me": "Lodret op ville jeg næsten være en tredjedel af vejen til rummet."
   },
-  "detail": "Rummet begynder cirka 62 miles oppe. Der er stadig tid til at vende om."
+  "detail": "Rummet begynder cirka 100 kilometer oppe. Der er stadig tid til at vende om."
  },
  "space_half": {
   "exact": {
@@ -4782,6 +4782,6 @@
    "you": "Lodret op ville du næsten være halvvejs til rummet.",
    "me": "Lodret op ville jeg næsten være halvvejs til rummet."
   },
-  "detail": "Rummet begynder cirka 62 miles oppe. Vejret og fuglene har du lagt bag dig."
+  "detail": "Rummet begynder cirka 100 kilometer oppe. Vejret og fuglene har du lagt bag dig."
  }
 }

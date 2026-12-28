@@ -49,15 +49,15 @@
  "share.image.number.detail.foot": "步行与跑步",
  "share.image.number.detail.wheelchair": "坐着轮椅完成",
  "share.image.foot.today": "今天步行与跑步 %@",
- "share.image.pushed.today": "今天推行 %@",
+ "share.image.pushed.today": "今天轮椅行进 %@",
  "share.image.foot.soFar": "今天至今步行与跑步 %@",
- "share.image.pushed.soFar": "今天至今推行 %@",
+ "share.image.pushed.soFar": "今天至今轮椅行进 %@",
  "share.image.foot.week": "本周步行与跑步 %@",
- "share.image.pushed.week": "本周推行 %@",
+ "share.image.pushed.week": "本周轮椅行进 %@",
  "share.image.foot.month": "本月步行与跑步 %@",
- "share.image.pushed.month": "本月推行 %@",
+ "share.image.pushed.month": "本月轮椅行进 %@",
  "share.image.foot.past": "步行与跑步 %@",
- "share.image.pushed.past": "推行 %@",
+ "share.image.pushed.past": "轮椅行进 %@",
  "share.image.flights.today": {
   "plural": {
    "other": "今天爬楼 %lld 层"
@@ -81,11 +81,11 @@
  "share.image.bestDay.one": "%@扛起了大梁。",
  "share.image.bestDay.two": "%1$@和%2$@扛起了大梁。",
  "share.image.bestDay.detail.foot": "最佳一天步行与跑步 %@",
- "share.image.bestDay.detail.wheelchair": "最佳一天推行 %@",
+ "share.image.bestDay.detail.wheelchair": "最佳一天轮椅行进 %@",
  "share.image.about": "约 %@",
  "share.image.start": "起点",
  "share.image.stat.onFoot": "步行与跑步",
- "share.image.stat.pushed": "推行",
+ "share.image.stat.pushed": "轮椅行进",
  "share.image.stat.bestDay": "最佳一天",
  "share.image.stat.flights": {
   "plural": {

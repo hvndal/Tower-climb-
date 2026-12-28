@@ -144,20 +144,20 @@
    "me": "Jeg har næsten gået længden af den længste blåhval, der nogensinde er målt."
   },
   "multiple": {
-   "you": "Du har gået længden af den længste blåhval, der nogensinde er målt {n} gange.",
-   "me": "Jeg har gået længden af den længste blåhval, der nogensinde er målt {n} gange."
+   "you": "Du har gået længden af den længste blåhval, der nogensinde er målt, {n} gange.",
+   "me": "Jeg har gået længden af den længste blåhval, der nogensinde er målt, {n} gange."
   },
   "almost_multiple": {
-   "you": "Du har næsten gået længden af den længste blåhval, der nogensinde er målt {n} gange.",
-   "me": "Jeg har næsten gået længden af den længste blåhval, der nogensinde er målt {n} gange."
+   "you": "Du har næsten gået længden af den længste blåhval, der nogensinde er målt, {n} gange.",
+   "me": "Jeg har næsten gået længden af den længste blåhval, der nogensinde er målt, {n} gange."
   },
   "more": {
    "you": "Du har gået længden af den længste blåhval, der nogensinde er målt, og lidt til.",
    "me": "Jeg har gået længden af den længste blåhval, der nogensinde er målt, og lidt til."
   },
   "more_multiple": {
-   "you": "Du har gået længden af den længste blåhval, der nogensinde er målt over {n} gange.",
-   "me": "Jeg har gået længden af den længste blåhval, der nogensinde er målt over {n} gange."
+   "you": "Du har gået længden af den længste blåhval, der nogensinde er målt, over {n} gange.",
+   "me": "Jeg har gået længden af den længste blåhval, der nogensinde er målt, over {n} gange."
   },
   "detail": "29,9 m fra snude til hale. Det er meget hval."
  },

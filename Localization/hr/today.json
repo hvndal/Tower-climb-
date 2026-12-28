@@ -27,7 +27,7 @@
  "today.rest.moved.sofar": "%@ dosad danas.",
  "today.rest.moved.day": "%1$@, %2$@.",
  "today.story.title": "Priča",
- "today.story.asof": "Podaci iz %@.",
+ "today.story.asof": "Podaci: %@.",
  "today.story.source": "Izvor: %@",
  "today.story.openday": "Pogledaj svoj dan",
  "today.truth.recorded": "Zabilježeno",

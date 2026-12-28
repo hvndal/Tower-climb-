@@ -24,7 +24,7 @@
    "you": "Anda menyeberangi Jambatan Dom Luís I di Porto lebih daripada {n} kali.",
    "me": "Saya menyeberangi Jambatan Dom Luís I di Porto lebih daripada {n} kali."
   },
-  "detail": "Itu dek atas. Dek bawah hanya 564 kaki."
+  "detail": "Itu dek atas. Dek bawah hanya 172 m."
  },
  "colosseum_lap": {
   "exact": {
@@ -51,7 +51,7 @@
    "you": "Anda mengelilingi Colosseum lebih daripada {n} kali.",
    "me": "Saya mengelilingi Colosseum lebih daripada {n} kali."
   },
-  "detail": "Angka yang diterbitkan untuk satu pusingan antara 1,719 hingga 1,788 kaki."
+  "detail": "Angka yang diterbitkan untuk satu pusingan antara 524 hingga 545 m."
  },
  "sydney_harbour_bridge_length": {
   "exact": {
@@ -78,7 +78,7 @@
    "you": "Anda menyeberangi Jambatan Pelabuhan Sydney lebih daripada {n} kali.",
    "me": "Saya menyeberangi Jambatan Pelabuhan Sydney lebih daripada {n} kali."
   },
-  "detail": "Itu seluruh jambatan. Lengkungnya sahaja merentang 1,654 kaki."
+  "detail": "Itu seluruh jambatan. Lengkungnya sahaja merentang 504 m."
  },
  "golden_gate_length": {
   "exact": {
@@ -132,7 +132,7 @@
    "you": "Anda menyusuri sepanjang Paseo de la Reforma di Mexico City lebih daripada {n} kali.",
    "me": "Saya menyusuri sepanjang Paseo de la Reforma di Mexico City lebih daripada {n} kali."
   },
-  "detail": "Seluruh lebuh itu. Projek pertama hanya 2 batu."
+  "detail": "Seluruh lebuh itu. Projek pertama hanya 3.2 km."
  },
  "brandenburg_gate_height": {
   "exact": {
@@ -163,7 +163,7 @@
    "you": "Anda mendaki kira-kira setinggi Pintu Gerbang Brandenburg.",
    "me": "Saya mendaki kira-kira setinggi Pintu Gerbang Brandenburg."
   },
-  "detail": "Kira-kira 85 kaki hingga ke puncak. Ketinggian sahaja."
+  "detail": "Kira-kira 26 m hingga ke puncak. Ketinggian sahaja."
  },
  "golden_gate_tower_height": {
   "exact": {
@@ -194,7 +194,7 @@
    "you": "Anda mendaki kira-kira setinggi menara Jambatan Golden Gate.",
    "me": "Saya mendaki kira-kira setinggi menara Jambatan Golden Gate."
   },
-  "detail": "Diukur dari permukaan air. Dari jalan raya ialah 499 kaki."
+  "detail": "Diukur dari permukaan air. Dari jalan raya ialah 152 m."
  },
  "sugarloaf_height": {
   "exact": {
@@ -564,7 +564,7 @@
    "you": "Anda mendaki kira-kira setinggi Colosseum.",
    "me": "Saya mendaki kira-kira setinggi Colosseum."
   },
-  "detail": "Angka yang diterbitkan ialah 158, 159 atau 164 kaki."
+  "detail": "Angka yang diterbitkan ialah 48, 48.5 atau 50 m."
  },
  "jp_yamanote_loop": {
   "exact": {
@@ -826,7 +826,7 @@
    "you": "Anda mendaki kira-kira setinggi menara Stadium Olimpik Helsinki.",
    "me": "Saya mendaki kira-kira setinggi menara Stadium Olimpik Helsinki."
   },
-  "detail": "239 kaki: sama dengan balingan lembing lelaki yang menang di Olimpik 1932. Orang Finland serius tentang lembing."
+  "detail": "73 m: sama dengan balingan lembing lelaki yang menang di Olimpik 1932. Orang Finland serius tentang lembing."
  },
  "montmorency_falls_height": {
   "exact": {
@@ -861,30 +861,30 @@
  },
  "naples_longest_pizza": {
   "exact": {
-   "you": "Anda menyusuri pizza sepanjang satu batu di Naples dari hujung ke hujung.",
-   "me": "Saya menyusuri pizza sepanjang satu batu di Naples dari hujung ke hujung."
+   "you": "Anda menyusuri pizza sepanjang kira-kira 2 km di Naples dari hujung ke hujung.",
+   "me": "Saya menyusuri pizza sepanjang kira-kira 2 km di Naples dari hujung ke hujung."
   },
   "almost": {
-   "you": "Anda hampir sampai ke hujung pizza sepanjang satu batu di Naples.",
-   "me": "Saya hampir sampai ke hujung pizza sepanjang satu batu di Naples."
+   "you": "Anda hampir sampai ke hujung pizza sepanjang kira-kira 2 km di Naples.",
+   "me": "Saya hampir sampai ke hujung pizza sepanjang kira-kira 2 km di Naples."
   },
   "multiple": {
-   "you": "Anda menempuh pizza sepanjang satu batu di Naples {n} kali.",
-   "me": "Saya menempuh pizza sepanjang satu batu di Naples {n} kali."
+   "you": "Anda menempuh pizza sepanjang kira-kira 2 km di Naples {n} kali.",
+   "me": "Saya menempuh pizza sepanjang kira-kira 2 km di Naples {n} kali."
   },
   "almost_multiple": {
-   "you": "Anda hampir menempuh pizza sepanjang satu batu di Naples {n} kali.",
-   "me": "Saya hampir menempuh pizza sepanjang satu batu di Naples {n} kali."
+   "you": "Anda hampir menempuh pizza sepanjang kira-kira 2 km di Naples {n} kali.",
+   "me": "Saya hampir menempuh pizza sepanjang kira-kira 2 km di Naples {n} kali."
   },
   "more": {
-   "you": "Anda menyusuri pizza sepanjang satu batu di Naples dari hujung ke hujung, malah lebih lagi.",
-   "me": "Saya menyusuri pizza sepanjang satu batu di Naples dari hujung ke hujung, malah lebih lagi."
+   "you": "Anda menyusuri pizza sepanjang kira-kira 2 km di Naples dari hujung ke hujung, malah lebih lagi.",
+   "me": "Saya menyusuri pizza sepanjang kira-kira 2 km di Naples dari hujung ke hujung, malah lebih lagi."
   },
   "more_multiple": {
-   "you": "Anda menempuh pizza sepanjang satu batu di Naples lebih daripada {n} kali.",
-   "me": "Saya menempuh pizza sepanjang satu batu di Naples lebih daripada {n} kali."
+   "you": "Anda menempuh pizza sepanjang kira-kira 2 km di Naples lebih daripada {n} kali.",
+   "me": "Saya menempuh pizza sepanjang kira-kira 2 km di Naples lebih daripada {n} kali."
   },
-  "detail": "250 cef membuatnya di tepi laut pada 2016. California kemudian membuat yang 253 kaki lebih panjang. Naples belum mengulas tentang keraknya."
+  "detail": "250 cef membuatnya di tepi laut pada 2016. California kemudian membuat yang 77 m lebih panjang. Naples belum mengulas tentang keraknya."
  },
  "vizcaya_bridge_length": {
   "exact": {
@@ -996,7 +996,7 @@
    "you": "Anda menempuh sepanjang jambatan gantung gergasi Portugal di Arouca lebih daripada {n} kali.",
    "me": "Saya menempuh sepanjang jambatan gantung gergasi Portugal di Arouca lebih daripada {n} kali."
   },
-  "detail": "Tergantung 574 kaki di atas sungai. Dinamakan 516 kerana panjangnya 516 meter. Orang yang efisien."
+  "detail": "Tergantung 175 m di atas sungai. Dinamakan 516 kerana panjangnya 516 meter. Orang yang efisien."
  },
  "papa_westray_flight": {
   "exact": {
@@ -1054,7 +1054,7 @@
    "you": "Anda mendaki kira-kira setinggi kambing biri-biri konkrit gergasi Australia.",
    "me": "Saya mendaki kira-kira setinggi kambing biri-biri konkrit gergasi Australia."
   },
-  "detail": "Big Merino di Goulburn seberat 107 tan. Jangan cuba mencukurnya."
+  "detail": "Big Merino di Goulburn seberat 97 tan. Jangan cuba mencukurnya."
  },
  "space_karman_line": {
   "exact": {
@@ -1065,7 +1065,7 @@
    "you": "Tegak ke atas, anda hampir sampai di angkasa.",
    "me": "Tegak ke atas, saya hampir sampai di angkasa."
   },
-  "detail": "Mengikut definisi biasa, angkasa bermula 62 batu ke atas. Bagi ramai orang, laut lebih jauh."
+  "detail": "Mengikut definisi biasa, angkasa bermula 100 km ke atas. Bagi ramai orang, laut lebih jauh."
  },
  "highest_bird_flight": {
   "exact": {
@@ -1092,7 +1092,7 @@
    "you": "Tegak ke atas, itu lebih daripada {n} kali ganda ketinggian penerbangan burung tertinggi yang pernah direkodkan.",
    "me": "Tegak ke atas, itu lebih daripada {n} kali ganda ketinggian penerbangan burung tertinggi yang pernah direkodkan."
   },
-  "detail": "Seekor burung hering Rüppell, 37,100 kaki tinggi, dengan hampir tiada pesaing."
+  "detail": "Seekor burung hering Rüppell, 11,300 m tinggi, dengan hampir tiada pesaing."
  },
  "tropopause_equator": {
   "exact": {
@@ -1130,14 +1130,14 @@
    "you": "Tegak ke bawah, itu lebih daripada {n} kali ganda selaman ikan paus paling dalam yang direkodkan.",
    "me": "Tegak ke bawah, itu lebih daripada {n} kali ganda selaman ikan paus paling dalam yang direkodkan."
   },
-  "detail": "Seekor ikan paus paruh Cuvier, satu nafas, 9,816 kaki. Kemudian ia perlu naik semula."
+  "detail": "Seekor ikan paus paruh Cuvier, satu nafas, 2,992 m. Kemudian ia perlu naik semula."
  },
  "neapolitan_pizzas": {
   "multiple": {
    "you": "Itu kira-kira {n} pizza Neapolitan yang disusun tepi ke tepi.",
    "me": "Itu kira-kira {n} pizza Neapolitan yang disusun tepi ke tepi."
   },
-  "detail": "Kira-kira 14 inci setiap satu, saiz terbesar yang dibenarkan peraturan rasmi. Peraturan itu tiada saiz ekstra besar."
+  "detail": "Kira-kira 35 cm setiap satu, saiz terbesar yang dibenarkan peraturan rasmi. Peraturan itu tiada saiz ekstra besar."
  },
  "light_microsecond": {
   "multiple": {
@@ -1189,6 +1189,6 @@
    "you": "Tegak ke atas, anda hampir suku jalan ke angkasa.",
    "me": "Tegak ke atas, saya hampir suku jalan ke angkasa."
   },
-  "detail": "Angkasa bermula kira-kira 62 batu ke atas. Setakat ini tiada kesesakan."
+  "detail": "Angkasa bermula kira-kira 100 km ke atas. Setakat ini tiada kesesakan."
  }
 }

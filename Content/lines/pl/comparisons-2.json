@@ -78,7 +78,7 @@
    "you": "Most Erazma w Rotterdamie: ponad {n} razy za tobą.",
    "me": "Most Erazma w Rotterdamie: ponad {n} razy za mną."
   },
-  "detail": "Cały most. Samo główne przęsło ma 935 stóp."
+  "detail": "Cały most. Samo główne przęsło ma 285 m."
  },
  "sydney_harbour_bridge_length": {
   "exact": {
@@ -105,7 +105,7 @@
    "you": "Most Sydney Harbour Bridge: ponad {n} razy za tobą.",
    "me": "Most Sydney Harbour Bridge: ponad {n} razy za mną."
   },
-  "detail": "To cały most. Sam łuk ma rozpiętość 1654 stóp."
+  "detail": "To cały most. Sam łuk ma rozpiętość 504 m."
  },
  "brooklyn_bridge_length": {
   "exact": {
@@ -132,7 +132,7 @@
    "you": "Most Brookliński: ponad {n} razy za tobą.",
    "me": "Most Brookliński: ponad {n} razy za mną."
   },
-  "detail": "Około 6020 stóp, choć pomiary od Centre Street wychodzą nieco krótsze."
+  "detail": "Około 1835 m, choć pomiary od Centre Street wychodzą nieco krótsze."
  },
  "oresund_bridge_length": {
   "exact": {
@@ -186,7 +186,7 @@
    "you": "Okrążenie starego muru Seulu: ponad {n} razy za tobą.",
    "me": "Okrążenie starego muru Seulu: ponad {n} razy za mną."
   },
-  "detail": "Pierwotny mur. Około 9 mil zachowano lub odbudowano."
+  "detail": "Pierwotny mur. Około 14,5 km zachowano lub odbudowano."
  },
  "brandenburg_gate_height": {
   "exact": {
@@ -217,7 +217,7 @@
    "you": "Wysokość Bramy Brandenburskiej mniej więcej za tobą.",
    "me": "Wysokość Bramy Brandenburskiej mniej więcej za mną."
   },
-  "detail": "Około 85 stóp do szczytu. Sama wysokość."
+  "detail": "Około 26 m do szczytu. Sama wysokość."
  },
  "torre_latino_height": {
   "exact": {
@@ -248,7 +248,7 @@
    "you": "Wysokość Torre Latinoamericana w Meksyku mniej więcej za tobą.",
    "me": "Wysokość Torre Latinoamericana w Meksyku mniej więcej za mną."
   },
-  "detail": "597 stóp, jeśli doliczyć antenę."
+  "detail": "182 m, jeśli doliczyć antenę."
  },
  "tokyo_tower_height": {
   "exact": {
@@ -310,7 +310,7 @@
    "you": "Wysokość Taipei 101 mniej więcej za tobą.",
    "me": "Wysokość Taipei 101 mniej więcej za mną."
   },
-  "detail": "Razem z iglicą. Dach jest na wysokości 1474 stóp."
+  "detail": "Razem z iglicą. Dach jest na wysokości 449 m."
  },
  "sloth_day": {
   "multiple": {
@@ -344,7 +344,7 @@
    "you": "Dzień geparda z Kalahari: ponad {n} razy za tobą.",
    "me": "Dzień geparda z Kalahari: ponad {n} razy za mną."
   },
-  "detail": "Niecałe 6,8 mili od startu do mety w jednym badaniu z Kalahari. Prawdziwa trasa była dłuższa."
+  "detail": "Niecałe 10,9 km od startu do mety w jednym badaniu z Kalahari. Prawdziwa trasa była dłuższa."
  },
  "red_kangaroo_leap": {
   "multiple": {
@@ -365,7 +365,7 @@
     }
    }
   },
-  "detail": "Duży samiec potrafi przeskoczyć 26 stóp za jednym zamachem."
+  "detail": "Duży samiec potrafi przeskoczyć 8 m za jednym zamachem."
  },
  "moonwalk_apollo11": {
   "exact": {
@@ -531,12 +531,12 @@
  },
  "a380_height": {
   "exact": {
-   "you": "Wysokość największego samolotu pasażerskiego, od kół po czubek ogona za tobą.",
-   "me": "Wysokość największego samolotu pasażerskiego, od kół po czubek ogona za mną."
+   "you": "Wysokość największego samolotu pasażerskiego, od kół po czubek ogona, za tobą.",
+   "me": "Wysokość największego samolotu pasażerskiego, od kół po czubek ogona, za mną."
   },
   "almost": {
-   "you": "Wysokość największego samolotu pasażerskiego, od kół po czubek ogona prawie za tobą.",
-   "me": "Wysokość największego samolotu pasażerskiego, od kół po czubek ogona prawie za mną."
+   "you": "Wysokość największego samolotu pasażerskiego, od kół po czubek ogona, prawie za tobą.",
+   "me": "Wysokość największego samolotu pasażerskiego, od kół po czubek ogona, prawie za mną."
   },
   "multiple": {
    "you": "Wysokość największego samolotu pasażerskiego, od kół po czubek ogona: {n} razy za tobą.",
@@ -547,8 +547,8 @@
    "me": "Wysokość największego samolotu pasażerskiego, od kół po czubek ogona: prawie {n} razy za mną."
   },
   "more": {
-   "you": "Wysokość największego samolotu pasażerskiego, od kół po czubek ogona za tobą, i to z nawiązką.",
-   "me": "Wysokość największego samolotu pasażerskiego, od kół po czubek ogona za mną, i to z nawiązką."
+   "you": "Wysokość największego samolotu pasażerskiego, od kół po czubek ogona, za tobą, i to z nawiązką.",
+   "me": "Wysokość największego samolotu pasażerskiego, od kół po czubek ogona, za mną, i to z nawiązką."
   },
   "more_multiple": {
    "you": "Wysokość największego samolotu pasażerskiego, od kół po czubek ogona: ponad {n} razy za tobą.",
@@ -558,12 +558,12 @@
  },
  "great_blue_hole": {
   "exact": {
-   "you": "Głębokość Wielkiej Błękitnej Dziury w Belize, w górę za tobą.",
-   "me": "Głębokość Wielkiej Błękitnej Dziury w Belize, w górę za mną."
+   "you": "Głębokość Wielkiej Błękitnej Dziury w Belize, w górę, za tobą.",
+   "me": "Głębokość Wielkiej Błękitnej Dziury w Belize, w górę, za mną."
   },
   "almost": {
-   "you": "Głębokość Wielkiej Błękitnej Dziury w Belize, w górę prawie za tobą.",
-   "me": "Głębokość Wielkiej Błękitnej Dziury w Belize, w górę prawie za mną."
+   "you": "Głębokość Wielkiej Błękitnej Dziury w Belize, w górę, prawie za tobą.",
+   "me": "Głębokość Wielkiej Błękitnej Dziury w Belize, w górę, prawie za mną."
   },
   "multiple": {
    "you": "Głębokość Wielkiej Błękitnej Dziury w Belize, w górę: {n} razy za tobą.",
@@ -574,8 +574,8 @@
    "me": "Głębokość Wielkiej Błękitnej Dziury w Belize, w górę: prawie {n} razy za mną."
   },
   "more": {
-   "you": "Głębokość Wielkiej Błękitnej Dziury w Belize, w górę za tobą, i to z nawiązką.",
-   "me": "Głębokość Wielkiej Błękitnej Dziury w Belize, w górę za mną, i to z nawiązką."
+   "you": "Głębokość Wielkiej Błękitnej Dziury w Belize, w górę, za tobą, i to z nawiązką.",
+   "me": "Głębokość Wielkiej Błękitnej Dziury w Belize, w górę, za mną, i to z nawiązką."
   },
   "more_multiple": {
    "you": "Głębokość Wielkiej Błękitnej Dziury w Belize, w górę: ponad {n} razy za tobą.",
@@ -747,7 +747,7 @@
    "you": "Wysokość Koloseum mniej więcej za tobą.",
    "me": "Wysokość Koloseum mniej więcej za mną."
   },
-  "detail": "Publikacje podają 158, 159 lub 164 stopy."
+  "detail": "Publikacje podają 48, 48,5 lub 50 m."
  },
  "zoo_elephant_week": {
   "exact": {
@@ -762,32 +762,32 @@
    "you": "Tydzień słonia z zoo za tobą, i to z nawiązką.",
    "me": "Tydzień słonia z zoo za mną, i to z nawiązką."
   },
-  "detail": "Siedem dni słonia z zoo po 3,3 mili dziennie."
+  "detail": "Siedem dni słonia z zoo po 5,3 km dziennie."
  },
  "jp_shibayama_railway": {
   "exact": {
-   "you": "Cała linia kolejowa Shibayama, czyli 1,4 mili za tobą.",
-   "me": "Cała linia kolejowa Shibayama, czyli 1,4 mili za mną."
+   "you": "Cała linia kolejowa Shibayama, czyli 2,2 km, za tobą.",
+   "me": "Cała linia kolejowa Shibayama, czyli 2,2 km, za mną."
   },
   "almost": {
-   "you": "Cała linia kolejowa Shibayama, czyli 1,4 mili prawie za tobą.",
-   "me": "Cała linia kolejowa Shibayama, czyli 1,4 mili prawie za mną."
+   "you": "Cała linia kolejowa Shibayama, czyli 2,2 km, prawie za tobą.",
+   "me": "Cała linia kolejowa Shibayama, czyli 2,2 km, prawie za mną."
   },
   "multiple": {
-   "you": "Cała linia kolejowa Shibayama, czyli 1,4 mili: {n} razy za tobą.",
-   "me": "Cała linia kolejowa Shibayama, czyli 1,4 mili: {n} razy za mną."
+   "you": "Cała linia kolejowa Shibayama, czyli 2,2 km: {n} razy za tobą.",
+   "me": "Cała linia kolejowa Shibayama, czyli 2,2 km: {n} razy za mną."
   },
   "almost_multiple": {
-   "you": "Cała linia kolejowa Shibayama, czyli 1,4 mili: prawie {n} razy za tobą.",
-   "me": "Cała linia kolejowa Shibayama, czyli 1,4 mili: prawie {n} razy za mną."
+   "you": "Cała linia kolejowa Shibayama, czyli 2,2 km: prawie {n} razy za tobą.",
+   "me": "Cała linia kolejowa Shibayama, czyli 2,2 km: prawie {n} razy za mną."
   },
   "more": {
-   "you": "Cała linia kolejowa Shibayama, czyli 1,4 mili za tobą, i to z nawiązką.",
-   "me": "Cała linia kolejowa Shibayama, czyli 1,4 mili za mną, i to z nawiązką."
+   "you": "Cała linia kolejowa Shibayama, czyli 2,2 km, za tobą, i to z nawiązką.",
+   "me": "Cała linia kolejowa Shibayama, czyli 2,2 km, za mną, i to z nawiązką."
   },
   "more_multiple": {
-   "you": "Cała linia kolejowa Shibayama, czyli 1,4 mili: ponad {n} razy za tobą.",
-   "me": "Cała linia kolejowa Shibayama, czyli 1,4 mili: ponad {n} razy za mną."
+   "you": "Cała linia kolejowa Shibayama, czyli 2,2 km: ponad {n} razy za tobą.",
+   "me": "Cała linia kolejowa Shibayama, czyli 2,2 km: ponad {n} razy za mną."
   },
   "detail": "Z dumą nazywa się najkrótszą koleją w Japonii."
  },
@@ -924,7 +924,7 @@
    "you": "Wysokość fontanny Jet d’Eau w Genewie: ponad {n} razy za tobą.",
    "me": "Wysokość fontanny Jet d’Eau w Genewie: ponad {n} razy za mną."
   },
-  "detail": "Woda startuje z prędkością 124 mil na godzinę, a potem spada. U ciebie rozsądniej."
+  "detail": "Woda startuje z prędkością 200 km na godzinę, a potem spada. U ciebie rozsądniej."
  },
  "nescio_bridge": {
   "exact": {
@@ -982,7 +982,7 @@
    "you": "Wysokość największego na świecie konika z Dalarny mniej więcej za tobą.",
    "me": "Wysokość największego na świecie konika z Dalarny mniej więcej za mną."
   },
-  "detail": "43 stopy i około 74 tony, głównie beton. To nie ten z lotniska."
+  "detail": "13 m i około 67 ton, głównie beton. To nie ten z lotniska."
  },
  "norwegian_mil": {
   "exact": {
@@ -1009,7 +1009,7 @@
    "you": "Norweska mila: ponad {n} razy za tobą.",
    "me": "Norweska mila: ponad {n} razy za mną."
   },
-  "detail": "To 6,2 mili. Gdy Norweg mówi „tylko mila stąd”, lepiej dopytać."
+  "detail": "To 10 km. Gdy Norweg mówi „tylko mila stąd”, lepiej dopytać."
  },
  "atlantic_ocean_road": {
   "exact": {
@@ -1070,7 +1070,7 @@
    "you": "Trasa mistrzostw świata w noszeniu żon: ponad {n} razy za tobą.",
    "me": "Trasa mistrzostw świata w noszeniu żon: ponad {n} razy za mną."
   },
-  "detail": "832 stopy i basen głęboki na około 3 stóp, z pasażerem. U ciebie jedno i drugie było opcjonalne."
+  "detail": "254 m i basen głęboki na około 1 m, z pasażerem. U ciebie jedno i drugie było opcjonalne."
  },
  "longest_baguette": {
   "exact": {
@@ -1097,7 +1097,7 @@
    "you": "Cała najdłuższa bagietka świata: ponad {n} razy za tobą.",
    "me": "Cała najdłuższa bagietka świata: ponad {n} razy za mną."
   },
-  "detail": "461 stóp, upieczona w Suresnes w 2024 roku. Nie mieści się w koszyku rowerowym."
+  "detail": "141 m, upieczona w Suresnes w 2024 roku. Nie mieści się w koszyku rowerowym."
  },
  "montreal_reso_length": {
   "exact": {
@@ -1124,34 +1124,34 @@
    "you": "Całe podziemne miasto w Montrealu: ponad {n} razy za tobą.",
    "me": "Całe podziemne miasto w Montrealu: ponad {n} razy za mną."
   },
-  "detail": "Około 20 mil tuneli, zbudowanych przez ludzi, którzy znają luty."
+  "detail": "Około 32 km tuneli, zbudowanych przez ludzi, którzy znają luty."
  },
  "naples_longest_pizza": {
   "exact": {
-   "you": "Cała milowa pizza z Neapolu za tobą.",
-   "me": "Cała milowa pizza z Neapolu za mną."
+   "you": "Cała blisko dwukilometrowa pizza z Neapolu za tobą.",
+   "me": "Cała blisko dwukilometrowa pizza z Neapolu za mną."
   },
   "almost": {
-   "you": "Cała milowa pizza z Neapolu prawie za tobą.",
-   "me": "Cała milowa pizza z Neapolu prawie za mną."
+   "you": "Cała blisko dwukilometrowa pizza z Neapolu prawie za tobą.",
+   "me": "Cała blisko dwukilometrowa pizza z Neapolu prawie za mną."
   },
   "multiple": {
-   "you": "Cała milowa pizza z Neapolu: {n} razy za tobą.",
-   "me": "Cała milowa pizza z Neapolu: {n} razy za mną."
+   "you": "Cała blisko dwukilometrowa pizza z Neapolu: {n} razy za tobą.",
+   "me": "Cała blisko dwukilometrowa pizza z Neapolu: {n} razy za mną."
   },
   "almost_multiple": {
-   "you": "Cała milowa pizza z Neapolu: prawie {n} razy za tobą.",
-   "me": "Cała milowa pizza z Neapolu: prawie {n} razy za mną."
+   "you": "Cała blisko dwukilometrowa pizza z Neapolu: prawie {n} razy za tobą.",
+   "me": "Cała blisko dwukilometrowa pizza z Neapolu: prawie {n} razy za mną."
   },
   "more": {
-   "you": "Cała milowa pizza z Neapolu za tobą, i to z nawiązką.",
-   "me": "Cała milowa pizza z Neapolu za mną, i to z nawiązką."
+   "you": "Cała blisko dwukilometrowa pizza z Neapolu za tobą, i to z nawiązką.",
+   "me": "Cała blisko dwukilometrowa pizza z Neapolu za mną, i to z nawiązką."
   },
   "more_multiple": {
-   "you": "Cała milowa pizza z Neapolu: ponad {n} razy za tobą.",
-   "me": "Cała milowa pizza z Neapolu: ponad {n} razy za mną."
+   "you": "Cała blisko dwukilometrowa pizza z Neapolu: ponad {n} razy za tobą.",
+   "me": "Cała blisko dwukilometrowa pizza z Neapolu: ponad {n} razy za mną."
   },
-  "detail": "250 kucharzy zrobiło ją na nadmorskim bulwarze w 2016 roku. Kalifornia upiekła potem dłuższą o 253 stopy. Neapol nie skomentował ciasta."
+  "detail": "250 kucharzy zrobiło ją na nadmorskim bulwarze w 2016 roku. Kalifornia upiekła potem dłuższą o 77 m. Neapol nie skomentował ciasta."
  },
  "santa_clara_island_swim": {
   "exact": {
@@ -1178,7 +1178,7 @@
    "you": "Dystans wpław do wysepki Santa Clara w San Sebastián: ponad {n} razy za tobą.",
    "me": "Dystans wpław do wysepki Santa Clara w San Sebastián: ponad {n} razy za mną."
   },
-  "detail": "Plaża na wyspie ma niecałe 100 stóp, więc lepiej komuś zająć miejsce."
+  "detail": "Plaża na wyspie ma niecałe 30 m, więc lepiej komuś zająć miejsce."
  },
  "iberian_lynx_day": {
   "exact": {
@@ -1232,7 +1232,7 @@
    "you": "Dzień wędrującego motyla monarcha: ponad {n} razy za tobą.",
    "me": "Dzień wędrującego motyla monarcha: ponad {n} razy za mną."
   },
-  "detail": "Potrafi przelecieć od 50 do 100 mil dziennie, na nektarze i bez bagażu."
+  "detail": "Potrafi przelecieć od 80 do 160 km dziennie, na nektarze i bez bagażu."
  },
  "elevador_lacerda_height": {
   "exact": {
@@ -1294,7 +1294,7 @@
    "you": "Wysokość rekordowej fali przesurfowanej w Nazaré mniej więcej za tobą.",
    "me": "Wysokość rekordowej fali przesurfowanej w Nazaré mniej więcej za mną."
   },
-  "detail": "Oficjalny rekord to 86 stóp z 2020 roku. Schody stoją w miejscu, to pomaga."
+  "detail": "Oficjalny rekord to 26 m z 2020 roku. Schody stoją w miejscu, to pomaga."
  },
  "ecopista_do_dao_ride": {
   "exact": {
@@ -1325,12 +1325,12 @@
  },
  "falkirk_wheel_lift": {
   "exact": {
-   "you": "Wysokość, o jaką Falkirk Wheel podnosi łódź za tobą.",
-   "me": "Wysokość, o jaką Falkirk Wheel podnosi łódź za mną."
+   "you": "Wysokość, o jaką Falkirk Wheel podnosi łódź, za tobą.",
+   "me": "Wysokość, o jaką Falkirk Wheel podnosi łódź, za mną."
   },
   "almost": {
-   "you": "Wysokość, o jaką Falkirk Wheel podnosi łódź prawie za tobą.",
-   "me": "Wysokość, o jaką Falkirk Wheel podnosi łódź prawie za mną."
+   "you": "Wysokość, o jaką Falkirk Wheel podnosi łódź, prawie za tobą.",
+   "me": "Wysokość, o jaką Falkirk Wheel podnosi łódź, prawie za mną."
   },
   "multiple": {
    "you": "Wysokość, o jaką Falkirk Wheel podnosi łódź: {n} razy za tobą.",
@@ -1341,8 +1341,8 @@
    "me": "Wysokość, o jaką Falkirk Wheel podnosi łódź: prawie {n} razy za mną."
   },
   "more": {
-   "you": "Wysokość, o jaką Falkirk Wheel podnosi łódź za tobą, i to z nawiązką.",
-   "me": "Wysokość, o jaką Falkirk Wheel podnosi łódź za mną, i to z nawiązką."
+   "you": "Wysokość, o jaką Falkirk Wheel podnosi łódź, za tobą, i to z nawiązką.",
+   "me": "Wysokość, o jaką Falkirk Wheel podnosi łódź, za mną, i to z nawiązką."
   },
   "more_multiple": {
    "you": "Wysokość, o jaką Falkirk Wheel podnosi łódź: ponad {n} razy za tobą.",
@@ -1379,7 +1379,7 @@
    "you": "Wysokość gigantycznej betonowej owcy z Australii mniej więcej za tobą.",
    "me": "Wysokość gigantycznej betonowej owcy z Australii mniej więcej za mną."
   },
-  "detail": "Big Merino w Goulburn waży 107 ton. Nie próbuj strzyc."
+  "detail": "Big Merino w Goulburn waży 97 ton. Nie próbuj strzyc."
  },
  "ice_resurfacer_trip": {
   "exact": {
@@ -1406,7 +1406,7 @@
    "you": "Jeden objazd maszyny do czyszczenia lodu: ponad {n} razy za tobą.",
    "me": "Jeden objazd maszyny do czyszczenia lodu: ponad {n} razy za mną."
   },
-  "detail": "Za każdym razem robi około trzech czwartych mili i jakimś cudem wszyscy patrzą."
+  "detail": "Za każdym razem robi około 1,2 km i jakimś cudem wszyscy patrzą."
  },
  "highest_parachute_jump": {
   "exact": {
@@ -1460,7 +1460,7 @@
    "you": "Postawiony pionowo, twój dystans to ponad {n} razy Mount Everest.",
    "me": "Postawiony pionowo, mój dystans to ponad {n} razy Mount Everest."
   },
-  "detail": "29 032 stopy nad poziomem morza, według uzgodnień Nepalu i Chin z 2020 roku."
+  "detail": "8849 m nad poziomem morza, według uzgodnień Nepalu i Chin z 2020 roku."
  },
  "tropopause_equator": {
   "exact": {
@@ -1498,7 +1498,7 @@
    "you": "Prosto w dół: ponad {n} razy cała nasłoneczniona strefa morza.",
    "me": "Prosto w dół: ponad {n} razy cała nasłoneczniona strefa morza."
   },
-  "detail": "Poniżej 660 stóp jest za ciemno dla roślin. Weź książkę i latarkę."
+  "detail": "Poniżej 200 m jest za ciemno dla roślin. Weź książkę i latarkę."
  },
  "challenger_deep": {
   "exact": {
@@ -1546,7 +1546,7 @@
     }
    }
   },
-  "detail": "Po 5,5 cala. Tak, są przepisy o bananach."
+  "detail": "Po 14 cm. Tak, są przepisy o bananach."
  },
  "light_microsecond": {
   "multiple": {
@@ -1621,7 +1621,7 @@
    "you": "Długość jednego z księżyców Marsa: ponad {n} razy za tobą.",
    "me": "Długość jednego z księżyców Marsa: ponad {n} razy za mną."
   },
-  "detail": "Fobos ma 17 mil długości i kształt ziemniaka. To słowo NASA, nie nasze."
+  "detail": "Fobos ma 27 km długości i kształt ziemniaka. To słowo NASA, nie nasze."
  },
  "space_fifth": {
   "exact": {
@@ -1632,7 +1632,7 @@
    "you": "Prosto w górę to prawie jedna piąta drogi w kosmos.",
    "me": "U mnie prosto w górę to prawie jedna piąta drogi w kosmos."
   },
-  "detail": "Kosmos zaczyna się około 62 mil w górę. Bliżej niż na większość weekendowych wyjazdów."
+  "detail": "Kosmos zaczyna się około 100 km w górę. Bliżej niż na większość weekendowych wyjazdów."
  },
  "space_quarter": {
   "exact": {
@@ -1643,6 +1643,6 @@
    "you": "Prosto w górę to prawie jedna czwarta drogi w kosmos.",
    "me": "U mnie prosto w górę to prawie jedna czwarta drogi w kosmos."
   },
-  "detail": "Kosmos zaczyna się około 62 mil w górę. Na razie bez korków."
+  "detail": "Kosmos zaczyna się około 100 km w górę. Na razie bez korków."
  }
 }

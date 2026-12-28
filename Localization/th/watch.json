@@ -57,7 +57,7 @@
  "watch.run.saving": "กำลังบันทึก",
  "watch.run.paceKm": "%@ /กม.",
  "watch.run.paceMi": "%@ /ไมล์",
- "watch.run.noGPS": "ไม่มี GPS กำลังนับก้าว",
+ "watch.run.noGPS": "ไม่มี GPS กำลังวัดจากการเคลื่อนไหว",
  "watch.run.precise": "ปิดตำแหน่งที่แน่นอนอยู่",
  "watch.run.notRecording": "ไม่ได้บันทึกลงแอปสุขภาพ",
  "watch.summary.none.run": "วิ่งหนึ่งครั้ง",

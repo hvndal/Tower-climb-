@@ -24,7 +24,7 @@
    "you": "Most Ludwika I w Porto: ponad {n} razy za tobą.",
    "me": "Most Ludwika I w Porto: ponad {n} razy za mną."
   },
-  "detail": "To górny pokład. Dolny ma tylko 564 stopy."
+  "detail": "To górny pokład. Dolny ma tylko 172 m."
  },
  "charles_bridge_length": {
   "exact": {
@@ -51,7 +51,7 @@
    "you": "Most Karola w Pradze: ponad {n} razy za tobą.",
    "me": "Most Karola w Pradze: ponad {n} razy za mną."
   },
-  "detail": "Około 1693 stóp nad Wełtawą w Pradze."
+  "detail": "Około 516 m nad Wełtawą w Pradze."
  },
  "great_pyramid_lap": {
   "exact": {
@@ -186,7 +186,7 @@
    "you": "Tama Afsluitdijk: ponad {n} razy za tobą.",
    "me": "Tama Afsluitdijk: ponad {n} razy za mną."
   },
-  "detail": "Około 19,9 mili tamy i drogi, z wodą po obu stronach."
+  "detail": "Około 32 km tamy i drogi, z wodą po obu stronach."
  },
  "santa_justa_height": {
   "exact": {
@@ -217,7 +217,7 @@
    "you": "Wysokość windy Santa Justa w Lizbonie mniej więcej za tobą.",
    "me": "Wysokość windy Santa Justa w Lizbonie mniej więcej za mną."
   },
-  "detail": "148 stóp to pełna wysokość konstrukcji."
+  "detail": "45 m to pełna wysokość konstrukcji."
  },
  "golden_gate_tower_height": {
   "exact": {
@@ -248,7 +248,7 @@
    "you": "Wysokość wieży mostu Golden Gate mniej więcej za tobą.",
    "me": "Wysokość wieży mostu Golden Gate mniej więcej za mną."
   },
-  "detail": "Mierzona od wody. Od jezdni to 499 stóp."
+  "detail": "Mierzona od wody. Od jezdni to 152 m."
  },
  "berlin_tv_tower_height": {
   "exact": {
@@ -279,7 +279,7 @@
    "you": "Wysokość wieży telewizyjnej w Berlinie mniej więcej za tobą.",
    "me": "Wysokość wieży telewizyjnej w Berlinie mniej więcej za mną."
   },
-  "detail": "Razem z anteną. Taras widokowy jest na wysokości 666 stóp."
+  "detail": "Razem z anteną. Taras widokowy jest na wysokości 203 m."
  },
  "preikestolen_height": {
   "exact": {
@@ -557,16 +557,16 @@
    "you": "Loch Ness od końca do końca: ponad {n} razy za tobą.",
    "me": "Loch Ness od końca do końca: ponad {n} razy za mną."
   },
-  "detail": "Około 22,4 mili od końca do końca."
+  "detail": "Około 36 km od końca do końca."
  },
  "panama_lift": {
   "exact": {
-   "you": "Wysokość, na jaką wznoszą się statki w Kanale Panamskim za tobą.",
-   "me": "Wysokość, na jaką wznoszą się statki w Kanale Panamskim za mną."
+   "you": "Wysokość, na jaką wznoszą się statki w Kanale Panamskim, za tobą.",
+   "me": "Wysokość, na jaką wznoszą się statki w Kanale Panamskim, za mną."
   },
   "almost": {
-   "you": "Wysokość, na jaką wznoszą się statki w Kanale Panamskim prawie za tobą.",
-   "me": "Wysokość, na jaką wznoszą się statki w Kanale Panamskim prawie za mną."
+   "you": "Wysokość, na jaką wznoszą się statki w Kanale Panamskim, prawie za tobą.",
+   "me": "Wysokość, na jaką wznoszą się statki w Kanale Panamskim, prawie za mną."
   },
   "multiple": {
    "you": "Wysokość, na jaką wznoszą się statki w Kanale Panamskim: {n} razy za tobą.",
@@ -577,8 +577,8 @@
    "me": "Wysokość, na jaką wznoszą się statki w Kanale Panamskim: prawie {n} razy za mną."
   },
   "more": {
-   "you": "Wysokość, na jaką wznoszą się statki w Kanale Panamskim za tobą, i to z nawiązką.",
-   "me": "Wysokość, na jaką wznoszą się statki w Kanale Panamskim za mną, i to z nawiązką."
+   "you": "Wysokość, na jaką wznoszą się statki w Kanale Panamskim, za tobą, i to z nawiązką.",
+   "me": "Wysokość, na jaką wznoszą się statki w Kanale Panamskim, za mną, i to z nawiązką."
   },
   "more_multiple": {
    "you": "Wysokość, na jaką wznoszą się statki w Kanale Panamskim: ponad {n} razy za tobą.",
@@ -699,7 +699,7 @@
    "you": "Długość boiska do koszykówki na wózku: ponad {n} razy za tobą.",
    "me": "Długość boiska do koszykówki na wózku: ponad {n} razy za mną."
   },
-  "detail": "Około 94 stóp na wózku. Boiska międzynarodowe mają 92 stopy."
+  "detail": "Około 28,7 m na wózku. Boiska międzynarodowe mają 28 m."
  },
  "wheel_basketball_game": {
   "exact": {
@@ -753,7 +753,7 @@
    "you": "Wysokość ostatniego piętra wieży Eiffla: ponad {n} razy za tobą.",
    "me": "Wysokość ostatniego piętra wieży Eiffla: ponad {n} razy za mną."
   },
-  "detail": "Najwyższe piętro dla zwiedzających, nie czubek na wysokości 1083 stóp."
+  "detail": "Najwyższe piętro dla zwiedzających, nie czubek na wysokości 330 m."
  },
  "jp_yamanote_loop": {
   "exact": {
@@ -811,12 +811,12 @@
  },
  "banpo_rainbow_fountain": {
   "exact": {
-   "you": "Cała tęczowa fontanna na moście w Seulu, obie strony razem za tobą.",
-   "me": "Cała tęczowa fontanna na moście w Seulu, obie strony razem za mną."
+   "you": "Cała tęczowa fontanna na moście w Seulu, obie strony razem, za tobą.",
+   "me": "Cała tęczowa fontanna na moście w Seulu, obie strony razem, za mną."
   },
   "almost": {
-   "you": "Cała tęczowa fontanna na moście w Seulu, obie strony razem prawie za tobą.",
-   "me": "Cała tęczowa fontanna na moście w Seulu, obie strony razem prawie za mną."
+   "you": "Cała tęczowa fontanna na moście w Seulu, obie strony razem, prawie za tobą.",
+   "me": "Cała tęczowa fontanna na moście w Seulu, obie strony razem, prawie za mną."
   },
   "multiple": {
    "you": "Cała tęczowa fontanna na moście w Seulu, obie strony razem: {n} razy za tobą.",
@@ -827,8 +827,8 @@
    "me": "Cała tęczowa fontanna na moście w Seulu, obie strony razem: prawie {n} razy za mną."
   },
   "more": {
-   "you": "Cała tęczowa fontanna na moście w Seulu, obie strony razem za tobą, i to z nawiązką.",
-   "me": "Cała tęczowa fontanna na moście w Seulu, obie strony razem za mną, i to z nawiązką."
+   "you": "Cała tęczowa fontanna na moście w Seulu, obie strony razem, za tobą, i to z nawiązką.",
+   "me": "Cała tęczowa fontanna na moście w Seulu, obie strony razem, za mną, i to z nawiązką."
   },
   "more_multiple": {
    "you": "Cała tęczowa fontanna na moście w Seulu, obie strony razem: ponad {n} razy za tobą.",
@@ -861,7 +861,7 @@
    "you": "Nocny targ na ulicy Raohe od końca do końca: ponad {n} razy za tobą.",
    "me": "Nocny targ na ulicy Raohe od końca do końca: ponad {n} razy za mną."
   },
-  "detail": "Około 2000 stóp, jeśli nie staniesz po bułkę z pieprzem. A staniesz."
+  "detail": "Około 610 m, jeśli nie staniesz po bułkę z pieprzem. A staniesz."
  },
  "mid_levels_escalator_climb": {
   "exact": {
@@ -1031,7 +1031,7 @@
    "you": "Rekordowy skok narciarski w Vikersund: ponad {n} razy za tobą.",
    "me": "Rekordowy skok narciarski w Vikersund: ponad {n} razy za mną."
   },
-  "detail": "832 stopy, wszystko w powietrzu. Twoje były z udziałem ziemi."
+  "detail": "254 m, wszystko w powietrzu. Twoje były z udziałem ziemi."
  },
  "himmelbjerget_height": {
   "exact": {
@@ -1062,7 +1062,7 @@
    "you": "Wysokość duńskiej Niebiańskiej Góry mniej więcej za tobą.",
    "me": "Wysokość duńskiej Niebiańskiej Góry mniej więcej za mną."
   },
-  "detail": "482 stopy nad poziomem morza. W Danii to już niebo."
+  "detail": "147 m nad poziomem morza. W Danii to już niebo."
  },
  "christiansborg_swim": {
   "exact": {
@@ -1120,7 +1120,7 @@
    "you": "Wysokość wieży Stadionu Olimpijskiego w Helsinkach mniej więcej za tobą.",
    "me": "Wysokość wieży Stadionu Olimpijskiego w Helsinkach mniej więcej za mną."
   },
-  "detail": "239 stóp: tyle, ile zwycięski rzut oszczepem mężczyzn na igrzyskach w 1932 roku. Finowie traktują oszczep poważnie."
+  "detail": "73 m: tyle, ile zwycięski rzut oszczepem mężczyzn na igrzyskach w 1932 roku. Finowie traktują oszczep poważnie."
  },
  "montmartre_funicular_climb": {
   "exact": {
@@ -1249,7 +1249,7 @@
    "you": "Długość gigantycznej kanapki z Meksyku: ponad {n} razy za tobą.",
    "me": "Długość gigantycznej kanapki z Meksyku: ponad {n} razy za mną."
   },
-  "detail": "328 stóp i około 1,7 tony, zrobiona w 2026 roku. Serwetka pewnie się przydała."
+  "detail": "100 m i około 1,5 tony, zrobiona w 2026 roku. Serwetka pewnie się przydała."
  },
  "angel_independencia_height": {
   "exact": {
@@ -1334,14 +1334,14 @@
    "you": "Długość gigantycznego mostu wiszącego w Arouce: ponad {n} razy za tobą.",
    "me": "Długość gigantycznego mostu wiszącego w Arouce: ponad {n} razy za mną."
   },
-  "detail": "Wisi 574 stopy nad rzeką. Nazywa się 516, bo ma 516 metrów. Praktyczni ludzie."
+  "detail": "Wisi 175 m nad rzeką. Nazywa się 516, bo ma 516 metrów. Praktyczni ludzie."
  },
  "snail_race_course": {
   "multiple": {
    "you": "Trasa mistrzostw świata w wyścigach ślimaków: około {n} razy za tobą.",
    "me": "Trasa mistrzostw świata w wyścigach ślimaków: około {n} razy za mną."
   },
-  "detail": "Ma 13 cali. Rekord to dwie minuty. Nawet sałata nie była ci potrzebna."
+  "detail": "Ma 33 cm. Rekord to dwie minuty. Nawet sałata nie była ci potrzebna."
  },
  "wombat_night": {
   "exact": {
@@ -1368,7 +1368,7 @@
    "you": "Wielkie nocne wyjście wombata: ponad {n} razy za tobą.",
    "me": "Wielkie nocne wyjście wombata: ponad {n} razy za mną."
   },
-  "detail": "Do 2 mil, głównie na jedzeniu trawy po ciemku. Bez oceniania w żadną stronę."
+  "detail": "Do 3,2 km, głównie na jedzeniu trawy po ciemku. Bez oceniania w żadną stronę."
  },
  "pier_to_pub_swim": {
   "exact": {
@@ -1395,7 +1395,7 @@
    "you": "Dystans australijskiego wyścigu Pier to Pub: ponad {n} razy za tobą.",
    "me": "Dystans australijskiego wyścigu Pier to Pub: ponad {n} razy za mną."
   },
-  "detail": "Trzy czwarte mili w morzu w Lorne. Chyba najbardziej czytelna meta w sporcie."
+  "detail": "1,2 km w morzu w Lorne. Chyba najbardziej czytelna meta w sporcie."
  },
  "space_karman_line": {
   "exact": {
@@ -1406,7 +1406,7 @@
    "you": "Prosto w górę i prawie jesteś w kosmosie.",
    "me": "Prosto w górę i prawie jestem w kosmosie."
   },
-  "detail": "Według zwykłej definicji kosmos zaczyna się 62 mile w górę. Wielu ludzi ma dalej nad morze."
+  "detail": "Według zwykłej definicji kosmos zaczyna się 100 km w górę. Wielu ludzi ma dalej nad morze."
  },
  "weather_balloon_peak": {
   "exact": {
@@ -1466,7 +1466,7 @@
    "you": "Prosto w dół: ponad {n} razy rekord nurkowy wieloryba.",
    "me": "Prosto w dół: ponad {n} razy rekord nurkowy wieloryba."
   },
-  "detail": "Jeden wal Cuviera, jeden oddech, 9816 stóp. A potem trzeba było wrócić."
+  "detail": "Jeden wal Cuviera, jeden oddech, 2992 m. A potem trzeba było wrócić."
  },
  "deepest_borehole": {
   "exact": {
@@ -1514,7 +1514,7 @@
     }
    }
   },
-  "detail": "Po 10 cali i żadna nie została złamana na pół. Nie jesteśmy potworami."
+  "detail": "Po 25 cm i żadna nie została złamana na pół. Nie jesteśmy potworami."
  },
  "sound_one_second": {
   "multiple": {
@@ -1578,7 +1578,7 @@
    "you": "Prosto w górę to prawie trzy czwarte drogi w kosmos.",
    "me": "U mnie prosto w górę to prawie trzy czwarte drogi w kosmos."
   },
-  "detail": "Kosmos zaczyna się około 62 mil w górę. Stąd niebo jest już prawie czarne."
+  "detail": "Kosmos zaczyna się około 100 km w górę. Stąd niebo jest już prawie czarne."
  },
  "space_third": {
   "exact": {
@@ -1589,6 +1589,6 @@
    "you": "Prosto w górę to prawie jedna trzecia drogi w kosmos.",
    "me": "U mnie prosto w górę to prawie jedna trzecia drogi w kosmos."
   },
-  "detail": "Kosmos zaczyna się około 62 mil w górę. Jeszcze można zawrócić."
+  "detail": "Kosmos zaczyna się około 100 km w górę. Jeszcze można zawrócić."
  }
 }

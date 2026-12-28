@@ -2,7 +2,7 @@
  "widget.today.name": "Hoy",
  "widget.today.description": "A qué equivale tu día.",
  "widget.today.empty": "Abre Factum para ver tu día.",
- "widget.today.empty.short": "Abrir Factum",
+ "widget.today.empty.short": "Abre Factum",
  "widget.today.distance": "%@ hoy",
  "widget.today.under": "hoy",
  "widget.today.ready": "Tu día está listo.",

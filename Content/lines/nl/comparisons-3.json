@@ -1,30 +1,30 @@
 {
  "naples_longest_pizza": {
   "exact": {
-   "you": "Je hebt de mijlenlange pizza van Napels van eind tot eind afgelegd.",
-   "me": "Ik heb de mijlenlange pizza van Napels van eind tot eind afgelegd."
+   "you": "Je hebt de bijna 2 kilometer lange pizza van Napels van eind tot eind afgelegd.",
+   "me": "Ik heb de bijna 2 kilometer lange pizza van Napels van eind tot eind afgelegd."
   },
   "almost": {
-   "you": "Je hebt bijna de mijlenlange pizza van Napels van eind tot eind afgelegd.",
-   "me": "Ik heb bijna de mijlenlange pizza van Napels van eind tot eind afgelegd."
+   "you": "Je hebt bijna de bijna 2 kilometer lange pizza van Napels van eind tot eind afgelegd.",
+   "me": "Ik heb bijna de bijna 2 kilometer lange pizza van Napels van eind tot eind afgelegd."
   },
   "multiple": {
-   "you": "Je hebt de mijlenlange pizza van Napels {n} keer afgelegd.",
-   "me": "Ik heb de mijlenlange pizza van Napels {n} keer afgelegd."
+   "you": "Je hebt de bijna 2 kilometer lange pizza van Napels {n} keer afgelegd.",
+   "me": "Ik heb de bijna 2 kilometer lange pizza van Napels {n} keer afgelegd."
   },
   "almost_multiple": {
-   "you": "Je hebt de mijlenlange pizza van Napels bijna {n} keer afgelegd.",
-   "me": "Ik heb de mijlenlange pizza van Napels bijna {n} keer afgelegd."
+   "you": "Je hebt de bijna 2 kilometer lange pizza van Napels bijna {n} keer afgelegd.",
+   "me": "Ik heb de bijna 2 kilometer lange pizza van Napels bijna {n} keer afgelegd."
   },
   "more": {
-   "you": "Je hebt de mijlenlange pizza van Napels van eind tot eind afgelegd, en nog een stukje meer.",
-   "me": "Ik heb de mijlenlange pizza van Napels van eind tot eind afgelegd, en nog een stukje meer."
+   "you": "Je hebt de bijna 2 kilometer lange pizza van Napels van eind tot eind afgelegd, en nog een stukje meer.",
+   "me": "Ik heb de bijna 2 kilometer lange pizza van Napels van eind tot eind afgelegd, en nog een stukje meer."
   },
   "more_multiple": {
-   "you": "Je hebt de mijlenlange pizza van Napels meer dan {n} keer afgelegd.",
-   "me": "Ik heb de mijlenlange pizza van Napels meer dan {n} keer afgelegd."
+   "you": "Je hebt de bijna 2 kilometer lange pizza van Napels meer dan {n} keer afgelegd.",
+   "me": "Ik heb de bijna 2 kilometer lange pizza van Napels meer dan {n} keer afgelegd."
   },
-  "detail": "250 koks maakten hem in 2016 aan de boulevard. Californië maakte er later een van 253 voet langer. Napels heeft de korst niet becommentarieerd."
+  "detail": "250 koks maakten hem in 2016 aan de boulevard. Californië maakte er later een van 77 m langer. Napels heeft de korst niet becommentarieerd."
  },
  "venetian_gondola_length": {
   "multiple": {
@@ -85,7 +85,7 @@
    "you": "Je hebt meer dan {n} keer de afstand naar het eilandje van San Sebastián gezwommen.",
    "me": "Ik heb meer dan {n} keer de afstand naar het eilandje van San Sebastián gezwommen."
   },
-  "detail": "Het strand van het eiland is nog geen 100 voet, dus houd een plekje vrij."
+  "detail": "Het strand van het eiland is nog geen 30 m, dus houd een plekje vrij."
  },
  "vizcaya_bridge_length": {
   "exact": {
@@ -197,7 +197,7 @@
    "you": "Je hebt meer dan {n} keer de lengte van het reuzenbroodje van Mexico-Stad afgelegd.",
    "me": "Ik heb meer dan {n} keer de lengte van het reuzenbroodje van Mexico-Stad afgelegd."
   },
-  "detail": "328 voet en zo’n 1,7 ton, gemaakt in 2026. Er kwam vermoedelijk een servet bij kijken."
+  "detail": "100 m en zo’n 1,5 ton, gemaakt in 2026. Er kwam vermoedelijk een servet bij kijken."
  },
  "cablebus_line2_length": {
   "exact": {
@@ -251,7 +251,7 @@
    "you": "Je hebt zoveel terrein afgelegd als een trekkende monarchvlinder in meer dan {n} dagen.",
    "me": "Ik heb zoveel terrein afgelegd als een trekkende monarchvlinder in meer dan {n} dagen."
   },
-  "detail": "Hij haalt 50 tot 100 mijl per dag, op nectar, zonder bagage."
+  "detail": "Hij haalt 80 tot 160 km per dag, op nectar, zonder bagage."
  },
  "angel_independencia_height": {
   "exact": {
@@ -309,7 +309,7 @@
    "you": "Je hebt meer dan {n} keer de hele lengte van de sambaparadelaan van Rio afgelegd.",
    "me": "Ik heb meer dan {n} keer de hele lengte van de sambaparadelaan van Rio afgelegd."
   },
-  "detail": "Ongeveer 2.300 voet laan. Veren zijn optioneel."
+  "detail": "Ongeveer 700 m laan. Veren zijn optioneel."
  },
  "elevador_lacerda_height": {
   "exact": {
@@ -425,7 +425,7 @@
    "you": "Je hebt ongeveer de hoogte van de recordgolf die bij Nazaré is gesurft beklommen.",
    "me": "Ik heb ongeveer de hoogte van de recordgolf die bij Nazaré is gesurft beklommen."
   },
-  "detail": "Het officiële record is 86 voet, uit 2020. Trappen staan stil, dat helpt."
+  "detail": "Het officiële record is 26 m, uit 2020. Trappen staan stil, dat helpt."
  },
  "arouca_516_bridge": {
   "exact": {
@@ -452,7 +452,7 @@
    "you": "Je hebt meer dan {n} keer de lengte van de reusachtige hangbrug bij Arouca afgelegd.",
    "me": "Ik heb meer dan {n} keer de lengte van de reusachtige hangbrug bij Arouca afgelegd."
   },
-  "detail": "Hij hangt 574 voet boven de rivier. Hij heet 516 omdat hij 516 meter lang is. Efficiënte mensen."
+  "detail": "Hij hangt 175 m boven de rivier. Hij heet 516 omdat hij 516 meter lang is. Efficiënte mensen."
  },
  "transpraia_beach_train": {
   "exact": {
@@ -513,7 +513,7 @@
    "you": "Je hebt de lengte van het parcours van het WK slakkenracen ongeveer {n} keer afgelegd.",
    "me": "Ik heb de lengte van het parcours van het WK slakkenracen ongeveer {n} keer afgelegd."
   },
-  "detail": "13 inch lang. Het record is twee minuten. Je had niet eens sla nodig."
+  "detail": "33 cm lang. Het record is twee minuten. Je had niet eens sla nodig."
  },
  "papa_westray_flight": {
   "exact": {
@@ -594,7 +594,7 @@
    "you": "Je hebt zoveel terrein afgelegd als een wombat op meer dan {n} wilde avonden.",
    "me": "Ik heb zoveel terrein afgelegd als een wombat op meer dan {n} wilde avonden."
   },
-  "detail": "Tot 2 mijl, vooral grazend in het donker. Geen oordeel."
+  "detail": "Tot 3,2 km, vooral grazend in het donker. Geen oordeel."
  },
  "busselton_jetty_length": {
   "exact": {
@@ -652,7 +652,7 @@
    "you": "Je hebt ongeveer de hoogte van het reusachtige betonnen schaap van Australië beklommen.",
    "me": "Ik heb ongeveer de hoogte van het reusachtige betonnen schaap van Australië beklommen."
   },
-  "detail": "De Big Merino in Goulburn weegt 107 ton. Niet proberen te scheren."
+  "detail": "De Big Merino in Goulburn weegt 97 ton. Niet proberen te scheren."
  },
  "pier_to_pub_swim": {
   "exact": {
@@ -679,7 +679,7 @@
    "you": "Je hebt meer dan {n} keer de afstand van de Pier to Pub-race gezwommen.",
    "me": "Ik heb meer dan {n} keer de afstand van de Pier to Pub-race gezwommen."
   },
-  "detail": "Driekwart mijl door zee bij Lorne. Misschien de duidelijkste finish in de sport."
+  "detail": "1,2 km door zee bij Lorne. Misschien de duidelijkste finish in de sport."
  },
  "duquesne_incline_climb": {
   "exact": {
@@ -706,7 +706,7 @@
    "you": "Je hebt meer dan {n} keer de klim van de Duquesne Incline in Pittsburgh geëvenaard.",
    "me": "Ik heb meer dan {n} keer de klim van de Duquesne Incline in Pittsburgh geëvenaard."
   },
-  "detail": "Geopend in 1877 en nog steeds op en neer over dezelfde 400 voet. Lijkt blij met het uitzicht."
+  "detail": "Geopend in 1877 en nog steeds op en neer over dezelfde 122 m. Lijkt blij met het uitzicht."
  },
  "ice_resurfacer_trip": {
   "exact": {
@@ -733,7 +733,7 @@
    "you": "Je hebt zoveel terrein afgelegd als een dweilmachine in meer dan {n} ritten.",
    "me": "Ik heb zoveel terrein afgelegd als een dweilmachine in meer dan {n} ritten."
   },
-  "detail": "Die rijdt per rit ongeveer driekwart mijl, en op de een of andere manier kijkt iedereen."
+  "detail": "Die rijdt per rit ongeveer 1,2 km, en op de een of andere manier kijkt iedereen."
  },
  "space_karman_line": {
   "exact": {
@@ -744,7 +744,7 @@
    "you": "Recht omhoog zou je bijna in de ruimte zijn.",
    "me": "Recht omhoog zou ik bijna in de ruimte zijn."
   },
-  "detail": "Volgens de gangbare definitie begint de ruimte op 62 mijl hoogte. Voor veel mensen is de zee verder weg."
+  "detail": "Volgens de gangbare definitie begint de ruimte op 100 km hoogte. Voor veel mensen is de zee verder weg."
  },
  "jet_cruise_altitude": {
   "exact": {
@@ -820,7 +820,7 @@
    "you": "Recht omhoog is dat meer dan {n} keer de hoogste vogelvlucht ooit.",
    "me": "Recht omhoog is dat meer dan {n} keer de hoogste vogelvlucht ooit."
   },
-  "detail": "Een Rüppells gier, op 37.100 voet, met heel weinig concurrentie."
+  "detail": "Een Rüppells gier, op 11.300 m, met heel weinig concurrentie."
  },
  "everest_height_as_distance": {
   "exact": {
@@ -847,7 +847,7 @@
    "you": "Rechtop gezet is je afstand hoger dan {n} keer de Mount Everest op elkaar.",
    "me": "Rechtop gezet is mijn afstand hoger dan {n} keer de Mount Everest op elkaar."
   },
-  "detail": "29.032 voet boven zeeniveau, zoals Nepal en China in 2020 overeenkwamen."
+  "detail": "8.849 m boven zeeniveau, zoals Nepal en China in 2020 overeenkwamen."
  },
  "cirrus_clouds": {
   "exact": {
@@ -941,7 +941,7 @@
    "you": "Recht omlaag is dat meer dan {n} keer de hele zonverlichte zeelaag.",
    "me": "Recht omlaag is dat meer dan {n} keer de hele zonverlichte zeelaag."
   },
-  "detail": "Onder 660 voet is het te donker voor planten. Neem een boek en een zaklamp mee."
+  "detail": "Onder 200 m is het te donker voor planten. Neem een boek en een zaklamp mee."
  },
  "deepest_whale_dive": {
   "exact": {
@@ -968,7 +968,7 @@
    "you": "Recht omlaag is dat meer dan {n} keer de diepste walvisduik ooit gemeten.",
    "me": "Recht omlaag is dat meer dan {n} keer de diepste walvisduik ooit gemeten."
   },
-  "detail": "Eén dolfijnspitssnuitdier van Cuvier, één ademteug, 9.816 voet. Daarna moest hij weer omhoog."
+  "detail": "Eén dolfijnspitssnuitdier van Cuvier, één ademteug, 2.992 m. Daarna moest hij weer omhoog."
  },
  "average_ocean_depth": {
   "exact": {
@@ -991,7 +991,7 @@
    "you": "Recht omlaag is dat meer dan {n} keer de gemiddelde oceaan.",
    "me": "Recht omlaag is dat meer dan {n} keer de gemiddelde oceaan."
   },
-  "detail": "Geen oceaan is natuurlijk gemiddeld. Maar als er een was: 12.080 voet."
+  "detail": "Geen oceaan is natuurlijk gemiddeld. Maar als er een was: 3.682 m."
  },
  "challenger_deep": {
   "exact": {
@@ -1052,28 +1052,28 @@
    "you": "Dat zijn ongeveer {n} Napolitaanse pizza’s, rand aan rand.",
    "me": "Dat zijn ongeveer {n} Napolitaanse pizza’s, rand aan rand."
   },
-  "detail": "Elk ongeveer 14 inch, het grootst dat de officiële regels toestaan. Extra large kennen ze niet."
+  "detail": "Elk ongeveer 35 cm, het grootst dat de officiële regels toestaan. Extra large kennen ze niet."
  },
  "shortest_legal_bananas": {
   "multiple": {
    "you": "Dat zijn ongeveer {n} van de kortste bananen die de Europese regels doorgaans toestaan, achter elkaar gelegd.",
    "me": "Dat zijn ongeveer {n} van de kortste bananen die de Europese regels doorgaans toestaan, achter elkaar gelegd."
   },
-  "detail": "Elk 5,5 inch. Ja, er zijn regels voor bananen."
+  "detail": "Elk 14 cm. Ja, er zijn regels voor bananen."
  },
  "spaghetti_end_to_end": {
   "multiple": {
    "you": "Dat zijn ongeveer {n} slierten droge spaghetti, achter elkaar gelegd.",
    "me": "Dat zijn ongeveer {n} slierten droge spaghetti, achter elkaar gelegd."
   },
-  "detail": "Elk 10 inch, en niet één doormidden gebroken. We zijn geen monsters."
+  "detail": "Elk 25 cm, en niet één doormidden gebroken. We zijn geen monsters."
  },
  "dna_in_one_cell": {
   "multiple": {
    "you": "Je hebt de lengte afgelegd van al het DNA in {n} van je cellen, afgerold.",
    "me": "Ik heb de lengte afgelegd van al het DNA in {n} van mijn cellen, afgerold."
   },
-  "detail": "Ongeveer 6,5 voet per cel, en je hebt biljoenen cellen. Geen haast."
+  "detail": "Ongeveer 2 m per cel, en je hebt biljoenen cellen. Geen haast."
  },
  "light_microsecond": {
   "multiple": {
@@ -1182,7 +1182,7 @@
    "you": "Je hebt meer dan {n} keer de volle lengte van een van de manen van Mars afgelegd.",
    "me": "Ik heb meer dan {n} keer de volle lengte van een van de manen van Mars afgelegd."
   },
-  "detail": "Phobos is 17 mijl lang en heeft de vorm van een aardappel. Woorden van NASA, niet van ons."
+  "detail": "Phobos is 27 km lang en heeft de vorm van een aardappel. Woorden van NASA, niet van ons."
  },
  "neutron_star_width": {
   "exact": {
@@ -1224,58 +1224,58 @@
  },
  "space_fifth": {
   "exact": {
-   "you": "Recht omhoog zou je een vijfde op weg naar de ruimte zijn.",
-   "me": "Recht omhoog zou ik een vijfde op weg naar de ruimte zijn."
+   "you": "Recht omhoog zou je een vijfde van de weg naar de ruimte hebben afgelegd.",
+   "me": "Recht omhoog zou ik een vijfde van de weg naar de ruimte hebben afgelegd."
   },
   "almost": {
-   "you": "Recht omhoog zou je bijna een vijfde op weg naar de ruimte zijn.",
-   "me": "Recht omhoog zou ik bijna een vijfde op weg naar de ruimte zijn."
+   "you": "Recht omhoog zou je bijna een vijfde van de weg naar de ruimte hebben afgelegd.",
+   "me": "Recht omhoog zou ik bijna een vijfde van de weg naar de ruimte hebben afgelegd."
   },
-  "detail": "De ruimte begint op ongeveer 62 mijl hoogte. Dichterbij dan de meeste weekendtripjes."
+  "detail": "De ruimte begint op ongeveer 100 km hoogte. Dichterbij dan de meeste weekendtripjes."
  },
  "space_three_quarters": {
   "exact": {
-   "you": "Recht omhoog zou je driekwart op weg naar de ruimte zijn.",
-   "me": "Recht omhoog zou ik driekwart op weg naar de ruimte zijn."
+   "you": "Recht omhoog zou je driekwart van de weg naar de ruimte hebben afgelegd.",
+   "me": "Recht omhoog zou ik driekwart van de weg naar de ruimte hebben afgelegd."
   },
   "almost": {
-   "you": "Recht omhoog zou je bijna driekwart op weg naar de ruimte zijn.",
-   "me": "Recht omhoog zou ik bijna driekwart op weg naar de ruimte zijn."
+   "you": "Recht omhoog zou je bijna driekwart van de weg naar de ruimte hebben afgelegd.",
+   "me": "Recht omhoog zou ik bijna driekwart van de weg naar de ruimte hebben afgelegd."
   },
-  "detail": "De ruimte begint op ongeveer 62 mijl hoogte. De lucht is hier al bijna zwart."
+  "detail": "De ruimte begint op ongeveer 100 km hoogte. De lucht is hier al bijna zwart."
  },
  "space_tenth": {
   "exact": {
-   "you": "Recht omhoog zou je een tiende op weg naar de ruimte zijn.",
-   "me": "Recht omhoog zou ik een tiende op weg naar de ruimte zijn."
+   "you": "Recht omhoog zou je een tiende van de weg naar de ruimte hebben afgelegd.",
+   "me": "Recht omhoog zou ik een tiende van de weg naar de ruimte hebben afgelegd."
   },
   "almost": {
-   "you": "Recht omhoog zou je bijna een tiende op weg naar de ruimte zijn.",
-   "me": "Recht omhoog zou ik bijna een tiende op weg naar de ruimte zijn."
+   "you": "Recht omhoog zou je bijna een tiende van de weg naar de ruimte hebben afgelegd.",
+   "me": "Recht omhoog zou ik bijna een tiende van de weg naar de ruimte hebben afgelegd."
   },
-  "detail": "De ruimte begint op ongeveer 62 mijl hoogte. Dat is dichterbij dan je denkt."
+  "detail": "De ruimte begint op ongeveer 100 km hoogte. Dat is dichterbij dan je denkt."
  },
  "space_quarter": {
   "exact": {
-   "you": "Recht omhoog zou je een kwart op weg naar de ruimte zijn.",
-   "me": "Recht omhoog zou ik een kwart op weg naar de ruimte zijn."
+   "you": "Recht omhoog zou je een kwart van de weg naar de ruimte hebben afgelegd.",
+   "me": "Recht omhoog zou ik een kwart van de weg naar de ruimte hebben afgelegd."
   },
   "almost": {
-   "you": "Recht omhoog zou je bijna een kwart op weg naar de ruimte zijn.",
-   "me": "Recht omhoog zou ik bijna een kwart op weg naar de ruimte zijn."
+   "you": "Recht omhoog zou je bijna een kwart van de weg naar de ruimte hebben afgelegd.",
+   "me": "Recht omhoog zou ik bijna een kwart van de weg naar de ruimte hebben afgelegd."
   },
-  "detail": "De ruimte begint op ongeveer 62 mijl hoogte. Nog geen file gezien."
+  "detail": "De ruimte begint op ongeveer 100 km hoogte. Nog geen file gezien."
  },
  "space_third": {
   "exact": {
-   "you": "Recht omhoog zou je een derde op weg naar de ruimte zijn.",
-   "me": "Recht omhoog zou ik een derde op weg naar de ruimte zijn."
+   "you": "Recht omhoog zou je een derde van de weg naar de ruimte hebben afgelegd.",
+   "me": "Recht omhoog zou ik een derde van de weg naar de ruimte hebben afgelegd."
   },
   "almost": {
-   "you": "Recht omhoog zou je bijna een derde op weg naar de ruimte zijn.",
-   "me": "Recht omhoog zou ik bijna een derde op weg naar de ruimte zijn."
+   "you": "Recht omhoog zou je bijna een derde van de weg naar de ruimte hebben afgelegd.",
+   "me": "Recht omhoog zou ik bijna een derde van de weg naar de ruimte hebben afgelegd."
   },
-  "detail": "De ruimte begint op ongeveer 62 mijl hoogte. Omkeren kan nog."
+  "detail": "De ruimte begint op ongeveer 100 km hoogte. Omkeren kan nog."
  },
  "space_half": {
   "exact": {
@@ -1286,6 +1286,6 @@
    "you": "Recht omhoog zou je bijna halverwege de ruimte zijn.",
    "me": "Recht omhoog zou ik bijna halverwege de ruimte zijn."
   },
-  "detail": "De ruimte begint op ongeveer 62 mijl hoogte. Je hebt het weer en de vogels achter je gelaten."
+  "detail": "De ruimte begint op ongeveer 100 km hoogte. Je hebt het weer en de vogels achter je gelaten."
  }
 }

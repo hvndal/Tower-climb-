@@ -1,30 +1,30 @@
 {
  "naples_longest_pizza": {
   "exact": {
-   "you": "Kamu menempuh pizza sepanjang satu mil di Napoli dari ujung ke ujung.",
-   "me": "Aku menempuh pizza sepanjang satu mil di Napoli dari ujung ke ujung."
+   "you": "Kamu menempuh pizza sepanjang sekitar 2 km di Napoli dari ujung ke ujung.",
+   "me": "Aku menempuh pizza sepanjang sekitar 2 km di Napoli dari ujung ke ujung."
   },
   "almost": {
-   "you": "Kamu hampir menempuh pizza sepanjang satu mil di Napoli dari ujung ke ujung.",
-   "me": "Aku hampir menempuh pizza sepanjang satu mil di Napoli dari ujung ke ujung."
+   "you": "Kamu hampir menempuh pizza sepanjang sekitar 2 km di Napoli dari ujung ke ujung.",
+   "me": "Aku hampir menempuh pizza sepanjang sekitar 2 km di Napoli dari ujung ke ujung."
   },
   "multiple": {
-   "you": "Kamu menempuh pizza sepanjang satu mil di Napoli {n} kali.",
-   "me": "Aku menempuh pizza sepanjang satu mil di Napoli {n} kali."
+   "you": "Kamu menempuh pizza sepanjang sekitar 2 km di Napoli {n} kali.",
+   "me": "Aku menempuh pizza sepanjang sekitar 2 km di Napoli {n} kali."
   },
   "almost_multiple": {
-   "you": "Kamu hampir menempuh pizza sepanjang satu mil di Napoli {n} kali.",
-   "me": "Aku hampir menempuh pizza sepanjang satu mil di Napoli {n} kali."
+   "you": "Kamu hampir menempuh pizza sepanjang sekitar 2 km di Napoli {n} kali.",
+   "me": "Aku hampir menempuh pizza sepanjang sekitar 2 km di Napoli {n} kali."
   },
   "more": {
-   "you": "Kamu menempuh pizza sepanjang satu mil di Napoli dari ujung ke ujung, bahkan lebih.",
-   "me": "Aku menempuh pizza sepanjang satu mil di Napoli dari ujung ke ujung, bahkan lebih."
+   "you": "Kamu menempuh pizza sepanjang sekitar 2 km di Napoli dari ujung ke ujung, bahkan lebih.",
+   "me": "Aku menempuh pizza sepanjang sekitar 2 km di Napoli dari ujung ke ujung, bahkan lebih."
   },
   "more_multiple": {
-   "you": "Kamu menempuh pizza sepanjang satu mil di Napoli lebih dari {n} kali.",
-   "me": "Aku menempuh pizza sepanjang satu mil di Napoli lebih dari {n} kali."
+   "you": "Kamu menempuh pizza sepanjang sekitar 2 km di Napoli lebih dari {n} kali.",
+   "me": "Aku menempuh pizza sepanjang sekitar 2 km di Napoli lebih dari {n} kali."
   },
-  "detail": "250 koki membuatnya di tepi laut pada 2016. Lalu California membuat yang 253 kaki lebih panjang. Napoli belum berkomentar soal pinggirannya."
+  "detail": "250 koki membuatnya di tepi laut pada 2016. Lalu California membuat yang 77 meter lebih panjang. Napoli belum berkomentar soal pinggirannya."
  },
  "venetian_gondola_length": {
   "multiple": {
@@ -85,7 +85,7 @@
    "you": "Kamu berenang sejauh jarak ke pulau kecil San Sebastián lebih dari {n} kali.",
    "me": "Aku berenang sejauh jarak ke pulau kecil San Sebastián lebih dari {n} kali."
   },
-  "detail": "Pantai pulaunya kurang dari 100 kaki, jadi sisakan tempat untuk orang lain."
+  "detail": "Pantai pulaunya kurang dari 30 meter, jadi sisakan tempat untuk orang lain."
  },
  "vizcaya_bridge_length": {
   "exact": {
@@ -197,7 +197,7 @@
    "you": "Kamu menempuh jarak sepanjang roti lapis raksasa Mexico City lebih dari {n} kali.",
    "me": "Aku menempuh jarak sepanjang roti lapis raksasa Mexico City lebih dari {n} kali."
   },
-  "detail": "328 kaki dan sekitar 1,7 ton, dibuat pada 2026. Serbetnya mudah-mudahan ada."
+  "detail": "100 meter dan sekitar 1,5 ton, dibuat pada 2026. Serbetnya mudah-mudahan ada."
  },
  "cablebus_line2_length": {
   "exact": {
@@ -251,7 +251,7 @@
    "you": "Kamu menempuh jarak sejauh kupu-kupu raja yang bermigrasi dalam lebih dari {n} hari.",
    "me": "Aku menempuh jarak sejauh kupu-kupu raja yang bermigrasi dalam lebih dari {n} hari."
   },
-  "detail": "Ia bisa menempuh 50 sampai 100 mil sehari, bermodal nektar, tanpa bagasi."
+  "detail": "Ia bisa menempuh 80 sampai 160 km sehari, bermodal nektar, tanpa bagasi."
  },
  "angel_independencia_height": {
   "exact": {
@@ -309,7 +309,7 @@
    "you": "Kamu menempuh seluruh panjang jalan parade samba di Rio lebih dari {n} kali.",
    "me": "Aku menempuh seluruh panjang jalan parade samba di Rio lebih dari {n} kali."
   },
-  "detail": "Sekitar 2.300 kaki jalan raya. Bulu hiasnya opsional."
+  "detail": "Sekitar 700 meter jalan raya. Bulu hiasnya opsional."
  },
  "elevador_lacerda_height": {
   "exact": {
@@ -425,7 +425,7 @@
    "you": "Kamu naik kira-kira setinggi ombak rekor yang ditunggangi peselancar di Nazaré.",
    "me": "Aku naik kira-kira setinggi ombak rekor yang ditunggangi peselancar di Nazaré."
   },
-  "detail": "Rekor resminya 86 kaki, dicetak pada 2020. Tangga diam di tempat, itu membantu."
+  "detail": "Rekor resminya 26,21 meter, dicetak pada 2020. Tangga diam di tempat, itu membantu."
  },
  "arouca_516_bridge": {
   "exact": {
@@ -452,7 +452,7 @@
    "you": "Kamu menempuh jarak sepanjang jembatan gantung raksasa Portugal di Arouca lebih dari {n} kali.",
    "me": "Aku menempuh jarak sepanjang jembatan gantung raksasa Portugal di Arouca lebih dari {n} kali."
   },
-  "detail": "Menggantung 574 kaki di atas sungai. Disebut 516 karena panjangnya 516 meter. Orang yang efisien."
+  "detail": "Menggantung 175 meter di atas sungai. Disebut 516 karena panjangnya 516 meter. Orang yang efisien."
  },
  "transpraia_beach_train": {
   "exact": {
@@ -513,7 +513,7 @@
    "you": "Kamu menempuh panjang lintasan World Snail Racing sekitar {n} kali.",
    "me": "Aku menempuh panjang lintasan World Snail Racing sekitar {n} kali."
   },
-  "detail": "Panjangnya 13 inci. Rekornya dua menit. Kamu bahkan tidak perlu selada."
+  "detail": "Panjangnya 33 cm. Rekornya dua menit. Kamu bahkan tidak perlu selada."
  },
  "papa_westray_flight": {
   "exact": {
@@ -594,7 +594,7 @@
    "you": "Kamu menempuh jarak sejauh wombat dalam lebih dari {n} malam keluyuran.",
    "me": "Aku menempuh jarak sejauh wombat dalam lebih dari {n} malam keluyuran."
   },
-  "detail": "Sampai 2 mil, kebanyakan sambil makan rumput dalam gelap. Tanpa menghakimi."
+  "detail": "Sampai 3 km, kebanyakan sambil makan rumput dalam gelap. Tanpa menghakimi."
  },
  "busselton_jetty_length": {
   "exact": {
@@ -652,7 +652,7 @@
    "you": "Kamu naik kira-kira setinggi domba beton raksasa Australia.",
    "me": "Aku naik kira-kira setinggi domba beton raksasa Australia."
   },
-  "detail": "The Big Merino di Goulburn beratnya 107 ton. Jangan coba dicukur."
+  "detail": "The Big Merino di Goulburn beratnya 97 ton. Jangan coba dicukur."
  },
  "pier_to_pub_swim": {
   "exact": {
@@ -679,7 +679,7 @@
    "you": "Kamu berenang sejauh lomba Pier to Pub di Australia lebih dari {n} kali.",
    "me": "Aku berenang sejauh lomba Pier to Pub di Australia lebih dari {n} kali."
   },
-  "detail": "Tiga perempat mil di laut Lorne. Mungkin garis finis paling jelas dalam olahraga."
+  "detail": "1,2 km di laut Lorne. Mungkin garis finis paling jelas dalam olahraga."
  },
  "duquesne_incline_climb": {
   "exact": {
@@ -706,7 +706,7 @@
    "you": "Kamu menyamai tanjakan Duquesne Incline di Pittsburgh lebih dari {n} kali.",
    "me": "Aku menyamai tanjakan Duquesne Incline di Pittsburgh lebih dari {n} kali."
   },
-  "detail": "Dibuka pada 1877 dan masih naik turun 400 kaki yang sama. Sepertinya betah dengan pemandangannya."
+  "detail": "Dibuka pada 1877 dan masih naik turun 122 meter yang sama. Sepertinya betah dengan pemandangannya."
  },
  "ice_resurfacer_trip": {
   "exact": {
@@ -733,7 +733,7 @@
    "you": "Kamu menempuh jarak sejauh mesin perata es dalam lebih dari {n} kali keluar.",
    "me": "Aku menempuh jarak sejauh mesin perata es dalam lebih dari {n} kali keluar."
   },
-  "detail": "Sekali keluar sekitar tiga perempat mil, dan entah kenapa semua orang menonton."
+  "detail": "Sekali keluar sekitar 1,2 km, dan entah kenapa semua orang menonton."
  },
  "space_karman_line": {
   "exact": {
@@ -744,7 +744,7 @@
    "you": "Lurus ke atas, kamu hampir di luar angkasa.",
    "me": "Lurus ke atas, aku hampir di luar angkasa."
   },
-  "detail": "Menurut definisi yang lazim, luar angkasa mulai 62 mil di atas. Bagi banyak orang, laut lebih jauh."
+  "detail": "Menurut definisi yang lazim, luar angkasa mulai 100 km di atas. Bagi banyak orang, laut lebih jauh."
  },
  "jet_cruise_altitude": {
   "exact": {
@@ -820,7 +820,7 @@
    "you": "Lurus ke atas, itu penerbangan burung tertinggi yang pernah tercatat sebanyak lebih dari {n} kali.",
    "me": "Lurus ke atas, itu penerbangan burung tertinggi yang pernah tercatat sebanyak lebih dari {n} kali."
   },
-  "detail": "Seekor burung nasar Rüppell, 37.100 kaki di atas, nyaris tanpa saingan."
+  "detail": "Seekor burung nasar Rüppell, 11.300 meter di atas, nyaris tanpa saingan."
  },
  "everest_height_as_distance": {
   "exact": {
@@ -847,7 +847,7 @@
    "you": "Kalau ditegakkan, jarakmu lebih tinggi dari {n} Gunung Everest yang ditumpuk.",
    "me": "Kalau ditegakkan, jarakku lebih tinggi dari {n} Gunung Everest yang ditumpuk."
   },
-  "detail": "29.032 kaki di atas permukaan laut, sesuai kesepakatan Nepal dan Tiongkok pada 2020."
+  "detail": "8.848,86 meter di atas permukaan laut, sesuai kesepakatan Nepal dan Tiongkok pada 2020."
  },
  "cirrus_clouds": {
   "exact": {
@@ -941,7 +941,7 @@
    "you": "Lurus ke bawah, itu seluruh zona tersinari laut, sebanyak lebih dari {n} kali.",
    "me": "Lurus ke bawah, itu seluruh zona tersinari laut, sebanyak lebih dari {n} kali."
   },
-  "detail": "Di bawah 660 kaki terlalu redup untuk tumbuhan. Bawa buku dan senter."
+  "detail": "Di bawah 200 meter terlalu redup untuk tumbuhan. Bawa buku dan senter."
  },
  "deepest_whale_dive": {
   "exact": {
@@ -968,7 +968,7 @@
    "you": "Lurus ke bawah, itu selaman paus terdalam yang tercatat sebanyak lebih dari {n} kali.",
    "me": "Lurus ke bawah, itu selaman paus terdalam yang tercatat sebanyak lebih dari {n} kali."
   },
-  "detail": "Seekor paus berparuh Cuvier, satu tarikan napas, 9.816 kaki. Lalu harus naik lagi."
+  "detail": "Seekor paus berparuh Cuvier, satu tarikan napas, 2.992 meter. Lalu harus naik lagi."
  },
  "average_ocean_depth": {
   "exact": {
@@ -991,7 +991,7 @@
    "you": "Lurus ke bawah, itu kedalaman samudra rata-rata sebanyak lebih dari {n} kali.",
    "me": "Lurus ke bawah, itu kedalaman samudra rata-rata sebanyak lebih dari {n} kali."
   },
-  "detail": "Tentu tidak ada samudra yang biasa saja. Tapi kalau ada, kedalamannya 12.080 kaki."
+  "detail": "Tentu tidak ada samudra yang biasa saja. Tapi kalau ada, kedalamannya 3.682 meter."
  },
  "challenger_deep": {
   "exact": {
@@ -1052,28 +1052,28 @@
    "you": "Itu sekitar {n} pizza Napoli yang dijejerkan tepi ke tepi.",
    "me": "Itu sekitar {n} pizza Napoli yang dijejerkan tepi ke tepi."
   },
-  "detail": "Masing-masing sekitar 14 inci, ukuran terbesar yang diizinkan aturan resmi. Aturannya tidak mengenal ukuran jumbo."
+  "detail": "Masing-masing sekitar 35 cm, ukuran terbesar yang diizinkan aturan resmi. Aturannya tidak mengenal ukuran jumbo."
  },
  "shortest_legal_bananas": {
   "multiple": {
    "you": "Itu sekitar {n} pisang terpendek yang lazimnya diizinkan aturan Eropa, dijejerkan ujung ke ujung.",
    "me": "Itu sekitar {n} pisang terpendek yang lazimnya diizinkan aturan Eropa, dijejerkan ujung ke ujung."
   },
-  "detail": "Masing-masing 5,5 inci. Ya, ada aturan untuk pisang."
+  "detail": "Masing-masing 14 cm. Ya, ada aturan untuk pisang."
  },
  "spaghetti_end_to_end": {
   "multiple": {
    "you": "Itu sekitar {n} batang spageti kering, dijejerkan ujung ke ujung.",
    "me": "Itu sekitar {n} batang spageti kering, dijejerkan ujung ke ujung."
   },
-  "detail": "Masing-masing 10 inci, dan tidak satu pun dipatahkan jadi dua. Kami bukan monster."
+  "detail": "Masing-masing 25 cm, dan tidak satu pun dipatahkan jadi dua. Kami bukan monster."
  },
  "dna_in_one_cell": {
   "multiple": {
    "you": "Kamu menempuh panjang seluruh DNA dalam {n} selmu yang dibentangkan.",
    "me": "Aku menempuh panjang seluruh DNA dalam {n} selmu yang dibentangkan."
   },
-  "detail": "Sekitar 6,5 kaki per sel, dan selmu ada triliunan. Santai saja."
+  "detail": "Sekitar 2 meter per sel, dan selmu ada triliunan. Santai saja."
  },
  "light_microsecond": {
   "multiple": {
@@ -1182,7 +1182,7 @@
    "you": "Kamu menempuh seluruh panjang salah satu bulan Mars lebih dari {n} kali.",
    "me": "Aku menempuh seluruh panjang salah satu bulan Mars lebih dari {n} kali."
   },
-  "detail": "Phobos panjangnya 17 mil dan bentuknya seperti kentang. Itu kata NASA, bukan kami."
+  "detail": "Phobos panjangnya 27 km dan bentuknya seperti kentang. Itu kata NASA, bukan kami."
  },
  "neutron_star_width": {
   "exact": {
@@ -1231,7 +1231,7 @@
    "you": "Lurus ke atas, kamu hampir seperlima jalan menuju luar angkasa.",
    "me": "Lurus ke atas, aku hampir seperlima jalan menuju luar angkasa."
   },
-  "detail": "Luar angkasa mulai sekitar 62 mil di atas. Lebih dekat daripada kebanyakan perjalanan akhir pekan."
+  "detail": "Luar angkasa mulai sekitar 100 km di atas. Lebih dekat daripada kebanyakan perjalanan akhir pekan."
  },
  "space_three_quarters": {
   "exact": {
@@ -1242,7 +1242,7 @@
    "you": "Lurus ke atas, kamu hampir tiga perempat jalan menuju luar angkasa.",
    "me": "Lurus ke atas, aku hampir tiga perempat jalan menuju luar angkasa."
   },
-  "detail": "Luar angkasa mulai sekitar 62 mil di atas. Dari sini langit nyaris hitam."
+  "detail": "Luar angkasa mulai sekitar 100 km di atas. Dari sini langit nyaris hitam."
  },
  "space_tenth": {
   "exact": {
@@ -1253,7 +1253,7 @@
    "you": "Lurus ke atas, kamu hampir sepersepuluh jalan menuju luar angkasa.",
    "me": "Lurus ke atas, aku hampir sepersepuluh jalan menuju luar angkasa."
   },
-  "detail": "Luar angkasa mulai sekitar 62 mil di atas. Lebih dekat daripada dugaanmu."
+  "detail": "Luar angkasa mulai sekitar 100 km di atas. Lebih dekat daripada dugaanmu."
  },
  "space_quarter": {
   "exact": {
@@ -1264,7 +1264,7 @@
    "you": "Lurus ke atas, kamu hampir seperempat jalan menuju luar angkasa.",
    "me": "Lurus ke atas, aku hampir seperempat jalan menuju luar angkasa."
   },
-  "detail": "Luar angkasa mulai sekitar 62 mil di atas. Sejauh ini tidak ada macet."
+  "detail": "Luar angkasa mulai sekitar 100 km di atas. Sejauh ini tidak ada macet."
  },
  "space_third": {
   "exact": {
@@ -1275,7 +1275,7 @@
    "you": "Lurus ke atas, kamu hampir sepertiga jalan menuju luar angkasa.",
    "me": "Lurus ke atas, aku hampir sepertiga jalan menuju luar angkasa."
   },
-  "detail": "Luar angkasa mulai sekitar 62 mil di atas. Masih sempat putar balik."
+  "detail": "Luar angkasa mulai sekitar 100 km di atas. Masih sempat putar balik."
  },
  "space_half": {
   "exact": {
@@ -1286,6 +1286,6 @@
    "you": "Lurus ke atas, kamu hampir setengah jalan menuju luar angkasa.",
    "me": "Lurus ke atas, aku hampir setengah jalan menuju luar angkasa."
   },
-  "detail": "Luar angkasa mulai sekitar 62 mil di atas. Cuaca dan burung sudah kamu tinggalkan."
+  "detail": "Luar angkasa mulai sekitar 100 km di atas. Cuaca dan burung sudah kamu tinggalkan."
  }
 }

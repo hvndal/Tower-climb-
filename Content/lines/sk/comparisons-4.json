@@ -78,7 +78,7 @@
       "you": "Prešli ste toľko ako vombat počas veľkej nočnej jazdy viac než {n}-krát.",
       "me": "Mám za sebou toľko ako vombat počas veľkej nočnej jazdy viac než {n}-krát."
     },
-    "detail": "Až 2 míle, prevažne pri spásaní trávy potme. Nesúdime."
+    "detail": "Až 3 km, prevažne pri spásaní trávy potme. Nesúdime."
   },
   "busselton_jetty_length": {
     "exact": {
@@ -163,7 +163,7 @@
       "you": "Preplávali ste vzdialenosť austrálskych pretekov Pier to Pub viac než {n}-krát.",
       "me": "Plávaním mám za sebou vzdialenosť austrálskych pretekov Pier to Pub viac než {n}-krát."
     },
-    "detail": "Tri štvrte míle v mori pri Lorne. Možno najjasnejšia cieľová čiara v športe."
+    "detail": "1,2 km v mori pri Lorne. Možno najjasnejšia cieľová čiara v športe."
   },
   "duquesne_incline_climb": {
     "exact": {
@@ -190,7 +190,7 @@
       "you": "Vystúpali ste tak vysoko ako pozemná lanovka Duquesne v Pittsburghu viac než {n}-krát.",
       "me": "Mám za sebou rovnaký výstup ako pozemná lanovka Duquesne v Pittsburghu viac než {n}-krát."
     },
-    "detail": "Otvorili ju v roku 1877 a stále chodí hore a dole tých istých 400 stôp. S výhľadom je zjavne spokojná."
+    "detail": "Otvorili ju v roku 1877 a stále chodí hore a dole tých istých 122 m. S výhľadom je zjavne spokojná."
   },
   "ice_resurfacer_trip": {
     "exact": {
@@ -217,7 +217,7 @@
       "you": "Prešli ste toľko ako rolba na jeden výjazd na ľad viac než {n}-krát.",
       "me": "Mám za sebou toľko ako rolba na jeden výjazd na ľad viac než {n}-krát."
     },
-    "detail": "Na každý výjazd prejde asi tri štvrte míle a všetci sa nejako dívajú."
+    "detail": "Na každý výjazd prejde asi 1,2 km a všetci sa nejako dívajú."
   },
   "space_karman_line": {
     "exact": {
@@ -228,7 +228,7 @@
       "you": "Rovno hore by ste boli takmer vo vesmíre.",
       "me": "Rovno hore by moja trasa skončila takmer vo vesmíre."
     },
-    "detail": "Podľa bežnej definície sa vesmír začína 62 míľ nad nami. Mnohí to majú k moru ďalej."
+    "detail": "Podľa bežnej definície sa vesmír začína 100 km nad nami. Mnohí to majú k moru ďalej."
   },
   "jet_cruise_altitude": {
     "exact": {
@@ -304,7 +304,7 @@
       "you": "Rovno hore je to viac než {n}-krát najvyšší zaznamenaný let vtáka.",
       "me": "Rovno hore mi to dáva viac než {n}-krát najvyšší zaznamenaný let vtáka."
     },
-    "detail": "Sup Rüppellov vo výške 37 100 stôp, takmer bez konkurencie."
+    "detail": "Sup Rüppellov vo výške 11 300 m, takmer bez konkurencie."
   },
   "everest_height_as_distance": {
     "exact": {
@@ -331,7 +331,7 @@
       "you": "Na výšku by vaša vzdialenosť bola vyššia než {n}-krát Mount Everest.",
       "me": "Na výšku by moja vzdialenosť bola vyššia než {n}-krát Mount Everest."
     },
-    "detail": "29 032 stôp nad morom, ako sa v roku 2020 dohodli Nepál a Čína."
+    "detail": "8 848,86 m nad morom, ako sa v roku 2020 dohodli Nepál a Čína."
   },
   "cirrus_clouds": {
     "exact": {
@@ -425,7 +425,7 @@
       "you": "Rovno dole je to viac než {n}-krát celá presvetlená vrstva mora.",
       "me": "Rovno dole mi to dáva viac než {n}-krát celú presvetlenú vrstvu mora."
     },
-    "detail": "Pod 660 stôp je na rastliny priveľké šero. Vezmite si knihu a baterku."
+    "detail": "Pod 200 m je na rastliny priveľké šero. Vezmite si knihu a baterku."
   },
   "deepest_whale_dive": {
     "exact": {
@@ -452,7 +452,7 @@
       "you": "Rovno dole je to viac než {n}-krát toľko ako najhlbšie ponorená veľryba.",
       "me": "Rovno dole mi to dáva viac než {n}-krát toľko ako najhlbšie ponorená veľryba."
     },
-    "detail": "Jeden vorvaňovec Cuvierov, jeden nádych, 9 816 stôp. Potom sa musel vrátiť."
+    "detail": "Jeden vorvaňovec Cuvierov, jeden nádych, 2 992 m. Potom sa musel vrátiť."
   },
   "average_ocean_depth": {
     "exact": {
@@ -475,7 +475,7 @@
       "you": "Rovno dole by ste boli viac než {n}-krát na dne priemerného oceánu.",
       "me": "Rovno dole by moja trasa skončila viac než {n}-krát na dne priemerného oceánu."
     },
-    "detail": "Žiadny oceán nie je priemerný. Keby však bol, mal by 12 080 stôp."
+    "detail": "Žiadny oceán nie je priemerný. Keby však bol, mal by 3 682 m."
   },
   "challenger_deep": {
     "exact": {
@@ -548,7 +548,7 @@
         }
       }
     },
-    "detail": "Každá asi 14 palcov, najväčšia, akú oficiálne pravidlá povoľujú. Extra veľkú nepoznajú."
+    "detail": "Každá asi 35 cm, najväčšia, akú oficiálne pravidlá povoľujú. Extra veľkú nepoznajú."
   },
   "shortest_legal_bananas": {
     "multiple": {
@@ -567,7 +567,7 @@
         }
       }
     },
-    "detail": "Každý 5,5 palca. Áno, na banány existujú pravidlá."
+    "detail": "Každý 14 cm. Áno, na banány existujú pravidlá."
   },
   "spaghetti_end_to_end": {
     "multiple": {
@@ -586,7 +586,7 @@
         }
       }
     },
-    "detail": "Každá 10 palcov a ani jedna nie je zlomená. Nie sme netvory."
+    "detail": "Každá 25 cm a ani jedna nie je zlomená. Nie sme netvory."
   },
   "dna_in_one_cell": {
     "multiple": {
@@ -605,7 +605,7 @@
         }
       }
     },
-    "detail": "Asi 6,5 stopy na bunku a buniek máte bilióny. Netreba sa ponáhľať."
+    "detail": "Asi 2 m na bunku a buniek máte bilióny. Netreba sa ponáhľať."
   },
   "light_microsecond": {
     "multiple": {
@@ -762,7 +762,7 @@
       "you": "Prešli ste celú dĺžku jedného z mesiacov Marsu viac než {n}-krát.",
       "me": "Mám za sebou celú dĺžku jedného z mesiacov Marsu viac než {n}-krát."
     },
-    "detail": "Phobos má 17 míľ a tvar zemiaka. Slovami NASA, nie našimi."
+    "detail": "Phobos má 27 km a tvar zemiaka. Slovami NASA, nie našimi."
   },
   "neutron_star_width": {
     "exact": {
@@ -811,7 +811,7 @@
       "you": "Rovno hore by ste boli takmer v pätine cesty do vesmíru.",
       "me": "Rovno hore by moja trasa skončila takmer v pätine cesty do vesmíru."
     },
-    "detail": "Vesmír sa začína asi 62 míľ hore. Bližšie než väčšina víkendových výletov."
+    "detail": "Vesmír sa začína asi 100 km hore. Bližšie než väčšina víkendových výletov."
   },
   "space_three_quarters": {
     "exact": {
@@ -822,7 +822,7 @@
       "you": "Rovno hore by ste boli takmer v troch štvrtinách cesty do vesmíru.",
       "me": "Rovno hore by moja trasa skončila takmer v troch štvrtinách cesty do vesmíru."
     },
-    "detail": "Vesmír sa začína asi 62 míľ hore. Obloha je odtiaľ takmer čierna."
+    "detail": "Vesmír sa začína asi 100 km hore. Obloha je odtiaľ takmer čierna."
   },
   "space_tenth": {
     "exact": {
@@ -833,7 +833,7 @@
       "you": "Rovno hore by ste boli takmer v desatine cesty do vesmíru.",
       "me": "Rovno hore by moja trasa skončila takmer v desatine cesty do vesmíru."
     },
-    "detail": "Vesmír sa začína asi 62 míľ hore. To je bližšie, než by ste čakali."
+    "detail": "Vesmír sa začína asi 100 km hore. To je bližšie, než by ste čakali."
   },
   "space_quarter": {
     "exact": {
@@ -844,7 +844,7 @@
       "you": "Rovno hore by ste boli takmer v štvrtine cesty do vesmíru.",
       "me": "Rovno hore by moja trasa skončila takmer v štvrtine cesty do vesmíru."
     },
-    "detail": "Vesmír sa začína asi 62 míľ hore. Zatiaľ bez zápchy."
+    "detail": "Vesmír sa začína asi 100 km hore. Zatiaľ bez zápchy."
   },
   "space_third": {
     "exact": {
@@ -855,7 +855,7 @@
       "you": "Rovno hore by ste boli takmer v tretine cesty do vesmíru.",
       "me": "Rovno hore by moja trasa skončila takmer v tretine cesty do vesmíru."
     },
-    "detail": "Vesmír sa začína asi 62 míľ hore. Ešte sa dá otočiť."
+    "detail": "Vesmír sa začína asi 100 km hore. Ešte sa dá otočiť."
   },
   "space_half": {
     "exact": {
@@ -866,6 +866,6 @@
       "you": "Rovno hore by ste boli takmer v polovici cesty do vesmíru.",
       "me": "Rovno hore by moja trasa skončila takmer v polovici cesty do vesmíru."
     },
-    "detail": "Vesmír sa začína asi 62 míľ hore. Počasie a vtáky ostali za vami."
+    "detail": "Vesmír sa začína asi 100 km hore. Počasie a vtáky ostali za vami."
   }
 }

@@ -24,7 +24,7 @@
       "you": "Több mint {n} alkalommal keltél át a Tower hídon.",
       "me": "Több mint {n} alkalommal keltem át a Tower hídon."
     },
-    "detail": "Kb. 942 láb, a felvezető utakat nem számítva."
+    "detail": "Kb. 287 méter, a felvezető utakat nem számítva."
   },
   "football_pitch_lap": {
     "exact": {
@@ -78,7 +78,7 @@
       "you": "Több mint {n} alkalommal keltél át a portói Dom Luís I hídon.",
       "me": "Több mint {n} alkalommal keltem át a portói Dom Luís I hídon."
     },
-    "detail": "Ez a felső pálya. Az alsó csak 564 láb."
+    "detail": "Ez a felső pálya. Az alsó csak 172 méter."
   },
   "running_track_lap": {
     "exact": {
@@ -159,7 +159,7 @@
       "you": "Több mint {n} alkalommal keltél át a prágai Károly hídon.",
       "me": "Több mint {n} alkalommal keltem át a prágai Károly hídon."
     },
-    "detail": "Kb. 1693 láb a Moldva fölött, Prágában."
+    "detail": "Kb. 516 méter a Moldva fölött, Prágában."
   },
   "colosseum_lap": {
     "exact": {
@@ -186,7 +186,7 @@
       "you": "Több mint {n} alkalommal kerülted meg a Colosseumot.",
       "me": "Több mint {n} alkalommal kerültem meg a Colosseumot."
     },
-    "detail": "A közzétett adatok szerint a kör 1719 és 1788 láb között van."
+    "detail": "A közzétett adatok szerint a kör 524 és 545 méter között van."
   },
   "erasmus_bridge_length": {
     "exact": {
@@ -213,7 +213,7 @@
       "you": "Több mint {n} alkalommal keltél át a rotterdami Erasmus hídon.",
       "me": "Több mint {n} alkalommal keltem át a rotterdami Erasmus hídon."
     },
-    "detail": "A teljes híd. A fő fesztáv egymagában 935 láb."
+    "detail": "A teljes híd. A fő fesztáv egymagában 285 méter."
   },
   "great_pyramid_lap": {
     "exact": {
@@ -267,7 +267,7 @@
       "you": "Több mint {n} alkalommal értél végig a koppenhágai Strøget utcán.",
       "me": "Több mint {n} alkalommal értem végig a koppenhágai Strøget utcán."
     },
-    "detail": "Nagyjából 0,7 mérföldnyi koppenhágai bevásárlóutca."
+    "detail": "Nagyjából 1,1 kilométernyi koppenhágai bevásárlóutca."
   },
   "sydney_harbour_bridge_length": {
     "exact": {
@@ -294,7 +294,7 @@
       "you": "Több mint {n} alkalommal keltél át a Sydney Harbour hídon.",
       "me": "Több mint {n} alkalommal keltem át a Sydney Harbour hídon."
     },
-    "detail": "Ez a teljes híd. Maga az ív 1654 láb fesztávú."
+    "detail": "Ez a teljes híd. Maga az ív 504 méter fesztávú."
   },
   "la_rambla_length": {
     "exact": {
@@ -375,7 +375,7 @@
       "you": "Több mint {n} alkalommal keltél át a Brooklyn hídon.",
       "me": "Több mint {n} alkalommal keltem át a Brooklyn hídon."
     },
-    "detail": "Kb. 6020 láb, bár a Centre Streettől mérve egyes adatok kicsit rövidebbek."
+    "detail": "Kb. 1834 méter, bár a Centre Streettől mérve egyes adatok kicsit rövidebbek."
   },
   "golden_gate_length": {
     "exact": {
@@ -429,7 +429,7 @@
       "you": "Több mint {n} alkalommal értél végig a Copacabana strandon.",
       "me": "Több mint {n} alkalommal értem végig a Copacabana strandon."
     },
-    "detail": "A szomszédos Leme stranddal együtt. A Copacabana egymagában kb. 1,9 mérföld."
+    "detail": "A szomszédos Leme stranddal együtt. A Copacabana egymagában kb. 3 kilométer."
   },
   "oresund_bridge_length": {
     "exact": {
@@ -510,7 +510,7 @@
       "you": "Több mint {n} alkalommal értél végig a mexikóvárosi Paseo de la Reformán.",
       "me": "Több mint {n} alkalommal értem végig a mexikóvárosi Paseo de la Reformán."
     },
-    "detail": "A teljes sugárút. Az első terv még csak 2 mérföld volt."
+    "detail": "A teljes sugárút. Az első terv még csak 3,15 kilométer volt."
   },
   "seoul_city_wall_lap": {
     "exact": {
@@ -537,7 +537,7 @@
       "you": "Több mint {n} alkalommal kerülted meg Szöul régi városfalát.",
       "me": "Több mint {n} alkalommal kerültem meg Szöul régi városfalát."
     },
-    "detail": "Az eredeti fal. Kb. 9 mérföld maradt meg vagy épült újjá."
+    "detail": "Az eredeti fal. Kb. 14,5 kilométer maradt meg vagy épült újjá."
   },
   "afsluitdijk_length": {
     "exact": {
@@ -564,7 +564,7 @@
       "you": "Több mint {n} alkalommal keltél át az Afsluitdijkon.",
       "me": "Több mint {n} alkalommal keltem át az Afsluitdijkon."
     },
-    "detail": "Kb. 19,9 mérföld gát és út, mindkét oldalán vízzel."
+    "detail": "Kb. 32 kilométer gát és út, mindkét oldalán vízzel."
   },
   "manhattan_lap": {
     "exact": {
@@ -622,7 +622,7 @@
       "you": "Nagyjából megmásztad a Brandenburgi kapu magasságát.",
       "me": "Nagyjából megmásztam a Brandenburgi kapu magasságát."
     },
-    "detail": "Kb. 85 láb a tetejéig. Csak a magasság számít."
+    "detail": "Kb. 26 méter a tetejéig. Csak a magasság számít."
   },
   "santa_justa_height": {
     "exact": {
@@ -653,7 +653,7 @@
       "you": "Nagyjából megmásztad a lisszaboni Santa Justa lift magasságát.",
       "me": "Nagyjából megmásztam a lisszaboni Santa Justa lift magasságát."
     },
-    "detail": "148 láb a szerkezet teljes magassága."
+    "detail": "45 méter a szerkezet teljes magassága."
   },
   "pisa_height": {
     "exact": {
@@ -715,7 +715,7 @@
       "you": "Nagyjából megmásztad a mexikóvárosi Torre Latinoamericana magasságát.",
       "me": "Nagyjából megmásztam a mexikóvárosi Torre Latinoamericana magasságát."
     },
-    "detail": "597 láb, ha az antennát is beleszámoljuk."
+    "detail": "182 méter, ha az antennát is beleszámoljuk."
   },
   "golden_gate_tower_height": {
     "exact": {
@@ -746,7 +746,7 @@
       "you": "Nagyjából megmásztad a Golden Gate híd egyik pilonjának magasságát.",
       "me": "Nagyjából megmásztam a Golden Gate híd egyik pilonjának magasságát."
     },
-    "detail": "A vízfelszíntől mérve. Az úttól 499 láb."
+    "detail": "A vízfelszíntől mérve. Az úttól 152 méter."
   },
   "n_seoul_tower_height": {
     "exact": {
@@ -839,7 +839,7 @@
       "you": "Nagyjából megmásztad a berlini tévétorony magasságát.",
       "me": "Nagyjából megmásztam a berlini tévétorony magasságát."
     },
-    "detail": "Antennával együtt. A kilátószint 666 lábon van."
+    "detail": "Antennával együtt. A kilátószint 203 méteren van."
   },
   "sugarloaf_height": {
     "exact": {
@@ -901,7 +901,7 @@
       "you": "Nagyjából megmásztad a Taipei 101 magasságát.",
       "me": "Nagyjából megmásztam a Taipei 101 magasságát."
     },
-    "detail": "Tűheggyel együtt. A tető 1474 lábon van."
+    "detail": "Tűheggyel együtt. A tető 449,2 méteren van."
   },
   "preikestolen_height": {
     "exact": {
@@ -963,7 +963,7 @@
       "you": "Nagyjából megmásztad a Burdzs Kalifa magasságát.",
       "me": "Nagyjából megmásztam a Burdzs Kalifa magasságát."
     },
-    "detail": "Kb. 2720 láb a legeslegfelső pontig."
+    "detail": "Kb. 830 méter a legeslegfelső pontig."
   },
   "sloth_day": {
     "multiple": {
@@ -1051,7 +1051,7 @@
       "you": "Több mint {n} gepárdnapot tettél meg.",
       "me": "Több mint {n} gepárdnapot tettem meg."
     },
-    "detail": "Egy kalahári vizsgálatban nem egészen 6,8 mérföld a kezdettől a végéig. A valódi útja hosszabb volt."
+    "detail": "Egy kalahári vizsgálatban nem egészen 11 kilométer a kezdettől a végéig. A valódi útja hosszabb volt."
   },
   "polar_bear_day": {
     "exact": {
@@ -1105,14 +1105,14 @@
       "you": "Több mint {n} rövid császárpingvin-vándorutat tettél meg.",
       "me": "Több mint {n} rövid császárpingvin-vándorutat tettem meg."
     },
-    "detail": "Egy irányba, és a legfeljebb 75 mérföldes vándorutak rövidebb végéről."
+    "detail": "Egy irányba, és a legfeljebb 120 kilométeres vándorutak rövidebb végéről."
   },
   "red_kangaroo_leap": {
     "multiple": {
       "you": "Ez {n} vörösóriáskenguru-ugrás.",
       "me": "Ez {n} vörösóriáskenguru-ugrás."
     },
-    "detail": "Egy nagy hím 26 lábat ugrik egyetlen szökkenéssel."
+    "detail": "Egy nagy hím 8 métert ugrik egyetlen szökkenéssel."
   },
   "giraffe_height": {
     "exact": {
@@ -1301,12 +1301,12 @@
   },
   "apollo17_rover": {
     "exact": {
-      "you": "Megtetted az Apollo–17 holdjárójának minden mérföldjét.",
-      "me": "Megtettem az Apollo–17 holdjárójának minden mérföldjét."
+      "you": "Megtetted az Apollo–17 holdjárójának minden kilométerét.",
+      "me": "Megtettem az Apollo–17 holdjárójának minden kilométerét."
     },
     "almost": {
-      "you": "Majdnem megtetted az Apollo–17 holdjárójának minden mérföldjét.",
-      "me": "Majdnem megtettem az Apollo–17 holdjárójának minden mérföldjét."
+      "you": "Majdnem megtetted az Apollo–17 holdjárójának minden kilométerét.",
+      "me": "Majdnem megtettem az Apollo–17 holdjárójának minden kilométerét."
     },
     "multiple": {
       "you": "{n} alkalommal tetted meg az Apollo–17 teljes holdi útját.",
@@ -1317,8 +1317,8 @@
       "me": "Majdnem {n} alkalommal tettem meg az Apollo–17 teljes holdi útját."
     },
     "more": {
-      "you": "Megtetted az Apollo–17 holdjárójának minden mérföldjét, sőt még azon is túl.",
-      "me": "Megtettem az Apollo–17 holdjárójának minden mérföldjét, sőt még azon is túl."
+      "you": "Megtetted az Apollo–17 holdjárójának minden kilométerét, sőt még azon is túl.",
+      "me": "Megtettem az Apollo–17 holdjárójának minden kilométerét, sőt még azon is túl."
     },
     "more_multiple": {
       "you": "Több mint {n} alkalommal tetted meg az Apollo–17 teljes holdi útját.",
@@ -1336,20 +1336,20 @@
       "me": "Majdnem megtettem, amit a Curiosity rover 14 év alatt gurult a Marson."
     },
     "multiple": {
-      "you": "{n} alkalommal tetted meg a Curiosity 14 marsi évét.",
-      "me": "{n} alkalommal tettem meg a Curiosity 14 marsi évét."
+      "you": "{n} alkalommal tetted meg, amit a Curiosity rover 14 év alatt gurult a Marson.",
+      "me": "{n} alkalommal tettem meg, amit a Curiosity rover 14 év alatt gurult a Marson."
     },
     "almost_multiple": {
-      "you": "Majdnem {n} alkalommal tetted meg a Curiosity 14 marsi évét.",
-      "me": "Majdnem {n} alkalommal tettem meg a Curiosity 14 marsi évét."
+      "you": "Majdnem {n} alkalommal tetted meg, amit a Curiosity rover 14 év alatt gurult a Marson.",
+      "me": "Majdnem {n} alkalommal tettem meg, amit a Curiosity rover 14 év alatt gurult a Marson."
     },
     "more": {
       "you": "Megtetted, amit a Curiosity rover 14 év alatt gurult a Marson, sőt még azon is túl.",
       "me": "Megtettem, amit a Curiosity rover 14 év alatt gurult a Marson, sőt még azon is túl."
     },
     "more_multiple": {
-      "you": "Több mint {n} alkalommal tetted meg a Curiosity 14 marsi évét.",
-      "me": "Több mint {n} alkalommal tettem meg a Curiosity 14 marsi évét."
+      "you": "Több mint {n} alkalommal tetted meg, amit a Curiosity rover 14 év alatt gurult a Marson.",
+      "me": "Több mint {n} alkalommal tettem meg, amit a Curiosity rover 14 év alatt gurult a Marson."
     },
     "detail": "Még mindig úton. Az összeg 2026 decemberi."
   },
@@ -1409,12 +1409,12 @@
   },
   "curiosity_climb": {
     "exact": {
-      "you": "Annyit másztál, amennyit a Curiosity 14 marsi év alatt.",
-      "me": "Annyit másztam, amennyit a Curiosity 14 marsi év alatt."
+      "you": "Annyit másztál, amennyit a Curiosity 14 év alatt a Marson.",
+      "me": "Annyit másztam, amennyit a Curiosity 14 év alatt a Marson."
     },
     "almost": {
-      "you": "Majdnem annyit másztál, amennyit a Curiosity 14 marsi év alatt.",
-      "me": "Majdnem annyit másztam, amennyit a Curiosity 14 marsi év alatt."
+      "you": "Majdnem annyit másztál, amennyit a Curiosity 14 év alatt a Marson.",
+      "me": "Majdnem annyit másztam, amennyit a Curiosity 14 év alatt a Marson."
     },
     "multiple": {
       "you": "{n} alkalommal másztad meg azt, amit a Curiosity a Marson.",
@@ -1425,8 +1425,8 @@
       "me": "Majdnem {n} alkalommal másztam meg azt, amit a Curiosity a Marson."
     },
     "more": {
-      "you": "Annyit másztál, amennyit a Curiosity 14 marsi év alatt, sőt még magasabbra is.",
-      "me": "Annyit másztam, amennyit a Curiosity 14 marsi év alatt, sőt még magasabbra is."
+      "you": "Annyit másztál, amennyit a Curiosity 14 év alatt a Marson, sőt még magasabbra is.",
+      "me": "Annyit másztam, amennyit a Curiosity 14 év alatt a Marson, sőt még magasabbra is."
     },
     "more_multiple": {
       "you": "Több mint {n} alkalommal másztad meg azt, amit a Curiosity a Marson.",
@@ -1567,7 +1567,7 @@
       "you": "Több mint {n} meccsnyi középpályás-távot tettél meg.",
       "me": "Több mint {n} meccsnyi középpályás-távot tettem meg."
     },
-    "detail": "Profi ligaátlag. A belső védők kb. 5,7 mérföldet tettek meg."
+    "detail": "Profi ligaátlag. A belső védők kb. 9,2 kilométert tettek meg."
   },
   "tennis_match": {
     "exact": {
@@ -1621,7 +1621,7 @@
       "you": "Több mint {n} alkalommal tetted meg a Loch Ness hosszát.",
       "me": "Több mint {n} alkalommal tettem meg a Loch Ness hosszát."
     },
-    "detail": "Végétől végéig kb. 22,4 mérföld."
+    "detail": "Végétől végéig kb. 36 kilométer."
   },
   "channel_width": {
     "exact": {
@@ -2095,7 +2095,7 @@
       "you": "Több mint {n} kosárlabdapálya hosszát gurultad le.",
       "me": "Több mint {n} kosárlabdapálya hosszát gurultam le."
     },
-    "detail": "Kb. 94 láb hajtva. A nemzetközi pályák 92 láb hosszúak."
+    "detail": "Kb. 28,65 méter hajtva. A nemzetközi pályák 28 méter hosszúak."
   },
   "wheel_track_lap": {
     "exact": {
@@ -2234,7 +2234,7 @@
       "you": "Nagyjából megmásztad a Colosseum magasságát.",
       "me": "Nagyjából megmásztam a Colosseum magasságát."
     },
-    "detail": "A közzétett adatok szerint 158, 159 vagy 164 láb."
+    "detail": "A közzétett adatok szerint 48, 48,5 vagy 50 méter."
   },
   "eiffel_top_floor": {
     "exact": {
@@ -2261,7 +2261,7 @@
       "you": "Több mint {n} alkalommal másztál fel az Eiffel-torony legfelső szintjéig.",
       "me": "Több mint {n} alkalommal másztam fel az Eiffel-torony legfelső szintjéig."
     },
-    "detail": "A legfelső látogatói szint, nem az 1083 lábas csúcs."
+    "detail": "A legfelső látogatói szint, nem a 330 méteres csúcs."
   },
   "apollo11_whole_walk": {
     "exact": {
@@ -2288,7 +2288,7 @@
       "you": "Több mint {n} alkalommal tetted meg az Apollo–11 teljes holdsétáját.",
       "me": "Több mint {n} alkalommal tettem meg az Apollo–11 teljes holdsétáját."
     },
-    "detail": "Kb. 0,6 mérföld, minden, amit a legénység a Holdon gyalogolt."
+    "detail": "Kb. 1 kilométer, minden, amit a legénység a Holdon gyalogolt."
   },
   "zoo_elephant_week": {
     "exact": {
@@ -2303,7 +2303,7 @@
       "you": "Annyit tettél meg, mint egy állatkerti elefánt egy hét alatt, sőt még azon is túl.",
       "me": "Annyit tettem meg, mint egy állatkerti elefánt egy hét alatt, sőt még azon is túl."
     },
-    "detail": "Egy állatkerti elefánt hét napja, napi 3,3 mérfölddel."
+    "detail": "Egy állatkerti elefánt hét napja, napi 5,3 kilométerrel."
   },
   "jp_yamanote_loop": {
     "exact": {
@@ -2361,12 +2361,12 @@
   },
   "jp_shibayama_railway": {
     "exact": {
-      "you": "Megtetted egy egész vasúttársaság vonalát. A Sibajama Vasút 1,4 mérföld.",
-      "me": "Megtettem egy egész vasúttársaság vonalát. A Sibajama Vasút 1,4 mérföld."
+      "you": "Megtetted egy egész vasúttársaság vonalát. A Sibajama Vasút 2,2 kilométer.",
+      "me": "Megtettem egy egész vasúttársaság vonalát. A Sibajama Vasút 2,2 kilométer."
     },
     "almost": {
-      "you": "Majdnem megtetted egy egész vasúttársaság vonalát. A Sibajama Vasút 1,4 mérföld.",
-      "me": "Majdnem megtettem egy egész vasúttársaság vonalát. A Sibajama Vasút 1,4 mérföld."
+      "you": "Majdnem megtetted egy egész vasúttársaság vonalát. A Sibajama Vasút 2,2 kilométer.",
+      "me": "Majdnem megtettem egy egész vasúttársaság vonalát. A Sibajama Vasút 2,2 kilométer."
     },
     "multiple": {
       "you": "{n} alkalommal tetted meg a teljes Sibajama Vasutat.",
@@ -2377,8 +2377,8 @@
       "me": "Majdnem {n} alkalommal tettem meg a teljes Sibajama Vasutat."
     },
     "more": {
-      "you": "Többet tettél meg, mint egy egész vasúttársaság vonala. A Sibajama Vasút 1,4 mérföld.",
-      "me": "Többet tettem meg, mint egy egész vasúttársaság vonala. A Sibajama Vasút 1,4 mérföld."
+      "you": "Többet tettél meg, mint egy egész vasúttársaság vonala. A Sibajama Vasút 2,2 kilométer.",
+      "me": "Többet tettem meg, mint egy egész vasúttársaság vonala. A Sibajama Vasút 2,2 kilométer."
     },
     "more_multiple": {
       "you": "Több mint {n} alkalommal tetted meg a teljes Sibajama Vasutat.",
@@ -2519,7 +2519,7 @@
       "you": "Több mint {n} gimbap hosszát tetted meg, mindegyiket 1535 ember göngyölte.",
       "me": "Több mint {n} gimbap hosszát tettem meg, mindegyiket 1535 ember göngyölte."
     },
-    "detail": "Valóban létezett: 4409 láb hosszú, 2015-ben készült a koreai Goheungban, 21 000 hínárlapból."
+    "detail": "Valóban létezett: 1344 méter hosszú, 2015-ben készült a koreai Goheungban, 21 000 hínárlapból."
   },
   "han_river_swim": {
     "exact": {
@@ -2573,7 +2573,7 @@
       "you": "Több mint {n} alkalommal értél végig a Raohe utcai éjszakai piacon.",
       "me": "Több mint {n} alkalommal értem végig a Raohe utcai éjszakai piacon."
     },
-    "detail": "Kb. 2000 láb, ha nem állsz meg egy borsos zsemlére. Megállnál."
+    "detail": "Kb. 600 méter, ha nem állsz meg egy borsos zsemlére. Megállnál."
   },
   "sun_moon_lake_swim": {
     "exact": {
@@ -2600,7 +2600,7 @@
       "you": "Több mint {n} alkalommal úsztad le a Nap–Hold-tavi átúszás távját.",
       "me": "Több mint {n} alkalommal úsztam le a Nap–Hold-tavi átúszás távját."
     },
-    "detail": "Az igazin 164 lábanként úszó platformok vannak harapnivalóval. Neked talán kevesebb jutott."
+    "detail": "Az igazin 50 méterenként úszó platformok vannak harapnivalóval. Neked talán kevesebb jutott."
   },
   "maokong_gondola": {
     "exact": {
@@ -2793,7 +2793,7 @@
       "you": "Több mint {n} alkalommal másztad meg a genfi Jet d'Eau magasságát.",
       "me": "Több mint {n} alkalommal másztam meg a genfi Jet d'Eau magasságát."
     },
-    "detail": "A víz 124 mérföld/órával indul, aztán visszaesik. Te megfontoltabb voltál."
+    "detail": "A víz 200 km/órával indul, aztán visszaesik. Te megfontoltabb voltál."
   },
   "zuidplaspolder_to_sea_level": {
     "exact": {
@@ -2851,7 +2851,7 @@
       "you": "Nagyjából megmásztad a Vaalserberg magasságát, az európai holland terület csúcsát.",
       "me": "Nagyjából megmásztam a Vaalserberg magasságát, az európai holland terület csúcsát."
     },
-    "detail": "1058 láb. A hollandok hegynek hívják, és senkinek nincs szíve vitatkozni."
+    "detail": "322 méter. A hollandok hegynek hívják, és senkinek nincs szíve vitatkozni."
   },
   "nescio_bridge": {
     "exact": {
@@ -2936,7 +2936,7 @@
       "you": "Több mint {n} alkalommal úsztad le a nagy svéd folyami úszás távját.",
       "me": "Több mint {n} alkalommal úsztam le a nagy svéd folyami úszás távját."
     },
-    "detail": "Az igazi kb. 1,2 mérföld az árral, majd 0,6 ellene. Gondolom, az egyensúly miatt."
+    "detail": "Az igazi kb. 2 kilométer az árral, majd 1 ellene. Gondolom, az egyensúly miatt."
   },
   "avesta_dala_horse": {
     "exact": {
@@ -2967,7 +2967,7 @@
       "you": "Nagyjából megmásztad a világ legnagyobb dalai lovának magasságát.",
       "me": "Nagyjából megmásztam a világ legnagyobb dalai lovának magasságát."
     },
-    "detail": "43 láb magas és kb. 74 tonna, főleg beton. Nem az, amit a reptéren árulnak."
+    "detail": "13 méter magas és kb. 67 tonna, főleg beton. Nem az, amit a reptéren árulnak."
   },
   "turning_torso_height": {
     "exact": {
@@ -3025,7 +3025,7 @@
       "you": "Több mint {n} alkalommal jutottál el a Vasaloppet első áfonyalevéséig.",
       "me": "Több mint {n} alkalommal jutottam el a Vasaloppet első áfonyalevéséig."
     },
-    "detail": "15 mérföld. Az előtte lévő ellenőrzőponton nincs leves, ami elég kegyetlen."
+    "detail": "24 kilométer. Az előtte lévő ellenőrzőponton nincs leves, ami elég kegyetlen."
   },
   "norwegian_mil": {
     "exact": {
@@ -3052,7 +3052,7 @@
       "you": "Több mint {n} norvég mérföldet tettél meg.",
       "me": "Több mint {n} norvég mérföldet tettem meg."
     },
-    "detail": "Ez 6,2 mérföld. Ha egy norvég azt mondja, 'csak egy mérföld', kérdezz rá."
+    "detail": "Ez 10 kilométer. Ha egy norvég azt mondja, 'csak egy mérföld', kérdezz rá."
   },
   "vikersund_hill_record": {
     "exact": {
@@ -3079,7 +3079,7 @@
       "you": "Több mint {n} alkalommal tetted meg a leghosszabb vikersundi síugrás távját.",
       "me": "Több mint {n} alkalommal tettem meg a leghosszabb vikersundi síugrás távját."
     },
-    "detail": "832 láb, mind a levegőben. Te a földön maradtál."
+    "detail": "253,5 méter, mind a levegőben. Te a földön maradtál."
   },
   "floyen_climb": {
     "exact": {
@@ -3164,7 +3164,7 @@
       "you": "Nagyjából megmásztad a dán Égi-hegy magasságát.",
       "me": "Nagyjából megmásztam a dán Égi-hegy magasságát."
     },
-    "detail": "482 láb a tengerszint fölött. Dániában ez már az ég."
+    "detail": "147 méter a tengerszint fölött. Dániában ez már az ég."
   },
   "rundetaarn_spiral_ramp": {
     "exact": {
@@ -3191,7 +3191,7 @@
       "you": "Több mint {n} alkalommal tetted meg a koppenhágai Kerek torony spirális rámpáját.",
       "me": "Több mint {n} alkalommal tettem meg a koppenhágai Kerek torony spirális rámpáját."
     },
-    "detail": "Több mint hét kör egy 115 lábas toronyban. Nem siettek."
+    "detail": "Több mint hét kör egy 35 méteres toronyban. Nem siettek."
   },
   "little_mermaid_stack": {
     "multiple": {
@@ -3252,7 +3252,7 @@
       "you": "Több mint {n} poronkusemát tettél meg. Egy ennyi, amennyit egy rénszarvas megy két pisiszünet között.",
       "me": "Több mint {n} poronkusemát tettem meg. Egy ennyi, amennyit egy rénszarvas megy két pisiszünet között."
     },
-    "detail": "Valódi régi finn mérték: legfeljebb kb. 4,7 mérföld, mély hóban kevesebb. Ehhez az apphoz rénszarvast nem kérdeztünk meg."
+    "detail": "Valódi régi finn mérték: legfeljebb kb. 7,5 kilométer, mély hóban kevesebb. Ehhez az apphoz rénszarvast nem kérdeztünk meg."
   },
   "wife_carrying_track": {
     "exact": {
@@ -3279,7 +3279,7 @@
       "you": "Több mint {n} alkalommal tetted meg a feleségcipelő vb pályáját.",
       "me": "Több mint {n} alkalommal tettem meg a feleségcipelő vb pályáját."
     },
-    "detail": "832 láb és egy kb. 3 láb mély medence, utassal. Neked mindkettő opcionális volt."
+    "detail": "253,5 méter és egy kb. 1 méter mély medence, utassal. Neked mindkettő opcionális volt."
   },
   "helsinki_stadium_tower": {
     "exact": {
@@ -3310,7 +3310,7 @@
       "you": "Nagyjából megmásztad a helsinki olimpiai stadion tornyának magasságát.",
       "me": "Nagyjából megmásztam a helsinki olimpiai stadion tornyának magasságát."
     },
-    "detail": "239 láb: pont annyi, mint az 1932-es olimpia győztes gerelyhajítása. A finnek komolyan veszik a gerelyt."
+    "detail": "72,71 méter: pont annyi, mint az 1932-es olimpia győztes gerelyhajítása. A finnek komolyan veszik a gerelyt."
   },
   "phone_throw_record": {
     "exact": {
@@ -3337,7 +3337,7 @@
       "you": "Több mint {n} alkalommal tetted meg a mobilhajítás világrekordját.",
       "me": "Több mint {n} alkalommal tettem meg a mobilhajítás világrekordját."
     },
-    "detail": "362 láb. A sportág 2000-ben indult Finnországban. A sajátodat azért tartsd meg."
+    "detail": "110,42 méter. A sportág 2000-ben indult Finnországban. A sajátodat azért tartsd meg."
   },
   "longest_baguette": {
     "exact": {
@@ -3364,7 +3364,7 @@
       "you": "Több mint {n} alkalommal értél végig a világ leghosszabb bagettjén.",
       "me": "Több mint {n} alkalommal értem végig a világ leghosszabb bagettjén."
     },
-    "detail": "461 láb, 2024-ben sütötték Suresnes-ben. Bicikliskosárba nem fér."
+    "detail": "140,53 méter, 2024-ben sütötték Suresnes-ben. Bicikliskosárba nem fér."
   },
   "montmartre_funicular_climb": {
     "exact": {
@@ -3449,7 +3449,7 @@
       "you": "Több mint {n} alkalommal értél végig Montreal föld alatti városán.",
       "me": "Több mint {n} alkalommal értem végig Montreal föld alatti városán."
     },
-    "detail": "Kb. 20 mérföld alagút, olyanok építették, akik ismerik a februárt."
+    "detail": "Kb. 32 kilométer alagút, olyanok építették, akik ismerik a februárt."
   },
   "montreal_circuit_lap": {
     "exact": {
@@ -3507,30 +3507,30 @@
   },
   "naples_longest_pizza": {
     "exact": {
-      "you": "Végigértél Nápoly mérföldes pizzáján.",
-      "me": "Végigértem Nápoly mérföldes pizzáján."
+      "you": "Végigértél Nápoly csaknem 2 kilométeres pizzáján.",
+      "me": "Végigértem Nápoly csaknem 2 kilométeres pizzáján."
     },
     "almost": {
-      "you": "Majdnem végigértél Nápoly mérföldes pizzáján.",
-      "me": "Majdnem végigértem Nápoly mérföldes pizzáján."
+      "you": "Majdnem végigértél Nápoly csaknem 2 kilométeres pizzáján.",
+      "me": "Majdnem végigértem Nápoly csaknem 2 kilométeres pizzáján."
     },
     "multiple": {
-      "you": "{n} alkalommal értél végig Nápoly mérföldes pizzáján.",
-      "me": "{n} alkalommal értem végig Nápoly mérföldes pizzáján."
+      "you": "{n} alkalommal értél végig Nápoly csaknem 2 kilométeres pizzáján.",
+      "me": "{n} alkalommal értem végig Nápoly csaknem 2 kilométeres pizzáján."
     },
     "almost_multiple": {
-      "you": "Majdnem {n} alkalommal értél végig Nápoly mérföldes pizzáján.",
-      "me": "Majdnem {n} alkalommal értem végig Nápoly mérföldes pizzáján."
+      "you": "Majdnem {n} alkalommal értél végig Nápoly csaknem 2 kilométeres pizzáján.",
+      "me": "Majdnem {n} alkalommal értem végig Nápoly csaknem 2 kilométeres pizzáján."
     },
     "more": {
-      "you": "Végigértél Nápoly mérföldes pizzáján, sőt még azon is túl.",
-      "me": "Végigértem Nápoly mérföldes pizzáján, sőt még azon is túl."
+      "you": "Végigértél Nápoly csaknem 2 kilométeres pizzáján, sőt még azon is túl.",
+      "me": "Végigértem Nápoly csaknem 2 kilométeres pizzáján, sőt még azon is túl."
     },
     "more_multiple": {
-      "you": "Több mint {n} alkalommal értél végig Nápoly mérföldes pizzáján.",
-      "me": "Több mint {n} alkalommal értem végig Nápoly mérföldes pizzáján."
+      "you": "Több mint {n} alkalommal értél végig Nápoly csaknem 2 kilométeres pizzáján.",
+      "me": "Több mint {n} alkalommal értem végig Nápoly csaknem 2 kilométeres pizzáján."
     },
-    "detail": "250 séf készítette a tengerparton 2016-ban. Kalifornia később 253 lábbal hosszabbat sütött. Nápoly a pizza széléről nem nyilatkozott."
+    "detail": "250 séf készítette a tengerparton 2016-ban. Kalifornia később 77 méterrel hosszabbat sütött. Nápoly a pizza széléről nem nyilatkozott."
   },
   "venetian_gondola_length": {
     "multiple": {
@@ -3591,7 +3591,7 @@
       "you": "Több mint {n} alkalommal úsztad le a távot San Sebastián kis szigetéig.",
       "me": "Több mint {n} alkalommal úsztam le a távot San Sebastián kis szigetéig."
     },
-    "detail": "A sziget strandja nem egészen 100 láb, hagyj helyet másnak is."
+    "detail": "A sziget strandja nem egészen 30 méter, hagyj helyet másnak is."
   },
   "vizcaya_bridge_length": {
     "exact": {
@@ -3703,7 +3703,7 @@
       "you": "Több mint {n} alkalommal értél végig Mexikóváros óriásszendvicsén.",
       "me": "Több mint {n} alkalommal értem végig Mexikóváros óriásszendvicsén."
     },
-    "detail": "328 láb és kb. 1,7 tonna, 2026-ban készült. Gondolom, volt hozzá szalvéta."
+    "detail": "100 méter és kb. 1,5 tonna, 2026-ban készült. Gondolom, volt hozzá szalvéta."
   },
   "cablebus_line2_length": {
     "exact": {
@@ -3757,7 +3757,7 @@
       "you": "Annyit tettél meg, mint egy vándorló királylepke több mint {n} nap alatt.",
       "me": "Annyit tettem meg, mint egy vándorló királylepke több mint {n} nap alatt."
     },
-    "detail": "Napi 50–100 mérföldet is megtesz, nektáron, csomag nélkül."
+    "detail": "Napi 80–160 kilométert is megtesz, nektáron, csomag nélkül."
   },
   "angel_independencia_height": {
     "exact": {
@@ -3815,7 +3815,7 @@
       "you": "Több mint {n} alkalommal értél végig Rio szambafelvonulási sugárútján.",
       "me": "Több mint {n} alkalommal értem végig Rio szambafelvonulási sugárútján."
     },
-    "detail": "Kb. 2300 láb sugárút. A tollak nem kötelezők."
+    "detail": "Kb. 700 méter sugárút. A tollak nem kötelezők."
   },
   "elevador_lacerda_height": {
     "exact": {
@@ -3931,7 +3931,7 @@
       "you": "Nagyjából megmásztad a Nazarénál meglovagolt rekordhullám magasságát.",
       "me": "Nagyjából megmásztam a Nazarénál meglovagolt rekordhullám magasságát."
     },
-    "detail": "A hivatalos rekord 86 láb, 2020-ból. A lépcső legalább nem mozog."
+    "detail": "A hivatalos rekord 26,21 méter, 2020-ból. A lépcső legalább nem mozog."
   },
   "arouca_516_bridge": {
     "exact": {
@@ -3958,7 +3958,7 @@
       "you": "Több mint {n} alkalommal értél végig az aroucai portugál függőhídon.",
       "me": "Több mint {n} alkalommal értem végig az aroucai portugál függőhídon."
     },
-    "detail": "574 lábbal lóg a folyó fölött. Azért 516, mert 516 méter hosszú. Hatékony népek."
+    "detail": "175 méterrel lóg a folyó fölött. Azért 516, mert 516 méter hosszú. Hatékony népek."
   },
   "transpraia_beach_train": {
     "exact": {
@@ -4019,7 +4019,7 @@
       "you": "Nagyjából {n} alkalommal tetted meg a csigaverseny-világbajnokság pályáját.",
       "me": "Nagyjából {n} alkalommal tettem meg a csigaverseny-világbajnokság pályáját."
     },
-    "detail": "13 hüvelyk hosszú. A rekord két perc. Még saláta sem kellett."
+    "detail": "33 centiméter hosszú. A rekord két perc. Még saláta sem kellett."
   },
   "papa_westray_flight": {
     "exact": {
@@ -4100,7 +4100,7 @@
       "you": "Annyit tettél meg, mint egy vombat több mint {n} nagy éjszakai kiruccanáson.",
       "me": "Annyit tettem meg, mint egy vombat több mint {n} nagy éjszakai kiruccanáson."
     },
-    "detail": "Akár 2 mérföld, főleg füvet rágcsálva a sötétben. Nem ítélkezünk."
+    "detail": "Akár 3 kilométer, főleg füvet rágcsálva a sötétben. Nem ítélkezünk."
   },
   "busselton_jetty_length": {
     "exact": {
@@ -4158,7 +4158,7 @@
       "you": "Nagyjából megmásztad az ausztrál óriás betonbirka magasságát.",
       "me": "Nagyjából megmásztam az ausztrál óriás betonbirka magasságát."
     },
-    "detail": "A goulburni Big Merino 107 tonna. A nyírásával ne próbálkozz."
+    "detail": "A goulburni Big Merino 97 tonna. A nyírásával ne próbálkozz."
   },
   "pier_to_pub_swim": {
     "exact": {
@@ -4185,7 +4185,7 @@
       "you": "Több mint {n} alkalommal úsztad le az ausztrál Pier to Pub verseny távját.",
       "me": "Több mint {n} alkalommal úsztam le az ausztrál Pier to Pub verseny távját."
     },
-    "detail": "Háromnegyed mérföld a tengerben, Lorne-ban. Talán a sport legegyértelműbb célvonala."
+    "detail": "1,2 kilométer a tengerben, Lorne-ban. Talán a sport legegyértelműbb célvonala."
   },
   "duquesne_incline_climb": {
     "exact": {
@@ -4212,7 +4212,7 @@
       "you": "Több mint {n} alkalommal tetted meg a pittsburghi Duquesne sikló emelkedését.",
       "me": "Több mint {n} alkalommal tettem meg a pittsburghi Duquesne sikló emelkedését."
     },
-    "detail": "1877-ben nyílt, és azóta is ugyanazon a 400 lábon jár fel-le. Elégedett a kilátással."
+    "detail": "1877-ben nyílt, és azóta is ugyanazon a 122 méteren jár fel-le. Elégedett a kilátással."
   },
   "ice_resurfacer_trip": {
     "exact": {
@@ -4239,7 +4239,7 @@
       "you": "Annyit tettél meg, mint egy jégtisztító gép több mint {n} körben.",
       "me": "Annyit tettem meg, mint egy jégtisztító gép több mint {n} körben."
     },
-    "detail": "Egy menetben kb. háromnegyed mérföldet megy, és valahogy mindenki nézi."
+    "detail": "Egy menetben kb. 1,2 kilométert megy, és valahogy mindenki nézi."
   },
   "space_karman_line": {
     "exact": {
@@ -4250,7 +4250,7 @@
       "you": "Egyenesen felfelé majdnem az űrben lennél.",
       "me": "Egyenesen felfelé majdnem az űrben lennék."
     },
-    "detail": "A szokásos meghatározás szerint az űr 62 mérföld magasan kezdődik. Sokaknak a tenger messzebb van."
+    "detail": "A szokásos meghatározás szerint az űr 100 kilométer magasan kezdődik. Sokaknak a tenger messzebb van."
   },
   "jet_cruise_altitude": {
     "exact": {
@@ -4326,7 +4326,7 @@
       "you": "Egyenesen felfelé ez több mint {n} rekordmagas madárrepülés egymás fölött.",
       "me": "Egyenesen felfelé ez több mint {n} rekordmagas madárrepülés egymás fölött."
     },
-    "detail": "Egy Rüppell-keselyű, 37 100 lábon, nagyon kevés vetélytárssal."
+    "detail": "Egy Rüppell-keselyű, 11 300 méteren, nagyon kevés vetélytárssal."
   },
   "everest_height_as_distance": {
     "exact": {
@@ -4353,7 +4353,7 @@
       "you": "Függőlegesen felállítva a távod több mint {n} Mount Everest magasságú.",
       "me": "Függőlegesen felállítva a távom több mint {n} Mount Everest magasságú."
     },
-    "detail": "29 032 láb a tengerszint fölött, ahogy Nepál és Kína 2020-ban megállapodott."
+    "detail": "8848,86 méter a tengerszint fölött, ahogy Nepál és Kína 2020-ban megállapodott."
   },
   "cirrus_clouds": {
     "exact": {
@@ -4447,7 +4447,7 @@
       "you": "Egyenesen lefelé ez több mint {n} teljes napsütötte zóna egymás alatt.",
       "me": "Egyenesen lefelé ez több mint {n} teljes napsütötte zóna egymás alatt."
     },
-    "detail": "660 láb alatt már túl sötét a növényeknek. Hozz könyvet és zseblámpát."
+    "detail": "200 méter alatt már túl sötét a növényeknek. Hozz könyvet és zseblámpát."
   },
   "deepest_whale_dive": {
     "exact": {
@@ -4474,7 +4474,7 @@
       "you": "Egyenesen lefelé ez több mint {n} rekordmély bálnamerülés egymás alatt.",
       "me": "Egyenesen lefelé ez több mint {n} rekordmély bálnamerülés egymás alatt."
     },
-    "detail": "Egy Cuvier-csőröscet, egyetlen lélegzet, 9816 láb. Aztán vissza kellett jönnie."
+    "detail": "Egy Cuvier-csőröscet, egyetlen lélegzet, 2992 méter. Aztán vissza kellett jönnie."
   },
   "average_ocean_depth": {
     "exact": {
@@ -4497,7 +4497,7 @@
       "you": "Egyenesen lefelé ez több mint {n} átlagos mélység egymás alatt az óceánban.",
       "me": "Egyenesen lefelé ez több mint {n} átlagos mélység egymás alatt az óceánban."
     },
-    "detail": "Átlagos óceán persze nincs. De ha lenne, 12 080 láb lenne."
+    "detail": "Átlagos óceán persze nincs. De ha lenne, 3682 méter lenne."
   },
   "challenger_deep": {
     "exact": {
@@ -4558,28 +4558,28 @@
       "you": "Ez nagyjából {n} nápolyi pizza, egymás mellé rakva.",
       "me": "Ez nagyjából {n} nápolyi pizza, egymás mellé rakva."
     },
-    "detail": "Egyenként kb. 14 hüvelyk, a hivatalos szabályok szerinti legnagyobb. Extra nagyot nem ismernek."
+    "detail": "Egyenként kb. 35 centiméter, a hivatalos szabályok szerinti legnagyobb. Extra nagyot nem ismernek."
   },
   "shortest_legal_bananas": {
     "multiple": {
       "you": "Ez nagyjából {n} banán az európai szabályok szerint általában megengedett legrövidebbek közül, egymás végéhez rakva.",
       "me": "Ez nagyjából {n} banán az európai szabályok szerint általában megengedett legrövidebbek közül, egymás végéhez rakva."
     },
-    "detail": "Egyenként 5,5 hüvelyk. Igen, a banánra is van szabály."
+    "detail": "Egyenként 14 centiméter. Igen, a banánra is van szabály."
   },
   "spaghetti_end_to_end": {
     "multiple": {
       "you": "Ez nagyjából {n} szál száraz spagetti, egymás végéhez rakva.",
       "me": "Ez nagyjából {n} szál száraz spagetti, egymás végéhez rakva."
     },
-    "detail": "Egyenként 10 hüvelyk, és egy sem tört ketté. Nem vagyunk szörnyetegek."
+    "detail": "Egyenként 25 centiméter, és egy sem tört ketté. Nem vagyunk szörnyetegek."
   },
   "dna_in_one_cell": {
     "multiple": {
       "you": "{n} saját sejted teljes, kitekert DNS-ének hosszát tetted meg.",
       "me": "{n} saját sejtem teljes, kitekert DNS-ének hosszát tettem meg."
     },
-    "detail": "Sejtenként kb. 6,5 láb, és billiónyi sejted van. Ráér."
+    "detail": "Sejtenként kb. 2 méter, és billiónyi sejted van. Ráér."
   },
   "light_microsecond": {
     "multiple": {
@@ -4688,7 +4688,7 @@
       "you": "Több mint {n} alkalommal értél végig a Mars egyik holdján.",
       "me": "Több mint {n} alkalommal értem végig a Mars egyik holdján."
     },
-    "detail": "A Phobos 17 mérföld hosszú, és krumpli alakú. A NASA szava, nem a miénk."
+    "detail": "A Phobos 27 kilométer hosszú, és krumpli alakú. A NASA szava, nem a miénk."
   },
   "neutron_star_width": {
     "exact": {
@@ -4737,7 +4737,7 @@
       "you": "Egyenesen felfelé majdnem az űrig vezető út ötödénél járnál.",
       "me": "Egyenesen felfelé majdnem az űrig vezető út ötödénél járnék."
     },
-    "detail": "Az űr kb. 62 mérföld magasan kezdődik. Közelebb, mint a legtöbb hétvégi kirándulás."
+    "detail": "Az űr kb. 100 kilométer magasan kezdődik. Közelebb, mint a legtöbb hétvégi kirándulás."
   },
   "space_three_quarters": {
     "exact": {
@@ -4748,7 +4748,7 @@
       "you": "Egyenesen felfelé majdnem az űrig vezető út háromnegyedénél járnál.",
       "me": "Egyenesen felfelé majdnem az űrig vezető út háromnegyedénél járnék."
     },
-    "detail": "Az űr kb. 62 mérföld magasan kezdődik. Innen már majdnem fekete az ég."
+    "detail": "Az űr kb. 100 kilométer magasan kezdődik. Innen már majdnem fekete az ég."
   },
   "space_tenth": {
     "exact": {
@@ -4759,7 +4759,7 @@
       "you": "Egyenesen felfelé majdnem az űrig vezető út tizedénél járnál.",
       "me": "Egyenesen felfelé majdnem az űrig vezető út tizedénél járnék."
     },
-    "detail": "Az űr kb. 62 mérföld magasan kezdődik. Ez közelebb van, mint gondolnád."
+    "detail": "Az űr kb. 100 kilométer magasan kezdődik. Ez közelebb van, mint gondolnád."
   },
   "space_quarter": {
     "exact": {
@@ -4770,7 +4770,7 @@
       "you": "Egyenesen felfelé majdnem az űrig vezető út negyedénél járnál.",
       "me": "Egyenesen felfelé majdnem az űrig vezető út negyedénél járnék."
     },
-    "detail": "Az űr kb. 62 mérföld magasan kezdődik. Eddig nincs forgalom."
+    "detail": "Az űr kb. 100 kilométer magasan kezdődik. Eddig nincs forgalom."
   },
   "space_third": {
     "exact": {
@@ -4781,7 +4781,7 @@
       "you": "Egyenesen felfelé majdnem az űrig vezető út harmadánál járnál.",
       "me": "Egyenesen felfelé majdnem az űrig vezető út harmadánál járnék."
     },
-    "detail": "Az űr kb. 62 mérföld magasan kezdődik. Még van idő visszafordulni."
+    "detail": "Az űr kb. 100 kilométer magasan kezdődik. Még van idő visszafordulni."
   },
   "space_half": {
     "exact": {
@@ -4792,6 +4792,6 @@
       "you": "Egyenesen felfelé majdnem az űrig vezető út felénél járnál.",
       "me": "Egyenesen felfelé majdnem az űrig vezető út felénél járnék."
     },
-    "detail": "Az űr kb. 62 mérföld magasan kezdődik. Az időjárást és a madarakat magad mögött hagytad."
+    "detail": "Az űr kb. 100 kilométer magasan kezdődik. Az időjárást és a madarakat magad mögött hagytad."
   }
 }

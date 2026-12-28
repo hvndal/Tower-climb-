@@ -83,7 +83,7 @@
       "other": "%lld మెట్ల అంతస్తులు"
     }
   },
-  "share.image.bestDay.one": "%@ నాడే ఎక్కువ భారం మోసింది.",
+  "share.image.bestDay.one": "%@ ఎక్కువ భారం మోసింది.",
   "share.image.bestDay.two": "%1$@, %2$@ ఎక్కువ భారం మోశాయి.",
   "share.image.bestDay.detail.foot": "నా ఉత్తమ రోజున కాలినడకన %@",
   "share.image.bestDay.detail.wheelchair": "నా ఉత్తమ రోజున %@ పుష్ చేశాను",

@@ -24,7 +24,7 @@
    "you": "Du hast die Tower Bridge mehr als {n}mal überquert.",
    "me": "Ich habe die Tower Bridge mehr als {n}mal überquert."
   },
-  "detail": "Etwa 942 Fuß, ohne die Zufahrtsstraßen."
+  "detail": "Etwa 287 Meter, ohne die Zufahrtsstraßen."
  },
  "eiffel_base_lap": {
   "exact": {
@@ -159,7 +159,7 @@
    "you": "Du hast den Afsluitdijk mehr als {n}mal überquert.",
    "me": "Ich habe den Afsluitdijk mehr als {n}mal überquert."
   },
-  "detail": "Etwa 19,9 Meilen Deich und Straße, Wasser auf beiden Seiten."
+  "detail": "Etwa 32 Kilometer Deich und Straße, Wasser auf beiden Seiten."
  },
  "pisa_height": {
   "exact": {
@@ -286,7 +286,7 @@
    "you": "Das sind {n} Sprünge eines Roten Riesenkängurus.",
    "me": "Das sind {n} Sprünge eines Roten Riesenkängurus."
   },
-  "detail": "Ein großes Männchen schafft 26 Fuß mit einem Satz."
+  "detail": "Ein großes Männchen schafft 8 Meter mit einem Satz."
  },
  "moon_golf_shot": {
   "exact": {
@@ -317,12 +317,12 @@
  },
  "apollo17_rover": {
   "exact": {
-   "you": "Du hast jede Meile zurückgelegt, die Apollo 17 auf dem Mond gefahren ist.",
-   "me": "Ich habe jede Meile zurückgelegt, die Apollo 17 auf dem Mond gefahren ist."
+   "you": "Du hast jeden Kilometer zurückgelegt, den Apollo 17 auf dem Mond gefahren ist.",
+   "me": "Ich habe jeden Kilometer zurückgelegt, den Apollo 17 auf dem Mond gefahren ist."
   },
   "almost": {
-   "you": "Du hast fast jede Meile zurückgelegt, die Apollo 17 auf dem Mond gefahren ist.",
-   "me": "Ich habe fast jede Meile zurückgelegt, die Apollo 17 auf dem Mond gefahren ist."
+   "you": "Du hast fast jeden Kilometer zurückgelegt, den Apollo 17 auf dem Mond gefahren ist.",
+   "me": "Ich habe fast jeden Kilometer zurückgelegt, den Apollo 17 auf dem Mond gefahren ist."
   },
   "multiple": {
    "you": "Du hast alle Mondfahrten von Apollo 17 {n}mal zurückgelegt.",
@@ -333,8 +333,8 @@
    "me": "Ich habe alle Mondfahrten von Apollo 17 fast {n}mal zurückgelegt."
   },
   "more": {
-   "you": "Du hast jede Meile zurückgelegt, die Apollo 17 auf dem Mond gefahren ist, und noch etwas mehr.",
-   "me": "Ich habe jede Meile zurückgelegt, die Apollo 17 auf dem Mond gefahren ist, und noch etwas mehr."
+   "you": "Du hast jeden Kilometer zurückgelegt, den Apollo 17 auf dem Mond gefahren ist, und noch etwas mehr.",
+   "me": "Ich habe jeden Kilometer zurückgelegt, den Apollo 17 auf dem Mond gefahren ist, und noch etwas mehr."
   },
   "more_multiple": {
    "you": "Du hast alle Mondfahrten von Apollo 17 mehr als {n}mal zurückgelegt.",
@@ -563,16 +563,16 @@
    "you": "Du hast den ganzen Mondspaziergang von Apollo 11 mehr als {n}mal geschafft.",
    "me": "Ich habe den ganzen Mondspaziergang von Apollo 11 mehr als {n}mal geschafft."
   },
-  "detail": "Etwa 0,6 Meilen: alles, was die Crew auf dem Mond gelaufen ist."
+  "detail": "Etwa 1 Kilometer: alles, was die Crew auf dem Mond gelaufen ist."
  },
  "jp_shibayama_railway": {
   "exact": {
-   "you": "Du hast die ganze Strecke eines Bahnunternehmens geschafft. Die Shibayama-Bahn ist 1,4 Meilen lang.",
-   "me": "Ich habe die ganze Strecke eines Bahnunternehmens geschafft. Die Shibayama-Bahn ist 1,4 Meilen lang."
+   "you": "Du hast die ganze Strecke eines Bahnunternehmens geschafft. Die Shibayama-Bahn ist 2,3 Kilometer lang.",
+   "me": "Ich habe die ganze Strecke eines Bahnunternehmens geschafft. Die Shibayama-Bahn ist 2,3 Kilometer lang."
   },
   "almost": {
-   "you": "Du hast fast die ganze Strecke eines Bahnunternehmens geschafft. Die Shibayama-Bahn ist 1,4 Meilen lang.",
-   "me": "Ich habe fast die ganze Strecke eines Bahnunternehmens geschafft. Die Shibayama-Bahn ist 1,4 Meilen lang."
+   "you": "Du hast fast die ganze Strecke eines Bahnunternehmens geschafft. Die Shibayama-Bahn ist 2,3 Kilometer lang.",
+   "me": "Ich habe fast die ganze Strecke eines Bahnunternehmens geschafft. Die Shibayama-Bahn ist 2,3 Kilometer lang."
   },
   "multiple": {
    "you": "Du hast die Länge der ganzen Shibayama-Bahn {n}mal geschafft.",
@@ -583,8 +583,8 @@
    "me": "Ich habe die Länge der ganzen Shibayama-Bahn fast {n}mal geschafft."
   },
   "more": {
-   "you": "Du hast mehr als die ganze Strecke eines Bahnunternehmens geschafft. Die Shibayama-Bahn ist 1,4 Meilen lang.",
-   "me": "Ich habe mehr als die ganze Strecke eines Bahnunternehmens geschafft. Die Shibayama-Bahn ist 1,4 Meilen lang."
+   "you": "Du hast mehr als die ganze Strecke eines Bahnunternehmens geschafft. Die Shibayama-Bahn ist 2,3 Kilometer lang.",
+   "me": "Ich habe mehr als die ganze Strecke eines Bahnunternehmens geschafft. Die Shibayama-Bahn ist 2,3 Kilometer lang."
   },
   "more_multiple": {
    "you": "Du hast die Länge der ganzen Shibayama-Bahn mehr als {n}mal geschafft.",
@@ -644,7 +644,7 @@
    "you": "Du bist die Strecke der Querung des Sonne-Mond-Sees mehr als {n}mal geschwommen.",
    "me": "Ich bin die Strecke der Querung des Sonne-Mond-Sees mehr als {n}mal geschwommen."
   },
-  "detail": "Beim Original gibt es alle 164 Fuß schwimmende Plattformen mit Snacks. Du hattest vielleicht weniger."
+  "detail": "Beim Original gibt es alle 50 Meter schwimmende Plattformen mit Snacks. Du hattest vielleicht weniger."
  },
  "miniatur_wunderland_track": {
   "exact": {
@@ -722,7 +722,7 @@
    "you": "Du bist die Strecke von Schwedens großem Flussschwimmen mehr als {n}mal geschwommen.",
    "me": "Ich bin die Strecke von Schwedens großem Flussschwimmen mehr als {n}mal geschwommen."
   },
-  "detail": "Im Original etwa 1,2 Meilen mit der Strömung, dann 0,6 dagegen. Vermutlich wegen der Balance."
+  "detail": "Im Original etwa 1,9 Kilometer mit der Strömung, dann 1 dagegen. Vermutlich wegen der Balance."
  },
  "norwegian_mil": {
   "exact": {
@@ -749,7 +749,7 @@
    "you": "Du hast mehr als {n} norwegische Meilen geschafft.",
    "me": "Ich habe mehr als {n} norwegische Meilen geschafft."
   },
-  "detail": "Das sind 6,2 Meilen. Wenn jemand aus Norwegen „nur eine Meile“ sagt, frag lieber nach."
+  "detail": "Das sind 10 Kilometer. Wenn jemand aus Norwegen „nur eine Meile“ sagt, frag lieber nach."
  },
  "himmelbjerget_height": {
   "exact": {
@@ -780,7 +780,7 @@
    "you": "Du hast etwa die Höhe von Dänemarks Himmelsberg erklommen.",
    "me": "Ich habe etwa die Höhe von Dänemarks Himmelsberg erklommen."
   },
-  "detail": "482 Fuß über dem Meer. In Dänemark ist das der Himmel."
+  "detail": "147 Meter über dem Meer. In Dänemark ist das der Himmel."
  },
  "poronkusema": {
   "exact": {
@@ -807,7 +807,7 @@
    "you": "Du hast mehr als {n} Poronkusema geschafft. Eines ist die Strecke, die ein Rentier zwischen zwei Pinkelpausen schafft.",
    "me": "Ich habe mehr als {n} Poronkusema geschafft. Eines ist die Strecke, die ein Rentier zwischen zwei Pinkelpausen schafft."
   },
-  "detail": "Ein echtes altes finnisches Maß: höchstens etwa 4,7 Meilen, bei schlechtem Schnee weniger. Für diese App wurde kein Rentier befragt."
+  "detail": "Ein echtes altes finnisches Maß: höchstens etwa 7,5 Kilometer, bei schlechtem Schnee weniger. Für diese App wurde kein Rentier befragt."
  },
  "longest_baguette": {
   "exact": {
@@ -834,7 +834,7 @@
    "you": "Du hast das längste Baguette der Welt mehr als {n}mal in voller Länge geschafft.",
    "me": "Ich habe das längste Baguette der Welt mehr als {n}mal in voller Länge geschafft."
   },
-  "detail": "461 Fuß, 2024 in Suresnes gebacken. Es passt in keinen Fahrradkorb."
+  "detail": "140,5 Meter, 2024 in Suresnes gebacken. Es passt in keinen Fahrradkorb."
  },
  "montreal_circuit_lap": {
   "exact": {
@@ -1027,7 +1027,7 @@
    "you": "Du hast so viel Strecke geschafft wie ein Wombat in mehr als {n} großen Ausgehnächten.",
    "me": "Ich habe so viel Strecke geschafft wie ein Wombat in mehr als {n} großen Ausgehnächten."
   },
-  "detail": "Bis zu 2 Meilen, meist beim Grasfressen im Dunkeln. Ganz ohne Wertung."
+  "detail": "Bis zu 3,2 Kilometer, meist beim Grasfressen im Dunkeln. Ganz ohne Wertung."
  },
  "duquesne_incline_climb": {
   "exact": {
@@ -1054,7 +1054,7 @@
    "you": "Du hast den Aufstieg der Duquesne Incline in Pittsburgh mehr als {n}mal geschafft.",
    "me": "Ich habe den Aufstieg der Duquesne Incline in Pittsburgh mehr als {n}mal geschafft."
   },
-  "detail": "Sie wurde 1877 eröffnet und fährt noch immer dieselben 400 Fuß rauf und runter. Die Aussicht scheint ihr zu gefallen."
+  "detail": "Sie wurde 1877 eröffnet und fährt noch immer dieselben 122 Meter rauf und runter. Die Aussicht scheint ihr zu gefallen."
  },
  "highest_parachute_jump": {
   "exact": {
@@ -1149,7 +1149,7 @@
    "you": "Das sind etwa {n} ungekochte Spaghetti, aneinandergelegt.",
    "me": "Das sind etwa {n} ungekochte Spaghetti, aneinandergelegt."
   },
-  "detail": "Je 10 Zoll, und keine wurde durchgebrochen. Wir sind ja keine Unmenschen."
+  "detail": "Je 25 Zentimeter, und keine wurde durchgebrochen. Wir sind ja keine Unmenschen."
  },
  "earth_spin_one_second": {
   "multiple": {
@@ -1183,7 +1183,7 @@
    "you": "Du hast die ganze Länge eines Marsmonds mehr als {n}mal zurückgelegt.",
    "me": "Ich habe die ganze Länge eines Marsmonds mehr als {n}mal zurückgelegt."
   },
-  "detail": "Phobos ist 17 Meilen lang und wie eine Kartoffel geformt. Das Wort stammt von der NASA, nicht von uns."
+  "detail": "Phobos ist 27 Kilometer lang und wie eine Kartoffel geformt. Das Wort stammt von der NASA, nicht von uns."
  },
  "space_three_quarters": {
   "exact": {
@@ -1194,7 +1194,7 @@
    "you": "Senkrecht nach oben hättest du fast drei Viertel des Wegs ins All geschafft.",
    "me": "Senkrecht nach oben hätte ich fast drei Viertel des Wegs ins All geschafft."
   },
-  "detail": "Der Weltraum beginnt etwa 62 Meilen über uns. Der Himmel ist von hier aus fast schwarz."
+  "detail": "Der Weltraum beginnt etwa 100 Kilometer über uns. Der Himmel ist von hier aus fast schwarz."
  },
  "space_half": {
   "exact": {
@@ -1205,6 +1205,6 @@
    "you": "Senkrecht nach oben hättest du fast die Hälfte des Wegs ins All geschafft.",
    "me": "Senkrecht nach oben hätte ich fast die Hälfte des Wegs ins All geschafft."
   },
-  "detail": "Der Weltraum beginnt etwa 62 Meilen über uns. Wetter und Vögel hast du hinter dir gelassen."
+  "detail": "Der Weltraum beginnt etwa 100 Kilometer über uns. Wetter und Vögel hast du hinter dir gelassen."
  }
 }

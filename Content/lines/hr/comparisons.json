@@ -48,7 +48,7 @@
    "you": "Uspjelo ti je prijeći most Tower Bridge više od {n} puta.",
    "me": "Uspjelo mi je prijeći most Tower Bridge više od {n} puta."
   },
-  "detail": "Oko 942 stope, ne računajući ceste koje vode do njega."
+  "detail": "Oko 287 metara, ne računajući ceste koje vode do njega."
  },
  "football_pitch_lap": {
   "exact": {
@@ -150,7 +150,7 @@
    "you": "Uspjelo ti je prijeći most Luísa I. u Portu više od {n} puta.",
    "me": "Uspjelo mi je prijeći most Luísa I. u Portu više od {n} puta."
   },
-  "detail": "To je gornja razina. Donja ima samo 564 stope."
+  "detail": "To je gornja razina. Donja ima samo 172 metra."
  },
  "running_track_lap": {
   "exact": {
@@ -303,7 +303,7 @@
    "you": "Uspjelo ti je prijeći Karlov most u Pragu više od {n} puta.",
    "me": "Uspjelo mi je prijeći Karlov most u Pragu više od {n} puta."
   },
-  "detail": "Oko 1.693 stope preko Vltave u Pragu."
+  "detail": "Oko 516 metara preko Vltave u Pragu."
  },
  "colosseum_lap": {
   "exact": {
@@ -354,7 +354,7 @@
    "you": "Uspjelo ti je obići Koloseum više od {n} puta.",
    "me": "Uspjelo mi je obići Koloseum više od {n} puta."
   },
-  "detail": "Objavljene mjere opsega kreću se od 1.719 do 1.788 stopa."
+  "detail": "Objavljene mjere opsega kreću se od 524 do 545 metara."
  },
  "erasmus_bridge_length": {
   "exact": {
@@ -405,7 +405,7 @@
    "you": "Uspjelo ti je prijeći Erasmusov most u Rotterdamu više od {n} puta.",
    "me": "Uspjelo mi je prijeći Erasmusov most u Rotterdamu više od {n} puta."
   },
-  "detail": "Cijeli most. Sam glavni raspon ima 935 stopa."
+  "detail": "Cijeli most. Sam glavni raspon ima 285 metara."
  },
  "great_pyramid_lap": {
   "exact": {
@@ -507,7 +507,7 @@
    "you": "Uspjelo ti je prijeći cijeli Strøget u Kopenhagenu više od {n} puta.",
    "me": "Uspjelo mi je prijeći cijeli Strøget u Kopenhagenu više od {n} puta."
   },
-  "detail": "Otprilike 0,7 milja trgovačke ulice u Kopenhagenu."
+  "detail": "Otprilike 1,1 kilometra trgovačke ulice u Kopenhagenu."
  },
  "sydney_harbour_bridge_length": {
   "exact": {
@@ -558,7 +558,7 @@
    "you": "Uspjelo ti je prijeći most Sydney Harbour Bridge više od {n} puta.",
    "me": "Uspjelo mi je prijeći most Sydney Harbour Bridge više od {n} puta."
   },
-  "detail": "To je cijeli most. Sam luk ima raspon od 1.654 stope."
+  "detail": "To je cijeli most. Sam luk ima raspon od 504 metra."
  },
  "la_rambla_length": {
   "exact": {
@@ -711,7 +711,7 @@
    "you": "Uspjelo ti je prijeći Brooklynski most više od {n} puta.",
    "me": "Uspjelo mi je prijeći Brooklynski most više od {n} puta."
   },
-  "detail": "Oko 6.020 stopa, iako su neke mjere od Centre Streeta malo kraće."
+  "detail": "Oko 1.835 metara, iako su neke mjere od Centre Streeta malo kraće."
  },
  "golden_gate_length": {
   "exact": {
@@ -813,7 +813,7 @@
    "you": "Uspjelo ti je prijeći cijelu plažu Copacabanu više od {n} puta.",
    "me": "Uspjelo mi je prijeći cijelu plažu Copacabanu više od {n} puta."
   },
-  "detail": "Uključujući susjednu plažu Leme. Sama Copacabana duga je oko 1,9 milja."
+  "detail": "Uključujući susjednu plažu Leme. Sama Copacabana duga je oko 3 kilometra."
  },
  "oresund_bridge_length": {
   "exact": {
@@ -966,7 +966,7 @@
    "you": "Uspjelo ti je prijeći cijeli Paseo de la Reforma u Ciudad de Méxicu više od {n} puta.",
    "me": "Uspjelo mi je prijeći cijeli Paseo de la Reforma u Ciudad de Méxicu više od {n} puta."
   },
-  "detail": "Cijela avenija. Prvi projekt imao je samo 2 milje."
+  "detail": "Cijela avenija. Prvi projekt imao je samo 3,2 kilometra."
  },
  "seoul_city_wall_lap": {
   "exact": {
@@ -1017,7 +1017,7 @@
    "you": "Uspjelo ti je obići stare gradske zidine Seula više od {n} puta.",
    "me": "Uspjelo mi je obići stare gradske zidine Seula više od {n} puta."
   },
-  "detail": "Izvorne zidine. Očuvano je ili obnovljeno oko 9 milja."
+  "detail": "Izvorne zidine. Očuvano je ili obnovljeno oko 14 kilometara."
  },
  "afsluitdijk_length": {
   "exact": {
@@ -1068,7 +1068,7 @@
    "you": "Uspjelo ti je prijeći Afsluitdijk, veliku nizozemsku branu na moru više od {n} puta.",
    "me": "Uspjelo mi je prijeći Afsluitdijk, veliku nizozemsku branu na moru više od {n} puta."
   },
-  "detail": "Oko 19,9 milja brane i ceste, s vodom s obje strane."
+  "detail": "Oko 32 kilometra brane i ceste, s vodom s obje strane."
  },
  "manhattan_lap": {
   "exact": {
@@ -1174,7 +1174,7 @@
    "you": "Uspjelo ti je popeti se otprilike na visinu Brandenburških vrata.",
    "me": "Uspjelo mi je popeti se otprilike na visinu Brandenburških vrata."
   },
-  "detail": "Oko 85 stopa do vrha. Samo visina."
+  "detail": "Oko 26 metara do vrha. Samo visina."
  },
  "santa_justa_height": {
   "exact": {
@@ -1229,7 +1229,7 @@
    "you": "Uspjelo ti je popeti se otprilike na visinu dizala Santa Justa u Lisabonu.",
    "me": "Uspjelo mi je popeti se otprilike na visinu dizala Santa Justa u Lisabonu."
   },
-  "detail": "Cijela konstrukcija visoka je 148 stopa."
+  "detail": "Cijela konstrukcija visoka je 45 metara."
  },
  "pisa_height": {
   "exact": {
@@ -1339,7 +1339,7 @@
    "you": "Uspjelo ti je popeti se otprilike na visinu nebodera Torre Latinoamericana u Ciudad de Méxicu.",
    "me": "Uspjelo mi je popeti se otprilike na visinu nebodera Torre Latinoamericana u Ciudad de Méxicu."
   },
-  "detail": "597 stopa ako se računa antena."
+  "detail": "182 metra ako se računa antena."
  },
  "golden_gate_tower_height": {
   "exact": {
@@ -1394,7 +1394,7 @@
    "you": "Uspjelo ti je popeti se otprilike na visinu tornja mosta Golden Gate.",
    "me": "Uspjelo mi je popeti se otprilike na visinu tornja mosta Golden Gate."
   },
-  "detail": "Mjereno od vode. Od ceste ima 499 stopa."
+  "detail": "Mjereno od vode. Od ceste ima 152 metra."
  },
  "n_seoul_tower_height": {
   "exact": {
@@ -1559,7 +1559,7 @@
    "you": "Uspjelo ti je popeti se otprilike na visinu berlinskog TV tornja.",
    "me": "Uspjelo mi je popeti se otprilike na visinu berlinskog TV tornja."
   },
-  "detail": "S antenom. Vidikovac je na 666 stopa."
+  "detail": "S antenom. Vidikovac je na 203 metra."
  },
  "sugarloaf_height": {
   "exact": {
@@ -1669,7 +1669,7 @@
    "you": "Uspjelo ti je popeti se otprilike na visinu nebodera Taipei 101.",
    "me": "Uspjelo mi je popeti se otprilike na visinu nebodera Taipei 101."
   },
-  "detail": "S vrhom tornja. Krov je na 1.474 stope."
+  "detail": "S vrhom tornja. Krov je na 449 metara."
  },
  "preikestolen_height": {
   "exact": {
@@ -1779,7 +1779,7 @@
    "you": "Uspjelo ti je popeti se otprilike na visinu nebodera Burj Khalifa.",
    "me": "Uspjelo mi je popeti se otprilike na visinu nebodera Burj Khalifa."
   },
-  "detail": "Oko 2.720 stopa do samog vrha."
+  "detail": "Oko 829 metara do samog vrha."
  },
  "sloth_day": {
   "multiple": {
@@ -1951,7 +1951,7 @@
    "you": "Uspjelo ti je prijeći više od {n} puta koliko gepard prijeđe u jednom danu.",
    "me": "Uspjelo mi je prijeći više od {n} puta koliko gepard prijeđe u jednom danu."
   },
-  "detail": "Nešto manje od 6,8 milja od početka do kraja u jednom istraživanju u Kalahariju. Stvarni je put bio dulji."
+  "detail": "Nešto manje od 10,9 kilometra od početka do kraja u jednom istraživanju u Kalahariju. Stvarni je put bio dulji."
  },
  "polar_bear_day": {
   "exact": {
@@ -2053,7 +2053,7 @@
    "you": "Uspjelo ti je prijeći više od {n} puta put carskog pingvina do kolonije u kraćoj verziji.",
    "me": "Uspjelo mi je prijeći više od {n} puta put carskog pingvina do kolonije u kraćoj verziji."
   },
-  "detail": "U jednom smjeru, i to kraći kraj puteva koji sežu do 75 milja."
+  "detail": "U jednom smjeru, i to kraći kraj puteva koji sežu do 120 kilometara."
  },
  "red_kangaroo_leap": {
   "multiple": {
@@ -2072,7 +2072,7 @@
     }
    }
   },
-  "detail": "Veliki crveni klokan može u jednom skoku preskočiti 26 stopa."
+  "detail": "Veliki crveni klokan može u jednom skoku preskočiti 8 metara."
  },
  "giraffe_height": {
   "exact": {
@@ -2417,52 +2417,52 @@
  },
  "apollo17_rover": {
   "exact": {
-   "you": "Uspjelo ti je prijeći svaku milju koju je Apollo 17 provozao po Mjesecu.",
-   "me": "Uspjelo mi je prijeći svaku milju koju je Apollo 17 provozao po Mjesecu."
+   "you": "Uspjelo ti je prijeći svaki kilometar koji je Apollo 17 provozao po Mjesecu.",
+   "me": "Uspjelo mi je prijeći svaki kilometar koji je Apollo 17 provozao po Mjesecu."
   },
   "almost": {
-   "you": "Umalo ti je uspjelo prijeći svaku milju koju je Apollo 17 provozao po Mjesecu.",
-   "me": "Umalo mi je uspjelo prijeći svaku milju koju je Apollo 17 provozao po Mjesecu."
+   "you": "Umalo ti je uspjelo prijeći svaki kilometar koji je Apollo 17 provozao po Mjesecu.",
+   "me": "Umalo mi je uspjelo prijeći svaki kilometar koji je Apollo 17 provozao po Mjesecu."
   },
   "multiple": {
    "you": {
     "plural": {
-     "one": "Uspjelo ti je prijeći svaku milju koju je Apollo 17 provozao po Mjesecu {n} put.",
-     "few": "Uspjelo ti je prijeći svaku milju koju je Apollo 17 provozao po Mjesecu {n} puta.",
-     "other": "Uspjelo ti je prijeći svaku milju koju je Apollo 17 provozao po Mjesecu {n} puta."
+     "one": "Uspjelo ti je prijeći svaki kilometar koji je Apollo 17 provozao po Mjesecu {n} put.",
+     "few": "Uspjelo ti je prijeći svaki kilometar koji je Apollo 17 provozao po Mjesecu {n} puta.",
+     "other": "Uspjelo ti je prijeći svaki kilometar koji je Apollo 17 provozao po Mjesecu {n} puta."
     }
    },
    "me": {
     "plural": {
-     "one": "Uspjelo mi je prijeći svaku milju koju je Apollo 17 provozao po Mjesecu {n} put.",
-     "few": "Uspjelo mi je prijeći svaku milju koju je Apollo 17 provozao po Mjesecu {n} puta.",
-     "other": "Uspjelo mi je prijeći svaku milju koju je Apollo 17 provozao po Mjesecu {n} puta."
+     "one": "Uspjelo mi je prijeći svaki kilometar koji je Apollo 17 provozao po Mjesecu {n} put.",
+     "few": "Uspjelo mi je prijeći svaki kilometar koji je Apollo 17 provozao po Mjesecu {n} puta.",
+     "other": "Uspjelo mi je prijeći svaki kilometar koji je Apollo 17 provozao po Mjesecu {n} puta."
     }
    }
   },
   "almost_multiple": {
    "you": {
     "plural": {
-     "one": "Umalo ti je uspjelo prijeći svaku milju koju je Apollo 17 provozao po Mjesecu {n} put.",
-     "few": "Umalo ti je uspjelo prijeći svaku milju koju je Apollo 17 provozao po Mjesecu {n} puta.",
-     "other": "Umalo ti je uspjelo prijeći svaku milju koju je Apollo 17 provozao po Mjesecu {n} puta."
+     "one": "Umalo ti je uspjelo prijeći svaki kilometar koji je Apollo 17 provozao po Mjesecu {n} put.",
+     "few": "Umalo ti je uspjelo prijeći svaki kilometar koji je Apollo 17 provozao po Mjesecu {n} puta.",
+     "other": "Umalo ti je uspjelo prijeći svaki kilometar koji je Apollo 17 provozao po Mjesecu {n} puta."
     }
    },
    "me": {
     "plural": {
-     "one": "Umalo mi je uspjelo prijeći svaku milju koju je Apollo 17 provozao po Mjesecu {n} put.",
-     "few": "Umalo mi je uspjelo prijeći svaku milju koju je Apollo 17 provozao po Mjesecu {n} puta.",
-     "other": "Umalo mi je uspjelo prijeći svaku milju koju je Apollo 17 provozao po Mjesecu {n} puta."
+     "one": "Umalo mi je uspjelo prijeći svaki kilometar koji je Apollo 17 provozao po Mjesecu {n} put.",
+     "few": "Umalo mi je uspjelo prijeći svaki kilometar koji je Apollo 17 provozao po Mjesecu {n} puta.",
+     "other": "Umalo mi je uspjelo prijeći svaki kilometar koji je Apollo 17 provozao po Mjesecu {n} puta."
     }
    }
   },
   "more": {
-   "you": "Uspjelo ti je prijeći svaku milju koju je Apollo 17 provozao po Mjesecu, i više od toga.",
-   "me": "Uspjelo mi je prijeći svaku milju koju je Apollo 17 provozao po Mjesecu, i više od toga."
+   "you": "Uspjelo ti je prijeći svaki kilometar koji je Apollo 17 provozao po Mjesecu, i više od toga.",
+   "me": "Uspjelo mi je prijeći svaki kilometar koji je Apollo 17 provozao po Mjesecu, i više od toga."
   },
   "more_multiple": {
-   "you": "Uspjelo ti je prijeći svaku milju koju je Apollo 17 provozao po Mjesecu više od {n} puta.",
-   "me": "Uspjelo mi je prijeći svaku milju koju je Apollo 17 provozao po Mjesecu više od {n} puta."
+   "you": "Uspjelo ti je prijeći svaki kilometar koji je Apollo 17 provozao po Mjesecu više od {n} puta.",
+   "me": "Uspjelo mi je prijeći svaki kilometar koji je Apollo 17 provozao po Mjesecu više od {n} puta."
   },
   "detail": "Tri dana vožnje, zbrojena."
  },
@@ -2923,7 +2923,7 @@
    "you": "Uspjelo ti je prijeći cijelu utakmicu veznog igrača više od {n} puta.",
    "me": "Uspjelo mi je prijeći cijelu utakmicu veznog igrača više od {n} puta."
   },
-  "detail": "Prosjek profesionalne lige. Stoperi su prelazili oko 5,7 milja."
+  "detail": "Prosjek profesionalne lige. Stoperi su prelazili oko 9,2 kilometra."
  },
  "tennis_match": {
   "exact": {
@@ -3025,7 +3025,7 @@
    "you": "Uspjelo ti je prijeći Loch Ness više od {n} puta s kraja na kraj.",
    "me": "Uspjelo mi je prijeći Loch Ness više od {n} puta s kraja na kraj."
   },
-  "detail": "Oko 22,4 milje s kraja na kraj."
+  "detail": "Oko 36 kilometara s kraja na kraj."
  },
  "channel_width": {
   "exact": {
@@ -3919,7 +3919,7 @@
    "you": "Uspjelo ti je u kolicima prijeći duljinu košarkaškog terena više od {n} puta.",
    "me": "Uspjelo mi je u kolicima prijeći duljinu košarkaškog terena više od {n} puta."
   },
-  "detail": "Oko 94 stope guranja. Međunarodni tereni dugi su 92 stope."
+  "detail": "Oko 28,7 metra guranja. Međunarodni tereni dugi su 28 metara."
  },
  "wheel_track_lap": {
   "exact": {
@@ -4178,7 +4178,7 @@
    "you": "Uspjelo ti je popeti se otprilike na visinu Koloseuma.",
    "me": "Uspjelo mi je popeti se otprilike na visinu Koloseuma."
   },
-  "detail": "Objavljene mjere kažu 158, 159 ili 164 stope."
+  "detail": "Objavljene mjere kažu 48, 48,5 ili 50 metara."
  },
  "eiffel_top_floor": {
   "exact": {
@@ -4229,7 +4229,7 @@
    "you": "Uspjelo ti je popeti se dovoljno visoko za najviši kat Eiffelova tornja više od {n} puta.",
    "me": "Uspjelo mi je popeti se dovoljno visoko za najviši kat Eiffelova tornja više od {n} puta."
   },
-  "detail": "Najviši kat za posjetitelje, a ne vrh na 1.083 stope."
+  "detail": "Najviši kat za posjetitelje, a ne vrh na 330 metara."
  },
  "apollo11_whole_walk": {
   "exact": {
@@ -4280,7 +4280,7 @@
    "you": "Uspjelo ti je prijeći cijelu šetnju po Mjesecu s misije Apollo 11 više od {n} puta.",
    "me": "Uspjelo mi je prijeći cijelu šetnju po Mjesecu s misije Apollo 11 više od {n} puta."
   },
-  "detail": "Oko 0,6 milja, sve što je posada prohodala po Mjesecu."
+  "detail": "Oko 1 kilometar, sve što je posada prohodala po Mjesecu."
  },
  "zoo_elephant_week": {
   "exact": {
@@ -4295,7 +4295,7 @@
    "you": "Uspjelo ti je prijeći koliko slon u zoološkom vrtu prijeđe u tjedan dana, i više od toga.",
    "me": "Uspjelo mi je prijeći koliko slon u zoološkom vrtu prijeđe u tjedan dana, i više od toga."
   },
-  "detail": "Sedam dana slona u zoološkom vrtu po 3,3 milje na dan."
+  "detail": "Sedam dana slona u zoološkom vrtu po 5,3 kilometra na dan."
  },
  "jp_yamanote_loop": {
   "exact": {
@@ -4401,52 +4401,52 @@
  },
  "jp_shibayama_railway": {
   "exact": {
-   "you": "Uspjelo ti je prijeći cijelu prugu jedne željezničke tvrtke, željeznicu Shibayama dugu 1,4 milje.",
-   "me": "Uspjelo mi je prijeći cijelu prugu jedne željezničke tvrtke, željeznicu Shibayama dugu 1,4 milje."
+   "you": "Uspjelo ti je prijeći cijelu prugu jedne željezničke tvrtke, željeznicu Shibayama dugu 2,2 kilometra.",
+   "me": "Uspjelo mi je prijeći cijelu prugu jedne željezničke tvrtke, željeznicu Shibayama dugu 2,2 kilometra."
   },
   "almost": {
-   "you": "Umalo ti je uspjelo prijeći cijelu prugu jedne željezničke tvrtke, željeznicu Shibayama dugu 1,4 milje.",
-   "me": "Umalo mi je uspjelo prijeći cijelu prugu jedne željezničke tvrtke, željeznicu Shibayama dugu 1,4 milje."
+   "you": "Umalo ti je uspjelo prijeći cijelu prugu jedne željezničke tvrtke, željeznicu Shibayama dugu 2,2 kilometra.",
+   "me": "Umalo mi je uspjelo prijeći cijelu prugu jedne željezničke tvrtke, željeznicu Shibayama dugu 2,2 kilometra."
   },
   "multiple": {
    "you": {
     "plural": {
-     "one": "Uspjelo ti je prijeći cijelu prugu jedne željezničke tvrtke, željeznicu Shibayama dugu 1,4 milje {n} put.",
-     "few": "Uspjelo ti je prijeći cijelu prugu jedne željezničke tvrtke, željeznicu Shibayama dugu 1,4 milje {n} puta.",
-     "other": "Uspjelo ti je prijeći cijelu prugu jedne željezničke tvrtke, željeznicu Shibayama dugu 1,4 milje {n} puta."
+     "one": "Uspjelo ti je prijeći cijelu prugu jedne željezničke tvrtke, željeznicu Shibayama dugu 2,2 km {n} put.",
+     "few": "Uspjelo ti je prijeći cijelu prugu jedne željezničke tvrtke, željeznicu Shibayama dugu 2,2 km {n} puta.",
+     "other": "Uspjelo ti je prijeći cijelu prugu jedne željezničke tvrtke, željeznicu Shibayama dugu 2,2 km {n} puta."
     }
    },
    "me": {
     "plural": {
-     "one": "Uspjelo mi je prijeći cijelu prugu jedne željezničke tvrtke, željeznicu Shibayama dugu 1,4 milje {n} put.",
-     "few": "Uspjelo mi je prijeći cijelu prugu jedne željezničke tvrtke, željeznicu Shibayama dugu 1,4 milje {n} puta.",
-     "other": "Uspjelo mi je prijeći cijelu prugu jedne željezničke tvrtke, željeznicu Shibayama dugu 1,4 milje {n} puta."
+     "one": "Uspjelo mi je prijeći cijelu prugu jedne željezničke tvrtke, željeznicu Shibayama dugu 2,2 km {n} put.",
+     "few": "Uspjelo mi je prijeći cijelu prugu jedne željezničke tvrtke, željeznicu Shibayama dugu 2,2 km {n} puta.",
+     "other": "Uspjelo mi je prijeći cijelu prugu jedne željezničke tvrtke, željeznicu Shibayama dugu 2,2 km {n} puta."
     }
    }
   },
   "almost_multiple": {
    "you": {
     "plural": {
-     "one": "Umalo ti je uspjelo prijeći cijelu prugu jedne željezničke tvrtke, željeznicu Shibayama dugu 1,4 milje {n} put.",
-     "few": "Umalo ti je uspjelo prijeći cijelu prugu jedne željezničke tvrtke, željeznicu Shibayama dugu 1,4 milje {n} puta.",
-     "other": "Umalo ti je uspjelo prijeći cijelu prugu jedne željezničke tvrtke, željeznicu Shibayama dugu 1,4 milje {n} puta."
+     "one": "Umalo ti je uspjelo prijeći cijelu prugu jedne željezničke tvrtke, željeznicu Shibayama dugu 2,2 km {n} put.",
+     "few": "Umalo ti je uspjelo prijeći cijelu prugu jedne željezničke tvrtke, željeznicu Shibayama dugu 2,2 km {n} puta.",
+     "other": "Umalo ti je uspjelo prijeći cijelu prugu jedne željezničke tvrtke, željeznicu Shibayama dugu 2,2 km {n} puta."
     }
    },
    "me": {
     "plural": {
-     "one": "Umalo mi je uspjelo prijeći cijelu prugu jedne željezničke tvrtke, željeznicu Shibayama dugu 1,4 milje {n} put.",
-     "few": "Umalo mi je uspjelo prijeći cijelu prugu jedne željezničke tvrtke, željeznicu Shibayama dugu 1,4 milje {n} puta.",
-     "other": "Umalo mi je uspjelo prijeći cijelu prugu jedne željezničke tvrtke, željeznicu Shibayama dugu 1,4 milje {n} puta."
+     "one": "Umalo mi je uspjelo prijeći cijelu prugu jedne željezničke tvrtke, željeznicu Shibayama dugu 2,2 km {n} put.",
+     "few": "Umalo mi je uspjelo prijeći cijelu prugu jedne željezničke tvrtke, željeznicu Shibayama dugu 2,2 km {n} puta.",
+     "other": "Umalo mi je uspjelo prijeći cijelu prugu jedne željezničke tvrtke, željeznicu Shibayama dugu 2,2 km {n} puta."
     }
    }
   },
   "more": {
-   "you": "Uspjelo ti je prijeći cijelu prugu jedne željezničke tvrtke, željeznicu Shibayama dugu 1,4 milje, i više od toga.",
-   "me": "Uspjelo mi je prijeći cijelu prugu jedne željezničke tvrtke, željeznicu Shibayama dugu 1,4 milje, i više od toga."
+   "you": "Uspjelo ti je prijeći cijelu prugu jedne željezničke tvrtke, željeznicu Shibayama dugu 2,2 kilometra, i više od toga.",
+   "me": "Uspjelo mi je prijeći cijelu prugu jedne željezničke tvrtke, željeznicu Shibayama dugu 2,2 kilometra, i više od toga."
   },
   "more_multiple": {
-   "you": "Uspjelo ti je prijeći cijelu prugu jedne željezničke tvrtke, željeznicu Shibayama dugu 1,4 milje više od {n} puta.",
-   "me": "Uspjelo mi je prijeći cijelu prugu jedne željezničke tvrtke, željeznicu Shibayama dugu 1,4 milje više od {n} puta."
+   "you": "Uspjelo ti je prijeći cijelu prugu jedne željezničke tvrtke, željeznicu Shibayama dugu 2,2 km više od {n} puta.",
+   "me": "Uspjelo mi je prijeći cijelu prugu jedne željezničke tvrtke, željeznicu Shibayama dugu 2,2 km više od {n} puta."
   },
   "detail": "Ponosno se naziva najkraćom željeznicom u Japanu."
  },
@@ -4703,7 +4703,7 @@
    "you": "Uspjelo ti je prijeći duljinu gimbapa koji je smotalo 1.535 ljudi više od {n} puta.",
    "me": "Uspjelo mi je prijeći duljinu gimbapa koji je smotalo 1.535 ljudi više od {n} puta."
   },
-  "detail": "Stvarno je postojao: 4.409 stopa duljine, napravljen u Goheungu u Koreji 2015., s 21.000 listova algi."
+  "detail": "Stvarno je postojao: 1.344 metra duljine, napravljen u Goheungu u Koreji 2015., s 21.000 listova algi."
  },
  "han_river_swim": {
   "exact": {
@@ -4805,7 +4805,7 @@
    "you": "Uspjelo ti je prijeći noćnu tržnicu u ulici Raohe više od {n} puta s kraja na kraj.",
    "me": "Uspjelo mi je prijeći noćnu tržnicu u ulici Raohe više od {n} puta s kraja na kraj."
   },
-  "detail": "Oko 2.000 stopa, ako ne staneš po pecivo s paprom. A stalo bi ti se."
+  "detail": "Oko 600 metara, ako ne staneš po pecivo s paprom. A stalo bi ti se."
  },
  "sun_moon_lake_swim": {
   "exact": {
@@ -4856,7 +4856,7 @@
    "you": "Uspjelo ti je preplivati udaljenost prijelaza jezera Sunca i Mjeseca više od {n} puta.",
    "me": "Uspjelo mi je preplivati udaljenost prijelaza jezera Sunca i Mjeseca više od {n} puta."
   },
-  "detail": "Na pravom su plutajuće platforme svake 164 stope, s grickalicama. Kod tebe ih je možda bilo manje."
+  "detail": "Na pravom su plutajuće platforme svakih 50 metara, s grickalicama. Kod tebe ih je možda bilo manje."
  },
  "maokong_gondola": {
   "exact": {
@@ -5217,7 +5217,7 @@
    "you": "Uspjelo ti je popeti se na visinu ženevskog vodoskoka Jet d'Eau više od {n} puta.",
    "me": "Uspjelo mi je popeti se na visinu ženevskog vodoskoka Jet d'Eau više od {n} puta."
   },
-  "detail": "Voda kreće brzinom od 124 milje na sat, pa se vrati dolje. Kod tebe je bilo više razuma."
+  "detail": "Voda kreće brzinom od 200 km na sat, pa se vrati dolje. Kod tebe je bilo više razuma."
  },
  "zuidplaspolder_to_sea_level": {
   "exact": {
@@ -5323,7 +5323,7 @@
    "you": "Uspjelo ti je popeti se otprilike na visinu brda Vaalserberg, vrha kopnene Nizozemske.",
    "me": "Uspjelo mi je popeti se otprilike na visinu brda Vaalserberg, vrha kopnene Nizozemske."
   },
-  "detail": "1.058 stopa. Nizozemci to zovu planinom i nitko nema srca raspravljati."
+  "detail": "322 metra. Nizozemci to zovu planinom i nitko nema srca raspravljati."
  },
  "nescio_bridge": {
   "exact": {
@@ -5480,7 +5480,7 @@
    "you": "Uspjelo ti je preplivati udaljenost velikog švedskog riječnog plivanja Vansbrosimningen više od {n} puta.",
    "me": "Uspjelo mi je preplivati udaljenost velikog švedskog riječnog plivanja Vansbrosimningen više od {n} puta."
   },
-  "detail": "Pravi je oko 1,2 milje niz struju, pa 0,6 uz nju. Valjda radi ravnoteže."
+  "detail": "Pravi je oko 2 kilometra niz struju, pa 1 uz nju. Valjda radi ravnoteže."
  },
  "avesta_dala_horse": {
   "exact": {
@@ -5535,7 +5535,7 @@
    "you": "Uspjelo ti je popeti se otprilike na visinu najvećeg konjića Dala na svijetu.",
    "me": "Uspjelo mi je popeti se otprilike na visinu najvećeg konjića Dala na svijetu."
   },
-  "detail": "Visok 43 stope i težak oko 74 tone, većinom beton. Nije onaj koji prodaju u zračnoj luci."
+  "detail": "Visok 13 metara i težak oko 67 tona, većinom beton. Nije onaj koji prodaju u zračnoj luci."
  },
  "turning_torso_height": {
   "exact": {
@@ -5641,7 +5641,7 @@
    "you": "Uspjelo ti je stići do prve juhe od borovnica na velikoj švedskoj skijaškoj utrci Vasaloppet više od {n} puta.",
    "me": "Uspjelo mi je stići do prve juhe od borovnica na velikoj švedskoj skijaškoj utrci Vasaloppet više od {n} puta."
   },
-  "detail": "Nakon 15 milja. Na kontrolnoj točki prije nje nema juhe, što djeluje okrutno."
+  "detail": "Nakon 24 kilometra. Na kontrolnoj točki prije toga nema juhe, što djeluje okrutno."
  },
  "norwegian_mil": {
   "exact": {
@@ -5692,7 +5692,7 @@
    "you": "Uspjelo ti je prijeći jednu norvešku milju više od {n} puta.",
    "me": "Uspjelo mi je prijeći jednu norvešku milju više od {n} puta."
   },
-  "detail": "To je 6,2 milje. Kad Norvežanin kaže „samo milja odavde“, raspitaj se."
+  "detail": "To je 10 kilometara. Kad Norvežanin kaže „samo milja odavde“, raspitaj se."
  },
  "vikersund_hill_record": {
   "exact": {
@@ -5743,7 +5743,7 @@
    "you": "Uspjelo ti je prijeći više od {n} puta koliko iznosi najdulji skijaški skok na Vikersundu.",
    "me": "Uspjelo mi je prijeći više od {n} puta koliko iznosi najdulji skijaški skok na Vikersundu."
   },
-  "detail": "832 stope, sve po zraku. Kod tebe je tlo ostalo u igri."
+  "detail": "253,5 metra, sve po zraku. Kod tebe je tlo ostalo u igri."
  },
  "floyen_climb": {
   "exact": {
@@ -5900,7 +5900,7 @@
    "you": "Uspjelo ti je popeti se otprilike na visinu danske Nebeske planine.",
    "me": "Uspjelo mi je popeti se otprilike na visinu danske Nebeske planine."
   },
-  "detail": "482 stope nadmorske visine. U Danskoj je to nebo."
+  "detail": "147 metara nadmorske visine. U Danskoj je to nebo."
  },
  "rundetaarn_spiral_ramp": {
   "exact": {
@@ -5951,7 +5951,7 @@
    "you": "Uspjelo ti je prijeći duljinu spiralne rampe u Okruglom tornju u Kopenhagenu više od {n} puta.",
    "me": "Uspjelo mi je prijeći duljinu spiralne rampe u Okruglom tornju u Kopenhagenu više od {n} puta."
   },
-  "detail": "Više od sedam zavoja do vrha tornja od 115 stopa. Nisu se žurili."
+  "detail": "Više od sedam zavoja do vrha tornja od 35 metara. Nisu se žurili."
  },
  "little_mermaid_stack": {
   "multiple": {
@@ -6084,7 +6084,7 @@
    "you": "Uspjelo ti je prijeći jedan poronkusema: koliko sob prijeđe između dvije stanke za mokrenje više od {n} puta.",
    "me": "Uspjelo mi je prijeći jedan poronkusema: koliko sob prijeđe između dvije stanke za mokrenje više od {n} puta."
   },
-  "detail": "Prava stara finska mjera: najviše oko 4,7 milja, manje po dubokom snijegu. Za ovu aplikaciju nije konzultiran nijedan sob."
+  "detail": "Prava stara finska mjera: najviše oko 7,5 kilometra, manje po dubokom snijegu. Za ovu aplikaciju nije konzultiran nijedan sob."
  },
  "wife_carrying_track": {
   "exact": {
@@ -6135,7 +6135,7 @@
    "you": "Uspjelo ti je prijeći stazu svjetskog prvenstva u nošenju žena više od {n} puta.",
    "me": "Uspjelo mi je prijeći stazu svjetskog prvenstva u nošenju žena više od {n} puta."
   },
-  "detail": "832 stope i bazen dubok oko 3 stope, s putnicom. Za tebe je oboje bilo po želji."
+  "detail": "253,5 metra i bazen dubok oko 1 metar, s putnicom. Za tebe je oboje bilo po želji."
  },
  "helsinki_stadium_tower": {
   "exact": {
@@ -6190,7 +6190,7 @@
    "you": "Uspjelo ti je popeti se otprilike na visinu tornja Olimpijskog stadiona u Helsinkiju.",
    "me": "Uspjelo mi je popeti se otprilike na visinu tornja Olimpijskog stadiona u Helsinkiju."
   },
-  "detail": "239 stopa: jednako pobjedničkom hicu kopljem na Igrama 1932. Finci koplje shvaćaju ozbiljno."
+  "detail": "72,71 metra: jednako pobjedničkom hicu kopljem na Igrama 1932. Finci koplje shvaćaju ozbiljno."
  },
  "phone_throw_record": {
   "exact": {
@@ -6241,7 +6241,7 @@
    "you": "Uspjelo ti je prijeći više od {n} puta koliko iznosi svjetski rekord u bacanju mobitela.",
    "me": "Uspjelo mi je prijeći više od {n} puta koliko iznosi svjetski rekord u bacanju mobitela."
   },
-  "detail": "362 stope. Sport je krenuo u Finskoj 2000. Svoj mobitel ipak čuvaj."
+  "detail": "110 metara. Sport je krenuo u Finskoj 2000. Svoj mobitel ipak čuvaj."
  },
  "longest_baguette": {
   "exact": {
@@ -6292,7 +6292,7 @@
    "you": "Uspjelo ti je prijeći najdulji baget na svijetu više od {n} puta s kraja na kraj.",
    "me": "Uspjelo mi je prijeći najdulji baget na svijetu više od {n} puta s kraja na kraj."
   },
-  "detail": "461 stopa, ispečen u Suresnesu 2024. Ne stane u košaru bicikla."
+  "detail": "140,5 metra, ispečen u Suresnesu 2024. Ne stane u košaru bicikla."
  },
  "montmartre_funicular_climb": {
   "exact": {
@@ -6449,7 +6449,7 @@
    "you": "Uspjelo ti je prijeći cijelu duljinu podzemnog grada u Montréalu više od {n} puta.",
    "me": "Uspjelo mi je prijeći cijelu duljinu podzemnog grada u Montréalu više od {n} puta."
   },
-  "detail": "Oko 20 milja tunela, a gradili su ih ljudi koji su upoznali veljaču."
+  "detail": "Oko 32 kilometra tunela, a gradili su ih ljudi koji su upoznali veljaču."
  },
  "montreal_circuit_lap": {
   "exact": {
@@ -6555,54 +6555,54 @@
  },
  "naples_longest_pizza": {
   "exact": {
-   "you": "Uspjelo ti je prijeći napuljsku pizzu dugu milju s kraja na kraj.",
-   "me": "Uspjelo mi je prijeći napuljsku pizzu dugu milju s kraja na kraj."
+   "you": "Uspjelo ti je prijeći napuljsku pizzu dugu gotovo 2 km s kraja na kraj.",
+   "me": "Uspjelo mi je prijeći napuljsku pizzu dugu gotovo 2 km s kraja na kraj."
   },
   "almost": {
-   "you": "Umalo ti je uspjelo prijeći napuljsku pizzu dugu milju s kraja na kraj.",
-   "me": "Umalo mi je uspjelo prijeći napuljsku pizzu dugu milju s kraja na kraj."
+   "you": "Umalo ti je uspjelo prijeći napuljsku pizzu dugu gotovo 2 km s kraja na kraj.",
+   "me": "Umalo mi je uspjelo prijeći napuljsku pizzu dugu gotovo 2 km s kraja na kraj."
   },
   "multiple": {
    "you": {
     "plural": {
-     "one": "Uspjelo ti je prijeći napuljsku pizzu dugu milju {n} put s kraja na kraj.",
-     "few": "Uspjelo ti je prijeći napuljsku pizzu dugu milju {n} puta s kraja na kraj.",
-     "other": "Uspjelo ti je prijeći napuljsku pizzu dugu milju {n} puta s kraja na kraj."
+     "one": "Uspjelo ti je prijeći napuljsku pizzu dugu gotovo 2 km {n} put s kraja na kraj.",
+     "few": "Uspjelo ti je prijeći napuljsku pizzu dugu gotovo 2 km {n} puta s kraja na kraj.",
+     "other": "Uspjelo ti je prijeći napuljsku pizzu dugu gotovo 2 km {n} puta s kraja na kraj."
     }
    },
    "me": {
     "plural": {
-     "one": "Uspjelo mi je prijeći napuljsku pizzu dugu milju {n} put s kraja na kraj.",
-     "few": "Uspjelo mi je prijeći napuljsku pizzu dugu milju {n} puta s kraja na kraj.",
-     "other": "Uspjelo mi je prijeći napuljsku pizzu dugu milju {n} puta s kraja na kraj."
+     "one": "Uspjelo mi je prijeći napuljsku pizzu dugu gotovo 2 km {n} put s kraja na kraj.",
+     "few": "Uspjelo mi je prijeći napuljsku pizzu dugu gotovo 2 km {n} puta s kraja na kraj.",
+     "other": "Uspjelo mi je prijeći napuljsku pizzu dugu gotovo 2 km {n} puta s kraja na kraj."
     }
    }
   },
   "almost_multiple": {
    "you": {
     "plural": {
-     "one": "Umalo ti je uspjelo prijeći napuljsku pizzu dugu milju {n} put s kraja na kraj.",
-     "few": "Umalo ti je uspjelo prijeći napuljsku pizzu dugu milju {n} puta s kraja na kraj.",
-     "other": "Umalo ti je uspjelo prijeći napuljsku pizzu dugu milju {n} puta s kraja na kraj."
+     "one": "Umalo ti je uspjelo prijeći napuljsku pizzu dugu gotovo 2 km {n} put s kraja na kraj.",
+     "few": "Umalo ti je uspjelo prijeći napuljsku pizzu dugu gotovo 2 km {n} puta s kraja na kraj.",
+     "other": "Umalo ti je uspjelo prijeći napuljsku pizzu dugu gotovo 2 km {n} puta s kraja na kraj."
     }
    },
    "me": {
     "plural": {
-     "one": "Umalo mi je uspjelo prijeći napuljsku pizzu dugu milju {n} put s kraja na kraj.",
-     "few": "Umalo mi je uspjelo prijeći napuljsku pizzu dugu milju {n} puta s kraja na kraj.",
-     "other": "Umalo mi je uspjelo prijeći napuljsku pizzu dugu milju {n} puta s kraja na kraj."
+     "one": "Umalo mi je uspjelo prijeći napuljsku pizzu dugu gotovo 2 km {n} put s kraja na kraj.",
+     "few": "Umalo mi je uspjelo prijeći napuljsku pizzu dugu gotovo 2 km {n} puta s kraja na kraj.",
+     "other": "Umalo mi je uspjelo prijeći napuljsku pizzu dugu gotovo 2 km {n} puta s kraja na kraj."
     }
    }
   },
   "more": {
-   "you": "Uspjelo ti je prijeći napuljsku pizzu dugu milju s kraja na kraj, i više od toga.",
-   "me": "Uspjelo mi je prijeći napuljsku pizzu dugu milju s kraja na kraj, i više od toga."
+   "you": "Uspjelo ti je prijeći napuljsku pizzu dugu gotovo 2 km s kraja na kraj, i više od toga.",
+   "me": "Uspjelo mi je prijeći napuljsku pizzu dugu gotovo 2 km s kraja na kraj, i više od toga."
   },
   "more_multiple": {
-   "you": "Uspjelo ti je prijeći napuljsku pizzu dugu milju više od {n} puta s kraja na kraj.",
-   "me": "Uspjelo mi je prijeći napuljsku pizzu dugu milju više od {n} puta s kraja na kraj."
+   "you": "Uspjelo ti je prijeći napuljsku pizzu dugu gotovo 2 km više od {n} puta s kraja na kraj.",
+   "me": "Uspjelo mi je prijeći napuljsku pizzu dugu gotovo 2 km više od {n} puta s kraja na kraj."
   },
-  "detail": "Napravilo ju je 250 kuhara na obali 2016. Kalifornija je poslije napravila 253 stope dulju. Napulj o kori nije komentirao."
+  "detail": "Napravilo ju je 250 kuhara na obali 2016. Kalifornija je poslije napravila 77 metara dulju. Napulj o kori nije komentirao."
  },
  "venetian_gondola_length": {
   "multiple": {
@@ -6723,7 +6723,7 @@
    "you": "Uspjelo ti je preplivati dovoljno do otočića Santa Clara u San Sebastiánu više od {n} puta.",
    "me": "Uspjelo mi je preplivati dovoljno do otočića Santa Clara u San Sebastiánu više od {n} puta."
   },
-  "detail": "Plaža na otoku duga je manje od 100 stopa, zato nekome čuvaj mjesto."
+  "detail": "Plaža na otoku duga je manje od 30 metara, zato nekome čuvaj mjesto."
  },
  "vizcaya_bridge_length": {
   "exact": {
@@ -6931,7 +6931,7 @@
    "you": "Uspjelo ti je prijeći duljinu divovskog sendviča iz Ciudad de Méxica više od {n} puta.",
    "me": "Uspjelo mi je prijeći duljinu divovskog sendviča iz Ciudad de Méxica više od {n} puta."
   },
-  "detail": "328 stopa i oko 1,7 tona, napravljen 2026. Salveta je valjda bila uključena."
+  "detail": "100 metara i oko 1,5 tona, napravljen 2026. Salveta je valjda bila uključena."
  },
  "cablebus_line2_length": {
   "exact": {
@@ -7033,7 +7033,7 @@
    "you": "Uspjelo ti je prijeći više od {n} puta koliko monarh leptir na seobi prijeđe u danu.",
    "me": "Uspjelo mi je prijeći više od {n} puta koliko monarh leptir na seobi prijeđe u danu."
   },
-  "detail": "Može 50 do 100 milja na dan, na nektaru i bez prtljage."
+  "detail": "Može 80 do 160 kilometara na dan, na nektaru i bez prtljage."
  },
  "angel_independencia_height": {
   "exact": {
@@ -7139,7 +7139,7 @@
    "you": "Uspjelo ti je prijeći cijelu duljinu avenije sambe u Riju više od {n} puta.",
    "me": "Uspjelo mi je prijeći cijelu duljinu avenije sambe u Riju više od {n} puta."
   },
-  "detail": "Oko 2.300 stopa avenije. Perje nije obavezno."
+  "detail": "Oko 700 metara avenije. Perje nije obavezno."
  },
  "elevador_lacerda_height": {
   "exact": {
@@ -7351,7 +7351,7 @@
    "you": "Uspjelo ti je popeti se otprilike na visinu rekordnog vala na kojem se surfalo u Nazaréu.",
    "me": "Uspjelo mi je popeti se otprilike na visinu rekordnog vala na kojem se surfalo u Nazaréu."
   },
-  "detail": "Službeni rekord je 86 stopa, iz 2020. Stube barem miruju, što pomaže."
+  "detail": "Službeni rekord je 26 metara, iz 2020. Stube barem miruju, što pomaže."
  },
  "arouca_516_bridge": {
   "exact": {
@@ -7402,7 +7402,7 @@
    "you": "Uspjelo ti je prijeći divovski viseći most u Arouci u Portugalu više od {n} puta.",
    "me": "Uspjelo mi je prijeći divovski viseći most u Arouci u Portugalu više od {n} puta."
   },
-  "detail": "Visi 574 stope iznad rijeke. Zove se 516 jer je dug 516 metara. Praktični ljudi."
+  "detail": "Visi 175 metara iznad rijeke. Zove se 516 jer je dug 516 metara. Praktični ljudi."
  },
  "transpraia_beach_train": {
   "exact": {
@@ -7523,7 +7523,7 @@
     }
    }
   },
-  "detail": "Duga je 13 inča. Rekord je dvije minute. Nije ti trebala ni zelena salata."
+  "detail": "Duga je 33 centimetra. Rekord je dvije minute. Nije ti trebala ni zelena salata."
  },
  "papa_westray_flight": {
   "exact": {
@@ -7676,7 +7676,7 @@
    "you": "Uspjelo ti je prijeći više od {n} puta koliko vombat prijeđe u velikom noćnom izlasku.",
    "me": "Uspjelo mi je prijeći više od {n} puta koliko vombat prijeđe u velikom noćnom izlasku."
   },
-  "detail": "Do 2 milje, uglavnom grickajući travu po mraku. Bez osude u oba slučaja."
+  "detail": "Do 3 kilometra, uglavnom grickajući travu po mraku. Bez osude u oba slučaja."
  },
  "busselton_jetty_length": {
   "exact": {
@@ -7782,7 +7782,7 @@
    "you": "Uspjelo ti je popeti se otprilike na visinu divovske betonske ovce u Australiji.",
    "me": "Uspjelo mi je popeti se otprilike na visinu divovske betonske ovce u Australiji."
   },
-  "detail": "Big Merino u Goulburnu teži 107 tona. Ne pokušavaj ga šišati."
+  "detail": "Big Merino u Goulburnu teži 97 t. Ne pokušavaj ga šišati."
  },
  "pier_to_pub_swim": {
   "exact": {
@@ -7833,7 +7833,7 @@
    "you": "Uspjelo ti je preplivati udaljenost australske utrke Pier to Pub više od {n} puta.",
    "me": "Uspjelo mi je preplivati udaljenost australske utrke Pier to Pub više od {n} puta."
   },
-  "detail": "Tri četvrtine milje u moru kod Lornea. Možda najjasniji cilj u sportu."
+  "detail": "Oko 1,2 km u moru kod Lornea. Možda najjasniji cilj u sportu."
  },
  "duquesne_incline_climb": {
   "exact": {
@@ -7884,7 +7884,7 @@
    "you": "Uspjelo ti je popeti se više od {n} puta koliko se penje uspinjača Duquesne u Pittsburghu.",
    "me": "Uspjelo mi je popeti se više od {n} puta koliko se penje uspinjača Duquesne u Pittsburghu."
   },
-  "detail": "Otvorena 1877. i još vozi gore-dolje istih 400 stopa. Čini se zadovoljna pogledom."
+  "detail": "Otvorena 1877. i još vozi gore-dolje istih 122 metra. Čini se zadovoljna pogledom."
  },
  "ice_resurfacer_trip": {
   "exact": {
@@ -7935,7 +7935,7 @@
    "you": "Uspjelo ti je prijeći više od {n} puta koliko stroj za led prijeđe u jednom izlasku.",
    "me": "Uspjelo mi je prijeći više od {n} puta koliko stroj za led prijeđe u jednom izlasku."
   },
-  "detail": "Pri svakom izlasku prijeđe oko tri četvrtine milje, a nekako ga svi gledaju."
+  "detail": "Pri svakom izlasku prijeđe oko 1,2 km, a nekako ga svi gledaju."
  },
  "space_karman_line": {
   "exact": {
@@ -7946,7 +7946,7 @@
    "you": "Ravno uvis, to bi te dovelo gotovo u svemir.",
    "me": "Ravno uvis, to bi me dovelo gotovo u svemir."
   },
-  "detail": "Po uobičajenoj definiciji svemir počinje na 62 milje visine. Mnogima je more dalje."
+  "detail": "Po uobičajenoj definiciji svemir počinje na 100 kilometara visine. Mnogima je more dalje."
  },
  "jet_cruise_altitude": {
   "exact": {
@@ -8070,7 +8070,7 @@
    "you": "Ravno uvis, to je više od {n} puta visina najvišeg zabilježenog leta ptice.",
    "me": "Ravno uvis, to je više od {n} puta visina najvišeg zabilježenog leta ptice."
   },
-  "detail": "Rüppellov strvinar na 37.100 stopa, uz vrlo malo konkurencije."
+  "detail": "Rüppellov strvinar na 11.300 metara, uz vrlo malo konkurencije."
  },
  "everest_height_as_distance": {
   "exact": {
@@ -8121,7 +8121,7 @@
    "you": "Uspravljena, tvoja udaljenost doseže više od {n} puta visinu Mount Everesta.",
    "me": "Uspravljena, moja udaljenost doseže više od {n} puta visinu Mount Everesta."
   },
-  "detail": "29.032 stope nadmorske visine, kako su 2020. dogovorili Nepal i Kina."
+  "detail": "8.849 metara nadmorske visine, kako su 2020. dogovorili Nepal i Kina."
  },
  "cirrus_clouds": {
   "exact": {
@@ -8263,7 +8263,7 @@
    "you": "Ravno dolje, to je više od {n} puta cijeli osunčani dio mora.",
    "me": "Ravno dolje, to je više od {n} puta cijeli osunčani dio mora."
   },
-  "detail": "Ispod 660 stopa premalo je svjetla za biljke. Ponesi knjigu i svjetiljku."
+  "detail": "Ispod 200 metara premalo je svjetla za biljke. Ponesi knjigu i svjetiljku."
  },
  "deepest_whale_dive": {
   "exact": {
@@ -8314,7 +8314,7 @@
    "you": "Ravno dolje, to je više od {n} puta dubina najdubljeg zabilježenog zarona kita.",
    "me": "Ravno dolje, to je više od {n} puta dubina najdubljeg zabilježenog zarona kita."
   },
-  "detail": "Jedan Cuvierov kljunati kit, jedan udah, 9.816 stopa. Onda se morao vratiti gore."
+  "detail": "Jedan Cuvierov kljunati kit, jedan udah, 2.992 metra. Onda se morao vratiti gore."
  },
  "average_ocean_depth": {
   "exact": {
@@ -8361,7 +8361,7 @@
    "you": "Ravno dolje, to je više od {n} puta dubina prosječnog oceana.",
    "me": "Ravno dolje, to je više od {n} puta dubina prosječnog oceana."
   },
-  "detail": "Nijedan ocean nije prosječan, naravno. Ali da jest, 12.080 stopa."
+  "detail": "Nijedan ocean nije prosječan, naravno. Ali da jest, 3.682 metra."
  },
  "challenger_deep": {
   "exact": {
@@ -8482,7 +8482,7 @@
     }
    }
   },
-  "detail": "Svaka ima oko 14 inča, najviše što službena pravila dopuštaju. Pravila ne poznaju extra veliku."
+  "detail": "Svaka ima oko 35 centimetara, najviše što službena pravila dopuštaju. Pravila ne poznaju extra veliku."
  },
  "shortest_legal_bananas": {
   "multiple": {
@@ -8501,7 +8501,7 @@
     }
    }
   },
-  "detail": "Svaka ima 5,5 inča. Da, za banane postoje pravila."
+  "detail": "Svaka ima 14 centimetara. Da, za banane postoje pravila."
  },
  "spaghetti_end_to_end": {
   "multiple": {
@@ -8520,7 +8520,7 @@
     }
    }
   },
-  "detail": "Svaka ima 10 inča i nijedna nije prelomljena na pola. Nismo čudovišta."
+  "detail": "Svaka ima 25 centimetara i nijedna nije prelomljena na pola. Nismo čudovišta."
  },
  "dna_in_one_cell": {
   "multiple": {
@@ -8539,7 +8539,7 @@
     }
    }
   },
-  "detail": "Oko 6,5 stopa po stanici, a imaš bilijune stanica. Bez žurbe."
+  "detail": "Oko 2 metra po stanici, a imaš bilijune stanica. Bez žurbe."
  },
  "light_microsecond": {
   "multiple": {
@@ -8768,7 +8768,7 @@
    "you": "Uspjelo ti je prijeći cijelu duljinu jednog Marsova mjeseca više od {n} puta.",
    "me": "Uspjelo mi je prijeći cijelu duljinu jednog Marsova mjeseca više od {n} puta."
   },
-  "detail": "Fobos je dug 17 milja i oblikom sliči krumpiru. NASA-ine riječi, ne naše."
+  "detail": "Fobos je dug 27 kilometara i oblikom sliči krumpiru. NASA-ine riječi, ne naše."
  },
  "neutron_star_width": {
   "exact": {
@@ -8841,7 +8841,7 @@
    "you": "Ravno uvis, to bi te dovelo gotovo na petinu puta do svemira.",
    "me": "Ravno uvis, to bi me dovelo gotovo na petinu puta do svemira."
   },
-  "detail": "Svemir počinje na oko 62 milje. Bliže od većine vikend izleta."
+  "detail": "Svemir počinje na oko 100 kilometara. Bliže od većine vikend izleta."
  },
  "space_three_quarters": {
   "exact": {
@@ -8852,7 +8852,7 @@
    "you": "Ravno uvis, to bi te dovelo gotovo na tri četvrtine puta do svemira.",
    "me": "Ravno uvis, to bi me dovelo gotovo na tri četvrtine puta do svemira."
   },
-  "detail": "Svemir počinje na oko 62 milje. Nebo je odavde gotovo crno."
+  "detail": "Svemir počinje na oko 100 kilometara. Nebo je odavde gotovo crno."
  },
  "space_tenth": {
   "exact": {
@@ -8863,7 +8863,7 @@
    "you": "Ravno uvis, to bi te dovelo gotovo na desetinu puta do svemira.",
    "me": "Ravno uvis, to bi me dovelo gotovo na desetinu puta do svemira."
   },
-  "detail": "Svemir počinje na oko 62 milje. To je bliže nego što misliš."
+  "detail": "Svemir počinje na oko 100 kilometara. To je bliže nego što misliš."
  },
  "space_quarter": {
   "exact": {
@@ -8874,7 +8874,7 @@
    "you": "Ravno uvis, to bi te dovelo gotovo na četvrtinu puta do svemira.",
    "me": "Ravno uvis, to bi me dovelo gotovo na četvrtinu puta do svemira."
   },
-  "detail": "Svemir počinje na oko 62 milje. Zasad bez gužve."
+  "detail": "Svemir počinje na oko 100 kilometara. Zasad bez gužve."
  },
  "space_third": {
   "exact": {
@@ -8885,7 +8885,7 @@
    "you": "Ravno uvis, to bi te dovelo gotovo na trećinu puta do svemira.",
    "me": "Ravno uvis, to bi me dovelo gotovo na trećinu puta do svemira."
   },
-  "detail": "Svemir počinje na oko 62 milje. Još ima vremena za povratak."
+  "detail": "Svemir počinje na oko 100 kilometara. Još ima vremena za povratak."
  },
  "space_half": {
   "exact": {
@@ -8896,6 +8896,6 @@
    "you": "Ravno uvis, to bi te dovelo gotovo na pola puta do svemira.",
    "me": "Ravno uvis, to bi me dovelo gotovo na pola puta do svemira."
   },
-  "detail": "Svemir počinje na oko 62 milje. Vrijeme i ptice ostali su iza tebe."
+  "detail": "Svemir počinje na oko 100 kilometara. Vrijeme i ptice ostali su iza tebe."
  }
 }

@@ -132,7 +132,7 @@
    "you": "Máš za sebou víc než {n}krát celý zápas záložníka.",
    "me": "Mám za sebou víc než {n}krát celý zápas záložníka."
   },
-  "detail": "Průměr profesionální ligy. Střední obránci naběhali asi 5,7 míle."
+  "detail": "Průměr profesionální ligy. Střední obránci naběhali asi 9,2 kilometru."
  },
  "tennis_match": {
   "exact": {
@@ -186,7 +186,7 @@
    "you": "Máš za sebou víc než {n}krát jezero Loch Ness od konce ke konci.",
    "me": "Mám za sebou víc než {n}krát jezero Loch Ness od konce ke konci."
   },
-  "detail": "Asi 22,4 míle od konce ke konci."
+  "detail": "Asi 36 kilometrů od konce ke konci."
  },
  "channel_width": {
   "exact": {
@@ -260,8 +260,8 @@
    "me": "Mám za sebou skoro {n}krát výstup, který lodě dělají v Panamském průplavu."
   },
   "more": {
-   "you": "Máš za sebou výstup, který lodě dělají v Panamském průplavu a ještě kousek.",
-   "me": "Mám za sebou výstup, který lodě dělají v Panamském průplavu a ještě kousek."
+   "you": "Máš za sebou výstup, který lodě dělají v Panamském průplavu, a ještě kousek.",
+   "me": "Mám za sebou výstup, který lodě dělají v Panamském průplavu, a ještě kousek."
   },
   "more_multiple": {
    "you": "Máš za sebou víc než {n}krát výstup, který lodě dělají v Panamském průplavu.",
@@ -653,7 +653,7 @@
    "you": "Máš za sebou víc než {n}krát délku basketbalového hřiště na vozíku.",
    "me": "Mám za sebou víc než {n}krát délku basketbalového hřiště na vozíku."
   },
-  "detail": "Asi 94 stop. Mezinárodní hřiště měří 92 stop."
+  "detail": "Asi 28,7 metru. Mezinárodní hřiště měří 28 metrů."
  },
  "wheel_track_lap": {
   "exact": {
@@ -792,7 +792,7 @@
    "you": "Máš za sebou zhruba výšku Kolosea.",
    "me": "Mám za sebou zhruba výšku Kolosea."
   },
-  "detail": "Zveřejněné údaje uvádějí 158, 159 nebo 164 stop."
+  "detail": "Zveřejněné údaje uvádějí 48, 48,5 nebo 50 metrů."
  },
  "eiffel_top_floor": {
   "exact": {
@@ -819,7 +819,7 @@
    "you": "Máš za sebou víc než {n}krát výšku nejvyššího patra Eiffelovy věže.",
    "me": "Mám za sebou víc než {n}krát výšku nejvyššího patra Eiffelovy věže."
   },
-  "detail": "Nejvyšší patro pro návštěvníky, ne špička ve výšce 1 083 stop."
+  "detail": "Nejvyšší patro pro návštěvníky, ne špička ve výšce 330 metrů."
  },
  "apollo11_whole_walk": {
   "exact": {
@@ -846,7 +846,7 @@
    "you": "Máš za sebou víc než {n}krát celou vycházku Apolla 11 po Měsíci.",
    "me": "Mám za sebou víc než {n}krát celou vycházku Apolla 11 po Měsíci."
   },
-  "detail": "Asi 0,6 míle, všechno, co posádka na Měsíci ušla."
+  "detail": "Asi 1 kilometr, všechno, co posádka na Měsíci ušla."
  },
  "jp_yamanote_loop": {
   "exact": {
@@ -1062,7 +1062,7 @@
    "you": "Máš za sebou víc než {n}krát délku gimbapu srolovaného 1 535 lidmi.",
    "me": "Mám za sebou víc než {n}krát délku gimbapu srolovaného 1 535 lidmi."
   },
-  "detail": "Opravdu existoval: 4 409 stop dlouhý, vyrobený v korejském Gohengu v roce 2015 z 21 000 plátů řasy."
+  "detail": "Opravdu existoval: 1 344 metrů dlouhý, vyrobený v korejském Gohengu v roce 2015 z 21 000 plátů řasy."
  },
  "han_river_swim": {
   "exact": {
@@ -1116,7 +1116,7 @@
    "you": "Máš za sebou víc než {n}krát noční trh Raohe od jednoho konce k druhému.",
    "me": "Mám za sebou víc než {n}krát noční trh Raohe od jednoho konce k druhému."
   },
-  "detail": "Asi 2 000 stop, pokud se nezastavíš na pepřovou buchtu. Zastavíš se."
+  "detail": "Asi 600 metrů, pokud se nezastavíš na pepřovou buchtu. Zastavíš se."
  },
  "sun_moon_lake_swim": {
   "exact": {
@@ -1143,7 +1143,7 @@
    "you": "Máš za sebou víc než {n}krát vzdálenost přeplavání jezera Slunce a Měsíce.",
    "me": "Mám za sebou víc než {n}krát vzdálenost přeplavání jezera Slunce a Měsíce."
   },
-  "detail": "Na tom skutečném jsou každých 164 stop plovoucí plošiny s občerstvením. Tobě se jich možná dostalo méně."
+  "detail": "Na tom skutečném jsou každých 50 metrů plovoucí plošiny s občerstvením. Tobě se jich možná dostalo méně."
  },
  "maokong_gondola": {
   "exact": {
@@ -1336,7 +1336,7 @@
    "you": "Máš za sebou víc než {n}krát výšku ženevské fontány Jet d'Eau.",
    "me": "Mám za sebou víc než {n}krát výšku ženevské fontány Jet d'Eau."
   },
-  "detail": "Voda vyletí rychlostí 124 mil za hodinu a pak zase spadne. Od tebe to bylo rozumnější."
+  "detail": "Voda vyletí rychlostí 200 kilometrů za hodinu a pak zase spadne. Od tebe to bylo rozumnější."
  },
  "zuidplaspolder_to_sea_level": {
   "exact": {
@@ -1394,7 +1394,7 @@
    "you": "Máš za sebou zhruba výšku nizozemského vrchu Vaalserberg.",
    "me": "Mám za sebou zhruba výšku nizozemského vrchu Vaalserberg."
   },
-  "detail": "1 058 stop. Nizozemci tomu říkají hora a nikdo nemá to srdce se přít."
+  "detail": "322 metrů. Nizozemci tomu říkají hora a nikdo nemá to srdce se přít."
  },
  "nescio_bridge": {
   "exact": {
@@ -1479,7 +1479,7 @@
    "you": "Máš za sebou víc než {n}krát vzdálenost velkého švédského říčního plavání Vansbrosimningen.",
    "me": "Mám za sebou víc než {n}krát vzdálenost velkého švédského říčního plavání Vansbrosimningen."
   },
-  "detail": "Ten skutečný závod je asi 1,2 míle po proudu a pak 0,6 proti němu. Asi pro rovnováhu."
+  "detail": "Ten skutečný závod je asi 1,9 kilometru po proudu a pak 1 kilometr proti němu. Asi pro rovnováhu."
  },
  "turning_torso_height": {
   "exact": {
@@ -1537,7 +1537,7 @@
    "you": "Máš za sebou víc než {n}krát cestu k první borůvkové polévce na Vasově běhu.",
    "me": "Mám za sebou víc než {n}krát cestu k první borůvkové polévce na Vasově běhu."
   },
-  "detail": "15 mil od startu. Na kontrole před ní polévka není, což působí nevlídně."
+  "detail": "24 kilometrů od startu. Na kontrole před ní polévka není, což působí nevlídně."
  },
  "norwegian_mil": {
   "exact": {
@@ -1564,7 +1564,7 @@
    "you": "Máš za sebou víc než {n}krát norskou míli.",
    "me": "Mám za sebou víc než {n}krát norskou míli."
   },
-  "detail": "To je 6,2 míle. Když Nor řekne „je to jen míle“, ptej se dál."
+  "detail": "To je 10 kilometrů. Když Nor řekne „je to jen míle“, ptej se dál."
  },
  "vikersund_hill_record": {
   "exact": {
@@ -1591,7 +1591,7 @@
    "you": "Máš za sebou víc než {n}krát délku nejdelšího skoku na lyžích ve Vikersundu.",
    "me": "Mám za sebou víc než {n}krát délku nejdelšího skoku na lyžích ve Vikersundu."
   },
-  "detail": "832 stop, a to celé ve vzduchu. Tobě zůstala zem pod nohama."
+  "detail": "254 metrů, a to celé ve vzduchu. Tobě zůstala zem pod nohama."
  },
  "floyen_climb": {
   "exact": {
@@ -1676,7 +1676,7 @@
    "you": "Máš za sebou zhruba výšku dánské „Nebeské hory“.",
    "me": "Mám za sebou zhruba výšku dánské „Nebeské hory“."
   },
-  "detail": "482 stop nad mořem. V Dánsku je to nebe."
+  "detail": "147 metrů nad mořem. V Dánsku je to nebe."
  },
  "rundetaarn_spiral_ramp": {
   "exact": {
@@ -1703,7 +1703,7 @@
    "you": "Máš za sebou víc než {n}krát délku spirálové rampy v kodaňské Kulaté věži.",
    "me": "Mám za sebou víc než {n}krát délku spirálové rampy v kodaňské Kulaté věži."
   },
-  "detail": "Víc než sedm otáček na věž vysokou 115 stop. Nikam nespěchali."
+  "detail": "Víc než sedm otáček na věž vysokou 35 metrů. Nikam nespěchali."
  },
  "christiansborg_swim": {
   "exact": {
@@ -1757,7 +1757,7 @@
    "you": "Máš za sebou víc než {n}krát délku trati mistrovství světa v nošení manželek.",
    "me": "Mám za sebou víc než {n}krát délku trati mistrovství světa v nošení manželek."
   },
-  "detail": "832 stop a asi 3 stopy hluboký bazén, s pasažérem. Pro tebe bylo obojí dobrovolné."
+  "detail": "254 metrů a asi 1 metr hluboký bazén, s pasažérem. Pro tebe bylo obojí dobrovolné."
  },
  "helsinki_stadium_tower": {
   "exact": {
@@ -1788,7 +1788,7 @@
    "you": "Máš za sebou zhruba výšku věže helsinského olympijského stadionu.",
    "me": "Mám za sebou zhruba výšku věže helsinského olympijského stadionu."
   },
-  "detail": "239 stop: stejně jako vítězný hod oštěpem mužů na olympiádě 1932. Finové berou oštěp vážně."
+  "detail": "73 metrů: stejně jako vítězný hod oštěpem mužů na olympiádě 1932. Finové berou oštěp vážně."
  },
  "phone_throw_record": {
   "exact": {
@@ -1815,7 +1815,7 @@
    "you": "Máš za sebou víc než {n}krát světový rekord v hodu mobilem.",
    "me": "Mám za sebou víc než {n}krát světový rekord v hodu mobilem."
   },
-  "detail": "362 stop. Sport vznikl ve Finsku v roce 2000. Ten svůj si prosím nech v ruce."
+  "detail": "110 metrů. Sport vznikl ve Finsku v roce 2000. Ten svůj si prosím nech v ruce."
  },
  "longest_baguette": {
   "exact": {
@@ -1842,7 +1842,7 @@
    "you": "Máš za sebou víc než {n}krát celou délku nejdelší bagety světa.",
    "me": "Mám za sebou víc než {n}krát celou délku nejdelší bagety světa."
   },
-  "detail": "461 stop, upečena v Suresnes v roce 2024. Do košíku na kole se nevejde."
+  "detail": "140,5 metru, upečena v Suresnes v roce 2024. Do košíku na kole se nevejde."
  },
  "montmartre_funicular_climb": {
   "exact": {
@@ -1927,7 +1927,7 @@
    "you": "Máš za sebou víc než {n}krát celou délku podzemního města v Montrealu.",
    "me": "Mám za sebou víc než {n}krát celou délku podzemního města v Montrealu."
   },
-  "detail": "Asi 20 mil chodeb, postavili je lidé, kteří znají únor."
+  "detail": "Asi 32 kilometrů chodeb, postavili je lidé, kteří znají únor."
  },
  "montreal_circuit_lap": {
   "exact": {
@@ -1985,30 +1985,30 @@
  },
  "naples_longest_pizza": {
   "exact": {
-   "you": "Máš za sebou míli dlouhou neapolskou pizzu od konce ke konci.",
-   "me": "Mám za sebou míli dlouhou neapolskou pizzu od konce ke konci."
+   "you": "Máš za sebou asi 2 kilometry dlouhou neapolskou pizzu od konce ke konci.",
+   "me": "Mám za sebou asi 2 kilometry dlouhou neapolskou pizzu od konce ke konci."
   },
   "almost": {
-   "you": "Skoro máš za sebou míli dlouhou neapolskou pizzu od konce ke konci.",
-   "me": "Skoro mám za sebou míli dlouhou neapolskou pizzu od konce ke konci."
+   "you": "Skoro máš za sebou asi 2 kilometry dlouhou neapolskou pizzu od konce ke konci.",
+   "me": "Skoro mám za sebou asi 2 kilometry dlouhou neapolskou pizzu od konce ke konci."
   },
   "multiple": {
-   "you": "Máš za sebou {n}krát míli dlouhou neapolskou pizzu od konce ke konci.",
-   "me": "Mám za sebou {n}krát míli dlouhou neapolskou pizzu od konce ke konci."
+   "you": "Máš za sebou {n}krát asi 2 kilometry dlouhou neapolskou pizzu od konce ke konci.",
+   "me": "Mám za sebou {n}krát asi 2 kilometry dlouhou neapolskou pizzu od konce ke konci."
   },
   "almost_multiple": {
-   "you": "Máš za sebou skoro {n}krát míli dlouhou neapolskou pizzu od konce ke konci.",
-   "me": "Mám za sebou skoro {n}krát míli dlouhou neapolskou pizzu od konce ke konci."
+   "you": "Máš za sebou skoro {n}krát asi 2 kilometry dlouhou neapolskou pizzu od konce ke konci.",
+   "me": "Mám za sebou skoro {n}krát asi 2 kilometry dlouhou neapolskou pizzu od konce ke konci."
   },
   "more": {
-   "you": "Máš za sebou míli dlouhou neapolskou pizzu od konce ke konci a ještě kousek.",
-   "me": "Mám za sebou míli dlouhou neapolskou pizzu od konce ke konci a ještě kousek."
+   "you": "Máš za sebou asi 2 kilometry dlouhou neapolskou pizzu od konce ke konci a ještě kousek.",
+   "me": "Mám za sebou asi 2 kilometry dlouhou neapolskou pizzu od konce ke konci a ještě kousek."
   },
   "more_multiple": {
-   "you": "Máš za sebou víc než {n}krát míli dlouhou neapolskou pizzu od konce ke konci.",
-   "me": "Mám za sebou víc než {n}krát míli dlouhou neapolskou pizzu od konce ke konci."
+   "you": "Máš za sebou víc než {n}krát asi 2 kilometry dlouhou neapolskou pizzu od konce ke konci.",
+   "me": "Mám za sebou víc než {n}krát asi 2 kilometry dlouhou neapolskou pizzu od konce ke konci."
   },
-  "detail": "250 kuchařů ji připravilo na nábřeží v roce 2016. Kalifornie pak udělala o 253 stop delší. Neapol se k okraji nevyjádřila."
+  "detail": "250 kuchařů ji připravilo na nábřeží v roce 2016. Kalifornie pak udělala o 77 metrů delší. Neapol se k okraji nevyjádřila."
  },
  "stelvio_ride": {
   "exact": {
@@ -2062,7 +2062,7 @@
    "you": "Máš za sebou víc než {n}krát plaveckou vzdálenost k ostrůvku v San Sebastiánu.",
    "me": "Mám za sebou víc než {n}krát plaveckou vzdálenost k ostrůvku v San Sebastiánu."
   },
-  "detail": "Ostrovní pláž je kratší než 100 stop, tak někomu nech místo."
+  "detail": "Ostrovní pláž je kratší než 30 metrů, tak někomu nech místo."
  },
  "vizcaya_bridge_length": {
   "exact": {
@@ -2174,7 +2174,7 @@
    "you": "Máš za sebou víc než {n}krát délku obřího sendviče z Ciudad de México.",
    "me": "Mám za sebou víc než {n}krát délku obřího sendviče z Ciudad de México."
   },
-  "detail": "328 stop a asi 1,7 tuny, vyroben v roce 2026. Ubrousek tam asi někdo měl."
+  "detail": "100 metrů a asi 1,5 tuny, vyroben v roce 2026. Ubrousek tam asi někdo měl."
  },
  "cablebus_line2_length": {
   "exact": {
@@ -2228,7 +2228,7 @@
    "you": "Máš za sebou víc než {n}krát denní cestu stěhujícího se motýla monarchy.",
    "me": "Mám za sebou víc než {n}krát denní cestu stěhujícího se motýla monarchy."
   },
-  "detail": "Za den zvládne 50 až 100 mil, na nektaru a bez zavazadel."
+  "detail": "Za den zvládne 80 až 160 kilometrů, na nektaru a bez zavazadel."
  },
  "angel_independencia_height": {
   "exact": {
@@ -2286,7 +2286,7 @@
    "you": "Máš za sebou víc než {n}krát celou délku sambové třídy v Riu.",
    "me": "Mám za sebou víc než {n}krát celou délku sambové třídy v Riu."
   },
-  "detail": "Asi 2 300 stop třídy. Peří není povinné."
+  "detail": "Asi 700 metrů třídy. Peří není povinné."
  },
  "elevador_lacerda_height": {
   "exact": {
@@ -2402,7 +2402,7 @@
    "you": "Máš za sebou zhruba výšku rekordní vlny, kterou někdo sjel v Nazaré.",
    "me": "Mám za sebou zhruba výšku rekordní vlny, kterou někdo sjel v Nazaré."
   },
-  "detail": "Oficiální rekord je 86 stop z roku 2020. Schody stojí na místě, což pomáhá."
+  "detail": "Oficiální rekord je 26 metrů z roku 2020. Schody stojí na místě, což pomáhá."
  },
  "arouca_516_bridge": {
   "exact": {
@@ -2429,7 +2429,7 @@
    "you": "Máš za sebou víc než {n}krát délku obřího visutého mostu v portugalské Arouce.",
    "me": "Mám za sebou víc než {n}krát délku obřího visutého mostu v portugalské Arouce."
   },
-  "detail": "Visí 574 stop nad řekou. Jmenuje se 516, protože měří 516 metrů. Praktičtí lidé."
+  "detail": "Visí 175 metrů nad řekou. Jmenuje se 516, protože měří 516 metrů. Praktičtí lidé."
  },
  "transpraia_beach_train": {
   "exact": {
@@ -2564,7 +2564,7 @@
    "you": "Máš za sebou víc než {n}krát velkou noční vycházku vombata.",
    "me": "Mám za sebou víc než {n}krát velkou noční vycházku vombata."
   },
-  "detail": "Až 2 míle, hlavně spásání trávy ve tmě. Nikoho nesoudíme."
+  "detail": "Až 3,2 kilometru, hlavně spásání trávy ve tmě. Nikoho nesoudíme."
  },
  "busselton_jetty_length": {
   "exact": {
@@ -2622,7 +2622,7 @@
    "you": "Máš za sebou zhruba výšku obří betonové ovce v Austrálii.",
    "me": "Mám za sebou zhruba výšku obří betonové ovce v Austrálii."
   },
-  "detail": "Big Merino v Goulburnu váží 107 tun. Nepokoušej se ji stříhat."
+  "detail": "Big Merino v Goulburnu váží 97 tun. Nepokoušej se ji stříhat."
  },
  "pier_to_pub_swim": {
   "exact": {
@@ -2649,7 +2649,7 @@
    "you": "Máš za sebou víc než {n}krát vzdálenost australského plaveckého závodu Pier to Pub.",
    "me": "Mám za sebou víc než {n}krát vzdálenost australského plaveckého závodu Pier to Pub."
   },
-  "detail": "Tři čtvrtě míle v moři u Lorne. Možná nejjasnější cílová čára ve sportu."
+  "detail": "1,2 kilometru v moři u Lorne. Možná nejjasnější cílová čára ve sportu."
  },
  "duquesne_incline_climb": {
   "exact": {
@@ -2676,7 +2676,7 @@
    "you": "Máš za sebou víc než {n}krát výšku lanovky Duquesne Incline v Pittsburghu.",
    "me": "Mám za sebou víc než {n}krát výšku lanovky Duquesne Incline v Pittsburghu."
   },
-  "detail": "Otevřena v roce 1877 a stále jezdí nahoru a dolů těch samých 400 stop. Vyhlídka ji zjevně baví."
+  "detail": "Otevřena v roce 1877 a stále jezdí nahoru a dolů těch samých 122 metrů. Vyhlídka ji zjevně baví."
  },
  "ice_resurfacer_trip": {
   "exact": {
@@ -2703,7 +2703,7 @@
    "you": "Máš za sebou víc než {n}krát jeden výjezd rolby po kluzišti.",
    "me": "Mám za sebou víc než {n}krát jeden výjezd rolby po kluzišti."
   },
-  "detail": "Při každém výjezdu urazí asi tři čtvrtě míle a všichni se na ni z nějakého důvodu dívají."
+  "detail": "Při každém výjezdu urazí asi 1,2 kilometru a všichni se na ni z nějakého důvodu dívají."
  },
  "earth_orbit_one_second": {
   "exact": {
@@ -2784,7 +2784,7 @@
    "you": "Máš za sebou víc než {n}krát celou délku jednoho z měsíců Marsu.",
    "me": "Mám za sebou víc než {n}krát celou délku jednoho z měsíců Marsu."
   },
-  "detail": "Phobos měří 17 mil a má tvar brambory. To slovo je od NASA, ne od nás."
+  "detail": "Phobos měří 27 kilometrů a má tvar brambory. To slovo je od NASA, ne od nás."
  },
  "cd_spiral_track": {
   "exact": {
@@ -2826,7 +2826,7 @@
    "you": "Máš za sebou týdenní pochod slona v zoo a ještě kousek.",
    "me": "Mám za sebou týdenní pochod slona v zoo a ještě kousek."
   },
-  "detail": "Sedm dní slona v zoo po 3,3 míle denně."
+  "detail": "Sedm dní slona v zoo po 5,3 kilometru denně."
  },
  "neutron_star_width": {
   "exact": {

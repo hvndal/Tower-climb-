@@ -24,7 +24,7 @@
    "you": "Most Tower Bridge: ponad {n} razy za tobą.",
    "me": "Most Tower Bridge: ponad {n} razy za mną."
   },
-  "detail": "Około 942 stóp, nie licząc dróg dojazdowych."
+  "detail": "Około 287 m, nie licząc dróg dojazdowych."
  },
  "running_track_lap": {
   "exact": {
@@ -78,7 +78,7 @@
    "you": "Okrążenie Koloseum: ponad {n} razy za tobą.",
    "me": "Okrążenie Koloseum: ponad {n} razy za mną."
   },
-  "detail": "Publikowane liczby dla obwodu wahają się od 1719 do 1788 stóp."
+  "detail": "Publikowane liczby dla obwodu wahają się od 524 do 545 m."
  },
  "stroget_length": {
   "exact": {
@@ -105,7 +105,7 @@
    "you": "Długość Strøget w Kopenhadze: ponad {n} razy za tobą.",
    "me": "Długość Strøget w Kopenhadze: ponad {n} razy za mną."
   },
-  "detail": "Mniej więcej 0,7 mili kopenhaskiej ulicy handlowej."
+  "detail": "Mniej więcej 1,1 km kopenhaskiej ulicy handlowej."
  },
  "unter_den_linden_length": {
   "exact": {
@@ -159,7 +159,7 @@
    "you": "Długość plaży Copacabana: ponad {n} razy za tobą.",
    "me": "Długość plaży Copacabana: ponad {n} razy za mną."
   },
-  "detail": "Razem z sąsiednią plażą Leme. Sama Copacabana ma około 1,9 mili."
+  "detail": "Razem z sąsiednią plażą Leme. Sama Copacabana ma około 3,1 km."
  },
  "reforma_length": {
   "exact": {
@@ -186,7 +186,7 @@
    "you": "Długość Paseo de la Reforma w Meksyku: ponad {n} razy za tobą.",
    "me": "Długość Paseo de la Reforma w Meksyku: ponad {n} razy za mną."
   },
-  "detail": "Cała aleja. Pierwszy projekt miał tylko 2 mile."
+  "detail": "Cała aleja. Pierwszy projekt miał tylko 3,2 km."
  },
  "manhattan_lap": {
   "exact": {
@@ -337,7 +337,7 @@
    "you": "Wysokość Burdż Chalifa mniej więcej za tobą.",
    "me": "Wysokość Burdż Chalifa mniej więcej za mną."
   },
-  "detail": "Około 2720 stóp do samego czubka."
+  "detail": "Około 829 m do samego czubka."
  },
  "zoo_elephant_day": {
   "exact": {
@@ -391,7 +391,7 @@
    "you": "Krótka wędrówka pingwina cesarskiego do kolonii: ponad {n} razy za tobą.",
    "me": "Krótka wędrówka pingwina cesarskiego do kolonii: ponad {n} razy za mną."
   },
-  "detail": "W jedną stronę, i to krótsza z wędrówek, które sięgają 75 mil."
+  "detail": "W jedną stronę, i to krótsza z wędrówek, które sięgają 121 km."
  },
  "penguin_dive_climb": {
   "exact": {
@@ -559,7 +559,7 @@
    "you": "Cały mecz w środku pola: ponad {n} razy za tobą.",
    "me": "Cały mecz w środku pola: ponad {n} razy za mną."
   },
-  "detail": "Średnia z ligi zawodowej. Środkowi obrońcy pokonywali około 5,7 mili."
+  "detail": "Średnia z ligi zawodowej. Środkowi obrońcy pokonywali około 9,2 km."
  },
  "channel_width": {
   "exact": {
@@ -810,7 +810,7 @@
    "you": "Cały spacer księżycowy Apollo 11: ponad {n} razy za tobą.",
    "me": "Cały spacer księżycowy Apollo 11: ponad {n} razy za mną."
   },
-  "detail": "Około 0,6 mili, wszystko, co załoga przeszła po Księżycu."
+  "detail": "Około 1 km, wszystko, co załoga przeszła po Księżycu."
  },
  "jp_koshien_centre": {
   "exact": {
@@ -891,7 +891,7 @@
    "you": "Długość gimbapu zwiniętego przez 1535 osób: ponad {n} razy za tobą.",
    "me": "Długość gimbapu zwiniętego przez 1535 osób: ponad {n} razy za mną."
   },
-  "detail": "Był naprawdę: 4409 stóp, Goheung w Korei, 2015 rok, 21 000 arkuszy wodorostów."
+  "detail": "Był naprawdę: 1344 m, Goheung w Korei, 2015 rok, 21 000 arkuszy wodorostów."
  },
  "sun_moon_lake_swim": {
   "exact": {
@@ -918,16 +918,16 @@
    "you": "Przeprawa wpław przez Jezioro Słońca i Księżyca: ponad {n} razy za tobą.",
    "me": "Przeprawa wpław przez Jezioro Słońca i Księżyca: ponad {n} razy za mną."
   },
-  "detail": "Prawdziwa ma pływające platformy co 164 stopy, z przekąskami. Twoich mogło być mniej."
+  "detail": "Prawdziwa ma pływające platformy co 50 m, z przekąskami. Twoich mogło być mniej."
  },
  "hong_kong_tram_line": {
   "exact": {
-   "you": "Cała linia tramwajowa w Hongkongu, od Shau Kei Wan do Kennedy Town za tobą.",
-   "me": "Cała linia tramwajowa w Hongkongu, od Shau Kei Wan do Kennedy Town za mną."
+   "you": "Cała linia tramwajowa w Hongkongu, od Shau Kei Wan do Kennedy Town, za tobą.",
+   "me": "Cała linia tramwajowa w Hongkongu, od Shau Kei Wan do Kennedy Town, za mną."
   },
   "almost": {
-   "you": "Cała linia tramwajowa w Hongkongu, od Shau Kei Wan do Kennedy Town prawie za tobą.",
-   "me": "Cała linia tramwajowa w Hongkongu, od Shau Kei Wan do Kennedy Town prawie za mną."
+   "you": "Cała linia tramwajowa w Hongkongu, od Shau Kei Wan do Kennedy Town, prawie za tobą.",
+   "me": "Cała linia tramwajowa w Hongkongu, od Shau Kei Wan do Kennedy Town, prawie za mną."
   },
   "multiple": {
    "you": "Cała linia tramwajowa w Hongkongu, od Shau Kei Wan do Kennedy Town: {n} razy za tobą.",
@@ -938,8 +938,8 @@
    "me": "Cała linia tramwajowa w Hongkongu, od Shau Kei Wan do Kennedy Town: prawie {n} razy za mną."
   },
   "more": {
-   "you": "Cała linia tramwajowa w Hongkongu, od Shau Kei Wan do Kennedy Town za tobą, i to z nawiązką.",
-   "me": "Cała linia tramwajowa w Hongkongu, od Shau Kei Wan do Kennedy Town za mną, i to z nawiązką."
+   "you": "Cała linia tramwajowa w Hongkongu, od Shau Kei Wan do Kennedy Town, za tobą, i to z nawiązką.",
+   "me": "Cała linia tramwajowa w Hongkongu, od Shau Kei Wan do Kennedy Town, za mną, i to z nawiązką."
   },
   "more_multiple": {
    "you": "Cała linia tramwajowa w Hongkongu, od Shau Kei Wan do Kennedy Town: ponad {n} razy za tobą.",
@@ -980,12 +980,12 @@
  },
  "vaalserberg_height": {
   "exact": {
-   "you": "Wysokość Vaalserberg, szczytu kontynentalnej Holandii za tobą.",
-   "me": "Wysokość Vaalserberg, szczytu kontynentalnej Holandii za mną."
+   "you": "Wysokość Vaalserberg, szczytu kontynentalnej Holandii, za tobą.",
+   "me": "Wysokość Vaalserberg, szczytu kontynentalnej Holandii, za mną."
   },
   "almost": {
-   "you": "Wysokość Vaalserberg, szczytu kontynentalnej Holandii prawie za tobą.",
-   "me": "Wysokość Vaalserberg, szczytu kontynentalnej Holandii prawie za mną."
+   "you": "Wysokość Vaalserberg, szczytu kontynentalnej Holandii, prawie za tobą.",
+   "me": "Wysokość Vaalserberg, szczytu kontynentalnej Holandii, prawie za mną."
   },
   "multiple": {
    "you": "Wysokość Vaalserberg, szczytu kontynentalnej Holandii: {n} razy za tobą.",
@@ -996,27 +996,27 @@
    "me": "Wysokość Vaalserberg, szczytu kontynentalnej Holandii: prawie {n} razy za mną."
   },
   "more": {
-   "you": "Wysokość Vaalserberg, szczytu kontynentalnej Holandii za tobą, i to z nawiązką.",
-   "me": "Wysokość Vaalserberg, szczytu kontynentalnej Holandii za mną, i to z nawiązką."
+   "you": "Wysokość Vaalserberg, szczytu kontynentalnej Holandii, za tobą, i to z nawiązką.",
+   "me": "Wysokość Vaalserberg, szczytu kontynentalnej Holandii, za mną, i to z nawiązką."
   },
   "more_multiple": {
    "you": "Wysokość Vaalserberg, szczytu kontynentalnej Holandii: ponad {n} razy za tobą.",
    "me": "Wysokość Vaalserberg, szczytu kontynentalnej Holandii: ponad {n} razy za mną."
   },
   "about": {
-   "you": "Wysokość Vaalserberg, szczytu kontynentalnej Holandii mniej więcej za tobą.",
-   "me": "Wysokość Vaalserberg, szczytu kontynentalnej Holandii mniej więcej za mną."
+   "you": "Wysokość Vaalserberg, szczytu kontynentalnej Holandii, mniej więcej za tobą.",
+   "me": "Wysokość Vaalserberg, szczytu kontynentalnej Holandii, mniej więcej za mną."
   },
-  "detail": "1058 stóp. Holendrzy mówią na to góra i nikt nie ma serca się kłócić."
+  "detail": "322 m. Holendrzy mówią na to góra i nikt nie ma serca się kłócić."
  },
  "vansbrosimningen": {
   "exact": {
-   "you": "Dystans Vansbrosimningen, wielkiego szwedzkiego wyścigu wpław za tobą.",
-   "me": "Dystans Vansbrosimningen, wielkiego szwedzkiego wyścigu wpław za mną."
+   "you": "Dystans Vansbrosimningen, wielkiego szwedzkiego wyścigu wpław, za tobą.",
+   "me": "Dystans Vansbrosimningen, wielkiego szwedzkiego wyścigu wpław, za mną."
   },
   "almost": {
-   "you": "Dystans Vansbrosimningen, wielkiego szwedzkiego wyścigu wpław prawie za tobą.",
-   "me": "Dystans Vansbrosimningen, wielkiego szwedzkiego wyścigu wpław prawie za mną."
+   "you": "Dystans Vansbrosimningen, wielkiego szwedzkiego wyścigu wpław, prawie za tobą.",
+   "me": "Dystans Vansbrosimningen, wielkiego szwedzkiego wyścigu wpław, prawie za mną."
   },
   "multiple": {
    "you": "Dystans Vansbrosimningen, wielkiego szwedzkiego wyścigu wpław: {n} razy za tobą.",
@@ -1027,14 +1027,14 @@
    "me": "Dystans Vansbrosimningen, wielkiego szwedzkiego wyścigu wpław: prawie {n} razy za mną."
   },
   "more": {
-   "you": "Dystans Vansbrosimningen, wielkiego szwedzkiego wyścigu wpław za tobą, i to z nawiązką.",
-   "me": "Dystans Vansbrosimningen, wielkiego szwedzkiego wyścigu wpław za mną, i to z nawiązką."
+   "you": "Dystans Vansbrosimningen, wielkiego szwedzkiego wyścigu wpław, za tobą, i to z nawiązką.",
+   "me": "Dystans Vansbrosimningen, wielkiego szwedzkiego wyścigu wpław, za mną, i to z nawiązką."
   },
   "more_multiple": {
    "you": "Dystans Vansbrosimningen, wielkiego szwedzkiego wyścigu wpław: ponad {n} razy za tobą.",
    "me": "Dystans Vansbrosimningen, wielkiego szwedzkiego wyścigu wpław: ponad {n} razy za mną."
   },
-  "detail": "Prawdziwy to około 1,2 mili z prądem i 0,6 pod prąd. Pewnie dla równowagi."
+  "detail": "Prawdziwy to około 2 km z prądem i 1 pod prąd. Pewnie dla równowagi."
  },
  "vasaloppet_first_soup": {
   "exact": {
@@ -1061,16 +1061,16 @@
    "you": "Droga do pierwszej zupy jagodowej w Biegu Wazów: ponad {n} razy za tobą.",
    "me": "Droga do pierwszej zupy jagodowej w Biegu Wazów: ponad {n} razy za mną."
   },
-  "detail": "15. mila. Na wcześniejszym punkcie zupy nie ma, co wydaje się nieuprzejme."
+  "detail": "24. kilometr. Na wcześniejszym punkcie zupy nie ma, co wydaje się nieuprzejme."
  },
  "floyen_climb": {
   "exact": {
-   "you": "Wysokość górnej stacji kolejki w Bergen, licząc od morza za tobą.",
-   "me": "Wysokość górnej stacji kolejki w Bergen, licząc od morza za mną."
+   "you": "Wysokość górnej stacji kolejki w Bergen, licząc od morza, za tobą.",
+   "me": "Wysokość górnej stacji kolejki w Bergen, licząc od morza, za mną."
   },
   "almost": {
-   "you": "Wysokość górnej stacji kolejki w Bergen, licząc od morza prawie za tobą.",
-   "me": "Wysokość górnej stacji kolejki w Bergen, licząc od morza prawie za mną."
+   "you": "Wysokość górnej stacji kolejki w Bergen, licząc od morza, prawie za tobą.",
+   "me": "Wysokość górnej stacji kolejki w Bergen, licząc od morza, prawie za mną."
   },
   "multiple": {
    "you": "Wysokość górnej stacji kolejki w Bergen, licząc od morza: {n} razy za tobą.",
@@ -1081,8 +1081,8 @@
    "me": "Wysokość górnej stacji kolejki w Bergen, licząc od morza: prawie {n} razy za mną."
   },
   "more": {
-   "you": "Wysokość górnej stacji kolejki w Bergen, licząc od morza za tobą, i to z nawiązką.",
-   "me": "Wysokość górnej stacji kolejki w Bergen, licząc od morza za mną, i to z nawiązką."
+   "you": "Wysokość górnej stacji kolejki w Bergen, licząc od morza, za tobą, i to z nawiązką.",
+   "me": "Wysokość górnej stacji kolejki w Bergen, licząc od morza, za mną, i to z nawiązką."
   },
   "more_multiple": {
    "you": "Wysokość górnej stacji kolejki w Bergen, licząc od morza: ponad {n} razy za tobą.",
@@ -1115,16 +1115,16 @@
    "you": "Spiralna rampa Okrągłej Wieży w Kopenhadze: ponad {n} razy za tobą.",
    "me": "Spiralna rampa Okrągłej Wieży w Kopenhadze: ponad {n} razy za mną."
   },
-  "detail": "Ponad siedem zakrętów na wieżę wysoką na 115 stóp. Nikomu się nie spieszyło."
+  "detail": "Ponad siedem zakrętów na wieżę wysoką na 35 m. Nikomu się nie spieszyło."
  },
  "poronkusema": {
   "exact": {
-   "you": "Poronkusema, czyli droga renifera od siku do siku za tobą.",
-   "me": "Poronkusema, czyli droga renifera od siku do siku za mną."
+   "you": "Poronkusema, czyli droga renifera od siku do siku, za tobą.",
+   "me": "Poronkusema, czyli droga renifera od siku do siku, za mną."
   },
   "almost": {
-   "you": "Poronkusema, czyli droga renifera od siku do siku prawie za tobą.",
-   "me": "Poronkusema, czyli droga renifera od siku do siku prawie za mną."
+   "you": "Poronkusema, czyli droga renifera od siku do siku, prawie za tobą.",
+   "me": "Poronkusema, czyli droga renifera od siku do siku, prawie za mną."
   },
   "multiple": {
    "you": "Poronkusema, czyli droga renifera od siku do siku: {n} razy za tobą.",
@@ -1135,14 +1135,14 @@
    "me": "Poronkusema, czyli droga renifera od siku do siku: prawie {n} razy za mną."
   },
   "more": {
-   "you": "Poronkusema, czyli droga renifera od siku do siku za tobą, i to z nawiązką.",
-   "me": "Poronkusema, czyli droga renifera od siku do siku za mną, i to z nawiązką."
+   "you": "Poronkusema, czyli droga renifera od siku do siku, za tobą, i to z nawiązką.",
+   "me": "Poronkusema, czyli droga renifera od siku do siku, za mną, i to z nawiązką."
   },
   "more_multiple": {
    "you": "Poronkusema, czyli droga renifera od siku do siku: ponad {n} razy za tobą.",
    "me": "Poronkusema, czyli droga renifera od siku do siku: ponad {n} razy za mną."
   },
-  "detail": "Prawdziwa dawna fińska miara: najwyżej około 4,7 mili, w głębokim śniegu mniej. Żadnego renifera nie pytaliśmy."
+  "detail": "Prawdziwa dawna fińska miara: najwyżej około 7,5 km, w głębokim śniegu mniej. Żadnego renifera nie pytaliśmy."
  },
  "phone_throw_record": {
   "exact": {
@@ -1169,7 +1169,7 @@
    "you": "Rekord świata w rzucie telefonem: ponad {n} razy za tobą.",
    "me": "Rekord świata w rzucie telefonem: ponad {n} razy za mną."
   },
-  "detail": "362 stopy. Ten sport zaczął się w Finlandii w 2000 roku. Swój lepiej trzymaj."
+  "detail": "110 m. Ten sport zaczął się w Finlandii w 2000 roku. Swój lepiej trzymaj."
  },
  "montmorency_falls_height": {
   "exact": {
@@ -1339,7 +1339,7 @@
    "you": "Cała aleja parad samby w Rio: ponad {n} razy za tobą.",
    "me": "Cała aleja parad samby w Rio: ponad {n} razy za mną."
   },
-  "detail": "Około 2300 stóp alei. Pióra opcjonalne."
+  "detail": "Około 700 m alei. Pióra opcjonalne."
  },
  "sao_silvestre_race": {
   "exact": {
@@ -1474,7 +1474,7 @@
    "you": "Wysokość kolejki Duquesne Incline w Pittsburghu: ponad {n} razy za tobą.",
    "me": "Wysokość kolejki Duquesne Incline w Pittsburghu: ponad {n} razy za mną."
   },
-  "detail": "Otwarta w 1877 roku i wciąż jeździ w górę i w dół te same 400 stóp. Chyba lubi ten widok."
+  "detail": "Otwarta w 1877 roku i wciąż jeździ w górę i w dół te same 122 m. Chyba lubi ten widok."
  },
  "jet_cruise_altitude": {
   "exact": {
@@ -1512,7 +1512,7 @@
    "you": "Prosto w górę: ponad {n} razy rekordowy lot ptaka.",
    "me": "Prosto w górę: ponad {n} razy rekordowy lot ptaka."
   },
-  "detail": "Sęp plamisty na wysokości 37 100 stóp, przy bardzo małej konkurencji."
+  "detail": "Sęp plamisty na wysokości 11 300 m, przy bardzo małej konkurencji."
  },
  "noctilucent_clouds": {
   "exact": {
@@ -1569,7 +1569,7 @@
    "you": "Prosto w dół: ponad {n} razy średnia głębokość oceanu.",
    "me": "Prosto w dół: ponad {n} razy średnia głębokość oceanu."
   },
-  "detail": "Oczywiście żaden ocean nie jest średni. Gdyby był, miałby 12 080 stóp."
+  "detail": "Oczywiście żaden ocean nie jest średni. Gdyby był, miałby 3682 m."
  },
  "neapolitan_pizzas": {
   "multiple": {
@@ -1590,14 +1590,14 @@
     }
    }
   },
-  "detail": "Po około 14 cali, największe dozwolone przez oficjalne zasady. Zasady nie znają rozmiaru XXL."
+  "detail": "Po około 35 cm, największe dozwolone przez oficjalne zasady. Zasady nie znają rozmiaru XXL."
  },
  "dna_in_one_cell": {
   "multiple": {
    "you": "Całe rozwinięte DNA z {n} twoich komórek: tyle za tobą.",
    "me": "Całe rozwinięte DNA z {n} moich komórek: tyle za mną."
   },
-  "detail": "Około 6,5 stopy na komórkę, a komórek masz biliony. Bez pośpiechu."
+  "detail": "Około 2 m na komórkę, a komórek masz biliony. Bez pośpiechu."
  },
  "earth_spin_one_second": {
   "multiple": {
@@ -1683,7 +1683,7 @@
    "you": "Prosto w górę to prawie jedna dziesiąta drogi w kosmos.",
    "me": "U mnie prosto w górę to prawie jedna dziesiąta drogi w kosmos."
   },
-  "detail": "Kosmos zaczyna się około 62 mil w górę. To bliżej, niż się wydaje."
+  "detail": "Kosmos zaczyna się około 100 km w górę. To bliżej, niż się wydaje."
  },
  "space_half": {
   "exact": {
@@ -1694,6 +1694,6 @@
    "you": "Prosto w górę to prawie połowa drogi w kosmos.",
    "me": "U mnie prosto w górę to prawie połowa drogi w kosmos."
   },
-  "detail": "Kosmos zaczyna się około 62 mil w górę. Pogoda i ptaki zostały w dole."
+  "detail": "Kosmos zaczyna się około 100 km w górę. Pogoda i ptaki zostały w dole."
  }
 }

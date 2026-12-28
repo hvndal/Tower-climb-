@@ -58,7 +58,7 @@
  "paywall.retry": "다시 시도",
  "paywall.pending": "승인을 기다리는 중이에요. 승인되면 Pro가 자동으로 켜져요.",
  "paywall.failed": "구입이 완료되지 않았어요. 다시 시도해 주세요.",
- "paywall.restore.done": "Factum Pro가 돌아왔어요.",
+ "paywall.restore.done": "Factum Pro가 복원됐어요.",
  "paywall.restore.none": "이 Apple 계정에는 복원할 구독이 없어요.",
  "paywall.restore.failed": "App Store에 연결할 수 없었어요. 나중에 다시 시도해 주세요."
 }

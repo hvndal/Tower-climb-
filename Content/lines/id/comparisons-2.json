@@ -309,136 +309,136 @@
  },
  "wheel_basketball_court": {
   "exact": {
-   "you": "Kamu mendorong sepanjang lapangan basket.",
-   "me": "Aku mendorong sepanjang lapangan basket."
+   "you": "Kamu mendorong kursi roda sepanjang lapangan basket.",
+   "me": "Aku mendorong kursi roda sepanjang lapangan basket."
   },
   "almost": {
-   "you": "Kamu hampir mendorong sepanjang lapangan basket.",
-   "me": "Aku hampir mendorong sepanjang lapangan basket."
+   "you": "Kamu hampir mendorong kursi roda sepanjang lapangan basket.",
+   "me": "Aku hampir mendorong kursi roda sepanjang lapangan basket."
   },
   "multiple": {
-   "you": "Kamu mendorong sepanjang {n} lapangan basket.",
-   "me": "Aku mendorong sepanjang {n} lapangan basket."
+   "you": "Kamu mendorong kursi roda sepanjang {n} lapangan basket.",
+   "me": "Aku mendorong kursi roda sepanjang {n} lapangan basket."
   },
   "almost_multiple": {
-   "you": "Kamu hampir mendorong sepanjang {n} lapangan basket.",
-   "me": "Aku hampir mendorong sepanjang {n} lapangan basket."
+   "you": "Kamu hampir mendorong kursi roda sepanjang {n} lapangan basket.",
+   "me": "Aku hampir mendorong kursi roda sepanjang {n} lapangan basket."
   },
   "more": {
-   "you": "Kamu mendorong sepanjang lapangan basket, bahkan lebih.",
-   "me": "Aku mendorong sepanjang lapangan basket, bahkan lebih."
+   "you": "Kamu mendorong kursi roda sepanjang lapangan basket, bahkan lebih.",
+   "me": "Aku mendorong kursi roda sepanjang lapangan basket, bahkan lebih."
   },
   "more_multiple": {
-   "you": "Kamu mendorong sepanjang lebih dari {n} lapangan basket.",
-   "me": "Aku mendorong sepanjang lebih dari {n} lapangan basket."
+   "you": "Kamu mendorong kursi roda sepanjang lebih dari {n} lapangan basket.",
+   "me": "Aku mendorong kursi roda sepanjang lebih dari {n} lapangan basket."
   },
-  "detail": "Sekitar 94 kaki dorongan. Lapangan internasional panjangnya 92 kaki."
+  "detail": "Sekitar 28,65 meter dorongan. Lapangan internasional panjangnya 28 meter."
  },
  "wheel_track_lap": {
   "exact": {
-   "you": "Kamu mendorong satu putaran penuh di lintasan.",
-   "me": "Aku mendorong satu putaran penuh di lintasan."
+   "you": "Kamu mendorong kursi roda satu putaran penuh di lintasan.",
+   "me": "Aku mendorong kursi roda satu putaran penuh di lintasan."
   },
   "almost": {
-   "you": "Kamu hampir mendorong satu putaran penuh di lintasan.",
-   "me": "Aku hampir mendorong satu putaran penuh di lintasan."
+   "you": "Kamu hampir mendorong kursi roda satu putaran penuh di lintasan.",
+   "me": "Aku hampir mendorong kursi roda satu putaran penuh di lintasan."
   },
   "multiple": {
-   "you": "Kamu mendorong {n} putaran lintasan.",
-   "me": "Aku mendorong {n} putaran lintasan."
+   "you": "Kamu mendorong kursi roda sejauh {n} putaran lintasan.",
+   "me": "Aku mendorong kursi roda sejauh {n} putaran lintasan."
   },
   "almost_multiple": {
-   "you": "Kamu hampir mendorong {n} putaran lintasan.",
-   "me": "Aku hampir mendorong {n} putaran lintasan."
+   "you": "Kamu hampir mendorong kursi roda sejauh {n} putaran lintasan.",
+   "me": "Aku hampir mendorong kursi roda sejauh {n} putaran lintasan."
   },
   "more": {
-   "you": "Kamu mendorong satu putaran penuh di lintasan, bahkan lebih.",
-   "me": "Aku mendorong satu putaran penuh di lintasan, bahkan lebih."
+   "you": "Kamu mendorong kursi roda satu putaran penuh di lintasan, bahkan lebih.",
+   "me": "Aku mendorong kursi roda satu putaran penuh di lintasan, bahkan lebih."
   },
   "more_multiple": {
-   "you": "Kamu mendorong lebih dari {n} putaran lintasan.",
-   "me": "Aku mendorong lebih dari {n} putaran lintasan."
+   "you": "Kamu mendorong kursi roda sejauh lebih dari {n} putaran lintasan.",
+   "me": "Aku mendorong kursi roda sejauh lebih dari {n} putaran lintasan."
   },
   "detail": "Sekali mengelilingi lintasan standar di jalur dalam."
  },
  "wheel_pitch_lap": {
   "exact": {
-   "you": "Kamu mendorong satu keliling lapangan sepak bola.",
-   "me": "Aku mendorong satu keliling lapangan sepak bola."
+   "you": "Kamu mendorong kursi roda satu keliling lapangan sepak bola.",
+   "me": "Aku mendorong kursi roda satu keliling lapangan sepak bola."
   },
   "almost": {
-   "you": "Kamu hampir mendorong satu keliling lapangan sepak bola.",
-   "me": "Aku hampir mendorong satu keliling lapangan sepak bola."
+   "you": "Kamu hampir mendorong kursi roda satu keliling lapangan sepak bola.",
+   "me": "Aku hampir mendorong kursi roda satu keliling lapangan sepak bola."
   },
   "multiple": {
-   "you": "Kamu mendorong mengelilingi lapangan sepak bola {n} kali.",
-   "me": "Aku mendorong mengelilingi lapangan sepak bola {n} kali."
+   "you": "Kamu mendorong kursi roda mengelilingi lapangan sepak bola {n} kali.",
+   "me": "Aku mendorong kursi roda mengelilingi lapangan sepak bola {n} kali."
   },
   "almost_multiple": {
-   "you": "Kamu hampir mendorong mengelilingi lapangan sepak bola {n} kali.",
-   "me": "Aku hampir mendorong mengelilingi lapangan sepak bola {n} kali."
+   "you": "Kamu hampir mendorong kursi roda mengelilingi lapangan sepak bola {n} kali.",
+   "me": "Aku hampir mendorong kursi roda mengelilingi lapangan sepak bola {n} kali."
   },
   "more": {
-   "you": "Kamu mendorong satu keliling lapangan sepak bola, bahkan lebih.",
-   "me": "Aku mendorong satu keliling lapangan sepak bola, bahkan lebih."
+   "you": "Kamu mendorong kursi roda satu keliling lapangan sepak bola, bahkan lebih.",
+   "me": "Aku mendorong kursi roda satu keliling lapangan sepak bola, bahkan lebih."
   },
   "more_multiple": {
-   "you": "Kamu mendorong mengelilingi lapangan sepak bola lebih dari {n} kali.",
-   "me": "Aku mendorong mengelilingi lapangan sepak bola lebih dari {n} kali."
+   "you": "Kamu mendorong kursi roda mengelilingi lapangan sepak bola lebih dari {n} kali.",
+   "me": "Aku mendorong kursi roda mengelilingi lapangan sepak bola lebih dari {n} kali."
   },
   "detail": "Mengikuti garis lapangan ukuran yang disarankan. Ukuran lain berbeda."
  },
  "wheel_basketball_game": {
   "exact": {
-   "you": "Kamu mendorong sejauh seorang pemain dalam satu pertandingan penuh basket kursi roda internasional.",
-   "me": "Aku mendorong sejauh seorang pemain dalam satu pertandingan penuh basket kursi roda internasional."
+   "you": "Kamu mendorong kursi roda sejauh seorang pemain dalam satu pertandingan penuh basket kursi roda internasional.",
+   "me": "Aku mendorong kursi roda sejauh seorang pemain dalam satu pertandingan penuh basket kursi roda internasional."
   },
   "almost": {
-   "you": "Kamu hampir mendorong sejauh seorang pemain dalam satu pertandingan penuh basket kursi roda internasional.",
-   "me": "Aku hampir mendorong sejauh seorang pemain dalam satu pertandingan penuh basket kursi roda internasional."
+   "you": "Kamu hampir mendorong kursi roda sejauh seorang pemain dalam satu pertandingan penuh basket kursi roda internasional.",
+   "me": "Aku hampir mendorong kursi roda sejauh seorang pemain dalam satu pertandingan penuh basket kursi roda internasional."
   },
   "multiple": {
-   "you": "Kamu mendorong sejauh seorang pemain dalam {n} pertandingan penuh basket kursi roda.",
-   "me": "Aku mendorong sejauh seorang pemain dalam {n} pertandingan penuh basket kursi roda."
+   "you": "Kamu mendorong kursi roda sejauh seorang pemain dalam {n} pertandingan penuh basket kursi roda.",
+   "me": "Aku mendorong kursi roda sejauh seorang pemain dalam {n} pertandingan penuh basket kursi roda."
   },
   "almost_multiple": {
-   "you": "Kamu hampir mendorong sejauh seorang pemain dalam {n} pertandingan penuh basket kursi roda.",
-   "me": "Aku hampir mendorong sejauh seorang pemain dalam {n} pertandingan penuh basket kursi roda."
+   "you": "Kamu hampir mendorong kursi roda sejauh seorang pemain dalam {n} pertandingan penuh basket kursi roda.",
+   "me": "Aku hampir mendorong kursi roda sejauh seorang pemain dalam {n} pertandingan penuh basket kursi roda."
   },
   "more": {
-   "you": "Kamu mendorong sejauh seorang pemain dalam satu pertandingan penuh basket kursi roda internasional, bahkan lebih.",
-   "me": "Aku mendorong sejauh seorang pemain dalam satu pertandingan penuh basket kursi roda internasional, bahkan lebih."
+   "you": "Kamu mendorong kursi roda sejauh seorang pemain dalam satu pertandingan penuh basket kursi roda internasional, bahkan lebih.",
+   "me": "Aku mendorong kursi roda sejauh seorang pemain dalam satu pertandingan penuh basket kursi roda internasional, bahkan lebih."
   },
   "more_multiple": {
-   "you": "Kamu mendorong sejauh seorang pemain dalam lebih dari {n} pertandingan penuh basket kursi roda.",
-   "me": "Aku mendorong sejauh seorang pemain dalam lebih dari {n} pertandingan penuh basket kursi roda."
+   "you": "Kamu mendorong kursi roda sejauh seorang pemain dalam lebih dari {n} pertandingan penuh basket kursi roda.",
+   "me": "Aku mendorong kursi roda sejauh seorang pemain dalam lebih dari {n} pertandingan penuh basket kursi roda."
   },
   "detail": "Dari satu pertandingan yang diukur."
  },
  "wheel_marathon": {
   "exact": {
-   "you": "Kamu mendorong satu maraton.",
-   "me": "Aku mendorong satu maraton."
+   "you": "Kamu mendorong kursi roda sejauh satu maraton.",
+   "me": "Aku mendorong kursi roda sejauh satu maraton."
   },
   "almost": {
-   "you": "Kamu hampir mendorong satu maraton.",
-   "me": "Aku hampir mendorong satu maraton."
+   "you": "Kamu hampir mendorong kursi roda sejauh satu maraton.",
+   "me": "Aku hampir mendorong kursi roda sejauh satu maraton."
   },
   "multiple": {
-   "you": "Kamu mendorong {n} maraton.",
-   "me": "Aku mendorong {n} maraton."
+   "you": "Kamu mendorong kursi roda sejauh {n} maraton.",
+   "me": "Aku mendorong kursi roda sejauh {n} maraton."
   },
   "almost_multiple": {
-   "you": "Kamu hampir mendorong {n} maraton.",
-   "me": "Aku hampir mendorong {n} maraton."
+   "you": "Kamu hampir mendorong kursi roda sejauh {n} maraton.",
+   "me": "Aku hampir mendorong kursi roda sejauh {n} maraton."
   },
   "more": {
-   "you": "Kamu mendorong satu maraton, bahkan lebih.",
-   "me": "Aku mendorong satu maraton, bahkan lebih."
+   "you": "Kamu mendorong kursi roda sejauh satu maraton, bahkan lebih.",
+   "me": "Aku mendorong kursi roda sejauh satu maraton, bahkan lebih."
   },
   "more_multiple": {
-   "you": "Kamu mendorong lebih dari {n} maraton.",
-   "me": "Aku mendorong lebih dari {n} maraton."
+   "you": "Kamu mendorong kursi roda sejauh lebih dari {n} maraton.",
+   "me": "Aku mendorong kursi roda sejauh lebih dari {n} maraton."
   },
   "detail": "Jarak maraton, bagaimanapun kamu membaginya."
  },
@@ -471,7 +471,7 @@
    "you": "Kamu naik kira-kira setinggi Koloseum.",
    "me": "Aku naik kira-kira setinggi Koloseum."
   },
-  "detail": "Angka yang diterbitkan menyebut 158, 159, atau 164 kaki."
+  "detail": "Angka yang diterbitkan menyebut 48, 48,5, atau 50 meter."
  },
  "eiffel_top_floor": {
   "exact": {
@@ -498,7 +498,7 @@
    "you": "Kamu naik cukup tinggi untuk mencapai lantai teratas Menara Eiffel lebih dari {n} kali.",
    "me": "Aku naik cukup tinggi untuk mencapai lantai teratas Menara Eiffel lebih dari {n} kali."
   },
-  "detail": "Lantai pengunjung teratas, bukan ujung setinggi 1.083 kaki."
+  "detail": "Lantai pengunjung teratas, bukan ujung setinggi 330 meter."
  },
  "apollo11_whole_walk": {
   "exact": {
@@ -525,7 +525,7 @@
    "you": "Kamu menempuh seluruh jalan Bulan Apollo 11 lebih dari {n} kali.",
    "me": "Aku menempuh seluruh jalan Bulan Apollo 11 lebih dari {n} kali."
   },
-  "detail": "Sekitar 0,6 mil, semua yang ditempuh awaknya dengan berjalan di Bulan."
+  "detail": "Sekitar 1 km, semua yang ditempuh awaknya dengan berjalan di Bulan."
  },
  "zoo_elephant_week": {
   "exact": {
@@ -540,7 +540,7 @@
    "you": "Kamu menempuh jarak sejauh gajah kebun binatang dalam seminggu, bahkan lebih.",
    "me": "Aku menempuh jarak sejauh gajah kebun binatang dalam seminggu, bahkan lebih."
   },
-  "detail": "Tujuh hari gajah kebun binatang dengan 3,3 mil per hari."
+  "detail": "Tujuh hari gajah kebun binatang dengan 5,3 km per hari."
  },
  "jp_yamanote_loop": {
   "exact": {
@@ -598,12 +598,12 @@
  },
  "jp_shibayama_railway": {
   "exact": {
-   "you": "Kamu menempuh jarak sepanjang seluruh jalur milik sebuah perusahaan kereta. Jalur Kereta Shibayama panjangnya 1,4 mil.",
-   "me": "Aku menempuh jarak sepanjang seluruh jalur milik sebuah perusahaan kereta. Jalur Kereta Shibayama panjangnya 1,4 mil."
+   "you": "Kamu menempuh jarak sepanjang seluruh jalur milik sebuah perusahaan kereta. Jalur Kereta Shibayama panjangnya 2,2 km.",
+   "me": "Aku menempuh jarak sepanjang seluruh jalur milik sebuah perusahaan kereta. Jalur Kereta Shibayama panjangnya 2,2 km."
   },
   "almost": {
-   "you": "Kamu hampir menempuh jarak sepanjang seluruh jalur milik sebuah perusahaan kereta. Jalur Kereta Shibayama panjangnya 1,4 mil.",
-   "me": "Aku hampir menempuh jarak sepanjang seluruh jalur milik sebuah perusahaan kereta. Jalur Kereta Shibayama panjangnya 1,4 mil."
+   "you": "Kamu hampir menempuh jarak sepanjang seluruh jalur milik sebuah perusahaan kereta. Jalur Kereta Shibayama panjangnya 2,2 km.",
+   "me": "Aku hampir menempuh jarak sepanjang seluruh jalur milik sebuah perusahaan kereta. Jalur Kereta Shibayama panjangnya 2,2 km."
   },
   "multiple": {
    "you": "Kamu menempuh jarak sepanjang seluruh Jalur Kereta Shibayama {n} kali.",
@@ -614,8 +614,8 @@
    "me": "Aku hampir menempuh jarak sepanjang seluruh Jalur Kereta Shibayama {n} kali."
   },
   "more": {
-   "you": "Kamu menempuh lebih dari seluruh jalur milik sebuah perusahaan kereta. Jalur Kereta Shibayama panjangnya 1,4 mil.",
-   "me": "Aku menempuh lebih dari seluruh jalur milik sebuah perusahaan kereta. Jalur Kereta Shibayama panjangnya 1,4 mil."
+   "you": "Kamu menempuh lebih dari seluruh jalur milik sebuah perusahaan kereta. Jalur Kereta Shibayama panjangnya 2,2 km.",
+   "me": "Aku menempuh lebih dari seluruh jalur milik sebuah perusahaan kereta. Jalur Kereta Shibayama panjangnya 2,2 km."
   },
   "more_multiple": {
    "you": "Kamu menempuh jarak sepanjang seluruh Jalur Kereta Shibayama lebih dari {n} kali.",
@@ -756,7 +756,7 @@
    "you": "Kamu menempuh jarak sepanjang lebih dari {n} gimbap yang masing-masing digulung 1.535 orang.",
    "me": "Aku menempuh jarak sepanjang lebih dari {n} gimbap yang masing-masing digulung 1.535 orang."
   },
-  "detail": "Ini nyata: panjangnya 4.409 kaki, dibuat di Goheung, Korea, pada 2015, dengan 21.000 lembar rumput laut."
+  "detail": "Ini nyata: panjangnya 1.344 meter, dibuat di Goheung, Korea, pada 2015, dengan 21.000 lembar rumput laut."
  },
  "han_river_swim": {
   "exact": {
@@ -810,7 +810,7 @@
    "you": "Kamu pergi cukup jauh untuk menyusuri Pasar Malam Jalan Raohe dari ujung ke ujung lebih dari {n} kali.",
    "me": "Aku pergi cukup jauh untuk menyusuri Pasar Malam Jalan Raohe dari ujung ke ujung lebih dari {n} kali."
   },
-  "detail": "Sekitar 2.000 kaki, kalau tidak berhenti beli roti lada. Kamu pasti berhenti."
+  "detail": "Sekitar 600 meter, kalau tidak berhenti beli roti lada. Kamu pasti berhenti."
  },
  "sun_moon_lake_swim": {
   "exact": {
@@ -837,7 +837,7 @@
    "you": "Kamu berenang sejauh penyeberangan Danau Sun Moon lebih dari {n} kali.",
    "me": "Aku berenang sejauh penyeberangan Danau Sun Moon lebih dari {n} kali."
   },
-  "detail": "Yang asli punya pelampung istirahat setiap 164 kaki, lengkap dengan camilan. Punyamu mungkin lebih sedikit."
+  "detail": "Yang asli punya pelampung istirahat setiap 50 meter, lengkap dengan camilan. Punyamu mungkin lebih sedikit."
  },
  "maokong_gondola": {
   "exact": {
@@ -1030,7 +1030,7 @@
    "you": "Kamu naik setinggi Jet d'Eau di Jenewa lebih dari {n} kali.",
    "me": "Aku naik setinggi Jet d'Eau di Jenewa lebih dari {n} kali."
   },
-  "detail": "Airnya melesat dengan 124 mil per jam, lalu jatuh lagi. Kamu lebih bijak."
+  "detail": "Airnya melesat dengan 200 km per jam, lalu jatuh lagi. Kamu lebih bijak."
  },
  "zuidplaspolder_to_sea_level": {
   "exact": {
@@ -1088,7 +1088,7 @@
    "you": "Kamu naik kira-kira setinggi Vaalserberg, titik tertinggi daratan utama Belanda.",
    "me": "Aku naik kira-kira setinggi Vaalserberg, titik tertinggi daratan utama Belanda."
   },
-  "detail": "1.058 kaki. Orang Belanda menyebutnya gunung, dan tidak ada yang tega membantah."
+  "detail": "322 meter. Orang Belanda menyebutnya gunung, dan tidak ada yang tega membantah."
  },
  "nescio_bridge": {
   "exact": {
@@ -1173,7 +1173,7 @@
    "you": "Kamu berenang sejauh lomba renang sungai besar Swedia lebih dari {n} kali.",
    "me": "Aku berenang sejauh lomba renang sungai besar Swedia lebih dari {n} kali."
   },
-  "detail": "Yang asli sekitar 1,2 mil mengikuti arus, lalu 0,6 melawannya. Mungkin biar seimbang."
+  "detail": "Yang asli sekitar 2 km mengikuti arus, lalu 1 melawannya. Mungkin biar seimbang."
  },
  "avesta_dala_horse": {
   "exact": {
@@ -1204,7 +1204,7 @@
    "you": "Kamu naik kira-kira setinggi kuda Dala terbesar di dunia.",
    "me": "Aku naik kira-kira setinggi kuda Dala terbesar di dunia."
   },
-  "detail": "Tingginya 43 kaki dan beratnya sekitar 74 ton, sebagian besar beton. Bukan yang dijual di bandara."
+  "detail": "Tingginya 13 meter dan beratnya sekitar 67 ton, sebagian besar beton. Bukan yang dijual di bandara."
  },
  "turning_torso_height": {
   "exact": {
@@ -1262,7 +1262,7 @@
    "you": "Kamu pergi cukup jauh untuk sup bluberi pertama di Vasaloppet lebih dari {n} kali.",
    "me": "Aku pergi cukup jauh untuk sup bluberi pertama di Vasaloppet lebih dari {n} kali."
   },
-  "detail": "15 mil dari awal. Pos sebelumnya tidak punya sup, rasanya kejam."
+  "detail": "24 km dari awal. Pos sebelumnya tidak punya sup, rasanya kejam."
  },
  "norwegian_mil": {
   "exact": {
@@ -1289,7 +1289,7 @@
    "you": "Kamu menempuh lebih dari {n} mil Norwegia.",
    "me": "Aku menempuh lebih dari {n} mil Norwegia."
   },
-  "detail": "Itu 6,2 mil. Kalau orang Norwegia bilang 'cuma satu mil', tanya lagi."
+  "detail": "Itu 10 km. Kalau orang Norwegia bilang 'cuma satu mil', tanya lagi."
  },
  "vikersund_hill_record": {
   "exact": {
@@ -1316,7 +1316,7 @@
    "you": "Kamu menempuh lompatan ski terpanjang di Vikersund lebih dari {n} kali.",
    "me": "Aku menempuh lompatan ski terpanjang di Vikersund lebih dari {n} kali."
   },
-  "detail": "832 kaki, semuanya di udara. Kamu tetap berpijak di tanah."
+  "detail": "253,5 meter, semuanya di udara. Kamu tetap berpijak di tanah."
  },
  "floyen_climb": {
   "exact": {
@@ -1401,7 +1401,7 @@
    "you": "Kamu naik kira-kira setinggi Gunung Langit di Denmark.",
    "me": "Aku naik kira-kira setinggi Gunung Langit di Denmark."
   },
-  "detail": "482 kaki di atas permukaan laut. Di Denmark, itulah langit."
+  "detail": "147 meter di atas permukaan laut. Di Denmark, itulah langit."
  },
  "rundetaarn_spiral_ramp": {
   "exact": {
@@ -1428,7 +1428,7 @@
    "you": "Kamu menempuh jarak sepanjang jalur spiral di Menara Bundar Kopenhagen lebih dari {n} kali.",
    "me": "Aku menempuh jarak sepanjang jalur spiral di Menara Bundar Kopenhagen lebih dari {n} kali."
   },
-  "detail": "Lebih dari tujuh putaran untuk naik menara setinggi 115 kaki. Mereka tidak terburu-buru."
+  "detail": "Lebih dari tujuh putaran untuk naik menara setinggi 35 meter. Mereka tidak terburu-buru."
  },
  "little_mermaid_stack": {
   "multiple": {
@@ -1489,7 +1489,7 @@
    "you": "Kamu menempuh lebih dari {n} poronkusema. Satu poronkusema adalah jarak yang ditempuh rusa kutub di antara dua jeda pipis.",
    "me": "Aku menempuh lebih dari {n} poronkusema. Satu poronkusema adalah jarak yang ditempuh rusa kutub di antara dua jeda pipis."
   },
-  "detail": "Ukuran lama Finlandia yang nyata: paling jauh sekitar 4,7 mil, lebih pendek saat salju tebal. Tidak ada rusa kutub yang dimintai pendapat untuk aplikasi ini."
+  "detail": "Ukuran lama Finlandia yang nyata: paling jauh sekitar 7,5 km, lebih pendek saat salju tebal. Tidak ada rusa kutub yang dimintai pendapat untuk aplikasi ini."
  },
  "wife_carrying_track": {
   "exact": {
@@ -1516,7 +1516,7 @@
    "you": "Kamu menempuh jarak sepanjang lintasan kejuaraan dunia menggendong istri lebih dari {n} kali.",
    "me": "Aku menempuh jarak sepanjang lintasan kejuaraan dunia menggendong istri lebih dari {n} kali."
   },
-  "detail": "832 kaki dan kolam sedalam sekitar 3 kaki, sambil membawa penumpang. Untukmu, keduanya opsional."
+  "detail": "253,5 meter dan kolam sedalam sekitar 1 meter, sambil membawa penumpang. Untukmu, keduanya opsional."
  },
  "helsinki_stadium_tower": {
   "exact": {
@@ -1547,7 +1547,7 @@
    "you": "Kamu naik kira-kira setinggi menara Stadion Olimpiade Helsinki.",
    "me": "Aku naik kira-kira setinggi menara Stadion Olimpiade Helsinki."
   },
-  "detail": "239 kaki: sama dengan lemparan lembing putra pemenang di Olimpiade 1932. Orang Finlandia serius soal lembing."
+  "detail": "72,71 meter: sama dengan lemparan lembing putra pemenang di Olimpiade 1932. Orang Finlandia serius soal lembing."
  },
  "phone_throw_record": {
   "exact": {
@@ -1574,7 +1574,7 @@
    "you": "Kamu menempuh rekor dunia melempar ponsel lebih dari {n} kali.",
    "me": "Aku menempuh rekor dunia melempar ponsel lebih dari {n} kali."
   },
-  "detail": "362 kaki. Olahraganya lahir di Finlandia pada 2000. Ponselmu tolong tetap dipegang."
+  "detail": "110,42 meter. Olahraganya lahir di Finlandia pada 2000. Ponselmu tolong tetap dipegang."
  },
  "longest_baguette": {
   "exact": {
@@ -1601,7 +1601,7 @@
    "you": "Kamu menempuh baguette terpanjang di dunia dari ujung ke ujung lebih dari {n} kali.",
    "me": "Aku menempuh baguette terpanjang di dunia dari ujung ke ujung lebih dari {n} kali."
   },
-  "detail": "461 kaki, dipanggang di Suresnes pada 2024. Tidak muat di keranjang sepeda."
+  "detail": "140,53 meter, dipanggang di Suresnes pada 2024. Tidak muat di keranjang sepeda."
  },
  "montmartre_funicular_climb": {
   "exact": {
@@ -1686,7 +1686,7 @@
    "you": "Kamu menempuh seluruh panjang kota bawah tanah Montréal lebih dari {n} kali.",
    "me": "Aku menempuh seluruh panjang kota bawah tanah Montréal lebih dari {n} kali."
   },
-  "detail": "Sekitar 20 mil terowongan, dibangun oleh orang-orang yang sudah kenal bulan Februari."
+  "detail": "Sekitar 32 km terowongan, dibangun oleh orang-orang yang sudah kenal bulan Februari."
  },
  "montreal_circuit_lap": {
   "exact": {

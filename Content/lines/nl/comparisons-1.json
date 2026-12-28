@@ -24,7 +24,7 @@
    "you": "Je hebt de Tower Bridge meer dan {n} keer overgestoken.",
    "me": "Ik heb de Tower Bridge meer dan {n} keer overgestoken."
   },
-  "detail": "Ongeveer 942 voet, de wegen ernaartoe niet meegerekend."
+  "detail": "Ongeveer 287 m, de wegen ernaartoe niet meegerekend."
  },
  "football_pitch_lap": {
   "exact": {
@@ -78,7 +78,7 @@
    "you": "Je hebt de Dom Luís I-brug in Porto meer dan {n} keer overgestoken.",
    "me": "Ik heb de Dom Luís I-brug in Porto meer dan {n} keer overgestoken."
   },
-  "detail": "Dat is het bovendek. Het onderste is maar 564 voet."
+  "detail": "Dat is het bovendek. Het onderste is maar 172 m."
  },
  "running_track_lap": {
   "exact": {
@@ -159,7 +159,7 @@
    "you": "Je hebt de Karelsbrug in Praag meer dan {n} keer overgestoken.",
    "me": "Ik heb de Karelsbrug in Praag meer dan {n} keer overgestoken."
   },
-  "detail": "Ongeveer 1.693 voet over de Moldau in Praag."
+  "detail": "Ongeveer 516 m over de Moldau in Praag."
  },
  "colosseum_lap": {
   "exact": {
@@ -186,7 +186,7 @@
    "you": "Je hebt meer dan {n} rondjes om het Colosseum gelopen.",
    "me": "Ik heb meer dan {n} rondjes om het Colosseum gelopen."
   },
-  "detail": "Gepubliceerde cijfers voor de omtrek lopen van 1.719 tot 1.788 voet."
+  "detail": "Gepubliceerde cijfers voor de omtrek lopen van 524 tot 545 m."
  },
  "erasmus_bridge_length": {
   "exact": {
@@ -213,7 +213,7 @@
    "you": "Je hebt de Erasmusbrug in Rotterdam meer dan {n} keer overgestoken.",
    "me": "Ik heb de Erasmusbrug in Rotterdam meer dan {n} keer overgestoken."
   },
-  "detail": "De hele brug. De hoofdoverspanning alleen is 935 voet."
+  "detail": "De hele brug. De hoofdoverspanning alleen is 285 m."
  },
  "great_pyramid_lap": {
   "exact": {
@@ -267,7 +267,7 @@
    "you": "Je hebt de hele Strøget in Kopenhagen meer dan {n} keer afgelegd.",
    "me": "Ik heb de hele Strøget in Kopenhagen meer dan {n} keer afgelegd."
   },
-  "detail": "Zo’n 0,7 mijl winkelstraat in Kopenhagen."
+  "detail": "Zo’n 1,1 km winkelstraat in Kopenhagen."
  },
  "sydney_harbour_bridge_length": {
   "exact": {
@@ -294,7 +294,7 @@
    "you": "Je hebt de Sydney Harbour Bridge meer dan {n} keer overgestoken.",
    "me": "Ik heb de Sydney Harbour Bridge meer dan {n} keer overgestoken."
   },
-  "detail": "Dat is de hele brug. De boog zelf overspant 1.654 voet."
+  "detail": "Dat is de hele brug. De boog zelf overspant 504 m."
  },
  "la_rambla_length": {
   "exact": {
@@ -375,7 +375,7 @@
    "you": "Je hebt de Brooklyn Bridge meer dan {n} keer overgestoken.",
    "me": "Ik heb de Brooklyn Bridge meer dan {n} keer overgestoken."
   },
-  "detail": "Ongeveer 6.020 voet, al komen sommige metingen vanaf Centre Street iets korter uit."
+  "detail": "Ongeveer 1.835 m, al komen sommige metingen vanaf Centre Street iets korter uit."
  },
  "golden_gate_length": {
   "exact": {
@@ -429,7 +429,7 @@
    "you": "Je hebt de hele lengte van het Copacabanastrand meer dan {n} keer afgelegd.",
    "me": "Ik heb de hele lengte van het Copacabanastrand meer dan {n} keer afgelegd."
   },
-  "detail": "Met het naastgelegen strand van Leme erbij. Copacabana alleen is ongeveer 1,9 mijl."
+  "detail": "Met het naastgelegen strand van Leme erbij. Copacabana alleen is ongeveer 3,1 km."
  },
  "oresund_bridge_length": {
   "exact": {
@@ -510,7 +510,7 @@
    "you": "Je hebt de hele Paseo de la Reforma in Mexico-Stad meer dan {n} keer afgelegd.",
    "me": "Ik heb de hele Paseo de la Reforma in Mexico-Stad meer dan {n} keer afgelegd."
   },
-  "detail": "De hele laan. Het eerste ontwerp was maar 2 mijl."
+  "detail": "De hele laan. Het eerste ontwerp was maar 3,2 km."
  },
  "seoul_city_wall_lap": {
   "exact": {
@@ -537,7 +537,7 @@
    "you": "Je hebt meer dan {n} rondjes om de oude stadsmuur van Seoul gelopen.",
    "me": "Ik heb meer dan {n} rondjes om de oude stadsmuur van Seoul gelopen."
   },
-  "detail": "De oorspronkelijke muur. Ongeveer 9 mijl is bewaard of hersteld."
+  "detail": "De oorspronkelijke muur. Ongeveer 14,5 km is bewaard of hersteld."
  },
  "afsluitdijk_length": {
   "exact": {
@@ -564,7 +564,7 @@
    "you": "Je hebt de Afsluitdijk meer dan {n} keer overgestoken.",
    "me": "Ik heb de Afsluitdijk meer dan {n} keer overgestoken."
   },
-  "detail": "Ongeveer 19,9 mijl dijk en weg, met aan beide kanten water."
+  "detail": "Ongeveer 32 km dijk en weg, met aan beide kanten water."
  },
  "manhattan_lap": {
   "exact": {
@@ -622,7 +622,7 @@
    "you": "Je hebt de hoogte van de Brandenburger Tor ongeveer beklommen.",
    "me": "Ik heb de hoogte van de Brandenburger Tor ongeveer beklommen."
   },
-  "detail": "Ongeveer 85 voet tot de top. Alleen de hoogte."
+  "detail": "Ongeveer 26 m tot de top. Alleen de hoogte."
  },
  "santa_justa_height": {
   "exact": {
@@ -653,7 +653,7 @@
    "you": "Je hebt ongeveer de hoogte van de Santa Justa-lift in Lissabon beklommen.",
    "me": "Ik heb ongeveer de hoogte van de Santa Justa-lift in Lissabon beklommen."
   },
-  "detail": "148 voet is de volledige hoogte van het bouwwerk."
+  "detail": "45 m is de volledige hoogte van het bouwwerk."
  },
  "pisa_height": {
   "exact": {
@@ -715,7 +715,7 @@
    "you": "Je hebt ongeveer de hoogte van de Torre Latinoamericana in Mexico-Stad beklommen.",
    "me": "Ik heb ongeveer de hoogte van de Torre Latinoamericana in Mexico-Stad beklommen."
   },
-  "detail": "597 voet als je de antenne meerekent."
+  "detail": "182 m als je de antenne meerekent."
  },
  "golden_gate_tower_height": {
   "exact": {
@@ -746,7 +746,7 @@
    "you": "Je hebt ongeveer de hoogte van een toren van de Golden Gate Bridge beklommen.",
    "me": "Ik heb ongeveer de hoogte van een toren van de Golden Gate Bridge beklommen."
   },
-  "detail": "Gemeten vanaf het water. Vanaf het wegdek is het 499 voet."
+  "detail": "Gemeten vanaf het water. Vanaf het wegdek is het 152 m."
  },
  "n_seoul_tower_height": {
   "exact": {
@@ -839,7 +839,7 @@
    "you": "Je hebt ongeveer de hoogte van de televisietoren van Berlijn beklommen.",
    "me": "Ik heb ongeveer de hoogte van de televisietoren van Berlijn beklommen."
   },
-  "detail": "Antenne inbegrepen. Het uitkijkdek zit op 666 voet."
+  "detail": "Antenne inbegrepen. Het uitkijkdek zit op 203 m."
  },
  "sugarloaf_height": {
   "exact": {
@@ -901,7 +901,7 @@
    "you": "Je hebt ongeveer de hoogte van Taipei 101 beklommen.",
    "me": "Ik heb ongeveer de hoogte van Taipei 101 beklommen."
   },
-  "detail": "Inclusief spits. Het dak zit op 1.474 voet."
+  "detail": "Inclusief spits. Het dak zit op 449 m."
  },
  "preikestolen_height": {
   "exact": {
@@ -963,7 +963,7 @@
    "you": "Je hebt ongeveer de hoogte van de Burj Khalifa beklommen.",
    "me": "Ik heb ongeveer de hoogte van de Burj Khalifa beklommen."
   },
-  "detail": "Ongeveer 2.720 voet tot in het uiterste puntje."
+  "detail": "Ongeveer 829 m tot in het uiterste puntje."
  },
  "sloth_day": {
   "multiple": {
@@ -1051,7 +1051,7 @@
    "you": "Je hebt meer dan {n} jachtluipaarddagen afgelegd.",
    "me": "Ik heb meer dan {n} jachtluipaarddagen afgelegd."
   },
-  "detail": "Net geen 6,8 mijl van start tot eind in een studie in de Kalahari. Het echte pad was langer."
+  "detail": "Net geen 10,9 km van start tot eind in een studie in de Kalahari. Het echte pad was langer."
  },
  "polar_bear_day": {
   "exact": {
@@ -1105,14 +1105,14 @@
    "you": "Je hebt meer dan {n} korte keizerspinguïntochten gelopen.",
    "me": "Ik heb meer dan {n} korte keizerspinguïntochten gelopen."
   },
-  "detail": "Enkele reis, en de korte kant van tochten die tot 75 mijl lopen."
+  "detail": "Enkele reis, en de korte kant van tochten die tot 121 km lopen."
  },
  "red_kangaroo_leap": {
   "multiple": {
    "you": "Dat zijn {n} sprongen van een rode kangoeroe.",
    "me": "Dat zijn {n} sprongen van een rode kangoeroe."
   },
-  "detail": "Een grote rode haalt 26 voet in één keer."
+  "detail": "Een grote rode haalt 8 m in één keer."
  },
  "giraffe_height": {
   "exact": {
@@ -1301,12 +1301,12 @@
  },
  "apollo17_rover": {
   "exact": {
-   "you": "Je hebt elke mijl afgelegd die Apollo 17 op de maan reed.",
-   "me": "Ik heb elke mijl afgelegd die Apollo 17 op de maan reed."
+   "you": "Je hebt elke kilometer afgelegd die Apollo 17 op de maan reed.",
+   "me": "Ik heb elke kilometer afgelegd die Apollo 17 op de maan reed."
   },
   "almost": {
-   "you": "Je hebt bijna elke mijl afgelegd die Apollo 17 op de maan reed.",
-   "me": "Ik heb bijna elke mijl afgelegd die Apollo 17 op de maan reed."
+   "you": "Je hebt bijna elke kilometer afgelegd die Apollo 17 op de maan reed.",
+   "me": "Ik heb bijna elke kilometer afgelegd die Apollo 17 op de maan reed."
   },
   "multiple": {
    "you": "Je hebt {n} keer alles afgelegd wat Apollo 17 op de maan reed.",
@@ -1317,8 +1317,8 @@
    "me": "Ik heb bijna {n} keer alles afgelegd wat Apollo 17 op de maan reed."
   },
   "more": {
-   "you": "Je hebt elke mijl afgelegd die Apollo 17 op de maan reed, en nog een stukje meer.",
-   "me": "Ik heb elke mijl afgelegd die Apollo 17 op de maan reed, en nog een stukje meer."
+   "you": "Je hebt elke kilometer afgelegd die Apollo 17 op de maan reed, en nog een stukje meer.",
+   "me": "Ik heb elke kilometer afgelegd die Apollo 17 op de maan reed, en nog een stukje meer."
   },
   "more_multiple": {
    "you": "Je hebt meer dan {n} keer alles afgelegd wat Apollo 17 op de maan reed.",
@@ -1567,7 +1567,7 @@
    "you": "Je hebt meer dan {n} wedstrijden op het middenveld afgelegd.",
    "me": "Ik heb meer dan {n} wedstrijden op het middenveld afgelegd."
   },
-  "detail": "Een gemiddelde uit een profcompetitie. Centrale verdedigers haalden ongeveer 5,7 mijl."
+  "detail": "Een gemiddelde uit een profcompetitie. Centrale verdedigers haalden ongeveer 9,2 km."
  },
  "tennis_match": {
   "exact": {
@@ -1621,7 +1621,7 @@
    "you": "Je hebt Loch Ness meer dan {n} keer van kop tot staart afgelegd.",
    "me": "Ik heb Loch Ness meer dan {n} keer van kop tot staart afgelegd."
   },
-  "detail": "Ongeveer 22,4 mijl van het ene eind tot het andere."
+  "detail": "Ongeveer 36 km van het ene eind tot het andere."
  },
  "channel_width": {
   "exact": {

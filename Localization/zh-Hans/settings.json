@@ -26,7 +26,7 @@
  "settings.notifications.denied": "iOS“设置”中已关闭 Factum 的通知。",
  "settings.notifications.footer": "每天最多一条，且只在有内容可看时发送。",
  "settings.section.runs": "跑步与步行",
- "settings.runs.spoken": "语音倒计距离",
+ "settings.runs.spoken": "语音距离倒数",
  "settings.runs.kinds": "成就类别",
  "settings.runs.footer": "跑步或步行途中可能出现的类别。",
  "settings.section.access": "健康与定位",

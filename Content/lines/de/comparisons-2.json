@@ -51,7 +51,7 @@
    "you": "Du hast die Karlsbrücke in Prag mehr als {n}mal überquert.",
    "me": "Ich habe die Karlsbrücke in Prag mehr als {n}mal überquert."
   },
-  "detail": "Etwa 1.693 Fuß über die Moldau in Prag."
+  "detail": "Etwa 516 Meter über die Moldau in Prag."
  },
  "stroget_length": {
   "exact": {
@@ -78,7 +78,7 @@
    "you": "Du hast die ganze Strøget in Kopenhagen mehr als {n}mal geschafft.",
    "me": "Ich habe die ganze Strøget in Kopenhagen mehr als {n}mal geschafft."
   },
-  "detail": "Rund 0,7 Meilen Einkaufsstraße in Kopenhagen."
+  "detail": "Rund 1,1 Kilometer Einkaufsstraße in Kopenhagen."
  },
  "brooklyn_bridge_length": {
   "exact": {
@@ -105,7 +105,7 @@
    "you": "Du hast die Brooklyn Bridge mehr als {n}mal überquert.",
    "me": "Ich habe die Brooklyn Bridge mehr als {n}mal überquert."
   },
-  "detail": "Etwa 6.020 Fuß, auch wenn manche Messungen ab der Centre Street etwas kürzer ausfallen."
+  "detail": "Etwa 1.835 Meter, auch wenn manche Messungen ab der Centre Street etwas kürzer ausfallen."
  },
  "central_park_loop": {
   "exact": {
@@ -190,7 +190,7 @@
    "you": "Du hast etwa die Höhe der Torre Latinoamericana in Mexiko-Stadt erklommen.",
    "me": "Ich habe etwa die Höhe der Torre Latinoamericana in Mexiko-Stadt erklommen."
   },
-  "detail": "597 Fuß, wenn man die Antenne mitzählt."
+  "detail": "182 Meter, wenn man die Antenne mitzählt."
  },
  "berlin_tv_tower_height": {
   "exact": {
@@ -221,7 +221,7 @@
    "you": "Du hast etwa die Höhe des Berliner Fernsehturms erklommen.",
    "me": "Ich habe etwa die Höhe des Berliner Fernsehturms erklommen."
   },
-  "detail": "Mit Antenne. Die Aussichtsplattform liegt auf 666 Fuß."
+  "detail": "Mit Antenne. Die Aussichtsplattform liegt auf 203 Metern."
  },
  "burj_khalifa_height": {
   "exact": {
@@ -252,7 +252,7 @@
    "you": "Du hast etwa die Höhe des Burj Khalifa erklommen.",
    "me": "Ich habe etwa die Höhe des Burj Khalifa erklommen."
   },
-  "detail": "Etwa 2.720 Fuß bis zur äußersten Spitze."
+  "detail": "Etwa 829 Meter bis zur äußersten Spitze."
  },
  "cheetah_day": {
   "exact": {
@@ -279,7 +279,7 @@
    "you": "Du hast mehr als {n} Gepardentage geschafft.",
    "me": "Ich habe mehr als {n} Gepardentage geschafft."
   },
-  "detail": "Knapp 6,8 Meilen von Start bis Ziel in einer Studie in der Kalahari. Der echte Weg war länger."
+  "detail": "Knapp 10,9 Kilometer von Start bis Ziel in einer Studie in der Kalahari. Der echte Weg war länger."
  },
  "giraffe_height": {
   "exact": {
@@ -410,7 +410,7 @@
    "you": "Du hast mehr als {n} Spiele im Mittelfeld geschafft.",
    "me": "Ich habe mehr als {n} Spiele im Mittelfeld geschafft."
   },
-  "detail": "Ein Durchschnitt aus einer Profiliga. Innenverteidiger kamen auf etwa 5,7 Meilen."
+  "detail": "Ein Durchschnitt aus einer Profiliga. Innenverteidiger kamen auf etwa 9,2 Kilometer."
  },
  "a380_height": {
   "exact": {
@@ -545,7 +545,7 @@
    "you": "Du bist die Länge von mehr als {n} Basketballfeldern gerollt.",
    "me": "Ich bin die Länge von mehr als {n} Basketballfeldern gerollt."
   },
-  "detail": "Etwa 94 Fuß im Rollstuhl. Internationale Felder sind 92 Fuß lang."
+  "detail": "Etwa 28,7 Meter im Rollstuhl. Internationale Felder sind 28 Meter lang."
  },
  "wheel_marathon": {
   "exact": {
@@ -587,7 +587,7 @@
    "you": "Du hast so viel Strecke geschafft wie ein Zooelefant in einer Woche und noch etwas mehr.",
    "me": "Ich habe so viel Strecke geschafft wie ein Zooelefant in einer Woche und noch etwas mehr."
   },
-  "detail": "Sieben Tage eines Zooelefanten mit 3,3 Meilen pro Tag."
+  "detail": "Sieben Tage eines Zooelefanten mit 5,3 Kilometern pro Tag."
  },
  "jp_penguin_walk": {
   "exact": {
@@ -641,7 +641,7 @@
    "you": "Du hast die Länge von mehr als {n} Gimbaps geschafft, jedes von 1.535 Menschen gerollt.",
    "me": "Ich habe die Länge von mehr als {n} Gimbaps geschafft, jedes von 1.535 Menschen gerollt."
   },
-  "detail": "Das gab es wirklich: 4.409 Fuß lang, 2015 in Goheung, Korea, mit 21.000 Algenblättern."
+  "detail": "Das gab es wirklich: 1.344 Meter lang, 2015 in Goheung, Korea, mit 21.000 Algenblättern."
  },
  "maokong_gondola": {
   "exact": {
@@ -723,7 +723,7 @@
    "you": "Du hast etwa die Höhe des Vaalserbergs erklommen, des höchsten Punkts der festländischen Niederlande.",
    "me": "Ich habe etwa die Höhe des Vaalserbergs erklommen, des höchsten Punkts der festländischen Niederlande."
   },
-  "detail": "1.058 Fuß. In den Niederlanden heißt das Berg, und niemand bringt es übers Herz zu widersprechen."
+  "detail": "322 Meter. In den Niederlanden heißt das Berg, und niemand bringt es übers Herz zu widersprechen."
  },
  "avesta_dala_horse": {
   "exact": {
@@ -754,7 +754,7 @@
    "you": "Du hast etwa die Höhe des größten Dalapferds der Welt erklommen.",
    "me": "Ich habe etwa die Höhe des größten Dalapferds der Welt erklommen."
   },
-  "detail": "43 Fuß hoch, etwa 74 Tonnen, größtenteils Beton. Nicht das vom Flughafenshop."
+  "detail": "13 Meter hoch, etwa 67 Tonnen, größtenteils Beton. Nicht das vom Flughafenshop."
  },
  "vikersund_hill_record": {
   "exact": {
@@ -781,7 +781,7 @@
    "you": "Du hast den weitesten Skiflug von Vikersund mehr als {n}mal zurückgelegt.",
    "me": "Ich habe den weitesten Skiflug von Vikersund mehr als {n}mal zurückgelegt."
   },
-  "detail": "832 Fuß, alles in der Luft. Du hast den Boden mit einbezogen."
+  "detail": "254 Meter, alles in der Luft. Du hast den Boden mit einbezogen."
  },
  "rundetaarn_spiral_ramp": {
   "exact": {
@@ -808,7 +808,7 @@
    "you": "Du hast die Länge der Wendelrampe im Runden Turm in Kopenhagen mehr als {n}mal geschafft.",
    "me": "Ich habe die Länge der Wendelrampe im Runden Turm in Kopenhagen mehr als {n}mal geschafft."
   },
-  "detail": "Mehr als sieben Windungen, um einen 115 Fuß hohen Turm zu erklimmen. Man hatte es nicht eilig."
+  "detail": "Mehr als sieben Windungen, um einen 35 Meter hohen Turm zu erklimmen. Man hatte es nicht eilig."
  },
  "wife_carrying_track": {
   "exact": {
@@ -835,7 +835,7 @@
    "you": "Du hast die Länge der Strecke der WM im Frauentragen mehr als {n}mal geschafft.",
    "me": "Ich habe die Länge der Strecke der WM im Frauentragen mehr als {n}mal geschafft."
   },
-  "detail": "832 Fuß und ein etwa 3 Fuß tiefes Becken, mit Passagier. Für dich war beides optional."
+  "detail": "254 Meter und ein etwa 1 Meter tiefes Becken, mit Passagier. Für dich war beides optional."
  },
  "montmartre_funicular_climb": {
   "exact": {
@@ -916,7 +916,7 @@
    "you": "Du bist die Strecke zur kleinen Insel von San Sebastián mehr als {n}mal geschwommen.",
    "me": "Ich bin die Strecke zur kleinen Insel von San Sebastián mehr als {n}mal geschwommen."
   },
-  "detail": "Der Strand der Insel ist keine 100 Fuß lang, also halt jemandem einen Platz frei."
+  "detail": "Der Strand der Insel ist keine 30 Meter lang, also halt jemandem einen Platz frei."
  },
  "mexico_giant_torta": {
   "exact": {
@@ -943,7 +943,7 @@
    "you": "Du hast die Länge des Riesen-Sandwiches von Mexiko-Stadt mehr als {n}mal geschafft.",
    "me": "Ich habe die Länge des Riesen-Sandwiches von Mexiko-Stadt mehr als {n}mal geschafft."
   },
-  "detail": "328 Fuß und etwa 1,7 Tonnen, 2026 gemacht. Vermutlich war eine Serviette im Spiel."
+  "detail": "100 Meter und etwa 1,5 Tonnen, 2026 gemacht. Vermutlich war eine Serviette im Spiel."
  },
  "sapucai_parade_length": {
   "exact": {
@@ -970,7 +970,7 @@
    "you": "Du hast die ganze Länge der Samba-Paradestraße in Rio mehr als {n}mal geschafft.",
    "me": "Ich habe die ganze Länge der Samba-Paradestraße in Rio mehr als {n}mal geschafft."
   },
-  "detail": "Etwa 2.300 Fuß Straße. Federschmuck ist optional."
+  "detail": "Etwa 700 Meter Straße. Federschmuck ist optional."
  },
  "nazare_record_wave": {
   "exact": {
@@ -1001,14 +1001,14 @@
    "you": "Du hast etwa die Höhe der Rekordwelle, die in Nazaré gesurft wurde, erklommen.",
    "me": "Ich habe etwa die Höhe der Rekordwelle, die in Nazaré gesurft wurde, erklommen."
   },
-  "detail": "Der offizielle Rekord liegt bei 86 Fuß, aufgestellt 2020. Treppen halten still, das hilft."
+  "detail": "Der offizielle Rekord liegt bei 26 Metern, aufgestellt 2020. Treppen halten still, das hilft."
  },
  "snail_race_course": {
   "multiple": {
    "you": "Du hast die Länge der Rennstrecke der Schnecken-WM etwa {n}mal geschafft.",
    "me": "Ich habe die Länge der Rennstrecke der Schnecken-WM etwa {n}mal geschafft."
   },
-  "detail": "Sie ist 13 Zoll lang. Der Rekord liegt bei zwei Minuten. Du hast nicht einmal den Salat gebraucht."
+  "detail": "Sie ist 33 Zentimeter lang. Der Rekord liegt bei zwei Minuten. Du hast nicht einmal den Salat gebraucht."
  },
  "busselton_jetty_length": {
   "exact": {
@@ -1062,7 +1062,7 @@
    "you": "Du hast so viel Strecke geschafft wie eine Eismaschine bei mehr als {n} Fahrten.",
    "me": "Ich habe so viel Strecke geschafft wie eine Eismaschine bei mehr als {n} Fahrten."
   },
-  "detail": "Pro Fahrt sind es etwa drei Viertelmeilen, und irgendwie schauen alle zu."
+  "detail": "Pro Fahrt sind es etwa 1,2 Kilometer, und irgendwie schauen alle zu."
  },
  "weather_balloon_peak": {
   "exact": {
@@ -1111,7 +1111,7 @@
    "you": "Senkrecht nach unten ist das mehr als {n}mal die ganze Lichtzone des Meeres.",
    "me": "Senkrecht nach unten ist das mehr als {n}mal die ganze Lichtzone des Meeres."
   },
-  "detail": "Unterhalb von 660 Fuß ist es für Pflanzen zu dunkel. Nimm Buch und Taschenlampe mit."
+  "detail": "Unterhalb von 200 Metern ist es für Pflanzen zu dunkel. Nimm Buch und Taschenlampe mit."
  },
  "deepest_borehole": {
   "exact": {
@@ -1145,7 +1145,7 @@
    "you": "Du hast die Länge der gesamten DNA aus {n} deiner Zellen geschafft, ausgerollt.",
    "me": "Ich habe die Länge der gesamten DNA aus {n} meiner Zellen geschafft, ausgerollt."
   },
-  "detail": "Etwa 6,5 Fuß pro Zelle, und du hast Billionen Zellen. Keine Eile."
+  "detail": "Etwa 2 Meter pro Zelle, und du hast Billionen Zellen. Keine Eile."
  },
  "earth_orbit_one_second": {
   "exact": {
@@ -1194,6 +1194,6 @@
    "you": "Senkrecht nach oben hättest du fast ein Zehntel des Wegs ins All geschafft.",
    "me": "Senkrecht nach oben hätte ich fast ein Zehntel des Wegs ins All geschafft."
   },
-  "detail": "Der Weltraum beginnt etwa 62 Meilen über uns. Das ist näher, als man denkt."
+  "detail": "Der Weltraum beginnt etwa 100 Kilometer über uns. Das ist näher, als man denkt."
  }
 }

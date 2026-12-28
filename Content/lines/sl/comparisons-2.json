@@ -359,7 +359,7 @@
    "you": "Za tabo je več kot {n}-krat dolžina košarkarskega igrišča na vozičku.",
    "me": "Za mano je več kot {n}-krat dolžina košarkarskega igrišča na vozičku."
   },
-  "detail": "Približno 94 čevljev na vozičku. Mednarodna igrišča so dolga 92 čevljev."
+  "detail": "Približno 28,65 m na vozičku. Mednarodna igrišča so dolga 28 m."
  },
  "wheel_track_lap": {
   "exact": {
@@ -498,7 +498,7 @@
    "you": "Za tabo je približno višina Koloseja.",
    "me": "Za mano je približno višina Koloseja."
   },
-  "detail": "Objavljene številke navajajo 158, 159 ali 164 čevljev."
+  "detail": "Objavljene številke navajajo 48, 48,5 ali 50 m."
  },
  "eiffel_top_floor": {
   "exact": {
@@ -525,7 +525,7 @@
    "you": "Za tabo je več kot {n}-krat vzpon do najvišjega nadstropja Eifflovega stolpa.",
    "me": "Za mano je več kot {n}-krat vzpon do najvišjega nadstropja Eifflovega stolpa."
   },
-  "detail": "Najvišje nadstropje za obiskovalce, ne konica na 1.083 čevljih."
+  "detail": "Najvišje nadstropje za obiskovalce, ne konica na višini 330 m."
  },
  "apollo11_whole_walk": {
   "exact": {
@@ -552,7 +552,7 @@
    "you": "Za tabo je več kot {n}-krat ves sprehod po Luni z Apolla 11.",
    "me": "Za mano je več kot {n}-krat ves sprehod po Luni z Apolla 11."
   },
-  "detail": "Približno 0,6 milje, vse, kar je posadka prehodila po Luni."
+  "detail": "Približno 1 km, vse, kar je posadka prehodila po Luni."
  },
  "zoo_elephant_week": {
   "exact": {
@@ -567,7 +567,7 @@
    "you": "Za tabo je tedenska pot slona v živalskem vrtu in še nekaj več.",
    "me": "Za mano je tedenska pot slona v živalskem vrtu in še nekaj več."
   },
-  "detail": "Sedem dni slona v živalskem vrtu po 3,3 milje na dan."
+  "detail": "Sedem dni slona v živalskem vrtu po 5,3 km na dan."
  },
  "jp_yamanote_loop": {
   "exact": {
@@ -625,28 +625,28 @@
  },
  "jp_shibayama_railway": {
   "exact": {
-   "you": "Za tabo je dolžina cele železniške proge podjetja Shibayama, ki meri 1,4 milje.",
-   "me": "Za mano je dolžina cele železniške proge podjetja Shibayama, ki meri 1,4 milje."
+   "you": "Za tabo je dolžina cele železniške proge podjetja Shibayama, ki meri 2,2 km.",
+   "me": "Za mano je dolžina cele železniške proge podjetja Shibayama, ki meri 2,2 km."
   },
   "almost": {
-   "you": "Za tabo je skoraj dolžina cele železniške proge podjetja Shibayama, ki meri 1,4 milje.",
-   "me": "Za mano je skoraj dolžina cele železniške proge podjetja Shibayama, ki meri 1,4 milje."
+   "you": "Za tabo je skoraj dolžina cele železniške proge podjetja Shibayama, ki meri 2,2 km.",
+   "me": "Za mano je skoraj dolžina cele železniške proge podjetja Shibayama, ki meri 2,2 km."
   },
   "multiple": {
-   "you": "Za tabo je {n}-krat dolžina cele železniške proge podjetja Shibayama, ki meri 1,4 milje.",
-   "me": "Za mano je {n}-krat dolžina cele železniške proge podjetja Shibayama, ki meri 1,4 milje."
+   "you": "Za tabo je {n}-krat dolžina cele železniške proge podjetja Shibayama, ki meri 2,2 km.",
+   "me": "Za mano je {n}-krat dolžina cele železniške proge podjetja Shibayama, ki meri 2,2 km."
   },
   "almost_multiple": {
-   "you": "Za tabo je skoraj {n}-krat dolžina cele železniške proge podjetja Shibayama, ki meri 1,4 milje.",
-   "me": "Za mano je skoraj {n}-krat dolžina cele železniške proge podjetja Shibayama, ki meri 1,4 milje."
+   "you": "Za tabo je skoraj {n}-krat dolžina cele železniške proge podjetja Shibayama, ki meri 2,2 km.",
+   "me": "Za mano je skoraj {n}-krat dolžina cele železniške proge podjetja Shibayama, ki meri 2,2 km."
   },
   "more": {
-   "you": "Za tabo je dolžina cele železniške proge podjetja Shibayama, ki meri 1,4 milje, in še nekaj več.",
-   "me": "Za mano je dolžina cele železniške proge podjetja Shibayama, ki meri 1,4 milje, in še nekaj več."
+   "you": "Za tabo je dolžina cele železniške proge podjetja Shibayama, ki meri 2,2 km, in še nekaj več.",
+   "me": "Za mano je dolžina cele železniške proge podjetja Shibayama, ki meri 2,2 km, in še nekaj več."
   },
   "more_multiple": {
-   "you": "Za tabo je več kot {n}-krat dolžina cele železniške proge podjetja Shibayama, ki meri 1,4 milje.",
-   "me": "Za mano je več kot {n}-krat dolžina cele železniške proge podjetja Shibayama, ki meri 1,4 milje."
+   "you": "Za tabo je več kot {n}-krat dolžina cele železniške proge podjetja Shibayama, ki meri 2,2 km.",
+   "me": "Za mano je več kot {n}-krat dolžina cele železniške proge podjetja Shibayama, ki meri 2,2 km."
   },
   "detail": "Ponosno se razglaša za najkrajšo železnico na Japonskem."
  },
@@ -783,7 +783,7 @@
    "you": "Za tabo je več kot {n}-krat dolžina gimbapa, ki ga je zvilo 1.535 ljudi.",
    "me": "Za mano je več kot {n}-krat dolžina gimbapa, ki ga je zvilo 1.535 ljudi."
   },
-  "detail": "Res je obstajal: dolg 4.409 čevljev, narejen v Goheungu v Koreji leta 2015 z 21.000 listi alg."
+  "detail": "Res je obstajal: dolg 1.344 m, narejen v Goheungu v Koreji leta 2015 z 21.000 listi alg."
  },
  "han_river_swim": {
   "exact": {
@@ -837,7 +837,7 @@
    "you": "Za tabo je več kot {n}-krat pot od enega do drugega konca nočne tržnice Raohe Street.",
    "me": "Za mano je več kot {n}-krat pot od enega do drugega konca nočne tržnice Raohe Street."
   },
-  "detail": "Približno 2.000 čevljev, če te ne ustavi poprova žemljica. Te bo."
+  "detail": "Približno 600 m, če te ne ustavi poprova žemljica. Te bo."
  },
  "sun_moon_lake_swim": {
   "exact": {
@@ -864,7 +864,7 @@
    "you": "Za tabo je več kot {n}-krat plavalna razdalja prečkanja jezera Sonca in Lune.",
    "me": "Za mano je več kot {n}-krat plavalna razdalja prečkanja jezera Sonca in Lune."
   },
-  "detail": "Pravo ima vsakih 164 čevljev plavajoče ploščadi s prigrizki. Tvoje jih je morda imelo manj."
+  "detail": "Pravo ima vsakih 50 m plavajoče ploščadi s prigrizki. Tvoje jih je morda imelo manj."
  },
  "maokong_gondola": {
   "exact": {
@@ -1057,7 +1057,7 @@
    "you": "Za tabo je več kot {n}-krat višina ženevskega vodometa Jet d'Eau.",
    "me": "Za mano je več kot {n}-krat višina ženevskega vodometa Jet d'Eau."
   },
-  "detail": "Voda odleti s 124 mph in nato pade nazaj. Tvoja pot je bila pametnejša."
+  "detail": "Voda odleti z 200 km/h in nato pade nazaj. Tvoja pot je bila pametnejša."
  },
  "zuidplaspolder_to_sea_level": {
   "exact": {
@@ -1115,7 +1115,7 @@
    "you": "Za tabo je približno višina Vaalserberga, najvišje točke celinske Nizozemske.",
    "me": "Za mano je približno višina Vaalserberga, najvišje točke celinske Nizozemske."
   },
-  "detail": "1.058 čevljev. Nizozemci mu pravijo gora in nihče si ne upa ugovarjati."
+  "detail": "322 m. Nizozemci mu pravijo gora in nihče si ne upa ugovarjati."
  },
  "nescio_bridge": {
   "exact": {
@@ -1200,7 +1200,7 @@
    "you": "Za tabo je več kot {n}-krat plavalna razdalja švedske rečne tekme Vansbrosimningen.",
    "me": "Za mano je več kot {n}-krat plavalna razdalja švedske rečne tekme Vansbrosimningen."
   },
-  "detail": "Prava meri približno 1,2 milje s tokom in nato 0,6 proti njemu. Menda za ravnotežje."
+  "detail": "Prava meri približno 2 km s tokom in nato 1 km proti njemu. Menda za ravnotežje."
  },
  "avesta_dala_horse": {
   "exact": {
@@ -1231,7 +1231,7 @@
    "you": "Za tabo je približno višina največjega dalarnskega konjička na svetu.",
    "me": "Za mano je približno višina največjega dalarnskega konjička na svetu."
   },
-  "detail": "Visok 43 čevljev in težak približno 74 ton, večinoma beton. Ni tisti, ki ga prodajajo na letališču."
+  "detail": "Visok 13 m in težak približno 67 ton, večinoma beton. Ni tisti, ki ga prodajajo na letališču."
  },
  "turning_torso_height": {
   "exact": {
@@ -1289,7 +1289,7 @@
    "you": "Za tabo je več kot {n}-krat pot do prve borovničeve juhe na Vasaloppetu, veliki švedski smučarski tekmi.",
    "me": "Za mano je več kot {n}-krat pot do prve borovničeve juhe na Vasaloppetu, veliki švedski smučarski tekmi."
   },
-  "detail": "15 milj od starta. Postaja pred njo nima juhe, kar se zdi neprijazno."
+  "detail": "24 km od starta. Postaja pred njo nima juhe, kar se zdi neprijazno."
  },
  "norwegian_mil": {
   "exact": {
@@ -1316,7 +1316,7 @@
    "you": "Za tabo je več kot {n}-krat norveška milja.",
    "me": "Za mano je več kot {n}-krat norveška milja."
   },
-  "detail": "To je 6,2 milje. Ko Norvežan reče »le milja stran«, raje vprašaj še kaj."
+  "detail": "To je 10 km. Ko Norvežan reče »le milja stran«, raje vprašaj še kaj."
  },
  "vikersund_hill_record": {
   "exact": {
@@ -1343,7 +1343,7 @@
    "you": "Za tabo je več kot {n}-krat dolžina najdaljšega smučarskega skoka v Vikersundu.",
    "me": "Za mano je več kot {n}-krat dolžina najdaljšega smučarskega skoka v Vikersundu."
   },
-  "detail": "832 čevljev, vse po zraku. Tvoja pot je ostala v stiku s tlemi."
+  "detail": "253,5 m, vse po zraku. Tvoja pot je ostala v stiku s tlemi."
  },
  "floyen_climb": {
   "exact": {
@@ -1428,7 +1428,7 @@
    "you": "Za tabo je približno višina danske Nebeške gore.",
    "me": "Za mano je približno višina danske Nebeške gore."
   },
-  "detail": "482 čevljev nad morjem. Na Danskem je to že nebo."
+  "detail": "147 m nad morjem. Na Danskem je to že nebo."
  },
  "rundetaarn_spiral_ramp": {
   "exact": {
@@ -1455,7 +1455,7 @@
    "you": "Za tabo je več kot {n}-krat dolžina spiralne klančine v københavnskem Okroglem stolpu.",
    "me": "Za mano je več kot {n}-krat dolžina spiralne klančine v københavnskem Okroglem stolpu."
   },
-  "detail": "Več kot sedem zavojev za 115-čeveljski stolp. Nikomur se ni mudilo."
+  "detail": "Več kot sedem zavojev za 35-metrski stolp. Nikomur se ni mudilo."
  },
  "little_mermaid_stack": {
   "multiple": {
@@ -1530,7 +1530,7 @@
    "you": "Za tabo je več kot {n}-krat poronkusema, razdalja, ki jo severni jelen prehodi med dvema postankoma za lulanje.",
    "me": "Za mano je več kot {n}-krat poronkusema, razdalja, ki jo severni jelen prehodi med dvema postankoma za lulanje."
   },
-  "detail": "Pristna stara finska mera: največ približno 4,7 milje, v slabem snegu manj. Za to aplikacijo ni bil vprašan noben severni jelen."
+  "detail": "Pristna stara finska mera: največ približno 7,5 km, v slabem snegu manj. Za to aplikacijo ni bil vprašan noben severni jelen."
  },
  "wife_carrying_track": {
   "exact": {
@@ -1557,7 +1557,7 @@
    "you": "Za tabo je več kot {n}-krat dolžina proge svetovnega prvenstva v nošenju žena.",
    "me": "Za mano je več kot {n}-krat dolžina proge svetovnega prvenstva v nošenju žena."
   },
-  "detail": "832 čevljev in približno 3 čevlje globok bazen, s potnico. Zate sta bila oba neobvezna."
+  "detail": "253,5 m in približno 1 m globok bazen, s potnico. Zate sta bila oba neobvezna."
  },
  "helsinki_stadium_tower": {
   "exact": {
@@ -1588,7 +1588,7 @@
    "you": "Za tabo je približno višina stolpa helsinškega olimpijskega stadiona.",
    "me": "Za mano je približno višina stolpa helsinškega olimpijskega stadiona."
   },
-  "detail": "239 čevljev: toliko kot zmagovalni met kopja pri moških na olimpijskih igrah 1932. Finci kopje jemljejo resno."
+  "detail": "72,71 m: toliko kot zmagovalni met kopja pri moških na olimpijskih igrah 1932. Finci kopje jemljejo resno."
  },
  "phone_throw_record": {
   "exact": {
@@ -1615,7 +1615,7 @@
    "you": "Za tabo je več kot {n}-krat razdalja svetovnega rekorda v metu mobilnega telefona.",
    "me": "Za mano je več kot {n}-krat razdalja svetovnega rekorda v metu mobilnega telefona."
   },
-  "detail": "362 čevljev. Šport se je začel na Finskem leta 2000. Svojega prosim drži v roki."
+  "detail": "110,42 m. Šport se je začel na Finskem leta 2000. Svojega prosim drži v roki."
  },
  "longest_baguette": {
   "exact": {
@@ -1642,7 +1642,7 @@
    "you": "Za tabo je več kot {n}-krat cela dolžina najdaljše bagete na svetu.",
    "me": "Za mano je več kot {n}-krat cela dolžina najdaljše bagete na svetu."
   },
-  "detail": "461 čevljev, spečena v Suresnesu leta 2024. V košaro na kolesu ne gre."
+  "detail": "140,53 m, spečena v Suresnesu leta 2024. V košaro na kolesu ne gre."
  },
  "montmartre_funicular_climb": {
   "exact": {
@@ -1727,6 +1727,6 @@
    "you": "Za tabo je več kot {n}-krat cela dolžina montrealskega podzemnega mesta.",
    "me": "Za mano je več kot {n}-krat cela dolžina montrealskega podzemnega mesta."
   },
-  "detail": "Približno 20 milj predorov, ki so jih zgradili ljudje, ki dobro poznajo februar."
+  "detail": "Približno 32 km predorov, ki so jih zgradili ljudje, ki dobro poznajo februar."
  }
 }

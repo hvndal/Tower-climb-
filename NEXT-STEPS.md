@@ -43,12 +43,13 @@ Last updated: December 27, 2026
 ### 0. Before `1.0` goes live (added 28 December)
 - [ ] **Store pictures:** the script drew accents in the wrong place for Czech, Greek, Polish and other non-CJK languages, so the uploaded screenshots and banners for those languages likely have the fault. It is fixed in `scripts/render_store_assets.js`. The uploaded pictures also use photos that have since been replaced, and one frame with no headline.
 - [ ] **Build:** `1.0.0` (`2612271041`) was built before the motion, haptics, bug-fix and photo changes on `claude/friendly-cray-5ktlhp`.
-- [ ] **Custom product pages:** text for 39 locales is in `STORE/custom-pages.json`. Upload the new pictures and text, submit the three pages for review, and add keywords once a version is approved.
+- [ ] **11 more store languages:** App Store Connect supports Bangla, Gujarati, Kannada, Malayalam, Marathi, Odia, Punjabi, Slovenian, Tamil, Telugu and Urdu since March 2026, with codes such as `pa-IN`. The `LOCALE_MAP` in the older `asc-factum-*.yml` jobs needs those codes before the next version's listing is uploaded (`asc-factum-cpp.yml` has them).
+- [ ] **Custom product pages:** text for 50 locales is in `STORE/custom-pages.json`. Upload the new pictures and text, submit the three pages for review, and add keywords once a version is approved.
 
 ### 1. `1.0.1` Bug Fixes & Visual Polish (from Real-Device Recording)
 - [ ] **Fix mid-word wrapping on `Today` headline** (`"championshi"` / `"p"` observed at `390pt` / `1170px` width when displaying long phrases like `"wife-carrying world championship"`).
 - [ ] **Add soft top scroll edge fade / scrim on `TodayView`** (`scrollEdgeEffectStyle(.soft, for: .top)` or top ink gradient) so scrolled headline text doesn't bleed directly behind `"Your day | Your week"` and the status bar clock.
-- [ ] **Align units in fact stories** — metric users currently see `1.6 km` / `about 12 m` in headlines/bars alongside imperial `832 feet` / `3 feet` inside the story body.
+- [x] **Align units in fact stories:** translated fact and story lines now use metric figures (28 December). English is unchanged.
 - [ ] **Optional UX polish:** verify small-screen paywall fold on iPhone SE/mini; add alternate app icon options if desired (only 1 design exists today in `brief/logo/logo-board.png`).
 - [ ] **Clean up CI workflow noise:** commit `asc-*.yml` updates or trigger `workflow_dispatch` only so pushes don't spawn duplicate `build.yml` runs.
 

@@ -1,6 +1,6 @@
 {
   "share.action.share": "Kongsi",
-  "share.action.shareAll": "Semua",
+  "share.action.shareAll": "Semua kad",
   "share.action.photo": "Foto saya",
   "share.action.save": "Simpan",
   "share.action.edit": "Edit",
@@ -10,7 +10,7 @@
   "share.ok": "OK",
   "share.save.done": {
     "plural": {
-      "other": "Disimpan ke Foto"
+      "other": "%lld gambar disimpan ke Foto"
     }
   },
   "share.save.denied.title": "Factum tidak dapat menambah ke Foto",
@@ -80,7 +80,7 @@
   },
   "share.image.bestDay.one": "%@ paling banyak menyumbang.",
   "share.image.bestDay.two": "%1$@ dan %2$@ paling banyak menyumbang.",
-  "share.image.bestDay.detail.foot": "%@ berjalan kaki pada hari terbaik",
+  "share.image.bestDay.detail.foot": "%@ berjalan kaki pada hari terbaik saya",
   "share.image.bestDay.detail.wheelchair": "%@ dikayuh pada hari terbaik saya",
   "share.image.about": "kira-kira %@",
   "share.image.start": "mula",

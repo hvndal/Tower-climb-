@@ -27,7 +27,7 @@ const INK = '#050E14';
 const W = 1320;
 const H = 2868;
 
-// Standard 39 App Store Connect locales mapped to STORE/<stem>.md
+// The 50 App Store Connect locales mapped to STORE/<stem>.md
 const ALL_ASC_LOCALES = [
   'en-US', 'en-GB', 'en-CA', 'en-AU',
   'ja', 'ko', 'de', 'fr-FR', 'fr-CA', 'it',
@@ -36,6 +36,8 @@ const ALL_ASC_LOCALES = [
   'zh-Hant', 'zh-Hans', 'ar', 'ca', 'hr',
   'cs', 'el', 'he', 'hi', 'hu', 'id',
   'ms', 'pl', 'ro', 'ru', 'sk', 'th', 'tr', 'uk', 'vi',
+  // Added by App Store Connect in March 2026. The API codes carry a region, such as pa-IN.
+  'bn', 'gu', 'kn', 'ml', 'mr', 'or', 'pa', 'sl', 'ta', 'te', 'ur',
 ];
 
 function dataUrl(filePath) {
@@ -56,7 +58,7 @@ function fontStackFor(lang) {
     : lang === 'pa' ? "'Noto Sans Gurmukhi',"
     : lang === 'bn' ? "'Noto Sans Bengali',"
     : lang === 'gu' ? "'Noto Sans Gujarati',"
-    : lang === 'or' ? "'Noto Sans Oriya',"
+    : lang === 'or' ? "'Factum Odia','Noto Sans Oriya',"
     : lang === 'ta' ? "'Noto Sans Tamil',"
     : lang === 'te' ? "'Noto Sans Telugu',"
     : lang === 'kn' ? "'Noto Sans Kannada',"
@@ -102,6 +104,9 @@ function highlightLastPhrase(text, lang) {
   return `${esc(lead)} <span class="lime">${esc(tail)}</span>`;
 }
 
+// The Odia font that ships with Ubuntu draws vowel signs under the wrong letters.
+const odiaB64 = fs.readFileSync(path.join(REPO, 'brief/fonts/NotoSansOriya-900.woff2')).toString('base64');
+const odiaFace = `@font-face{font-family:'Factum Odia';src:url(data:font/woff2;base64,${odiaB64}) format('woff2');font-weight:100 900}`;
 const archivoB64 = fs.readFileSync(path.join(REPO, 'brief/fonts/Archivo-Variable.ttf')).toString('base64');
 const markUrl = dataUrl(path.join(REPO, 'brief/logo/logo/mark-on-dark.png'));
 const logoDarkUrl = dataUrl(path.join(REPO, 'brief/logo/logo/logo-on-dark.png'));
@@ -129,9 +134,10 @@ function framedShotHtml(lang, bgFile, bgPos, headlineHtml, shotFile) {
   const useArchivo = !complex && !/^(el|ru|uk|cs|sk|pl|hu|ro|hr|tr|vi|da|fi|no|sv)/.test(lang);
   const finalFam = useArchivo ? `Ar,${fam}` : fam;
   const ls = complex ? '0' : '-0.025em';
-  const lh = /^(ar|he|ur|hi|bn|pa|gu|or|ta|te|kn|ml|mr|th)/.test(lang) ? '1.22' : /^(ja|zh|ko)/.test(lang) ? '1.16' : '1.05';
+  const lh = lang === 'ur' ? '1.75' : /^(ar|he|ur|hi|bn|pa|gu|or|ta|te|kn|ml|mr|th)/.test(lang) ? '1.22' : /^(ja|zh|ko)/.test(lang) ? '1.16' : '1.05';
 
   return `<!doctype html><html lang="${lang}"><meta charset="utf-8"><style>
+    ${odiaFace}
     @font-face{font-family:Ar;src:url(data:font/ttf;base64,${archivoB64}) format('truetype');font-weight:100 900;font-stretch:62% 125%}
     *{box-sizing:border-box;margin:0}
     body{width:${W}px;height:${H}px;overflow:hidden;position:relative;background:${INK};font-family:${finalFam};color:#fff;-webkit-font-smoothing:antialiased}
@@ -169,6 +175,7 @@ function headerHtml() {
     `<div style="position:absolute;left:${left}px;top:${top}px;width:${w}px;border-radius:${Math.round(w*0.135)}px;background:#07090d;padding:${Math.round(w*0.022)}px;transform:rotate(${rot}deg);box-shadow:0 40px 120px rgba(0,0,0,.75),0 0 0 3px rgba(255,255,255,.18);z-index:${z}"><img src="${shotUrl(shot)}" style="width:100%;display:block;border-radius:${Math.round(w*0.112)}px"></div>`;
 
   return `<!doctype html><html><meta charset="utf-8"><style>
+    ${odiaFace}
     @font-face{font-family:Ar;src:url(data:font/ttf;base64,${archivoB64}) format('truetype');font-weight:100 900;font-stretch:62% 125%}
     *{box-sizing:border-box;margin:0}
     body{width:3840px;height:1646px;overflow:hidden;position:relative;background:${INK};font-family:Ar,'Noto Sans',sans-serif;color:#fff;-webkit-font-smoothing:antialiased}
@@ -204,6 +211,7 @@ function searchFilmHtml(shotCfg, text, lang) {
   const lh = /^(ar|he|ur|hi|bn|pa|gu|or|ta|te|kn|ml|mr|th)/.test(lang) ? '1.24' : '1.08';
 
   return `<!doctype html><html lang="${lang}"><meta charset="utf-8"><style>
+    ${odiaFace}
     @font-face{font-family:Ar;src:url(data:font/ttf;base64,${archivoB64}) format('truetype');font-weight:100 900;font-stretch:62% 125%}
     body{margin:0;width:3840px;height:2560px;overflow:hidden;background:#000}canvas{display:block}
     #t{position:absolute;${rtl ? 'right:880px;left:auto;' : 'left:880px;'}bottom:855px;width:1360px;font-family:${finalFam};font-weight:850;font-stretch:110%;font-size:184px;line-height:${lh};letter-spacing:${ls};color:#fff4e2;text-wrap:balance;word-break:${/^ja/.test(lang) ? 'auto-phrase' : 'normal'};text-shadow:0 0 40px rgba(255,190,110,.28),0 4px 30px rgba(0,0,0,.85);direction:${rtl ? 'rtl' : 'ltr'};text-align:${rtl ? 'right' : 'left'}}
@@ -245,6 +253,7 @@ function searchFilmHtml(shotCfg, text, lang) {
 function iaeCardHtml() {
   // 1920x1080 (16:9). Keep visual hero in upper 62% so Apple's bottom text overlay never covers it.
   return `<!doctype html><html><meta charset="utf-8"><style>
+    ${odiaFace}
     @font-face{font-family:Ar;src:url(data:font/ttf;base64,${archivoB64}) format('truetype');font-weight:100 900;font-stretch:62% 125%}
     *{box-sizing:border-box;margin:0}
     body{width:1920px;height:1080px;overflow:hidden;position:relative;background:${INK};font-family:Ar,'Noto Sans',sans-serif;color:#fff}
@@ -268,6 +277,7 @@ function iaeCardHtml() {
 function iaeDetailHtml() {
   // 1080x1920 (9:16). Keep visual hero in upper 62% so Apple's bottom text overlay never covers it.
   return `<!doctype html><html><meta charset="utf-8"><style>
+    ${odiaFace}
     @font-face{font-family:Ar;src:url(data:font/ttf;base64,${archivoB64}) format('truetype');font-weight:100 900;font-stretch:62% 125%}
     *{box-sizing:border-box;margin:0}
     body{width:1080px;height:1920px;overflow:hidden;position:relative;background:${INK};font-family:Ar,'Noto Sans',sans-serif;color:#fff;text-align:center}

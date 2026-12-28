@@ -42,7 +42,7 @@
  "watch.run.saving": "Enregistrement",
  "watch.run.paceKm": "%@ /km",
  "watch.run.paceMi": "%@ /mi",
- "watch.run.noGPS": "Sans GPS. Calcul par tes pas.",
+ "watch.run.noGPS": "Sans GPS. Selon tes mouvements.",
  "watch.run.precise": "Position exacte désactivée.",
  "watch.run.notRecording": "Non enregistré dans Santé.",
  "watch.summary.none.run": "Une course.",

@@ -57,7 +57,7 @@
   "watch.run.saving": "保存中",
   "watch.run.paceKm": "%@/km",
   "watch.run.paceMi": "%@/mi",
-  "watch.run.noGPS": "GPSなし。歩数で計測中。",
+  "watch.run.noGPS": "GPSなし。動きで計測中。",
   "watch.run.precise": "正確な位置情報がオフです。",
   "watch.run.notRecording": "ヘルスケアに未保存。",
   "watch.summary.none.run": "1回のラン。",

@@ -51,7 +51,7 @@
    "you": "Anda menyeberangi Jambatan Erasmus di Rotterdam lebih daripada {n} kali.",
    "me": "Saya menyeberangi Jambatan Erasmus di Rotterdam lebih daripada {n} kali."
   },
-  "detail": "Seluruh jambatan. Rentang utama sahaja 935 kaki."
+  "detail": "Seluruh jambatan. Rentang utama sahaja 285 m."
  },
  "la_rambla_length": {
   "exact": {
@@ -105,7 +105,7 @@
    "you": "Anda menyusuri sepanjang Pantai Copacabana lebih daripada {n} kali.",
    "me": "Saya menyusuri sepanjang Pantai Copacabana lebih daripada {n} kali."
   },
-  "detail": "Termasuk pantai Leme di sebelahnya. Copacabana sahaja kira-kira 1.9 batu."
+  "detail": "Termasuk pantai Leme di sebelahnya. Copacabana sahaja kira-kira 3.1 km."
  },
  "seoul_city_wall_lap": {
   "exact": {
@@ -132,7 +132,7 @@
    "you": "Anda mengelilingi tembok kota lama Seoul lebih daripada {n} kali.",
    "me": "Saya mengelilingi tembok kota lama Seoul lebih daripada {n} kali."
   },
-  "detail": "Tembok asal. Kira-kira 9 batu telah dipelihara atau dipulihkan."
+  "detail": "Tembok asal. Kira-kira 14.5 km telah dipelihara atau dipulihkan."
  },
  "santa_justa_height": {
   "exact": {
@@ -163,7 +163,7 @@
    "you": "Anda mendaki kira-kira setinggi Lif Santa Justa di Lisbon.",
    "me": "Saya mendaki kira-kira setinggi Lif Santa Justa di Lisbon."
   },
-  "detail": "148 kaki ialah tinggi penuh struktur itu."
+  "detail": "45 m ialah tinggi penuh struktur itu."
  },
  "n_seoul_tower_height": {
   "exact": {
@@ -225,7 +225,7 @@
    "you": "Anda mendaki kira-kira setinggi Taipei 101.",
    "me": "Saya mendaki kira-kira setinggi Taipei 101."
   },
-  "detail": "Termasuk menara runcing. Bumbungnya pada 1,474 kaki."
+  "detail": "Termasuk menara runcing. Bumbungnya pada 449 m."
  },
  "cat_day": {
   "exact": {
@@ -279,7 +279,7 @@
    "you": "Anda menempuh lebih daripada {n} perjalanan pendek penguin maharaja.",
    "me": "Saya menempuh lebih daripada {n} perjalanan pendek penguin maharaja."
   },
-  "detail": "Sehala, dan ini perjalanan paling pendek; ada yang sehingga 75 batu."
+  "detail": "Sehala, dan ini perjalanan paling pendek; ada yang sehingga 121 km."
  },
  "moonwalk_apollo11": {
   "exact": {
@@ -414,7 +414,7 @@
    "you": "Anda menyusuri Loch Ness lebih daripada {n} kali, dari hujung ke hujung.",
    "me": "Saya menyusuri Loch Ness lebih daripada {n} kali, dari hujung ke hujung."
   },
-  "detail": "Kira-kira 22.4 batu dari hujung ke hujung."
+  "detail": "Kira-kira 36 km dari hujung ke hujung."
  },
  "horseshoe_falls": {
   "exact": {
@@ -580,7 +580,7 @@
    "you": "Anda mendaki cukup tinggi untuk ke tingkat teratas Menara Eiffel lebih daripada {n} kali.",
    "me": "Saya mendaki cukup tinggi untuk ke tingkat teratas Menara Eiffel lebih daripada {n} kali."
   },
-  "detail": "Tingkat teratas pelawat, bukan hujung pada 1,083 kaki."
+  "detail": "Tingkat teratas pelawat, bukan hujung pada 330 m."
  },
  "jp_koshien_centre": {
   "exact": {
@@ -661,7 +661,7 @@
    "you": "Anda pergi cukup jauh untuk menyusuri Pasar Malam Jalan Raohe lebih daripada {n} kali, dari hujung ke hujung.",
    "me": "Saya pergi cukup jauh untuk menyusuri Pasar Malam Jalan Raohe lebih daripada {n} kali, dari hujung ke hujung."
   },
-  "detail": "Kira-kira 2,000 kaki, kalau tidak singgah untuk bun lada. Anda pasti singgah."
+  "detail": "Kira-kira 610 m, kalau tidak singgah untuk bun lada. Anda pasti singgah."
  },
  "hong_kong_tram_line": {
   "exact": {
@@ -715,7 +715,7 @@
    "you": "Anda mendaki setinggi Jet d'Eau di Geneva lebih daripada {n} kali.",
    "me": "Saya mendaki setinggi Jet d'Eau di Geneva lebih daripada {n} kali."
   },
-  "detail": "Air itu melonjak pada 124 batu sejam, kemudian turun semula. Anda lebih bijak."
+  "detail": "Air itu melonjak pada 200 km sejam, kemudian turun semula. Anda lebih bijak."
  },
  "de_noord_windmill": {
   "exact": {
@@ -773,7 +773,7 @@
    "you": "Anda pergi sejauh sup beri biru pertama dalam Vasaloppet lebih daripada {n} kali.",
    "me": "Saya pergi sejauh sup beri biru pertama dalam Vasaloppet lebih daripada {n} kali."
   },
-  "detail": "15 batu dari mula. Pusat semak sebelumnya tiada sup, agak kejam."
+  "detail": "24 km dari mula. Pusat semak sebelumnya tiada sup, agak kejam."
  },
  "atlantic_ocean_road": {
   "exact": {
@@ -854,7 +854,7 @@
    "you": "Anda menempuh rekod dunia membaling telefon bimbit lebih daripada {n} kali.",
    "me": "Saya menempuh rekod dunia membaling telefon bimbit lebih daripada {n} kali."
   },
-  "detail": "362 kaki. Sukan ini bermula di Finland pada 2000. Sila pegang telefon anda baik-baik."
+  "detail": "110 m. Sukan ini bermula di Finland pada 2000. Sila pegang telefon anda baik-baik."
  },
  "montreal_reso_length": {
   "exact": {
@@ -881,7 +881,7 @@
    "you": "Anda menempuh seluruh bandar bawah tanah Montréal lebih daripada {n} kali.",
    "me": "Saya menempuh seluruh bandar bawah tanah Montréal lebih daripada {n} kali."
   },
-  "detail": "Kira-kira 20 batu terowong, dibina oleh orang yang sudah kenal bulan Februari."
+  "detail": "Kira-kira 32 km terowong, dibina oleh orang yang sudah kenal bulan Februari."
  },
  "venetian_gondola_length": {
   "multiple": {
@@ -946,7 +946,7 @@
    "you": "Anda menempuh jarak sejauh rama-rama raja yang berhijrah dalam lebih daripada {n} hari.",
    "me": "Saya menempuh jarak sejauh rama-rama raja yang berhijrah dalam lebih daripada {n} hari."
   },
-  "detail": "Ia mampu terbang 50 hingga 100 batu sehari, hanya dengan nektar, tanpa bagasi."
+  "detail": "Ia mampu terbang 80 hingga 160 km sehari, hanya dengan nektar, tanpa bagasi."
  },
  "avenida_paulista_length": {
   "exact": {
@@ -1054,7 +1054,7 @@
    "you": "Anda berenang sejauh perlumbaan Pier to Pub di Australia lebih daripada {n} kali.",
    "me": "Saya berenang sejauh perlumbaan Pier to Pub di Australia lebih daripada {n} kali."
   },
-  "detail": "Tiga suku batu di laut di Lorne. Mungkin garisan penamat paling jelas dalam sukan."
+  "detail": "1.2 km di laut di Lorne. Mungkin garisan penamat paling jelas dalam sukan."
  },
  "jet_cruise_altitude": {
   "exact": {
@@ -1092,7 +1092,7 @@
    "you": "Jika ditegakkan, jarak anda lebih tinggi daripada {n} Gunung Everest yang disusun.",
    "me": "Jika ditegakkan, jarak saya lebih tinggi daripada {n} Gunung Everest yang disusun."
   },
-  "detail": "29,032 kaki dari aras laut, seperti dipersetujui Nepal dan China pada 2020."
+  "detail": "8,849 m dari aras laut, seperti dipersetujui Nepal dan China pada 2020."
  },
  "iss_altitude": {
   "exact": {
@@ -1126,14 +1126,14 @@
    "you": "Tegak ke bawah, itu lebih daripada {n} kali ganda kedalaman lautan purata.",
    "me": "Tegak ke bawah, itu lebih daripada {n} kali ganda kedalaman lautan purata."
   },
-  "detail": "Tiada lautan yang benar-benar purata. Tetapi kalau ada, 12,080 kaki."
+  "detail": "Tiada lautan yang benar-benar purata. Tetapi kalau ada, 3,682 m."
  },
  "shortest_legal_bananas": {
   "multiple": {
    "you": "Itu kira-kira {n} pisang terpendek yang biasanya dibenarkan peraturan Eropah, disusun hujung ke hujung.",
    "me": "Itu kira-kira {n} pisang terpendek yang biasanya dibenarkan peraturan Eropah, disusun hujung ke hujung."
   },
-  "detail": "5.5 inci setiap satu. Ya, ada peraturan untuk pisang."
+  "detail": "14 cm setiap satu. Ya, ada peraturan untuk pisang."
  },
  "sound_one_second": {
   "multiple": {
@@ -1178,7 +1178,7 @@
    "you": "Tegak ke atas, anda hampir satu perlima jalan ke angkasa.",
    "me": "Tegak ke atas, saya hampir satu perlima jalan ke angkasa."
   },
-  "detail": "Angkasa bermula kira-kira 62 batu ke atas. Lebih dekat daripada kebanyakan percutian hujung minggu."
+  "detail": "Angkasa bermula kira-kira 100 km ke atas. Lebih dekat daripada kebanyakan percutian hujung minggu."
  },
  "space_third": {
   "exact": {
@@ -1189,6 +1189,6 @@
    "you": "Tegak ke atas, anda hampir satu pertiga jalan ke angkasa.",
    "me": "Tegak ke atas, saya hampir satu pertiga jalan ke angkasa."
   },
-  "detail": "Angkasa bermula kira-kira 62 batu ke atas. Masih sempat berpatah balik."
+  "detail": "Angkasa bermula kira-kira 100 km ke atas. Masih sempat berpatah balik."
  }
 }

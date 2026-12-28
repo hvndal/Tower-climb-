@@ -14,8 +14,8 @@
       "other": "%lld imágenes guardadas en Fotos"
     }
   },
-  "share.save.denied.title": "Factum no puede añadir a Fotos",
-  "share.save.denied.message": "Para guardar imágenes, permite en Configuración que Factum añada fotos.",
+  "share.save.denied.title": "Factum no puede agregar a Fotos",
+  "share.save.denied.message": "Para guardar imágenes, permite en Configuración que Factum agregue fotos.",
   "share.save.openSettings": "Abrir Configuración",
   "share.save.failed": "No se pudo guardar la imagen.",
   "share.error.render": "No se pudo crear la imagen.",

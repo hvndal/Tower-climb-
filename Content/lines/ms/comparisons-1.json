@@ -24,7 +24,7 @@
    "you": "Anda menyeberangi Tower Bridge lebih daripada {n} kali.",
    "me": "Saya menyeberangi Tower Bridge lebih daripada {n} kali."
   },
-  "detail": "Kira-kira 942 kaki, tidak termasuk jalan yang menuju ke jambatan."
+  "detail": "Kira-kira 287 m, tidak termasuk jalan yang menuju ke jambatan."
  },
  "eiffel_base_lap": {
   "exact": {
@@ -159,7 +159,7 @@
    "you": "Anda menyeberangi Afsluitdijk lebih daripada {n} kali.",
    "me": "Saya menyeberangi Afsluitdijk lebih daripada {n} kali."
   },
-  "detail": "Kira-kira 19.9 batu benteng dan jalan, dengan air di kedua-dua belah."
+  "detail": "Kira-kira 32 km benteng dan jalan, dengan air di kedua-dua belah."
  },
  "pisa_height": {
   "exact": {
@@ -286,7 +286,7 @@
    "you": "Itu {n} lompatan kanggaru merah.",
    "me": "Itu {n} lompatan kanggaru merah."
   },
-  "detail": "Kanggaru merah yang besar mampu melompat 26 kaki sekali gus."
+  "detail": "Kanggaru merah yang besar mampu melompat 8 m sekali gus."
  },
  "moon_golf_shot": {
   "exact": {
@@ -317,12 +317,12 @@
  },
  "apollo17_rover": {
   "exact": {
-   "you": "Anda menempuh setiap batu yang dipandu Apollo 17 di Bulan.",
-   "me": "Saya menempuh setiap batu yang dipandu Apollo 17 di Bulan."
+   "you": "Anda menempuh setiap kilometer yang dipandu Apollo 17 di Bulan.",
+   "me": "Saya menempuh setiap kilometer yang dipandu Apollo 17 di Bulan."
   },
   "almost": {
-   "you": "Anda hampir menempuh setiap batu yang dipandu Apollo 17 di Bulan.",
-   "me": "Saya hampir menempuh setiap batu yang dipandu Apollo 17 di Bulan."
+   "you": "Anda hampir menempuh setiap kilometer yang dipandu Apollo 17 di Bulan.",
+   "me": "Saya hampir menempuh setiap kilometer yang dipandu Apollo 17 di Bulan."
   },
   "multiple": {
    "you": "Anda menempuh seluruh pemanduan Apollo 17 di Bulan {n} kali.",
@@ -333,8 +333,8 @@
    "me": "Saya hampir menempuh seluruh pemanduan Apollo 17 di Bulan {n} kali."
   },
   "more": {
-   "you": "Anda menempuh setiap batu yang dipandu Apollo 17 di Bulan, malah lebih lagi.",
-   "me": "Saya menempuh setiap batu yang dipandu Apollo 17 di Bulan, malah lebih lagi."
+   "you": "Anda menempuh setiap kilometer yang dipandu Apollo 17 di Bulan, malah lebih lagi.",
+   "me": "Saya menempuh setiap kilometer yang dipandu Apollo 17 di Bulan, malah lebih lagi."
   },
   "more_multiple": {
    "you": "Anda menempuh seluruh pemanduan Apollo 17 di Bulan lebih daripada {n} kali.",
@@ -563,16 +563,16 @@
    "you": "Anda menempuh seluruh jalan kaki Bulan Apollo 11 lebih daripada {n} kali.",
    "me": "Saya menempuh seluruh jalan kaki Bulan Apollo 11 lebih daripada {n} kali."
   },
-  "detail": "Kira-kira 0.6 batu, semua yang dijalani krunya di Bulan."
+  "detail": "Kira-kira 1 km, semua yang dijalani krunya di Bulan."
  },
  "jp_shibayama_railway": {
   "exact": {
-   "you": "Anda menempuh seluruh laluan sebuah syarikat kereta api. Keretapi Shibayama panjangnya 1.4 batu.",
-   "me": "Saya menempuh seluruh laluan sebuah syarikat kereta api. Keretapi Shibayama panjangnya 1.4 batu."
+   "you": "Anda menempuh seluruh laluan sebuah syarikat kereta api. Keretapi Shibayama panjangnya 2.2 km.",
+   "me": "Saya menempuh seluruh laluan sebuah syarikat kereta api. Keretapi Shibayama panjangnya 2.2 km."
   },
   "almost": {
-   "you": "Anda hampir menempuh seluruh laluan sebuah syarikat kereta api. Keretapi Shibayama panjangnya 1.4 batu.",
-   "me": "Saya hampir menempuh seluruh laluan sebuah syarikat kereta api. Keretapi Shibayama panjangnya 1.4 batu."
+   "you": "Anda hampir menempuh seluruh laluan sebuah syarikat kereta api. Keretapi Shibayama panjangnya 2.2 km.",
+   "me": "Saya hampir menempuh seluruh laluan sebuah syarikat kereta api. Keretapi Shibayama panjangnya 2.2 km."
   },
   "multiple": {
    "you": "Anda menempuh seluruh Keretapi Shibayama {n} kali.",
@@ -583,8 +583,8 @@
    "me": "Saya hampir menempuh seluruh Keretapi Shibayama {n} kali."
   },
   "more": {
-   "you": "Anda menempuh lebih daripada seluruh laluan sebuah syarikat kereta api. Keretapi Shibayama panjangnya 1.4 batu.",
-   "me": "Saya menempuh lebih daripada seluruh laluan sebuah syarikat kereta api. Keretapi Shibayama panjangnya 1.4 batu."
+   "you": "Anda menempuh lebih daripada seluruh laluan sebuah syarikat kereta api. Keretapi Shibayama panjangnya 2.2 km.",
+   "me": "Saya menempuh lebih daripada seluruh laluan sebuah syarikat kereta api. Keretapi Shibayama panjangnya 2.2 km."
   },
   "more_multiple": {
    "you": "Anda menempuh seluruh Keretapi Shibayama lebih daripada {n} kali.",
@@ -644,7 +644,7 @@
    "you": "Anda berenang sejauh penyeberangan Tasik Sun Moon lebih daripada {n} kali.",
    "me": "Saya berenang sejauh penyeberangan Tasik Sun Moon lebih daripada {n} kali."
   },
-  "detail": "Acara sebenar ada pelantar terapung setiap 164 kaki, lengkap dengan snek. Anda mungkin dapat lebih sedikit."
+  "detail": "Acara sebenar ada pelantar terapung setiap 50 m, lengkap dengan snek. Anda mungkin dapat lebih sedikit."
  },
  "miniatur_wunderland_track": {
   "exact": {
@@ -725,7 +725,7 @@
    "you": "Anda berenang sejauh acara renang sungai besar Sweden lebih daripada {n} kali.",
    "me": "Saya berenang sejauh acara renang sungai besar Sweden lebih daripada {n} kali."
   },
-  "detail": "Yang sebenar kira-kira 1.2 batu mengikut arus, kemudian 0.6 batu melawannya. Mungkin untuk keseimbangan."
+  "detail": "Yang sebenar kira-kira 2 km mengikut arus, kemudian 1 km melawannya. Mungkin untuk keseimbangan."
  },
  "norwegian_mil": {
   "exact": {
@@ -752,7 +752,7 @@
    "you": "Anda menempuh lebih daripada {n} batu Norway.",
    "me": "Saya menempuh lebih daripada {n} batu Norway."
   },
-  "detail": "Itu bersamaan 6.2 batu. Bila orang Norway kata 'sebatu saja', tanya lagi."
+  "detail": "Itu bersamaan 10 km. Bila orang Norway kata 'sebatu saja', tanya lagi."
  },
  "himmelbjerget_height": {
   "exact": {
@@ -783,7 +783,7 @@
    "you": "Anda mendaki kira-kira setinggi Gunung Langit Denmark.",
    "me": "Saya mendaki kira-kira setinggi Gunung Langit Denmark."
   },
-  "detail": "482 kaki dari aras laut. Di Denmark, itu sudah dikira langit."
+  "detail": "147 m dari aras laut. Di Denmark, itu sudah dikira langit."
  },
  "poronkusema": {
   "exact": {
@@ -810,7 +810,7 @@
    "you": "Anda menempuh lebih daripada {n} poronkusema. Satu ialah jarak rusa kutub antara dua hentian kencing.",
    "me": "Saya menempuh lebih daripada {n} poronkusema. Satu ialah jarak rusa kutub antara dua hentian kencing."
   },
-  "detail": "Ukuran lama Finland yang benar: paling banyak kira-kira 4.7 batu, kurang jika salji buruk. Tiada rusa kutub dirujuk untuk aplikasi ini."
+  "detail": "Ukuran lama Finland yang benar: paling banyak kira-kira 7.5 km, kurang jika salji buruk. Tiada rusa kutub dirujuk untuk aplikasi ini."
  },
  "longest_baguette": {
   "exact": {
@@ -837,7 +837,7 @@
    "you": "Anda menempuh baguette terpanjang di dunia lebih daripada {n} kali, dari hujung ke hujung.",
    "me": "Saya menempuh baguette terpanjang di dunia lebih daripada {n} kali, dari hujung ke hujung."
   },
-  "detail": "461 kaki, dibakar di Suresnes pada 2024. Tidak muat dalam bakul basikal."
+  "detail": "141 m, dibakar di Suresnes pada 2024. Tidak muat dalam bakul basikal."
  },
  "montreal_circuit_lap": {
   "exact": {
@@ -1030,7 +1030,7 @@
    "you": "Anda menempuh jarak sejauh wombat dalam lebih daripada {n} malam keluar yang meriah.",
    "me": "Saya menempuh jarak sejauh wombat dalam lebih daripada {n} malam keluar yang meriah."
   },
-  "detail": "Sehingga 2 batu, kebanyakannya sambil makan rumput dalam gelap. Tiada penghakiman."
+  "detail": "Sehingga 3.2 km, kebanyakannya sambil makan rumput dalam gelap. Tiada penghakiman."
  },
  "duquesne_incline_climb": {
   "exact": {
@@ -1057,7 +1057,7 @@
    "you": "Anda menyamai pendakian Duquesne Incline di Pittsburgh lebih daripada {n} kali.",
    "me": "Saya menyamai pendakian Duquesne Incline di Pittsburgh lebih daripada {n} kali."
   },
-  "detail": "Dibuka pada 1877 dan masih naik turun 400 kaki yang sama. Nampaknya gembira dengan pemandangannya."
+  "detail": "Dibuka pada 1877 dan masih naik turun 122 m yang sama. Nampaknya gembira dengan pemandangannya."
  },
  "highest_parachute_jump": {
   "exact": {
@@ -1152,7 +1152,7 @@
    "you": "Itu kira-kira {n} helai spageti kering, disusun hujung ke hujung.",
    "me": "Itu kira-kira {n} helai spageti kering, disusun hujung ke hujung."
   },
-  "detail": "10 inci setiap satu, dan tidak satu pun dipatahkan dua. Kami bukan kejam."
+  "detail": "25 cm setiap satu, dan tidak satu pun dipatahkan dua. Kami bukan kejam."
  },
  "earth_spin_one_second": {
   "multiple": {
@@ -1186,7 +1186,7 @@
    "you": "Anda menempuh seluruh panjang salah satu bulan Marikh lebih daripada {n} kali.",
    "me": "Saya menempuh seluruh panjang salah satu bulan Marikh lebih daripada {n} kali."
   },
-  "detail": "Phobos panjangnya 17 batu dan berbentuk seperti ubi kentang. Perkataan NASA, bukan kami."
+  "detail": "Phobos panjangnya 27 km dan berbentuk seperti ubi kentang. Perkataan NASA, bukan kami."
  },
  "space_three_quarters": {
   "exact": {
@@ -1197,7 +1197,7 @@
    "you": "Tegak ke atas, anda hampir tiga suku jalan ke angkasa.",
    "me": "Tegak ke atas, saya hampir tiga suku jalan ke angkasa."
   },
-  "detail": "Angkasa bermula kira-kira 62 batu ke atas. Langit hampir hitam dari sini."
+  "detail": "Angkasa bermula kira-kira 100 km ke atas. Langit hampir hitam dari sini."
  },
  "space_half": {
   "exact": {
@@ -1208,6 +1208,6 @@
    "you": "Tegak ke atas, anda hampir separuh jalan ke angkasa.",
    "me": "Tegak ke atas, saya hampir separuh jalan ke angkasa."
   },
-  "detail": "Angkasa bermula kira-kira 62 batu ke atas. Anda sudah meninggalkan cuaca dan burung."
+  "detail": "Angkasa bermula kira-kira 100 km ke atas. Anda sudah meninggalkan cuaca dan burung."
  }
 }

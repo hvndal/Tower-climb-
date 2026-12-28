@@ -24,7 +24,7 @@
    "you": "Tu as traversé plus de {n} fois Tower Bridge.",
    "me": "J’ai traversé plus de {n} fois Tower Bridge."
   },
-  "detail": "Environ 942 pieds, sans compter les routes qui y mènent."
+  "detail": "Environ 287 mètres, sans compter les routes qui y mènent."
  },
  "football_pitch_lap": {
   "exact": {
@@ -78,7 +78,7 @@
    "you": "Tu as traversé plus de {n} fois le pont Dom-Luís de Porto.",
    "me": "J’ai traversé plus de {n} fois le pont Dom-Luís de Porto."
   },
-  "detail": "C’est le tablier supérieur. Celui du bas ne fait que 564 pieds."
+  "detail": "C’est le tablier supérieur. Celui du bas ne fait que 172 mètres."
  },
  "running_track_lap": {
   "exact": {
@@ -159,7 +159,7 @@
    "you": "Tu as traversé plus de {n} fois le pont Charles à Prague.",
    "me": "J’ai traversé plus de {n} fois le pont Charles à Prague."
   },
-  "detail": "Environ 1 693 pieds au-dessus de la Vltava, à Prague."
+  "detail": "Environ 516 mètres au-dessus de la Vltava, à Prague."
  },
  "colosseum_lap": {
   "exact": {
@@ -186,7 +186,7 @@
    "you": "Tu as fait plus de {n} fois le tour du Colisée.",
    "me": "J’ai fait plus de {n} fois le tour du Colisée."
   },
-  "detail": "Les chiffres publiés pour son tour vont de 1 719 à 1 788 pieds."
+  "detail": "Les chiffres publiés pour son tour vont de 524 à 545 mètres."
  },
  "erasmus_bridge_length": {
   "exact": {
@@ -213,7 +213,7 @@
    "you": "Tu as traversé plus de {n} fois le pont Érasme à Rotterdam.",
    "me": "J’ai traversé plus de {n} fois le pont Érasme à Rotterdam."
   },
-  "detail": "Le pont entier. La travée principale seule fait 935 pieds."
+  "detail": "Le pont entier. La travée principale seule fait 285 mètres."
  },
  "great_pyramid_lap": {
   "exact": {
@@ -267,7 +267,7 @@
    "you": "Tu as parcouru plus de {n} fois le Strøget de Copenhague.",
    "me": "J’ai parcouru plus de {n} fois le Strøget de Copenhague."
   },
-  "detail": "Environ 0,7 mile de rue commerçante à Copenhague."
+  "detail": "Environ 1,1 kilomètre de rue commerçante à Copenhague."
  },
  "sydney_harbour_bridge_length": {
   "exact": {
@@ -294,7 +294,7 @@
    "you": "Tu as traversé plus de {n} fois le Harbour Bridge de Sydney.",
    "me": "J’ai traversé plus de {n} fois le Harbour Bridge de Sydney."
   },
-  "detail": "C’est le pont entier. L’arche seule couvre 1 654 pieds."
+  "detail": "C’est le pont entier. L’arche seule couvre 504 mètres."
  },
  "la_rambla_length": {
   "exact": {
@@ -375,7 +375,7 @@
    "you": "Tu as traversé plus de {n} fois le pont de Brooklyn.",
    "me": "J’ai traversé plus de {n} fois le pont de Brooklyn."
   },
-  "detail": "Environ 6 020 pieds, même si certaines mesures depuis Centre Street sont un peu plus courtes."
+  "detail": "Environ 1 835 mètres, même si certaines mesures depuis Centre Street sont un peu plus courtes."
  },
  "champs_elysees_length": {
   "exact": {
@@ -456,7 +456,7 @@
    "you": "Tu as parcouru plus de {n} fois la plage de Copacabana.",
    "me": "J’ai parcouru plus de {n} fois la plage de Copacabana."
   },
-  "detail": "Avec la plage voisine de Leme. Copacabana seule fait environ 1,9 mile."
+  "detail": "Avec la plage voisine de Leme. Copacabana seule fait environ 3 kilomètres."
  },
  "oresund_bridge_length": {
   "exact": {
@@ -537,7 +537,7 @@
    "you": "Tu as parcouru plus de {n} fois le Paseo de la Reforma de Mexico.",
    "me": "J’ai parcouru plus de {n} fois le Paseo de la Reforma de Mexico."
   },
-  "detail": "L’avenue entière. Le premier projet ne faisait que 2 miles."
+  "detail": "L’avenue entière. Le premier projet ne faisait que 3,2 kilomètres."
  },
  "seoul_city_wall_lap": {
   "exact": {
@@ -564,7 +564,7 @@
    "you": "Tu as fait plus de {n} fois le tour de l’ancienne muraille de Séoul.",
    "me": "J’ai fait plus de {n} fois le tour de l’ancienne muraille de Séoul."
   },
-  "detail": "La muraille d’origine. Environ 9 miles ont été conservés ou restaurés."
+  "detail": "La muraille d’origine. Environ 14 kilomètres ont été conservés ou restaurés."
  },
  "afsluitdijk_length": {
   "exact": {
@@ -591,7 +591,7 @@
    "you": "Tu as traversé plus de {n} fois l’Afsluitdijk.",
    "me": "J’ai traversé plus de {n} fois l’Afsluitdijk."
   },
-  "detail": "Environ 19,9 miles de digue et de route, avec de l’eau des deux côtés."
+  "detail": "Environ 32 kilomètres de digue et de route, avec de l’eau des deux côtés."
  },
  "manhattan_lap": {
   "exact": {
@@ -649,7 +649,7 @@
    "you": "Tu as grimpé à peu près la hauteur de la porte de Brandebourg.",
    "me": "J’ai grimpé à peu près la hauteur de la porte de Brandebourg."
   },
-  "detail": "Environ 85 pieds jusqu’au sommet. La hauteur seulement."
+  "detail": "Environ 26 mètres jusqu’au sommet. La hauteur seulement."
  },
  "santa_justa_height": {
   "exact": {
@@ -680,7 +680,7 @@
    "you": "Tu as grimpé à peu près la hauteur de l’ascenseur de Santa Justa à Lisbonne.",
    "me": "J’ai grimpé à peu près la hauteur de l’ascenseur de Santa Justa à Lisbonne."
   },
-  "detail": "148 pieds, c’est la hauteur totale de la structure."
+  "detail": "45 mètres, c’est la hauteur totale de la structure."
  },
  "pisa_height": {
   "exact": {
@@ -742,7 +742,7 @@
    "you": "Tu as grimpé à peu près la hauteur de la Torre Latinoamericana de Mexico.",
    "me": "J’ai grimpé à peu près la hauteur de la Torre Latinoamericana de Mexico."
   },
-  "detail": "597 pieds si l’on inclut l’antenne."
+  "detail": "182 mètres si l’on inclut l’antenne."
  },
  "golden_gate_tower_height": {
   "exact": {
@@ -773,7 +773,7 @@
    "you": "Tu as grimpé à peu près la hauteur d’une tour du pont du Golden Gate.",
    "me": "J’ai grimpé à peu près la hauteur d’une tour du pont du Golden Gate."
   },
-  "detail": "Mesuré depuis l’eau. Depuis la route, 499 pieds."
+  "detail": "Mesuré depuis l’eau. Depuis la route, 152 mètres."
  },
  "n_seoul_tower_height": {
   "exact": {
@@ -866,7 +866,7 @@
    "you": "Tu as grimpé à peu près la hauteur de la tour de télévision de Berlin.",
    "me": "J’ai grimpé à peu près la hauteur de la tour de télévision de Berlin."
   },
-  "detail": "Antenne comprise. Le belvédère est à 666 pieds."
+  "detail": "Antenne comprise. Le belvédère est à 203 mètres."
  },
  "sugarloaf_height": {
   "exact": {
@@ -928,7 +928,7 @@
    "you": "Tu as grimpé à peu près la hauteur de Taipei 101.",
    "me": "J’ai grimpé à peu près la hauteur de Taipei 101."
   },
-  "detail": "Flèche comprise. Le toit est à 1 474 pieds."
+  "detail": "Flèche comprise. Le toit est à 449 mètres."
  },
  "preikestolen_height": {
   "exact": {
@@ -990,7 +990,7 @@
    "you": "Tu as grimpé à peu près la hauteur du Burj Khalifa.",
    "me": "J’ai grimpé à peu près la hauteur du Burj Khalifa."
   },
-  "detail": "Environ 2 720 pieds jusqu’à l’extrême pointe."
+  "detail": "Environ 829 mètres jusqu’à l’extrême pointe."
  },
  "sloth_day": {
   "multiple": {
@@ -1078,7 +1078,7 @@
    "you": "Tu as couvert plus de {n} journées de guépard.",
    "me": "J’ai couvert plus de {n} journées de guépard."
   },
-  "detail": "Un peu moins de 6,8 miles du départ à l’arrivée dans une étude au Kalahari. Le trajet réel était plus long."
+  "detail": "Un peu moins de 10,9 kilomètres du départ à l’arrivée dans une étude au Kalahari. Le trajet réel était plus long."
  },
  "polar_bear_day": {
   "exact": {
@@ -1132,14 +1132,14 @@
    "you": "Tu as fait plus de {n} courtes marches de manchot empereur.",
    "me": "J’ai fait plus de {n} courtes marches de manchot empereur."
   },
-  "detail": "Un aller simple, parmi les plus courtes de ces marches, qui atteignent jusqu’à 75 miles."
+  "detail": "Un aller simple, parmi les plus courtes de ces marches, qui atteignent jusqu’à 120 kilomètres."
  },
  "red_kangaroo_leap": {
   "multiple": {
    "you": "Ça fait {n} bonds de kangourou roux.",
    "me": "Ça fait {n} bonds de kangourou roux."
   },
-  "detail": "Un grand roux peut franchir 26 pieds d’un bond."
+  "detail": "Un grand roux peut franchir 8 mètres d’un bond."
  },
  "giraffe_height": {
   "exact": {
@@ -1594,7 +1594,7 @@
    "you": "Tu as couvert plus de {n} matchs au milieu de terrain.",
    "me": "J’ai couvert plus de {n} matchs au milieu de terrain."
   },
-  "detail": "Une moyenne de championnat professionnel. Les défenseurs centraux couvraient environ 5,7 miles."
+  "detail": "Une moyenne de championnat professionnel. Les défenseurs centraux couvraient environ 9,2 kilomètres."
  },
  "tennis_match": {
   "exact": {
@@ -1648,7 +1648,7 @@
    "you": "Tu as parcouru plus de {n} fois le Loch Ness d’un bout à l’autre.",
    "me": "J’ai parcouru plus de {n} fois le Loch Ness d’un bout à l’autre."
   },
-  "detail": "Environ 22,4 miles d’un bout à l’autre."
+  "detail": "Environ 36 kilomètres d’un bout à l’autre."
  },
  "channel_width": {
   "exact": {
@@ -1682,7 +1682,7 @@
    "you": "Tu as grimpé environ {n} baguettes mises bout à bout.",
    "me": "J’ai grimpé environ {n} baguettes mises bout à bout."
   },
-  "detail": "Une baguette classique. Elle peut mesurer jusqu’à 3 pieds."
+  "detail": "Une baguette classique. Elle peut mesurer jusqu’à 1 mètre."
  },
  "a380_height": {
   "exact": {
@@ -1971,28 +1971,28 @@
  },
  "full_triathlon_swim": {
   "exact": {
-   "you": "Tu as nagé la natation d’un triathlon longue distance.",
-   "me": "J’ai nagé la natation d’un triathlon longue distance."
+   "you": "Tu as nagé la distance de natation d’un triathlon longue distance.",
+   "me": "J’ai nagé la distance de natation d’un triathlon longue distance."
   },
   "almost": {
-   "you": "Tu as presque nagé la natation d’un triathlon longue distance.",
-   "me": "J’ai presque nagé la natation d’un triathlon longue distance."
+   "you": "Tu as presque nagé la distance de natation d’un triathlon longue distance.",
+   "me": "J’ai presque nagé la distance de natation d’un triathlon longue distance."
   },
   "multiple": {
-   "you": "Tu as nagé {n} natations de triathlon longue distance.",
-   "me": "J’ai nagé {n} natations de triathlon longue distance."
+   "you": "Tu as nagé {n} fois la distance de natation d’un triathlon longue distance.",
+   "me": "J’ai nagé {n} fois la distance de natation d’un triathlon longue distance."
   },
   "almost_multiple": {
-   "you": "Tu as presque nagé {n} natations de triathlon longue distance.",
-   "me": "J’ai presque nagé {n} natations de triathlon longue distance."
+   "you": "Tu as presque nagé {n} fois la distance de natation d’un triathlon longue distance.",
+   "me": "J’ai presque nagé {n} fois la distance de natation d’un triathlon longue distance."
   },
   "more": {
-   "you": "Tu as nagé la natation d’un triathlon longue distance, et même plus.",
-   "me": "J’ai nagé la natation d’un triathlon longue distance, et même plus."
+   "you": "Tu as nagé la distance de natation d’un triathlon longue distance, et même plus.",
+   "me": "J’ai nagé la distance de natation d’un triathlon longue distance, et même plus."
   },
   "more_multiple": {
-   "you": "Tu as nagé plus de {n} natations de triathlon longue distance.",
-   "me": "J’ai nagé plus de {n} natations de triathlon longue distance."
+   "you": "Tu as nagé plus de {n} fois la distance de natation d’un triathlon longue distance.",
+   "me": "J’ai nagé plus de {n} fois la distance de natation d’un triathlon longue distance."
   },
   "detail": "La partie natation d’un triathlon longue distance."
  },
@@ -2156,7 +2156,7 @@
    "you": "Tu as poussé sur la longueur de plus de {n} terrains de basket.",
    "me": "J’ai poussé sur la longueur de plus de {n} terrains de basket."
   },
-  "detail": "Environ 94 pieds poussés. Les terrains internationaux font 92 pieds."
+  "detail": "Environ 28,7 mètres poussés. Les terrains internationaux font 28 mètres."
  },
  "wheel_track_lap": {
   "exact": {
@@ -2295,7 +2295,7 @@
    "you": "Tu as grimpé à peu près la hauteur du Colisée.",
    "me": "J’ai grimpé à peu près la hauteur du Colisée."
   },
-  "detail": "Les chiffres publiés disent 158, 159 ou 164 pieds."
+  "detail": "Les chiffres publiés disent 48, 48,5 ou 50 mètres."
  },
  "eiffel_top_floor": {
   "exact": {
@@ -2322,7 +2322,7 @@
    "you": "Tu as assez grimpé pour atteindre plus de {n} fois le dernier étage de la tour Eiffel.",
    "me": "J’ai assez grimpé pour atteindre plus de {n} fois le dernier étage de la tour Eiffel."
   },
-  "detail": "Le dernier étage ouvert au public, pas la pointe à 1 083 pieds."
+  "detail": "Le dernier étage ouvert au public, pas la pointe à 330 mètres."
  },
  "apollo11_whole_walk": {
   "exact": {
@@ -2349,7 +2349,7 @@
    "you": "Tu as parcouru plus de {n} fois toute la sortie lunaire d’Apollo 11.",
    "me": "J’ai parcouru plus de {n} fois toute la sortie lunaire d’Apollo 11."
   },
-  "detail": "Environ 0,6 mile, tout ce que l’équipage a marché sur la Lune."
+  "detail": "Environ 1 kilomètre, tout ce que l’équipage a marché sur la Lune."
  },
  "zoo_elephant_week": {
   "exact": {
@@ -2364,7 +2364,7 @@
    "you": "Tu as couvert autant de terrain qu’un éléphant de zoo en une semaine, et même plus.",
    "me": "J’ai couvert autant de terrain qu’un éléphant de zoo en une semaine, et même plus."
   },
-  "detail": "Sept jours d’un éléphant de zoo à 3,3 miles par jour."
+  "detail": "Sept jours d’un éléphant de zoo à 5,3 kilomètres par jour."
  },
  "jp_yamanote_loop": {
   "exact": {
@@ -2422,12 +2422,12 @@
  },
  "jp_shibayama_railway": {
   "exact": {
-   "you": "Tu as parcouru toute la ligne d’une compagnie ferroviaire : la Shibayama Railway, 1,4 mile.",
-   "me": "J’ai parcouru toute la ligne d’une compagnie ferroviaire : la Shibayama Railway, 1,4 mile."
+   "you": "Tu as parcouru toute la ligne d’une compagnie ferroviaire : la Shibayama Railway, 2,2 kilomètres.",
+   "me": "J’ai parcouru toute la ligne d’une compagnie ferroviaire : la Shibayama Railway, 2,2 kilomètres."
   },
   "almost": {
-   "you": "Tu as presque parcouru toute la ligne d’une compagnie ferroviaire : la Shibayama Railway, 1,4 mile.",
-   "me": "J’ai presque parcouru toute la ligne d’une compagnie ferroviaire : la Shibayama Railway, 1,4 mile."
+   "you": "Tu as presque parcouru toute la ligne d’une compagnie ferroviaire : la Shibayama Railway, 2,2 kilomètres.",
+   "me": "J’ai presque parcouru toute la ligne d’une compagnie ferroviaire : la Shibayama Railway, 2,2 kilomètres."
   },
   "multiple": {
    "you": "Tu as parcouru {n} fois toute la Shibayama Railway.",
@@ -2438,8 +2438,8 @@
    "me": "J’ai presque parcouru {n} fois toute la Shibayama Railway."
   },
   "more": {
-   "you": "Tu as parcouru toute la ligne d’une compagnie ferroviaire : la Shibayama Railway, 1,4 mile, et même plus.",
-   "me": "J’ai parcouru toute la ligne d’une compagnie ferroviaire : la Shibayama Railway, 1,4 mile, et même plus."
+   "you": "Tu as parcouru toute la ligne d’une compagnie ferroviaire : la Shibayama Railway, 2,2 kilomètres, et même plus.",
+   "me": "J’ai parcouru toute la ligne d’une compagnie ferroviaire : la Shibayama Railway, 2,2 kilomètres, et même plus."
   },
   "more_multiple": {
    "you": "Tu as parcouru plus de {n} fois toute la Shibayama Railway.",
@@ -2580,7 +2580,7 @@
    "you": "Tu as parcouru la longueur de plus de {n} gimbaps, chacun roulé par 1 535 personnes.",
    "me": "J’ai parcouru la longueur de plus de {n} gimbaps, chacun roulé par 1 535 personnes."
   },
-  "detail": "Il a bien existé : 4 409 pieds, fait à Goheung, en Corée, en 2015, avec 21 000 feuilles d’algue."
+  "detail": "Il a bien existé : 1 344 mètres, fait à Goheung, en Corée, en 2015, avec 21 000 feuilles d’algue."
  },
  "han_river_swim": {
   "exact": {
@@ -2634,7 +2634,7 @@
    "you": "Tu as assez avancé pour parcourir plus de {n} fois le marché de nuit de la rue Raohe.",
    "me": "J’ai assez avancé pour parcourir plus de {n} fois le marché de nuit de la rue Raohe."
   },
-  "detail": "Environ 2 000 pieds, si tu ne t’arrêtes pas pour un petit pain au poivre. Tu t’arrêterais."
+  "detail": "Environ 600 mètres, si tu ne t’arrêtes pas pour un petit pain au poivre. Tu t’arrêterais."
  },
  "sun_moon_lake_swim": {
   "exact": {
@@ -2661,7 +2661,7 @@
    "you": "Tu as nagé plus de {n} fois la distance de la traversée du lac du Soleil et de la Lune.",
    "me": "J’ai nagé plus de {n} fois la distance de la traversée du lac du Soleil et de la Lune."
   },
-  "detail": "La vraie a des pontons flottants tous les 164 pieds, avec en-cas. Il t’en a peut-être manqué."
+  "detail": "La vraie a des pontons flottants tous les 50 mètres, avec en-cas. Il t’en a peut-être manqué."
  },
  "maokong_gondola": {
   "exact": {
@@ -2851,7 +2851,7 @@
    "you": "Tu as grimpé plus de {n} fois la hauteur du Jet d’eau de Genève.",
    "me": "J’ai grimpé plus de {n} fois la hauteur du Jet d’eau de Genève."
   },
-  "detail": "L’eau part à 124 miles par heure puis retombe. Tu as fait preuve de plus de bon sens."
+  "detail": "L’eau part à 200 km/h puis retombe. Tu as fait preuve de plus de bon sens."
  },
  "zuidplaspolder_to_sea_level": {
   "exact": {
@@ -2909,7 +2909,7 @@
    "you": "Tu as grimpé à peu près la hauteur du Vaalserberg, sommet des Pays-Bas continentaux.",
    "me": "J’ai grimpé à peu près la hauteur du Vaalserberg, sommet des Pays-Bas continentaux."
   },
-  "detail": "1 058 pieds. Les Néerlandais appellent ça une montagne, et personne n’a le cœur de les contredire."
+  "detail": "322 mètres. Les Néerlandais appellent ça une montagne, et personne n’a le cœur de les contredire."
  },
  "nescio_bridge": {
   "exact": {
@@ -2994,7 +2994,7 @@
    "you": "Tu as nagé plus de {n} fois la distance de la grande nage en rivière de Suède.",
    "me": "J’ai nagé plus de {n} fois la distance de la grande nage en rivière de Suède."
   },
-  "detail": "La vraie fait environ 1,2 mile avec le courant, puis 0,6 contre. Sans doute pour l’équilibre."
+  "detail": "La vraie fait environ 2 kilomètres avec le courant, puis 1 contre. Sans doute pour l’équilibre."
  },
  "avesta_dala_horse": {
   "exact": {
@@ -3025,7 +3025,7 @@
    "you": "Tu as grimpé à peu près la hauteur du plus grand cheval de Dalécarlie du monde.",
    "me": "J’ai grimpé à peu près la hauteur du plus grand cheval de Dalécarlie du monde."
   },
-  "detail": "43 pieds de haut et environ 74 tonnes américaines, surtout en béton. Pas celui vendu à l’aéroport."
+  "detail": "13 mètres de haut et environ 67 tonnes, surtout en béton. Pas celui vendu à l’aéroport."
  },
  "turning_torso_height": {
   "exact": {
@@ -3083,7 +3083,7 @@
    "you": "Tu as assez avancé pour atteindre plus de {n} fois la première soupe aux myrtilles de la Vasaloppet.",
    "me": "J’ai assez avancé pour atteindre plus de {n} fois la première soupe aux myrtilles de la Vasaloppet."
   },
-  "detail": "À 15 miles. Le poste d’avant n’a pas de soupe, ce qui paraît cruel."
+  "detail": "À 24 kilomètres. Le poste d’avant n’a pas de soupe, ce qui paraît cruel."
  },
  "norwegian_mil": {
   "exact": {
@@ -3110,7 +3110,7 @@
    "you": "Tu as parcouru plus de {n} miles norvégiens.",
    "me": "J’ai parcouru plus de {n} miles norvégiens."
   },
-  "detail": "Soit 6,2 miles. Quand un Norvégien dit « à un mile d’ici », pose des questions."
+  "detail": "Soit 10 kilomètres. Quand un Norvégien dit « à un mile d’ici », pose des questions."
  },
  "vikersund_hill_record": {
   "exact": {
@@ -3137,7 +3137,7 @@
    "you": "Tu as parcouru plus de {n} fois le plus long saut à ski de Vikersund.",
    "me": "J’ai parcouru plus de {n} fois le plus long saut à ski de Vikersund."
   },
-  "detail": "832 pieds, entièrement en l’air. Toi, tu as gardé les pieds sur terre."
+  "detail": "253,5 mètres, entièrement en l’air. Toi, tu as gardé les pieds sur terre."
  },
  "floyen_climb": {
   "exact": {
@@ -3222,7 +3222,7 @@
    "you": "Tu as grimpé à peu près la hauteur de la montagne du ciel du Danemark.",
    "me": "J’ai grimpé à peu près la hauteur de la montagne du ciel du Danemark."
   },
-  "detail": "482 pieds au-dessus de la mer. Au Danemark, c’est le ciel."
+  "detail": "147 mètres au-dessus de la mer. Au Danemark, c’est le ciel."
  },
  "rundetaarn_spiral_ramp": {
   "exact": {
@@ -3249,7 +3249,7 @@
    "you": "Tu as parcouru plus de {n} fois la rampe en spirale de la Tour ronde de Copenhague.",
    "me": "J’ai parcouru plus de {n} fois la rampe en spirale de la Tour ronde de Copenhague."
   },
-  "detail": "Plus de sept tours pour monter une tour de 115 pieds. Ils n’étaient pas pressés."
+  "detail": "Plus de sept tours pour monter une tour de 35 mètres. Ils n’étaient pas pressés."
  },
  "little_mermaid_stack": {
   "multiple": {
@@ -3310,7 +3310,7 @@
    "you": "Tu as parcouru plus de {n} poronkusemas. Un seul, c’est ce qu’un renne fait entre deux pauses pipi.",
    "me": "J’ai parcouru plus de {n} poronkusemas. Un seul, c’est ce qu’un renne fait entre deux pauses pipi."
   },
-  "detail": "Une vraie vieille mesure finlandaise : environ 4,7 miles au maximum, moins par mauvaise neige. Aucun renne n’a été consulté pour cette app."
+  "detail": "Une vraie vieille mesure finlandaise : environ 7,5 kilomètres au maximum, moins par mauvaise neige. Aucun renne n’a été consulté pour cette app."
  },
  "wife_carrying_track": {
   "exact": {
@@ -3337,7 +3337,7 @@
    "you": "Tu as parcouru plus de {n} fois la piste du championnat du monde du porter d’épouse.",
    "me": "J’ai parcouru plus de {n} fois la piste du championnat du monde du porter d’épouse."
   },
-  "detail": "832 pieds et un bassin d’environ 3 pieds de profondeur, avec passager. Pour toi, les deux étaient facultatifs."
+  "detail": "253,5 mètres et un bassin d’environ 1 mètre de profondeur, avec passager. Pour toi, les deux étaient facultatifs."
  },
  "helsinki_stadium_tower": {
   "exact": {
@@ -3368,7 +3368,7 @@
    "you": "Tu as grimpé à peu près la hauteur de la tour du Stade olympique d’Helsinki.",
    "me": "J’ai grimpé à peu près la hauteur de la tour du Stade olympique d’Helsinki."
   },
-  "detail": "239 pieds : autant que le javelot gagnant des JO de 1932. Les Finlandais prennent le javelot au sérieux."
+  "detail": "72,71 mètres : autant que le javelot gagnant des JO de 1932. Les Finlandais prennent le javelot au sérieux."
  },
  "phone_throw_record": {
   "exact": {
@@ -3395,7 +3395,7 @@
    "you": "Tu as parcouru plus de {n} fois le record du monde du lancer de téléphone.",
    "me": "J’ai parcouru plus de {n} fois le record du monde du lancer de téléphone."
   },
-  "detail": "362 pieds. Ce sport est né en Finlande en 2000. Garde bien le tien."
+  "detail": "110 mètres. Ce sport est né en Finlande en 2000. Garde bien le tien."
  },
  "longest_baguette": {
   "exact": {
@@ -3419,13 +3419,13 @@
    "you": "Tu as parcouru plus de {n} fois la plus longue baguette du monde, d’un bout à l’autre.",
    "me": "J’ai parcouru plus de {n} fois la plus longue baguette du monde, d’un bout à l’autre."
   },
-  "detail": "461 pieds, cuite à Suresnes en 2024. Elle ne rentre pas dans un panier de vélo."
+  "detail": "140,5 mètres, cuite à Suresnes en 2024. Elle ne rentre pas dans un panier de vélo."
  },
  "hall_of_mirrors_length": {
   "multiple": {
    "me": "J’ai parcouru {n} fois la longueur de la galerie des Glaces, à Versailles."
   },
-  "detail": "240 pieds et 357 miroirs, si tu voulais un deuxième avis sur ta coiffure."
+  "detail": "73 mètres et 357 miroirs, si tu voulais un deuxième avis sur ta coiffure."
  },
  "montmartre_funicular_climb": {
   "exact": {
@@ -3535,7 +3535,7 @@
    "you": "Tu as parcouru plus de {n} fois toute la ville souterraine de Montréal.",
    "me": "J’ai parcouru plus de {n} fois toute la ville souterraine de Montréal."
   },
-  "detail": "Environ 20 miles de tunnels, construits par des gens qui connaissent février."
+  "detail": "Environ 32 kilomètres de tunnels, construits par des gens qui connaissent février."
  },
  "montreal_circuit_lap": {
   "exact": {
@@ -3593,30 +3593,30 @@
  },
  "naples_longest_pizza": {
   "exact": {
-   "you": "Tu as parcouru la pizza d’un mile de Naples, d’un bout à l’autre.",
-   "me": "J’ai parcouru la pizza d’un mile de Naples, d’un bout à l’autre."
+   "you": "Tu as parcouru la pizza d’environ 2 kilomètres de Naples, d’un bout à l’autre.",
+   "me": "J’ai parcouru la pizza d’environ 2 kilomètres de Naples, d’un bout à l’autre."
   },
   "almost": {
-   "you": "Tu as presque parcouru la pizza d’un mile de Naples, d’un bout à l’autre.",
-   "me": "J’ai presque parcouru la pizza d’un mile de Naples, d’un bout à l’autre."
+   "you": "Tu as presque parcouru la pizza d’environ 2 kilomètres de Naples, d’un bout à l’autre.",
+   "me": "J’ai presque parcouru la pizza d’environ 2 kilomètres de Naples, d’un bout à l’autre."
   },
   "multiple": {
-   "you": "Tu as parcouru {n} fois la pizza d’un mile de Naples.",
-   "me": "J’ai parcouru {n} fois la pizza d’un mile de Naples."
+   "you": "Tu as parcouru {n} fois la pizza d’environ 2 kilomètres de Naples.",
+   "me": "J’ai parcouru {n} fois la pizza d’environ 2 kilomètres de Naples."
   },
   "almost_multiple": {
-   "you": "Tu as presque parcouru {n} fois la pizza d’un mile de Naples.",
-   "me": "J’ai presque parcouru {n} fois la pizza d’un mile de Naples."
+   "you": "Tu as presque parcouru {n} fois la pizza d’environ 2 kilomètres de Naples.",
+   "me": "J’ai presque parcouru {n} fois la pizza d’environ 2 kilomètres de Naples."
   },
   "more": {
-   "you": "Tu as parcouru la pizza d’un mile de Naples, d’un bout à l’autre, et même plus.",
-   "me": "J’ai parcouru la pizza d’un mile de Naples, d’un bout à l’autre, et même plus."
+   "you": "Tu as parcouru la pizza d’environ 2 kilomètres de Naples, d’un bout à l’autre, et même plus.",
+   "me": "J’ai parcouru la pizza d’environ 2 kilomètres de Naples, d’un bout à l’autre, et même plus."
   },
   "more_multiple": {
-   "you": "Tu as parcouru plus de {n} fois la pizza d’un mile de Naples.",
-   "me": "J’ai parcouru plus de {n} fois la pizza d’un mile de Naples."
+   "you": "Tu as parcouru plus de {n} fois la pizza d’environ 2 kilomètres de Naples.",
+   "me": "J’ai parcouru plus de {n} fois la pizza d’environ 2 kilomètres de Naples."
   },
-  "detail": "250 chefs l’ont faite sur le front de mer en 2016. La Californie en a fait une de 253 pieds de plus. Naples n’a rien dit sur la croûte."
+  "detail": "250 chefs l’ont faite sur le front de mer en 2016. La Californie en a fait une de 77 mètres de plus. Naples n’a rien dit sur la croûte."
  },
  "venetian_gondola_length": {
   "multiple": {
@@ -3677,7 +3677,7 @@
    "you": "Tu as nagé plus de {n} fois la distance jusqu’à la petite île de Saint-Sébastien.",
    "me": "J’ai nagé plus de {n} fois la distance jusqu’à la petite île de Saint-Sébastien."
   },
-  "detail": "La plage de l’île fait moins de 100 pieds : garde une place à quelqu’un."
+  "detail": "La plage de l’île fait moins de 30 mètres : garde une place à quelqu’un."
  },
  "vizcaya_bridge_length": {
   "exact": {
@@ -3789,7 +3789,7 @@
    "you": "Tu as parcouru plus de {n} fois la longueur du sandwich géant de Mexico.",
    "me": "J’ai parcouru plus de {n} fois la longueur du sandwich géant de Mexico."
   },
-  "detail": "328 pieds et environ 1,7 tonne américaine, fait en 2026. On suppose qu’une serviette a servi."
+  "detail": "100 mètres et environ 1,5 tonne, fait en 2026. On suppose qu’une serviette a servi."
  },
  "cablebus_line2_length": {
   "exact": {
@@ -3843,7 +3843,7 @@
    "you": "Tu as couvert autant de distance qu’un papillon monarque en plus de {n} jours.",
    "me": "J’ai couvert autant de distance qu’un papillon monarque en plus de {n} jours."
   },
-  "detail": "Il peut faire de 50 à 100 miles par jour, au nectar, sans bagages."
+  "detail": "Il peut faire de 80 à 160 kilomètres par jour, au nectar, sans bagages."
  },
  "angel_independencia_height": {
   "exact": {
@@ -3901,7 +3901,7 @@
    "you": "Tu as parcouru plus de {n} fois toute l’avenue des défilés de samba de Rio.",
    "me": "J’ai parcouru plus de {n} fois toute l’avenue des défilés de samba de Rio."
   },
-  "detail": "Environ 2 300 pieds d’avenue. Les plumes sont facultatives."
+  "detail": "Environ 700 mètres d’avenue. Les plumes sont facultatives."
  },
  "elevador_lacerda_height": {
   "exact": {
@@ -4017,7 +4017,7 @@
    "you": "Tu as grimpé à peu près la hauteur de la vague record surfée à Nazaré.",
    "me": "J’ai grimpé à peu près la hauteur de la vague record surfée à Nazaré."
   },
-  "detail": "Le record officiel est de 86 pieds, en 2020. Les escaliers ne bougent pas, ça aide."
+  "detail": "Le record officiel est de 26 mètres, en 2020. Les escaliers ne bougent pas, ça aide."
  },
  "arouca_516_bridge": {
   "exact": {
@@ -4044,7 +4044,7 @@
    "you": "Tu as parcouru plus de {n} fois le pont suspendu géant d’Arouca au Portugal.",
    "me": "J’ai parcouru plus de {n} fois le pont suspendu géant d’Arouca au Portugal."
   },
-  "detail": "Il est suspendu à 574 pieds au-dessus de la rivière. Il s’appelle 516 parce qu’il fait 516 mètres. Des gens efficaces."
+  "detail": "Il est suspendu à 175 mètres au-dessus de la rivière. Il s’appelle 516 parce qu’il fait 516 mètres. Des gens efficaces."
  },
  "transpraia_beach_train": {
   "exact": {
@@ -4105,7 +4105,7 @@
    "you": "Tu as parcouru environ {n} fois la piste du championnat du monde de course d’escargots.",
    "me": "J’ai parcouru environ {n} fois la piste du championnat du monde de course d’escargots."
   },
-  "detail": "Elle fait 13 pouces. Le record est de deux minutes. Tu n’as même pas eu besoin de salade."
+  "detail": "Elle fait 33 centimètres. Le record est de deux minutes. Tu n’as même pas eu besoin de salade."
  },
  "papa_westray_flight": {
   "exact": {
@@ -4186,7 +4186,7 @@
    "you": "Tu as couvert autant de terrain qu’un wombat en plus de {n} grandes sorties nocturnes.",
    "me": "J’ai couvert autant de terrain qu’un wombat en plus de {n} grandes sorties nocturnes."
   },
-  "detail": "Jusqu’à 2 miles, surtout à brouter dans le noir. Sans jugement."
+  "detail": "Jusqu’à 3 kilomètres, surtout à brouter dans le noir. Sans jugement."
  },
  "busselton_jetty_length": {
   "exact": {
@@ -4244,7 +4244,7 @@
    "you": "Tu as grimpé à peu près la hauteur du mouton géant en béton d’Australie.",
    "me": "J’ai grimpé à peu près la hauteur du mouton géant en béton d’Australie."
   },
-  "detail": "Le Big Merino de Goulburn pèse 107 tonnes américaines. N’essaie pas de le tondre."
+  "detail": "Le Big Merino de Goulburn pèse 97 tonnes. N’essaie pas de le tondre."
  },
  "pier_to_pub_swim": {
   "exact": {
@@ -4271,7 +4271,7 @@
    "you": "Tu as nagé plus de {n} fois la distance de la course Pier to Pub en Australie.",
    "me": "J’ai nagé plus de {n} fois la distance de la course Pier to Pub en Australie."
   },
-  "detail": "Trois quarts de mile en mer à Lorne. Peut-être la ligne d’arrivée la plus claire du sport."
+  "detail": "1,2 kilomètre en mer à Lorne. Peut-être la ligne d’arrivée la plus claire du sport."
  },
  "duquesne_incline_climb": {
   "exact": {
@@ -4298,7 +4298,7 @@
    "you": "Tu as fait plus de {n} fois la montée du Duquesne Incline de Pittsburgh.",
    "me": "J’ai fait plus de {n} fois la montée du Duquesne Incline de Pittsburgh."
   },
-  "detail": "Ouvert en 1877, il monte et descend toujours les mêmes 400 pieds. La vue semble lui plaire."
+  "detail": "Ouvert en 1877, il monte et descend toujours les mêmes 122 mètres. La vue semble lui plaire."
  },
  "ice_resurfacer_trip": {
   "exact": {
@@ -4325,7 +4325,7 @@
    "you": "Tu as couvert autant de distance qu’une surfaceuse en plus de {n} passages.",
    "me": "J’ai couvert autant de distance qu’une surfaceuse en plus de {n} passages."
   },
-  "detail": "Elle fait environ trois quarts de mile à chaque sortie, et tout le monde la regarde, on ne sait pourquoi."
+  "detail": "Elle fait environ 1,2 kilomètre à chaque sortie, et tout le monde la regarde, on ne sait pourquoi."
  },
  "space_karman_line": {
   "exact": {
@@ -4336,7 +4336,7 @@
    "you": "Droit vers le haut, tu serais presque dans l’espace.",
    "me": "Droit vers le haut, je serais presque dans l’espace."
   },
-  "detail": "Selon la définition courante, l’espace commence à 62 miles d’altitude. Pour beaucoup de gens, la mer est plus loin."
+  "detail": "Selon la définition courante, l’espace commence à 100 kilomètres d’altitude. Pour beaucoup de gens, la mer est plus loin."
  },
  "jet_cruise_altitude": {
   "exact": {
@@ -4412,7 +4412,7 @@
    "you": "Droit vers le haut, ça fait plus de {n} fois le plus haut vol d’oiseau jamais observé.",
    "me": "Droit vers le haut, ça fait plus de {n} fois le plus haut vol d’oiseau jamais observé."
   },
-  "detail": "Un vautour de Rüppell, à 37 100 pieds, avec très peu de concurrence."
+  "detail": "Un vautour de Rüppell, à 11 300 mètres, avec très peu de concurrence."
  },
  "everest_height_as_distance": {
   "exact": {
@@ -4439,7 +4439,7 @@
    "you": "Mise debout, ta distance vaut plus de {n} fois l’Everest.",
    "me": "Mise debout, ma distance vaut plus de {n} fois l’Everest."
   },
-  "detail": "29 032 pieds au-dessus de la mer, chiffre arrêté par le Népal et la Chine en 2020."
+  "detail": "8 849 mètres au-dessus de la mer, chiffre arrêté par le Népal et la Chine en 2020."
  },
  "cirrus_clouds": {
   "exact": {
@@ -4533,7 +4533,7 @@
    "you": "Droit vers le bas, ça fait plus de {n} fois toute la zone éclairée de la mer.",
    "me": "Droit vers le bas, ça fait plus de {n} fois toute la zone éclairée de la mer."
   },
-  "detail": "Sous 660 pieds, il fait trop sombre pour les plantes. Prends un livre et une lampe."
+  "detail": "Sous 200 mètres, il fait trop sombre pour les plantes. Prends un livre et une lampe."
  },
  "deepest_whale_dive": {
   "exact": {
@@ -4560,7 +4560,7 @@
    "you": "Droit vers le bas, ça fait plus de {n} fois le record de plongée d’une baleine.",
    "me": "Droit vers le bas, ça fait plus de {n} fois le record de plongée d’une baleine."
   },
-  "detail": "Une baleine de Cuvier, une seule respiration, 9 816 pieds. Il lui a ensuite fallu remonter."
+  "detail": "Une baleine de Cuvier, une seule respiration, 2 992 mètres. Il lui a ensuite fallu remonter."
  },
  "average_ocean_depth": {
   "exact": {
@@ -4583,7 +4583,7 @@
    "you": "Droit vers le bas, ça fait plus de {n} fois la profondeur moyenne de l’océan.",
    "me": "Droit vers le bas, ça fait plus de {n} fois la profondeur moyenne de l’océan."
   },
-  "detail": "Aucun océan n’est moyen, bien sûr. Mais s’il y en avait un, 12 080 pieds."
+  "detail": "Aucun océan n’est moyen, bien sûr. Mais s’il y en avait un, 3 682 mètres."
  },
  "challenger_deep": {
   "exact": {
@@ -4644,28 +4644,28 @@
    "you": "Ça fait environ {n} pizzas napolitaines posées bord à bord.",
    "me": "Ça fait environ {n} pizzas napolitaines posées bord à bord."
   },
-  "detail": "Environ 14 pouces chacune, le maximum des règles officielles. Elles ne font pas dans le format XXL."
+  "detail": "Environ 35 centimètres chacune, le maximum des règles officielles. Elles ne font pas dans le format XXL."
  },
  "shortest_legal_bananas": {
   "multiple": {
    "you": "Ça fait environ {n} bananes parmi les plus courtes admises en Europe, mises bout à bout.",
    "me": "Ça fait environ {n} bananes parmi les plus courtes admises en Europe, mises bout à bout."
   },
-  "detail": "5,5 pouces chacune. Oui, il y a des règles pour les bananes."
+  "detail": "14 centimètres chacune. Oui, il y a des règles pour les bananes."
  },
  "spaghetti_end_to_end": {
   "multiple": {
    "you": "Ça fait environ {n} spaghettis crus mis bout à bout.",
    "me": "Ça fait environ {n} spaghettis crus mis bout à bout."
   },
-  "detail": "10 pouces chacun, et aucun cassé en deux. Nous ne sommes pas des monstres."
+  "detail": "25 centimètres chacun, et aucun cassé en deux. Nous ne sommes pas des monstres."
  },
  "dna_in_one_cell": {
   "multiple": {
    "you": "Tu as parcouru la longueur de tout l’ADN de {n} de tes cellules, déroulé.",
    "me": "J’ai parcouru la longueur de tout l’ADN de {n} de mes cellules, déroulé."
   },
-  "detail": "Environ 6,5 pieds par cellule, et tu en as des milliers de milliards. Rien ne presse."
+  "detail": "Environ 2 mètres par cellule, et tu en as des milliers de milliards. Rien ne presse."
  },
  "light_microsecond": {
   "multiple": {
@@ -4774,7 +4774,7 @@
    "you": "Tu as parcouru plus de {n} fois la longueur d’une des lunes de Mars.",
    "me": "J’ai parcouru plus de {n} fois la longueur d’une des lunes de Mars."
   },
-  "detail": "Phobos fait 17 miles de long et a la forme d’une patate. Le mot est de la NASA, pas de nous."
+  "detail": "Phobos fait 27 kilomètres de long et a la forme d’une patate. Le mot est de la NASA, pas de nous."
  },
  "neutron_star_width": {
   "exact": {
@@ -4823,7 +4823,7 @@
    "you": "Droit vers le haut, tu serais presque au cinquième du chemin vers l’espace.",
    "me": "Droit vers le haut, je serais presque au cinquième du chemin vers l’espace."
   },
-  "detail": "L’espace commence à environ 62 miles. Plus près que bien des sorties du week-end."
+  "detail": "L’espace commence à environ 100 kilomètres. Plus près que bien des sorties du week-end."
  },
  "space_three_quarters": {
   "exact": {
@@ -4834,7 +4834,7 @@
    "you": "Droit vers le haut, tu serais presque aux trois quarts du chemin vers l’espace.",
    "me": "Droit vers le haut, je serais presque aux trois quarts du chemin vers l’espace."
   },
-  "detail": "L’espace commence à environ 62 miles. D’ici, le ciel est presque noir."
+  "detail": "L’espace commence à environ 100 kilomètres. D’ici, le ciel est presque noir."
  },
  "space_tenth": {
   "exact": {
@@ -4845,7 +4845,7 @@
    "you": "Droit vers le haut, tu serais presque au dixième du chemin vers l’espace.",
    "me": "Droit vers le haut, je serais presque au dixième du chemin vers l’espace."
   },
-  "detail": "L’espace commence à environ 62 miles. C’est plus près qu’on ne croit."
+  "detail": "L’espace commence à environ 100 kilomètres. C’est plus près qu’on ne croit."
  },
  "space_quarter": {
   "exact": {
@@ -4856,7 +4856,7 @@
    "you": "Droit vers le haut, tu serais presque au quart du chemin vers l’espace.",
    "me": "Droit vers le haut, je serais presque au quart du chemin vers l’espace."
   },
-  "detail": "L’espace commence à environ 62 miles. Pas d’embouteillage jusqu’ici."
+  "detail": "L’espace commence à environ 100 kilomètres. Pas d’embouteillage jusqu’ici."
  },
  "space_third": {
   "exact": {
@@ -4867,7 +4867,7 @@
    "you": "Droit vers le haut, tu serais presque au tiers du chemin vers l’espace.",
    "me": "Droit vers le haut, je serais presque au tiers du chemin vers l’espace."
   },
-  "detail": "L’espace commence à environ 62 miles. Il est encore temps de faire demi-tour."
+  "detail": "L’espace commence à environ 100 kilomètres. Il est encore temps de faire demi-tour."
  },
  "space_half": {
   "exact": {
@@ -4878,6 +4878,6 @@
    "you": "Droit vers le haut, tu serais presque à mi-chemin de l’espace.",
    "me": "Droit vers le haut, je serais presque à mi-chemin de l’espace."
   },
-  "detail": "L’espace commence à environ 62 miles. Tu as laissé la météo et les oiseaux derrière."
+  "detail": "L’espace commence à environ 100 kilomètres. Tu as laissé la météo et les oiseaux derrière."
  }
 }

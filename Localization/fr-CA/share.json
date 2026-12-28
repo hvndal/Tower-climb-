@@ -70,7 +70,7 @@
  "share.save.done": {
   "plural": {
    "one": "Enregistré dans Photos",
-   "other": "%lld images dans Photos"
+   "other": "%lld images enregistrées dans Photos"
   }
  },
  "share.image.flights.today": {

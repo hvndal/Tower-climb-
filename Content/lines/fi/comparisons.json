@@ -24,7 +24,7 @@
       "you": "Ylitit Tower Bridgen yli {n} kertaa.",
       "me": "Ylitin Tower Bridgen yli {n} kertaa."
     },
-    "detail": "Noin 942 jalkaa ilman sillalle johtavia teitä."
+    "detail": "Noin 287 metriä ilman sillalle johtavia teitä."
   },
   "football_pitch_lap": {
     "exact": {
@@ -78,7 +78,7 @@
       "you": "Ylitit Porton Dom Luís I -sillan yli {n} kertaa.",
       "me": "Ylitin Porton Dom Luís I -sillan yli {n} kertaa."
     },
-    "detail": "Tämä on yläkansi. Alakansi on vain 564 jalkaa."
+    "detail": "Tämä on yläkansi. Alakansi on vain 172 metriä."
   },
   "running_track_lap": {
     "exact": {
@@ -159,7 +159,7 @@
       "you": "Ylitit Prahan Kaarlensillan yli {n} kertaa.",
       "me": "Ylitin Prahan Kaarlensillan yli {n} kertaa."
     },
-    "detail": "Noin 1 693 jalkaa Moldaun yli Prahassa."
+    "detail": "Noin 516 metriä Moldaun yli Prahassa."
   },
   "colosseum_lap": {
     "exact": {
@@ -186,7 +186,7 @@
       "you": "Kiersit Colosseumin yli {n} kertaa.",
       "me": "Kiersin Colosseumin yli {n} kertaa."
     },
-    "detail": "Julkaistut luvut ympärysmitalle vaihtelevat 1 719 jalasta 1 788 jalkaan."
+    "detail": "Julkaistut luvut ympärysmitalle vaihtelevat 524 metristä 545 metriin."
   },
   "erasmus_bridge_length": {
     "exact": {
@@ -213,7 +213,7 @@
       "you": "Ylitit Rotterdamin Erasmussillan yli {n} kertaa.",
       "me": "Ylitin Rotterdamin Erasmussillan yli {n} kertaa."
     },
-    "detail": "Koko silta. Pelkkä pääjänne on 935 jalkaa."
+    "detail": "Koko silta. Pelkkä pääjänne on 285 metriä."
   },
   "great_pyramid_lap": {
     "exact": {
@@ -267,7 +267,7 @@
       "you": "Kuljit Kööpenhaminan Strøgetin mitan yli {n} kertaa.",
       "me": "Kuljin Kööpenhaminan Strøgetin mitan yli {n} kertaa."
     },
-    "detail": "Noin 0,7 mailia kööpenhaminalaista ostoskatua."
+    "detail": "Noin 1,1 kilometriä kööpenhaminalaista ostoskatua."
   },
   "sydney_harbour_bridge_length": {
     "exact": {
@@ -294,7 +294,7 @@
       "you": "Ylitit Sydneyn satamasillan yli {n} kertaa.",
       "me": "Ylitin Sydneyn satamasillan yli {n} kertaa."
     },
-    "detail": "Tämä on koko silta. Itse kaaren jänneväli on 1 654 jalkaa."
+    "detail": "Tämä on koko silta. Itse kaaren jänneväli on 504 metriä."
   },
   "la_rambla_length": {
     "exact": {
@@ -375,7 +375,7 @@
       "you": "Ylitit Brooklynin sillan yli {n} kertaa.",
       "me": "Ylitin Brooklynin sillan yli {n} kertaa."
     },
-    "detail": "Noin 6 020 jalkaa, joskin jotkin Centre Streetiltä tehdyt mittaukset ovat hieman lyhyempiä."
+    "detail": "Noin 1 835 metriä, joskin jotkin Centre Streetiltä tehdyt mittaukset ovat hieman lyhyempiä."
   },
   "golden_gate_length": {
     "exact": {
@@ -429,7 +429,7 @@
       "you": "Kuljit Copacabanan rannan mitan yli {n} kertaa.",
       "me": "Kuljin Copacabanan rannan mitan yli {n} kertaa."
     },
-    "detail": "Mukana viereinen Lemen ranta. Pelkkä Copacabana on noin 1,9 mailia."
+    "detail": "Mukana viereinen Lemen ranta. Pelkkä Copacabana on noin 3 kilometriä."
   },
   "oresund_bridge_length": {
     "exact": {
@@ -510,7 +510,7 @@
       "you": "Kuljit Méxicon Paseo de la Reforman mitan yli {n} kertaa.",
       "me": "Kuljin Méxicon Paseo de la Reforman mitan yli {n} kertaa."
     },
-    "detail": "Koko katu. Ensimmäinen hanke oli vain 2 mailia."
+    "detail": "Koko katu. Ensimmäinen hanke oli vain 3,2 kilometriä."
   },
   "seoul_city_wall_lap": {
     "exact": {
@@ -537,7 +537,7 @@
       "you": "Kiersit Soulin vanhan kaupunginmuurin yli {n} kertaa.",
       "me": "Kiersin Soulin vanhan kaupunginmuurin yli {n} kertaa."
     },
-    "detail": "Alkuperäinen muuri. Noin 9 mailia on säilytetty tai entisöity."
+    "detail": "Alkuperäinen muuri. Noin 14 kilometriä on säilytetty tai entisöity."
   },
   "afsluitdijk_length": {
     "exact": {
@@ -564,7 +564,7 @@
       "you": "Ylitit Afsluitdijkin yli {n} kertaa.",
       "me": "Ylitin Afsluitdijkin yli {n} kertaa."
     },
-    "detail": "Noin 19,9 mailia patoa ja tietä, vettä molemmin puolin."
+    "detail": "Noin 32 kilometriä patoa ja tietä, vettä molemmin puolin."
   },
   "manhattan_lap": {
     "exact": {
@@ -622,7 +622,7 @@
       "you": "Kipusit suunnilleen Brandenburgin portin korkeuden.",
       "me": "Kipusin suunnilleen Brandenburgin portin korkeuden."
     },
-    "detail": "Noin 85 jalkaa huipulle. Pelkkä korkeus."
+    "detail": "Noin 26 metriä huipulle. Pelkkä korkeus."
   },
   "santa_justa_height": {
     "exact": {
@@ -653,7 +653,7 @@
       "you": "Kipusit suunnilleen Lissabonin Santa Justan hissin korkeuden.",
       "me": "Kipusin suunnilleen Lissabonin Santa Justan hissin korkeuden."
     },
-    "detail": "148 jalkaa on rakennelman koko korkeus."
+    "detail": "45 metriä on rakennelman koko korkeus."
   },
   "pisa_height": {
     "exact": {
@@ -715,7 +715,7 @@
       "you": "Kipusit suunnilleen Méxicon Torre Latinoamericanan korkeuden.",
       "me": "Kipusin suunnilleen Méxicon Torre Latinoamericanan korkeuden."
     },
-    "detail": "597 jalkaa, jos antenni lasketaan mukaan."
+    "detail": "182 metriä, jos antenni lasketaan mukaan."
   },
   "golden_gate_tower_height": {
     "exact": {
@@ -746,7 +746,7 @@
       "you": "Kipusit suunnilleen Golden Gate -sillan tornin korkeuden.",
       "me": "Kipusin suunnilleen Golden Gate -sillan tornin korkeuden."
     },
-    "detail": "Mitattuna vedenpinnasta. Ajotieltä 499 jalkaa."
+    "detail": "Mitattuna vedenpinnasta. Ajotieltä 152 metriä."
   },
   "n_seoul_tower_height": {
     "exact": {
@@ -839,7 +839,7 @@
       "you": "Kipusit suunnilleen Berliinin tv-tornin korkeuden.",
       "me": "Kipusin suunnilleen Berliinin tv-tornin korkeuden."
     },
-    "detail": "Antenni mukaan lukien. Näköalatasanne on 666 jalan korkeudessa."
+    "detail": "Antenni mukaan lukien. Näköalatasanne on 203 metrin korkeudessa."
   },
   "sugarloaf_height": {
     "exact": {
@@ -901,7 +901,7 @@
       "you": "Kipusit suunnilleen Taipei 101:n korkeuden.",
       "me": "Kipusin suunnilleen Taipei 101:n korkeuden."
     },
-    "detail": "Huippupiikki mukaan lukien. Katon korkeus on 1 474 jalkaa."
+    "detail": "Huippupiikki mukaan lukien. Katon korkeus on 449 metriä."
   },
   "preikestolen_height": {
     "exact": {
@@ -963,7 +963,7 @@
       "you": "Kipusit suunnilleen Burj Khalifan korkeuden.",
       "me": "Kipusin suunnilleen Burj Khalifan korkeuden."
     },
-    "detail": "Noin 2 720 jalkaa aivan huipulle."
+    "detail": "Noin 829 metriä aivan huipulle."
   },
   "sloth_day": {
     "multiple": {
@@ -1051,7 +1051,7 @@
       "you": "Taitoit yli {n} gepardin päivämatkaa.",
       "me": "Taitoin yli {n} gepardin päivämatkaa."
     },
-    "detail": "Vajaat 6,8 mailia alusta loppuun eräässä Kalaharin tutkimuksessa. Todellinen reitti oli pidempi."
+    "detail": "Vajaat 10,9 kilometriä alusta loppuun eräässä Kalaharin tutkimuksessa. Todellinen reitti oli pidempi."
   },
   "polar_bear_day": {
     "exact": {
@@ -1105,14 +1105,14 @@
       "you": "Kävelit yli {n} lyhyttä keisaripingviinin vaellusta.",
       "me": "Kävelin yli {n} lyhyttä keisaripingviinin vaellusta."
     },
-    "detail": "Yhteen suuntaan, ja lyhyimmästä päästä: matkat voivat olla jopa 75 mailia."
+    "detail": "Yhteen suuntaan, ja lyhyimmästä päästä: matkat voivat olla jopa 120 kilometriä."
   },
   "red_kangaroo_leap": {
     "multiple": {
       "you": "Se tekee {n} punajättikengurun loikkaa.",
       "me": "Se tekee {n} punajättikengurun loikkaa."
     },
-    "detail": "Iso punajättiläinen voi ylittää 26 jalkaa yhdellä loikalla."
+    "detail": "Iso punajättiläinen voi ylittää 8 metriä yhdellä loikalla."
   },
   "giraffe_height": {
     "exact": {
@@ -1301,12 +1301,12 @@
   },
   "apollo17_rover": {
     "exact": {
-      "you": "Kuljit jokaisen mailin, jonka Apollo 17 ajoi Kuussa.",
-      "me": "Kuljin jokaisen mailin, jonka Apollo 17 ajoi Kuussa."
+      "you": "Kuljit jokaisen kilometrin, jonka Apollo 17 ajoi Kuussa.",
+      "me": "Kuljin jokaisen kilometrin, jonka Apollo 17 ajoi Kuussa."
     },
     "almost": {
-      "you": "Kuljit melkein jokaisen mailin, jonka Apollo 17 ajoi Kuussa.",
-      "me": "Kuljin melkein jokaisen mailin, jonka Apollo 17 ajoi Kuussa."
+      "you": "Kuljit melkein jokaisen kilometrin, jonka Apollo 17 ajoi Kuussa.",
+      "me": "Kuljin melkein jokaisen kilometrin, jonka Apollo 17 ajoi Kuussa."
     },
     "multiple": {
       "you": "Kuljit Apollo 17:n kaikki kuuajot {n} kertaa.",
@@ -1317,8 +1317,8 @@
       "me": "Kuljin Apollo 17:n kaikki kuuajot melkein {n} kertaa."
     },
     "more": {
-      "you": "Kuljit jokaisen mailin, jonka Apollo 17 ajoi Kuussa ja vähän päälle.",
-      "me": "Kuljin jokaisen mailin, jonka Apollo 17 ajoi Kuussa ja vähän päälle."
+      "you": "Kuljit jokaisen kilometrin, jonka Apollo 17 ajoi Kuussa ja vähän päälle.",
+      "me": "Kuljin jokaisen kilometrin, jonka Apollo 17 ajoi Kuussa ja vähän päälle."
     },
     "more_multiple": {
       "you": "Kuljit Apollo 17:n kaikki kuuajot yli {n} kertaa.",
@@ -1567,7 +1567,7 @@
       "you": "Taitoit yli {n} keskikenttäpelaajan ottelua.",
       "me": "Taitoin yli {n} keskikenttäpelaajan ottelua."
     },
-    "detail": "Ammattilaissarjan keskiarvo. Topparit taittoivat noin 5,7 mailia."
+    "detail": "Ammattilaissarjan keskiarvo. Topparit taittoivat noin 9,2 kilometriä."
   },
   "tennis_match": {
     "exact": {
@@ -1621,7 +1621,7 @@
       "you": "Kuljit Loch Nessin päästä päähän yli {n} kertaa.",
       "me": "Kuljin Loch Nessin päästä päähän yli {n} kertaa."
     },
-    "detail": "Noin 22,4 mailia päästä päähän."
+    "detail": "Noin 36 kilometriä päästä päähän."
   },
   "channel_width": {
     "exact": {
@@ -2095,7 +2095,7 @@
       "you": "Kelasit yli {n} koripallokentän mittaa.",
       "me": "Kelasin yli {n} koripallokentän mittaa."
     },
-    "detail": "Noin 94 jalkaa kelattuna. Kansainväliset kentät ovat 92 jalkaa pitkiä."
+    "detail": "Noin 28,7 metriä kelattuna. Kansainväliset kentät ovat 28 metriä pitkiä."
   },
   "wheel_track_lap": {
     "exact": {
@@ -2234,7 +2234,7 @@
       "you": "Kipusit suunnilleen Colosseumin korkeuden.",
       "me": "Kipusin suunnilleen Colosseumin korkeuden."
     },
-    "detail": "Julkaistujen lukujen mukaan 158, 159 tai 164 jalkaa."
+    "detail": "Julkaistujen lukujen mukaan 48, 48,5 tai 50 metriä."
   },
   "eiffel_top_floor": {
     "exact": {
@@ -2261,7 +2261,7 @@
       "you": "Kipusit Eiffel-tornin ylimpään kerrokseen yli {n} kertaa.",
       "me": "Kipusin Eiffel-tornin ylimpään kerrokseen yli {n} kertaa."
     },
-    "detail": "Ylin kävijäkerros, ei 1 083 jalan huippu."
+    "detail": "Ylin kävijäkerros, ei 330 metrin huippu."
   },
   "apollo11_whole_walk": {
     "exact": {
@@ -2288,7 +2288,7 @@
       "you": "Kuljit koko Apollo 11:n kuukävelyn yli {n} kertaa.",
       "me": "Kuljin koko Apollo 11:n kuukävelyn yli {n} kertaa."
     },
-    "detail": "Noin 0,6 mailia, kaikki mitä miehistö käveli Kuussa."
+    "detail": "Noin 1 kilometri, kaikki mitä miehistö käveli Kuussa."
   },
   "zoo_elephant_week": {
     "exact": {
@@ -2303,7 +2303,7 @@
       "you": "Taitoit yhtä pitkän matkan kuin eläintarhanorsu viikossa ja vähän päälle.",
       "me": "Taitoin yhtä pitkän matkan kuin eläintarhanorsu viikossa ja vähän päälle."
     },
-    "detail": "Eläintarhanorsun seitsemän päivää, 3,3 mailia päivässä."
+    "detail": "Eläintarhanorsun seitsemän päivää, 5,3 kilometriä päivässä."
   },
   "jp_yamanote_loop": {
     "exact": {
@@ -2361,12 +2361,12 @@
   },
   "jp_shibayama_railway": {
     "exact": {
-      "you": "Kuljit kokonaisen rautatieyhtiön radan. Shibayaman rautatie on 1,4 mailia pitkä.",
-      "me": "Kuljin kokonaisen rautatieyhtiön radan. Shibayaman rautatie on 1,4 mailia pitkä."
+      "you": "Kuljit kokonaisen rautatieyhtiön radan. Shibayaman rautatie on 2,2 kilometriä pitkä.",
+      "me": "Kuljin kokonaisen rautatieyhtiön radan. Shibayaman rautatie on 2,2 kilometriä pitkä."
     },
     "almost": {
-      "you": "Kuljit melkein kokonaisen rautatieyhtiön radan. Shibayaman rautatie on 1,4 mailia pitkä.",
-      "me": "Kuljin melkein kokonaisen rautatieyhtiön radan. Shibayaman rautatie on 1,4 mailia pitkä."
+      "you": "Kuljit melkein kokonaisen rautatieyhtiön radan. Shibayaman rautatie on 2,2 kilometriä pitkä.",
+      "me": "Kuljin melkein kokonaisen rautatieyhtiön radan. Shibayaman rautatie on 2,2 kilometriä pitkä."
     },
     "multiple": {
       "you": "Kuljit koko Shibayaman rautatien {n} kertaa.",
@@ -2377,8 +2377,8 @@
       "me": "Kuljin koko Shibayaman rautatien melkein {n} kertaa."
     },
     "more": {
-      "you": "Kuljit kokonaisen rautatieyhtiön radan ja vähän päälle. Shibayaman rautatie on 1,4 mailia pitkä.",
-      "me": "Kuljin kokonaisen rautatieyhtiön radan ja vähän päälle. Shibayaman rautatie on 1,4 mailia pitkä."
+      "you": "Kuljit kokonaisen rautatieyhtiön radan ja vähän päälle. Shibayaman rautatie on 2,2 kilometriä pitkä.",
+      "me": "Kuljin kokonaisen rautatieyhtiön radan ja vähän päälle. Shibayaman rautatie on 2,2 kilometriä pitkä."
     },
     "more_multiple": {
       "you": "Kuljit koko Shibayaman rautatien yli {n} kertaa.",
@@ -2519,7 +2519,7 @@
       "you": "Kuljit yli {n} gimbapin mitan, kukin 1 535 ihmisen käärimä.",
       "me": "Kuljin yli {n} gimbapin mitan, kukin 1 535 ihmisen käärimä."
     },
-    "detail": "Se oli totta: 4 409 jalkaa pitkä, tehty Goheungissa Koreassa vuonna 2015, ja siihen meni 21 000 merileväarkkia."
+    "detail": "Se oli totta: 1 344 metriä pitkä, tehty Goheungissa Koreassa vuonna 2015, ja siihen meni 21 000 merileväarkkia."
   },
   "han_river_swim": {
     "exact": {
@@ -2573,7 +2573,7 @@
       "you": "Kuljit Raohen yötorin päästä päähän yli {n} kertaa.",
       "me": "Kuljin Raohen yötorin päästä päähän yli {n} kertaa."
     },
-    "detail": "Noin 2 000 jalkaa, jos et pysähdy pippuripullalle. Pysähtyisit kuitenkin."
+    "detail": "Noin 600 metriä, jos et pysähdy pippuripullalle. Pysähtyisit kuitenkin."
   },
   "sun_moon_lake_swim": {
     "exact": {
@@ -2600,7 +2600,7 @@
       "you": "Uit Sun Moon -järven ylitysuinnin matkan yli {n} kertaa.",
       "me": "Uin Sun Moon -järven ylitysuinnin matkan yli {n} kertaa."
     },
-    "detail": "Oikeassa tapahtumassa on kelluvia laitureita 164 jalan välein, tarjoiluineen. Sinulla niitä saattoi olla vähemmän."
+    "detail": "Oikeassa tapahtumassa on kelluvia laitureita 50 metrin välein, tarjoiluineen. Sinulla niitä saattoi olla vähemmän."
   },
   "maokong_gondola": {
     "exact": {
@@ -2793,7 +2793,7 @@
       "you": "Kipusit Geneven Jet d’Eaun korkeuden yli {n} kertaa.",
       "me": "Kipusin Geneven Jet d’Eaun korkeuden yli {n} kertaa."
     },
-    "detail": "Vesi lähtee matkaan 124 mailin tuntinopeudella ja tulee sitten takaisin alas. Sinä olit järkevämpi."
+    "detail": "Vesi lähtee matkaan 200 kilometrin tuntinopeudella ja tulee sitten takaisin alas. Sinä olit järkevämpi."
   },
   "zuidplaspolder_to_sea_level": {
     "exact": {
@@ -2851,7 +2851,7 @@
       "you": "Kipusit suunnilleen Vaalserbergin, Manner-Alankomaiden korkeimman kohdan, korkeuden.",
       "me": "Kipusin suunnilleen Vaalserbergin, Manner-Alankomaiden korkeimman kohdan, korkeuden."
     },
-    "detail": "1 058 jalkaa. Hollantilaiset sanovat sitä vuoreksi, eikä kukaan raaski väittää vastaan."
+    "detail": "322 metriä. Hollantilaiset sanovat sitä vuoreksi, eikä kukaan raaski väittää vastaan."
   },
   "nescio_bridge": {
     "exact": {
@@ -2936,7 +2936,7 @@
       "you": "Uit Ruotsin suuren jokiuinnin matkan yli {n} kertaa.",
       "me": "Uin Ruotsin suuren jokiuinnin matkan yli {n} kertaa."
     },
-    "detail": "Oikeassa uidaan noin 1,2 mailia myötävirtaan ja sitten 0,6 vastavirtaan. Varmaankin tasapainon vuoksi."
+    "detail": "Oikeassa uidaan noin 2 kilometriä myötävirtaan ja sitten 1 vastavirtaan. Varmaankin tasapainon vuoksi."
   },
   "avesta_dala_horse": {
     "exact": {
@@ -2967,7 +2967,7 @@
       "you": "Kipusit suunnilleen maailman suurimman taalainmaanhevosen korkeuden.",
       "me": "Kipusin suunnilleen maailman suurimman taalainmaanhevosen korkeuden."
     },
-    "detail": "43 jalkaa korkea ja noin 74 tonnia, enimmäkseen betonia. Ei sama, jota lentokentällä myydään."
+    "detail": "13 metriä korkea ja noin 67 tonnia, enimmäkseen betonia. Ei sama, jota lentokentällä myydään."
   },
   "turning_torso_height": {
     "exact": {
@@ -3025,7 +3025,7 @@
       "you": "Etenit Vasaloppetin ensimmäiselle mustikkakeitolle asti yli {n} kertaa.",
       "me": "Etenin Vasaloppetin ensimmäiselle mustikkakeitolle asti yli {n} kertaa."
     },
-    "detail": "15 mailin kohdalla. Sitä edeltävällä huoltopisteellä ei ole keittoa, mikä tuntuu tylyltä."
+    "detail": "24 kilometrin kohdalla. Sitä edeltävällä huoltopisteellä ei ole keittoa, mikä tuntuu tylyltä."
   },
   "norwegian_mil": {
     "exact": {
@@ -3052,7 +3052,7 @@
       "you": "Taitoit yli {n} norjalaista peninkulmaa.",
       "me": "Taitoin yli {n} norjalaista peninkulmaa."
     },
-    "detail": "Se on 6,2 mailia. Kun norjalainen sanoo ”vain peninkulman päässä”, kysy tarkemmin."
+    "detail": "Se on 10 kilometriä. Kun norjalainen sanoo ”vain peninkulman päässä”, kysy tarkemmin."
   },
   "vikersund_hill_record": {
     "exact": {
@@ -3079,7 +3079,7 @@
       "you": "Kuljit Vikersundin pisimmän mäkihypyn yli {n} kertaa.",
       "me": "Kuljin Vikersundin pisimmän mäkihypyn yli {n} kertaa."
     },
-    "detail": "832 jalkaa, koko matka ilmassa. Sinä pidit maan mukana menossa."
+    "detail": "253,5 metriä, koko matka ilmassa. Sinä pidit maan mukana menossa."
   },
   "floyen_climb": {
     "exact": {
@@ -3164,7 +3164,7 @@
       "you": "Kipusit suunnilleen Tanskan Taivasvuoren korkeuden.",
       "me": "Kipusin suunnilleen Tanskan Taivasvuoren korkeuden."
     },
-    "detail": "482 jalkaa merenpinnasta. Tanskassa se on jo taivas."
+    "detail": "147 metriä merenpinnasta. Tanskassa se on jo taivas."
   },
   "rundetaarn_spiral_ramp": {
     "exact": {
@@ -3191,7 +3191,7 @@
       "you": "Kuljit Kööpenhaminan Pyöreän tornin kierrerampin mitan yli {n} kertaa.",
       "me": "Kuljin Kööpenhaminan Pyöreän tornin kierrerampin mitan yli {n} kertaa."
     },
-    "detail": "Yli seitsemän kierrosta 115 jalan torniin. Kiirettä ei ollut."
+    "detail": "Yli seitsemän kierrosta 35 metrin torniin. Kiirettä ei ollut."
   },
   "little_mermaid_stack": {
     "multiple": {
@@ -3252,7 +3252,7 @@
       "you": "Taitoit yli {n} poronkusemaa. Yksi on matka, jonka poro kulkee pissataukojen välillä.",
       "me": "Taitoin yli {n} poronkusemaa. Yksi on matka, jonka poro kulkee pissataukojen välillä."
     },
-    "detail": "Aito vanha suomalainen mitta: enintään noin 4,7 mailia, huonossa lumessa vähemmän. Tätä sovellusta varten ei haastateltu poroja."
+    "detail": "Aito vanha suomalainen mitta: enintään noin 7,5 kilometriä, huonossa lumessa vähemmän. Tätä sovellusta varten ei haastateltu poroja."
   },
   "wife_carrying_track": {
     "exact": {
@@ -3279,7 +3279,7 @@
       "you": "Kuljit eukonkannon MM-radan mitan yli {n} kertaa.",
       "me": "Kuljin eukonkannon MM-radan mitan yli {n} kertaa."
     },
-    "detail": "832 jalkaa ja noin 3 jalkaa syvä vesiallas, matkustajan kanssa. Sinulle kumpikin oli vapaaehtoinen."
+    "detail": "253,5 metriä ja noin metrin syvyinen vesiallas, matkustajan kanssa. Sinulle kumpikin oli vapaaehtoinen."
   },
   "helsinki_stadium_tower": {
     "exact": {
@@ -3310,7 +3310,7 @@
       "you": "Kipusit suunnilleen Helsingin Olympiastadionin tornin verran.",
       "me": "Kipusin suunnilleen Helsingin Olympiastadionin tornin verran."
     },
-    "detail": "239 jalkaa: sama kuin miesten keihäänheiton voittotulos vuoden 1932 olympialaisissa. Suomalaiset ottavat keihään vakavasti."
+    "detail": "72,71 metriä: sama kuin miesten keihäänheiton voittotulos vuoden 1932 olympialaisissa. Suomalaiset ottavat keihään vakavasti."
   },
   "phone_throw_record": {
     "exact": {
@@ -3337,7 +3337,7 @@
       "you": "Pääsit eteenpäin yli {n} kännykänheiton maailmanennätyksen verran.",
       "me": "Pääsin eteenpäin yli {n} kännykänheiton maailmanennätyksen verran."
     },
-    "detail": "362 jalkaa. Laji alkoi Suomessa vuonna 2000. Pidä silti omastasi kiinni."
+    "detail": "110 metriä. Laji alkoi Suomessa vuonna 2000. Pidä silti omastasi kiinni."
   },
   "longest_baguette": {
     "exact": {
@@ -3364,7 +3364,7 @@
       "you": "Kuljit maailman pisimmän patongin päästä päähän yli {n} kertaa.",
       "me": "Kuljin maailman pisimmän patongin päästä päähän yli {n} kertaa."
     },
-    "detail": "461 jalkaa, leivottu Suresnesissa vuonna 2024. Ei mahdu pyörän koriin."
+    "detail": "140,5 metriä, leivottu Suresnesissa vuonna 2024. Ei mahdu pyörän koriin."
   },
   "montmartre_funicular_climb": {
     "exact": {
@@ -3449,7 +3449,7 @@
       "you": "Kuljit Montréalin maanalaisen kaupungin koko mitan yli {n} kertaa.",
       "me": "Kuljin Montréalin maanalaisen kaupungin koko mitan yli {n} kertaa."
     },
-    "detail": "Noin 20 mailia tunneleita, tekijöinä ihmiset, jotka tuntevat helmikuun."
+    "detail": "Noin 32 kilometriä tunneleita, tekijöinä ihmiset, jotka tuntevat helmikuun."
   },
   "montreal_circuit_lap": {
     "exact": {
@@ -3507,30 +3507,30 @@
   },
   "naples_longest_pizza": {
     "exact": {
-      "you": "Kuljit Napolin mailin mittaisen pizzan päästä päähän.",
-      "me": "Kuljin Napolin mailin mittaisen pizzan päästä päähän."
+      "you": "Kuljit Napolin noin 2 kilometrin mittaisen pizzan päästä päähän.",
+      "me": "Kuljin Napolin noin 2 kilometrin mittaisen pizzan päästä päähän."
     },
     "almost": {
-      "you": "Pääsit melkein Napolin mailin mittaisen pizzan päähän.",
-      "me": "Pääsin melkein Napolin mailin mittaisen pizzan päähän."
+      "you": "Pääsit melkein Napolin noin 2 kilometrin mittaisen pizzan päähän.",
+      "me": "Pääsin melkein Napolin noin 2 kilometrin mittaisen pizzan päähän."
     },
     "multiple": {
-      "you": "Kuljit Napolin mailin mittaisen pizzan {n} kertaa.",
-      "me": "Kuljin Napolin mailin mittaisen pizzan {n} kertaa."
+      "you": "Kuljit Napolin noin 2 kilometrin mittaisen pizzan {n} kertaa.",
+      "me": "Kuljin Napolin noin 2 kilometrin mittaisen pizzan {n} kertaa."
     },
     "almost_multiple": {
-      "you": "Kuljit Napolin mailin mittaisen pizzan melkein {n} kertaa.",
-      "me": "Kuljin Napolin mailin mittaisen pizzan melkein {n} kertaa."
+      "you": "Kuljit Napolin noin 2 kilometrin mittaisen pizzan melkein {n} kertaa.",
+      "me": "Kuljin Napolin noin 2 kilometrin mittaisen pizzan melkein {n} kertaa."
     },
     "more": {
-      "you": "Kuljit Napolin mailin mittaisen pizzan päästä päähän ja vähän päälle.",
-      "me": "Kuljin Napolin mailin mittaisen pizzan päästä päähän ja vähän päälle."
+      "you": "Kuljit Napolin noin 2 kilometrin mittaisen pizzan päästä päähän ja vähän päälle.",
+      "me": "Kuljin Napolin noin 2 kilometrin mittaisen pizzan päästä päähän ja vähän päälle."
     },
     "more_multiple": {
-      "you": "Kuljit Napolin mailin mittaisen pizzan yli {n} kertaa.",
-      "me": "Kuljin Napolin mailin mittaisen pizzan yli {n} kertaa."
+      "you": "Kuljit Napolin noin 2 kilometrin mittaisen pizzan yli {n} kertaa.",
+      "me": "Kuljin Napolin noin 2 kilometrin mittaisen pizzan yli {n} kertaa."
     },
-    "detail": "250 kokkia teki sen rantakadulla vuonna 2016. Kalifornia teki myöhemmin 253 jalkaa pidemmän. Napoli ei ole kommentoinut pohjaa."
+    "detail": "250 kokkia teki sen rantakadulla vuonna 2016. Kalifornia teki myöhemmin 77 metriä pidemmän. Napoli ei ole kommentoinut pohjaa."
   },
   "venetian_gondola_length": {
     "multiple": {
@@ -3591,7 +3591,7 @@
       "you": "Uit matkan San Sebastiánin pienelle saarelle yli {n} kertaa.",
       "me": "Uin matkan San Sebastiánin pienelle saarelle yli {n} kertaa."
     },
-    "detail": "Saaren ranta on alle 100 jalkaa pitkä, joten säästä jollekulle paikka."
+    "detail": "Saaren ranta on alle 30 metriä pitkä, joten säästä jollekulle paikka."
   },
   "vizcaya_bridge_length": {
     "exact": {
@@ -3703,7 +3703,7 @@
       "you": "Kuljit Méxicon jättivoileivän mitan yli {n} kertaa.",
       "me": "Kuljin Méxicon jättivoileivän mitan yli {n} kertaa."
     },
-    "detail": "328 jalkaa ja noin 1,7 tonnia, tehty vuonna 2026. Lautasliina oli oletettavasti mukana."
+    "detail": "100 metriä ja noin 1,5 tonnia, tehty vuonna 2026. Lautasliina oli oletettavasti mukana."
   },
   "cablebus_line2_length": {
     "exact": {
@@ -3757,7 +3757,7 @@
       "you": "Taitoit yhtä pitkän matkan kuin muuttava monarkkiperhonen yli {n} päivässä.",
       "me": "Taitoin yhtä pitkän matkan kuin muuttava monarkkiperhonen yli {n} päivässä."
     },
-    "detail": "Se voi lentää 50–100 mailia päivässä, voimanaan mesi, ilman matkatavaroita."
+    "detail": "Se voi lentää 80–160 kilometriä päivässä, voimanaan mesi, ilman matkatavaroita."
   },
   "angel_independencia_height": {
     "exact": {
@@ -3815,7 +3815,7 @@
       "you": "Kuljit Rion sambaparaatikadun koko mitan yli {n} kertaa.",
       "me": "Kuljin Rion sambaparaatikadun koko mitan yli {n} kertaa."
     },
-    "detail": "Noin 2 300 jalkaa katua. Sulat eivät ole pakollisia."
+    "detail": "Noin 700 metriä katua. Sulat eivät ole pakollisia."
   },
   "elevador_lacerda_height": {
     "exact": {
@@ -3931,7 +3931,7 @@
       "you": "Kipusit suunnilleen Nazarén ennätysaallon korkeuden.",
       "me": "Kipusin suunnilleen Nazarén ennätysaallon korkeuden."
     },
-    "detail": "Virallinen ennätys on 86 jalkaa vuodelta 2020. Portaat pysyvät paikallaan, mikä auttaa."
+    "detail": "Virallinen ennätys on 26 metriä vuodelta 2020. Portaat pysyvät paikallaan, mikä auttaa."
   },
   "arouca_516_bridge": {
     "exact": {
@@ -3958,7 +3958,7 @@
       "you": "Kuljit Portugalin Aroucan jättiriippusillan mitan yli {n} kertaa.",
       "me": "Kuljin Portugalin Aroucan jättiriippusillan mitan yli {n} kertaa."
     },
-    "detail": "Se riippuu 574 jalkaa joen yllä. Nimi 516 tulee siitä, että pituus on 516 metriä. Tehokasta väkeä."
+    "detail": "Se riippuu 175 metriä joen yllä. Nimi 516 tulee siitä, että pituus on 516 metriä. Tehokasta väkeä."
   },
   "transpraia_beach_train": {
     "exact": {
@@ -4019,7 +4019,7 @@
       "you": "Kuljit etanajuoksun MM-radan mitan noin {n} kertaa.",
       "me": "Kuljin etanajuoksun MM-radan mitan noin {n} kertaa."
     },
-    "detail": "Se on 13 tuumaa pitkä. Ennätys on kaksi minuuttia. Et edes tarvinnut salaattia."
+    "detail": "Se on 33 senttimetriä pitkä. Ennätys on kaksi minuuttia. Et edes tarvinnut salaattia."
   },
   "papa_westray_flight": {
     "exact": {
@@ -4100,7 +4100,7 @@
       "you": "Taitoit yhtä pitkän matkan kuin vompatti yli {n} vilkkaana iltana.",
       "me": "Taitoin yhtä pitkän matkan kuin vompatti yli {n} vilkkaana iltana."
     },
-    "detail": "Jopa 2 mailia, enimmäkseen ruohoa pimeässä syöden. Ei tuomita kumpaakaan."
+    "detail": "Jopa 3 kilometriä, enimmäkseen ruohoa pimeässä syöden. Ei tuomita kumpaakaan."
   },
   "busselton_jetty_length": {
     "exact": {
@@ -4158,7 +4158,7 @@
       "you": "Kipusit suunnilleen Australian jättimäisen betonilampaan korkeuden.",
       "me": "Kipusin suunnilleen Australian jättimäisen betonilampaan korkeuden."
     },
-    "detail": "Goulburnin Big Merino painaa 107 tonnia. Älä yritä keritä."
+    "detail": "Goulburnin Big Merino painaa 97 tonnia. Älä yritä keritä."
   },
   "pier_to_pub_swim": {
     "exact": {
@@ -4185,7 +4185,7 @@
       "you": "Uit Australian Pier to Pub -uinnin matkan yli {n} kertaa.",
       "me": "Uin Australian Pier to Pub -uinnin matkan yli {n} kertaa."
     },
-    "detail": "Kolme neljäsosaa mailista meressä Lornessa. Kenties urheilun selkein maali."
+    "detail": "1,2 kilometriä meressä Lornessa. Kenties urheilun selkein maali."
   },
   "duquesne_incline_climb": {
     "exact": {
@@ -4212,7 +4212,7 @@
       "you": "Kipusit Pittsburghin Duquesne-rinnehissin nousun yli {n} kertaa.",
       "me": "Kipusin Pittsburghin Duquesne-rinnehissin nousun yli {n} kertaa."
     },
-    "detail": "Avattiin vuonna 1877 ja kulkee yhä samaa 400 jalkaa ylös ja alas. Se vaikuttaa tyytyväiseltä maisemiin."
+    "detail": "Avattiin vuonna 1877 ja kulkee yhä samaa 122 metriä ylös ja alas. Se vaikuttaa tyytyväiseltä maisemiin."
   },
   "ice_resurfacer_trip": {
     "exact": {
@@ -4239,7 +4239,7 @@
       "you": "Taitoit yhtä pitkän matkan kuin jäänhoitokone yli {n} ajolla.",
       "me": "Taitoin yhtä pitkän matkan kuin jäänhoitokone yli {n} ajolla."
     },
-    "detail": "Se ajaa noin kolme neljäsosaa mailista kerrallaan, ja jostain syystä kaikki katsovat."
+    "detail": "Se ajaa noin 1,2 kilometriä kerrallaan, ja jostain syystä kaikki katsovat."
   },
   "space_karman_line": {
     "exact": {
@@ -4250,7 +4250,7 @@
       "you": "Suoraan ylöspäin olisit melkein avaruudessa.",
       "me": "Suoraan ylöspäin olisin melkein avaruudessa."
     },
-    "detail": "Tavallisen määritelmän mukaan avaruus alkaa 62 mailin korkeudesta. Monelle meri on kauempana."
+    "detail": "Tavallisen määritelmän mukaan avaruus alkaa 100 kilometrin korkeudesta. Monelle meri on kauempana."
   },
   "jet_cruise_altitude": {
     "exact": {
@@ -4326,7 +4326,7 @@
       "you": "Suoraan ylöspäin se on korkein havaittu linnun lento yli {n} kertaa päällekkäin.",
       "me": "Suoraan ylöspäin se on korkein havaittu linnun lento yli {n} kertaa päällekkäin."
     },
-    "detail": "Ruppelinkorppikotka 37 100 jalan korkeudessa, eikä juuri kilpailua."
+    "detail": "Ruppelinkorppikotka 11 300 metrin korkeudessa, eikä juuri kilpailua."
   },
   "everest_height_as_distance": {
     "exact": {
@@ -4353,7 +4353,7 @@
       "you": "Pystyyn käännettynä matkasi on korkeampi kuin {n} Mount Everestiä.",
       "me": "Pystyyn käännettynä matkani on korkeampi kuin {n} Mount Everestiä."
     },
-    "detail": "29 032 jalkaa merenpinnasta, kuten Nepal ja Kiina sopivat vuonna 2020."
+    "detail": "8 849 metriä merenpinnasta, kuten Nepal ja Kiina sopivat vuonna 2020."
   },
   "cirrus_clouds": {
     "exact": {
@@ -4447,7 +4447,7 @@
       "you": "Suoraan alaspäin se on meren koko valoisa kerros yli {n} kertaa päällekkäin.",
       "me": "Suoraan alaspäin se on meren koko valoisa kerros yli {n} kertaa päällekkäin."
     },
-    "detail": "660 jalan alapuolella on kasveille liian hämärää. Ota kirja ja taskulamppu."
+    "detail": "200 metrin alapuolella on kasveille liian hämärää. Ota kirja ja taskulamppu."
   },
   "deepest_whale_dive": {
     "exact": {
@@ -4474,7 +4474,7 @@
       "you": "Suoraan alaspäin se on syvin mitattu valaan sukellus yli {n} kertaa päällekkäin.",
       "me": "Suoraan alaspäin se on syvin mitattu valaan sukellus yli {n} kertaa päällekkäin."
     },
-    "detail": "Yksi cuvierinnokkavalas, yksi hengenveto, 9 816 jalkaa. Sitten piti tulla takaisin ylös."
+    "detail": "Yksi cuvierinnokkavalas, yksi hengenveto, 2 992 metriä. Sitten piti tulla takaisin ylös."
   },
   "average_ocean_depth": {
     "exact": {
@@ -4497,7 +4497,7 @@
       "you": "Suoraan alaspäin se on keskimääräisen valtameren syvyys yli {n} kertaa.",
       "me": "Suoraan alaspäin se on keskimääräisen valtameren syvyys yli {n} kertaa."
     },
-    "detail": "Mikään valtameri ei tietenkään ole keskimääräinen. Mutta jos olisi, 12 080 jalkaa."
+    "detail": "Mikään valtameri ei tietenkään ole keskimääräinen. Mutta jos olisi, 3 682 metriä."
   },
   "challenger_deep": {
     "exact": {
@@ -4558,28 +4558,28 @@
       "you": "Se tekee noin {n} napolilaista pizzaa reunat vastakkain.",
       "me": "Se tekee noin {n} napolilaista pizzaa reunat vastakkain."
     },
-    "detail": "Kukin noin 14 tuumaa, suurin virallisten sääntöjen sallima. Säännöt eivät tunne perhekokoa."
+    "detail": "Kukin noin 35 senttimetriä, suurin virallisten sääntöjen sallima. Säännöt eivät tunne perhekokoa."
   },
   "shortest_legal_bananas": {
     "multiple": {
       "you": "Se tekee noin {n} lyhintä eurooppalaisten sääntöjen yleensä sallimaa banaania peräkkäin.",
       "me": "Se tekee noin {n} lyhintä eurooppalaisten sääntöjen yleensä sallimaa banaania peräkkäin."
     },
-    "detail": "Kukin 5,5 tuumaa. Kyllä, banaaneille on säännöt."
+    "detail": "Kukin 14 senttimetriä. Kyllä, banaaneille on säännöt."
   },
   "spaghetti_end_to_end": {
     "multiple": {
       "you": "Se tekee noin {n} kuivaa spagettia peräkkäin.",
       "me": "Se tekee noin {n} kuivaa spagettia peräkkäin."
     },
-    "detail": "Kukin 10 tuumaa, eikä yksikään katkennut. Emme ole hirviöitä."
+    "detail": "Kukin 25 senttimetriä, eikä yksikään katkennut. Emme ole hirviöitä."
   },
   "dna_in_one_cell": {
     "multiple": {
       "you": "Kuljit {n} solusi koko DNA:n mitan suoraksi kerittynä.",
       "me": "Kuljin {n} soluni koko DNA:n mitan suoraksi kerittynä."
     },
-    "detail": "Noin 6,5 jalkaa solua kohti, ja soluja on biljoonia. Ei kiirettä."
+    "detail": "Noin 2 metriä solua kohti, ja soluja on biljoonia. Ei kiirettä."
   },
   "light_microsecond": {
     "multiple": {
@@ -4688,7 +4688,7 @@
       "you": "Kuljit yhden Marsin kuun koko mitan yli {n} kertaa.",
       "me": "Kuljin yhden Marsin kuun koko mitan yli {n} kertaa."
     },
-    "detail": "Phobos on 17 mailia pitkä ja perunan muotoinen. Sana on Nasan, ei meidän."
+    "detail": "Phobos on 27 kilometriä pitkä ja perunan muotoinen. Sana on Nasan, ei meidän."
   },
   "neutron_star_width": {
     "exact": {
@@ -4737,7 +4737,7 @@
       "you": "Suoraan ylöspäin olisit kulkenut melkein viidesosan matkasta avaruuteen.",
       "me": "Suoraan ylöspäin olisin kulkenut melkein viidesosan matkasta avaruuteen."
     },
-    "detail": "Avaruus alkaa noin 62 mailin korkeudesta. Lähempänä kuin useimmat viikonloppureissut."
+    "detail": "Avaruus alkaa noin 100 kilometrin korkeudesta. Lähempänä kuin useimmat viikonloppureissut."
   },
   "space_three_quarters": {
     "exact": {
@@ -4748,7 +4748,7 @@
       "you": "Suoraan ylöspäin olisit kulkenut melkein kolme neljäsosaa matkasta avaruuteen.",
       "me": "Suoraan ylöspäin olisin kulkenut melkein kolme neljäsosaa matkasta avaruuteen."
     },
-    "detail": "Avaruus alkaa noin 62 mailin korkeudesta. Täällä taivas on jo lähes musta."
+    "detail": "Avaruus alkaa noin 100 kilometrin korkeudesta. Täällä taivas on jo lähes musta."
   },
   "space_tenth": {
     "exact": {
@@ -4759,7 +4759,7 @@
       "you": "Suoraan ylöspäin olisit kulkenut melkein kymmenesosan matkasta avaruuteen.",
       "me": "Suoraan ylöspäin olisin kulkenut melkein kymmenesosan matkasta avaruuteen."
     },
-    "detail": "Avaruus alkaa noin 62 mailin korkeudesta. Se on lähempänä kuin luulisi."
+    "detail": "Avaruus alkaa noin 100 kilometrin korkeudesta. Se on lähempänä kuin luulisi."
   },
   "space_quarter": {
     "exact": {
@@ -4770,7 +4770,7 @@
       "you": "Suoraan ylöspäin olisit kulkenut melkein neljäsosan matkasta avaruuteen.",
       "me": "Suoraan ylöspäin olisin kulkenut melkein neljäsosan matkasta avaruuteen."
     },
-    "detail": "Avaruus alkaa noin 62 mailin korkeudesta. Toistaiseksi ei ruuhkaa."
+    "detail": "Avaruus alkaa noin 100 kilometrin korkeudesta. Toistaiseksi ei ruuhkaa."
   },
   "space_third": {
     "exact": {
@@ -4781,7 +4781,7 @@
       "you": "Suoraan ylöspäin olisit kulkenut melkein kolmasosan matkasta avaruuteen.",
       "me": "Suoraan ylöspäin olisin kulkenut melkein kolmasosan matkasta avaruuteen."
     },
-    "detail": "Avaruus alkaa noin 62 mailin korkeudesta. Vielä ehtii kääntyä takaisin."
+    "detail": "Avaruus alkaa noin 100 kilometrin korkeudesta. Vielä ehtii kääntyä takaisin."
   },
   "space_half": {
     "exact": {
@@ -4792,6 +4792,6 @@
       "you": "Suoraan ylöspäin olisit melkein puolivälissä avaruuteen.",
       "me": "Suoraan ylöspäin olisin melkein puolivälissä avaruuteen."
     },
-    "detail": "Avaruus alkaa noin 62 mailin korkeudesta. Sää ja linnut ovat jääneet taakse."
+    "detail": "Avaruus alkaa noin 100 kilometrin korkeudesta. Sää ja linnut ovat jääneet taakse."
   }
 }

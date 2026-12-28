@@ -24,7 +24,7 @@
    "you": "Za tabo je več kot {n}-krat dolžina mostu Tower Bridge.",
    "me": "Za mano je več kot {n}-krat dolžina mostu Tower Bridge."
   },
-  "detail": "Približno 942 čevljev, brez cest, ki vodijo do njega."
+  "detail": "Približno 287 m, brez cest, ki vodijo do njega."
  },
  "football_pitch_lap": {
   "exact": {
@@ -78,7 +78,7 @@
    "you": "Za tabo je več kot {n}-krat dolžina mostu Dom Luís I v Portu.",
    "me": "Za mano je več kot {n}-krat dolžina mostu Dom Luís I v Portu."
   },
-  "detail": "To je zgornji nivo. Spodnji meri le 564 čevljev."
+  "detail": "To je zgornji nivo. Spodnji meri le 172 m."
  },
  "running_track_lap": {
   "exact": {
@@ -159,7 +159,7 @@
    "you": "Za tabo je več kot {n}-krat dolžina Karlovega mostu v Pragi.",
    "me": "Za mano je več kot {n}-krat dolžina Karlovega mostu v Pragi."
   },
-  "detail": "Približno 1.693 čevljev čez Vltavo v Pragi."
+  "detail": "Približno 516 m čez Vltavo v Pragi."
  },
  "colosseum_lap": {
   "exact": {
@@ -186,7 +186,7 @@
    "you": "Za tabo je več kot {n}-krat krog okoli Koloseja.",
    "me": "Za mano je več kot {n}-krat krog okoli Koloseja."
   },
-  "detail": "Objavljene številke za obhod segajo od 1.719 do 1.788 čevljev."
+  "detail": "Objavljene številke za obhod segajo od 524 do 545 m."
  },
  "erasmus_bridge_length": {
   "exact": {
@@ -213,7 +213,7 @@
    "you": "Za tabo je več kot {n}-krat dolžina Erazmovega mostu v Rotterdamu.",
    "me": "Za mano je več kot {n}-krat dolžina Erazmovega mostu v Rotterdamu."
   },
-  "detail": "Ves most. Samo glavni razpon meri 935 čevljev."
+  "detail": "Ves most. Samo glavni razpon meri 285 m."
  },
  "great_pyramid_lap": {
   "exact": {
@@ -267,7 +267,7 @@
    "you": "Za tabo je več kot {n}-krat dolžina ulice Strøget v Københavnu.",
    "me": "Za mano je več kot {n}-krat dolžina ulice Strøget v Københavnu."
   },
-  "detail": "Približno 0,7 milje københavnske nakupovalne ulice."
+  "detail": "Približno 1,1 km københavnske nakupovalne ulice."
  },
  "sydney_harbour_bridge_length": {
   "exact": {
@@ -294,7 +294,7 @@
    "you": "Za tabo je več kot {n}-krat dolžina Sydneyjskega pristaniškega mostu.",
    "me": "Za mano je več kot {n}-krat dolžina Sydneyjskega pristaniškega mostu."
   },
-  "detail": "To je ves most. Sam lok se razteza čez 1.654 čevljev."
+  "detail": "To je ves most. Sam lok se razteza čez 504 m."
  },
  "la_rambla_length": {
   "exact": {
@@ -375,7 +375,7 @@
    "you": "Za tabo je več kot {n}-krat dolžina Brooklynskega mostu.",
    "me": "Za mano je več kot {n}-krat dolžina Brooklynskega mostu."
   },
-  "detail": "Približno 6.020 čevljev, čeprav so nekatere meritve od Centre Street nekoliko krajše."
+  "detail": "Približno 1.835 m, čeprav so nekatere meritve od Centre Street nekoliko krajše."
  },
  "golden_gate_length": {
   "exact": {
@@ -429,7 +429,7 @@
    "you": "Za tabo je več kot {n}-krat dolžina plaže Copacabana.",
    "me": "Za mano je več kot {n}-krat dolžina plaže Copacabana."
   },
-  "detail": "Skupaj s sosednjo plažo Leme. Sama Copacabana meri približno 1,9 milje."
+  "detail": "Skupaj s sosednjo plažo Leme. Sama Copacabana meri približno 3 km."
  },
  "oresund_bridge_length": {
   "exact": {
@@ -510,7 +510,7 @@
    "you": "Za tabo je več kot {n}-krat dolžina avenije Paseo de la Reforma v Ciudad de Méxicu.",
    "me": "Za mano je več kot {n}-krat dolžina avenije Paseo de la Reforma v Ciudad de Méxicu."
   },
-  "detail": "Vsa avenija. Prvi projekt je meril le 2 milji."
+  "detail": "Vsa avenija. Prvi projekt je meril le 3,2 km."
  },
  "seoul_city_wall_lap": {
   "exact": {
@@ -537,7 +537,7 @@
    "you": "Za tabo je več kot {n}-krat krog okoli starega mestnega obzidja v Seulu.",
    "me": "Za mano je več kot {n}-krat krog okoli starega mestnega obzidja v Seulu."
   },
-  "detail": "Prvotno obzidje. Približno 9 milj je ohranjenih ali obnovljenih."
+  "detail": "Prvotno obzidje. Približno 14,5 km je ohranjenih ali obnovljenih."
  },
  "afsluitdijk_length": {
   "exact": {
@@ -564,7 +564,7 @@
    "you": "Za tabo je več kot {n}-krat dolžina velikega nizozemskega morskega jezu Afsluitdijk.",
    "me": "Za mano je več kot {n}-krat dolžina velikega nizozemskega morskega jezu Afsluitdijk."
   },
-  "detail": "Približno 19,9 milje jezu in ceste z vodo na obeh straneh."
+  "detail": "Približno 32 km jezu in ceste z vodo na obeh straneh."
  },
  "manhattan_lap": {
   "exact": {
@@ -622,7 +622,7 @@
    "you": "Za tabo je približno višina Brandenburških vrat.",
    "me": "Za mano je približno višina Brandenburških vrat."
   },
-  "detail": "Približno 85 čevljev do vrha. Samo višina."
+  "detail": "Približno 26 m do vrha. Samo višina."
  },
  "santa_justa_height": {
   "exact": {
@@ -653,7 +653,7 @@
    "you": "Za tabo je približno višina lizbonskega dvigala Santa Justa.",
    "me": "Za mano je približno višina lizbonskega dvigala Santa Justa."
   },
-  "detail": "148 čevljev je polna višina zgradbe."
+  "detail": "45 m je polna višina zgradbe."
  },
  "pisa_height": {
   "exact": {
@@ -715,7 +715,7 @@
    "you": "Za tabo je približno višina stolpnice Torre Latinoamericana v Ciudad de Méxicu.",
    "me": "Za mano je približno višina stolpnice Torre Latinoamericana v Ciudad de Méxicu."
   },
-  "detail": "597 čevljev, če šteješ še anteno."
+  "detail": "182 m, če šteješ še anteno."
  },
  "golden_gate_tower_height": {
   "exact": {
@@ -746,7 +746,7 @@
    "you": "Za tabo je približno višina stolpa mostu Golden Gate.",
    "me": "Za mano je približno višina stolpa mostu Golden Gate."
   },
-  "detail": "Merjeno od vode. Od ceste je 499 čevljev."
+  "detail": "Merjeno od vode. Od ceste je 152 m."
  },
  "n_seoul_tower_height": {
   "exact": {
@@ -839,7 +839,7 @@
    "you": "Za tabo je približno višina berlinskega televizijskega stolpa.",
    "me": "Za mano je približno višina berlinskega televizijskega stolpa."
   },
-  "detail": "Z anteno. Razgledna ploščad je na 666 čevljih."
+  "detail": "Z anteno. Razgledna ploščad je na višini 203 m."
  },
  "sugarloaf_height": {
   "exact": {
@@ -901,7 +901,7 @@
    "you": "Za tabo je približno višina stolpnice Taipei 101.",
    "me": "Za mano je približno višina stolpnice Taipei 101."
   },
-  "detail": "S konico. Streha je na 1.474 čevljih."
+  "detail": "S konico. Streha je na višini 449 m."
  },
  "preikestolen_height": {
   "exact": {
@@ -963,7 +963,7 @@
    "you": "Za tabo je približno višina Burdž Kalife.",
    "me": "Za mano je približno višina Burdž Kalife."
   },
-  "detail": "Približno 2.720 čevljev do samega vrha."
+  "detail": "Približno 829 m do samega vrha."
  },
  "sloth_day": {
   "multiple": {
@@ -1065,7 +1065,7 @@
    "you": "Za tabo je več kot {n}-krat dnevna pot geparda.",
    "me": "Za mano je več kot {n}-krat dnevna pot geparda."
   },
-  "detail": "Nekaj manj kot 6,8 milje od začetka do konca v eni raziskavi v Kalahariju. Prava pot je bila daljša."
+  "detail": "Nekaj manj kot 11 km od začetka do konca v eni raziskavi v Kalahariju. Prava pot je bila daljša."
  },
  "polar_bear_day": {
   "exact": {
@@ -1119,7 +1119,7 @@
    "you": "Za tabo je več kot {n}-krat pot cesarskega pingvina do kolonije, krajša različica.",
    "me": "Za mano je več kot {n}-krat pot cesarskega pingvina do kolonije, krajša različica."
   },
-  "detail": "V eno smer in med krajšimi od poti, ki merijo do 75 milj."
+  "detail": "V eno smer in med krajšimi od poti, ki merijo do 120 km."
  },
  "red_kangaroo_leap": {
   "multiple": {
@@ -1140,7 +1140,7 @@
     }
    }
   },
-  "detail": "Velik samec zmore 26 čevljev v enem skoku."
+  "detail": "Velik samec zmore 8 m v enem skoku."
  },
  "giraffe_height": {
   "exact": {
@@ -1609,7 +1609,7 @@
    "you": "Za tabo je več kot {n}-krat cela tekma vezista.",
    "me": "Za mano je več kot {n}-krat cela tekma vezista."
   },
-  "detail": "Povprečje profesionalne lige. Osrednji branilci so pretekli približno 5,7 milje."
+  "detail": "Povprečje profesionalne lige. Osrednji branilci so pretekli približno 9,2 km."
  },
  "tennis_match": {
   "exact": {
@@ -1663,7 +1663,7 @@
    "you": "Za tabo je več kot {n}-krat dolžina jezera Loch Ness.",
    "me": "Za mano je več kot {n}-krat dolžina jezera Loch Ness."
   },
-  "detail": "Od konca do konca približno 22,4 milje."
+  "detail": "Od konca do konca približno 36 km."
  },
  "channel_width": {
   "exact": {

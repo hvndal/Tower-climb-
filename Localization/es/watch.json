@@ -60,7 +60,7 @@
  "watch.run.saving": "Guardando",
  "watch.run.paceKm": "%@ /km",
  "watch.run.paceMi": "%@ /mi",
- "watch.run.noGPS": "Sin GPS. Contando pasos.",
+ "watch.run.noGPS": "Sin GPS. Según tu movimiento.",
  "watch.run.precise": "Ubicación precisa desactivada.",
  "watch.run.notRecording": "No se guarda en Salud.",
  "watch.summary.none.run": "Una carrera.",

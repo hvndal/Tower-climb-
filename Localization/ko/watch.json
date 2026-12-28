@@ -57,7 +57,7 @@
  "watch.run.saving": "저장 중",
  "watch.run.paceKm": "%@ /km",
  "watch.run.paceMi": "%@ /mi",
- "watch.run.noGPS": "GPS 없음. 걸음으로 재는 중.",
+ "watch.run.noGPS": "GPS 없음. 움직임으로 재는 중.",
  "watch.run.precise": "정확한 위치가 꺼져 있어요.",
  "watch.run.notRecording": "건강 앱에 저장 안 됨.",
  "watch.summary.none.run": "달리기 한 번.",

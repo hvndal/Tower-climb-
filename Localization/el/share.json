@@ -1,6 +1,6 @@
 {
  "share.action.share": "Αποστολή",
- "share.action.shareAll": "Όλες",
+ "share.action.shareAll": "Στείλε όλα",
  "share.action.photo": "Φωτό μου",
  "share.action.save": "Αποθήκευση",
  "share.action.edit": "Αλλαγή",
@@ -91,7 +91,7 @@
  "share.image.start": "αρχή",
  "share.image.stat.onFoot": "με τα πόδια",
  "share.image.stat.pushed": "με αμαξίδιο",
- "share.image.stat.bestDay": "καλύτερη",
+ "share.image.stat.bestDay": "η καλύτερη",
  "share.image.stat.flights": {
   "plural": {
    "one": "όροφος",

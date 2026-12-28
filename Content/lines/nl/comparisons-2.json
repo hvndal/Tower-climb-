@@ -309,136 +309,136 @@
  },
  "wheel_basketball_court": {
   "exact": {
-   "you": "Je hebt de lengte van een basketbalveld geduwd.",
-   "me": "Ik heb de lengte van een basketbalveld geduwd."
+   "you": "Je hebt de lengte van een basketbalveld gereden.",
+   "me": "Ik heb de lengte van een basketbalveld gereden."
   },
   "almost": {
-   "you": "Je hebt de lengte van een basketbalveld bijna geduwd.",
-   "me": "Ik heb de lengte van een basketbalveld bijna geduwd."
+   "you": "Je hebt de lengte van een basketbalveld bijna gereden.",
+   "me": "Ik heb de lengte van een basketbalveld bijna gereden."
   },
   "multiple": {
-   "you": "Je hebt de lengte van {n} basketbalvelden geduwd.",
-   "me": "Ik heb de lengte van {n} basketbalvelden geduwd."
+   "you": "Je hebt de lengte van {n} basketbalvelden gereden.",
+   "me": "Ik heb de lengte van {n} basketbalvelden gereden."
   },
   "almost_multiple": {
-   "you": "Je hebt de lengte van bijna {n} basketbalvelden geduwd.",
-   "me": "Ik heb de lengte van bijna {n} basketbalvelden geduwd."
+   "you": "Je hebt de lengte van bijna {n} basketbalvelden gereden.",
+   "me": "Ik heb de lengte van bijna {n} basketbalvelden gereden."
   },
   "more": {
-   "you": "Je hebt de lengte van een basketbalveld geduwd, en nog een stukje meer.",
-   "me": "Ik heb de lengte van een basketbalveld geduwd, en nog een stukje meer."
+   "you": "Je hebt de lengte van een basketbalveld gereden, en nog een stukje meer.",
+   "me": "Ik heb de lengte van een basketbalveld gereden, en nog een stukje meer."
   },
   "more_multiple": {
-   "you": "Je hebt de lengte van meer dan {n} basketbalvelden geduwd.",
-   "me": "Ik heb de lengte van meer dan {n} basketbalvelden geduwd."
+   "you": "Je hebt de lengte van meer dan {n} basketbalvelden gereden.",
+   "me": "Ik heb de lengte van meer dan {n} basketbalvelden gereden."
   },
-  "detail": "Ongeveer 94 voet geduwd. Internationale velden zijn 92 voet lang."
+  "detail": "Ongeveer 28,7 m gereden. Internationale velden zijn 28 m lang."
  },
  "wheel_track_lap": {
   "exact": {
-   "you": "Je hebt een volle ronde over de baan geduwd.",
-   "me": "Ik heb een volle ronde over de baan geduwd."
+   "you": "Je hebt een volle ronde over de baan gereden.",
+   "me": "Ik heb een volle ronde over de baan gereden."
   },
   "almost": {
-   "you": "Je hebt bijna een volle ronde over de baan geduwd.",
-   "me": "Ik heb bijna een volle ronde over de baan geduwd."
+   "you": "Je hebt bijna een volle ronde over de baan gereden.",
+   "me": "Ik heb bijna een volle ronde over de baan gereden."
   },
   "multiple": {
-   "you": "Je hebt {n} rondes over de baan geduwd.",
-   "me": "Ik heb {n} rondes over de baan geduwd."
+   "you": "Je hebt {n} rondes over de baan gereden.",
+   "me": "Ik heb {n} rondes over de baan gereden."
   },
   "almost_multiple": {
-   "you": "Je hebt bijna {n} rondes over de baan geduwd.",
-   "me": "Ik heb bijna {n} rondes over de baan geduwd."
+   "you": "Je hebt bijna {n} rondes over de baan gereden.",
+   "me": "Ik heb bijna {n} rondes over de baan gereden."
   },
   "more": {
-   "you": "Je hebt een volle ronde over de baan geduwd, en nog een stukje meer.",
-   "me": "Ik heb een volle ronde over de baan geduwd, en nog een stukje meer."
+   "you": "Je hebt een volle ronde over de baan gereden, en nog een stukje meer.",
+   "me": "Ik heb een volle ronde over de baan gereden, en nog een stukje meer."
   },
   "more_multiple": {
-   "you": "Je hebt meer dan {n} rondes over de baan geduwd.",
-   "me": "Ik heb meer dan {n} rondes over de baan geduwd."
+   "you": "Je hebt meer dan {n} rondes over de baan gereden.",
+   "me": "Ik heb meer dan {n} rondes over de baan gereden."
   },
   "detail": "Eén keer rond een standaardbaan in de binnenste laan."
  },
  "wheel_pitch_lap": {
   "exact": {
-   "you": "Je hebt een rondje om een voetbalveld geduwd.",
-   "me": "Ik heb een rondje om een voetbalveld geduwd."
+   "you": "Je hebt een rondje om een voetbalveld gereden.",
+   "me": "Ik heb een rondje om een voetbalveld gereden."
   },
   "almost": {
-   "you": "Je hebt bijna een rondje om een voetbalveld geduwd.",
-   "me": "Ik heb bijna een rondje om een voetbalveld geduwd."
+   "you": "Je hebt bijna een rondje om een voetbalveld gereden.",
+   "me": "Ik heb bijna een rondje om een voetbalveld gereden."
   },
   "multiple": {
-   "you": "Je hebt {n} rondjes om een voetbalveld geduwd.",
-   "me": "Ik heb {n} rondjes om een voetbalveld geduwd."
+   "you": "Je hebt {n} rondjes om een voetbalveld gereden.",
+   "me": "Ik heb {n} rondjes om een voetbalveld gereden."
   },
   "almost_multiple": {
-   "you": "Je hebt bijna {n} rondjes om een voetbalveld geduwd.",
-   "me": "Ik heb bijna {n} rondjes om een voetbalveld geduwd."
+   "you": "Je hebt bijna {n} rondjes om een voetbalveld gereden.",
+   "me": "Ik heb bijna {n} rondjes om een voetbalveld gereden."
   },
   "more": {
-   "you": "Je hebt een rondje om een voetbalveld geduwd, en nog een stukje meer.",
-   "me": "Ik heb een rondje om een voetbalveld geduwd, en nog een stukje meer."
+   "you": "Je hebt een rondje om een voetbalveld gereden, en nog een stukje meer.",
+   "me": "Ik heb een rondje om een voetbalveld gereden, en nog een stukje meer."
   },
   "more_multiple": {
-   "you": "Je hebt meer dan {n} rondjes om een voetbalveld geduwd.",
-   "me": "Ik heb meer dan {n} rondjes om een voetbalveld geduwd."
+   "you": "Je hebt meer dan {n} rondjes om een voetbalveld gereden.",
+   "me": "Ik heb meer dan {n} rondjes om een voetbalveld gereden."
   },
   "detail": "Langs de lijnen van een veld van aanbevolen maat. Andere verschillen."
  },
  "wheel_basketball_game": {
   "exact": {
-   "you": "Je hebt zo ver geduwd als een speler in een volledige interland rolstoelbasketbal.",
-   "me": "Ik heb zo ver geduwd als een speler in een volledige interland rolstoelbasketbal."
+   "you": "Je hebt zo ver gereden als een speler in een volledige interland rolstoelbasketbal.",
+   "me": "Ik heb zo ver gereden als een speler in een volledige interland rolstoelbasketbal."
   },
   "almost": {
-   "you": "Je hebt bijna zo ver geduwd als een speler in een volledige interland rolstoelbasketbal.",
-   "me": "Ik heb bijna zo ver geduwd als een speler in een volledige interland rolstoelbasketbal."
+   "you": "Je hebt bijna zo ver gereden als een speler in een volledige interland rolstoelbasketbal.",
+   "me": "Ik heb bijna zo ver gereden als een speler in een volledige interland rolstoelbasketbal."
   },
   "multiple": {
-   "you": "Je hebt zo ver geduwd als een speler in {n} volledige wedstrijden rolstoelbasketbal.",
-   "me": "Ik heb zo ver geduwd als een speler in {n} volledige wedstrijden rolstoelbasketbal."
+   "you": "Je hebt zo ver gereden als een speler in {n} volledige wedstrijden rolstoelbasketbal.",
+   "me": "Ik heb zo ver gereden als een speler in {n} volledige wedstrijden rolstoelbasketbal."
   },
   "almost_multiple": {
-   "you": "Je hebt zo ver geduwd als een speler in bijna {n} volledige wedstrijden rolstoelbasketbal.",
-   "me": "Ik heb zo ver geduwd als een speler in bijna {n} volledige wedstrijden rolstoelbasketbal."
+   "you": "Je hebt zo ver gereden als een speler in bijna {n} volledige wedstrijden rolstoelbasketbal.",
+   "me": "Ik heb zo ver gereden als een speler in bijna {n} volledige wedstrijden rolstoelbasketbal."
   },
   "more": {
-   "you": "Je hebt zo ver geduwd als een speler in een volledige interland rolstoelbasketbal, en nog een stukje meer.",
-   "me": "Ik heb zo ver geduwd als een speler in een volledige interland rolstoelbasketbal, en nog een stukje meer."
+   "you": "Je hebt zo ver gereden als een speler in een volledige interland rolstoelbasketbal, en nog een stukje meer.",
+   "me": "Ik heb zo ver gereden als een speler in een volledige interland rolstoelbasketbal, en nog een stukje meer."
   },
   "more_multiple": {
-   "you": "Je hebt zo ver geduwd als een speler in meer dan {n} volledige wedstrijden rolstoelbasketbal.",
-   "me": "Ik heb zo ver geduwd als een speler in meer dan {n} volledige wedstrijden rolstoelbasketbal."
+   "you": "Je hebt zo ver gereden als een speler in meer dan {n} volledige wedstrijden rolstoelbasketbal.",
+   "me": "Ik heb zo ver gereden als een speler in meer dan {n} volledige wedstrijden rolstoelbasketbal."
   },
   "detail": "Uit één gemeten wedstrijd."
  },
  "wheel_marathon": {
   "exact": {
-   "you": "Je hebt een marathon geduwd.",
-   "me": "Ik heb een marathon geduwd."
+   "you": "Je hebt een marathon gereden.",
+   "me": "Ik heb een marathon gereden."
   },
   "almost": {
-   "you": "Je hebt bijna een marathon geduwd.",
-   "me": "Ik heb bijna een marathon geduwd."
+   "you": "Je hebt bijna een marathon gereden.",
+   "me": "Ik heb bijna een marathon gereden."
   },
   "multiple": {
-   "you": "Je hebt {n} marathons geduwd.",
-   "me": "Ik heb {n} marathons geduwd."
+   "you": "Je hebt {n} marathons gereden.",
+   "me": "Ik heb {n} marathons gereden."
   },
   "almost_multiple": {
-   "you": "Je hebt bijna {n} marathons geduwd.",
-   "me": "Ik heb bijna {n} marathons geduwd."
+   "you": "Je hebt bijna {n} marathons gereden.",
+   "me": "Ik heb bijna {n} marathons gereden."
   },
   "more": {
-   "you": "Je hebt een marathon geduwd, en nog een stukje meer.",
-   "me": "Ik heb een marathon geduwd, en nog een stukje meer."
+   "you": "Je hebt een marathon gereden, en nog een stukje meer.",
+   "me": "Ik heb een marathon gereden, en nog een stukje meer."
   },
   "more_multiple": {
-   "you": "Je hebt meer dan {n} marathons geduwd.",
-   "me": "Ik heb meer dan {n} marathons geduwd."
+   "you": "Je hebt meer dan {n} marathons gereden.",
+   "me": "Ik heb meer dan {n} marathons gereden."
   },
   "detail": "De marathonafstand, hoe je die ook opdeelt."
  },
@@ -471,7 +471,7 @@
    "you": "Je hebt ongeveer de hoogte van het Colosseum beklommen.",
    "me": "Ik heb ongeveer de hoogte van het Colosseum beklommen."
   },
-  "detail": "Gepubliceerde cijfers noemen 158, 159 of 164 voet."
+  "detail": "Gepubliceerde cijfers noemen 48, 48,5 of 50 m."
  },
  "eiffel_top_floor": {
   "exact": {
@@ -498,7 +498,7 @@
    "you": "Je bent meer dan {n} keer hoog genoeg geklommen voor de bovenste verdieping van de Eiffeltoren.",
    "me": "Ik ben meer dan {n} keer hoog genoeg geklommen voor de bovenste verdieping van de Eiffeltoren."
   },
-  "detail": "De hoogste bezoekersverdieping, niet de punt op 1.083 voet."
+  "detail": "De hoogste bezoekersverdieping, niet de punt op 330 m."
  },
  "apollo11_whole_walk": {
   "exact": {
@@ -525,7 +525,7 @@
    "you": "Je hebt de hele maanwandeling van Apollo 11 meer dan {n} keer afgelegd.",
    "me": "Ik heb de hele maanwandeling van Apollo 11 meer dan {n} keer afgelegd."
   },
-  "detail": "Ongeveer 0,6 mijl, alles wat de bemanning op de maan liep."
+  "detail": "Ongeveer 1 km, alles wat de bemanning op de maan liep."
  },
  "zoo_elephant_week": {
   "exact": {
@@ -540,7 +540,7 @@
    "you": "Je hebt zoveel terrein afgelegd als een dierentuinolifant in een week, en nog een stukje meer.",
    "me": "Ik heb zoveel terrein afgelegd als een dierentuinolifant in een week, en nog een stukje meer."
   },
-  "detail": "Zeven dagen van een dierentuinolifant, 3,3 mijl per dag."
+  "detail": "Zeven dagen van een dierentuinolifant, 5,3 km per dag."
  },
  "jp_yamanote_loop": {
   "exact": {
@@ -598,12 +598,12 @@
  },
  "jp_shibayama_railway": {
   "exact": {
-   "you": "Je hebt de hele spoorlijn van een spoorbedrijf afgelegd. De Shibayama Railway is 1,4 mijl lang.",
-   "me": "Ik heb de hele spoorlijn van een spoorbedrijf afgelegd. De Shibayama Railway is 1,4 mijl lang."
+   "you": "Je hebt de hele spoorlijn van een spoorbedrijf afgelegd. De Shibayama Railway is 2,2 km lang.",
+   "me": "Ik heb de hele spoorlijn van een spoorbedrijf afgelegd. De Shibayama Railway is 2,2 km lang."
   },
   "almost": {
-   "you": "Je hebt bijna de hele spoorlijn van een spoorbedrijf afgelegd. De Shibayama Railway is 1,4 mijl lang.",
-   "me": "Ik heb bijna de hele spoorlijn van een spoorbedrijf afgelegd. De Shibayama Railway is 1,4 mijl lang."
+   "you": "Je hebt bijna de hele spoorlijn van een spoorbedrijf afgelegd. De Shibayama Railway is 2,2 km lang.",
+   "me": "Ik heb bijna de hele spoorlijn van een spoorbedrijf afgelegd. De Shibayama Railway is 2,2 km lang."
   },
   "multiple": {
    "you": "Je hebt de hele Shibayama Railway {n} keer afgelegd.",
@@ -614,8 +614,8 @@
    "me": "Ik heb de hele Shibayama Railway bijna {n} keer afgelegd."
   },
   "more": {
-   "you": "Je hebt de hele spoorlijn van een spoorbedrijf afgelegd, en nog een stukje meer. De Shibayama Railway is 1,4 mijl lang.",
-   "me": "Ik heb de hele spoorlijn van een spoorbedrijf afgelegd, en nog een stukje meer. De Shibayama Railway is 1,4 mijl lang."
+   "you": "Je hebt de hele spoorlijn van een spoorbedrijf afgelegd, en nog een stukje meer. De Shibayama Railway is 2,2 km lang.",
+   "me": "Ik heb de hele spoorlijn van een spoorbedrijf afgelegd, en nog een stukje meer. De Shibayama Railway is 2,2 km lang."
   },
   "more_multiple": {
    "you": "Je hebt de hele Shibayama Railway meer dan {n} keer afgelegd.",
@@ -756,7 +756,7 @@
    "you": "Je hebt de lengte van meer dan {n} gimbaps afgelegd, elk door 1.535 mensen gerold.",
    "me": "Ik heb de lengte van meer dan {n} gimbaps afgelegd, elk door 1.535 mensen gerold."
   },
-  "detail": "Echt gebeurd: 4.409 voet lang, gemaakt in Goheung, Korea, in 2015, met 21.000 vellen zeewier."
+  "detail": "Echt gebeurd: 1.344 m lang, gemaakt in Goheung, Korea, in 2015, met 21.000 vellen zeewier."
  },
  "han_river_swim": {
   "exact": {
@@ -810,7 +810,7 @@
    "you": "Je bent ver genoeg gegaan om de Raohe-nachtmarkt meer dan {n} keer van eind tot eind af te leggen.",
    "me": "Ik ben ver genoeg gegaan om de Raohe-nachtmarkt meer dan {n} keer van eind tot eind af te leggen."
   },
-  "detail": "Ongeveer 2.000 voet, als je niet stopt voor een peperbroodje. Je zou stoppen."
+  "detail": "Ongeveer 610 m, als je niet stopt voor een peperbroodje. Je zou stoppen."
  },
  "sun_moon_lake_swim": {
   "exact": {
@@ -837,7 +837,7 @@
    "you": "Je hebt meer dan {n} keer de afstand van de oversteek van het Zon-Maanmeer gezwommen.",
    "me": "Ik heb meer dan {n} keer de afstand van de oversteek van het Zon-Maanmeer gezwommen."
   },
-  "detail": "De echte heeft elke 164 voet een drijvend platform met hapjes. Jij had er misschien minder."
+  "detail": "De echte heeft om de 50 m een drijvend platform met hapjes. Jij had er misschien minder."
  },
  "maokong_gondola": {
   "exact": {
@@ -1030,7 +1030,7 @@
    "you": "Je bent meer dan {n} keer zo hoog geklommen als de Jet d’Eau van Genève.",
    "me": "Ik ben meer dan {n} keer zo hoog geklommen als de Jet d’Eau van Genève."
   },
-  "detail": "Het water vertrekt met 124 mph en komt dan weer omlaag. Jij was verstandiger."
+  "detail": "Het water vertrekt met 200 km per uur en komt dan weer omlaag. Jij was verstandiger."
  },
  "zuidplaspolder_to_sea_level": {
   "exact": {
@@ -1088,7 +1088,7 @@
    "you": "Je hebt ongeveer de hoogte van de Vaalserberg beklommen.",
    "me": "Ik heb ongeveer de hoogte van de Vaalserberg beklommen."
   },
-  "detail": "1.058 voet. Nederlanders noemen het een berg, en niemand heeft het hart om te protesteren."
+  "detail": "322 m. Nederlanders noemen het een berg, en niemand heeft het hart om te protesteren."
  },
  "nescio_bridge": {
   "exact": {
@@ -1173,7 +1173,7 @@
    "you": "Je hebt meer dan {n} keer de afstand van de grote Zweedse rivierzwemtocht gezwommen.",
    "me": "Ik heb meer dan {n} keer de afstand van de grote Zweedse rivierzwemtocht gezwommen."
   },
-  "detail": "De echte gaat ongeveer 1,2 mijl met de stroom mee en dan 0,6 ertegenin. Vermoedelijk voor de balans."
+  "detail": "De echte gaat ongeveer 2 km met de stroom mee en dan 1 ertegenin. Vermoedelijk voor de balans."
  },
  "avesta_dala_horse": {
   "exact": {
@@ -1204,7 +1204,7 @@
    "you": "Je hebt ongeveer de hoogte van het grootste Dalapaard ter wereld beklommen.",
    "me": "Ik heb ongeveer de hoogte van het grootste Dalapaard ter wereld beklommen."
   },
-  "detail": "43 voet hoog en ongeveer 74 ton, vooral beton. Niet die van de luchthaven."
+  "detail": "13 m hoog en ongeveer 67 ton, vooral beton. Niet die van de luchthaven."
  },
  "turning_torso_height": {
   "exact": {
@@ -1262,7 +1262,7 @@
    "you": "Je bent meer dan {n} keer ver genoeg gegaan voor de eerste bosbessensoep in de Vasaloppet.",
    "me": "Ik ben meer dan {n} keer ver genoeg gegaan voor de eerste bosbessensoep in de Vasaloppet."
   },
-  "detail": "Op 15 mijl. De post ervoor heeft geen soep, wat hard lijkt."
+  "detail": "Na 24 km. De post ervoor heeft geen soep, wat hard lijkt."
  },
  "norwegian_mil": {
   "exact": {
@@ -1289,7 +1289,7 @@
    "you": "Je hebt meer dan {n} Noorse mijlen afgelegd.",
    "me": "Ik heb meer dan {n} Noorse mijlen afgelegd."
   },
-  "detail": "Dat is 6,2 mijl. Zegt een Noor ‘het is maar een mijl’, vraag dan door."
+  "detail": "Dat is 10 km. Zegt een Noor ‘het is maar een mijl’, vraag dan door."
  },
  "vikersund_hill_record": {
   "exact": {
@@ -1316,7 +1316,7 @@
    "you": "Je bent meer dan {n} keer zo ver gegaan als de verste skisprong in Vikersund.",
    "me": "Ik ben meer dan {n} keer zo ver gegaan als de verste skisprong in Vikersund."
   },
-  "detail": "832 voet, allemaal door de lucht. Jij hield de grond erbij."
+  "detail": "254 m, allemaal door de lucht. Jij hield de grond erbij."
  },
  "floyen_climb": {
   "exact": {
@@ -1401,7 +1401,7 @@
    "you": "Je hebt ongeveer de hoogte van de Himmelbjerget, de Deense Hemelberg, beklommen.",
    "me": "Ik heb ongeveer de hoogte van de Himmelbjerget, de Deense Hemelberg, beklommen."
   },
-  "detail": "482 voet boven zeeniveau. In Denemarken is dat de hemel."
+  "detail": "147 m boven zeeniveau. In Denemarken is dat de hemel."
  },
  "rundetaarn_spiral_ramp": {
   "exact": {
@@ -1428,7 +1428,7 @@
    "you": "Je hebt meer dan {n} keer de lengte van de spiraalhelling in de Ronde Toren van Kopenhagen afgelegd.",
    "me": "Ik heb meer dan {n} keer de lengte van de spiraalhelling in de Ronde Toren van Kopenhagen afgelegd."
   },
-  "detail": "Meer dan zeven windingen om een toren van 115 voet te beklimmen. Ze hadden geen haast."
+  "detail": "Meer dan zeven windingen om een toren van 35 m te beklimmen. Ze hadden geen haast."
  },
  "little_mermaid_stack": {
   "multiple": {
@@ -1489,7 +1489,7 @@
    "you": "Je hebt meer dan {n} poronkusema’s afgelegd. Eén is zo ver als een rendier tussen twee plaspauzes komt.",
    "me": "Ik heb meer dan {n} poronkusema’s afgelegd. Eén is zo ver als een rendier tussen twee plaspauzes komt."
   },
-  "detail": "Een echte oude Finse maat: hooguit zo’n 4,7 mijl, minder in slechte sneeuw. Voor deze app is geen rendier geraadpleegd."
+  "detail": "Een echte oude Finse maat: hooguit zo’n 7,5 km, minder in slechte sneeuw. Voor deze app is geen rendier geraadpleegd."
  },
  "wife_carrying_track": {
   "exact": {
@@ -1516,7 +1516,7 @@
    "you": "Je hebt meer dan {n} keer de lengte van het parcours van het WK vrouwendragen afgelegd.",
    "me": "Ik heb meer dan {n} keer de lengte van het parcours van het WK vrouwendragen afgelegd."
   },
-  "detail": "832 voet en een bak water van ongeveer 3 voet diep, met passagier. Voor jou waren beide vrijblijvend."
+  "detail": "254 m en een bak water van ongeveer 1 m diep, met passagier. Voor jou waren beide vrijblijvend."
  },
  "helsinki_stadium_tower": {
   "exact": {
@@ -1547,7 +1547,7 @@
    "you": "Je hebt ongeveer de hoogte van de toren van het Olympisch Stadion in Helsinki beklommen.",
    "me": "Ik heb ongeveer de hoogte van de toren van het Olympisch Stadion in Helsinki beklommen."
   },
-  "detail": "239 voet: evenveel als de winnende speerworp van de mannen op de Spelen van 1932. Finnen nemen speerwerpen serieus."
+  "detail": "73 m: evenveel als de winnende speerworp van de mannen op de Spelen van 1932. Finnen nemen speerwerpen serieus."
  },
  "phone_throw_record": {
   "exact": {
@@ -1574,7 +1574,7 @@
    "you": "Je bent meer dan {n} keer zo ver gegaan als het wereldrecord mobieltjewerpen.",
    "me": "Ik ben meer dan {n} keer zo ver gegaan als het wereldrecord mobieltjewerpen."
   },
-  "detail": "362 voet. De sport begon in 2000 in Finland. Houd de jouwe vast."
+  "detail": "110 m. De sport begon in 2000 in Finland. Houd de jouwe vast."
  },
  "longest_baguette": {
   "exact": {
@@ -1601,7 +1601,7 @@
    "you": "Je hebt het langste stokbrood ter wereld meer dan {n} keer van eind tot eind afgelegd.",
    "me": "Ik heb het langste stokbrood ter wereld meer dan {n} keer van eind tot eind afgelegd."
   },
-  "detail": "461 voet, gebakken in Suresnes in 2024. Past niet in een fietsmand."
+  "detail": "141 m, gebakken in Suresnes in 2024. Past niet in een fietsmand."
  },
  "montmartre_funicular_climb": {
   "exact": {
@@ -1686,7 +1686,7 @@
    "you": "Je hebt meer dan {n} keer de hele lengte van de ondergrondse stad van Montreal afgelegd.",
    "me": "Ik heb meer dan {n} keer de hele lengte van de ondergrondse stad van Montreal afgelegd."
   },
-  "detail": "Ongeveer 20 mijl tunnels, gebouwd door mensen die februari kennen."
+  "detail": "Ongeveer 32 km tunnels, gebouwd door mensen die februari kennen."
  },
  "montreal_circuit_lap": {
   "exact": {

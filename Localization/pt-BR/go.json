@@ -4,7 +4,7 @@
  "go.activity.run": "Corrida",
  "go.activity.walk": "Caminhada",
  "go.activity.run.wheel": "Ritmo corrida",
- "go.activity.walk.wheel": "Ritmo passeio",
+ "go.activity.walk.wheel": "Ritmo caminhada",
  "go.start.headline.justGo": "É só ir.",
  "go.start.headline.target": "Meta: %@.",
  "go.start.detail": "Lugares e feitos reais passam enquanto você avança.",

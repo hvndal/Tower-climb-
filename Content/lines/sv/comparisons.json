@@ -24,7 +24,7 @@
    "you": "Du har korsat Tower Bridge mer än {n} gånger.",
    "me": "Jag har korsat Tower Bridge mer än {n} gånger."
   },
-  "detail": "Omkring 942 fot, utan de anslutande vägarna."
+  "detail": "Omkring 287 m, utan de anslutande vägarna."
  },
  "football_pitch_lap": {
   "exact": {
@@ -78,7 +78,7 @@
    "you": "Du har korsat Dom Luís I-bron i Porto mer än {n} gånger.",
    "me": "Jag har korsat Dom Luís I-bron i Porto mer än {n} gånger."
   },
-  "detail": "Det gäller övre planet. Det nedre är bara 564 fot."
+  "detail": "Det gäller övre planet. Det nedre är bara 172 m."
  },
  "running_track_lap": {
   "exact": {
@@ -159,7 +159,7 @@
    "you": "Du har korsat Karlsbron i Prag mer än {n} gånger.",
    "me": "Jag har korsat Karlsbron i Prag mer än {n} gånger."
   },
-  "detail": "Omkring 1 693 fot över Moldau i Prag."
+  "detail": "Omkring 516 m över Moldau i Prag."
  },
  "colosseum_lap": {
   "exact": {
@@ -186,7 +186,7 @@
    "you": "Du har gått runt Colosseum mer än {n} gånger.",
    "me": "Jag har gått runt Colosseum mer än {n} gånger."
   },
-  "detail": "Publicerade siffror för varvet går från 1 719 till 1 788 fot."
+  "detail": "Publicerade siffror för varvet går från 524 till 545 m."
  },
  "erasmus_bridge_length": {
   "exact": {
@@ -213,7 +213,7 @@
    "you": "Du har korsat Erasmusbron i Rotterdam mer än {n} gånger.",
    "me": "Jag har korsat Erasmusbron i Rotterdam mer än {n} gånger."
   },
-  "detail": "Hela bron. Bara huvudspannet är 935 fot."
+  "detail": "Hela bron. Bara huvudspannet är 285 m."
  },
  "great_pyramid_lap": {
   "exact": {
@@ -267,7 +267,7 @@
    "you": "Du har avverkat hela Strøget i Köpenhamn mer än {n} gånger.",
    "me": "Jag har avverkat hela Strøget i Köpenhamn mer än {n} gånger."
   },
-  "detail": "Ungefär 0,7 engelska mil shoppinggata i Köpenhamn."
+  "detail": "Ungefär 1,1 km shoppinggata i Köpenhamn."
  },
  "sydney_harbour_bridge_length": {
   "exact": {
@@ -294,7 +294,7 @@
    "you": "Du har korsat Sydney Harbour Bridge mer än {n} gånger.",
    "me": "Jag har korsat Sydney Harbour Bridge mer än {n} gånger."
   },
-  "detail": "Det är hela bron. Själva bågen spänner 1 654 fot."
+  "detail": "Det är hela bron. Själva bågen spänner 504 m."
  },
  "la_rambla_length": {
   "exact": {
@@ -375,7 +375,7 @@
    "you": "Du har korsat Brooklyn Bridge mer än {n} gånger.",
    "me": "Jag har korsat Brooklyn Bridge mer än {n} gånger."
   },
-  "detail": "Omkring 6 020 fot, även om vissa mått från Centre Street är lite kortare."
+  "detail": "Omkring 1 835 m, även om vissa mått från Centre Street är lite kortare."
  },
  "golden_gate_length": {
   "exact": {
@@ -429,7 +429,7 @@
    "you": "Du har avverkat hela Copacabana mer än {n} gånger.",
    "me": "Jag har avverkat hela Copacabana mer än {n} gånger."
   },
-  "detail": "Med grannstranden Leme. Bara Copacabana är omkring 1,9 engelska mil."
+  "detail": "Med grannstranden Leme. Bara Copacabana är omkring 3 km."
  },
  "oresund_bridge_length": {
   "exact": {
@@ -510,7 +510,7 @@
    "you": "Du har avverkat hela Paseo de la Reforma i Mexico City mer än {n} gånger.",
    "me": "Jag har avverkat hela Paseo de la Reforma i Mexico City mer än {n} gånger."
   },
-  "detail": "Hela avenyn. Det första projektet var bara 2 engelska mil."
+  "detail": "Hela avenyn. Det första projektet var bara 3,2 km."
  },
  "seoul_city_wall_lap": {
   "exact": {
@@ -537,7 +537,7 @@
    "you": "Du har gått runt Seouls gamla stadsmur mer än {n} gånger.",
    "me": "Jag har gått runt Seouls gamla stadsmur mer än {n} gånger."
   },
-  "detail": "Den ursprungliga muren. Omkring 9 engelska mil har bevarats eller återställts."
+  "detail": "Den ursprungliga muren. Omkring 14,5 km har bevarats eller återställts."
  },
  "afsluitdijk_length": {
   "exact": {
@@ -564,7 +564,7 @@
    "you": "Du har korsat Afsluitdijk mer än {n} gånger.",
    "me": "Jag har korsat Afsluitdijk mer än {n} gånger."
   },
-  "detail": "Omkring 19,9 engelska mil vall och väg, med vatten på båda sidor."
+  "detail": "Omkring 32 km vall och väg, med vatten på båda sidor."
  },
  "manhattan_lap": {
   "exact": {
@@ -622,7 +622,7 @@
    "you": "Du har klättrat ungefär lika högt som Brandenburger Tor.",
    "me": "Jag har klättrat ungefär lika högt som Brandenburger Tor."
   },
-  "detail": "Omkring 85 fot till toppen. Bara höjden."
+  "detail": "Omkring 26 m till toppen. Bara höjden."
  },
  "santa_justa_height": {
   "exact": {
@@ -653,7 +653,7 @@
    "you": "Du har klättrat ungefär lika högt som Santa Justa-hissen i Lissabon.",
    "me": "Jag har klättrat ungefär lika högt som Santa Justa-hissen i Lissabon."
   },
-  "detail": "148 fot är byggnadens hela höjd."
+  "detail": "45 m är byggnadens hela höjd."
  },
  "pisa_height": {
   "exact": {
@@ -715,7 +715,7 @@
    "you": "Du har klättrat ungefär lika högt som Torre Latinoamericana i Mexico City.",
    "me": "Jag har klättrat ungefär lika högt som Torre Latinoamericana i Mexico City."
   },
-  "detail": "597 fot om man räknar antennen."
+  "detail": "182 m om man räknar antennen."
  },
  "golden_gate_tower_height": {
   "exact": {
@@ -746,7 +746,7 @@
    "you": "Du har klättrat ungefär lika högt som ett torn på Golden Gate-bron.",
    "me": "Jag har klättrat ungefär lika högt som ett torn på Golden Gate-bron."
   },
-  "detail": "Mätt från vattnet. Från vägbanan är det 499 fot."
+  "detail": "Mätt från vattnet. Från vägbanan är det 152 m."
  },
  "n_seoul_tower_height": {
   "exact": {
@@ -839,7 +839,7 @@
    "you": "Du har klättrat ungefär lika högt som TV-tornet i Berlin.",
    "me": "Jag har klättrat ungefär lika högt som TV-tornet i Berlin."
   },
-  "detail": "Antennen inräknad. Utsiktsvåningen ligger på 666 fot."
+  "detail": "Antennen inräknad. Utsiktsvåningen ligger på 203 m."
  },
  "sugarloaf_height": {
   "exact": {
@@ -901,7 +901,7 @@
    "you": "Du har klättrat ungefär lika högt som Taipei 101.",
    "me": "Jag har klättrat ungefär lika högt som Taipei 101."
   },
-  "detail": "Spiran inräknad. Taket ligger på 1 474 fot."
+  "detail": "Spiran inräknad. Taket ligger på 449 m."
  },
  "preikestolen_height": {
   "exact": {
@@ -963,7 +963,7 @@
    "you": "Du har klättrat ungefär lika högt som Burj Khalifa.",
    "me": "Jag har klättrat ungefär lika högt som Burj Khalifa."
   },
-  "detail": "Omkring 2 720 fot till yttersta spetsen."
+  "detail": "Omkring 829 m till yttersta spetsen."
  },
  "sloth_day": {
   "multiple": {
@@ -1051,7 +1051,7 @@
    "you": "Du har avverkat mer än {n} geparddagar.",
    "me": "Jag har avverkat mer än {n} geparddagar."
   },
-  "detail": "Knappt 6,8 engelska mil från start till mål i en studie i Kalahari. Den verkliga vägen var längre."
+  "detail": "Knappt 11 km från start till mål i en studie i Kalahari. Den verkliga vägen var längre."
  },
  "polar_bear_day": {
   "exact": {
@@ -1105,14 +1105,14 @@
    "you": "Du har gått mer än {n} korta kejsarpingvinvandringar.",
    "me": "Jag har gått mer än {n} korta kejsarpingvinvandringar."
   },
-  "detail": "Enkel väg, och den korta änden av vandringar som kan vara upp till 75 engelska mil."
+  "detail": "Enkel väg, och den korta änden av vandringar som kan vara upp till 120 km."
  },
  "red_kangaroo_leap": {
   "multiple": {
    "you": "Det är {n} hopp av en röd jättekänguru.",
    "me": "Det är {n} hopp av en röd jättekänguru."
   },
-  "detail": "En stor röd jättekänguru kan klara 26 fot i ett enda skutt."
+  "detail": "En stor röd jättekänguru kan klara 8 m i ett enda skutt."
  },
  "giraffe_height": {
   "exact": {
@@ -1567,7 +1567,7 @@
    "you": "Du har klarat mer än {n} matcher på mittfältet.",
    "me": "Jag har klarat mer än {n} matcher på mittfältet."
   },
-  "detail": "Genomsnitt i en proffsliga. Mittbackar avverkade omkring 5,7 engelska mil."
+  "detail": "Genomsnitt i en proffsliga. Mittbackar avverkade omkring 9,2 km."
  },
  "tennis_match": {
   "exact": {
@@ -1621,7 +1621,7 @@
    "you": "Du har avverkat Loch Ness mer än {n} gånger, från ände till ände.",
    "me": "Jag har avverkat Loch Ness mer än {n} gånger, från ände till ände."
   },
-  "detail": "Omkring 22,4 engelska mil från ände till ände."
+  "detail": "Omkring 36 km från ände till ände."
  },
  "channel_width": {
   "exact": {
@@ -2095,7 +2095,7 @@
    "you": "Du har rullat längden av mer än {n} basketplaner.",
    "me": "Jag har rullat längden av mer än {n} basketplaner."
   },
-  "detail": "Omkring 94 rullade fot. Internationella planer är 92 fot långa."
+  "detail": "Omkring 28,65 rullade meter. Internationella planer är 28 m långa."
  },
  "wheel_track_lap": {
   "exact": {
@@ -2234,7 +2234,7 @@
    "you": "Du har klättrat ungefär lika högt som Colosseum.",
    "me": "Jag har klättrat ungefär lika högt som Colosseum."
   },
-  "detail": "Publicerade siffror säger 158, 159 eller 164 fot."
+  "detail": "Publicerade siffror säger 48, 48,5 eller 50 m."
  },
  "eiffel_top_floor": {
   "exact": {
@@ -2261,7 +2261,7 @@
    "you": "Du har klättrat tillräckligt högt för Eiffeltornets översta våning mer än {n} gånger.",
    "me": "Jag har klättrat tillräckligt högt för Eiffeltornets översta våning mer än {n} gånger."
   },
-  "detail": "Översta våningen för besökare, inte spetsen på 1 083 fot."
+  "detail": "Översta våningen för besökare, inte spetsen på 330 m."
  },
  "apollo11_whole_walk": {
   "exact": {
@@ -2288,7 +2288,7 @@
    "you": "Du har avverkat hela månpromenaden med Apollo 11 mer än {n} gånger.",
    "me": "Jag har avverkat hela månpromenaden med Apollo 11 mer än {n} gånger."
   },
-  "detail": "Omkring 0,6 engelska mil, allt besättningen gick på månen."
+  "detail": "Omkring 1 km, allt besättningen gick på månen."
  },
  "zoo_elephant_week": {
   "exact": {
@@ -2303,7 +2303,7 @@
    "you": "Du har tagit dig lika långt som en zooelefant gör på en vecka, och lite till.",
    "me": "Jag har tagit mig lika långt som en zooelefant gör på en vecka, och lite till."
   },
-  "detail": "Sju dagar i en zooelefants liv, 3,3 engelska mil om dagen."
+  "detail": "Sju dagar i en zooelefants liv, 5,3 km om dagen."
  },
  "jp_yamanote_loop": {
   "exact": {
@@ -2361,12 +2361,12 @@
  },
  "jp_shibayama_railway": {
   "exact": {
-   "you": "Du har avverkat ett helt järnvägsbolags linje. Shibayamabanan är 1,4 engelska mil lång.",
-   "me": "Jag har avverkat ett helt järnvägsbolags linje. Shibayamabanan är 1,4 engelska mil lång."
+   "you": "Du har avverkat ett helt järnvägsbolags linje. Shibayamabanan är 2,2 km lång.",
+   "me": "Jag har avverkat ett helt järnvägsbolags linje. Shibayamabanan är 2,2 km lång."
   },
   "almost": {
-   "you": "Du har nästan avverkat ett helt järnvägsbolags linje. Shibayamabanan är 1,4 engelska mil lång.",
-   "me": "Jag har nästan avverkat ett helt järnvägsbolags linje. Shibayamabanan är 1,4 engelska mil lång."
+   "you": "Du har nästan avverkat ett helt järnvägsbolags linje. Shibayamabanan är 2,2 km lång.",
+   "me": "Jag har nästan avverkat ett helt järnvägsbolags linje. Shibayamabanan är 2,2 km lång."
   },
   "multiple": {
    "you": "Du har avverkat hela Shibayamabanan {n} gånger.",
@@ -2377,8 +2377,8 @@
    "me": "Jag har nästan avverkat hela Shibayamabanan {n} gånger."
   },
   "more": {
-   "you": "Du har avverkat ett helt järnvägsbolags linje, och lite till. Shibayamabanan är 1,4 engelska mil lång.",
-   "me": "Jag har avverkat ett helt järnvägsbolags linje, och lite till. Shibayamabanan är 1,4 engelska mil lång."
+   "you": "Du har avverkat ett helt järnvägsbolags linje, och lite till. Shibayamabanan är 2,2 km lång.",
+   "me": "Jag har avverkat ett helt järnvägsbolags linje, och lite till. Shibayamabanan är 2,2 km lång."
   },
   "more_multiple": {
    "you": "Du har avverkat hela Shibayamabanan mer än {n} gånger.",
@@ -2519,7 +2519,7 @@
    "you": "Du har avverkat mer än {n} gimbaprullar, var och en rullad av 1 535 personer.",
    "me": "Jag har avverkat mer än {n} gimbaprullar, var och en rullad av 1 535 personer."
   },
-  "detail": "Den fanns på riktigt: 4 409 fot lång, gjord i Goheung i Korea 2015, med 21 000 sjögräsark."
+  "detail": "Den fanns på riktigt: 1 344 m lång, gjord i Goheung i Korea 2015, med 21 000 sjögräsark."
  },
  "han_river_swim": {
   "exact": {
@@ -2573,7 +2573,7 @@
    "you": "Du har tagit dig tillräckligt långt för att avverka nattmarknaden på Raohe Street mer än {n} gånger, från ände till ände.",
    "me": "Jag har tagit mig tillräckligt långt för att avverka nattmarknaden på Raohe Street mer än {n} gånger, från ände till ände."
   },
-  "detail": "Omkring 2 000 fot, om du inte stannar för en pepparbulle. Det skulle du."
+  "detail": "Omkring 600 m, om du inte stannar för en pepparbulle. Det skulle du."
  },
  "sun_moon_lake_swim": {
   "exact": {
@@ -2600,7 +2600,7 @@
    "you": "Du har simmat sträckan över Sun Moon Lake mer än {n} gånger.",
    "me": "Jag har simmat sträckan över Sun Moon Lake mer än {n} gånger."
   },
-  "detail": "Den riktiga har flytbryggor var 164:e fot, med tilltugg. Du fick kanske färre."
+  "detail": "Den riktiga har flytbryggor var 50:e meter, med tilltugg. Du fick kanske färre."
  },
  "maokong_gondola": {
   "exact": {
@@ -2793,7 +2793,7 @@
    "you": "Du har klättrat lika högt som Jet d'Eau i Genève mer än {n} gånger om.",
    "me": "Jag har klättrat lika högt som Jet d'Eau i Genève mer än {n} gånger om."
   },
-  "detail": "Vattnet sticker iväg i 124 engelska mil i timmen och kommer sedan ner igen. Du var förnuftigare."
+  "detail": "Vattnet sticker iväg i 200 km/h och kommer sedan ner igen. Du var förnuftigare."
  },
  "zuidplaspolder_to_sea_level": {
   "exact": {
@@ -2851,7 +2851,7 @@
    "you": "Du har klättrat ungefär lika högt som Vaalserberg, fastlands-Nederländernas högsta punkt.",
    "me": "Jag har klättrat ungefär lika högt som Vaalserberg, fastlands-Nederländernas högsta punkt."
   },
-  "detail": "1 058 fot. Holländarna kallar det ett berg, och ingen har hjärta att säga emot."
+  "detail": "322 m. Holländarna kallar det ett berg, och ingen har hjärta att säga emot."
  },
  "nescio_bridge": {
   "exact": {
@@ -2933,7 +2933,7 @@
    "you": "Du har simmat sträckan i Sveriges stora älvsimning mer än {n} gånger.",
    "me": "Jag har simmat sträckan i Sveriges stora älvsimning mer än {n} gånger."
   },
-  "detail": "Den riktiga är ungefär 1,2 engelska mil medströms och sedan 0,6 motströms. Förmodligen för balansens skull."
+  "detail": "Den riktiga är ungefär 2 km medströms och sedan 1 km motströms. Förmodligen för balansens skull."
  },
  "avesta_dala_horse": {
   "exact": {
@@ -2961,7 +2961,7 @@
    "you": "Du har klättrat ungefär lika högt som världens största dalahäst.",
    "me": "Jag har klättrat ungefär lika högt som världens största dalahäst."
   },
-  "detail": "43 fot hög och omkring 74 ton, mest betong. Inte den som säljs på flygplatsen."
+  "detail": "13 m hög och omkring 67 ton, mest betong. Inte den som säljs på flygplatsen."
  },
  "turning_torso_height": {
   "exact": {
@@ -3013,7 +3013,7 @@
    "you": "Du har tagit dig tillräckligt långt för första blåbärssoppan i Vasaloppet mer än {n} gånger.",
    "me": "Jag har tagit mig tillräckligt långt för första blåbärssoppan i Vasaloppet mer än {n} gånger."
   },
-  "detail": "15 engelska mil in. Kontrollen före har ingen soppa, vilket känns lite snålt."
+  "detail": "24 km in. Kontrollen före har ingen soppa, vilket känns lite snålt."
  },
  "norwegian_mil": {
   "exact": {
@@ -3040,7 +3040,7 @@
    "you": "Du har avverkat mer än {n} norska mil.",
    "me": "Jag har avverkat mer än {n} norska mil."
   },
-  "detail": "Det är 6,2 engelska mil. Säger en norrman ”bara en mil bort” är det läge att ställa följdfrågor."
+  "detail": "Det är 10 km. Säger en norrman ”bara en mil bort” är det läge att ställa följdfrågor."
  },
  "vikersund_hill_record": {
   "exact": {
@@ -3067,7 +3067,7 @@
    "you": "Du har avverkat det längsta backhoppet i Vikersund mer än {n} gånger.",
    "me": "Jag har avverkat det längsta backhoppet i Vikersund mer än {n} gånger."
   },
-  "detail": "832 fot, alltihop i luften. Du höll kontakten med marken."
+  "detail": "253,5 m, alltihop i luften. Du höll kontakten med marken."
  },
  "floyen_climb": {
   "exact": {
@@ -3152,7 +3152,7 @@
    "you": "Du har klättrat ungefär lika högt som Danmarks Himmelbjerget.",
    "me": "Jag har klättrat ungefär lika högt som Danmarks Himmelbjerget."
   },
-  "detail": "482 fot över havet. I Danmark räknas det som himlen."
+  "detail": "147 m över havet. I Danmark räknas det som himlen."
  },
  "rundetaarn_spiral_ramp": {
   "exact": {
@@ -3179,7 +3179,7 @@
    "you": "Du har avverkat spiralrampen i Rundetårn i Köpenhamn mer än {n} gånger.",
    "me": "Jag har avverkat spiralrampen i Rundetårn i Köpenhamn mer än {n} gånger."
   },
-  "detail": "Över sju varv för att komma upp i ett torn på 115 fot. De hade ingen brådska."
+  "detail": "Över sju varv för att komma upp i ett torn på 35 m. De hade ingen brådska."
  },
  "little_mermaid_stack": {
   "multiple": {
@@ -3240,7 +3240,7 @@
    "you": "Du har avverkat mer än {n} poronkusemor. En är så långt en ren går mellan kisspauserna.",
    "me": "Jag har avverkat mer än {n} poronkusemor. En är så långt en ren går mellan kisspauserna."
   },
-  "detail": "Ett riktigt gammalt finskt mått: högst omkring 4,7 engelska mil, mindre i dålig snö. Ingen ren har tillfrågats för den här appen."
+  "detail": "Ett riktigt gammalt finskt mått: högst omkring 7,5 km, mindre i dålig snö. Ingen ren har tillfrågats för den här appen."
  },
  "wife_carrying_track": {
   "exact": {
@@ -3267,7 +3267,7 @@
    "you": "Du har avverkat banan i VM i kärringkånk mer än {n} gånger.",
    "me": "Jag har avverkat banan i VM i kärringkånk mer än {n} gånger."
   },
-  "detail": "832 fot och en bassäng på omkring 3 fots djup, med passagerare. För dig var båda frivilliga."
+  "detail": "253,5 m och en bassäng på omkring 1 meters djup, med passagerare. För dig var båda frivilliga."
  },
  "helsinki_stadium_tower": {
   "exact": {
@@ -3298,7 +3298,7 @@
    "you": "Du har klättrat ungefär lika högt som tornet på Olympiastadion i Helsingfors.",
    "me": "Jag har klättrat ungefär lika högt som tornet på Olympiastadion i Helsingfors."
   },
-  "detail": "239 fot: lika långt som vinnarkastet i herrarnas spjut vid OS 1932. Finländare tar spjut på allvar."
+  "detail": "72,71 m: lika långt som vinnarkastet i herrarnas spjut vid OS 1932. Finländare tar spjut på allvar."
  },
  "phone_throw_record": {
   "exact": {
@@ -3325,7 +3325,7 @@
    "you": "Du har avverkat världsrekordet i mobilkastning mer än {n} gånger.",
    "me": "Jag har avverkat världsrekordet i mobilkastning mer än {n} gånger."
   },
-  "detail": "362 fot. Sporten startade i Finland 2000. Håll gärna kvar din egen."
+  "detail": "110,42 m. Sporten startade i Finland 2000. Håll gärna kvar din egen."
  },
  "longest_baguette": {
   "exact": {
@@ -3352,7 +3352,7 @@
    "you": "Du har avverkat världens längsta baguette mer än {n} gånger, från ände till ände.",
    "me": "Jag har avverkat världens längsta baguette mer än {n} gånger, från ände till ände."
   },
-  "detail": "461 fot, gräddad i Suresnes 2024. Den får inte plats i cykelkorgen."
+  "detail": "140,53 m, gräddad i Suresnes 2024. Den får inte plats i cykelkorgen."
  },
  "montmartre_funicular_climb": {
   "exact": {
@@ -3437,7 +3437,7 @@
    "you": "Du har avverkat hela Montréals underjordiska stad mer än {n} gånger.",
    "me": "Jag har avverkat hela Montréals underjordiska stad mer än {n} gånger."
   },
-  "detail": "Omkring 20 engelska mil tunnlar, byggda av folk som har mött februari."
+  "detail": "Omkring 32 km tunnlar, byggda av folk som har mött februari."
  },
  "montreal_circuit_lap": {
   "exact": {
@@ -3495,30 +3495,30 @@
  },
  "naples_longest_pizza": {
   "exact": {
-   "you": "Du har avverkat Neapels milslånga pizza, från ände till ände.",
-   "me": "Jag har avverkat Neapels milslånga pizza, från ände till ände."
+   "you": "Du har avverkat Neapels 2 kilometer långa pizza, från ände till ände.",
+   "me": "Jag har avverkat Neapels 2 kilometer långa pizza, från ände till ände."
   },
   "almost": {
-   "you": "Du har nästan avverkat Neapels milslånga pizza, från ände till ände.",
-   "me": "Jag har nästan avverkat Neapels milslånga pizza, från ände till ände."
+   "you": "Du har nästan avverkat Neapels 2 kilometer långa pizza, från ände till ände.",
+   "me": "Jag har nästan avverkat Neapels 2 kilometer långa pizza, från ände till ände."
   },
   "multiple": {
-   "you": "Du har avverkat Neapels milslånga pizza {n} gånger.",
-   "me": "Jag har avverkat Neapels milslånga pizza {n} gånger."
+   "you": "Du har avverkat Neapels 2 kilometer långa pizza {n} gånger.",
+   "me": "Jag har avverkat Neapels 2 kilometer långa pizza {n} gånger."
   },
   "almost_multiple": {
-   "you": "Du har nästan avverkat Neapels milslånga pizza {n} gånger.",
-   "me": "Jag har nästan avverkat Neapels milslånga pizza {n} gånger."
+   "you": "Du har nästan avverkat Neapels 2 kilometer långa pizza {n} gånger.",
+   "me": "Jag har nästan avverkat Neapels 2 kilometer långa pizza {n} gånger."
   },
   "more": {
-   "you": "Du har avverkat Neapels milslånga pizza, från ände till ände, och lite till.",
-   "me": "Jag har avverkat Neapels milslånga pizza, från ände till ände, och lite till."
+   "you": "Du har avverkat Neapels 2 kilometer långa pizza, från ände till ände, och lite till.",
+   "me": "Jag har avverkat Neapels 2 kilometer långa pizza, från ände till ände, och lite till."
   },
   "more_multiple": {
-   "you": "Du har avverkat Neapels milslånga pizza mer än {n} gånger.",
-   "me": "Jag har avverkat Neapels milslånga pizza mer än {n} gånger."
+   "you": "Du har avverkat Neapels 2 kilometer långa pizza mer än {n} gånger.",
+   "me": "Jag har avverkat Neapels 2 kilometer långa pizza mer än {n} gånger."
   },
-  "detail": "250 kockar gjorde den vid strandpromenaden 2016. Kalifornien gjorde senare en 253 fot längre. Neapel har inte kommenterat kanten."
+  "detail": "250 kockar gjorde den vid strandpromenaden 2016. Kalifornien gjorde senare en 77 m längre. Neapel har inte kommenterat kanten."
  },
  "venetian_gondola_length": {
   "multiple": {
@@ -3579,7 +3579,7 @@
    "you": "Du har simmat sträckan till San Sebastiáns lilla ö mer än {n} gånger.",
    "me": "Jag har simmat sträckan till San Sebastiáns lilla ö mer än {n} gånger."
   },
-  "detail": "Öns strand är under 100 fot lång, så paxa en plats åt någon."
+  "detail": "Öns strand är under 30 m lång, så paxa en plats åt någon."
  },
  "vizcaya_bridge_length": {
   "exact": {
@@ -3691,7 +3691,7 @@
    "you": "Du har avverkat jättesmörgåsen från Mexico City mer än {n} gånger.",
    "me": "Jag har avverkat jättesmörgåsen från Mexico City mer än {n} gånger."
   },
-  "detail": "328 fot och omkring 1,7 ton, gjord 2026. En servett var förmodligen inblandad."
+  "detail": "100 m och omkring 1,5 ton, gjord 2026. En servett var förmodligen inblandad."
  },
  "cablebus_line2_length": {
   "exact": {
@@ -3745,7 +3745,7 @@
    "you": "Du har tagit dig lika långt som en flyttande monarkfjäril gör på mer än {n} dagar.",
    "me": "Jag har tagit mig lika långt som en flyttande monarkfjäril gör på mer än {n} dagar."
   },
-  "detail": "Den klarar 50 till 100 engelska mil om dagen, på nektar och utan bagage."
+  "detail": "Den klarar 80 till 160 km om dagen, på nektar och utan bagage."
  },
  "angel_independencia_height": {
   "exact": {
@@ -3803,7 +3803,7 @@
    "you": "Du har avverkat hela sambaparadens aveny i Rio mer än {n} gånger.",
    "me": "Jag har avverkat hela sambaparadens aveny i Rio mer än {n} gånger."
   },
-  "detail": "Omkring 2 300 fot aveny. Fjädrarna är valfria."
+  "detail": "Omkring 700 m aveny. Fjädrarna är valfria."
  },
  "elevador_lacerda_height": {
   "exact": {
@@ -3919,7 +3919,7 @@
    "you": "Du har klättrat ungefär lika högt som rekordvågen som surfats i Nazaré.",
    "me": "Jag har klättrat ungefär lika högt som rekordvågen som surfats i Nazaré."
   },
-  "detail": "Det officiella rekordet är 86 fot, satt 2020. Trappor står stilla, vilket hjälper."
+  "detail": "Det officiella rekordet är 26,21 m, satt 2020. Trappor står stilla, vilket hjälper."
  },
  "arouca_516_bridge": {
   "exact": {
@@ -3946,7 +3946,7 @@
    "you": "Du har avverkat Portugals jättelika hängbro i Arouca mer än {n} gånger.",
    "me": "Jag har avverkat Portugals jättelika hängbro i Arouca mer än {n} gånger."
   },
-  "detail": "Den hänger 574 fot över floden. Den heter 516 eftersom den är 516 meter lång. Effektivt folk."
+  "detail": "Den hänger 175 m över floden. Den heter 516 eftersom den är 516 meter lång. Effektivt folk."
  },
  "transpraia_beach_train": {
   "exact": {
@@ -4007,7 +4007,7 @@
    "you": "Du har avverkat banan för VM i snigelkapplöpning omkring {n} gånger.",
    "me": "Jag har avverkat banan för VM i snigelkapplöpning omkring {n} gånger."
   },
-  "detail": "Den är 13 tum lång. Rekordet är två minuter. Du behövde inte ens salladen."
+  "detail": "Den är 33 cm lång. Rekordet är två minuter. Du behövde inte ens salladen."
  },
  "papa_westray_flight": {
   "exact": {
@@ -4088,7 +4088,7 @@
    "you": "Du har tagit dig lika långt som en vombat gör på mer än {n} stora utekvällar.",
    "me": "Jag har tagit mig lika långt som en vombat gör på mer än {n} stora utekvällar."
   },
-  "detail": "Upp till 2 engelska mil, mest ätande gräs i mörkret. Inga pekpinnar åt något håll."
+  "detail": "Upp till 3 km, mest ätande gräs i mörkret. Inga pekpinnar åt något håll."
  },
  "busselton_jetty_length": {
   "exact": {
@@ -4146,7 +4146,7 @@
    "you": "Du har klättrat ungefär lika högt som Australiens jättefår av betong.",
    "me": "Jag har klättrat ungefär lika högt som Australiens jättefår av betong."
   },
-  "detail": "The Big Merino i Goulburn väger 107 ton. Försök inte klippa."
+  "detail": "The Big Merino i Goulburn väger 97 ton. Försök inte klippa."
  },
  "pier_to_pub_swim": {
   "exact": {
@@ -4173,7 +4173,7 @@
    "you": "Du har simmat sträckan i det australiska loppet Pier to Pub mer än {n} gånger.",
    "me": "Jag har simmat sträckan i det australiska loppet Pier to Pub mer än {n} gånger."
   },
-  "detail": "Tre fjärdedels engelsk mil i havet vid Lorne. Möjligen sportens tydligaste mållinje."
+  "detail": "1,2 km i havet vid Lorne. Möjligen sportens tydligaste mållinje."
  },
  "duquesne_incline_climb": {
   "exact": {
@@ -4200,7 +4200,7 @@
    "you": "Du har klättrat lika högt som bergbanan Duquesne Incline i Pittsburgh mer än {n} gånger om.",
    "me": "Jag har klättrat lika högt som bergbanan Duquesne Incline i Pittsburgh mer än {n} gånger om."
   },
-  "detail": "Öppnade 1877 och går fortfarande upp och ner samma 400 fot. Verkar nöjd med utsikten."
+  "detail": "Öppnade 1877 och går fortfarande upp och ner samma 122 m. Verkar nöjd med utsikten."
  },
  "ice_resurfacer_trip": {
   "exact": {
@@ -4227,7 +4227,7 @@
    "you": "Du har tagit dig lika långt som en ismaskin gör på mer än {n} vändor.",
    "me": "Jag har tagit mig lika långt som en ismaskin gör på mer än {n} vändor."
   },
-  "detail": "Den kör omkring tre fjärdedels engelsk mil varje vända, och på något vis tittar alla."
+  "detail": "Den kör omkring 1,2 km varje vända, och på något vis tittar alla."
  },
  "space_karman_line": {
   "exact": {
@@ -4238,7 +4238,7 @@
    "you": "Rakt upp skulle du nästan vara i rymden.",
    "me": "Rakt upp skulle jag nästan vara i rymden."
   },
-  "detail": "Enligt den vanliga definitionen börjar rymden 62 engelska mil upp. För många är det längre till havet."
+  "detail": "Enligt den vanliga definitionen börjar rymden 100 km upp. För många är det längre till havet."
  },
  "jet_cruise_altitude": {
   "exact": {
@@ -4314,7 +4314,7 @@
    "you": "Rakt upp är det den högsta fågelflygning som noterats, mer än {n} gånger om.",
    "me": "Rakt upp är det den högsta fågelflygning som noterats, mer än {n} gånger om."
   },
-  "detail": "En rüppellgam, 37 100 fot upp, med mycket liten konkurrens."
+  "detail": "En rüppellgam, 11 300 m upp, med mycket liten konkurrens."
  },
  "everest_height_as_distance": {
   "exact": {
@@ -4341,7 +4341,7 @@
    "you": "Ställd på högkant är din sträcka lika hög som mer än {n} Mount Everest.",
    "me": "Ställd på högkant är min sträcka lika hög som mer än {n} Mount Everest."
   },
-  "detail": "29 032 fot över havet, enligt överenskommelsen mellan Nepal och Kina 2020."
+  "detail": "8 848,86 m över havet, enligt överenskommelsen mellan Nepal och Kina 2020."
  },
  "cirrus_clouds": {
   "exact": {
@@ -4435,7 +4435,7 @@
    "you": "Rakt ner är det havets hela solbelysta zon, mer än {n} gånger om.",
    "me": "Rakt ner är det havets hela solbelysta zon, mer än {n} gånger om."
   },
-  "detail": "Under 660 fot är det för mörkt för växter. Ta med en bok och en ficklampa."
+  "detail": "Under 200 m är det för mörkt för växter. Ta med en bok och en ficklampa."
  },
  "deepest_whale_dive": {
   "exact": {
@@ -4462,7 +4462,7 @@
    "you": "Rakt ner är det det djupaste uppmätta valdyket mer än {n} gånger om.",
    "me": "Rakt ner är det det djupaste uppmätta valdyket mer än {n} gånger om."
   },
-  "detail": "En näbbval av arten Cuviers, ett andetag, 9 816 fot. Sedan skulle den upp igen."
+  "detail": "En näbbval av arten Cuviers, ett andetag, 2 992 m. Sedan skulle den upp igen."
  },
  "average_ocean_depth": {
   "exact": {
@@ -4485,7 +4485,7 @@
    "you": "Rakt ner är det havens medeldjup mer än {n} gånger om.",
    "me": "Rakt ner är det havens medeldjup mer än {n} gånger om."
   },
-  "detail": "Inget hav är genomsnittligt, förstås. Men om ett vore det: 12 080 fot."
+  "detail": "Inget hav är genomsnittligt, förstås. Men om ett vore det: 3 682 m."
  },
  "challenger_deep": {
   "exact": {
@@ -4546,28 +4546,28 @@
    "you": "Det är omkring {n} napolitanska pizzor, lagda kant i kant.",
    "me": "Det är omkring {n} napolitanska pizzor, lagda kant i kant."
   },
-  "detail": "Ungefär 14 tum var, det största de officiella reglerna tillåter. Reglerna har ingen familjestorlek."
+  "detail": "Ungefär 35 cm var, det största de officiella reglerna tillåter. Reglerna har ingen familjestorlek."
  },
  "shortest_legal_bananas": {
   "multiple": {
    "you": "Det är omkring {n} av de kortaste bananer EU-reglerna normalt tillåter, lagda i rad.",
    "me": "Det är omkring {n} av de kortaste bananer EU-reglerna normalt tillåter, lagda i rad."
   },
-  "detail": "5,5 tum var. Jo, det finns regler för bananer."
+  "detail": "14 cm var. Jo, det finns regler för bananer."
  },
  "spaghetti_end_to_end": {
   "multiple": {
    "you": "Det är omkring {n} strån torr spaghetti, lagda ände mot ände.",
    "me": "Det är omkring {n} strån torr spaghetti, lagda ände mot ände."
   },
-  "detail": "10 tum var, och inte ett enda knäckt på mitten. Vi är inga monster."
+  "detail": "25 cm var, och inte ett enda knäckt på mitten. Vi är inga monster."
  },
  "dna_in_one_cell": {
   "multiple": {
    "you": "Du har avverkat längden av allt DNA i {n} av dina celler, utrullat.",
    "me": "Jag har avverkat längden av allt DNA i {n} av mina celler, utrullat."
   },
-  "detail": "Omkring 6,5 fot per cell, och du har biljoner celler. Ingen brådska."
+  "detail": "Omkring 2 m per cell, och du har biljoner celler. Ingen brådska."
  },
  "light_microsecond": {
   "multiple": {
@@ -4676,7 +4676,7 @@
    "you": "Du har avverkat hela längden av en av Mars månar mer än {n} gånger.",
    "me": "Jag har avverkat hela längden av en av Mars månar mer än {n} gånger."
   },
-  "detail": "Phobos är 17 engelska mil lång och formad som en potatis. NASA:s ord, inte våra."
+  "detail": "Phobos är 27 km lång och formad som en potatis. NASA:s ord, inte våra."
  },
  "neutron_star_width": {
   "exact": {
@@ -4725,7 +4725,7 @@
    "you": "Rakt upp skulle du nästan vara en femtedel av vägen till rymden.",
    "me": "Rakt upp skulle jag nästan vara en femtedel av vägen till rymden."
   },
-  "detail": "Rymden börjar omkring 62 engelska mil upp. Närmare än de flesta helgresor."
+  "detail": "Rymden börjar omkring 100 km upp. Närmare än de flesta helgresor."
  },
  "space_three_quarters": {
   "exact": {
@@ -4736,7 +4736,7 @@
    "you": "Rakt upp skulle du nästan vara tre fjärdedelar av vägen till rymden.",
    "me": "Rakt upp skulle jag nästan vara tre fjärdedelar av vägen till rymden."
   },
-  "detail": "Rymden börjar omkring 62 engelska mil upp. Härifrån är himlen nästan svart."
+  "detail": "Rymden börjar omkring 100 km upp. Härifrån är himlen nästan svart."
  },
  "space_tenth": {
   "exact": {
@@ -4747,7 +4747,7 @@
    "you": "Rakt upp skulle du nästan vara en tiondel av vägen till rymden.",
    "me": "Rakt upp skulle jag nästan vara en tiondel av vägen till rymden."
   },
-  "detail": "Rymden börjar omkring 62 engelska mil upp. Det är närmare än man tror."
+  "detail": "Rymden börjar omkring 100 km upp. Det är närmare än man tror."
  },
  "space_quarter": {
   "exact": {
@@ -4758,7 +4758,7 @@
    "you": "Rakt upp skulle du nästan vara en fjärdedel av vägen till rymden.",
    "me": "Rakt upp skulle jag nästan vara en fjärdedel av vägen till rymden."
   },
-  "detail": "Rymden börjar omkring 62 engelska mil upp. Ingen trafik hittills."
+  "detail": "Rymden börjar omkring 100 km upp. Ingen trafik hittills."
  },
  "space_third": {
   "exact": {
@@ -4769,7 +4769,7 @@
    "you": "Rakt upp skulle du nästan vara en tredjedel av vägen till rymden.",
    "me": "Rakt upp skulle jag nästan vara en tredjedel av vägen till rymden."
   },
-  "detail": "Rymden börjar omkring 62 engelska mil upp. Fortfarande tid att vända."
+  "detail": "Rymden börjar omkring 100 km upp. Fortfarande tid att vända."
  },
  "space_half": {
   "exact": {
@@ -4780,6 +4780,6 @@
    "you": "Rakt upp skulle du nästan vara halvvägs till rymden.",
    "me": "Rakt upp skulle jag nästan vara halvvägs till rymden."
   },
-  "detail": "Rymden börjar omkring 62 engelska mil upp. Vädret och fåglarna har du lämnat bakom dig."
+  "detail": "Rymden börjar omkring 100 km upp. Vädret och fåglarna har du lämnat bakom dig."
  }
 }

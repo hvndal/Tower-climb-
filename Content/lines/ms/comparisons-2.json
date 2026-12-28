@@ -51,7 +51,7 @@
    "you": "Anda menyeberangi Jambatan Charles di Prague lebih daripada {n} kali.",
    "me": "Saya menyeberangi Jambatan Charles di Prague lebih daripada {n} kali."
   },
-  "detail": "Kira-kira 1,693 kaki merentasi Sungai Vltava di Prague."
+  "detail": "Kira-kira 516 m merentasi Sungai Vltava di Prague."
  },
  "stroget_length": {
   "exact": {
@@ -78,7 +78,7 @@
    "you": "Anda menyusuri sepanjang Strøget di Copenhagen lebih daripada {n} kali.",
    "me": "Saya menyusuri sepanjang Strøget di Copenhagen lebih daripada {n} kali."
   },
-  "detail": "Kira-kira 0.7 batu jalan membeli-belah di Copenhagen."
+  "detail": "Kira-kira 1.1 km jalan membeli-belah di Copenhagen."
  },
  "brooklyn_bridge_length": {
   "exact": {
@@ -105,7 +105,7 @@
    "you": "Anda menyeberangi Jambatan Brooklyn lebih daripada {n} kali.",
    "me": "Saya menyeberangi Jambatan Brooklyn lebih daripada {n} kali."
   },
-  "detail": "Kira-kira 6,020 kaki, walaupun sesetengah ukuran dari Centre Street lebih pendek sedikit."
+  "detail": "Kira-kira 1,835 m, walaupun sesetengah ukuran dari Centre Street lebih pendek sedikit."
  },
  "central_park_loop": {
   "exact": {
@@ -190,7 +190,7 @@
    "you": "Anda mendaki kira-kira setinggi Torre Latinoamericana di Mexico City.",
    "me": "Saya mendaki kira-kira setinggi Torre Latinoamericana di Mexico City."
   },
-  "detail": "597 kaki jika termasuk antena."
+  "detail": "182 m jika termasuk antena."
  },
  "berlin_tv_tower_height": {
   "exact": {
@@ -221,7 +221,7 @@
    "you": "Anda mendaki kira-kira setinggi Menara TV Berlin.",
    "me": "Saya mendaki kira-kira setinggi Menara TV Berlin."
   },
-  "detail": "Termasuk antena. Dek pemerhatian berada pada 666 kaki."
+  "detail": "Termasuk antena. Dek pemerhatian berada pada 203 m."
  },
  "burj_khalifa_height": {
   "exact": {
@@ -252,7 +252,7 @@
    "you": "Anda mendaki kira-kira setinggi Burj Khalifa.",
    "me": "Saya mendaki kira-kira setinggi Burj Khalifa."
   },
-  "detail": "Kira-kira 2,720 kaki hingga ke hujung paling atas."
+  "detail": "Kira-kira 829 m hingga ke hujung paling atas."
  },
  "cheetah_day": {
   "exact": {
@@ -279,7 +279,7 @@
    "you": "Anda menempuh lebih daripada {n} hari perjalanan cheetah.",
    "me": "Saya menempuh lebih daripada {n} hari perjalanan cheetah."
   },
-  "detail": "Kurang sedikit daripada 6.8 batu dari mula hingga akhir dalam satu kajian di Kalahari. Laluan sebenar lebih panjang."
+  "detail": "Kurang sedikit daripada 10.9 km dari mula hingga akhir dalam satu kajian di Kalahari. Laluan sebenar lebih panjang."
  },
  "giraffe_height": {
   "exact": {
@@ -410,7 +410,7 @@
    "you": "Anda menempuh lebih daripada {n} perlawanan sebagai pemain tengah.",
    "me": "Saya menempuh lebih daripada {n} perlawanan sebagai pemain tengah."
   },
-  "detail": "Purata liga profesional. Pemain pertahanan tengah menempuh kira-kira 5.7 batu."
+  "detail": "Purata liga profesional. Pemain pertahanan tengah menempuh kira-kira 9.2 km."
  },
  "a380_height": {
   "exact": {
@@ -545,7 +545,7 @@
    "you": "Anda mengayuh kerusi roda sepanjang lebih daripada {n} gelanggang bola keranjang.",
    "me": "Saya mengayuh kerusi roda sepanjang lebih daripada {n} gelanggang bola keranjang."
   },
-  "detail": "Kira-kira 94 kaki. Gelanggang antarabangsa panjangnya 92 kaki."
+  "detail": "Kira-kira 28.7 m. Gelanggang antarabangsa panjangnya 28 m."
  },
  "wheel_marathon": {
   "exact": {
@@ -587,7 +587,7 @@
    "you": "Anda menempuh jarak sejauh gajah zoo dalam seminggu, malah lebih lagi.",
    "me": "Saya menempuh jarak sejauh gajah zoo dalam seminggu, malah lebih lagi."
   },
-  "detail": "Tujuh hari seekor gajah zoo pada 3.3 batu sehari."
+  "detail": "Tujuh hari seekor gajah zoo pada 5.3 km sehari."
  },
  "jp_penguin_walk": {
   "exact": {
@@ -641,7 +641,7 @@
    "you": "Anda menempuh sepanjang lebih daripada {n} gimbap, setiap satunya digulung oleh 1,535 orang.",
    "me": "Saya menempuh sepanjang lebih daripada {n} gimbap, setiap satunya digulung oleh 1,535 orang."
   },
-  "detail": "Ia benar-benar wujud: sepanjang 4,409 kaki, dibuat di Goheung, Korea, pada 2015, dengan 21,000 helai rumpai laut."
+  "detail": "Ia benar-benar wujud: sepanjang 1,344 m, dibuat di Goheung, Korea, pada 2015, dengan 21,000 helai rumpai laut."
  },
  "maokong_gondola": {
   "exact": {
@@ -726,7 +726,7 @@
    "you": "Anda mendaki kira-kira setinggi Vaalserberg, puncak tanah besar Belanda.",
    "me": "Saya mendaki kira-kira setinggi Vaalserberg, puncak tanah besar Belanda."
   },
-  "detail": "1,058 kaki. Orang Belanda memanggilnya gunung, dan tiada siapa sampai hati membantah."
+  "detail": "322 m. Orang Belanda memanggilnya gunung, dan tiada siapa sampai hati membantah."
  },
  "avesta_dala_horse": {
   "exact": {
@@ -757,7 +757,7 @@
    "you": "Anda mendaki kira-kira setinggi kuda Dala terbesar di dunia.",
    "me": "Saya mendaki kira-kira setinggi kuda Dala terbesar di dunia."
   },
-  "detail": "Tinggi 43 kaki dan kira-kira 74 tan, kebanyakannya konkrit. Bukan yang dijual di lapangan terbang."
+  "detail": "Tinggi 13 m dan kira-kira 67 tan, kebanyakannya konkrit. Bukan yang dijual di lapangan terbang."
  },
  "vikersund_hill_record": {
   "exact": {
@@ -784,7 +784,7 @@
    "you": "Anda menempuh lompatan ski terpanjang di Vikersund lebih daripada {n} kali.",
    "me": "Saya menempuh lompatan ski terpanjang di Vikersund lebih daripada {n} kali."
   },
-  "detail": "832 kaki, kesemuanya di udara. Anda kekal berpijak di bumi."
+  "detail": "254 m, kesemuanya di udara. Anda kekal berpijak di bumi."
  },
  "rundetaarn_spiral_ramp": {
   "exact": {
@@ -811,7 +811,7 @@
    "you": "Anda menempuh sepanjang tanjakan lingkar di Menara Bulat Copenhagen lebih daripada {n} kali.",
    "me": "Saya menempuh sepanjang tanjakan lingkar di Menara Bulat Copenhagen lebih daripada {n} kali."
   },
-  "detail": "Lebih tujuh pusingan untuk naik menara setinggi 115 kaki. Mereka tidak tergesa-gesa."
+  "detail": "Lebih tujuh pusingan untuk naik menara setinggi 35 m. Mereka tidak tergesa-gesa."
  },
  "wife_carrying_track": {
   "exact": {
@@ -838,7 +838,7 @@
    "you": "Anda menempuh sepanjang trek kejohanan dunia mendukung isteri lebih daripada {n} kali.",
    "me": "Saya menempuh sepanjang trek kejohanan dunia mendukung isteri lebih daripada {n} kali."
   },
-  "detail": "832 kaki dan sebuah kolam sedalam kira-kira 3 kaki, sambil membawa penumpang. Bagi anda, kedua-duanya pilihan."
+  "detail": "254 m dan sebuah kolam sedalam kira-kira 1 m, sambil membawa penumpang. Bagi anda, kedua-duanya pilihan."
  },
  "montmartre_funicular_climb": {
   "exact": {
@@ -919,7 +919,7 @@
    "you": "Anda berenang sejauh jarak ke pulau kecil San Sebastián lebih daripada {n} kali.",
    "me": "Saya berenang sejauh jarak ke pulau kecil San Sebastián lebih daripada {n} kali."
   },
-  "detail": "Pantai pulau itu kurang 100 kaki panjang, jadi simpankan tempat untuk seseorang."
+  "detail": "Pantai pulau itu kurang 30 m panjang, jadi simpankan tempat untuk seseorang."
  },
  "mexico_giant_torta": {
   "exact": {
@@ -946,7 +946,7 @@
    "you": "Anda menempuh sepanjang sandwic gergasi Mexico City lebih daripada {n} kali.",
    "me": "Saya menempuh sepanjang sandwic gergasi Mexico City lebih daripada {n} kali."
   },
-  "detail": "328 kaki dan kira-kira 1.7 tan, dibuat pada 2026. Napkin mungkin terlibat."
+  "detail": "100 m dan kira-kira 1.5 tan, dibuat pada 2026. Napkin mungkin terlibat."
  },
  "sapucai_parade_length": {
   "exact": {
@@ -973,7 +973,7 @@
    "you": "Anda menempuh seluruh lebuh perarakan samba Rio lebih daripada {n} kali.",
    "me": "Saya menempuh seluruh lebuh perarakan samba Rio lebih daripada {n} kali."
   },
-  "detail": "Kira-kira 2,300 kaki lebuh. Bulu hiasan tidak wajib."
+  "detail": "Kira-kira 700 m lebuh. Bulu hiasan tidak wajib."
  },
  "nazare_record_wave": {
   "exact": {
@@ -1004,14 +1004,14 @@
    "you": "Anda mendaki kira-kira setinggi ombak rekod yang diluncur di Nazaré.",
    "me": "Saya mendaki kira-kira setinggi ombak rekod yang diluncur di Nazaré."
   },
-  "detail": "Rekod rasmi ialah 86 kaki, dicipta pada 2020. Tangga tidak bergerak, itu membantu."
+  "detail": "Rekod rasmi ialah 26 m, dicipta pada 2020. Tangga tidak bergerak, itu membantu."
  },
  "snail_race_course": {
   "multiple": {
    "you": "Anda menempuh laluan Kejohanan Lumba Siput Dunia kira-kira {n} kali.",
    "me": "Saya menempuh laluan Kejohanan Lumba Siput Dunia kira-kira {n} kali."
   },
-  "detail": "Panjangnya 13 inci. Rekodnya dua minit. Anda tidak perlukan daun salad pun."
+  "detail": "Panjangnya 33 cm. Rekodnya dua minit. Anda tidak perlukan daun salad pun."
  },
  "busselton_jetty_length": {
   "exact": {
@@ -1065,7 +1065,7 @@
    "you": "Anda menempuh jarak sejauh mesin pelicin ais dalam lebih daripada {n} pusingan.",
    "me": "Saya menempuh jarak sejauh mesin pelicin ais dalam lebih daripada {n} pusingan."
   },
-  "detail": "Ia bergerak kira-kira tiga suku batu setiap kali, dan entah bagaimana semua orang menonton."
+  "detail": "Ia bergerak kira-kira 1.2 km setiap kali, dan entah bagaimana semua orang menonton."
  },
  "weather_balloon_peak": {
   "exact": {
@@ -1114,7 +1114,7 @@
    "you": "Tegak ke bawah, itu lebih daripada {n} kali ganda kedalaman seluruh zon laut yang disinari matahari.",
    "me": "Tegak ke bawah, itu lebih daripada {n} kali ganda kedalaman seluruh zon laut yang disinari matahari."
   },
-  "detail": "Di bawah 660 kaki terlalu malap untuk tumbuhan. Bawa buku dan lampu suluh."
+  "detail": "Di bawah 200 m terlalu malap untuk tumbuhan. Bawa buku dan lampu suluh."
  },
  "deepest_borehole": {
   "exact": {
@@ -1148,7 +1148,7 @@
    "you": "Anda menempuh sepanjang semua DNA dalam {n} sel anda, jika dihuraikan.",
    "me": "Saya menempuh sepanjang semua DNA dalam {n} sel saya, jika dihuraikan."
   },
-  "detail": "Kira-kira 6.5 kaki bagi setiap sel, dan anda ada bertrilion sel. Tak perlu tergesa."
+  "detail": "Kira-kira 2 m bagi setiap sel, dan anda ada bertrilion sel. Tak perlu tergesa."
  },
  "earth_orbit_one_second": {
   "exact": {
@@ -1197,6 +1197,6 @@
    "you": "Tegak ke atas, anda hampir satu persepuluh jalan ke angkasa.",
    "me": "Tegak ke atas, saya hampir satu persepuluh jalan ke angkasa."
   },
-  "detail": "Angkasa bermula kira-kira 62 batu ke atas. Lebih dekat daripada yang disangka."
+  "detail": "Angkasa bermula kira-kira 100 km ke atas. Lebih dekat daripada yang disangka."
  }
 }

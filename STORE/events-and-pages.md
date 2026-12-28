@@ -3,7 +3,7 @@
 ## Read first
 1. **Deep links:** the app handles `factum://today`, `go`, `recap` and `collection` (`App/RootView.swift`).
 2. **The app has no event content yet.** Apple expects an In-App Event to be a real, timely happening inside the app. The themes below only point at things Factum already does. Build something dated for an event (a themed set of feats, for example) before submitting it, or App Review may reject it.
-3. **Custom product pages:** the three pages below are in App Store Connect in en-US. Text for 39 locales is in `STORE/custom-pages.json`; `node scripts/render_store_assets.js . <screenshots> <out> --parts cpp` draws their pictures. The phone in each picture shows the English screens.
+3. **Custom product pages:** the three pages below are in App Store Connect in en-US. Text for 50 locales is in `STORE/custom-pages.json`; `node scripts/render_store_assets.js . <screenshots> <out> --parts cpp` draws their pictures. The phone in each picture shows the English screens.
 
 ## Apple limits (checked on developer.apple.com)
 - Event name 30 characters, title case; short description 50 and long description 120, sentence case.

@@ -274,7 +274,7 @@
    "you": "Bạn đã lăn xe hết chiều dài hơn {n} sân bóng rổ.",
    "me": "Mình đã lăn xe hết chiều dài hơn {n} sân bóng rổ."
   },
-  "detail": "Khoảng 94 feet lăn xe. Sân quốc tế dài 92 feet."
+  "detail": "Khoảng 28,7 m lăn xe. Sân quốc tế dài 28 m."
  },
  "wheel_track_lap": {
   "exact": {
@@ -409,7 +409,7 @@
    "you": "Bạn đã leo cao bằng Đấu trường Colosseum hơn {n} lần.",
    "me": "Mình đã leo cao bằng Đấu trường Colosseum hơn {n} lần."
   },
-  "detail": "Các số liệu công bố là 158, 159 hoặc 164 feet.",
+  "detail": "Các số liệu công bố là 48, 48,5 hoặc 50 m.",
   "about": {
    "you": "Bạn đã leo cao xấp xỉ Đấu trường Colosseum.",
    "me": "Mình đã leo cao xấp xỉ Đấu trường Colosseum."
@@ -440,7 +440,7 @@
    "you": "Bạn đã leo đủ cao để tới tầng trên cùng tháp Eiffel hơn {n} lần.",
    "me": "Mình đã leo đủ cao để tới tầng trên cùng tháp Eiffel hơn {n} lần."
   },
-  "detail": "Tầng cao nhất dành cho khách, không phải đỉnh 1.083 feet."
+  "detail": "Tầng cao nhất dành cho khách, không phải đỉnh 330 m."
  },
  "apollo11_whole_walk": {
   "exact": {
@@ -467,7 +467,7 @@
    "you": "Bạn đã đi hết toàn bộ chuyến đi bộ Mặt Trăng của Apollo 11 hơn {n} lần.",
    "me": "Mình đã đi hết toàn bộ chuyến đi bộ Mặt Trăng của Apollo 11 hơn {n} lần."
   },
-  "detail": "Khoảng 0,6 dặm, mọi bước phi hành đoàn đi trên Mặt Trăng."
+  "detail": "Khoảng 1 km, mọi bước phi hành đoàn đi trên Mặt Trăng."
  },
  "zoo_elephant_week": {
   "exact": {
@@ -482,7 +482,7 @@
    "you": "Bạn đã đi xa bằng một tuần của voi sở thú, còn hơn thế.",
    "me": "Mình đã đi xa bằng một tuần của voi sở thú, còn hơn thế."
   },
-  "detail": "Bảy ngày của voi sở thú, mỗi ngày 3,3 dặm."
+  "detail": "Bảy ngày của voi sở thú, mỗi ngày 5,3 km."
  },
  "jp_yamanote_loop": {
   "exact": {
@@ -540,12 +540,12 @@
  },
  "jp_shibayama_railway": {
   "exact": {
-   "you": "Bạn đã đi hết chiều dài cả tuyến của một công ty đường sắt. Đường sắt Shibayama dài 1,4 dặm.",
-   "me": "Mình đã đi hết chiều dài cả tuyến của một công ty đường sắt. Đường sắt Shibayama dài 1,4 dặm."
+   "you": "Bạn đã đi hết chiều dài cả tuyến của một công ty đường sắt. Đường sắt Shibayama dài 2,3 km.",
+   "me": "Mình đã đi hết chiều dài cả tuyến của một công ty đường sắt. Đường sắt Shibayama dài 2,3 km."
   },
   "almost": {
-   "you": "Bạn gần như đã đi hết chiều dài cả tuyến của một công ty đường sắt. Đường sắt Shibayama dài 1,4 dặm.",
-   "me": "Mình gần như đã đi hết chiều dài cả tuyến của một công ty đường sắt. Đường sắt Shibayama dài 1,4 dặm."
+   "you": "Bạn gần như đã đi hết chiều dài cả tuyến của một công ty đường sắt. Đường sắt Shibayama dài 2,3 km.",
+   "me": "Mình gần như đã đi hết chiều dài cả tuyến của một công ty đường sắt. Đường sắt Shibayama dài 2,3 km."
   },
   "multiple": {
    "you": "Bạn đã đi hết toàn tuyến đường sắt Shibayama {n} lần.",
@@ -556,8 +556,8 @@
    "me": "Mình gần như đã đi hết toàn tuyến đường sắt Shibayama {n} lần."
   },
   "more": {
-   "you": "Bạn đã đi xa hơn cả tuyến của một công ty đường sắt. Đường sắt Shibayama dài 1,4 dặm.",
-   "me": "Mình đã đi xa hơn cả tuyến của một công ty đường sắt. Đường sắt Shibayama dài 1,4 dặm."
+   "you": "Bạn đã đi xa hơn cả tuyến của một công ty đường sắt. Đường sắt Shibayama dài 2,3 km.",
+   "me": "Mình đã đi xa hơn cả tuyến của một công ty đường sắt. Đường sắt Shibayama dài 2,3 km."
   },
   "more_multiple": {
    "you": "Bạn đã đi hết toàn tuyến đường sắt Shibayama hơn {n} lần.",
@@ -698,7 +698,7 @@
    "you": "Bạn đã đi hết chiều dài hơn {n} cuộn gimbap, mỗi cuộn do 1.535 người cuốn.",
    "me": "Mình đã đi hết chiều dài hơn {n} cuộn gimbap, mỗi cuộn do 1.535 người cuốn."
   },
-  "detail": "Có thật: dài 4.409 feet, làm ở Goheung, Hàn Quốc, năm 2015, với 21.000 lá rong biển."
+  "detail": "Có thật: dài 1.344 m, làm ở Goheung, Hàn Quốc, năm 2015, với 21.000 lá rong biển."
  },
  "han_river_swim": {
   "exact": {
@@ -752,7 +752,7 @@
    "you": "Bạn đã đi đủ xa để đi hết chợ đêm Nhiêu Hà hơn {n} lần.",
    "me": "Mình đã đi đủ xa để đi hết chợ đêm Nhiêu Hà hơn {n} lần."
   },
-  "detail": "Khoảng 2.000 feet, nếu bạn không dừng mua bánh tiêu nướng. Mà bạn sẽ dừng."
+  "detail": "Khoảng 610 m, nếu bạn không dừng mua bánh tiêu nướng. Mà bạn sẽ dừng."
  },
  "sun_moon_lake_swim": {
   "exact": {
@@ -779,7 +779,7 @@
    "you": "Bạn đã bơi hết quãng vượt hồ Nhật Nguyệt hơn {n} lần.",
    "me": "Mình đã bơi hết quãng vượt hồ Nhật Nguyệt hơn {n} lần."
   },
-  "detail": "Đường bơi thật có bè nổi mỗi 164 feet, kèm đồ ăn nhẹ. Chắc bạn được ít hơn."
+  "detail": "Đường bơi thật có bè nổi mỗi 50 m, kèm đồ ăn nhẹ. Chắc bạn được ít hơn."
  },
  "maokong_gondola": {
   "exact": {
@@ -972,7 +972,7 @@
    "you": "Bạn đã leo cao bằng cột nước Jet d'Eau ở Geneva hơn {n} lần.",
    "me": "Mình đã leo cao bằng cột nước Jet d'Eau ở Geneva hơn {n} lần."
   },
-  "detail": "Nước phóng lên với tốc độ 124 dặm/giờ rồi rơi trở lại. Bạn thì khôn ngoan hơn."
+  "detail": "Nước phóng lên với tốc độ 200 km/giờ rồi rơi trở lại. Bạn thì khôn ngoan hơn."
  },
  "zuidplaspolder_to_sea_level": {
   "exact": {
@@ -1026,7 +1026,7 @@
    "you": "Bạn đã leo cao bằng đồi Vaalserberg hơn {n} lần.",
    "me": "Mình đã leo cao bằng đồi Vaalserberg hơn {n} lần."
   },
-  "detail": "1.058 feet. Người Hà Lan gọi nó là núi, và không ai nỡ cãi.",
+  "detail": "322 m. Người Hà Lan gọi nó là núi, và không ai nỡ cãi.",
   "about": {
    "you": "Bạn đã leo cao xấp xỉ đồi Vaalserberg, đỉnh cao nhất phần đất liền Hà Lan.",
    "me": "Mình đã leo cao xấp xỉ đồi Vaalserberg, đỉnh cao nhất phần đất liền Hà Lan."
@@ -1115,7 +1115,7 @@
    "you": "Bạn đã bơi hết cự ly giải bơi sông lớn của Thụy Điển hơn {n} lần.",
    "me": "Mình đã bơi hết cự ly giải bơi sông lớn của Thụy Điển hơn {n} lần."
   },
-  "detail": "Đường bơi thật khoảng 1,2 dặm xuôi dòng, rồi 0,6 dặm ngược dòng. Chắc để cho cân bằng."
+  "detail": "Đường bơi thật khoảng 1,9 km xuôi dòng, rồi 1 km ngược dòng. Chắc để cho cân bằng."
  },
  "avesta_dala_horse": {
   "exact": {
@@ -1142,7 +1142,7 @@
    "you": "Bạn đã leo cao bằng hơn {n} con ngựa Dala khổng lồ chồng lên nhau.",
    "me": "Mình đã leo cao bằng hơn {n} con ngựa Dala khổng lồ chồng lên nhau."
   },
-  "detail": "Cao 43 feet, nặng khoảng 74 tấn, chủ yếu là bê tông. Không phải loại bán ở sân bay.",
+  "detail": "Cao 13 m, nặng khoảng 74 tấn, chủ yếu là bê tông. Không phải loại bán ở sân bay.",
   "about": {
    "you": "Bạn đã leo cao xấp xỉ con ngựa Dala lớn nhất thế giới.",
    "me": "Mình đã leo cao xấp xỉ con ngựa Dala lớn nhất thế giới."
@@ -1204,7 +1204,7 @@
    "you": "Bạn đã đi đủ xa đến trạm súp việt quất đầu tiên của Vasaloppet hơn {n} lần.",
    "me": "Mình đã đi đủ xa đến trạm súp việt quất đầu tiên của Vasaloppet hơn {n} lần."
   },
-  "detail": "Ở dặm thứ 15. Trạm kiểm soát trước đó không có súp, nghĩ cũng hơi phũ."
+  "detail": "Ở km thứ 24. Trạm kiểm soát trước đó không có súp, nghĩ cũng hơi phũ."
  },
  "norwegian_mil": {
   "exact": {
@@ -1231,7 +1231,7 @@
    "you": "Bạn đã đi hết hơn {n} dặm Na Uy.",
    "me": "Mình đã đi hết hơn {n} dặm Na Uy."
   },
-  "detail": "Tức là 6,2 dặm. Khi người Na Uy nói 'cách có một dặm thôi', hãy hỏi lại."
+  "detail": "Tức là 10 km. Khi người Na Uy nói 'cách có một dặm thôi', hãy hỏi lại."
  },
  "vikersund_hill_record": {
   "exact": {
@@ -1258,7 +1258,7 @@
    "you": "Bạn đã đi hết cú nhảy trượt tuyết dài nhất ở Vikersund hơn {n} lần.",
    "me": "Mình đã đi hết cú nhảy trượt tuyết dài nhất ở Vikersund hơn {n} lần."
   },
-  "detail": "832 feet, toàn bộ ở trên không. Bạn thì vẫn chạm đất."
+  "detail": "254 m, toàn bộ ở trên không. Bạn thì vẫn chạm đất."
  },
  "floyen_climb": {
   "exact": {
@@ -1339,7 +1339,7 @@
    "you": "Bạn đã leo cao bằng Himmelbjerget, Núi Trời của Đan Mạch hơn {n} lần.",
    "me": "Mình đã leo cao bằng Himmelbjerget, Núi Trời của Đan Mạch hơn {n} lần."
   },
-  "detail": "482 feet so với mực nước biển. Ở Đan Mạch thế là chạm trời.",
+  "detail": "147 m so với mực nước biển. Ở Đan Mạch thế là chạm trời.",
   "about": {
    "you": "Bạn đã leo cao xấp xỉ Himmelbjerget, Núi Trời của Đan Mạch.",
    "me": "Mình đã leo cao xấp xỉ Himmelbjerget, Núi Trời của Đan Mạch."
@@ -1370,7 +1370,7 @@
    "you": "Bạn đã đi hết đường dốc xoắn ốc trong Tháp Tròn ở Copenhagen hơn {n} lần.",
    "me": "Mình đã đi hết đường dốc xoắn ốc trong Tháp Tròn ở Copenhagen hơn {n} lần."
   },
-  "detail": "Hơn bảy vòng để lên một tòa tháp 115 feet. Họ chẳng vội."
+  "detail": "Hơn bảy vòng để lên một tòa tháp 35 m. Họ chẳng vội."
  },
  "little_mermaid_stack": {
   "multiple": {
@@ -1431,7 +1431,7 @@
    "you": "Bạn đã đi hơn {n} poronkusema. Một poronkusema là quãng tuần lộc đi giữa hai lần dừng đi tiểu.",
    "me": "Mình đã đi hơn {n} poronkusema. Một poronkusema là quãng tuần lộc đi giữa hai lần dừng đi tiểu."
   },
-  "detail": "Đơn vị đo cổ có thật của Phần Lan: nhiều nhất khoảng 4,7 dặm, ít hơn khi tuyết xấu. Ứng dụng này không hỏi ý con tuần lộc nào."
+  "detail": "Đơn vị đo cổ có thật của Phần Lan: nhiều nhất khoảng 7,6 km, ít hơn khi tuyết xấu. Ứng dụng này không hỏi ý con tuần lộc nào."
  },
  "wife_carrying_track": {
   "exact": {
@@ -1458,7 +1458,7 @@
    "you": "Bạn đã đi hết đường đua giải vô địch cõng vợ thế giới hơn {n} lần.",
    "me": "Mình đã đi hết đường đua giải vô địch cõng vợ thế giới hơn {n} lần."
   },
-  "detail": "832 feet và một hố nước sâu khoảng 3 feet, có cõng người. Với bạn, cả hai đều tùy chọn."
+  "detail": "254 m và một hố nước sâu khoảng 1 m, có cõng người. Với bạn, cả hai đều tùy chọn."
  },
  "helsinki_stadium_tower": {
   "exact": {
@@ -1485,7 +1485,7 @@
    "you": "Bạn đã leo cao bằng tháp sân vận động Olympic Helsinki hơn {n} lần.",
    "me": "Mình đã leo cao bằng tháp sân vận động Olympic Helsinki hơn {n} lần."
   },
-  "detail": "239 feet: bằng đúng cú ném lao nam vô địch tại Olympic 1932. Người Phần Lan coi ném lao là chuyện nghiêm túc.",
+  "detail": "73 m: bằng đúng cú ném lao nam vô địch tại Olympic 1932. Người Phần Lan coi ném lao là chuyện nghiêm túc.",
   "about": {
    "you": "Bạn đã leo cao xấp xỉ tháp sân vận động Olympic Helsinki.",
    "me": "Mình đã leo cao xấp xỉ tháp sân vận động Olympic Helsinki."
@@ -1516,7 +1516,7 @@
    "you": "Bạn đã đi hết quãng kỷ lục thế giới ném điện thoại di động hơn {n} lần.",
    "me": "Mình đã đi hết quãng kỷ lục thế giới ném điện thoại di động hơn {n} lần."
   },
-  "detail": "362 feet. Môn này bắt đầu ở Phần Lan năm 2000. Xin giữ chặt máy của bạn."
+  "detail": "110 m. Môn này bắt đầu ở Phần Lan năm 2000. Xin giữ chặt máy của bạn."
  },
  "longest_baguette": {
   "exact": {
@@ -1543,7 +1543,7 @@
    "you": "Bạn đã đi hết ổ baguette dài nhất thế giới hơn {n} lần, từ đầu đến cuối.",
    "me": "Mình đã đi hết ổ baguette dài nhất thế giới hơn {n} lần, từ đầu đến cuối."
   },
-  "detail": "461 feet, nướng ở Suresnes năm 2024. Không nhét vừa giỏ xe đạp."
+  "detail": "141 m, nướng ở Suresnes năm 2024. Không nhét vừa giỏ xe đạp."
  },
  "montmartre_funicular_climb": {
   "exact": {
@@ -1628,7 +1628,7 @@
    "you": "Bạn đã đi hết toàn bộ thành phố ngầm Montréal hơn {n} lần.",
    "me": "Mình đã đi hết toàn bộ thành phố ngầm Montréal hơn {n} lần."
   },
-  "detail": "Khoảng 20 dặm đường hầm, do những người từng nếm tháng Hai ở đó xây nên."
+  "detail": "Khoảng 32 km đường hầm, do những người từng nếm tháng Hai ở đó xây nên."
  },
  "montreal_circuit_lap": {
   "exact": {

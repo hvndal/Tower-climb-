@@ -1,30 +1,30 @@
 {
  "naples_longest_pizza": {
   "exact": {
-   "you": "Napoli’nin bir millik pizzasını uçtan uca katettin.",
-   "me": "Napoli’nin bir millik pizzasını uçtan uca katettim."
+   "you": "Napoli’nin yaklaşık 2 kilometrelik pizzasını uçtan uca katettin.",
+   "me": "Napoli’nin yaklaşık 2 kilometrelik pizzasını uçtan uca katettim."
   },
   "almost": {
-   "you": "Neredeyse Napoli’nin bir millik pizzasını uçtan uca katettin.",
-   "me": "Neredeyse Napoli’nin bir millik pizzasını uçtan uca katettim."
+   "you": "Neredeyse Napoli’nin yaklaşık 2 kilometrelik pizzasını uçtan uca katettin.",
+   "me": "Neredeyse Napoli’nin yaklaşık 2 kilometrelik pizzasını uçtan uca katettim."
   },
   "multiple": {
-   "you": "Napoli’nin bir millik pizzasını {n} kez katettin.",
-   "me": "Napoli’nin bir millik pizzasını {n} kez katettim."
+   "you": "Napoli’nin yaklaşık 2 kilometrelik pizzasını {n} kez katettin.",
+   "me": "Napoli’nin yaklaşık 2 kilometrelik pizzasını {n} kez katettim."
   },
   "almost_multiple": {
-   "you": "Neredeyse Napoli’nin bir millik pizzasını {n} kez katettin.",
-   "me": "Neredeyse Napoli’nin bir millik pizzasını {n} kez katettim."
+   "you": "Neredeyse Napoli’nin yaklaşık 2 kilometrelik pizzasını {n} kez katettin.",
+   "me": "Neredeyse Napoli’nin yaklaşık 2 kilometrelik pizzasını {n} kez katettim."
   },
   "more": {
-   "you": "Napoli’nin bir millik pizzasını uçtan uca katettin, hem de fazlasıyla.",
-   "me": "Napoli’nin bir millik pizzasını uçtan uca katettim, hem de fazlasıyla."
+   "you": "Napoli’nin yaklaşık 2 kilometrelik pizzasını uçtan uca katettin, hem de fazlasıyla.",
+   "me": "Napoli’nin yaklaşık 2 kilometrelik pizzasını uçtan uca katettim, hem de fazlasıyla."
   },
   "more_multiple": {
-   "you": "Napoli’nin bir millik pizzasını {n} kezden fazla katettin.",
-   "me": "Napoli’nin bir millik pizzasını {n} kezden fazla katettim."
+   "you": "Napoli’nin yaklaşık 2 kilometrelik pizzasını {n} kezden fazla katettin.",
+   "me": "Napoli’nin yaklaşık 2 kilometrelik pizzasını {n} kezden fazla katettim."
   },
-  "detail": "2016’da sahilde 250 şef yaptı. Sonra Kaliforniya 253 fit uzununu yaptı. Napoli kenar hamuru hakkında yorum yapmadı."
+  "detail": "2016’da sahilde 250 şef yaptı. Sonra Kaliforniya 77 m uzununu yaptı. Napoli kenar hamuru hakkında yorum yapmadı."
  },
  "venetian_gondola_length": {
   "multiple": {
@@ -85,7 +85,7 @@
    "you": "San Sebastián’ın küçük adasına olan mesafeyi {n} kezden fazla yüzdün.",
    "me": "San Sebastián’ın küçük adasına olan mesafeyi {n} kezden fazla yüzdüm."
   },
-  "detail": "Adanın plajı 100 fitten kısa, birine yer ayır."
+  "detail": "Adanın plajı 30 m’den kısa, birine yer ayır."
  },
  "vizcaya_bridge_length": {
   "exact": {
@@ -197,7 +197,7 @@
    "you": "Mexico City’nin dev sandviçinin boyunu {n} kezden fazla katettin.",
    "me": "Mexico City’nin dev sandviçinin boyunu {n} kezden fazla katettim."
   },
-  "detail": "328 fit ve yaklaşık 1,7 ton, 2026’da yapıldı. Muhtemelen peçete de vardı."
+  "detail": "100 m ve yaklaşık 1,7 ton, 2026’da yapıldı. Muhtemelen peçete de vardı."
  },
  "cablebus_line2_length": {
   "exact": {
@@ -251,7 +251,7 @@
    "you": "Göç eden bir kral kelebeğinin {n} günden fazlasında gittiği kadar yol aldın.",
    "me": "Göç eden bir kral kelebeğinin {n} günden fazlasında gittiği kadar yol aldım."
   },
-  "detail": "Nektarla, bagajsız, günde 50 ila 100 mil gidebilir."
+  "detail": "Nektarla, bagajsız, günde 80 ila 160 km gidebilir."
  },
  "angel_independencia_height": {
   "exact": {
@@ -309,7 +309,7 @@
    "you": "Rio’nun samba geçit caddesini boydan boya {n} kezden fazla katettin.",
    "me": "Rio’nun samba geçit caddesini boydan boya {n} kezden fazla katettim."
   },
-  "detail": "Yaklaşık 2.300 fit cadde. Tüyler isteğe bağlı."
+  "detail": "Yaklaşık 700 m cadde. Tüyler isteğe bağlı."
  },
  "elevador_lacerda_height": {
   "exact": {
@@ -425,7 +425,7 @@
    "you": "Yaklaşık Nazaré’de sörf yapılan rekor dalganın yüksekliğine tırmandın.",
    "me": "Yaklaşık Nazaré’de sörf yapılan rekor dalganın yüksekliğine tırmandım."
   },
-  "detail": "Resmî rekor 86 fit, 2020’de. Merdivenler yerinde durur, bu işe yarar."
+  "detail": "Resmî rekor 26 m, 2020’de. Merdivenler yerinde durur, bu işe yarar."
  },
  "arouca_516_bridge": {
   "exact": {
@@ -452,7 +452,7 @@
    "you": "Portekiz’in Arouca’daki dev asma köprüsünü {n} kezden fazla katettin.",
    "me": "Portekiz’in Arouca’daki dev asma köprüsünü {n} kezden fazla katettim."
   },
-  "detail": "Nehrin 574 fit üstünde asılı. Adı 516, çünkü 516 metre. Verimli insanlar."
+  "detail": "Nehrin 175 m üstünde asılı. Adı 516, çünkü 516 metre. Verimli insanlar."
  },
  "transpraia_beach_train": {
   "exact": {
@@ -513,7 +513,7 @@
    "you": "Dünya Salyangoz Yarışı parkurunun uzunluğunu yaklaşık {n} kez katettin.",
    "me": "Dünya Salyangoz Yarışı parkurunun uzunluğunu yaklaşık {n} kez katettim."
   },
-  "detail": "13 inç uzunluğunda. Rekor iki dakika. Marula ihtiyacın bile olmadı."
+  "detail": "33 cm uzunluğunda. Rekor iki dakika. Marula ihtiyacın bile olmadı."
  },
  "papa_westray_flight": {
   "exact": {
@@ -594,7 +594,7 @@
    "you": "Bir vombatın {n} büyük gece gezmesinden fazlasında gittiği kadar yol aldın.",
    "me": "Bir vombatın {n} büyük gece gezmesinden fazlasında gittiği kadar yol aldım."
   },
-  "detail": "En fazla 2 mil, çoğunlukla karanlıkta ot yiyerek. Yargılamak yok."
+  "detail": "En fazla 3,2 km, çoğunlukla karanlıkta ot yiyerek. Yargılamak yok."
  },
  "busselton_jetty_length": {
   "exact": {
@@ -679,7 +679,7 @@
    "you": "Avustralya’nın Pier to Pub yarışının mesafesini {n} kezden fazla yüzdün.",
    "me": "Avustralya’nın Pier to Pub yarışının mesafesini {n} kezden fazla yüzdüm."
   },
-  "detail": "Lorne’da denizde milin dörtte üçü. Belki de sporun en net bitiş çizgisi."
+  "detail": "Lorne’da denizde 1,2 kilometre. Belki de sporun en net bitiş çizgisi."
  },
  "duquesne_incline_climb": {
   "exact": {
@@ -706,7 +706,7 @@
    "you": "Pittsburgh’un Duquesne yokuş treninin tırmanışını {n} kezden fazla yaptın.",
    "me": "Pittsburgh’un Duquesne yokuş treninin tırmanışını {n} kezden fazla yaptım."
   },
-  "detail": "1877’de açıldı, hâlâ aynı 400 fiti inip çıkıyor. Manzaradan memnun görünüyor."
+  "detail": "1877’de açıldı, hâlâ aynı 122 m’yi inip çıkıyor. Manzaradan memnun görünüyor."
  },
  "ice_resurfacer_trip": {
   "exact": {
@@ -733,7 +733,7 @@
    "you": "Bir buz düzeltme aracının {n} seferden fazlasında gittiği kadar yol aldın.",
    "me": "Bir buz düzeltme aracının {n} seferden fazlasında gittiği kadar yol aldım."
   },
-  "detail": "Her seferinde milin yaklaşık dörtte üçünü gider ve herkes nedense izler."
+  "detail": "Her seferinde yaklaşık 1,2 kilometre gider ve herkes nedense izler."
  },
  "space_karman_line": {
   "exact": {
@@ -744,7 +744,7 @@
    "you": "Dosdoğru yukarı çıksan neredeyse uzayda olurdun.",
    "me": "Dosdoğru yukarı çıksam neredeyse uzayda olurdum."
   },
-  "detail": "Yaygın tanıma göre uzay 62 mil yukarıda başlar. Pek çok insan için deniz daha uzak."
+  "detail": "Yaygın tanıma göre uzay 100 km yukarıda başlar. Pek çok insan için deniz daha uzak."
  },
  "jet_cruise_altitude": {
   "exact": {
@@ -820,7 +820,7 @@
    "you": "Yukarı doğru bu, kayıtlardaki en yüksek kuş uçuşunun {n} katından fazla eder.",
    "me": "Yukarı doğru bu, kayıtlardaki en yüksek kuş uçuşunun {n} katından fazla eder."
   },
-  "detail": "37.100 fitte bir Rüppell akbabası, rakibi pek yok."
+  "detail": "11.300 m’de bir Rüppell akbabası, rakibi pek yok."
  },
  "everest_height_as_distance": {
   "exact": {
@@ -847,7 +847,7 @@
    "you": "Dikine konsa mesafen üst üste {n} Everest Dağı’ndan yüksek olurdu.",
    "me": "Dikine konsa mesafem üst üste {n} Everest Dağı’ndan yüksek olurdu."
   },
-  "detail": "Nepal ve Çin’in 2020’de anlaştığı üzere deniz seviyesinden 29.032 fit."
+  "detail": "Nepal ve Çin’in 2020’de anlaştığı üzere deniz seviyesinden 8.849 m."
  },
  "cirrus_clouds": {
   "exact": {
@@ -941,7 +941,7 @@
    "you": "Aşağı doğru bu, denizin güneş alan bölgesinin tamamının {n} katından fazla eder.",
    "me": "Aşağı doğru bu, denizin güneş alan bölgesinin tamamının {n} katından fazla eder."
   },
-  "detail": "660 fitin altı bitkiler için fazla loş. Kitap ve fener al."
+  "detail": "200 m’nin altı bitkiler için fazla loş. Kitap ve fener al."
  },
  "deepest_whale_dive": {
   "exact": {
@@ -968,7 +968,7 @@
    "you": "Aşağı doğru bu, kayıtlardaki en derin balina dalışının {n} katından fazla eder.",
    "me": "Aşağı doğru bu, kayıtlardaki en derin balina dalışının {n} katından fazla eder."
   },
-  "detail": "Tek bir Cuvier gagalı balinası, tek nefes, 9.816 fit. Sonra geri çıkması gerekti."
+  "detail": "Tek bir Cuvier gagalı balinası, tek nefes, 2.992 m. Sonra geri çıkması gerekti."
  },
  "average_ocean_depth": {
   "exact": {
@@ -991,7 +991,7 @@
    "you": "Aşağı doğru bu, okyanusun ortalama derinliğinin {n} katından fazla eder.",
    "me": "Aşağı doğru bu, okyanusun ortalama derinliğinin {n} katından fazla eder."
   },
-  "detail": "Elbette hiçbir okyanus ortalama değil. Ama biri olsaydı: 12.080 fit."
+  "detail": "Elbette hiçbir okyanus ortalama değil. Ama biri olsaydı: 3.682 m."
  },
  "challenger_deep": {
   "exact": {
@@ -1052,28 +1052,28 @@
    "you": "Bu, uç uca dizilmiş yaklaşık {n} Napoli pizzası eder.",
    "me": "Bu, uç uca dizilmiş yaklaşık {n} Napoli pizzası eder."
   },
-  "detail": "Her biri yaklaşık 14 inç, resmî kuralların izin verdiği en büyüğü. Kurallarda ekstra büyük boy yok."
+  "detail": "Her biri yaklaşık 35 cm, resmî kuralların izin verdiği en büyüğü. Kurallarda ekstra büyük boy yok."
  },
  "shortest_legal_bananas": {
   "multiple": {
    "you": "Bu, Avrupa kurallarının normalde izin verdiği en kısa muzlardan uç uca yaklaşık {n} tane eder.",
    "me": "Bu, Avrupa kurallarının normalde izin verdiği en kısa muzlardan uç uca yaklaşık {n} tane eder."
   },
-  "detail": "Her biri 5,5 inç. Evet, muzların da kuralı var."
+  "detail": "Her biri 14 cm. Evet, muzların da kuralı var."
  },
  "spaghetti_end_to_end": {
   "multiple": {
    "you": "Bu, uç uca dizilmiş yaklaşık {n} kuru spagetti eder.",
    "me": "Bu, uç uca dizilmiş yaklaşık {n} kuru spagetti eder."
   },
-  "detail": "Her biri 10 inç ve hiçbiri ikiye kırılmadı. Canavar değiliz."
+  "detail": "Her biri 25 cm ve hiçbiri ikiye kırılmadı. Canavar değiliz."
  },
  "dna_in_one_cell": {
   "multiple": {
    "you": "{n} hücrendeki tüm DNA’nın açılmış uzunluğunu katettin.",
    "me": "{n} hücremdeki tüm DNA’nın açılmış uzunluğunu katettim."
   },
-  "detail": "Hücre başına yaklaşık 6,5 fit, hücrelerin de trilyonlarca. Acelesi yok."
+  "detail": "Hücre başına yaklaşık 2 m, hücrelerin de trilyonlarca. Acelesi yok."
  },
  "light_microsecond": {
   "multiple": {
@@ -1182,7 +1182,7 @@
    "you": "Mars’ın uydularından birini boydan boya {n} kezden fazla katettin.",
    "me": "Mars’ın uydularından birini boydan boya {n} kezden fazla katettim."
   },
-  "detail": "Phobos 17 mil uzunluğunda, patates şeklinde. Bu NASA’nın sözü, bizim değil."
+  "detail": "Phobos 27 km uzunluğunda, patates şeklinde. Bu NASA’nın sözü, bizim değil."
  },
  "neutron_star_width": {
   "exact": {
@@ -1231,7 +1231,7 @@
    "you": "Dosdoğru yukarı çıksan neredeyse uzay yolunun beşte birinde olurdun.",
    "me": "Dosdoğru yukarı çıksam neredeyse uzay yolunun beşte birinde olurdum."
   },
-  "detail": "Uzay yaklaşık 62 mil yukarıda başlar. Çoğu hafta sonu gezisinden yakın."
+  "detail": "Uzay yaklaşık 100 km yukarıda başlar. Çoğu hafta sonu gezisinden yakın."
  },
  "space_three_quarters": {
   "exact": {
@@ -1242,7 +1242,7 @@
    "you": "Dosdoğru yukarı çıksan neredeyse uzay yolunun dörtte üçünde olurdun.",
    "me": "Dosdoğru yukarı çıksam neredeyse uzay yolunun dörtte üçünde olurdum."
   },
-  "detail": "Uzay yaklaşık 62 mil yukarıda başlar. Gökyüzü buradan neredeyse siyah."
+  "detail": "Uzay yaklaşık 100 km yukarıda başlar. Gökyüzü buradan neredeyse siyah."
  },
  "space_tenth": {
   "exact": {
@@ -1253,7 +1253,7 @@
    "you": "Dosdoğru yukarı çıksan neredeyse uzay yolunun onda birinde olurdun.",
    "me": "Dosdoğru yukarı çıksam neredeyse uzay yolunun onda birinde olurdum."
   },
-  "detail": "Uzay yaklaşık 62 mil yukarıda başlar. Sandığından yakın."
+  "detail": "Uzay yaklaşık 100 km yukarıda başlar. Sandığından yakın."
  },
  "space_quarter": {
   "exact": {
@@ -1264,7 +1264,7 @@
    "you": "Dosdoğru yukarı çıksan neredeyse uzay yolunun dörtte birinde olurdun.",
    "me": "Dosdoğru yukarı çıksam neredeyse uzay yolunun dörtte birinde olurdum."
   },
-  "detail": "Uzay yaklaşık 62 mil yukarıda başlar. Şimdilik trafik yok."
+  "detail": "Uzay yaklaşık 100 km yukarıda başlar. Şimdilik trafik yok."
  },
  "space_third": {
   "exact": {
@@ -1275,7 +1275,7 @@
    "you": "Dosdoğru yukarı çıksan neredeyse uzay yolunun üçte birinde olurdun.",
    "me": "Dosdoğru yukarı çıksam neredeyse uzay yolunun üçte birinde olurdum."
   },
-  "detail": "Uzay yaklaşık 62 mil yukarıda başlar. Geri dönmek için hâlâ vakit var."
+  "detail": "Uzay yaklaşık 100 km yukarıda başlar. Geri dönmek için hâlâ vakit var."
  },
  "space_half": {
   "exact": {
@@ -1286,6 +1286,6 @@
    "you": "Dosdoğru yukarı çıksan neredeyse uzay yolunun yarısında olurdun.",
    "me": "Dosdoğru yukarı çıksam neredeyse uzay yolunun yarısında olurdum."
   },
-  "detail": "Uzay yaklaşık 62 mil yukarıda başlar. Hava olaylarını ve kuşları geride bıraktın."
+  "detail": "Uzay yaklaşık 100 km yukarıda başlar. Hava olaylarını ve kuşları geride bıraktın."
  }
 }

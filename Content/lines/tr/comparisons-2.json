@@ -310,135 +310,135 @@
  "wheel_basketball_court": {
   "exact": {
    "you": "Sandalyeni bir basketbol sahası boyu sürdün.",
-   "me": "Sandalyeni bir basketbol sahası boyu sürdüm."
+   "me": "Sandalyemi bir basketbol sahası boyu sürdüm."
   },
   "almost": {
    "you": "Neredeyse sandalyeni bir basketbol sahası boyu sürdün.",
-   "me": "Neredeyse sandalyeni bir basketbol sahası boyu sürdüm."
+   "me": "Neredeyse sandalyemi bir basketbol sahası boyu sürdüm."
   },
   "multiple": {
    "you": "Sandalyeni {n} basketbol sahası boyu sürdün.",
-   "me": "Sandalyeni {n} basketbol sahası boyu sürdüm."
+   "me": "Sandalyemi {n} basketbol sahası boyu sürdüm."
   },
   "almost_multiple": {
    "you": "Neredeyse sandalyeni {n} basketbol sahası boyu sürdün.",
-   "me": "Neredeyse sandalyeni {n} basketbol sahası boyu sürdüm."
+   "me": "Neredeyse sandalyemi {n} basketbol sahası boyu sürdüm."
   },
   "more": {
    "you": "Sandalyeni bir basketbol sahası boyu sürdün, hem de fazlasıyla.",
-   "me": "Sandalyeni bir basketbol sahası boyu sürdüm, hem de fazlasıyla."
+   "me": "Sandalyemi bir basketbol sahası boyu sürdüm, hem de fazlasıyla."
   },
   "more_multiple": {
    "you": "Sandalyeni {n} basketbol sahası boyundan fazla sürdün.",
-   "me": "Sandalyeni {n} basketbol sahası boyundan fazla sürdüm."
+   "me": "Sandalyemi {n} basketbol sahası boyundan fazla sürdüm."
   },
-  "detail": "Yaklaşık 94 fit sürüldü. Uluslararası sahalar 92 fit."
+  "detail": "Yaklaşık 28,7 m sürüldü. Uluslararası sahalar 28 m."
  },
  "wheel_track_lap": {
   "exact": {
    "you": "Sandalyeni pistte tam bir tur sürdün.",
-   "me": "Sandalyeni pistte tam bir tur sürdüm."
+   "me": "Sandalyemi pistte tam bir tur sürdüm."
   },
   "almost": {
    "you": "Neredeyse sandalyeni pistte tam bir tur sürdün.",
-   "me": "Neredeyse sandalyeni pistte tam bir tur sürdüm."
+   "me": "Neredeyse sandalyemi pistte tam bir tur sürdüm."
   },
   "multiple": {
    "you": "Sandalyeni pistte {n} tur sürdün.",
-   "me": "Sandalyeni pistte {n} tur sürdüm."
+   "me": "Sandalyemi pistte {n} tur sürdüm."
   },
   "almost_multiple": {
    "you": "Neredeyse sandalyeni pistte {n} tur sürdün.",
-   "me": "Neredeyse sandalyeni pistte {n} tur sürdüm."
+   "me": "Neredeyse sandalyemi pistte {n} tur sürdüm."
   },
   "more": {
    "you": "Sandalyeni pistte tam bir tur sürdün, hem de fazlasıyla.",
-   "me": "Sandalyeni pistte tam bir tur sürdüm, hem de fazlasıyla."
+   "me": "Sandalyemi pistte tam bir tur sürdüm, hem de fazlasıyla."
   },
   "more_multiple": {
    "you": "Sandalyeni pistte {n} turdan fazla sürdün.",
-   "me": "Sandalyeni pistte {n} turdan fazla sürdüm."
+   "me": "Sandalyemi pistte {n} turdan fazla sürdüm."
   },
   "detail": "Standart pistin iç kulvarında bir tur."
  },
  "wheel_pitch_lap": {
   "exact": {
    "you": "Sandalyeni bir futbol sahasının çevresinde bir tur sürdün.",
-   "me": "Sandalyeni bir futbol sahasının çevresinde bir tur sürdüm."
+   "me": "Sandalyemi bir futbol sahasının çevresinde bir tur sürdüm."
   },
   "almost": {
    "you": "Neredeyse sandalyeni bir futbol sahasının çevresinde bir tur sürdün.",
-   "me": "Neredeyse sandalyeni bir futbol sahasının çevresinde bir tur sürdüm."
+   "me": "Neredeyse sandalyemi bir futbol sahasının çevresinde bir tur sürdüm."
   },
   "multiple": {
    "you": "Sandalyeni bir futbol sahasının çevresinde {n} kez sürdün.",
-   "me": "Sandalyeni bir futbol sahasının çevresinde {n} kez sürdüm."
+   "me": "Sandalyemi bir futbol sahasının çevresinde {n} kez sürdüm."
   },
   "almost_multiple": {
    "you": "Neredeyse sandalyeni bir futbol sahasının çevresinde {n} kez sürdün.",
-   "me": "Neredeyse sandalyeni bir futbol sahasının çevresinde {n} kez sürdüm."
+   "me": "Neredeyse sandalyemi bir futbol sahasının çevresinde {n} kez sürdüm."
   },
   "more": {
    "you": "Sandalyeni bir futbol sahasının çevresinde bir tur sürdün, hem de fazlasıyla.",
-   "me": "Sandalyeni bir futbol sahasının çevresinde bir tur sürdüm, hem de fazlasıyla."
+   "me": "Sandalyemi bir futbol sahasının çevresinde bir tur sürdüm, hem de fazlasıyla."
   },
   "more_multiple": {
    "you": "Sandalyeni bir futbol sahasının çevresinde {n} kezden fazla sürdün.",
-   "me": "Sandalyeni bir futbol sahasının çevresinde {n} kezden fazla sürdüm."
+   "me": "Sandalyemi bir futbol sahasının çevresinde {n} kezden fazla sürdüm."
   },
   "detail": "Önerilen ölçülerdeki sahanın çizgileri. Diğerleri değişir."
  },
  "wheel_basketball_game": {
   "exact": {
    "you": "Sandalyeni uluslararası bir tekerlekli sandalye basketbolu maçında bir oyuncu kadar sürdün.",
-   "me": "Sandalyeni uluslararası bir tekerlekli sandalye basketbolu maçında bir oyuncu kadar sürdüm."
+   "me": "Sandalyemi uluslararası bir tekerlekli sandalye basketbolu maçında bir oyuncu kadar sürdüm."
   },
   "almost": {
    "you": "Neredeyse sandalyeni uluslararası bir tekerlekli sandalye basketbolu maçında bir oyuncu kadar sürdün.",
-   "me": "Neredeyse sandalyeni uluslararası bir tekerlekli sandalye basketbolu maçında bir oyuncu kadar sürdüm."
+   "me": "Neredeyse sandalyemi uluslararası bir tekerlekli sandalye basketbolu maçında bir oyuncu kadar sürdüm."
   },
   "multiple": {
    "you": "Sandalyeni {n} tekerlekli sandalye basketbolu maçında bir oyuncu kadar sürdün.",
-   "me": "Sandalyeni {n} tekerlekli sandalye basketbolu maçında bir oyuncu kadar sürdüm."
+   "me": "Sandalyemi {n} tekerlekli sandalye basketbolu maçında bir oyuncu kadar sürdüm."
   },
   "almost_multiple": {
    "you": "Neredeyse sandalyeni {n} tekerlekli sandalye basketbolu maçında bir oyuncu kadar sürdün.",
-   "me": "Neredeyse sandalyeni {n} tekerlekli sandalye basketbolu maçında bir oyuncu kadar sürdüm."
+   "me": "Neredeyse sandalyemi {n} tekerlekli sandalye basketbolu maçında bir oyuncu kadar sürdüm."
   },
   "more": {
    "you": "Sandalyeni uluslararası bir tekerlekli sandalye basketbolu maçında bir oyuncu kadar sürdün, hem de fazlasıyla.",
-   "me": "Sandalyeni uluslararası bir tekerlekli sandalye basketbolu maçında bir oyuncu kadar sürdüm, hem de fazlasıyla."
+   "me": "Sandalyemi uluslararası bir tekerlekli sandalye basketbolu maçında bir oyuncu kadar sürdüm, hem de fazlasıyla."
   },
   "more_multiple": {
    "you": "Sandalyeni {n} tekerlekli sandalye basketbolu maçından fazlasında bir oyuncu kadar sürdün.",
-   "me": "Sandalyeni {n} tekerlekli sandalye basketbolu maçından fazlasında bir oyuncu kadar sürdüm."
+   "me": "Sandalyemi {n} tekerlekli sandalye basketbolu maçından fazlasında bir oyuncu kadar sürdüm."
   },
   "detail": "Ölçülen tek bir maçtan."
  },
  "wheel_marathon": {
   "exact": {
    "you": "Sandalyeni bir maraton boyu sürdün.",
-   "me": "Sandalyeni bir maraton boyu sürdüm."
+   "me": "Sandalyemi bir maraton boyu sürdüm."
   },
   "almost": {
    "you": "Neredeyse sandalyeni bir maraton boyu sürdün.",
-   "me": "Neredeyse sandalyeni bir maraton boyu sürdüm."
+   "me": "Neredeyse sandalyemi bir maraton boyu sürdüm."
   },
   "multiple": {
    "you": "Sandalyeni {n} maraton boyu sürdün.",
-   "me": "Sandalyeni {n} maraton boyu sürdüm."
+   "me": "Sandalyemi {n} maraton boyu sürdüm."
   },
   "almost_multiple": {
    "you": "Neredeyse sandalyeni {n} maraton boyu sürdün.",
-   "me": "Neredeyse sandalyeni {n} maraton boyu sürdüm."
+   "me": "Neredeyse sandalyemi {n} maraton boyu sürdüm."
   },
   "more": {
    "you": "Sandalyeni bir maraton boyu sürdün, hem de fazlasıyla.",
-   "me": "Sandalyeni bir maraton boyu sürdüm, hem de fazlasıyla."
+   "me": "Sandalyemi bir maraton boyu sürdüm, hem de fazlasıyla."
   },
   "more_multiple": {
    "you": "Sandalyeni {n} maratondan fazla sürdün.",
-   "me": "Sandalyeni {n} maratondan fazla sürdüm."
+   "me": "Sandalyemi {n} maratondan fazla sürdüm."
   },
   "detail": "Nasıl bölersen böl, maraton mesafesi."
  },
@@ -471,7 +471,7 @@
    "you": "Yaklaşık Kolezyum’un yüksekliğine tırmandın.",
    "me": "Yaklaşık Kolezyum’un yüksekliğine tırmandım."
   },
-  "detail": "Yayımlanan rakamlar 158, 159 ya da 164 fit diyor."
+  "detail": "Yayımlanan rakamlar 48, 48,5 ya da 50 m diyor."
  },
  "eiffel_top_floor": {
   "exact": {
@@ -498,7 +498,7 @@
    "you": "Eyfel Kulesi’nin en üst katına yetecek kadar {n} kezden fazla tırmandın.",
    "me": "Eyfel Kulesi’nin en üst katına yetecek kadar {n} kezden fazla tırmandım."
   },
-  "detail": "En üst ziyaretçi katı, 1.083 fitlik uç değil."
+  "detail": "En üst ziyaretçi katı, 330 m’lik uç değil."
  },
  "apollo11_whole_walk": {
   "exact": {
@@ -525,7 +525,7 @@
    "you": "Apollo 11 Ay yürüyüşünün tamamını {n} kezden fazla katettin.",
    "me": "Apollo 11 Ay yürüyüşünün tamamını {n} kezden fazla katettim."
   },
-  "detail": "Yaklaşık 0,6 mil; ekibin Ay’da yürüdüğü her şey."
+  "detail": "Yaklaşık 1 km; ekibin Ay’da yürüdüğü her şey."
  },
  "zoo_elephant_week": {
   "exact": {
@@ -540,7 +540,7 @@
    "you": "Bir hayvanat bahçesi filinin bir haftada gittiği kadar yol aldın, hem de fazlasıyla.",
    "me": "Bir hayvanat bahçesi filinin bir haftada gittiği kadar yol aldım, hem de fazlasıyla."
   },
-  "detail": "Günde 3,3 milden bir hayvanat bahçesi filinin yedi günü."
+  "detail": "Günde 5,3 km’den bir hayvanat bahçesi filinin yedi günü."
  },
  "jp_yamanote_loop": {
   "exact": {
@@ -598,12 +598,12 @@
  },
  "jp_shibayama_railway": {
   "exact": {
-   "you": "Koca bir demiryolu şirketinin hattını, 1,4 millik Shibayama Demiryolu’nu katettin.",
-   "me": "Koca bir demiryolu şirketinin hattını, 1,4 millik Shibayama Demiryolu’nu katettim."
+   "you": "Koca bir demiryolu şirketinin hattını, 2,3 km’lik Shibayama Demiryolu’nu katettin.",
+   "me": "Koca bir demiryolu şirketinin hattını, 2,3 km’lik Shibayama Demiryolu’nu katettim."
   },
   "almost": {
-   "you": "Neredeyse koca bir demiryolu şirketinin hattını, 1,4 millik Shibayama Demiryolu’nu katettin.",
-   "me": "Neredeyse koca bir demiryolu şirketinin hattını, 1,4 millik Shibayama Demiryolu’nu katettim."
+   "you": "Neredeyse koca bir demiryolu şirketinin hattını, 2,3 km’lik Shibayama Demiryolu’nu katettin.",
+   "me": "Neredeyse koca bir demiryolu şirketinin hattını, 2,3 km’lik Shibayama Demiryolu’nu katettim."
   },
   "multiple": {
    "you": "Shibayama Demiryolu’nun tamamını {n} kez katettin.",
@@ -614,8 +614,8 @@
    "me": "Neredeyse Shibayama Demiryolu’nun tamamını {n} kez katettim."
   },
   "more": {
-   "you": "Koca bir demiryolu şirketinin hattını, 1,4 millik Shibayama Demiryolu’nu katettin, hem de fazlasıyla.",
-   "me": "Koca bir demiryolu şirketinin hattını, 1,4 millik Shibayama Demiryolu’nu katettim, hem de fazlasıyla."
+   "you": "Koca bir demiryolu şirketinin hattını, 2,3 km’lik Shibayama Demiryolu’nu katettin, hem de fazlasıyla.",
+   "me": "Koca bir demiryolu şirketinin hattını, 2,3 km’lik Shibayama Demiryolu’nu katettim, hem de fazlasıyla."
   },
   "more_multiple": {
    "you": "Shibayama Demiryolu’nun tamamını {n} kezden fazla katettin.",
@@ -756,7 +756,7 @@
    "you": "Her biri 1.535 kişinin sardığı {n} gimbaptan fazlası boyunca yol aldın.",
    "me": "Her biri 1.535 kişinin sardığı {n} gimbaptan fazlası boyunca yol aldım."
   },
-  "detail": "Gerçekti: 2015’te Kore’nin Goheung kentinde 21.000 yosun yaprağıyla yapılan 4.409 fitlik gimbap."
+  "detail": "Gerçekti: 2015’te Kore’nin Goheung kentinde 21.000 yosun yaprağıyla yapılan 1.344 m’lik gimbap."
  },
  "han_river_swim": {
   "exact": {
@@ -810,7 +810,7 @@
    "you": "Raohe Gece Pazarı’nı baştan başa {n} kezden fazla geçecek kadar yol aldın.",
    "me": "Raohe Gece Pazarı’nı baştan başa {n} kezden fazla geçecek kadar yol aldım."
   },
-  "detail": "Biberli çörek molası vermezsen yaklaşık 2.000 fit. Verirdin."
+  "detail": "Biberli çörek molası vermezsen yaklaşık 610 m. Verirdin."
  },
  "sun_moon_lake_swim": {
   "exact": {
@@ -837,7 +837,7 @@
    "you": "Güneş Ay Gölü geçişi mesafesini {n} kezden fazla yüzdün.",
    "me": "Güneş Ay Gölü geçişi mesafesini {n} kezden fazla yüzdüm."
   },
-  "detail": "Gerçeğinde her 164 fitte atıştırmalıklı yüzer platformlar var. Sende daha az olmuş olabilir."
+  "detail": "Gerçeğinde her 50 m’de atıştırmalıklı yüzer platformlar var. Sende daha az olmuş olabilir."
  },
  "maokong_gondola": {
   "exact": {
@@ -1030,7 +1030,7 @@
    "you": "Cenevre’nin Jet d’Eau fıskiyesinin yüksekliğine {n} kezden fazla tırmandın.",
    "me": "Cenevre’nin Jet d’Eau fıskiyesinin yüksekliğine {n} kezden fazla tırmandım."
   },
-  "detail": "Su saatte 124 mil hızla fırlar, sonra geri iner. Sen daha akıllıydın."
+  "detail": "Su saatte 200 kilometre hızla fırlar, sonra geri iner. Sen daha akıllıydın."
  },
  "zuidplaspolder_to_sea_level": {
   "exact": {
@@ -1088,7 +1088,7 @@
    "you": "Yaklaşık anakara Hollanda’nın zirvesi Vaalserberg’in yüksekliğine tırmandın.",
    "me": "Yaklaşık anakara Hollanda’nın zirvesi Vaalserberg’in yüksekliğine tırmandım."
   },
-  "detail": "1.058 fit. Hollandalılar dağ diyor, kimsenin tartışmaya yüreği yok."
+  "detail": "322 m. Hollandalılar dağ diyor, kimsenin tartışmaya yüreği yok."
  },
  "nescio_bridge": {
   "exact": {
@@ -1173,7 +1173,7 @@
    "you": "İsveç’in büyük nehir yüzüşünün mesafesini {n} kezden fazla yüzdün.",
    "me": "İsveç’in büyük nehir yüzüşünün mesafesini {n} kezden fazla yüzdüm."
   },
-  "detail": "Gerçeği akıntıyla yaklaşık 1,2 mil, sonra akıntıya karşı 0,6. Denge için herhalde."
+  "detail": "Gerçeği akıntıyla yaklaşık 1,9 km, sonra akıntıya karşı 1 km. Denge için herhalde."
  },
  "avesta_dala_horse": {
   "exact": {
@@ -1204,7 +1204,7 @@
    "you": "Yaklaşık dünyanın en büyük Dala atının yüksekliğine tırmandın.",
    "me": "Yaklaşık dünyanın en büyük Dala atının yüksekliğine tırmandım."
   },
-  "detail": "43 fit boyunda, yaklaşık 74 ton, çoğu beton. Havalimanında satılan değil."
+  "detail": "13 m boyunda, yaklaşık 74 ton, çoğu beton. Havalimanında satılan değil."
  },
  "turning_torso_height": {
   "exact": {
@@ -1262,7 +1262,7 @@
    "you": "Vasaloppet’teki ilk yaban mersini çorbasına {n} kezden fazla yetecek kadar gittin.",
    "me": "Vasaloppet’teki ilk yaban mersini çorbasına {n} kezden fazla yetecek kadar gittim."
   },
-  "detail": "15 milde. Ondan önceki kontrol noktasında çorba yok, biraz acımasız."
+  "detail": "24. km’de. Ondan önceki kontrol noktasında çorba yok, biraz acımasız."
  },
  "norwegian_mil": {
   "exact": {
@@ -1289,7 +1289,7 @@
    "you": "{n} Norveç milinden fazla yol aldın.",
    "me": "{n} Norveç milinden fazla yol aldım."
   },
-  "detail": "6,2 mil eder. Bir Norveçli ‘bir mil ötede’ derse soru sor."
+  "detail": "10 km eder. Bir Norveçli ‘bir mil ötede’ derse soru sor."
  },
  "vikersund_hill_record": {
   "exact": {
@@ -1316,7 +1316,7 @@
    "you": "Vikersund’daki en uzun kayakla atlayışı {n} kezden fazla katettin.",
    "me": "Vikersund’daki en uzun kayakla atlayışı {n} kezden fazla katettim."
   },
-  "detail": "832 fit, tamamı havada. Sen zemini de işin içine kattın."
+  "detail": "254 m, tamamı havada. Sen zemini de işin içine kattın."
  },
  "floyen_climb": {
   "exact": {
@@ -1401,7 +1401,7 @@
    "you": "Yaklaşık Danimarka’nın Gök Dağı’nın yüksekliğine tırmandın.",
    "me": "Yaklaşık Danimarka’nın Gök Dağı’nın yüksekliğine tırmandım."
   },
-  "detail": "Deniz seviyesinden 482 fit. Danimarka’da gök bu demek."
+  "detail": "Deniz seviyesinden 147 m. Danimarka’da gök bu demek."
  },
  "rundetaarn_spiral_ramp": {
   "exact": {
@@ -1428,7 +1428,7 @@
    "you": "Kopenhag’ın Yuvarlak Kule’sindeki sarmal rampayı {n} kezden fazla katettin.",
    "me": "Kopenhag’ın Yuvarlak Kule’sindeki sarmal rampayı {n} kezden fazla katettim."
   },
-  "detail": "115 fitlik kuleye çıkmak için yediden fazla dönüş. Aceleleri yokmuş."
+  "detail": "35 m’lik kuleye çıkmak için yediden fazla dönüş. Aceleleri yokmuş."
  },
  "little_mermaid_stack": {
   "multiple": {
@@ -1489,7 +1489,7 @@
    "you": "{n} poronkusemadan fazla yol aldın. Biri, bir ren geyiğinin iki işeme molası arasında gittiği yol.",
    "me": "{n} poronkusemadan fazla yol aldım. Biri, bir ren geyiğinin iki işeme molası arasında gittiği yol."
   },
-  "detail": "Gerçek bir eski Fin ölçüsü: en fazla yaklaşık 4,7 mil, kötü karda daha az. Bu uygulama için hiçbir ren geyiğine danışılmadı."
+  "detail": "Gerçek bir eski Fin ölçüsü: en fazla yaklaşık 7,6 km, kötü karda daha az. Bu uygulama için hiçbir ren geyiğine danışılmadı."
  },
  "wife_carrying_track": {
   "exact": {
@@ -1516,7 +1516,7 @@
    "you": "Eş taşıma dünya şampiyonası parkurunu {n} kezden fazla katettin.",
    "me": "Eş taşıma dünya şampiyonası parkurunu {n} kezden fazla katettim."
   },
-  "detail": "832 fit, sırtta yolcuyla yaklaşık 3 fit derinliğinde bir havuz. Senin için ikisi de isteğe bağlıydı."
+  "detail": "254 m, sırtta yolcuyla yaklaşık 1 m derinliğinde bir havuz. Senin için ikisi de isteğe bağlıydı."
  },
  "helsinki_stadium_tower": {
   "exact": {
@@ -1547,7 +1547,7 @@
    "you": "Yaklaşık Helsinki Olimpiyat Stadı kulesinin yüksekliğine tırmandın.",
    "me": "Yaklaşık Helsinki Olimpiyat Stadı kulesinin yüksekliğine tırmandım."
   },
-  "detail": "239 fit: 1932 Olimpiyatları’nda erkekler cirit atmayı kazandıran atış kadar. Finler ciridi ciddiye alır."
+  "detail": "73 m: 1932 Olimpiyatları’nda erkekler cirit atmayı kazandıran atış kadar. Finler ciridi ciddiye alır."
  },
  "phone_throw_record": {
   "exact": {
@@ -1574,7 +1574,7 @@
    "you": "Cep telefonu atma dünya rekorunun mesafesini {n} kezden fazla katettin.",
    "me": "Cep telefonu atma dünya rekorunun mesafesini {n} kezden fazla katettim."
   },
-  "detail": "362 fit. Spor 2000’de Finlandiya’da başladı. Sen seninkini sıkı tut."
+  "detail": "110 m. Spor 2000’de Finlandiya’da başladı. Sen seninkini sıkı tut."
  },
  "longest_baguette": {
   "exact": {
@@ -1601,7 +1601,7 @@
    "you": "Dünyanın en uzun bagetinin boyunu uçtan uca {n} kezden fazla katettin.",
    "me": "Dünyanın en uzun bagetinin boyunu uçtan uca {n} kezden fazla katettim."
   },
-  "detail": "461 fit, 2024’te Suresnes’te pişirildi. Bisiklet sepetine sığmaz."
+  "detail": "141 m, 2024’te Suresnes’te pişirildi. Bisiklet sepetine sığmaz."
  },
  "montmartre_funicular_climb": {
   "exact": {
@@ -1686,7 +1686,7 @@
    "you": "Montréal’in yeraltı şehrini boydan boya {n} kezden fazla katettin.",
    "me": "Montréal’in yeraltı şehrini boydan boya {n} kezden fazla katettim."
   },
-  "detail": "Şubat ayıyla tanışmış insanların yaptığı yaklaşık 20 mil tünel."
+  "detail": "Şubat ayıyla tanışmış insanların yaptığı yaklaşık 32 km tünel."
  },
  "montreal_circuit_lap": {
   "exact": {

@@ -11,7 +11,7 @@
  "go.start.detail.target": "%@ od štartu. Aj ďalšie míľniky cestou sa rátajú.",
  "go.location.denied": "Poloha je vypnutá, mapa preto nie je. Vzdialenosť sa ráta z krokov.",
  "go.location.openSettings": "Otvoriť Nastavenia",
- "go.target.button.justGo": "Len tak",
+ "go.target.button.justGo": "Len vyrazte",
  "go.target.button.hint": "Vyberte cieľový míľnik.",
  "go.target.locked": "Výber cieľového míľnika je súčasťou Factum Pro.",
  "go.target.title": "Cieľový míľnik",

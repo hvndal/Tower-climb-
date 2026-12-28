@@ -24,7 +24,7 @@
    "you": "Tower Bridge’i {n} kezden fazla geçtin.",
    "me": "Tower Bridge’i {n} kezden fazla geçtim."
   },
-  "detail": "Yaklaşık 942 fit; köprüye çıkan yollar hariç."
+  "detail": "Yaklaşık 287 m; köprüye çıkan yollar hariç."
  },
  "football_pitch_lap": {
   "exact": {
@@ -78,7 +78,7 @@
    "you": "Porto’nun Dom Luís I Köprüsü’nü {n} kezden fazla geçtin.",
    "me": "Porto’nun Dom Luís I Köprüsü’nü {n} kezden fazla geçtim."
   },
-  "detail": "Bu üst kat. Alt kat yalnızca 564 fit."
+  "detail": "Bu üst kat. Alt kat yalnızca 172 m."
  },
  "running_track_lap": {
   "exact": {
@@ -159,7 +159,7 @@
    "you": "Prag’ın Karl Köprüsü’nü {n} kezden fazla geçtin.",
    "me": "Prag’ın Karl Köprüsü’nü {n} kezden fazla geçtim."
   },
-  "detail": "Prag’da Vltava’nın üzerinden yaklaşık 1.693 fit."
+  "detail": "Prag’da Vltava’nın üzerinden yaklaşık 516 m."
  },
  "colosseum_lap": {
   "exact": {
@@ -186,7 +186,7 @@
    "you": "Kolezyum’un çevresini {n} kezden fazla dolaştın.",
    "me": "Kolezyum’un çevresini {n} kezden fazla dolaştım."
   },
-  "detail": "Çevresi için yayımlanan rakamlar 1.719 ile 1.788 fit arasında."
+  "detail": "Çevresi için yayımlanan rakamlar 524 ile 545 m arasında."
  },
  "erasmus_bridge_length": {
   "exact": {
@@ -213,7 +213,7 @@
    "you": "Rotterdam’ın Erasmus Köprüsü’nü {n} kezden fazla geçtin.",
    "me": "Rotterdam’ın Erasmus Köprüsü’nü {n} kezden fazla geçtim."
   },
-  "detail": "Köprünün tamamı. Yalnızca ana açıklık 935 fit."
+  "detail": "Köprünün tamamı. Yalnızca ana açıklık 285 m."
  },
  "great_pyramid_lap": {
   "exact": {
@@ -267,7 +267,7 @@
    "you": "Kopenhag’ın Strøget caddesini {n} kezden fazla katettin.",
    "me": "Kopenhag’ın Strøget caddesini {n} kezden fazla katettim."
   },
-  "detail": "Yaklaşık 0,7 millik Kopenhag alışveriş caddesi."
+  "detail": "Yaklaşık 1,1 km’lik Kopenhag alışveriş caddesi."
  },
  "sydney_harbour_bridge_length": {
   "exact": {
@@ -294,7 +294,7 @@
    "you": "Sidney Liman Köprüsü’nü {n} kezden fazla geçtin.",
    "me": "Sidney Liman Köprüsü’nü {n} kezden fazla geçtim."
   },
-  "detail": "Köprünün tamamı. Yalnızca kemerin açıklığı 1.654 fit."
+  "detail": "Köprünün tamamı. Yalnızca kemerin açıklığı 504 m."
  },
  "la_rambla_length": {
   "exact": {
@@ -375,7 +375,7 @@
    "you": "Brooklyn Köprüsü’nü {n} kezden fazla geçtin.",
    "me": "Brooklyn Köprüsü’nü {n} kezden fazla geçtim."
   },
-  "detail": "Yaklaşık 6.020 fit; Centre Street’ten bazı ölçümler biraz daha kısa."
+  "detail": "Yaklaşık 1.835 m; Centre Street’ten bazı ölçümler biraz daha kısa."
  },
  "golden_gate_length": {
   "exact": {
@@ -429,7 +429,7 @@
    "you": "Copacabana Plajı’nı {n} kezden fazla katettin.",
    "me": "Copacabana Plajı’nı {n} kezden fazla katettim."
   },
-  "detail": "Yanındaki Leme plajı dahil. Yalnızca Copacabana yaklaşık 1,9 mil."
+  "detail": "Yanındaki Leme plajı dahil. Yalnızca Copacabana yaklaşık 3,1 km."
  },
  "oresund_bridge_length": {
   "exact": {
@@ -510,7 +510,7 @@
    "you": "Mexico City’nin Paseo de la Reforma bulvarını {n} kezden fazla katettin.",
    "me": "Mexico City’nin Paseo de la Reforma bulvarını {n} kezden fazla katettim."
   },
-  "detail": "Bulvarın tamamı. İlk proje yalnızca 2 mildi."
+  "detail": "Bulvarın tamamı. İlk proje yalnızca 3,2 km’ydi."
  },
  "seoul_city_wall_lap": {
   "exact": {
@@ -537,7 +537,7 @@
    "you": "Seul’ün eski şehir surunu {n} kezden fazla dolaştın.",
    "me": "Seul’ün eski şehir surunu {n} kezden fazla dolaştım."
   },
-  "detail": "Orijinal sur. Yaklaşık 9 mili korunmuş ya da onarılmış."
+  "detail": "Orijinal sur. Yaklaşık 14 km’si korunmuş ya da onarılmış."
  },
  "afsluitdijk_length": {
   "exact": {
@@ -564,7 +564,7 @@
    "you": "Afsluitdijk’i {n} kezden fazla geçtin.",
    "me": "Afsluitdijk’i {n} kezden fazla geçtim."
   },
-  "detail": "İki yanı su olan yaklaşık 19,9 millik set ve yol."
+  "detail": "İki yanı su olan yaklaşık 32 km’lik set ve yol."
  },
  "manhattan_lap": {
   "exact": {
@@ -622,7 +622,7 @@
    "you": "Yaklaşık Brandenburg Kapısı’nın yüksekliğine tırmandın.",
    "me": "Yaklaşık Brandenburg Kapısı’nın yüksekliğine tırmandım."
   },
-  "detail": "Tepeye yaklaşık 85 fit. Yalnızca yükseklik."
+  "detail": "Tepeye yaklaşık 26 m. Yalnızca yükseklik."
  },
  "santa_justa_height": {
   "exact": {
@@ -653,7 +653,7 @@
    "you": "Yaklaşık Lizbon’un Santa Justa Asansörü’nün yüksekliğine tırmandın.",
    "me": "Yaklaşık Lizbon’un Santa Justa Asansörü’nün yüksekliğine tırmandım."
   },
-  "detail": "148 fit, yapının toplam yüksekliği."
+  "detail": "45 m, yapının toplam yüksekliği."
  },
  "pisa_height": {
   "exact": {
@@ -715,7 +715,7 @@
    "you": "Yaklaşık Mexico City’deki Torre Latinoamericana’nın yüksekliğine tırmandın.",
    "me": "Yaklaşık Mexico City’deki Torre Latinoamericana’nın yüksekliğine tırmandım."
   },
-  "detail": "Anten dahil edilirse 597 fit."
+  "detail": "Anten dahil edilirse 182 m."
  },
  "golden_gate_tower_height": {
   "exact": {
@@ -746,7 +746,7 @@
    "you": "Yaklaşık bir Golden Gate Köprüsü kulesinin yüksekliğine tırmandın.",
    "me": "Yaklaşık bir Golden Gate Köprüsü kulesinin yüksekliğine tırmandım."
   },
-  "detail": "Sudan ölçülmüş. Yoldan 499 fit."
+  "detail": "Sudan ölçülmüş. Yoldan 152 m."
  },
  "n_seoul_tower_height": {
   "exact": {
@@ -839,7 +839,7 @@
    "you": "Yaklaşık Berlin’in TV Kulesi’nin yüksekliğine tırmandın.",
    "me": "Yaklaşık Berlin’in TV Kulesi’nin yüksekliğine tırmandım."
   },
-  "detail": "Anten dahil. Seyir katı 666 fitte."
+  "detail": "Anten dahil. Seyir katı 203 m’de."
  },
  "sugarloaf_height": {
   "exact": {
@@ -901,7 +901,7 @@
    "you": "Yaklaşık Taipei 101’in yüksekliğine tırmandın.",
    "me": "Yaklaşık Taipei 101’in yüksekliğine tırmandım."
   },
-  "detail": "Sivri tepe dahil. Çatı 1.474 fitte."
+  "detail": "Sivri tepe dahil. Çatı 449 m’de."
  },
  "preikestolen_height": {
   "exact": {
@@ -963,7 +963,7 @@
    "you": "Yaklaşık Burç Halife’nin yüksekliğine tırmandın.",
    "me": "Yaklaşık Burç Halife’nin yüksekliğine tırmandım."
   },
-  "detail": "En ucuna kadar yaklaşık 2.720 fit."
+  "detail": "En ucuna kadar yaklaşık 829 m."
  },
  "sloth_day": {
   "multiple": {
@@ -1051,7 +1051,7 @@
    "you": "{n} çita gününden fazla yol aldın.",
    "me": "{n} çita gününden fazla yol aldım."
   },
-  "detail": "Bir Kalahari araştırmasında baştan sona 6,8 milin hemen altı. Gerçek yol daha uzundu."
+  "detail": "Bir Kalahari araştırmasında baştan sona 10,9 km’nin hemen altı. Gerçek yol daha uzundu."
  },
  "polar_bear_day": {
   "exact": {
@@ -1105,14 +1105,14 @@
    "you": "{n} kısa imparator pengueni yolculuğundan fazla yürüdün.",
    "me": "{n} kısa imparator pengueni yolculuğundan fazla yürüdüm."
   },
-  "detail": "Tek yön; üstelik 75 mili bulan yolculukların kısa ucu."
+  "detail": "Tek yön; üstelik 121 km’yi bulan yolculukların kısa ucu."
  },
  "red_kangaroo_leap": {
   "multiple": {
    "you": "Bu, {n} kızıl kanguru sıçraması eder.",
    "me": "Bu, {n} kızıl kanguru sıçraması eder."
   },
-  "detail": "İri bir kızıl kanguru tek seferde 26 fit atlayabilir."
+  "detail": "İri bir kızıl kanguru tek seferde 7,9 m atlayabilir."
  },
  "giraffe_height": {
   "exact": {
@@ -1301,12 +1301,12 @@
  },
  "apollo17_rover": {
   "exact": {
-   "you": "Apollo 17’nin Ay’da sürdüğü her mili katettin.",
-   "me": "Apollo 17’nin Ay’da sürdüğü her mili katettim."
+   "you": "Apollo 17’nin Ay’da sürdüğü her kilometreyi katettin.",
+   "me": "Apollo 17’nin Ay’da sürdüğü her kilometreyi katettim."
   },
   "almost": {
-   "you": "Neredeyse Apollo 17’nin Ay’da sürdüğü her mili katettin.",
-   "me": "Neredeyse Apollo 17’nin Ay’da sürdüğü her mili katettim."
+   "you": "Neredeyse Apollo 17’nin Ay’da sürdüğü her kilometreyi katettin.",
+   "me": "Neredeyse Apollo 17’nin Ay’da sürdüğü her kilometreyi katettim."
   },
   "multiple": {
    "you": "Apollo 17’nin Ay sürüşünün tamamını {n} kez katettin.",
@@ -1317,8 +1317,8 @@
    "me": "Neredeyse Apollo 17’nin Ay sürüşünün tamamını {n} kez katettim."
   },
   "more": {
-   "you": "Apollo 17’nin Ay’da sürdüğü her mili katettin, hem de fazlasıyla.",
-   "me": "Apollo 17’nin Ay’da sürdüğü her mili katettim, hem de fazlasıyla."
+   "you": "Apollo 17’nin Ay’da sürdüğü her kilometreyi katettin, hem de fazlasıyla.",
+   "me": "Apollo 17’nin Ay’da sürdüğü her kilometreyi katettim, hem de fazlasıyla."
   },
   "more_multiple": {
    "you": "Apollo 17’nin Ay sürüşünün tamamını {n} kezden fazla katettin.",
@@ -1567,7 +1567,7 @@
    "you": "Orta sahada {n} maçtan fazla yol aldın.",
    "me": "Orta sahada {n} maçtan fazla yol aldım."
   },
-  "detail": "Bir profesyonel lig ortalaması. Stoperler yaklaşık 5,7 mil koştu."
+  "detail": "Bir profesyonel lig ortalaması. Stoperler yaklaşık 9,2 km koştu."
  },
  "tennis_match": {
   "exact": {
@@ -1621,7 +1621,7 @@
    "you": "Loch Ness’i {n} kezden fazla bir uçtan bir uca katettin.",
    "me": "Loch Ness’i {n} kezden fazla bir uçtan bir uca katettim."
   },
-  "detail": "Uçtan uca yaklaşık 22,4 mil."
+  "detail": "Uçtan uca yaklaşık 36 km."
  },
  "channel_width": {
   "exact": {

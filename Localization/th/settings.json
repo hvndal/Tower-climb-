@@ -22,7 +22,7 @@
  "settings.section.notifications": "การแจ้งเตือน",
  "settings.notifications.toggle": "สรุปประจำวัน",
  "settings.notifications.time": "เวลา",
- "settings.notifications.hide": "ซ่อนตัวเลขเมื่อล็อก",
+ "settings.notifications.hide": "ซ่อนตัวเลขเมื่อล็อค",
  "settings.notifications.denied": "การแจ้งเตือนของ Factum ถูกปิดอยู่ในการตั้งค่า iOS",
  "settings.notifications.footer": "อย่างมากวันละครั้ง และเฉพาะเมื่อมีอะไรให้ดู",
  "settings.section.runs": "การวิ่งและเดิน",

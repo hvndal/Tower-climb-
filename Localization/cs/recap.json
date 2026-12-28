@@ -37,8 +37,8 @@
  "recap.opener.day.sofar.anon.1": "Zatím máš dnes za sebou\n%@.",
  "recap.opener.day.sofar.named.2": "%1$@,\nzatím dnes: %2$@.",
  "recap.opener.day.sofar.anon.2": "Zatím dnes:\n%@.",
- "recap.opener.day.yesterday.named.1": "%1$@,\nvčera máš na kontě %2$@.",
- "recap.opener.day.yesterday.anon.1": "Včera máš na kontě\n%@.",
+ "recap.opener.day.yesterday.named.1": "%1$@,\nza včerejšek máš na kontě %2$@.",
+ "recap.opener.day.yesterday.anon.1": "Za včerejšek máš na kontě\n%@.",
  "recap.opener.day.yesterday.named.2": "%1$@,\nvčerejšek dal dohromady %2$@.",
  "recap.opener.day.yesterday.anon.2": "Včerejšek dal dohromady\n%@.",
  "recap.opener.day.earlier.named.1": "%1$@,\n%3$@: za tebou %2$@.",
@@ -156,9 +156,9 @@
  },
  "recap.number.both": {
   "plural": {
-   "one": "Pěšky. Kroky: %2$@, a %3$@ patro po schodech.",
-   "few": "Pěšky. Kroky: %2$@, a %3$@ patra po schodech.",
-   "other": "Pěšky. Kroky: %2$@, a %3$@ pater po schodech."
+   "one": "Pěšky. Kroky: %2$@. K tomu %3$@ patro po schodech.",
+   "few": "Pěšky. Kroky: %2$@. K tomu %3$@ patra po schodech.",
+   "other": "Pěšky. Kroky: %2$@. K tomu %3$@ pater po schodech."
   }
  },
  "recap.number.steps": {
@@ -184,9 +184,9 @@
  },
  "recap.number.week.both": {
   "plural": {
-   "one": "Pěšky za sedm dní. Kroky: %2$@, a %3$@ patro.",
-   "few": "Pěšky za sedm dní. Kroky: %2$@, a %3$@ patra.",
-   "other": "Pěšky za sedm dní. Kroky: %2$@, a %3$@ pater."
+   "one": "Pěšky za sedm dní. Kroky: %2$@. K tomu %3$@ patro.",
+   "few": "Pěšky za sedm dní. Kroky: %2$@. K tomu %3$@ patra.",
+   "other": "Pěšky za sedm dní. Kroky: %2$@. K tomu %3$@ pater."
   }
  },
  "recap.number.week.steps": {

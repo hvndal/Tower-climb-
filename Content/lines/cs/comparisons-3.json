@@ -23,7 +23,7 @@
    "you": "To je {n}krát skok klokana rudého.",
    "me": "To je {n}krát skok klokana rudého."
   },
-  "detail": "Velký klokan rudý přeskočí 26 stop najednou."
+  "detail": "Velký klokan rudý přeskočí 8 metrů najednou."
  },
  "blue_whale_swim": {
   "multiple": {
@@ -91,7 +91,7 @@
     }
    }
   },
-  "detail": "Měří 13 palců. Rekord jsou dvě minuty. Ani salát nebyl potřeba."
+  "detail": "Měří 33 centimetrů. Rekord jsou dvě minuty. Ani salát nebyl potřeba."
  },
  "garden_snail_day": {
   "multiple": {
@@ -137,7 +137,7 @@
    "you": "Máš za sebou víc než {n}krát poronkusema, sobí vzdálenost mezi pauzami.",
    "me": "Mám za sebou víc než {n}krát poronkusema, sobí vzdálenost mezi pauzami."
   },
-  "detail": "Skutečná stará finská míra: nanejvýš asi 4,7 míle, v hlubokém sněhu méně. Žádný sob nebyl kvůli aplikaci dotazován."
+  "detail": "Skutečná stará finská míra: nanejvýš asi 7,5 kilometru, v hlubokém sněhu méně. Žádný sob nebyl kvůli aplikaci dotazován."
  },
  "avesta_dala_horse": {
   "exact": {
@@ -210,7 +210,7 @@
    "you": "Máš za sebou zhruba výšku největšího dalarnského koníka na světě.",
    "me": "Mám za sebou zhruba výšku největšího dalarnského koníka na světě."
   },
-  "detail": "Vysoký 43 stop a váží asi 74 tun, hlavně z betonu. Ne ten, co prodávají na letišti."
+  "detail": "Vysoký 13 metrů a váží asi 67 tun, hlavně z betonu. Ne ten, co prodávají na letišti."
  },
  "neapolitan_pizzas": {
   "multiple": {
@@ -229,7 +229,7 @@
     }
    }
   },
-  "detail": "Každá má asi 14 palců, to je největší rozměr povolený pravidly. Extra velkou pravidla neznají."
+  "detail": "Každá má asi 36 centimetrů, to je největší rozměr povolený pravidly. Extra velkou pravidla neznají."
  },
  "shortest_legal_bananas": {
   "multiple": {
@@ -248,7 +248,7 @@
     }
    }
   },
-  "detail": "Každý měří 5,5 palce. Ano, pro banány existují pravidla."
+  "detail": "Každý měří 14 centimetrů. Ano, pro banány existují pravidla."
  },
  "spaghetti_end_to_end": {
   "multiple": {
@@ -267,7 +267,7 @@
     }
    }
   },
-  "detail": "Každá má 10 palců a žádná se nezlomila napůl. Nejsme barbaři."
+  "detail": "Každá má 25 centimetrů a žádná se nezlomila napůl. Nejsme barbaři."
  },
  "dna_in_one_cell": {
   "multiple": {
@@ -286,7 +286,7 @@
     }
    }
   },
-  "detail": "Asi 6,5 stopy na buňku, a buněk máš biliony. Žádný spěch."
+  "detail": "Asi 2 metry na buňku, a buněk máš biliony. Žádný spěch."
  },
  "light_microsecond": {
   "multiple": {
@@ -385,7 +385,7 @@
    "you": "Kolmo vzhůru by to bylo skoro až do vesmíru.",
    "me": "Kolmo vzhůru by to bylo skoro až do vesmíru."
   },
-  "detail": "Podle běžné definice začíná vesmír 62 mil nad zemí. Pro spoustu lidí je dál k moři."
+  "detail": "Podle běžné definice začíná vesmír 100 kilometrů nad zemí. Pro spoustu lidí je dál k moři."
  },
  "jet_cruise_altitude": {
   "exact": {
@@ -462,7 +462,7 @@
    "you": "Kolmo vzhůru by to bylo skoro v pětině cesty do vesmíru.",
    "me": "Kolmo vzhůru by to bylo skoro v pětině cesty do vesmíru."
   },
-  "detail": "Vesmír začíná asi 62 mil nad zemí. Blíž než většina víkendových výletů."
+  "detail": "Vesmír začíná asi 100 kilometrů nad zemí. Blíž než většina víkendových výletů."
  },
  "space_three_quarters": {
   "exact": {
@@ -473,7 +473,7 @@
    "you": "Kolmo vzhůru by to bylo skoro ve třech čtvrtinách cesty do vesmíru.",
    "me": "Kolmo vzhůru by to bylo skoro ve třech čtvrtinách cesty do vesmíru."
   },
-  "detail": "Vesmír začíná asi 62 mil nad zemí. Odtud je obloha skoro černá."
+  "detail": "Vesmír začíná asi 100 kilometrů nad zemí. Odtud je obloha skoro černá."
  },
  "space_tenth": {
   "exact": {
@@ -484,7 +484,7 @@
    "you": "Kolmo vzhůru by to bylo skoro v desetině cesty do vesmíru.",
    "me": "Kolmo vzhůru by to bylo skoro v desetině cesty do vesmíru."
   },
-  "detail": "Vesmír začíná asi 62 mil nad zemí. To je blíž, než by člověk řekl."
+  "detail": "Vesmír začíná asi 100 kilometrů nad zemí. To je blíž, než by člověk řekl."
  },
  "space_quarter": {
   "exact": {
@@ -495,7 +495,7 @@
    "you": "Kolmo vzhůru by to bylo skoro ve čtvrtině cesty do vesmíru.",
    "me": "Kolmo vzhůru by to bylo skoro ve čtvrtině cesty do vesmíru."
   },
-  "detail": "Vesmír začíná asi 62 mil nad zemí. Zatím žádná zácpa."
+  "detail": "Vesmír začíná asi 100 kilometrů nad zemí. Zatím žádná zácpa."
  },
  "space_third": {
   "exact": {
@@ -506,7 +506,7 @@
    "you": "Kolmo vzhůru by to bylo skoro ve třetině cesty do vesmíru.",
    "me": "Kolmo vzhůru by to bylo skoro ve třetině cesty do vesmíru."
   },
-  "detail": "Vesmír začíná asi 62 mil nad zemí. Ještě se dá otočit."
+  "detail": "Vesmír začíná asi 100 kilometrů nad zemí. Ještě se dá otočit."
  },
  "space_half": {
   "exact": {
@@ -517,7 +517,7 @@
    "you": "Kolmo vzhůru by to bylo skoro v polovině cesty do vesmíru.",
    "me": "Kolmo vzhůru by to bylo skoro v polovině cesty do vesmíru."
   },
-  "detail": "Vesmír začíná asi 62 mil nad zemí. Počasí i ptáci zůstali dole."
+  "detail": "Vesmír začíná asi 100 kilometrů nad zemí. Počasí i ptáci zůstali dole."
  },
  "highest_parachute_jump": {
   "exact": {
@@ -571,7 +571,7 @@
    "you": "Kolmo vzhůru by to bylo ve výšce nejvýš zaznamenaného ptáka a ještě kousek.",
    "me": "Kolmo vzhůru by to bylo ve výšce nejvýš zaznamenaného ptáka a ještě kousek."
   },
-  "detail": "Sup krahujový ve výšce 37 100 stop, s velmi malou konkurencí."
+  "detail": "Sup krahujový ve výšce 11 300 metrů, s velmi malou konkurencí."
  },
  "everest_height_as_distance": {
   "exact": {
@@ -598,7 +598,7 @@
    "you": "Postavená na výšku je tvoje vzdálenost vyšší než Mount Everest.",
    "me": "Postavená na výšku je moje vzdálenost vyšší než Mount Everest."
   },
-  "detail": "29 032 stop nad mořem, jak se v roce 2020 shodly Nepál a Čína."
+  "detail": "8 849 metrů nad mořem, jak se v roce 2020 shodly Nepál a Čína."
  },
  "olympus_mons_height": {
   "exact": {
@@ -648,7 +648,7 @@
    "you": "Kolmo dolů by to bylo na dně prosluněné vrstvy moře a ještě kousek.",
    "me": "Kolmo dolů by to bylo na dně prosluněné vrstvy moře a ještě kousek."
   },
-  "detail": "Pod 660 stopami je pro rostliny moc tma. Vezmi si knížku a baterku."
+  "detail": "Pod 200 metry je pro rostliny moc tma. Vezmi si knížku a baterku."
  },
  "deepest_whale_dive": {
   "exact": {
@@ -675,7 +675,7 @@
    "you": "Kolmo dolů by to bylo hlouběji, než se kdy potopila velryba.",
    "me": "Kolmo dolů by to bylo hlouběji, než se kdy potopila velryba."
   },
-  "detail": "Jeden vorvaňovec zobatý, jeden nádech, 9 816 stop. Pak se musel zase vynořit."
+  "detail": "Jeden vorvaňovec zobatý, jeden nádech, 2 992 metrů. Pak se musel zase vynořit."
  },
  "average_ocean_depth": {
   "exact": {
@@ -698,7 +698,7 @@
    "you": "Kolmo dolů je to víc než {n}krát hloubka průměrného oceánu.",
    "me": "Kolmo dolů je to víc než {n}krát hloubka průměrného oceánu."
   },
-  "detail": "Žádný oceán samozřejmě není průměrný. Ale kdyby byl, měl by 12 080 stop."
+  "detail": "Žádný oceán samozřejmě není průměrný. Ale kdyby byl, měl by 3 682 metrů."
  },
  "challenger_deep": {
   "exact": {

@@ -24,7 +24,7 @@
    "you": "Bạn đã đi qua cầu Tháp London hơn {n} lần.",
    "me": "Mình đã đi qua cầu Tháp London hơn {n} lần."
   },
-  "detail": "Khoảng 942 feet, không tính đường dẫn lên cầu."
+  "detail": "Khoảng 287 m, không tính đường dẫn lên cầu."
  },
  "football_pitch_lap": {
   "exact": {
@@ -78,7 +78,7 @@
    "you": "Bạn đã đi qua cầu Dom Luís I ở Porto hơn {n} lần.",
    "me": "Mình đã đi qua cầu Dom Luís I ở Porto hơn {n} lần."
   },
-  "detail": "Đó là tầng trên. Tầng dưới chỉ dài 564 feet."
+  "detail": "Đó là tầng trên. Tầng dưới chỉ dài 172 m."
  },
  "running_track_lap": {
   "exact": {
@@ -159,7 +159,7 @@
    "you": "Bạn đã đi qua cầu Charles ở Praha hơn {n} lần.",
    "me": "Mình đã đi qua cầu Charles ở Praha hơn {n} lần."
   },
-  "detail": "Khoảng 1.693 feet bắc qua sông Vltava ở Praha."
+  "detail": "Khoảng 516 m bắc qua sông Vltava ở Praha."
  },
  "colosseum_lap": {
   "exact": {
@@ -186,7 +186,7 @@
    "you": "Bạn đã đi hơn {n} vòng quanh Đấu trường Colosseum.",
    "me": "Mình đã đi hơn {n} vòng quanh Đấu trường Colosseum."
   },
-  "detail": "Các số liệu đã công bố về chu vi dao động từ 1.719 đến 1.788 feet."
+  "detail": "Các số liệu đã công bố về chu vi dao động từ 524 đến 545 m."
  },
  "erasmus_bridge_length": {
   "exact": {
@@ -213,7 +213,7 @@
    "you": "Bạn đã đi qua cầu Erasmus ở Rotterdam hơn {n} lần.",
    "me": "Mình đã đi qua cầu Erasmus ở Rotterdam hơn {n} lần."
   },
-  "detail": "Cả cây cầu. Riêng nhịp chính dài 935 feet."
+  "detail": "Cả cây cầu. Riêng nhịp chính dài 285 m."
  },
  "great_pyramid_lap": {
   "exact": {
@@ -267,7 +267,7 @@
    "you": "Bạn đã đi hết chiều dài phố Strøget ở Copenhagen hơn {n} lần.",
    "me": "Mình đã đi hết chiều dài phố Strøget ở Copenhagen hơn {n} lần."
   },
-  "detail": "Khoảng 0,7 dặm phố mua sắm ở Copenhagen."
+  "detail": "Khoảng 1,1 km phố mua sắm ở Copenhagen."
  },
  "sydney_harbour_bridge_length": {
   "exact": {
@@ -294,7 +294,7 @@
    "you": "Bạn đã đi qua cầu Cảng Sydney hơn {n} lần.",
    "me": "Mình đã đi qua cầu Cảng Sydney hơn {n} lần."
   },
-  "detail": "Đó là cả cây cầu. Riêng vòm cầu dài 1.654 feet."
+  "detail": "Đó là cả cây cầu. Riêng vòm cầu dài 504 m."
  },
  "la_rambla_length": {
   "exact": {
@@ -375,7 +375,7 @@
    "you": "Bạn đã đi qua cầu Brooklyn hơn {n} lần.",
    "me": "Mình đã đi qua cầu Brooklyn hơn {n} lần."
   },
-  "detail": "Khoảng 6.020 feet, dù một số cách đo từ phố Centre ngắn hơn đôi chút."
+  "detail": "Khoảng 1.835 m, dù một số cách đo từ phố Centre ngắn hơn đôi chút."
  },
  "golden_gate_length": {
   "exact": {
@@ -429,7 +429,7 @@
    "you": "Bạn đã đi hết chiều dài bãi biển Copacabana hơn {n} lần.",
    "me": "Mình đã đi hết chiều dài bãi biển Copacabana hơn {n} lần."
   },
-  "detail": "Tính cả bãi Leme kế bên. Riêng Copacabana khoảng 1,9 dặm."
+  "detail": "Tính cả bãi Leme kế bên. Riêng Copacabana khoảng 3,1 km."
  },
  "oresund_bridge_length": {
   "exact": {
@@ -510,7 +510,7 @@
    "you": "Bạn đã đi hết đại lộ Reforma ở Thành phố Mexico hơn {n} lần.",
    "me": "Mình đã đi hết đại lộ Reforma ở Thành phố Mexico hơn {n} lần."
   },
-  "detail": "Cả đại lộ. Dự án ban đầu chỉ dài 2 dặm."
+  "detail": "Cả đại lộ. Dự án ban đầu chỉ dài 3,2 km."
  },
  "seoul_city_wall_lap": {
   "exact": {
@@ -537,7 +537,7 @@
    "you": "Bạn đã đi hơn {n} vòng tường thành cổ Seoul.",
    "me": "Mình đã đi hơn {n} vòng tường thành cổ Seoul."
   },
-  "detail": "Tường thành nguyên bản. Khoảng 9 dặm đã được gìn giữ hoặc phục dựng."
+  "detail": "Tường thành nguyên bản. Khoảng 14 km đã được gìn giữ hoặc phục dựng."
  },
  "afsluitdijk_length": {
   "exact": {
@@ -564,7 +564,7 @@
    "you": "Bạn đã đi qua đê Afsluitdijk hơn {n} lần.",
    "me": "Mình đã đi qua đê Afsluitdijk hơn {n} lần."
   },
-  "detail": "Khoảng 19,9 dặm đê và đường, hai bên đều là nước."
+  "detail": "Khoảng 32 km đê và đường, hai bên đều là nước."
  },
  "manhattan_lap": {
   "exact": {
@@ -618,7 +618,7 @@
    "you": "Bạn đã leo cao bằng Cổng Brandenburg hơn {n} lần.",
    "me": "Mình đã leo cao bằng Cổng Brandenburg hơn {n} lần."
   },
-  "detail": "Khoảng 85 feet đến đỉnh. Chỉ tính chiều cao.",
+  "detail": "Khoảng 26 m đến đỉnh. Chỉ tính chiều cao.",
   "about": {
    "you": "Bạn đã leo cao xấp xỉ Cổng Brandenburg.",
    "me": "Mình đã leo cao xấp xỉ Cổng Brandenburg."
@@ -649,7 +649,7 @@
    "you": "Bạn đã leo cao bằng thang máy Santa Justa ở Lisbon hơn {n} lần.",
    "me": "Mình đã leo cao bằng thang máy Santa Justa ở Lisbon hơn {n} lần."
   },
-  "detail": "148 feet là chiều cao toàn bộ công trình.",
+  "detail": "45 m là chiều cao toàn bộ công trình.",
   "about": {
    "you": "Bạn đã leo cao xấp xỉ thang máy Santa Justa ở Lisbon.",
    "me": "Mình đã leo cao xấp xỉ thang máy Santa Justa ở Lisbon."
@@ -711,7 +711,7 @@
    "you": "Bạn đã leo cao bằng tháp Latinoamericana ở Thành phố Mexico hơn {n} lần.",
    "me": "Mình đã leo cao bằng tháp Latinoamericana ở Thành phố Mexico hơn {n} lần."
   },
-  "detail": "597 feet nếu tính cả ăng-ten.",
+  "detail": "182 m nếu tính cả ăng-ten.",
   "about": {
    "you": "Bạn đã leo cao xấp xỉ tháp Latinoamericana ở Thành phố Mexico.",
    "me": "Mình đã leo cao xấp xỉ tháp Latinoamericana ở Thành phố Mexico."
@@ -742,7 +742,7 @@
    "you": "Bạn đã leo cao bằng một tháp của cầu Cổng Vàng hơn {n} lần.",
    "me": "Mình đã leo cao bằng một tháp của cầu Cổng Vàng hơn {n} lần."
   },
-  "detail": "Đo từ mặt nước. Từ mặt đường là 499 feet.",
+  "detail": "Đo từ mặt nước. Từ mặt đường là 152 m.",
   "about": {
    "you": "Bạn đã leo cao xấp xỉ một tháp của cầu Cổng Vàng.",
    "me": "Mình đã leo cao xấp xỉ một tháp của cầu Cổng Vàng."
@@ -835,7 +835,7 @@
    "you": "Bạn đã leo cao bằng tháp truyền hình Berlin hơn {n} lần.",
    "me": "Mình đã leo cao bằng tháp truyền hình Berlin hơn {n} lần."
   },
-  "detail": "Tính cả ăng-ten. Đài quan sát ở độ cao 666 feet.",
+  "detail": "Tính cả ăng-ten. Đài quan sát ở độ cao 203 m.",
   "about": {
    "you": "Bạn đã leo cao xấp xỉ tháp truyền hình Berlin.",
    "me": "Mình đã leo cao xấp xỉ tháp truyền hình Berlin."
@@ -897,7 +897,7 @@
    "you": "Bạn đã leo cao bằng tòa Taipei 101 hơn {n} lần.",
    "me": "Mình đã leo cao bằng tòa Taipei 101 hơn {n} lần."
   },
-  "detail": "Tính cả chóp nhọn. Mái ở độ cao 1.474 feet.",
+  "detail": "Tính cả chóp nhọn. Mái ở độ cao 449 m.",
   "about": {
    "you": "Bạn đã leo cao xấp xỉ tòa Taipei 101.",
    "me": "Mình đã leo cao xấp xỉ tòa Taipei 101."
@@ -959,7 +959,7 @@
    "you": "Bạn đã leo cao bằng tòa Burj Khalifa hơn {n} lần.",
    "me": "Mình đã leo cao bằng tòa Burj Khalifa hơn {n} lần."
   },
-  "detail": "Khoảng 2.720 feet đến tận đỉnh.",
+  "detail": "Khoảng 829 m đến tận đỉnh.",
   "about": {
    "you": "Bạn đã leo cao xấp xỉ tòa Burj Khalifa.",
    "me": "Mình đã leo cao xấp xỉ tòa Burj Khalifa."
@@ -1051,7 +1051,7 @@
    "you": "Bạn đã đi được hơn {n} ngày đường của báo săn.",
    "me": "Mình đã đi được hơn {n} ngày đường của báo săn."
   },
-  "detail": "Gần 6,8 dặm từ đầu đến cuối trong một nghiên cứu ở Kalahari. Đường đi thật còn dài hơn."
+  "detail": "Gần 10,9 km từ đầu đến cuối trong một nghiên cứu ở Kalahari. Đường đi thật còn dài hơn."
  },
  "polar_bear_day": {
   "exact": {
@@ -1105,14 +1105,14 @@
    "you": "Bạn đã đi được hơn {n} chuyến ngắn của chim cánh cụt hoàng đế.",
    "me": "Mình đã đi được hơn {n} chuyến ngắn của chim cánh cụt hoàng đế."
   },
-  "detail": "Một chiều, và là mức ngắn nhất trong những chuyến dài tới 75 dặm."
+  "detail": "Một chiều, và là mức ngắn nhất trong những chuyến dài tới 121 km."
  },
  "red_kangaroo_leap": {
   "multiple": {
    "you": "Đó là {n} cú nhảy của chuột túi đỏ.",
    "me": "Đó là {n} cú nhảy của chuột túi đỏ."
   },
-  "detail": "Một con chuột túi đỏ to có thể nhảy 26 feet một lần."
+  "detail": "Một con chuột túi đỏ to có thể nhảy 7,9 m một lần."
  },
  "giraffe_height": {
   "exact": {
@@ -1301,12 +1301,12 @@
  },
  "apollo17_rover": {
   "exact": {
-   "you": "Bạn đã đi hết từng dặm Apollo 17 đã lái trên Mặt Trăng.",
-   "me": "Mình đã đi hết từng dặm Apollo 17 đã lái trên Mặt Trăng."
+   "you": "Bạn đã đi hết từng km Apollo 17 đã lái trên Mặt Trăng.",
+   "me": "Mình đã đi hết từng km Apollo 17 đã lái trên Mặt Trăng."
   },
   "almost": {
-   "you": "Bạn gần như đã đi hết từng dặm Apollo 17 đã lái trên Mặt Trăng.",
-   "me": "Mình gần như đã đi hết từng dặm Apollo 17 đã lái trên Mặt Trăng."
+   "you": "Bạn gần như đã đi hết từng km Apollo 17 đã lái trên Mặt Trăng.",
+   "me": "Mình gần như đã đi hết từng km Apollo 17 đã lái trên Mặt Trăng."
   },
   "multiple": {
    "you": "Bạn đã đi hết quãng lái xe trên Mặt Trăng của Apollo 17 {n} lần.",
@@ -1317,8 +1317,8 @@
    "me": "Mình gần như đã đi hết quãng lái xe trên Mặt Trăng của Apollo 17 {n} lần."
   },
   "more": {
-   "you": "Bạn đã đi hết từng dặm Apollo 17 đã lái trên Mặt Trăng, còn hơn thế.",
-   "me": "Mình đã đi hết từng dặm Apollo 17 đã lái trên Mặt Trăng, còn hơn thế."
+   "you": "Bạn đã đi hết từng km Apollo 17 đã lái trên Mặt Trăng, còn hơn thế.",
+   "me": "Mình đã đi hết từng km Apollo 17 đã lái trên Mặt Trăng, còn hơn thế."
   },
   "more_multiple": {
    "you": "Bạn đã đi hết quãng lái xe trên Mặt Trăng của Apollo 17 hơn {n} lần.",
@@ -1567,7 +1567,7 @@
    "you": "Bạn đã đi hết hơn {n} trận ở vị trí tiền vệ.",
    "me": "Mình đã đi hết hơn {n} trận ở vị trí tiền vệ."
   },
-  "detail": "Mức trung bình một giải chuyên nghiệp. Trung vệ đi khoảng 5,7 dặm."
+  "detail": "Mức trung bình một giải chuyên nghiệp. Trung vệ đi khoảng 9,2 km."
  },
  "tennis_match": {
   "exact": {
@@ -1621,7 +1621,7 @@
    "you": "Bạn đã đi hết hồ Loch Ness hơn {n} lần, từ đầu đến cuối.",
    "me": "Mình đã đi hết hồ Loch Ness hơn {n} lần, từ đầu đến cuối."
   },
-  "detail": "Khoảng 22,4 dặm từ đầu này đến đầu kia."
+  "detail": "Khoảng 36 km từ đầu này đến đầu kia."
  },
  "channel_width": {
   "exact": {

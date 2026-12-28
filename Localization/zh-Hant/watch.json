@@ -57,7 +57,7 @@
  "watch.run.saving": "正在儲存",
  "watch.run.paceKm": "%@/公里",
  "watch.run.paceMi": "%@/英里",
- "watch.run.noGPS": "無 GPS，按步數計算。",
+ "watch.run.noGPS": "無 GPS，按活動資料計算。",
  "watch.run.precise": "「精確位置」已關閉。",
  "watch.run.notRecording": "未存入「健康」。",
  "watch.summary.none.run": "一次跑步。",
