@@ -1,0 +1,114 @@
+name: ASC Factum Withdraw From Review
+
+# Takes the version that is waiting for review out of the queue. Submits nothing.
+on:
+  workflow_dispatch:
+  push:
+    branches:
+      - claude/friendly-cray-5ktlhp
+    paths:
+      - .github/workflows/asc-factum-withdraw.yml
+
+permissions:
+  contents: read
+
+jobs:
+  withdraw:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    env:
+      ASC_KEY_ID: ${{ secrets.ASC_KEY_ID }}
+      ASC_ISSUER_ID: ${{ secrets.ASC_ISSUER_ID }}
+      ASC_KEY_P8: ${{ secrets.ASC_KEY_P8 }}
+      APP_ID: "6852703518"
+      SUBMISSION_ID: "6232b714-e74a-45b4-a6d9-88c086e5b9f4"
+      PYTHONUNBUFFERED: "1"
+    steps:
+      - run: pip install --quiet pyjwt==2.* cryptography
+      - name: Withdraw the submission
+        run: |
+          python3 - <<'PY'
+          import base64, hashlib, json, os, pathlib, re, time, urllib.error, urllib.request
+          import jwt
+
+          raw = os.environ["ASC_KEY_P8"].strip()
+          pem = raw.replace("\\n", "\n") if "BEGIN" in raw else base64.b64decode(re.sub(r"\s+", "", raw)).decode("utf-8")
+          API = "https://api.appstoreconnect.apple.com"
+          APP_ID = os.environ["APP_ID"]
+          _tok_box = {"tok": "", "exp": 0}
+
+          def token():
+              now = int(time.time())
+              if now >= _tok_box["exp"] - 120:
+                  _tok_box["exp"] = now + 1000
+                  _tok_box["tok"] = jwt.encode(
+                      {"iss": os.environ["ASC_ISSUER_ID"], "iat": now, "exp": _tok_box["exp"], "aud": "appstoreconnect-v1"},
+                      pem, algorithm="ES256", headers={"kid": os.environ["ASC_KEY_ID"], "typ": "JWT"},
+                  )
+              return _tok_box["tok"]
+
+          def req(method, path, body=None, allow_error=False, retries=7):
+              url = path if path.startswith("http") else API + path
+              data = json.dumps(body).encode("utf-8") if body is not None else None
+              for attempt in range(retries):
+                  headers = {"Authorization": "Bearer " + token()}
+                  if data is not None:
+                      headers["Content-Type"] = "application/json"
+                  r = urllib.request.Request(url, data=data, headers=headers, method=method)
+                  try:
+                      with urllib.request.urlopen(r, timeout=90) as resp:
+                          raw_b = resp.read()
+                          return json.loads(raw_b) if raw_b else {}
+                  except urllib.error.HTTPError as e:
+                      msg = e.read().decode("utf-8", "ignore")
+                      if e.code == 429 and attempt < retries - 1:
+                          ra = e.headers.get("Retry-After")
+                          wait = int(ra) + 2 if (ra and ra.isdigit()) else min(65, 10 * (attempt + 1))
+                          print(f"  [429] {method} {path[:70]} sleep {wait}s")
+                          time.sleep(wait)
+                          continue
+                      if e.code in (500, 502, 503, 504) and attempt < retries - 1:
+                          time.sleep(2 ** attempt + 2)
+                          continue
+                      if allow_error:
+                          return {"_error": e.code, "_msg": msg[:600]}
+                      raise RuntimeError(f"{method} {path}: HTTP {e.code} {msg[:900]}")
+                  except Exception as e:
+                      if attempt < retries - 1:
+                          time.sleep(2 ** attempt + 2)
+                          continue
+                      if allow_error:
+                          return {"_error": -1, "_msg": str(e)}
+                      raise
+
+          def get_all(path):
+              out, url = [], path
+              while url:
+                  d = req("GET", url)
+                  out.extend(d.get("data", []))
+                  url = d.get("links", {}).get("next")
+              return out
+
+          def show(label):
+              for v in get_all(f"/v1/apps/{APP_ID}/appStoreVersions?filter[platform]=IOS&limit=5"):
+                  print(label, "version", v["attributes"]["versionString"], v["attributes"]["appStoreState"])
+              for b in req("GET", f"/v1/builds?filter[app]={APP_ID}&sort=-uploadedDate&limit=3")["data"]:
+                  print(label, "build", b["attributes"]["version"], b["attributes"]["processingState"])
+
+          show("before")
+          sid = os.environ["SUBMISSION_ID"]
+          sub = req("GET", f"/v1/reviewSubmissions/{sid}")["data"]["attributes"]
+          print("submission", sub.get("state"), sub.get("submittedDate"))
+          for item in get_all(f"/v1/reviewSubmissions/{sid}/items?limit=20"):
+              print("  item", item["attributes"].get("state"), [k for k, r in item.get("relationships", {}).items() if r.get("data")])
+          if sub.get("state") != "WAITING_FOR_REVIEW":
+              raise SystemExit(f"Not waiting for review (state {sub.get('state')}); nothing changed.")
+          req("PATCH", f"/v1/reviewSubmissions/{sid}", {"data": {"type": "reviewSubmissions", "id": sid, "attributes": {"canceled": True}}})
+          for _ in range(30):
+              time.sleep(10)
+              state = req("GET", f"/v1/reviewSubmissions/{sid}")["data"]["attributes"]["state"]
+              print("submission now", state)
+              if state not in ("CANCELING", "WAITING_FOR_REVIEW"):
+                  break
+          show("after")
+          PY

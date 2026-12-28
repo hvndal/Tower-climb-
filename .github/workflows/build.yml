@@ -2,6 +2,8 @@ name: build
 on:
   push:
     branches: ['claude/**', main]
+    # App Store Connect jobs change nothing in the app, so they need no new build.
+    paths-ignore: ['.github/workflows/asc-factum-*.yml']
   workflow_dispatch:
 permissions:
   contents: read
