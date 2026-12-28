@@ -210,7 +210,11 @@ jobs:
                               "type": "appCustomProductPageVersions", "id": vid}}}}}, allow_error=True)
                       lid = r.get("data", {}).get("id")
                   if "_error" in r or not lid:
-                      failures.append(f"{name} {code}: text refused: {r.get('_msg', '')[:200]}")
+                      try:
+                          why = "; ".join(e.get("detail", "") for e in json.loads(r.get("_msg", ""))["errors"])
+                      except (ValueError, KeyError):
+                          why = r.get("_msg", "")
+                      failures.append(f"{name} {code}: text refused: {why[:300]}")
                       continue
                   root = ASSETS / "cpp" if stem == "en-US" else ASSETS / "cpp-localized" / stem
                   files = sorted((root / folder).glob("*.jpg"))
