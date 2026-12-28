@@ -32,8 +32,22 @@ public struct LimeHeadline: View {
         let longest = text.split(whereSeparator: { $0.isWhitespace || $0 == "-" }).map(\.count).max() ?? 0
         // Fewer letters fit on a line once the text is at an accessibility size.
         let fits = typeSize.isAccessibilitySize ? 8 : 11
-        guard text.contains(" "), longest > fits, longest <= 24 else { return spec }
+        guard text.contains(" ") || !Self.wrapsAnywhere(text), longest > fits, longest <= 24 else { return spec }
         return spec.sized(spec.size * max(Double(fits) / Double(longest), 0.6))
+    }
+
+    /// Chinese, Japanese, Thai, Lao, Myanmar and Khmer, which wrap without spaces. A single German
+    /// word with its full stop, such as "zurückgelegt.", does not.
+    private static func wrapsAnywhere(_ text: String) -> Bool {
+        text.unicodeScalars.contains {
+            switch $0.value {
+            case 0x0E00...0x0EFF, 0x1000...0x109F, 0x1780...0x17FF, 0x2E80...0x9FFF, 0xF900...0xFAFF,
+                0xFF00...0xFFEF:
+                true
+            default:
+                false
+            }
+        }
     }
 
     private var attributed: AttributedString {

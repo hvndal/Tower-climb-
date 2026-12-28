@@ -234,6 +234,8 @@ struct GoProgressLine: View {
         }
         .frame(height: 6)
         .animation(reduceMotion ? nil : .linear(duration: 1), value: fraction)
+        // The fill animates only its length: without this it also glides after a track that moved.
+        .geometryGroup()
         .accessibilityHidden(true)
     }
 }
