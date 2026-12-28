@@ -1,0 +1,114 @@
+name: preview video
+
+# Records the simulator while a few UI tests walk through the app. Run by changing this file.
+on:
+  workflow_dispatch:
+  push:
+    branches: ['claude/**']
+    paths:
+      - .github/workflows/preview-video.yml
+
+permissions:
+  contents: read
+
+jobs:
+  record:
+    runs-on: xcode-27
+    timeout-minutes: 75
+    steps:
+      - uses: actions/checkout@v7
+
+      - name: Select Xcode 27.2
+        run: |
+          sudo xcode-select -s /Applications/Xcode_27.2.app
+          mkdir -p build/logs
+          xcodebuild -version
+          swift --version
+
+      - name: Install XcodeGen
+        run: brew install xcodegen
+
+      - name: Metal toolchain
+        run: |
+          xcrun --sdk iphonesimulator metal --version > build/logs/metal.log 2>&1 ||
+            xcodebuild -downloadComponent MetalToolchain >> build/logs/metal.log 2>&1 ||
+            tail -20 build/logs/metal.log
+
+      - name: String catalogs
+        run: |
+          status=0
+          python3 scripts/build_strings.py > build/logs/strings.log 2>&1 || status=$?
+          python3 scripts/ci.py words >> build/logs/strings.log 2>&1 || status=$?
+          cat build/logs/strings.log
+          exit $status
+
+      - name: Generate project
+        id: generate
+        run: |
+          status=0
+          xcodegen generate > build/logs/xcodegen.log 2>&1 || status=$?
+          cat build/logs/xcodegen.log
+          exit $status
+
+      - name: Boot the simulator
+        id: simulator
+        if: ${{ !cancelled() && steps.generate.outcome == 'success' }}
+        run: |
+          UDID=$(python3 scripts/ci.py simulator large)
+          echo "udid=$UDID" >> "$GITHUB_OUTPUT"
+          xcrun simctl bootstatus "$UDID" -b > build/logs/simulator.log 2>&1
+          tail -n 5 build/logs/simulator.log
+
+      - name: Build app and UI tests
+        id: build_tests
+        if: ${{ !cancelled() && steps.generate.outcome == 'success' }}
+        run: |
+          status=0
+          xcodebuild build-for-testing -project Factum.xcodeproj -scheme Factum \
+            -IDEBuildingContinueBuildingAfterErrors=YES \
+            -destination "platform=iOS Simulator,id=${{ steps.simulator.outputs.udid }}" \
+            -derivedDataPath build/dd CODE_SIGNING_ALLOWED=NO > build/logs/test-build.log 2>&1 || status=$?
+          tail -n 25 build/logs/test-build.log
+          exit $status
+
+      - name: Warm up StoreKit testing
+        if: ${{ !cancelled() && steps.build_tests.outcome == 'success' }}
+        continue-on-error: true
+        timeout-minutes: 10
+        run: |
+          xcodebuild test-without-building -project Factum.xcodeproj -scheme Factum \
+            -destination "platform=iOS Simulator,id=${{ steps.simulator.outputs.udid }}" \
+            -parallel-testing-enabled NO \
+            -test-timeouts-enabled YES -default-test-execution-time-allowance 120 \
+            '-only-testing:FactumTests/PurchaseTests/buyingAProductTheWayTheAppDoes()' \
+            -derivedDataPath build/dd > build/logs/storekit-warmup.log 2>&1
+
+      - name: Record
+        run: |
+          UDID=${{ steps.simulator.outputs.udid }}
+          mkdir -p build/video
+          xcrun simctl io "$UDID" recordVideo --codec=h264 --force build/video/app.mp4 &
+          REC=$!
+          T=FactumUITests/ScreenshotTests
+          xcodebuild test-without-building -project Factum.xcodeproj -scheme Factum \
+            -destination "platform=iOS Simulator,id=$UDID" \
+            -parallel-testing-enabled NO \
+            -test-timeouts-enabled YES -default-test-execution-time-allowance 600 \
+            -only-testing:$T/testOnboardingAndFirstReveal \
+            -only-testing:$T/testTodayRevealAndRest \
+            -only-testing:$T/testYourDayCards \
+            -only-testing:$T/testSimulatedRunToFinish \
+            -only-testing:$T/testCollectionAndDetail \
+            -derivedDataPath build/dd > build/logs/record.log 2>&1 || true
+          kill -INT $REC
+          wait $REC || true
+          ls -la build/video
+
+      - name: Upload video
+        if: always()
+        uses: actions/upload-artifact@v7
+        with:
+          name: preview-video
+          path: |
+            build/video
+            build/logs/record.log
