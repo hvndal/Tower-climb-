@@ -1,0 +1,1652 @@
+{
+ "en-US": {
+  "headlines": {
+   "run": [
+    "Count down to the [[next feat]]",
+    "Reach landmarks [[mid-run]]",
+    "See your [[route map]] after"
+   ],
+   "steps": [
+    "Your [[steps and miles]] today",
+    "A [[weekly recap]] in real scale",
+    "Numbers that [[mean something]]"
+   ],
+   "stairs": [
+    "Your stairs, stacked into [[landmarks]]",
+    "Every feat shows its [[real source]]",
+    "Keep every [[feat you match]]"
+   ]
+  },
+  "promo": {
+   "run": "Start a GPS run or walk, count down to the next real feat and see your route on a map when you finish.",
+   "steps": "Your steps and miles from Apple Health, put next to a real feat. Wheelchair mode counts pushes.",
+   "stairs": "Climb 16 flights and you did a Colosseum. See which real height or landmark your stairs add up to."
+  },
+  "keywords": {
+   "run": [
+    "jogging",
+    "marathon",
+    "route",
+    "map",
+    "hike"
+   ],
+   "steps": [
+    "counter",
+    "mile",
+    "distance",
+    "wheelchair",
+    "widget"
+   ],
+   "stairs": [
+    "floor",
+    "climb",
+    "flight",
+    "landmark"
+   ]
+  }
+ },
+ "en-GB": {
+  "headlines": {
+   "run": [
+    "Count down to the [[next feat]]",
+    "Reach landmarks [[mid-run]]",
+    "See your [[route map]] after"
+   ],
+   "steps": [
+    "Your [[steps and miles]] today",
+    "A [[weekly recap]] in real scale",
+    "Numbers that [[mean something]]"
+   ],
+   "stairs": [
+    "Your stairs, stacked into [[landmarks]]",
+    "Every feat shows its [[real source]]",
+    "Keep every [[feat you match]]"
+   ]
+  },
+  "promo": {
+   "run": "Start a GPS run or walk, count down to the next real feat and see your route on a map when you finish.",
+   "steps": "Your steps and miles from Apple Health, put next to a real feat. Wheelchair mode counts pushes.",
+   "stairs": "Climb 16 flights and you did a Colosseum. See which real height or landmark your stairs add up to."
+  },
+  "keywords": {
+   "run": [
+    "jogging",
+    "marathon",
+    "hike",
+    "stroll",
+    "ramble",
+    "trail",
+    "sair",
+    "daur"
+   ],
+   "steps": [
+    "distance",
+    "mile"
+   ],
+   "stairs": [
+    "stair",
+    "floor",
+    "climb",
+    "landmark"
+   ]
+  }
+ },
+ "en-CA": {
+  "headlines": {
+   "run": [
+    "Count down to the [[next feat]]",
+    "Reach landmarks [[mid-run]]",
+    "See your [[route map]] after"
+   ],
+   "steps": [
+    "Your [[steps and distance]] today",
+    "A [[weekly recap]] in real scale",
+    "Numbers that [[mean something]]"
+   ],
+   "stairs": [
+    "Your stairs, stacked into [[landmarks]]",
+    "Every feat shows its [[real source]]",
+    "Keep every [[feat you match]]"
+   ]
+  },
+  "promo": {
+   "run": "Start a GPS run or walk, count down to the next real feat and see your route on a map when you finish.",
+   "steps": "Your steps and kilometres from Apple Health, put next to a real feat. Wheelchair mode counts pushes.",
+   "stairs": "Climb 16 flights of stairs and you did a Colosseum. See which real height or landmark your stairs add up to."
+  },
+  "keywords": {
+   "run": [
+    "jogging",
+    "hike",
+    "marathon",
+    "trail",
+    "route",
+    "sair",
+    "daur",
+    "pace"
+   ],
+   "steps": [
+    "kilometre",
+    "distance"
+   ],
+   "stairs": [
+    "landmark",
+    "floor",
+    "climb"
+   ]
+  }
+ },
+ "en-AU": {
+  "headlines": {
+   "run": [
+    "Count down to the [[next feat]]",
+    "Reach landmarks [[mid-run]]",
+    "See your [[route map]] after"
+   ],
+   "steps": [
+    "Your [[steps and distance]] today",
+    "A [[weekly recap]] in real scale",
+    "Numbers that [[mean something]]"
+   ],
+   "stairs": [
+    "Your stairs, stacked into [[landmarks]]",
+    "Every feat shows its [[real source]]",
+    "Keep every [[feat you match]]"
+   ]
+  },
+  "promo": {
+   "run": "Start a GPS run or walk, count down to the next real feat and see your route on a map when you finish.",
+   "steps": "Your steps and kilometres from Apple Health, put next to a real feat. Wheelchair mode counts pushes.",
+   "stairs": "Climb 16 flights of stairs and you've done a Colosseum. See which real height or landmark your stair climbs add up to."
+  },
+  "keywords": {
+   "run": [
+    "bushwalk",
+    "jogging",
+    "hike",
+    "marathon",
+    "route",
+    "pace",
+    "trail"
+   ],
+   "steps": [
+    "kilometre",
+    "distance"
+   ],
+   "stairs": [
+    "landmark",
+    "floor",
+    "climb"
+   ]
+  }
+ },
+ "ja": {
+  "headlines": {
+   "run": [
+    "[[次の偉業]]までカウントダウン",
+    "走りながら[[名所]]に到達",
+    "走った後は[[ルートを地図]]で"
+   ],
+   "steps": [
+    "今日の[[歩数と距離]]",
+    "[[週のまとめ]]を実物と比べて",
+    "数字に[[意味]]が生まれる"
+   ],
+   "stairs": [
+    "階段が積み重なり[[名所]]に",
+    "どの偉業にも[[出典を明記]]",
+    "[[達成した偉業]]はすべて残る"
+   ]
+  },
+  "promo": {
+   "run": "GPSでランやウォークを始め、次の実在の偉業までカウントダウン。終了後はルートを地図で確認できます。",
+   "steps": "Appleの「ヘルスケア」の歩数と距離を、実在の偉業と並べて表示。車いすモードではこいだ回数を数えます。",
+   "stairs": "16階分の階段を上れば、コロッセオ1つ分。あなたの階段が、実在のどの高さや名所に並ぶかを見てみましょう。"
+  },
+  "keywords": {
+   "run": [
+    "ウォーキング",
+    "ジョギング",
+    "マラソン",
+    "trail",
+    "pace"
+   ],
+   "steps": [
+    "距離測定"
+   ],
+   "stairs": [
+    "階段昇降",
+    "世界遺産"
+   ]
+  }
+ },
+ "ko": {
+  "headlines": {
+   "run": [
+    "[[다음 위업]]까지 카운트다운",
+    "달리는 중에 [[명소]] 도달",
+    "끝나면 [[경로 지도]] 확인"
+   ],
+   "steps": [
+    "오늘의 [[걸음수와 거리]]",
+    "실물과 견주는 [[주간 요약]]",
+    "[[의미]]가 생기는 숫자"
+   ],
+   "stairs": [
+    "오른 계단이 [[명소]]로 쌓여요",
+    "모든 위업에 [[실제 출처]] 표시",
+    "[[달성한 위업]]을 모두 간직해요"
+   ]
+  },
+  "promo": {
+   "run": "GPS로 달리거나 걸으며 다음 실제 위업까지 카운트다운하세요. 끝나면 지도에서 내 경로를 볼 수 있어요.",
+   "steps": "Apple 건강의 걸음수와 거리를 실제 위업과 나란히 보여 줘요. 휠체어 모드에서는 밀기 횟수를 셉니다.",
+   "stairs": "계단 16층을 오르면 콜로세움 하나를 해낸 거예요. 내가 오른 계단이 어떤 실제 높이나 명소와 맞먹는지 확인해 보세요."
+  },
+  "keywords": {
+   "run": [
+    "조깅코스",
+    "마라톤",
+    "trail",
+    "pace"
+   ],
+   "steps": [
+    "걷기운동",
+    "거리측정",
+    "워킹일지"
+   ],
+   "stairs": [
+    "랜드마크",
+    "summit"
+   ]
+  }
+ },
+ "de": {
+  "headlines": {
+   "run": [
+    "Countdown zur [[nächsten Leistung]]",
+    "Erreiche Wahrzeichen [[mitten im Lauf]]",
+    "Sieh danach deine [[Route auf der Karte]]"
+   ],
+   "steps": [
+    "Deine [[Schritte und deine Strecke]] heute",
+    "Dein [[Wochenrückblick]] in echten Maßstäben",
+    "Zahlen, die [[etwas bedeuten]]"
+   ],
+   "stairs": [
+    "Deine Treppen werden zu [[Wahrzeichen]]",
+    "Jede Leistung zeigt ihre [[echte Quelle]]",
+    "Behalte jede [[erreichte Leistung]]"
+   ]
+  },
+  "promo": {
+   "run": "Starte einen Lauf oder Spaziergang mit GPS, zähle zur nächsten echten Leistung herunter und sieh danach deine Route auf der Karte.",
+   "steps": "Deine Schritte und Kilometer aus Apple Health neben einer echten Leistung. Der Rollstuhlmodus zählt Anschübe.",
+   "stairs": "16 Stockwerke, und du hast ein Kolosseum geschafft. Sieh, welcher echten Höhe oder welchem Wahrzeichen deine Treppen entsprechen."
+  },
+  "keywords": {
+   "run": [
+    "spazieren",
+    "wandern",
+    "strecke",
+    "marathon",
+    "route"
+   ],
+   "steps": [
+    "pedometer",
+    "schritte",
+    "distanz",
+    "kilometer"
+   ],
+   "stairs": [
+    "stockwerke"
+   ]
+  }
+ },
+ "fr-FR": {
+  "headlines": {
+   "run": [
+    "Compte à rebours jusqu'au [[prochain exploit]]",
+    "Des monuments atteints [[en pleine course]]",
+    "À la fin, votre [[parcours sur la carte]]"
+   ],
+   "steps": [
+    "Vos [[pas et votre distance]] du jour",
+    "Un [[bilan hebdo]] à l'échelle du réel",
+    "Des chiffres qui [[veulent dire quelque chose]]"
+   ],
+   "stairs": [
+    "Vos étages, empilés en [[monuments]]",
+    "Chaque exploit cite sa [[vraie source]]",
+    "Gardez chaque [[exploit accompli]]"
+   ]
+  },
+  "promo": {
+   "run": "Lancez une course ou une marche GPS, suivez le compte à rebours jusqu'au prochain exploit réel et voyez votre parcours sur une carte à la fin.",
+   "steps": "Vos pas et votre distance issus de Santé d'Apple, comparés à un exploit réel. Le mode fauteuil roulant compte les poussées.",
+   "stairs": "Montez 16 étages et vous avez fait un Colisée. Voyez à quelle hauteur ou à quel monument réel vos étages correspondent."
+  },
+  "keywords": {
+   "run": [
+    "running",
+    "jogging",
+    "marathon",
+    "parcours",
+    "carte",
+    "randonnée"
+   ],
+   "steps": [
+    "distance",
+    "kilomètre"
+   ],
+   "stairs": [
+    "escalier",
+    "étage",
+    "monument"
+   ]
+  }
+ },
+ "fr-CA": {
+  "headlines": {
+   "run": [
+    "Décompte jusqu'au [[prochain exploit]]",
+    "Atteignez des monuments [[en courant]]",
+    "Voyez ensuite votre [[trajet sur la carte]]"
+   ],
+   "steps": [
+    "Vos [[pas et votre distance]] du jour",
+    "Un [[bilan hebdo]] à l'échelle du réel",
+    "Des chiffres qui [[veulent dire quelque chose]]"
+   ],
+   "stairs": [
+    "Vos escaliers, empilés en [[monuments]]",
+    "Chaque exploit indique sa [[vraie source]]",
+    "Gardez chaque [[exploit accompli]]"
+   ]
+  },
+  "promo": {
+   "run": "Partez courir ou marcher avec le GPS, suivez le décompte jusqu'au prochain exploit réel et voyez votre trajet sur une carte à la fin.",
+   "steps": "Vos pas et votre distance tirés de Santé d'Apple, comparés à un exploit réel. Le mode fauteuil roulant compte les poussées.",
+   "stairs": "Montez 16 étages et vous avez fait un Colisée. Voyez à quelle hauteur ou à quel monument réel vos escaliers correspondent."
+  },
+  "keywords": {
+   "run": [
+    "jogging",
+    "courir",
+    "sentier",
+    "plein air",
+    "marathon",
+    "trajet"
+   ],
+   "steps": [
+    "distance",
+    "kilomètre"
+   ],
+   "stairs": [
+    "escalier",
+    "étage",
+    "monument"
+   ]
+  }
+ },
+ "it": {
+  "headlines": {
+   "run": [
+    "Conto alla rovescia verso la [[prossima impresa]]",
+    "Raggiungi monumenti [[mentre corri]]",
+    "Alla fine, il [[percorso sulla mappa]]"
+   ],
+   "steps": [
+    "I tuoi [[passi e la distanza]] di oggi",
+    "Un [[riepilogo settimanale]] in scala reale",
+    "Numeri che [[dicono qualcosa]]"
+   ],
+   "stairs": [
+    "Le tue scale diventano [[monumenti]]",
+    "Ogni impresa mostra la sua [[fonte reale]]",
+    "Conserva ogni [[impresa compiuta]]"
+   ]
+  },
+  "promo": {
+   "run": "Inizia una corsa o camminata con GPS, segui il conto alla rovescia fino alla prossima impresa reale e alla fine vedi il percorso sulla mappa.",
+   "steps": "Passi e distanza da Salute di Apple, accanto a un'impresa reale. La modalità carrozzina conta le spinte.",
+   "stairs": "Sali 16 piani e hai fatto un Colosseo. Scopri a quale altezza o monumento reale corrispondono le tue scale."
+  },
+  "keywords": {
+   "run": [
+    "running",
+    "jogging",
+    "maratona",
+    "percorso",
+    "passeggiata",
+    "mappa"
+   ],
+   "steps": [
+    "distanza",
+    "chilometri"
+   ],
+   "stairs": [
+    "scale",
+    "piani",
+    "monumento"
+   ]
+  }
+ },
+ "es-ES": {
+  "headlines": {
+   "run": [
+    "Cuenta atrás hasta la [[próxima hazaña]]",
+    "Alcanza hitos [[en plena carrera]]",
+    "Al terminar, tu [[ruta en el mapa]]"
+   ],
+   "steps": [
+    "Tus [[pasos y tu distancia]] de hoy",
+    "Un [[resumen semanal]] a escala real",
+    "Cifras que [[dicen algo]]"
+   ],
+   "stairs": [
+    "Tus escaleras, apiladas en [[monumentos]]",
+    "Cada hazaña muestra su [[fuente real]]",
+    "Guarda cada [[hazaña que logres]]"
+   ]
+  },
+  "promo": {
+   "run": "Sal a correr o andar con GPS, sigue la cuenta atrás hasta la siguiente hazaña real y, al terminar, mira tu ruta en el mapa.",
+   "steps": "Tus pasos y distancia de Salud de Apple, junto a una hazaña real. El modo silla de ruedas cuenta impulsos.",
+   "stairs": "Sube 16 plantas y habrás hecho un Coliseo. Descubre a qué altura o monumento real equivalen las escaleras que subes."
+  },
+  "keywords": {
+   "run": [
+    "andar",
+    "caminar",
+    "running",
+    "carrera",
+    "maratón",
+    "paseo",
+    "senderismo"
+   ],
+   "steps": [
+    "distancia",
+    "kilómetros"
+   ],
+   "stairs": [
+    "escaleras",
+    "plantas"
+   ]
+  }
+ },
+ "es-MX": {
+  "headlines": {
+   "run": [
+    "Cuenta regresiva a la [[próxima hazaña]]",
+    "Alcanza hitos [[mientras corres]]",
+    "Al terminar, tu [[ruta en el mapa]]"
+   ],
+   "steps": [
+    "Tus [[pasos y tu distancia]] de hoy",
+    "Un [[resumen semanal]] a escala real",
+    "Números que [[sí dicen algo]]"
+   ],
+   "stairs": [
+    "Tus escaleras, apiladas en [[monumentos]]",
+    "Cada hazaña muestra su [[fuente real]]",
+    "Guarda cada [[hazaña que logres]]"
+   ]
+  },
+  "promo": {
+   "run": "Sal a correr o caminar con GPS, sigue la cuenta regresiva hasta la próxima hazaña real y, al terminar, ve tu ruta en el mapa.",
+   "steps": "Tus pasos y distancia de Salud de Apple, junto a una hazaña real. El modo silla de ruedas cuenta impulsos.",
+   "stairs": "Sube 16 pisos y habrás hecho un Coliseo. Descubre a qué altura o monumento real equivalen las escaleras que subes."
+  },
+  "keywords": {
+   "run": [
+    "trotar",
+    "gps",
+    "maratón",
+    "ruta",
+    "corredor",
+    "mapa"
+   ],
+   "steps": [
+    "distancia",
+    "kilómetros",
+    "cuentapasos"
+   ],
+   "stairs": [
+    "escaleras",
+    "pisos",
+    "monumento"
+   ]
+  }
+ },
+ "pt-BR": {
+  "headlines": {
+   "run": [
+    "Contagem até o [[próximo feito]]",
+    "Alcance marcos [[durante a corrida]]",
+    "No fim, seu [[percurso no mapa]]"
+   ],
+   "steps": [
+    "Seus [[passos e sua distância]] de hoje",
+    "Um [[resumo semanal]] em escala real",
+    "Números que [[dizem alguma coisa]]"
+   ],
+   "stairs": [
+    "Suas escadas, empilhadas em [[monumentos]]",
+    "Cada feito mostra sua [[fonte real]]",
+    "Guarde cada [[feito que alcançar]]"
+   ]
+  },
+  "promo": {
+   "run": "Comece uma corrida ou caminhada com GPS, acompanhe a contagem até o próximo feito real e, no fim, veja o percurso no mapa.",
+   "steps": "Seus passos e distância do app Saúde da Apple, ao lado de um feito real. O modo cadeira de rodas conta impulsos.",
+   "stairs": "Suba 16 andares e você fez um Coliseu. Veja a qual altura ou monumento real as suas escadas correspondem."
+  },
+  "keywords": {
+   "run": [
+    "correr",
+    "gps",
+    "maratona",
+    "percurso",
+    "trilha",
+    "mapa"
+   ],
+   "steps": [
+    "distância",
+    "quilômetros"
+   ],
+   "stairs": [
+    "escada",
+    "andares",
+    "monumento"
+   ]
+  }
+ },
+ "pt-PT": {
+  "headlines": {
+   "run": [
+    "Contagem até ao [[próximo feito]]",
+    "Alcance marcos [[em plena corrida]]",
+    "No fim, veja o [[percurso no mapa]]"
+   ],
+   "steps": [
+    "Os seus [[passos e distância]] de hoje",
+    "Um [[resumo semanal]] à escala real",
+    "Números que [[dizem alguma coisa]]"
+   ],
+   "stairs": [
+    "As suas escadas, empilhadas em [[monumentos]]",
+    "Cada feito mostra a sua [[fonte real]]",
+    "Guarde cada [[feito que alcançar]]"
+   ]
+  },
+  "promo": {
+   "run": "Comece uma corrida ou caminhada com GPS, siga a contagem até ao próximo feito real e, no fim, veja o percurso no mapa.",
+   "steps": "Os seus passos e distância da app Saúde da Apple, junto a um feito real. O modo cadeira de rodas conta impulsos.",
+   "stairs": "Suba 16 pisos e fez um Coliseu. Veja a que altura ou monumento real correspondem as suas escadas."
+  },
+  "keywords": {
+   "run": [
+    "andar",
+    "gps",
+    "maratona",
+    "percurso",
+    "trilho",
+    "passeio",
+    "mapa"
+   ],
+   "steps": [
+    "distância",
+    "quilómetros"
+   ],
+   "stairs": [
+    "escadas",
+    "pisos",
+    "monumento"
+   ]
+  }
+ },
+ "nl": {
+  "headlines": {
+   "run": [
+    "Tel af naar de [[volgende prestatie]]",
+    "Bereik bekende plekken [[onderweg]]",
+    "Zie daarna je [[route op de kaart]]"
+   ],
+   "steps": [
+    "Je [[stappen en afstand]] vandaag",
+    "Je [[weekoverzicht]] in echte verhoudingen",
+    "Cijfers die [[iets betekenen]]"
+   ],
+   "stairs": [
+    "Je trappen worden [[bekende bouwwerken]]",
+    "Bij elke prestatie staat de [[echte bron]]",
+    "Bewaar elke [[behaalde prestatie]]"
+   ]
+  },
+  "promo": {
+   "run": "Start een loop of wandeling met GPS, tel af naar de volgende echte prestatie en zie na afloop je route op de kaart.",
+   "steps": "Je stappen en kilometers uit Apple Gezondheid naast een echte prestatie. De rolstoelmodus telt duwslagen.",
+   "stairs": "Beklim 16 verdiepingen en je hebt een Colosseum gedaan. Zie bij welke echte hoogte of bekende plek je trappen uitkomen."
+  },
+  "keywords": {
+   "run": [
+    "rennen",
+    "joggen",
+    "marathon",
+    "route",
+    "kaart",
+    "trail"
+   ],
+   "steps": [
+    "stappen",
+    "afstand",
+    "kilometer",
+    "pedometer"
+   ],
+   "stairs": [
+    "trappen",
+    "verdiepingen"
+   ]
+  }
+ },
+ "sv": {
+  "headlines": {
+   "run": [
+    "Räkna ner till [[nästa bedrift]]",
+    "Nå landmärken [[mitt i rundan]]",
+    "Se din [[rutt på kartan]] efteråt"
+   ],
+   "steps": [
+    "Dina [[steg och din sträcka]] i dag",
+    "En [[veckoöversikt]] i verklig skala",
+    "Siffror som [[betyder något]]"
+   ],
+   "stairs": [
+    "Dina trappor blir till [[landmärken]]",
+    "Varje bedrift visar sin [[riktiga källa]]",
+    "Spara varje [[bedrift du klarar]]"
+   ]
+  },
+  "promo": {
+   "run": "Starta en löprunda eller promenad med GPS, räkna ner till nästa verkliga bedrift och se rutten på kartan när du är klar.",
+   "steps": "Dina steg och kilometer från Apple Hälsa bredvid en verklig bedrift. Rullstolsläget räknar armtag.",
+   "stairs": "Gå 16 våningar och du har gjort ett Colosseum. Se vilken verklig höjd eller vilket landmärke dina trappor motsvarar."
+  },
+  "keywords": {
+   "run": [
+    "springa",
+    "jogga",
+    "maraton",
+    "rutt",
+    "vandring",
+    "karta",
+    "trail"
+   ],
+   "steps": [
+    "steg",
+    "distans",
+    "kilometer",
+    "pedometer"
+   ],
+   "stairs": [
+    "våningar"
+   ]
+  }
+ },
+ "no": {
+  "headlines": {
+   "run": [
+    "Tell ned til [[neste bragd]]",
+    "Nå landemerker [[midt i løpeturen]]",
+    "Se [[ruten på kartet]] etterpå"
+   ],
+   "steps": [
+    "Dagens [[skritt og distanse]]",
+    "En [[ukesoppsummering]] i virkelig målestokk",
+    "Tall som [[betyr noe]]"
+   ],
+   "stairs": [
+    "Trappene dine blir til [[landemerker]]",
+    "Hver bragd viser sin [[ekte kilde]]",
+    "Ta vare på hver [[bragd du klarer]]"
+   ]
+  },
+  "promo": {
+   "run": "Start en løpetur eller gåtur med GPS, tell ned til neste virkelige bragd og se ruten på kartet når du er ferdig.",
+   "steps": "Skritt og kilometer fra Apple Helse, satt ved siden av en virkelig bragd. Rullestolmodus teller skyv.",
+   "stairs": "Gå 16 etasjer, og du har gjort et Colosseum. Se hvilken virkelig høyde eller hvilket landemerke trappene dine tilsvarer."
+  },
+  "keywords": {
+   "run": [
+    "jogge",
+    "maraton",
+    "rute",
+    "fottur",
+    "kart",
+    "trail"
+   ],
+   "steps": [
+    "skritt",
+    "distanse",
+    "kilometer",
+    "pedometer"
+   ],
+   "stairs": [
+    "etasjer",
+    "monument"
+   ]
+  }
+ },
+ "da": {
+  "headlines": {
+   "run": [
+    "Tæl ned til [[næste bedrift]]",
+    "Nå vartegn [[midt i løbeturen]]",
+    "Se din [[rute på kortet]] bagefter"
+   ],
+   "steps": [
+    "Dine [[skridt og din distance]] i dag",
+    "En [[ugeoversigt]] i virkelig målestok",
+    "Tal, der [[betyder noget]]"
+   ],
+   "stairs": [
+    "Dine trapper bliver til [[vartegn]]",
+    "Hver bedrift viser sin [[ægte kilde]]",
+    "Gem hver [[bedrift, du klarer]]"
+   ]
+  },
+  "promo": {
+   "run": "Start en løbe- eller gåtur med GPS, tæl ned til næste virkelige bedrift, og se ruten på kortet, når du er færdig.",
+   "steps": "Dine skridt og kilometer fra Apple Sundhed ved siden af en virkelig bedrift. Kørestolstilstand tæller skub.",
+   "stairs": "Gå 16 etager op, og du har lavet et Colosseum. Se, hvilken virkelig højde eller hvilket vartegn dine trapper svarer til."
+  },
+  "keywords": {
+   "run": [
+    "jogge",
+    "marathon",
+    "rute",
+    "vandring",
+    "kort"
+   ],
+   "steps": [
+    "skridt",
+    "distance",
+    "kilometer",
+    "pedometer"
+   ],
+   "stairs": [
+    "etager",
+    "monument"
+   ]
+  }
+ },
+ "fi": {
+  "headlines": {
+   "run": [
+    "Matka [[seuraavaan saavutukseen]] hupenee",
+    "Saavuta maamerkkejä [[kesken lenkin]]",
+    "Lopuksi [[reittisi kartalla]]"
+   ],
+   "steps": [
+    "Päivän [[askeleet ja matka]]",
+    "[[Viikkokooste]] tosielämän mittakaavassa",
+    "Lukuja, jotka [[kertovat jotain]]"
+   ],
+   "stairs": [
+    "Portaistasi kertyy [[maamerkkejä]]",
+    "Jokaisella saavutuksella on [[aito lähde]]",
+    "Säilytä [[kaikki saavutuksesi]]"
+   ]
+  },
+  "promo": {
+   "run": "Aloita juoksu tai kävely GPS:llä, seuraa laskentaa seuraavaan todelliseen saavutukseen ja katso lopuksi reitti kartalta.",
+   "steps": "Askeleesi ja matkasi Applen Terveys-apista todellisen saavutuksen rinnalla. Pyörätuolitila laskee työnnöt.",
+   "stairs": "Nouse 16 kerrosta, ja olet tehnyt yhden Colosseumin. Katso, mitä todellista korkeutta tai maamerkkiä porraskerroksesi vastaavat."
+  },
+  "keywords": {
+   "run": [
+    "hölkkä",
+    "maraton",
+    "reitti",
+    "vaellus",
+    "kartta"
+   ],
+   "steps": [
+    "askeleet",
+    "matka",
+    "kilometri",
+    "pedometri"
+   ],
+   "stairs": [
+    "kerrokset"
+   ]
+  }
+ },
+ "zh-Hant": {
+  "headlines": {
+   "run": [
+    "向[[下一個壯舉]]倒數",
+    "跑步途中抵達[[地標]]",
+    "跑完查看[[路線地圖]]"
+   ],
+   "steps": [
+    "今天的[[步數和距離]]",
+    "[[每週回顧]]，對照真實尺度",
+    "讓數字[[有意義]]"
+   ],
+   "stairs": [
+    "爬過的樓梯，疊成[[地標]]",
+    "每項壯舉都附上[[真實出處]]",
+    "保存每一項[[達成的壯舉]]"
+   ]
+  },
+  "promo": {
+   "run": "用 GPS 開始跑步或步行，向下一個真實壯舉倒數，結束後在地圖上查看路線。",
+   "steps": "把 Apple「健康」裡的步數和距離，和一項真實壯舉放在一起看。輪椅模式會記錄推動次數。",
+   "stairs": "爬 16 層樓梯，就等於完成一座羅馬競技場。看看你爬過的樓梯累計相當於哪個真實高度或地標。"
+  },
+  "keywords": {
+   "run": [
+    "慢跑日誌",
+    "馬拉松",
+    "outdoor"
+   ],
+   "steps": [
+    "步數統計",
+    "健走運動",
+    "里程累積"
+   ],
+   "stairs": [
+    "世界遺產",
+    "tower"
+   ]
+  }
+ },
+ "zh-Hans": {
+  "headlines": {
+   "run": [
+    "向[[下一个壮举]]倒数",
+    "跑步途中抵达[[地标]]",
+    "跑完查看[[路线地图]]"
+   ],
+   "steps": [
+    "今天的[[步数和距离]]",
+    "[[每周回顾]]，对照真实尺度",
+    "让数字[[有意义]]"
+   ],
+   "stairs": [
+    "爬过的楼梯，垒成[[地标]]",
+    "每项壮举都注明[[真实来源]]",
+    "保存每一项[[达成的壮举]]"
+   ]
+  },
+  "promo": {
+   "run": "用GPS开始跑步或步行，向下一个真实壮举倒数，结束后在地图上查看路线。",
+   "steps": "把Apple“健康”中的步数和距离，与一项真实壮举放在一起看。轮椅模式会记录推动次数。",
+   "stairs": "爬16层楼梯，就等于完成了一座罗马斗兽场。看看你爬过的楼梯累计相当于哪个真实高度或地标。"
+  },
+  "keywords": {
+   "run": [
+    "马拉松",
+    "trail",
+    "trek",
+    "jog",
+    "pace"
+   ],
+   "steps": [
+    "里程记录",
+    "odometer",
+    "cadence"
+   ],
+   "stairs": [
+    "世界遗产",
+    "monument",
+    "altitude",
+    "ascent"
+   ]
+  }
+ },
+ "ar": {
+  "headlines": {
+   "run": [
+    "عدّ تنازلي نحو [[الإنجاز التالي]]",
+    "ابلغ المعالم [[وأنت تجري]]",
+    "بعد الانتهاء: [[مسارك على الخريطة]]"
+   ],
+   "steps": [
+    "[[خطواتك ومسافتك]] اليوم",
+    "[[ملخص أسبوعي]] بمقاييس من الواقع",
+    "أرقام [[لها معنى]]"
+   ],
+   "stairs": [
+    "طوابقك تتراكم لتصبح [[معالم]]",
+    "لكل إنجاز [[مصدره الحقيقي]]",
+    "احتفظ بكل [[إنجاز تعادله]]"
+   ]
+  },
+  "promo": {
+   "run": "ابدأ جريًا أو مشيًا مع GPS، وتابع العد التنازلي نحو الإنجاز الحقيقي التالي، ثم شاهد مسارك على الخريطة عند الانتهاء.",
+   "steps": "خطواتك ومسافتك من تطبيق صحتي من Apple بجانب إنجاز حقيقي. وضع الكرسي المتحرك يحسب الدفعات.",
+   "stairs": "اصعد 16 طابقًا تكن قد أنجزت كولوسيوم. اعرف أي ارتفاع أو مَعلم حقيقي تعادله طوابقك مجتمعة."
+  },
+  "keywords": {
+   "run": [
+    "ركض",
+    "هرولة",
+    "ماراثون",
+    "trail",
+    "trek",
+    "jog"
+   ],
+   "steps": [
+    "مسافة"
+   ],
+   "stairs": [
+    "معالم",
+    "طوابق"
+   ]
+  }
+ },
+ "ca": {
+  "headlines": {
+   "run": [
+    "Compte enrere fins a la [[pròxima fita]]",
+    "Arriba a monuments [[en plena cursa]]",
+    "En acabar, la teva [[ruta al mapa]]"
+   ],
+   "steps": [
+    "Els teus [[passos i la distància]] d'avui",
+    "Un [[resum setmanal]] a escala real",
+    "Xifres que [[diuen alguna cosa]]"
+   ],
+   "stairs": [
+    "Les teves escales, fetes [[monuments]]",
+    "Cada fita mostra la seva [[font real]]",
+    "Desa cada [[fita que aconsegueixis]]"
+   ]
+  },
+  "promo": {
+   "run": "Surt a córrer o caminar amb GPS, segueix el compte enrere fins a la pròxima fita real i, en acabar, mira la ruta al mapa.",
+   "steps": "Els teus passos i distància de Salut d'Apple, al costat d'una fita real. El mode cadira de rodes compta impulsos.",
+   "stairs": "Puja 16 pisos i hauràs fet un Colosseu. Descobreix a quina alçada o monument real equivalen les escales que puges."
+  },
+  "keywords": {
+   "run": [
+    "cursa",
+    "marató",
+    "passeig",
+    "senderisme",
+    "mapa",
+    "trail",
+    "pace"
+   ],
+   "steps": [
+    "podòmetre",
+    "distància",
+    "quilòmetres"
+   ],
+   "stairs": [
+    "pisos",
+    "monument"
+   ]
+  }
+ },
+ "hr": {
+  "headlines": {
+   "run": [
+    "Odbrojavajte do [[sljedećeg pothvata]]",
+    "Osvajajte znamenitosti [[usred trčanja]]",
+    "Na kraju pogledajte [[kartu rute]]"
+   ],
+   "steps": [
+    "Vaši današnji [[koraci i udaljenost]]",
+    "[[Tjedni pregled]] u stvarnom mjerilu",
+    "Brojke koje [[nešto znače]]"
+   ],
+   "stairs": [
+    "Vaše stepenice slažu se u [[znamenitosti]]",
+    "Svaki pothvat ima [[stvaran izvor]]",
+    "Sačuvajte svaki [[ostvareni pothvat]]"
+   ]
+  },
+  "promo": {
+   "run": "Započnite trčanje ili hodanje uz GPS, odbrojavajte do sljedećeg stvarnog pothvata i na kraju pogledajte rutu na karti.",
+   "steps": "Koraci i udaljenost iz aplikacije Apple Zdravlje uz stvarni pothvat. Način za kolica broji guranja.",
+   "stairs": "Popnite se 16 katova i napravili ste Kolosej. Pogledajte kojoj stvarnoj visini ili znamenitosti odgovaraju vaše stepenice."
+  },
+  "keywords": {
+   "run": [
+    "maraton",
+    "staza",
+    "rekreacija",
+    "karta",
+    "ruta"
+   ],
+   "steps": [
+    "pedometar",
+    "udaljenost",
+    "kilometri"
+   ],
+   "stairs": [
+    "katovi"
+   ]
+  }
+ },
+ "cs": {
+  "headlines": {
+   "run": [
+    "Odpočet k [[dalšímu výkonu]]",
+    "Dobíhejte k památkám [[přímo při běhu]]",
+    "Po doběhu uvidíte [[mapu trasy]]"
+   ],
+   "steps": [
+    "Vaše dnešní [[kroky a vzdálenost]]",
+    "[[Týdenní přehled]] ve skutečném měřítku",
+    "Čísla, která [[něco znamenají]]"
+   ],
+   "stairs": [
+    "Vaše schody se skládají v [[památky]]",
+    "Každý výkon má [[skutečný zdroj]]",
+    "Uchovejte si každý [[dosažený výkon]]"
+   ]
+  },
+  "promo": {
+   "run": "Spusťte běh nebo chůzi s GPS, sledujte odpočet k dalšímu skutečnému výkonu a na konci uvidíte trasu na mapě.",
+   "steps": "Kroky a vzdálenost z aplikace Zdraví od Apple vedle skutečného výkonu. Režim vozíku počítá záběry.",
+   "stairs": "Vyjděte 16 pater a máte jedno Koloseum. Zjistěte, jaké skutečné výšce nebo památce odpovídají vaše schody."
+  },
+  "keywords": {
+   "run": [
+    "maraton",
+    "turistika",
+    "mapa",
+    "trail",
+    "pace"
+   ],
+   "steps": [
+    "pedometr",
+    "kroky",
+    "vzdálenost",
+    "kilometry"
+   ],
+   "stairs": [
+    "patra",
+    "památky"
+   ]
+  }
+ },
+ "el": {
+  "headlines": {
+   "run": [
+    "Αντίστροφη μέτρηση ως το [[επόμενο κατόρθωμα]]",
+    "Φτάστε σε αξιοθέατα [[ενώ τρέχετε]]",
+    "Στο τέλος, η [[διαδρομή στον χάρτη]]"
+   ],
+   "steps": [
+    "Σήμερα: [[βήματα και απόσταση]]",
+    "[[Εβδομαδιαία σύνοψη]] σε αληθινή κλίμακα",
+    "Αριθμοί που [[λένε κάτι]]"
+   ],
+   "stairs": [
+    "Οι σκάλες σας γίνονται [[αξιοθέατα]]",
+    "Κάθε κατόρθωμα έχει [[πραγματική πηγή]]",
+    "Κρατήστε [[κάθε κατόρθωμά σας]]"
+   ]
+  },
+  "promo": {
+   "run": "Ξεκινήστε τρέξιμο ή περπάτημα με GPS, μετρήστε αντίστροφα ως το επόμενο αληθινό κατόρθωμα και δείτε στο τέλος τη διαδρομή στον χάρτη.",
+   "steps": "Βήματα και απόσταση από την Υγεία της Apple, δίπλα σε ένα αληθινό κατόρθωμα. Η λειτουργία αμαξιδίου μετρά ωθήσεις.",
+   "stairs": "Ανεβείτε 16 ορόφους και κάνατε ένα Κολοσσαίο. Δείτε με ποιο πραγματικό ύψος ή αξιοθέατο ισοδυναμούν συνολικά οι σκάλες σας."
+  },
+  "keywords": {
+   "run": [
+    "μαραθώνιος",
+    "διαδρομή"
+   ],
+   "steps": [
+    "βήματα",
+    "απόσταση"
+   ],
+   "stairs": [
+    "σκάλες",
+    "όροφοι"
+   ]
+  }
+ },
+ "he": {
+  "headlines": {
+   "run": [
+    "ספירה לאחור עד [[ההישג הבא]]",
+    "מגיעים לציוני דרך [[תוך כדי ריצה]]",
+    "בסיום: [[המסלול על המפה]]"
+   ],
+   "steps": [
+    "[[הצעדים והמרחק]] שלכם היום",
+    "[[סיכום שבועי]] בקנה מידה אמיתי",
+    "מספרים [[עם משמעות]]"
+   ],
+   "stairs": [
+    "המדרגות שלכם מצטברות ל[[ציוני דרך]]",
+    "לכל הישג יש [[מקור אמיתי]]",
+    "שמרו את [[כל ההישגים שלכם]]"
+   ]
+  },
+  "promo": {
+   "run": "צאו לריצה או להליכה עם GPS, עקבו אחר הספירה לאחור להישג האמיתי הבא, ובסיום ראו את המסלול על המפה.",
+   "steps": "הצעדים והמרחק מאפליקציית בריאות של Apple, לצד הישג אמיתי. מצב כיסא גלגלים סופר דחיפות.",
+   "stairs": "טפסו 16 קומות ועשיתם קולוסיאום. גלו לאיזה גובה או ציון דרך אמיתי מצטברות המדרגות שלכם."
+  },
+  "keywords": {
+   "run": [
+    "מרתון",
+    "טיול",
+    "ג'וגינג",
+    "trail"
+   ],
+   "steps": [
+    "פדומטר",
+    "מרחק",
+    "קילומטר"
+   ],
+   "stairs": [
+    "קומות"
+   ]
+  }
+ },
+ "hi": {
+  "headlines": {
+   "run": [
+    "[[अगले कारनामे]] तक उलटी गिनती",
+    "[[दौड़ते-दौड़ते]] मशहूर जगहें पार करें",
+    "अंत में देखें [[नक्शे पर अपना रास्ता]]"
+   ],
+   "steps": [
+    "आज के आपके [[कदम और दूरी]]",
+    "असली पैमाने पर [[साप्ताहिक सार]]",
+    "आँकड़े जो [[मायने रखते हैं]]"
+   ],
+   "stairs": [
+    "आपकी सीढ़ियाँ, [[मशहूर इमारतों]] जितनी",
+    "हर कारनामे का [[असली स्रोत]]",
+    "सहेजें [[अपना हर कारनामा]]"
+   ]
+  },
+  "promo": {
+   "run": "GPS के साथ दौड़ या सैर शुरू करें, अगले असली कारनामे तक उलटी गिनती देखें और अंत में नक्शे पर अपना रास्ता देखें।",
+   "steps": "Apple Health से आपके कदम और दूरी, एक असली कारनामे के साथ। व्हीलचेयर मोड पुश गिनता है।",
+   "stairs": "16 मंज़िलें चढ़ीं, तो एक कोलोसियम पूरा। देखें आपकी सीढ़ियाँ मिलकर किस असली ऊँचाई या इमारत के बराबर हैं।"
+  },
+  "keywords": {
+   "run": [
+    "daud",
+    "sair",
+    "walk",
+    "trail"
+   ],
+   "steps": [
+    "pedometer",
+    "kadam",
+    "paidal"
+   ],
+   "stairs": [
+    "सीढ़ी",
+    "summit",
+    "tower"
+   ]
+  }
+ },
+ "hu": {
+  "headlines": {
+   "run": [
+    "Visszaszámlálás a [[következő teljesítményig]]",
+    "Hódíts meg látnivalókat [[futás közben]]",
+    "A végén nézd meg az [[útvonaltérképet]]"
+   ],
+   "steps": [
+    "Mai [[lépéseid és távolságod]]",
+    "[[Heti összegzés]] valódi léptékben",
+    "Számok, amelyek [[jelentenek valamit]]"
+   ],
+   "stairs": [
+    "Lépcsőidből [[látnivalók]] épülnek",
+    "Minden teljesítménynek [[valódi forrása]] van",
+    "Őrizd meg minden [[elért teljesítményedet]]"
+   ]
+  },
+  "promo": {
+   "run": "Indíts GPS-es futást vagy sétát, számolj vissza a következő valódi teljesítményig, és a végén nézd meg az útvonalat térképen.",
+   "steps": "Lépéseid és távolságod az Apple Egészség appból, egy valódi teljesítmény mellett. Kerekesszék módban a hajtásokat számolja.",
+   "stairs": "Mássz meg 16 emeletet, és megvan egy Colosseum. Nézd meg, melyik valódi magassággal vagy látnivalóval érnek fel a lépcsőid."
+  },
+  "keywords": {
+   "run": [
+    "kocogás",
+    "maraton",
+    "túra",
+    "térkép"
+   ],
+   "steps": [
+    "pedométer",
+    "távolság",
+    "kilométer"
+   ],
+   "stairs": [
+    "emelet",
+    "látnivaló"
+   ]
+  }
+ },
+ "id": {
+  "headlines": {
+   "run": [
+    "Hitung mundur ke [[pencapaian berikutnya]]",
+    "Capai [[landmark]] di tengah lari",
+    "Lihat [[peta rute]] setelahnya"
+   ],
+   "steps": [
+    "[[Langkah dan jarakmu]] hari ini",
+    "[[Rangkuman mingguan]], dibanding dunia nyata",
+    "Angka yang [[punya arti]]"
+   ],
+   "stairs": [
+    "Tanggamu, tersusun jadi [[landmark]]",
+    "Tiap pencapaian ada [[sumber aslinya]]",
+    "Simpan tiap [[pencapaian yang kamu raih]]"
+   ]
+  },
+  "promo": {
+   "run": "Mulai lari atau jalan dengan GPS, hitung mundur ke pencapaian nyata berikutnya, lalu lihat rutemu di peta setelah selesai.",
+   "steps": "Langkah dan jarakmu dari Apple Kesehatan, disandingkan dengan pencapaian nyata. Mode kursi roda menghitung dorongan.",
+   "stairs": "Naik 16 lantai tangga, dan kamu sudah setara satu Colosseum. Lihat tinggi nyata atau landmark mana yang setara total tanggamu."
+  },
+  "keywords": {
+   "run": [
+    "joging",
+    "maraton",
+    "peta",
+    "pendakian",
+    "trail",
+    "pace"
+   ],
+   "steps": [
+    "pedometer",
+    "jarak",
+    "kilometer"
+   ],
+   "stairs": [
+    "tangga",
+    "lantai",
+    "tower"
+   ]
+  }
+ },
+ "ms": {
+  "headlines": {
+   "run": [
+    "Kira detik ke [[pencapaian seterusnya]]",
+    "Capai [[mercu tanda]] semasa berlari",
+    "Lihat [[peta laluan]] selepas itu"
+   ],
+   "steps": [
+    "[[Langkah dan jarak]] anda hari ini",
+    "[[Ringkasan mingguan]] berbanding dunia sebenar",
+    "Angka yang [[bermakna]]"
+   ],
+   "stairs": [
+    "Tangga anda, disusun jadi [[mercu tanda]]",
+    "Setiap pencapaian ada [[sumber sebenar]]",
+    "Simpan setiap [[pencapaian anda]]"
+   ]
+  },
+  "promo": {
+   "run": "Mulakan larian atau jalan kaki dengan GPS, kira detik ke pencapaian sebenar seterusnya dan lihat laluan pada peta selepas selesai.",
+   "steps": "Langkah dan jarak anda daripada Apple Health, disandingkan dengan pencapaian sebenar. Mod kerusi roda mengira kayuhan.",
+   "stairs": "Naik 16 tingkat tangga, anda sudah setara satu Colosseum. Lihat ketinggian sebenar atau mercu tanda yang setara jumlah tangga anda."
+  },
+  "keywords": {
+   "run": [
+    "berlari",
+    "joging",
+    "maraton",
+    "peta",
+    "trail",
+    "pace"
+   ],
+   "steps": [
+    "pedometer",
+    "jarak"
+   ],
+   "stairs": [
+    "tangga",
+    "tingkat",
+    "summit"
+   ]
+  }
+ },
+ "pl": {
+  "headlines": {
+   "run": [
+    "Odliczaj do [[następnego wyczynu]]",
+    "Zdobywaj zabytki [[w trakcie biegu]]",
+    "Po biegu zobacz [[mapę trasy]]"
+   ],
+   "steps": [
+    "Twoje dzisiejsze [[kroki i dystans]]",
+    "[[Podsumowanie tygodnia]] w prawdziwej skali",
+    "Liczby, które [[coś znaczą]]"
+   ],
+   "stairs": [
+    "Twoje schody układają się w [[zabytki]]",
+    "Każdy wyczyn ma [[prawdziwe źródło]]",
+    "Zachowaj każdy [[zaliczony wyczyn]]"
+   ]
+  },
+  "promo": {
+   "run": "Zacznij bieg lub marsz z GPS, odliczaj do kolejnego prawdziwego wyczynu, a na koniec zobacz trasę na mapie.",
+   "steps": "Kroki i dystans z aplikacji Zdrowie od Apple zestawione z prawdziwym wyczynem. Tryb wózka liczy pchnięcia.",
+   "stairs": "Wejdź 16 pięter, a masz jedno Koloseum. Zobacz, jakiej prawdziwej wysokości lub zabytkowi odpowiadają Twoje schody."
+  },
+  "keywords": {
+   "run": [
+    "jogging",
+    "maraton",
+    "mapa",
+    "wędrówka",
+    "trail"
+   ],
+   "steps": [
+    "pedometr",
+    "kroki",
+    "dystans",
+    "kilometry"
+   ],
+   "stairs": [
+    "piętra",
+    "zabytki"
+   ]
+  }
+ },
+ "ro": {
+  "headlines": {
+   "run": [
+    "Numărătoare până la [[următoarea ispravă]]",
+    "Atingi repere celebre [[în timp ce alergi]]",
+    "La final, [[traseul tău pe hartă]]"
+   ],
+   "steps": [
+    "[[Pașii și distanța]] de azi",
+    "[[Rezumat săptămânal]] la scară reală",
+    "Cifre care [[chiar spun ceva]]"
+   ],
+   "stairs": [
+    "Scările urcate devin [[repere celebre]]",
+    "Fiecare ispravă are [[o sursă reală]]",
+    "Păstrează [[fiecare ispravă egalată]]"
+   ]
+  },
+  "promo": {
+   "run": "Începe o alergare sau o plimbare cu GPS, urmărește numărătoarea până la următoarea ispravă reală și vezi la final traseul pe hartă.",
+   "steps": "Pașii și distanța din aplicația Sănătate de la Apple, lângă o ispravă reală. Modul scaun rulant numără împingerile.",
+   "stairs": "Urcă 16 etaje și ai făcut un Colosseum. Vezi cărei înălțimi sau cărui reper real îi corespund etajele tale adunate."
+  },
+  "keywords": {
+   "run": [
+    "jogging",
+    "maraton",
+    "traseu",
+    "drumeție",
+    "hartă"
+   ],
+   "steps": [
+    "distanță",
+    "kilometri"
+   ],
+   "stairs": [
+    "scări",
+    "etaje",
+    "monumente"
+   ]
+  }
+ },
+ "ru": {
+  "headlines": {
+   "run": [
+    "Отсчёт до [[следующего достижения]]",
+    "[[Знаковые места]] прямо на бегу",
+    "После финиша — [[карта маршрута]]"
+   ],
+   "steps": [
+    "Ваши [[шаги и дистанция]] за сегодня",
+    "[[Обзор недели]] в реальном масштабе",
+    "Цифры, которые [[что-то значат]]"
+   ],
+   "stairs": [
+    "Этажи складываются в [[знаковые места]]",
+    "У каждого достижения — [[настоящий источник]]",
+    "Сохраняйте все [[свои достижения]]"
+   ]
+  },
+  "promo": {
+   "run": "Начните пробежку или прогулку с GPS, следите за отсчётом до следующего настоящего достижения, а в конце — маршрут на карте.",
+   "steps": "Шаги и дистанция из приложения «Здоровье» от Apple — рядом с настоящим достижением. В режиме коляски считаются толчки.",
+   "stairs": "Поднимитесь на 16 этажей — и это уже Колизей. Узнайте, какой настоящей высоте или достопримечательности равны ваши этажи."
+  },
+  "keywords": {
+   "run": [
+    "пробежка",
+    "марафон",
+    "trail",
+    "jog",
+    "tempo"
+   ],
+   "steps": [
+    "педометр",
+    "шаги",
+    "дистанция",
+    "stride"
+   ],
+   "stairs": []
+  }
+ },
+ "sk": {
+  "headlines": {
+   "run": [
+    "Odpočet k [[ďalšiemu výkonu]]",
+    "Dobiehajte k pamiatkam [[priamo počas behu]]",
+    "Po behu uvidíte [[mapu trasy]]"
+   ],
+   "steps": [
+    "Vaše dnešné [[kroky a vzdialenosť]]",
+    "[[Týždenný prehľad]] v skutočnej mierke",
+    "Čísla, ktoré [[niečo znamenajú]]"
+   ],
+   "stairs": [
+    "Vaše schody sa skladajú do [[pamiatok]]",
+    "Každý výkon má [[skutočný zdroj]]",
+    "Uchovajte si každý [[dosiahnutý výkon]]"
+   ]
+  },
+  "promo": {
+   "run": "Spustite beh alebo chôdzu s GPS, sledujte odpočet k ďalšiemu skutočnému výkonu a na konci uvidíte trasu na mape.",
+   "steps": "Kroky a vzdialenosť z aplikácie Zdravie od Apple vedľa skutočného výkonu. Režim vozíka počíta zábery.",
+   "stairs": "Vyjdite 16 poschodí a máte jedno Koloseum. Zistite, akej skutočnej výške alebo pamiatke zodpovedajú vaše schody."
+  },
+  "keywords": {
+   "run": [
+    "maratón",
+    "turistika",
+    "mapa"
+   ],
+   "steps": [
+    "pedometer",
+    "kroky",
+    "vzdialenosť",
+    "kilometre"
+   ],
+   "stairs": [
+    "poschodia",
+    "pamiatky"
+   ]
+  }
+ },
+ "th": {
+  "headlines": {
+   "run": [
+    "นับถอยหลังสู่[[ความสำเร็จถัดไป]]",
+    "ไปถึง[[แลนด์มาร์ก]]ขณะวิ่ง",
+    "วิ่งจบแล้วดู[[แผนที่เส้นทาง]]"
+   ],
+   "steps": [
+    "[[ก้าวและระยะทาง]]ของคุณวันนี้",
+    "[[สรุปรายสัปดาห์]]เทียบกับของจริง",
+    "ตัวเลขที่[[มีความหมาย]]"
+   ],
+   "stairs": [
+    "บันไดของคุณสะสมเป็น[[แลนด์มาร์ก]]",
+    "ทุกความสำเร็จมี[[แหล่งอ้างอิงจริง]]",
+    "เก็บทุก[[ความสำเร็จที่ทำได้]]"
+   ]
+  },
+  "promo": {
+   "run": "เริ่มวิ่งหรือเดินด้วย GPS นับถอยหลังสู่ความสำเร็จจริงถัดไป จบแล้วดูเส้นทางของคุณบนแผนที่",
+   "steps": "ก้าวและระยะทางจากแอปสุขภาพของ Apple เทียบกับความสำเร็จจริง โหมดวีลแชร์นับจำนวนครั้งที่เข็น",
+   "stairs": "ขึ้นบันได 16 ชั้น เท่ากับพิชิตโคลอสเซียมหนึ่งแห่ง ดูว่าบันไดของคุณรวมแล้วเท่ากับความสูงจริงหรือแลนด์มาร์กใด"
+  },
+  "keywords": {
+   "run": [
+    "มาราธอน",
+    "จ็อกกิ้ง",
+    "เส้นทาง",
+    "trail"
+   ],
+   "steps": [
+    "ระยะทาง"
+   ],
+   "stairs": []
+  }
+ },
+ "tr": {
+  "headlines": {
+   "run": [
+    "[[Sıradaki başarıya]] geri sayım",
+    "[[Koşarken]] simge yapılara ulaş",
+    "Koşu bitince [[rotanı haritada]] gör"
+   ],
+   "steps": [
+    "Bugünkü [[adımların ve mesafen]]",
+    "Gerçek ölçekte [[haftalık özet]]",
+    "[[Anlam taşıyan]] sayılar"
+   ],
+   "stairs": [
+    "Merdivenlerin [[simge yapılara]] dönüşsün",
+    "Her başarının [[gerçek kaynağı]] var",
+    "[[Ulaştığın her başarıyı]] sakla"
+   ]
+  },
+  "promo": {
+   "run": "GPS ile koşuya veya yürüyüşe çık, sıradaki gerçek başarıya geri sayımı izle ve bitirince rotanı haritada gör.",
+   "steps": "Apple Sağlık'taki adımların ve mesafen, gerçek bir başarıyla yan yana. Tekerlekli sandalye modu itişleri sayar.",
+   "stairs": "16 kat çık, bir Kolezyum yapmış ol. Merdivenlerinin toplamda hangi gerçek yüksekliğe veya simge yapıya denk geldiğini gör."
+  },
+  "keywords": {
+   "run": [
+    "maraton",
+    "koşmak",
+    "parkur",
+    "harita",
+    "doğa",
+    "trail"
+   ],
+   "steps": [
+    "pedometre",
+    "mesafe",
+    "kilometre"
+   ],
+   "stairs": [
+    "tırmanış",
+    "tower"
+   ]
+  }
+ },
+ "uk": {
+  "headlines": {
+   "run": [
+    "Відлік до [[наступного досягнення]]",
+    "Пам’ятки [[просто на бігу]]",
+    "Після фінішу — [[мапа маршруту]]"
+   ],
+   "steps": [
+    "Ваші [[кроки та відстань]] за сьогодні",
+    "[[Огляд тижня]] в реальному масштабі",
+    "Цифри, які [[щось означають]]"
+   ],
+   "stairs": [
+    "Ваші поверхи складаються в [[пам’ятки]]",
+    "Кожне досягнення має [[справжнє джерело]]",
+    "Зберігайте всі [[свої досягнення]]"
+   ]
+  },
+  "promo": {
+   "run": "Почніть пробіжку чи прогулянку з GPS, стежте за відліком до наступного справжнього досягнення, а наприкінці — маршрут на мапі.",
+   "steps": "Кроки та відстань із програми «Здоров’я» від Apple — поруч зі справжнім досягненням. Режим крісла колісного рахує поштовхи.",
+   "stairs": "Підніміться на 16 поверхів — і це вже Колізей. Дізнайтеся, якій справжній висоті чи пам’ятці дорівнюють ваші поверхи."
+  },
+  "keywords": {
+   "run": [
+    "пробіжка",
+    "мапа",
+    "trail",
+    "pace"
+   ],
+   "steps": [
+    "педометр",
+    "кроки",
+    "дистанція"
+   ],
+   "stairs": [
+    "поверхи"
+   ]
+  }
+ },
+ "vi": {
+  "headlines": {
+   "run": [
+    "Đếm ngược đến [[kỳ tích tiếp theo]]",
+    "Chạm [[địa danh]] ngay khi đang chạy",
+    "Chạy xong, xem [[bản đồ lộ trình]]"
+   ],
+   "steps": [
+    "[[Bước chân và quãng đường]] hôm nay",
+    "[[Tổng kết tuần]] so với đời thực",
+    "Những con số [[có ý nghĩa]]"
+   ],
+   "stairs": [
+    "Số tầng bạn leo xếp thành [[địa danh]]",
+    "Kỳ tích nào cũng có [[nguồn thật]]",
+    "Lưu mọi [[kỳ tích bạn đạt được]]"
+   ]
+  },
+  "promo": {
+   "run": "Chạy hoặc đi bộ với GPS, đếm ngược đến kỳ tích có thật tiếp theo và xem lộ trình trên bản đồ khi kết thúc.",
+   "steps": "Số bước và quãng đường từ ứng dụng Sức khỏe của Apple, đặt cạnh một kỳ tích có thật. Chế độ xe lăn đếm lượt đẩy.",
+   "stairs": "Leo 16 tầng cầu thang là bạn đã làm được một Đấu trường La Mã. Xem số tầng bạn leo bằng độ cao hay địa danh có thật nào."
+  },
+  "keywords": {
+   "run": [
+    "trail",
+    "trek",
+    "pace"
+   ],
+   "steps": [
+    "pedometer",
+    "quãng đường",
+    "odometer"
+   ],
+   "stairs": [
+    "tầng lầu",
+    "monument"
+   ]
+  }
+ }
+}

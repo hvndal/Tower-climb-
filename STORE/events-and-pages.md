@@ -1,9 +1,9 @@
 # In-App Events and Custom Product Pages
 
-## Read first: three things block this plan today
-1. **No deep links exist in the app.** There is no `factum://` URL scheme and no `onOpenURL` handler. `today`, `go`, `recap` and `collection` must be built before any link below is entered.
-2. **The app has no event content.** Apple expects an In-App Event to be a real, timely happening inside the app. The themes below only point at things Factum already does. Build something dated for an event (a themed set of feats, for example) before submitting it, or App Review may reject it.
-3. The app's screens are English only, so these are written for en-US.
+## Read first
+1. **Deep links:** the app handles `factum://today`, `go`, `recap` and `collection` (`App/RootView.swift`).
+2. **The app has no event content yet.** Apple expects an In-App Event to be a real, timely happening inside the app. The themes below only point at things Factum already does. Build something dated for an event (a themed set of feats, for example) before submitting it, or App Review may reject it.
+3. **Custom product pages:** the three pages below are in App Store Connect in en-US. Text for 39 locales is in `STORE/custom-pages.json`; `node scripts/render_store_assets.js . <screenshots> <out> --parts cpp` draws their pictures. The phone in each picture shows the English screens.
 
 ## Apple limits (checked on developer.apple.com)
 - Event name 30 characters, title case; short description 50 and long description 120, sentence case.
@@ -37,17 +37,17 @@ Search keywords per page use only words from the en-US keyword field. No word is
 ### Page 1: Run tracking
 - Keywords: jogging,marathon,route,map,hike
 - Promotional text: Start a GPS run or walk, count down to the next real feat and see your route on a map when you finish.
-- Screenshots: live run countdown; feat reached; route map.
+- Screenshots: countdown to the next feat; feat reached; route map.
 - Deep link: factum://go
 
 ### Page 2: Step counting
 - Keywords: counter,mile,distance,wheelchair,widget
 - Promotional text: Your steps and miles from Apple Health, put next to a real feat. Wheelchair mode counts pushes.
-- Screenshots: Today; week recap; widget.
+- Screenshots: steps and miles; week recap; Today.
 - Deep link: factum://today
 
 ### Page 3: Stairs and landmarks
 - Keywords: floor,climb,flight,landmark
 - Promotional text: Climb 16 flights and you did a Colosseum. See which real height or landmark your stairs add up to.
-- Screenshots: stairs reveal; feat story with source; Collection.
+- Screenshots: week climb; feat with its source; Collection.
 - Deep link: factum://collection

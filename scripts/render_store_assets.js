@@ -50,7 +50,7 @@ function fontStackFor(lang) {
     : lang === 'ko' ? "'Noto Sans CJK KR','Noto Sans KR',"
     : lang === 'zh-Hant' ? "'Noto Sans CJK TC','Noto Sans TC','Noto Sans CJK HK',"
     : lang === 'zh-Hans' ? "'Noto Sans CJK SC','Noto Sans SC',"
-    : "'Noto Sans CJK JP','Noto Sans CJK SC','Noto Sans CJK TC','Noto Sans CJK KR',";
+    : '';
   const indic =
     lang === 'hi' || lang === 'mr' ? "'Noto Sans Devanagari',"
     : lang === 'pa' ? "'Noto Sans Gurmukhi',"
@@ -139,7 +139,7 @@ function framedShotHtml(lang, bgFile, bgPos, headlineHtml, shotFile) {
     .veil{position:absolute;inset:0;background:linear-gradient(180deg,rgba(5,14,20,.96) 0%,rgba(5,14,20,.88) 22%,rgba(5,14,20,.45) 55%,rgba(5,14,20,.94) 100%)}
     .accent{position:absolute;left:96px;top:116px;width:92px;height:10px;border-radius:5px;background:${LIME};${rtl ? 'left:auto;right:96px;' : ''}}
     .hl-wrap{position:absolute;left:96px;right:96px;top:152px;height:390px;display:flex;align-items:flex-start;direction:${rtl ? 'rtl' : 'ltr'}}
-    .hl{font-size:122px;font-weight:900;font-stretch:108%;line-height:${lh};letter-spacing:${ls};text-align:${rtl ? 'right' : 'left'};text-wrap:balance;width:100%;word-break:break-word}
+    .hl{font-size:122px;font-weight:900;font-stretch:108%;line-height:${lh};letter-spacing:${ls};text-align:${rtl ? 'right' : 'left'};text-wrap:balance;width:100%;word-break:${/^ja/.test(lang) ? 'auto-phrase' : /^ko/.test(lang) ? 'keep-all' : 'normal'}}
     .lime{color:${LIME}}
     .phone{position:absolute;left:156px;top:592px;width:1008px;height:2174px;border-radius:132px;background:#090b0f;padding:24px;box-shadow:0 50px 140px rgba(0,0,0,.78),0 0 0 4px rgba(255,255,255,.18),0 0 90px rgba(198,255,61,.08)}
     .screen{width:100%;height:100%;border-radius:108px;overflow:hidden;background:#000}
@@ -155,7 +155,7 @@ function framedShotHtml(lang, bgFile, bgPos, headlineHtml, shotFile) {
         await document.fonts.ready;
         const el = document.getElementById('hl');
         let sz = 122;
-        while (sz > 68 && el.scrollHeight > 395) {
+        while (sz > 60 && (el.scrollHeight > 395 || el.scrollWidth > el.clientWidth)) {
           sz -= 4;
           el.style.fontSize = sz + 'px';
         }
@@ -181,9 +181,9 @@ function headerHtml() {
     .chips{margin-top:26px;font-size:40px;font-weight:650;color:rgba(255,255,255,.82);letter-spacing:.01em}
   </style><body>
     <div class="bg"></div><div class="vig"></div>
-    ${mkPhone('en-default-07-reveal-comparison.png', 160, 210, 560, -8, 4)}
+    ${mkPhone('en-default-08-today.png', 160, 210, 560, -8, 4)}
     ${mkPhone('en-default-51-collection.png', 610, 560, 410, -3, 3)}
-    ${mkPhone('en-default-41-cruising.png', 3110, 190, 560, 8, 4)}
+    ${mkPhone('en-default-42-so-close-1.png', 3110, 190, 560, 8, 4)}
     ${mkPhone('en-default-45-finish.png', 2810, 540, 410, 3, 3)}
     <div class="center">
       <img class="mark" src="${markUrl}">
@@ -206,7 +206,7 @@ function searchFilmHtml(shotCfg, text, lang) {
   return `<!doctype html><html lang="${lang}"><meta charset="utf-8"><style>
     @font-face{font-family:Ar;src:url(data:font/ttf;base64,${archivoB64}) format('truetype');font-weight:100 900;font-stretch:62% 125%}
     body{margin:0;width:3840px;height:2560px;overflow:hidden;background:#000}canvas{display:block}
-    #t{position:absolute;${rtl ? 'right:880px;left:auto;' : 'left:880px;'}bottom:855px;width:1360px;font-family:${finalFam};font-weight:850;font-stretch:110%;font-size:184px;line-height:${lh};letter-spacing:${ls};color:#fff4e2;text-wrap:balance;text-shadow:0 0 40px rgba(255,190,110,.28),0 4px 30px rgba(0,0,0,.85);direction:${rtl ? 'rtl' : 'ltr'};text-align:${rtl ? 'right' : 'left'}}
+    #t{position:absolute;${rtl ? 'right:880px;left:auto;' : 'left:880px;'}bottom:855px;width:1360px;font-family:${finalFam};font-weight:850;font-stretch:110%;font-size:184px;line-height:${lh};letter-spacing:${ls};color:#fff4e2;text-wrap:balance;word-break:${/^ja/.test(lang) ? 'auto-phrase' : 'normal'};text-shadow:0 0 40px rgba(255,190,110,.28),0 4px 30px rgba(0,0,0,.85);direction:${rtl ? 'rtl' : 'ltr'};text-align:${rtl ? 'right' : 'left'}}
     #r{position:absolute;${rtl ? 'right:886px' : 'left:886px'};bottom:780px;width:220px;height:14px;background:${LIME};border-radius:7px}
   </style>
   <canvas id="c" width="3840" height="2560"></canvas>
@@ -261,7 +261,7 @@ function iaeCardHtml() {
       <div class="pill">January · Factum</div>
       <div class="t">Find Your<br><span style="color:${LIME}">First Feat</span></div>
     </div>
-    <div class="ring"><img src="${shotUrl('en-default-07-reveal-comparison.png')}"></div>
+    <div class="ring"><img src="${shotUrl('en-default-08-today.png')}"></div>
   </body></html>`;
 }
 
@@ -284,7 +284,7 @@ function iaeDetailHtml() {
       <img class="mark" src="${markUrl}">
       <div class="t">Find Your <span style="color:${LIME}">First Feat</span></div>
     </div>
-    <div class="phone"><img src="${shotUrl('en-default-07-reveal-comparison.png')}"></div>
+    <div class="phone"><img src="${shotUrl('en-default-08-today.png')}"></div>
   </body></html>`;
 }
 
@@ -337,30 +337,40 @@ async function renderHtml(page, html, w, h, outPath, afterFn = null) {
   }
 
   if (want('cpp')) {
+    // Text per locale is in STORE/custom-pages.json. [[...]] marks the lime words.
+    const text = JSON.parse(fs.readFileSync(path.join(REPO, 'STORE/custom-pages.json'), 'utf8'));
+    const esc = s => s.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
+    // Words the browser would split across lines in Thai and Chinese.
+    const whole = s => s.replace(/แลนด์มาร์ก|ความสำเร็จ|对照|對照|附上|注明/g, '<span style="white-space:nowrap">$&</span>');
+    const lime = s => whole(esc(s).replace(/\[\[(.+?)\]\]/g, '<span class="lime">$1</span>'));
     const cpps = {
-      '1-run-tracking': [
-        ['runner-dawn.jpg', '50% 40%', 'Count down to the <span class="lime">next feat</span>', 'en-default-41-cruising.png'],
-        ['long-bridge.jpg', '36% 50%', 'Reach landmarks <span class="lime">mid-run</span>', 'en-default-43-hit-3.png'],
-        ['mountain-trail.jpg', '50% 50%', 'See your <span class="lime">route map</span> after', 'en-default-45-finish.png'],
-      ],
-      '2-step-counting': [
-        ['daily-number-stairs.jpg', '50% 30%', 'Your <span class="lime">steps and miles</span> today', 'en-default-11-day-yourNumber.png'],
-        ['alt-sun-runner.jpg', '50% 90%', 'A <span class="lime">weekly recap</span> in real scale', 'en-default-22-week-forComparison.png'],
-        ['stone-arch.jpg', '40% 60%', 'Numbers that <span class="lime">mean something</span>', 'en-default-07-reveal-comparison.png'],
-      ],
-      '3-stairs-landmarks': [
-        ['stone-arch.jpg', '40% 60%', '16 flights? You did a <span class="lime">Colosseum.</span>', 'en-default-07-reveal-comparison.png'],
-        ['track-from-above.jpg', '50% 40%', 'Every feat shows its <span class="lime">real source</span>', 'en-default-53-collection-detail.png'],
-        ['observation-tower.jpg', '50% 40%', 'Keep every <span class="lime">height you match</span>', 'en-default-51-collection.png'],
-      ],
+      run: ['1-run-tracking', [
+        ['runner-dawn.jpg', '50% 40%', 'en-default-42-so-close-1.png'],
+        ['long-bridge.jpg', '36% 50%', 'en-default-43-hit-3.png'],
+        ['mountain-trail.jpg', '50% 50%', 'en-default-45-finish.png'],
+      ]],
+      steps: ['2-step-counting', [
+        ['daily-number-stairs.jpg', '50% 30%', 'en-default-11-day-yourNumber.png'],
+        ['alt-sun-runner.jpg', '50% 90%', 'en-default-22-week-forComparison.png'],
+        ['stone-arch.jpg', '40% 60%', 'en-default-08-today.png'],
+      ]],
+      stairs: ['3-stairs-landmarks', [
+        ['stone-arch.jpg', '40% 60%', 'en-default-24-week-climb.png'],
+        ['track-from-above.jpg', '50% 40%', 'en-default-53-collection-detail.png'],
+        ['observation-tower.jpg', '50% 40%', 'en-default-51-collection.png'],
+      ]],
     };
-    for (const [dir, items] of Object.entries(cpps)) {
-      for (let i = 0; i < items.length; i++) {
-        const [bg, pos, hl, shot] = items[i];
-        await renderHtml(page, framedShotHtml('en-US', bg, pos, hl, shot), W, H, path.join(OUT, 'cpp', dir, `0${i + 1}.jpg`), () => window.fit());
-        rendered++;
+    for (const loc of locales) {
+      // en-US stays at cpp/<page>, where the upload workflow looks for it.
+      const root = loc === 'en-US' ? path.join(OUT, 'cpp') : path.join(OUT, 'cpp-localized', loc);
+      for (const [key, [dir, items]] of Object.entries(cpps)) {
+        for (let i = 0; i < items.length; i++) {
+          const [bg, pos, shot] = items[i];
+          await renderHtml(page, framedShotHtml(loc, bg, pos, lime(text[loc].headlines[key][i]), shot), W, H, path.join(root, dir, `0${i + 1}.jpg`), () => window.fit());
+          rendered++;
+        }
       }
-      console.log(`cpp/${dir} ok`);
+      console.log(`cpp ${loc} ok`);
     }
   }
 
@@ -391,8 +401,8 @@ async function renderHtml(page, html, w, h, outPath, afterFn = null) {
     for (const loc of locales) {
       const hs = readHeadlines(loc);
       const primaryShots = [
-        ['stone-arch.jpg', '50% 58%', highlightLastPhrase(hs[0], loc), 'en-default-07-reveal-comparison.png'],
-        ['runner-dawn.jpg', '50% 35%', highlightLastPhrase(hs[1], loc), 'en-default-41-cruising.png'],
+        ['stone-arch.jpg', '50% 58%', highlightLastPhrase(hs[0], loc), 'en-default-08-today.png'],
+        ['runner-dawn.jpg', '50% 35%', highlightLastPhrase(hs[1], loc), 'en-default-42-so-close-1.png'],
         ['track-from-above.jpg', '50% 50%', highlightLastPhrase(hs[2], loc), 'en-default-51-collection.png'],
       ];
       for (let i = 0; i < 3; i++) {

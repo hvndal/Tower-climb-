@@ -40,6 +40,11 @@ Last updated: December 27, 2026
 
 ## Next Steps (Priority Order)
 
+### 0. Before `1.0` goes live (added 28 December)
+- [ ] **Store pictures:** the script drew accents in the wrong place for Czech, Greek, Polish and other non-CJK languages, so the uploaded screenshots and banners for those languages likely have the fault. It is fixed in `scripts/render_store_assets.js`. The uploaded pictures also use photos that have since been replaced, and one frame with no headline.
+- [ ] **Build:** `1.0.0` (`2612271041`) was built before the motion, haptics, bug-fix and photo changes on `claude/friendly-cray-5ktlhp`.
+- [ ] **Custom product pages:** text for 39 locales is in `STORE/custom-pages.json`. Upload the new pictures and text, submit the three pages for review, and add keywords once a version is approved.
+
 ### 1. `1.0.1` Bug Fixes & Visual Polish (from Real-Device Recording)
 - [ ] **Fix mid-word wrapping on `Today` headline** (`"championshi"` / `"p"` observed at `390pt` / `1170px` width when displaying long phrases like `"wife-carrying world championship"`).
 - [ ] **Add soft top scroll edge fade / scrim on `TodayView`** (`scrollEdgeEffectStyle(.soft, for: .top)` or top ink gradient) so scrolled headline text doesn't bleed directly behind `"Your day | Your week"` and the status bar clock.
@@ -65,7 +70,6 @@ Last updated: December 27, 2026
 
 ### 4. Legal, Content & Localization Review
 - [ ] Open each link in `brief/photos/SOURCES-replacements.md` and confirm the author and licence shown there (the pages were not opened when the photos were chosen). Pexels gives no model or property releases.
-- [ ] Confirm you own the Factum running mark: who drew it, and on what terms.
 - [ ] Review `Content/needs-legal-review.json` (41 unshipped entries) and confirm `"Factum"` trademark clearance.
 - [ ] Native speaker review of translations — start with `Localization/NATIVE-REVIEW-NOTES.md`.
 - [ ] If using `gh` CLI locally: run `gh auth login -h github.com` (previous token returned `HTTP 401: Bad credentials`).
